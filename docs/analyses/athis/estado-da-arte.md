@@ -9,7 +9,7 @@ responsavel_curadoria: Fabio Takwara
 obras_citadas: 26
 fontes_normativas_citadas: 1
 referencias_distintas: 27
-secoes: 16
+secoes: 23
 objetos_custodiados: 116
 declaracao_ia: texto produzido com assistência de inteligência artificial, a partir da leitura integral das obras citadas, sob curadoria e responsabilidade do autor
 ---
@@ -215,3 +215,122 @@ O conjunto, lido em bloco, mostra o contrário do que a soma das obras sugere, e
 A assessoria técnica não é carência sentimental de arquiteto ao lado do pobre. É o nome de um serviço gratuito que a lei instituiu em 2008 para famílias de até três salários mínimos, que declarou permanente e previu apoio financeiro da União (Brasil, 2008), que o conselho financiou por edital e a universidade por convênio, cuja ação federal de 2007 a 2011 concluiu dezoito por cento do que contratou (Cardoso e Lopes, 2022) e cuja atuação a lei estende a projeto, acompanhamento e execução de obras, além de reforma, ampliação ou regularização fundiária (Brasil, 2008).
 
 Quem for escrever sobre o tema tem, ali, a tese, e tem também a pergunta que ainda falta responder, que é quanto custa, por família e por ano, o serviço que a lei promete e o país não paga, e quanto custa não pagá-lo.
+
+Até aqui o texto mediu e separou. Falta a parte incômoda, que é ler os números em sequência e ver o que eles dizem sobre a seriedade com que o país tratou a própria lei. Uma lei federal, sancionada com discurso, declarada permanente, gratuita, e apoiada pela União, produziu em quatro anos novecentas e setenta e oito propostas contratadas e cento e setenta e seis concluídas (Cardoso e Lopes, 2022). Cada grupo de cinco propostas financiadas rendeu uma obra entregue e quatro relatórios guardados em algum lugar, e a proporção está conferida na fonte, não na divisão de quem escreve. Não é desídia de um servidor, é o desenho funcionando exatamente como foi desenhado, com dotação anual, sem vínculo de receita e sem sanção para quem não executa.
+
+Há uma simetria que merece ser dita em voz alta. A casa entregue pelo programa foi modificada por quase todo mundo, entre noventa e três e cem por cento em Uberlândia e oitenta e quatro e noventa e cinco por cento em Porto Alegre, porque ninguém perguntou à família como ela ia viver ali. O serviço que faria essa pergunta existe por lei, com arquiteto, carga horária, projeto e acompanhamento, custa, no contrato que se deixou medir, três mil quatrocentos e oitenta e três reais por família, e o país financiou, num ano, uma quantidade de propostas cujo produto pelo número de famílias atendidas num contrato acompanhado não chega perto do problema. O país economizou o projeto e pagou a reforma três vezes, uma para consertar o que faltou, outra para refazer o que a família resolveu sozinha, e uma terceira na conta de saúde, de infiltração e de fissura que ninguém somou porque ninguém mede.
+
+E então há a parte que não é aritmética e é a mais cara. A assistência técnica reúne arquitetos, engenheiros, assistentes sociais e advogados, é a política habitacional mais barata do país por família atendida, e é a única cujo insumo principal é tempo de escuta. Não há emenda parlamentar que compre escuta. Não há construtora que doe escuta. Não há indicador de obra entregue que premie a escuta. O que a lei criou, e o que ninguém vinculou, é um serviço cuja qualidade não aparece em nenhum painel de resultado e cujo custo aparece em todos. Um serviço assim, num país que mede o que se inaugura, tem o destino que teve, e o destino não foi acidente orçamentário, foi escolha de métrica.
+
+## O que o bambu poderia fazer, como complemento e não como solução
+
+Tudo o que este texto mediu é inadequação de projeto e de tecnologia construtiva, com isolamento precário e instalações impróprias para moradia. É nessas falhas que o bambu tem lugar, e o lugar é modesto e específico. Forro para reduzir o calor que o telhado transmite. Brise para sombrear a abertura que recebe sol desde as nove da manhã. Treliça leve acoplada à lateral mais exposta, com trepadeira crescendo nela. Varanda e deck de bambu que criem sombra e alarguem a área útil. Caramanchão e cobre-jardim. É complemento de envelope, e não estrutura de substituição, porque nenhuma peça deste conjunto foi construída para permitir que o bambu suportasse a casa que já está de pé.
+
+Essas peças atacam, em princípio, exatamente aquilo que a medição apontou: o desconforto térmico que Correia (2010) registrou no Varjão, o superaquecimento que Garrefa et al. (2021) relacionaram a Uberlândia, a ventilação e a sombra que a proposta de Costa (2026) especifica. O que falta é a prova, e o assunto é conhecido: o bambu em uso externo sofre com radiação ultravioleta, com a chuva e com fungo, e a durabilidade externa de compósito de poliuretano de mamona com bambu não foi medida em regime de intemperismo durante doze meses, o que os mapas de lacuna da gaveta de materiais registram. Aí entra um candidato, e não um resultado.
+
+O sistema que usa bambu tratado com poliuretano vegetal derivado do óleo de mamona, na família que a produção do autor vem desenvolvendo, já tem medição de absorção de água em corpos de prova de bambu: amostras nuas variaram treze vírgula três por cento e quinze vírgula oito por cento em imersão e secagem, e as recobertas com a resina não variaram quase nada (Naccache, s.d., páginas 11 a 13). Isso é impermeabilidade aferida em laboratório, e não é resistência à radiação ultravioleta, que a documentação do produto deixa expressamente sem comprovação. A agenda é essa, e ela é de pesquisa: exposição ao sol, ciclagem de chuva e calor, aderência do revestimento ao colmo, e só depois o desenho da peça.
+
+## O que falta para essa agenda existir, e não é só dinheiro
+
+A agenda acima depende de três coisas que este país não tem, e as três já estão medidas.
+
+O primeiro entrave é norma. A política nacional do bambu foi instituída por lei em 2011 e está, até 2026, sem o decreto que diz quem faz o quê, e o próprio Executivo declarou em audiência pública que o que trava são três entraves de desenho administrativo, sendo um deles a necessidade de manifestação conjunta de quatro ministérios. Sem regulamentação não há especificação brasileira de uso do bambu em habitação, e sem especificação o projetista que tentasse justificar um brise de bambu numa obra pública estaria sem norma a citar.
+
+O segundo é formação. A LDB não menciona a palavra bambu em nenhuma ocorrência, e não há cátedra nem disciplina de bambu em curso de arquitetura ou engenharia do país. O que existe é capacitação de fim de semana, curso livre, formação profissional rural, que são livres justamente porque estão abaixo do que a regulamentação alcança. Um país que quer passar de obra demonstrativa a padrão de serviço precisa de curso técnico, e este, por sua vez, só pode existir como curso experimental. Faltam pessoas formadas e faltam os locais onde formar.
+
+O terceiro é cadeia. O levantamento global do bambu engenheirado registra vinte empresas produtoras, treze delas na China, e o Brasil não figura entre elas. A rota artesanal documentada no país aproveita trinta por cento do colmo, e cada tonelada que chega ao painel deixa setenta por cento no chão. O que uma melhoria habitacional consome, porém, é muito menos do que uma indústria de painel exige: consome treliça, ripado, deck e colmo já tratado em porção pequena, e é aí que uma associação de moradores com um galpão e dois funcionários entra. O bambu cresce sozinho em área rural e em terreno vazio de assentamento, sem ser colhido, e a região carente onde as casas estão é, em muitos casos, a região onde o bambu nativo já está.
+
+## O que se pode montar com isso, e o que não se pode
+
+Se as três condições acima se fecharem, o que se monta não é uma casa de bambu. É uma camada externa: sombreamento, forro, varanda, caramanchão, e o conjunto de usos coletivos que a comunidade desprotegida nunca teve, área de convívio sob cobre-jardim, domo de bambu para jardim e estufa, estrutura de horta comunal, telhado para uma feira de troca. Sobre o domo há registro do que já se construiu ao redor do mundo: uma armação de bambu de duzentos quilogramas sustentou doze toneladas de telhado verde, e um modelo ensaiado resistiu a trinta e oito vezes o próprio peso. Sustenta telhado, e não promete casa.
+
+A renda que isso pode gerar vem de onde ninguém procura: do bambu que nasce e não é colhido, das treliças que se fazem em galpão com dois funcionários, do serviço de instalação do brise que o morador só consegue fazer com ajuda. Não é emprego industrial, é dezenas de pequenos lotes de pouco capital. A matéria-prima é abundante e desaproveitada, e o autor deste texto acredita que essa combinação merece pesquisa e não discurso. O que a medição sustenta é mais estreito: que o problema da moradia é feito de falhas de projeto, que o bambu ataca uma parte dessas falhas e não outra, e que o que falta entre a ideia e a obra é a mesma coisa que este texto encontrou faltando na assistência técnica: um arranjo de pesquisa, norma, formação e financiamento que ninguém montou.
+
+**Brise.** Elemento externo fixo ou móvel que bloqueia o sol direto antes de ele entrar pela abertura, mantendo a ventilação. Em bambu, a peça é o ripado vertical.
+
+**Forro.** Camada colocada na face de baixo da telha ou da laje, que cria bolsa de ar entre o telhado e a casa e reduz o calor que chega ao ambiente.
+
+**Deck.** Piso externo de ripas, elevado do chão, sobre terça e barrote. Em bambu, exige tratamento e ventilação por baixo.
+
+**Caramanchão e cobre-jardim.** Estrutura vazada coberta por vegetação trepadora, usada para sombrear área de convívio. Existe registro de cúpula de bambu construída que suportou doze toneladas de telhado verde sobre duzentos quilogramas de armação.
+
+**Cúpula geodésica.** Cobertura de malha triangular de barras curtas que distribui a carga por toda a superfície, em vez de concentrá-la numa viga mestre.
+
+**Poliuretano vegetal.** Resina de poliuretano derivada de óleo de mamona, usada no país como impermeabilizante e como adesivo de compósito com bambu. O comportamento a água está medido; o comportamento a radiação ultravioleta em uso externo não está.
+
+
+## Glossário
+
+**ATHIS.** Sigla de assistência técnica, assessoria técnica e técnica para habitação de interesse social. O texto usa assistência técnica quando trata do que a lei criou e assessoria quando trata do vínculo com movimento popular, e registra que a distinção entre os dois termos é discutida na literatura e não é apenas etimológica.
+
+**Habitação de interesse social.** Moradia destinada a famílias de baixa renda, com apoio do poder público. A lei que este texto examina fixa o corte em famílias com renda de até três salários mínimos.
+
+**Autoconstrução.** Produção da casa pelo próprio morador, sem projeto de profissional habilitado e sem acompanhamento técnico. Não é sinônimo de construção ruim, e é o modo pelo qual a maior parte da habitação popular brasileira foi erguida.
+
+**Mutirão.** Regime em que as famílias constroem em conjunto, com ou sem acompanhamento técnico. Este texto distingue o mutirão com acompanhamento, que teve desempenho térmico mais estável na medição de Correia, do mutirão sem responsável técnico, que é o que a fonte de risco registra.
+
+**Melhoria habitacional.** Intervenção na casa já ocupada, para resolver banheiro, cozinha, telhado, acessibilidade ou área de serviço, em vez de construir outra unidade. A distinção entre melhoria e unidade nova é o que separa os custos de vinte e um mil novecentos e cinquenta e dois reais e quarenta e cinco centavos do kit de banheiro dos duzentos e dois mil reais de um contrato de projeto.
+
+**Kit de melhoria.** Conjunto padronizado de projeto, orçamento discriminado e figura de execução para uma intervenção tipo, como banheiro isolado ou cômodo isolado. Padronizar reduz custo de projeto e tende a reduzir a adequação ao caso.
+
+**Construtibilidade.** Medida da facilidade de construir um projeto conforme ele foi desenhado, e não da qualidade da moradia pronta. Uma casa pode ser altamente construível e desconfortável, e é por isso que este texto trata a régua de Abreu et al. pelo nome certo.
+
+**Avaliação pós-ocupação.** Conjunto de métodos que mede o desempenho da moradia depois que a família mora nela, e não na entrega. É o instrumento que separa a casa que existe no papel da casa que existe na vida.
+
+**Déficit habitacional.** Número de famílias sem moradia adequada, somando domicílios precários, coabitação e ônus excessivo de aluguel.
+
+**Inadequação edilícia.** Parte do problema que não é falta de casa e sim falta de qualidade na casa que existe, incluindo ausência de banheiro, de água, de esgotamento e de estrutura mínima. É o alvo do programa de melhorias do Distrito Federal, que atendeu cento e cinquenta e uma famílias em sete anos diante de duzentos e cinco mil moradias com carência edilícia.
+
+**Regularização fundiária.** Processo jurídico e urbanístico que dá título e reconhece a permanência da família no terreno que ela ocupa. A lei de assistência técnica inclui a regularização entre as etapas que o profissional pode acompanhar.
+
+**Fundo Nacional de Habitação de Interesse Social.** Fundo federal criado em 2005 para financiar habitação de interesse social, citado neste texto pela peculiaridade de operar sob disponibilidade anual em vez de receita vinculada.
+
+**Termo de ajustamento de conduta.** Instrumento firmado entre o poder público e um órgão de defesa para obrigar a administração a cumprir lei que ela própria descumpriu. Em Uberlândia, foi por ele, e não por lei nova, que a assistência técnica entrou no orçamento municipal.
+
+**Entidade organizadora.** Organização da sociedade civil que apresenta a proposta, contrata a equipe e responde pela execução em editais como o do conselho de São Paulo. O edital contrata a proposta da organização, e não o profissional diretamente.
+
+**Contrafactual.** O que teria acontecido com a mesma família, no mesmo lugar, sem o serviço. Nenhum estudo deste conjunto mede isso, e é a razão pela qual este texto afirma que a assistência melhora o que se mediu sem poder provar que ela é a causa.
+
+## Bibliografia
+
+Esta lista segue a NBR 6023 para os elementos de autoria, título, veículo, local, volume e data, e acrescenta a cada entrada a página inicial e o endereço do documento custodiado, para que cada chamada do texto possa ser conferida por quem quiser conferir.
+
+- ABREU, J. P. M. de; MARCHIORI, F. F.; SIGNOR, R. **Constructability assessment of social housing projects in Brazil: a quantitative benchmarking system.** Ambiente Construído, Porto Alegre, v. 25, e146203, 2025. DOI 10.1590/s1678-86212025000100935. PDF, 23 páginas.
+- ANDRADE, M. F. de; MEYER, J. F. P. **Habitação, um direito social brasileiro: encruzilhadas da assistência, assessoria, técnica de habitação de interesse social (ATHIS).** Trabalho apresentado em eixo temático de direitos, identidades e diversidades, DAUAP UFSJ e PPGAU FAU-USP, 2025. PDF, 12 páginas.
+- AZEVEDO, L. dos S.; LOPES, M. R. dos S.; THOFEHRN, F. A.; PETRY, N. dos S. **Assessoria técnica para habitação de interesse social: experiência do EMAU João Bem.** VI Encontro Latino-americano e Europeu sobre Edificações e Comunidades Sustentáveis, Rio de Janeiro, 1 a 3 de outubro de 2025.
+- BALBIM, R.; KRAUSE, C.; SANTIAGO, C.; BENEDETTO, C.; NUNES, A.; MARINHO, S. **Melhorias habitacionais e assistência técnica de habitação de interesse social (ATHIS): diretrizes e estratégias para uma política nacional.** Nota Técnica 48, Diretoria de Estudos e Políticas Regionais, Urbanas e Ambientais, Ipea, Brasília, dezembro de 2023. PDF, 26 páginas.
+- BARROS, F. T. de. **Formação profissional da construção civil: experiências em busca da desalienação do trabalho.** Dissertação de mestrado, Faculdade de Arquitetura e Urbanismo, Universidade de São Paulo, São Paulo, 2012. Orientação de Reginaldo Luiz Nunes Ronconi. Dois volumes, 788 páginas no volume digitalizado.
+- BASTOS, I. de O. **Moradia adequada e promoção de saúde através da ATHIS: reflexões a partir de uma experiência na Vila Brandina, Campinas, São Paulo.** Dissertação de mestrado, Pontifícia Universidade Católica de Campinas, Campinas, 2023.
+- BRASIL. **Lei 11.888, de 24 de dezembro de 2008.** Assegura às famílias de baixa renda assistência técnica pública e gratuita para o projeto e a construção de habitação de interesse social e altera a Lei 11.124 de 2005. Diário Oficial da União, Brasília, 2008.
+- CARDOSO, F. S.; LOPES, J. M. de A. **Assessoria e assistência técnica para habitação de interesse social: do discurso à construção da prática profissional.** Revista Brasileira de Estudos Urbanos e Regionais, v. 24, e202210pt, 2022. DOI 10.22296/2317-1529.rbeur.202210pt. PDF, 24 páginas.
+- CORREIA, L. de A. **Conforto ambiental e suas relações subjetivas: análise ambiental integrada na habitação de interesse social.** Dissertação de mestrado, Programa de Pesquisa e Pós-Graduação em Arquitetura e Urbanismo, Universidade de Brasília, Brasília, 2010.
+- COSTA, L. F. de O. **A contribuição da extensão universitária em assistência técnica para habitação de interesse social (ATHIS) para a formação do engenheiro civil.** Dissertação de mestrado, Faculdade de Arquitetura e Urbanismo, Universidade de Brasília, Brasília, 2026. Orientação de Cristiane Guinancio. PDF, 115 páginas.
+- GARREFA, F.; VILLA, S. B.; STEVENSON, F.; VASCONCELLOS, P. B. **Resilience in social housing developments through post-occupancy evaluation and co-production.** Ambiente Construído, Porto Alegre, v. 21, n. 2, p. 151 a 175, abr./jun. 2021. DOI 10.1590/s1678-86212021000200519. PDF.
+- IPEA. **Melhorias habitacionais e assistência técnica de habitação de interesse social (ATHIS): diretrizes e estratégias para uma política nacional.** Nota Técnica 48, Dirur, Brasília, 2023. Citado neste texto pela disponibilidade anual do fundo setorial. PDF, 26 páginas.
+- MARICATO, E. **Urbanismo na periferia do mundo globalizado: metrópoles brasileiras.** Texto sobre urbanização e indicadores demográficos brasileiros, Faculdade de Arquitetura e Urbanismo da Universidade de São Paulo, 2000. PDF, 21 páginas numeradas no original.
+- MARICATO, E. **Metrópoles desgovernadas.** Estudos Avançados, São Paulo, v. 25, n. 71, 2011. PDF.
+- MONTEIRO, D. A. de B.; MIRON, L. I. G. **Proposta de um método para avaliação da percepção de valor de técnicos e de usuários em habitação de interesse social.** Ambiente Construído, Porto Alegre, v. 18, n. 1, p. 153 a 171, jan./mar. 2018. DOI 10.1590/s1678-86212018000100214.
+- OLIVEIRA, L. V.; VILLA, S. B. **Assessing the impacts of COVID-19 on the quality of Brazilian social housing.** PARC, Campinas, v. 15, e024024, 2024. DOI 10.20396/parc.v15i00.8674782.
+- OTONI, M. E. F.; VILLA, S. B. **Resiliência, ampliabilidade e sistemas construtivos em habitações sociais: uma revisão de literatura.** Anais do XX Encontro Nacional de Tecnologia do Ambiente Construído, Maceió, ANTAC, 2024.
+- QUESADA TAVARES, T.; GRIGOLETTI, G. de C.; SILVA, E. L. B. da. **Assistência técnica para habitação de interesse social (ATHIS): o planejado e o possível.** Revista de Direito da Cidade, Rio de Janeiro, v. 17, n. 1, p. 22 a 52, 2025. DOI 10.12957/rdc.2025.76423.
+- RANGEL, P. A.; FORMOSO, C. T.; MIRON, L. I. G.; ECHEVESTE, M. E. S. **Método para a avaliação técnica da qualidade pós-ocupação de áreas de uso comum de habitações de interesse social.** Ambiente Construído, Porto Alegre, v. 20, n. 1, p. 171 a 194, jan./mar. 2020. DOI 10.1590/s1678-862120200001003.
+- ROLNIK, R. **Exclusão territorial e violência.** São Paulo em Perspectiva, São Paulo, v. 13, n. 4, 1999. PDF.
+- SANTOS, J. C. **A percepção dos atores sociais frente à intervenção pública: uma análise sociológica do Conjunto Habitacional Vargem Grande.** Dissertação de mestrado, Programa de Pós-Graduação em Desenvolvimento Social, Universidade Estadual de Montes Claros, Montes Claros, 2009.
+- SCOTTON, J. A.; MIRON, L. I. G.; LERSCH, I. M. **Assistência técnica em habitação de interesse social para promoção do habitat saudável.** Gestão & Tecnologia de Projetos, São Carlos, v. 16, n. 4, 2021. DOI 10.11606/gtp.v16i4.178679.
+- SIMÕES, G. M. F.; LEDER, S. M. **Do assentamento irregular para a habitação seriada no Brasil: conflitos e fragmentação espacial na adaptação a uma nova forma de morar.** Revista Brasileira de Estudos Urbanos e Regionais, v. 26, e202424pt, 2024. DOI 10.22296/2317-1529.rbeur.202424pt.
+- SOMBRIO, L. de A. **Melhoria habitacional e assistência técnica no Distrito Federal.** Dissertação de mestrado sobre o programa de melhorias da Companhia de Desenvolvimento Habitacional do Distrito Federal, 2025.
+- SOUZA, A. M. F. e. **Assistência técnica para habitação de interesse social: sua inserção como instrumento da política urbana em planos diretores municipais no Brasil.** XII Seminário Internacional de Investigação em Urbanismo, Centro Universitário de Viçosa e Universidade Federal de Viçosa, 2020. DOI 10.5821/SIIU.9838.
+- THIELKE, V. V. **Análise da pós-ocupação em habitação de interesse social no Brasil.** Trabalho de conclusão de curso, Escola de Engenharia, Universidade Federal do Rio Grande do Sul, Porto Alegre, 2021.
+- VIANA, M. R.; CARVALHO, M. C.; SANTOS, D. G.; PORANGABA, A. T. **Política pública habitacional e a autoconstrução na Região Metropolitana de Aracaju, Sergipe.** Anais do XX Encontro Nacional de Tecnologia do Ambiente Construído, Maceió, ANTAC, 2024.
+
+## Fontes citadas na passagem sobre o bambu
+
+Estas fontes vêm das gavetas de materiais e de política do bambu e estão custodiadas fora do lote desta pasta. Entram aqui com autor, ano e a página em que o dado foi lido, e sem endereço de arquivo, porque não pertencem a este conjunto.
+
+- NACCACHE, A. **Desempenho de corpos de prova de bambu com e sem revestimento impermeabilizante em ciclos de imersão e secagem.** Trabalho de conclusão, PUC-Rio, s.d. Páginas 11 a 13. Mediu variação de massa em imersão e secagem em corpos nus e revestidos com resina de poliuretano vegetal de óleo de mamona.
+- BALBIM, R.; KRAUSE, C.; SANTIAGO, C.; BENEDETTO, C.; NUNES, A.; MARINHO, S. **Melhorias habitacionais e assistência técnica de habitação de interesse social (ATHIS): diretrizes e estratégias para uma política nacional.** Nota Técnica 48, Dirur, Ipea, Brasília, 2023.
+- Presidência da República. **Lei 12.484, de 8 de setembro de 2011.** Institui a Política Nacional de Incentivo ao Manejo Sustentado e ao Cultivo do Bambu. Diário Oficial da União, Brasília, 2011.
+
+## Nota sobre os endereços dos documentos
+
+As vinte e seis obras desta lista estão custodiadas em cópia única, uma por `sha256`, no destino declarado no manifesto de custódia desta pasta. Cada entrada da bibliografia corresponde a um arquivo, e o manifesto registra, para cada um, o `sha256`, o tamanho em bytes e o identificador no serviço de armazenamento. A lei de 2008 não está custodiada como PDF, porque o texto consultado é o publicado no Diário Oficial. Cada trabalho teve as páginas usadas neste texto conferidas uma por uma, e os aparatos desta pasta registram quais são. A leitura integral, obra por obra, não foi feita, e é a razão pela qual este texto mede o que as obras medem e não o que elas dizem em tudo o mais.
