@@ -1,7 +1,7 @@
 ---
 tipo_documental: ficha-cientifica
 estado_documental: em-revisao-documental
-titulo: "TRECENTI, R.; OLIVEIRA, M. C. de; HASS, G. (2008)"
+titulo: "TRECENTI, R.; OLIVEIRA, M. C. de; HASS, G.; RAMOS, M. de M. (2009)"
 data_revisao: 2026-12-17
 responsavel_curadoria: Fabio Takwara
 gaveta: reforma-agraria-agrofloresta
@@ -19,7 +19,7 @@ selo_documento: "SELO_trecenti-2008-integracao-lavoura-pecuaria-silvicultura.pdf
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
 ---
 
-# TRECENTI, R.; OLIVEIRA, M. C. de; HASS, G. (2008)
+# TRECENTI, R.; OLIVEIRA, M. C. de; HASS, G.; RAMOS, M. de M. (2009)
 
 ## O que a fonte é
 
@@ -33,7 +33,7 @@ Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RECUPERADOS-20261217-R1`
 ## Leitura (conferida por página)
 
 - O que é ILPF. A integração lavoura-pecuária-floresta otimiza o uso do solo, com produção de grãos em áreas de pastagem, e melhora a produtividade das pastagens pela renovação com aproveitamento da adubação residual da lavoura, maior ciclagem de nutrientes e incremento de matéria orgânica no solo; abre oportunidade de diversificar a renda, com o componente florestal gerando renda extra em madeira ou energia [p. 4].
-- Quem publica. Boletim técnico do Ministério da Agricultura, Pecuária e Abastecimento (MAPA), Brasília 2009, 54 p. (a referência do manifesto de Brienza o cita como 2008); editores Ronaldo Trecenti, Maurício Carvalho de Oliveira, Günter Hass e Marcos de Matos Ramos [p. 2-3].
+- Quem publica. Boletim técnico do Ministério da Agricultura, Pecuária e Abastecimento (MAPA), Brasília 2009, 54 p.; editores Ronaldo Trecenti, Maurício Carvalho de Oliveira, Günter Hass e Marcos de Matos Ramos [p. 2-3]. A referência do manifesto de Brienza o cita como 2008 e sem Ramos no nome.
 - Condições de financiamento. Carência de até 2 anos para financiamentos destinados só à correção de solos e de até 3 anos para as outras possibilidades; prazos de 5 a 12 anos, até 5 anos apenas correção de solo, 8 anos para investimentos em solos, equipamentos e benfeitorias, e até 12 anos quando inclui o componente florestal; o agente financeiro exige projeto técnico detalhado [p. 55 (impressa 53)].
 - Itens financiáveis. Máquinas e equipamentos via PRODUSA ou MODERFROTA; adequação de solo, sementes e mudas para pastagem e construção e modernização de benfeitorias, entre outros [p. 54 (impressa 52)].
 

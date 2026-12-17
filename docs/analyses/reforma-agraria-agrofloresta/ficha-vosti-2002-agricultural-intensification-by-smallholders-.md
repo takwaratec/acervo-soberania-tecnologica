@@ -32,7 +32,7 @@ Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` co
 
 ## Leitura (bloqueada — texto do PDF ilegível)
 
-O PDF do lote tem camada de texto corrompida: a extração devolve, quase toda, códigos de controle (só 4,7% dos caracteres são alfanuméricos pelo teste `isalnum`; somando pontuação e acentos, 11%; nos demais documentos recuperados o mesmo teste fica entre 92% e 98%). Não foi possível ler a obra sem OCR. As contagens do motor nesta ficha (blocos e âncoras de corpo) medem esses códigos de controle e não são medida do conteúdo da fonte — não usar até OCR declarado.
+O PDF do lote tem camada de texto corrompida: a extração devolve, quase toda, códigos de controle (teste `isalnum` sobre o texto de `get_text()` do PyMuPDF: 4,7%; no mesmo teste, almeida-2008 dá 74% e smith-1998 dá 81%). Não foi possível ler a obra sem OCR. As contagens do motor nesta ficha (blocos e âncoras de corpo) medem esses códigos de controle e não são medida do conteúdo da fonte — não usar até OCR declarado.
 
 ## Limites declarados
 
