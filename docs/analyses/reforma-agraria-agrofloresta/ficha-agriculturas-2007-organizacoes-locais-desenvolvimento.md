@@ -34,7 +34,7 @@ Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` co
 
 ## Leitura (conferida por página)
 
-- O número. Agriculturas v. 4, n. 2, julho de 2007, ISSN 1807-491X, com o dossiê "Organizações locais na promoção do desenvolvimento" [p. 1].
+- O número. Agriculturas v. 4, n. 2, julho de 2007, com o dossiê "Organizações locais na promoção do desenvolvimento" [p. 1]; o ISSN 1807-491X está impresso na página do editorial [p. 2].
 - Editorial. As formas organizativas de agricultores e agricultoras são tratadas como expressão da criatividade cultural das populações rurais, manifestada em redes de relações sociais [p. 2].
 - Sumário da edição. Traz "Sistemas agroflorestais como recurso didático para a organização dos lavradores do Alto Jequitinhonha", de Thiago Rodrigo de Paula Assis e Eduardo Magalhães Ribeiro, "Saindo de trás do birô: a reconstrução do movimento sindical no agreste da Paraíba" e o editor convidado Eugênio Ferrari [p. 3].
 
