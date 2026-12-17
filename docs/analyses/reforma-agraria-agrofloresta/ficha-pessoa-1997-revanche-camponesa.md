@@ -30,6 +30,10 @@ Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` co
 - O medido no lote: **4731 blocos** no crivo, **3704 âncoras de corpo** (distribuição: {"fragmento": 985, "numeracao": 13, "corpo": 3704, "agradecimento": 1, "nao_analisavel": 12, "legenda": 14, "referencia": 2}).
 - Unidades do motor: **29 ACEITA**, 3549 REVISAR, 126 EXCLUÍDA (total 3704).
 
+## Nota de integridade da custódia
+
+O PDF custodiado no lote LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1 sob este slug **não é a obra da ficha**. O arquivo tem 187 páginas, sha256 `c2f864b964a4a5b2…` e o seu conteúdo é Silva, R. L. B. R. da (2003), "Sobre o camponês do sertão: produção do espaço e identidade camponesa em assentamentos do município de Goiás-GO", dissertação de mestrado, UNESP, Presidente Prudente. Não houve leitura possível desta obra: a extração de blocos, âncoras e contagens do motor, bem como as afirmações desta ficha, referem-se ao arquivo trocado. A obra deve ser re-adquirida e o lote corrigido antes de qualquer citação.
+
 ## Limites declarados
 
 - A contagem é textual, bloco a bloco; um dado pode tratar do tema sem usar a palavra.

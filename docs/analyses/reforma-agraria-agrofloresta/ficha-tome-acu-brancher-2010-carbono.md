@@ -25,10 +25,18 @@ declaracao_ia: "produção assistida por inteligência artificial; conferência 
 
 Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` como `tome-acu-brancher-2010-carbono.pdf`: **55 páginas com texto**, 911360 bytes, sha256 `b9ebdba3ac9f5c72323d6d341eadfadaa9e2ed2e2819dfe27819c09f232f7a4f`, sem DOI registrado. Reprocessamento R4 (2026-12-17) do binário rebaixado da web nesta rodada.
 
+**Autoria e ano**: BRANCHER, T., 2010 [p. 1-2].
+
 ## O que a fonte sustenta
 
 - O medido no lote: **1070 blocos** no crivo, **630 âncoras de corpo** (distribuição: {"fragmento": 313, "nao_analisavel": 6, "corpo": 630, "numeracao": 94, "agradecimento": 1, "legenda": 21, "referencia": 5}).
 - Unidades do motor: **12 ACEITA**, 598 REVISAR, 20 EXCLUÍDA (total 630).
+
+## Leitura (conferida por página)
+
+- A dissertação. "Estoque e ciclagem de carbono de sistemas agroflorestais em Tomé-Açu, Amazônia Oriental", de Tobias Brancher, mestrado em Ciências Ambientais (UFPA/Embrapa Amazônia Oriental/MPEG), 2010, orientador Steel Silva Vasconcelos [p. 1-2].
+- Delineamento. Estudo de 4 sistemas agroflorestais (SAFs) de diferentes idades e composições, mais uma capoeira, em Tomé-Açu: SAF 1 (cacau, açaí, bananeira, seringueira, 14 anos), SAF 2 (os mesmos mais taperebá, paricá e macacaúba, 14 anos), SAF 3 (cupuaçu, açaí, teca e mogno, 9 anos) e SAF 4 (cupuaçu, açaí e paricá, 9 anos); 4 parcelas amostrais por sistema [p. 8].
+- Medições. Estoques de carbono no solo, na serrapilheira e na biomassa da parte aérea; fluxo de carbono medido na deposição de serrapilheira e no incremento da biomassa aérea entre outubro de 2008 e setembro de 2009 [p. 8].
 
 ## Limites declarados
 

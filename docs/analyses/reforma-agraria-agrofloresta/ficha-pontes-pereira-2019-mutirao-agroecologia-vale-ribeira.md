@@ -30,6 +30,10 @@ Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` co
 - O medido no lote: **203 blocos** no crivo, **118 âncoras de corpo** (distribuição: {"fragmento": 54, "nao_analisavel": 30, "corpo": 118, "referencia": 1}).
 - Unidades do motor: **7 ACEITA**, 97 REVISAR, 14 EXCLUÍDA (total 118).
 
+## Nota de integridade da custódia
+
+O PDF custodiado no lote LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1 sob este slug **não é a obra da ficha**. O arquivo tem 28 páginas, sha256 `3bd8c05b33336fdc…` e o seu conteúdo é Hillenkamp, I.; Nobre, M. (2018), "Agroecologia e feminismo no Vale do Ribeira: contribuição para o debate sobre reprodução social", Temáticas 26(52), p. 167-194. Não houve leitura possível desta obra: a extração de blocos, âncoras e contagens do motor, bem como as afirmações desta ficha, referem-se ao arquivo trocado. A obra deve ser re-adquirida e o lote corrigido antes de qualquer citação.
+
 ## Limites declarados
 
 - A contagem é textual, bloco a bloco; um dado pode tratar do tema sem usar a palavra.

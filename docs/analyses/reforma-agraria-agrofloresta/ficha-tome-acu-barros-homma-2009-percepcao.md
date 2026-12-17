@@ -25,10 +25,19 @@ declaracao_ia: "produção assistida por inteligência artificial; conferência 
 
 Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` como `tome-acu-barros-homma-2009-percepcao.pdf`: **5 páginas com texto**, 80217 bytes, sha256 `1d55ab89f9347cec0f434a33687886cfd6bc18f684d31b7dd179fb72fe9a91e6`, sem DOI registrado. Reprocessamento R4 (2026-12-17) do binário rebaixado da web nesta rodada.
 
+**Autoria e ano**: BARROS, A. V. L. de; HOMMA, A. K. O., 2009 [p. 1].
+
 ## O que a fonte sustenta
 
 - O medido no lote: **12 blocos** no crivo, **9 âncoras de corpo** (distribuição: {"corpo": 9, "fragmento": 1, "nao_analisavel": 1, "legenda": 1}).
 - Unidades do motor: **1 ACEITA**, 5 REVISAR, 3 EXCLUÍDA (total 9).
+
+## Leitura (conferida por página)
+
+- O texto. "Percepção dos agricultores nipo-brasileiros do município de Tomé-Açu, Pará, sobre sistemas agroflorestais", de Andréa Vieira Lourenço de Barros (UEPA) e Alfredo Kingo Oyama Homma (Embrapa Amazônia Oriental) [p. 1].
+- Amostra. Entrevistas com 96 agricultores nipo-brasileiros, do universo de 122 associados da Cooperativa Agrícola Mista de Tomé-Açu (CAMTA); como alguns possuíam até seis propriedades, foram preenchidos 274 questionários, dos quais 198 aproveitados, com 76 descartados por falta de dados [p. 1-2].
+- Conclusão dos autores. Os SAFs têm grande potencial de expansão na Amazônia para ocupação produtiva de áreas desmatadas e sua recuperação, em função do mercado das plantas componentes; o conceito de SAFs precisa ser ampliado, para além das combinações de plantas no mesmo local, no contexto macrorregional [p. 4].
+- Observação sobre espécies. O freijó, apontado como espécie de interesse, não se desenvolve bem em Tomé-Açu por redução de copa a partir do 15º ano de plantio; a observação é atribuída aos agricultores nipo-brasileiros [p. 4].
 
 ## Limites declarados
 

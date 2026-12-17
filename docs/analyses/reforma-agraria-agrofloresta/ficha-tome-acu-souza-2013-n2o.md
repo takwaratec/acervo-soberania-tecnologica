@@ -25,10 +25,18 @@ declaracao_ia: "produção assistida por inteligência artificial; conferência 
 
 Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` como `tome-acu-souza-2013-n2o.pdf`: **49 páginas com texto**, 1087290 bytes, sha256 `e1767e5b2d2045b52b1af3e4e3f94360dc98f66e8eb0da850b6816bbaa112021`, sem DOI registrado. Reprocessamento R4 (2026-12-17) do binário rebaixado da web nesta rodada.
 
+**Autoria e ano**: SOUZA, G. N. B. de, 2013 [p. 1-2].
+
 ## O que a fonte sustenta
 
 - O medido no lote: **1252 blocos** no crivo, **673 âncoras de corpo** (distribuição: {"fragmento": 393, "nao_analisavel": 8, "corpo": 673, "numeracao": 75, "agradecimento": 2, "legenda": 18, "referencia": 83}).
 - Unidades do motor: **15 ACEITA**, 629 REVISAR, 29 EXCLUÍDA (total 673).
+
+## Leitura (conferida por página)
+
+- A dissertação. "Fluxo de óxido nitroso (N2O) do solo em um sistema agroflorestal em Tomé-Açu, Nordeste do Pará", de Giselle Nerino Brito de Souza, mestrado em Ciências Ambientais (UFPA/Embrapa Amazônia Oriental), 2013, orientador Steel Silva Vasconcelos [p. 1-2].
+- Objetivo e método. Verificar a contribuição de espécie leguminosa (Inga edulis) e de não leguminosa (Theobroma cacao) nas emissões de N2O do solo, com câmaras estáticas e em características climáticas diferentes, em um SAF em Tomé-Açu [p. 8].
+- Conclusão registrada. Há contribuição para as maiores emissões de N2O provenientes de Inga edulis em relação a Theobroma cacao [p. 44]; o trabalho anota que ainda são necessários estudos de campo sobre N2O e fixação biológica de nitrogênio por leguminosas [p. 45].
 
 ## Limites declarados
 
