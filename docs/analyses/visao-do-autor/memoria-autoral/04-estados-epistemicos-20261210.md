@@ -27,14 +27,14 @@ frente: MTCC-MEMORIA-AUTORAL
 | `NAO_OBTIDO` | procurado e não localizado; sustenta nada |
 | `NAO_VERIFICAVEL` | existe, mas o acesso está barrado por decisão ou por bloqueio; sustenta nada |
 
-**A regra, e é a razão de existir deste documento:** `NAO_LIDO`, `NAO_OBTIDO` e `NAO_VERIFICAVEL` **nunca contam como PASS**, e nenhum deles pode ser citado como se fosse fonte. Hoje são **17 de 50 unidades** nessa condição.
+**A regra, e é a razão de existir deste documento:** `NAO_LIDO`, `NAO_OBTIDO` e `NAO_VERIFICAVEL` **nunca contam como PASS**, e nenhum deles pode ser citado como se fosse fonte. Hoje são **17 de 55 unidades** nessa condição.
 
 ## 2. Os dez tipos documentais, e quantas unidades há em cada
 
 | Tipo | Unidades |
 |---|---|
-| `registro_historico` | 15 |
-| `documento_institucional` | 20 |
+| `registro_historico` | 16 |
+| `documento_institucional` | 24 |
 | `experiencia_empirica_autoral` | 4 |
 | `prototipo` | 0 |
 | `resultado_experimental` | 1 |
@@ -104,8 +104,13 @@ frente: MTCC-MEMORIA-AUTORAL
 | U48 | Proposta ao Edital CFDD — 15/10/2018, UnB (arquivo `06a- OU… | `documento_institucional` | **LIDO_INTEGRAL** | 2026-12-16 |
 | U49 | Resolução CFDD nº 33, de 04/12/2018 — resultado do primeiro… | `documento_institucional` | **LIDO_INTEGRAL** | 2026-12-16 |
 | U50 | Comprovante de deferimento da proposta do CFDD (ata do CFDD… | `documento_institucional` | **NAO_OBTIDO** | 2026-12-16 |
+| U51 | Relatório Final de Coordenador de PEAC — PEAC 60224 (SIEX 6… | `documento_institucional` | **LIDO_INTEGRAL** | 2026-12-16 (transcrição local; original `12 - AGO-19 Relatorio final (PEAC 60224)Educacao e Trabalho.docx`) |
+| U52 | Relatório de Atividades LaPeCFaS — julho, agosto e setembro… | `documento_institucional` | **LIDO_INTEGRAL** | 2026-12-16 (transcrição local) |
+| U53 | Relatório de Atividades LaPeCFaS — dezembro de 2018 a janei… | `documento_institucional` | **LIDO_PARCIAL** | 2026-12-16 (transcrição local) |
+| U54 | Relatório do Curso de Capacitação Básica do Manuseio do Bam… | `documento_institucional` | **LIDO_PARCIAL** | 2026-12-16 (transcrição local) |
+| U55 | Nota de abertura do curso e proposta SIEX 60015 — de 106 in… | `registro_historico` | **LIDO_PARCIAL** | 2026-12-16 |
 
-Totais por estado: LIDO_INTEGRAL **20** · LIDO_PARCIAL **13** · NAO_LIDO **4** · NAO_OBTIDO **12** · NAO_VERIFICAVEL **1** — soma **50**.
+Totais por estado: LIDO_INTEGRAL **22** · LIDO_PARCIAL **16** · NAO_LIDO **4** · NAO_OBTIDO **12** · NAO_VERIFICAVEL **1** — soma **55**.
 
 ## 4. Ficha por unidade
 
@@ -325,8 +330,10 @@ Cada unidade traz, em campos separados, **o que permite** e **o que não permite
 **Tipo:** `registro_historico` · **Estado:** `LIDO_INTEGRAL` · **Registrado em:** 03 §3 (C)
 
 - **Permite afirmar:** que a câmara de vapor foi soldada em novembro de 2018, com aquisição de mais seis tambores
+- **Permite afirmar:** que a lista de materiais de novembro/2018 nomeia 'caldeira de pressão' acoplada ao queimador Rocket e '2 escotilhas (porta de pressão)' — único ponto do corpus que dá algum apoio à palavra 'pressurizado', e não o dá como sistema
 - **Não permite:** temperatura, pressão ou tempo de exposição
 - **Não permite:** ensaio de durabilidade
+- **Nota:** Relido integralmente na transcrição local em 16/12/2026: traz a lista de materiais (6 tambores de 200 L, barril de chope inox, tubo L inox, 2 escotilhas/porta de pressão, queimador Rocket, carenagem, mangueira de vapor quente, 8 barras de ferro) e registra a 'caldeira de pressão' — sem temperatura, pressão de operação ou tempo de exposição.
 
 ### U25 — Ementa do curso PEAC 60224 — dezembro/2018
 
@@ -593,9 +600,70 @@ Cada unidade traz, em campos separados, **o que permite** e **o que não permite
 - **Comando registrado:** `web_search 'CFDD edital 2018 resultado Construções e Fazeres sustentáveis bambu UnB'; curl https://bibliotecadigital.mj.gov.br/bitstream/1/2780/2/RES_CFDD_2018_33.html (HTTP 200, 54.398 bytes, grep 'bambu'/'Construções' = 0)`
 - **Nota:** A frase 'aprovado no mérito técnico pelo Conselho, porém sem alocação orçamentária' é relato do próprio proponente, registrado nos Anais (U37) e no depoimento (U46). Não tem documento de terceiro que a sustente.
 
+### U51 — Relatório Final de Coordenador de PEAC — PEAC 60224 (SIEX 60224), 31/08/2019
+
+**Tipo:** `documento_institucional` · **Estado:** `LIDO_INTEGRAL` · **Registrado em:** 2026-12-16 (transcrição local; original `12 - AGO-19 Relatorio final (PEAC 60224)Educacao e Trabalho.docx`)
+
+- **Permite afirmar:** que o PEAC 60224 tem Relatório Final de Coordenador, assinado eletronicamente por Fabio 'Takwara' Resck (coordenador executivo) e Tânia Cristina Cruz (coordenadora geral), datado 31/08/2019, sob o edital Acordo UnB/MPT PAJ 000608.2009.10.000/8-01, período de vigência 01/09/2018 a 30/06/2019
+- **Permite afirmar:** que o relatório declara objetivos alcançados 'integralmente', metodologia 'integralmente adequada' e parcerias 'integramente' alcançadas — avaliação do coordenador sobre o próprio projeto, sem medir desempenho técnico
+- **Permite afirmar:** que as parcerias formalizadas foram IBRAM (ESECAE, Gesileu Darc), IFB campus Planaltina e Imperveg (PU vegetal doado)
+- **Permite afirmar:** que o relatório declara que os recursos financeiros NÃO foram suficientes (bolsas, material de consumo, espaço físico, documentação, transporte, alimentação) e que o projeto se manteve 'com os esforços e recursos pessoais do pesquisador/coordenador que assina este relatório'
+- **Permite afirmar:** que o relatório declara que a ação de extensão se vinculou aos editais RIFB 40 e 41/2018 (IFB) e que o projeto já estava sendo executado por dois editais do IFB
+- **Permite afirmar:** que a repercussão de mídia registrada é TV Justiça (23/02/2019) e TV Brasil Agro Nacional (14/07/2019)
+- **Permite afirmar:** que o relatório lista limites: falta de espaço físico, de material de consumo, de docentes, de tempo dos discentes, de bolsas, de recursos financeiros, e 'mora em formalização de parcerias e contratos'
+- **Não permite:** eficácia dos tratamentos, durabilidade, autotermia ou qualquer resultado experimental — o relatório não mede
+- **Não permite:** que o PEAC tenha sido encerrado em 2022: este relatório cobre a vigência até 30/06/2019; o encerramento de 2022 está nos Anais (U37) e não nesta peça
+- **Nota:** Peça de 2019, anterior ao encerramento. A assinatura é eletrônica (duas assinaturas na mesma folha). O campo de avaliação é autoavaliação do coordenador.
+
+### U52 — Relatório de Atividades LaPeCFaS — julho, agosto e setembro de 2018 (arquivo `04- JUL-18 Relatório de atividades.pdf`)
+
+**Tipo:** `documento_institucional` · **Estado:** `LIDO_INTEGRAL` · **Registrado em:** 2026-12-16 (transcrição local)
+
+- **Permite afirmar:** que o LaPeCFaS foi criado em julho de 2018 como desdobramento do curso de capacitação básica de manuseio do bambu realizado pelo projeto de extensão CalangArte+ na Faculdade UnB Planaltina
+- **Permite afirmar:** que em julho de 2018 houve participação na Exposição Banco do Brasil Papel Zero, com estrutura geodésica, escada, pirâmide e suporte de bambu e resina de mamona
+- **Permite afirmar:** que de 01 a 24 de agosto de 2018 foi confeccionada, com o coletivo @Mangarandú, uma estrutura geodésica cúbica frequência 2v com 84 peças
+- **Permite afirmar:** que nos dias 03–06 de setembro de 2018 houve manejo no bambuzal da ESECAE: cerca de 900 m² cortados de Phyllostachys pubescens, com retirada de ponteiras, e transporte em 19/09/2018 para o laboratório na Bica do DER, gleba D, casa 3
+- **Permite afirmar:** que o laboratório ficava em terreno de aproximadamente 1.500 m² alugado em Planaltina-DF, próximo ao IFB, e que se propunha adequar a residência preexistente ao IPTU Verde
+- **Não permite:** resultado de qualquer ensaio: os corpos de prova são descritos como algo 'a serem submetidos a testes laboratoriais de resistência e degradação' — planejamento, não resultado
+- **Não permite:** que a área de 900 m² cortados seja medição auditada: é número do relatório de campo
+- **Nota:** Relatório trimestral do PEAC 60224, sem assinatura escaneada na transcrição. '900 m²' e '1 hectare' da área total do bambuzal vêm do próprio relatório.
+
+### U53 — Relatório de Atividades LaPeCFaS — dezembro de 2018 a janeiro de 2019 (arquivo `10 - Jan -19 Relatório de atividades LaPeCFaS.pdf`)
+
+**Tipo:** `documento_institucional` · **Estado:** `LIDO_PARCIAL` · **Registrado em:** 2026-12-16 (transcrição local)
+
+- **Permite afirmar:** que de 23/12/2018 a 13/01/2019 o LaPeCFaS atuou em parceria com a organização Bem Viver no 3º Mutirão do Bem Viver, território indígena Recanto dos Encantados, Sobradinho (DF)
+- **Permite afirmar:** que as estruturas foram seis: banheiros secos, estrutura para caixa d'água de 500 L, encanamento de bambu verde e PET para águas cinzas, círculo de bananeiras, chalé icosaédrico e composteira
+- **Permite afirmar:** que as estruturas, exceto o círculo de bananeiras, foram feitas como temporárias e 'serão observadas como estruturas experimentais de pesquisa, para saber o tempo de duração usando os bambus verdes e não tratados' e algumas com resina expansível de mamona
+- **Permite afirmar:** que houve 'em média 50 pessoas por dia' no mutirão
+- **Não permite:** que a observação de durabilidade tenha sido concluída: o relatório anuncia a observação, não o seu resultado
+- **Não permite:** que o 'chalé icosaédrico' seja o domo de 10 m de 2012: é outra estrutura, outra data, outra técnica
+- **Nota:** Lido parcialmente (introdução, objetivos, métodos). Os números de participantes ('em média 50 por dia') são estimativa do próprio relatório.
+
+### U54 — Relatório do Curso de Capacitação Básica do Manuseio do Bambu — CalangArte, 29/04 a 02/05/2018 (arquivo `01a- Mai18-Relatorio Curso...docx - Documentos Google.pdf`)
+
+**Tipo:** `documento_institucional` · **Estado:** `LIDO_PARCIAL` · **Registrado em:** 2026-12-16 (transcrição local)
+
+- **Permite afirmar:** que o curso foi realizado pelo coletivo CalangArte de 29/04/2018 a 02/05/2018, na Faculdade UnB Planaltina, orientado por Takwara Rapuy (Fabio Fernandes Resk)
+- **Permite afirmar:** que a atividade foi inscrita e certificada pelo DEX/UnB sob a proposta de ação número 60015
+- **Permite afirmar:** que o formulário de inscrição teve 106 respostas e que 'de 106 inscrições, mais de 60 pessoas participaram do curso', com taxa de R$ 40 (antecipado) e R$ 60 (no dia), e bolsas para pessoas em vulnerabilidade
+- **Permite afirmar:** que, após o curso, a proposta de continuidade foi o PEAC 60224, com 1.500 m² alugados em Planaltina-DF para o laboratório, com a finalidade de 'dar suporte para a confecção das estruturas e corpos de prova a serem submetidos aos testes laboratoriais de resistência e degradação frente às intempéries naturais'
+- **Permite afirmar:** que a Imperveg apoiaria o PEAC por 10 meses, fornecendo 50 kg de resina por mês, e que as estruturas foram expostas no 1º Workshop de Cidadania Ambiental do Edifício Sede do BB (Green Towers), iniciativa do BB e da WWF Brasil
+- **Não permite:** que os 'mais de 60' participantes sejam medição certificada: é o número do relatório
+- **Não permite:** que exista relato de resultado dos testes de resistência: o relatório fala em 'corpos de prova a serem submetidos' — futuro
+- **Nota:** Lido parcialmente (abertura, números do curso e encaminhamentos). O relatório diz '29/04 a 02/05', uma datação a mais que o cartaz (28/04 a 01/05).
+
+### U55 — Nota de abertura do curso e proposta SIEX 60015 — de 106 inscrições, 'mais de 60 pessoas participaram' (arquivo `01a`)
+
+**Tipo:** `registro_historico` · **Estado:** `LIDO_PARCIAL` · **Registrado em:** 2026-12-16
+
+- **Permite afirmar:** que o número de participantes da oficina de abril–maio de 2018 foi registrado como 'mais de 60 pessoas' a partir de 106 inscrições
+- **Não permite:** que seja exatamente 60, nem que seja 'dezenas' de forma indefinida: há um número oficial
+- **Nota:** Dado que responde ao depoimento de 16/12/2026 ('dezenas de alunos'): não era só qualitativo — há um registro quantificado.
+
 ## 5. O que a classificação revela, e não estava declarado antes
 
-**5.1 — 17 de 50 unidades não sustentam nada.** U08, U09, U10, U12, U13, U14, U18, U19, U21, U31, U32, U33, U34, U35, U40, U41, U50. Elas estão no corpus e não são evidência de coisa alguma; o que fazem é **nomear o que falta**.
+**5.1 — 17 de 55 unidades não sustentam nada.** U08, U09, U10, U12, U13, U14, U18, U19, U21, U31, U32, U33, U34, U35, U40, U41, U50. Elas estão no corpus e não são evidência de coisa alguma; o que fazem é **nomear o que falta**.
 
 **5.2 — 6 unidades não têm comando registrado,** e o critério 5 pede o comando tentado: U10, U12, U14, U18, U19, U21.
 

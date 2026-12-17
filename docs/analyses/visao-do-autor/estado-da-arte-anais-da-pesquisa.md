@@ -10,8 +10,8 @@ responsavel_curadoria: Fabio F. Resck
 assistencia_documental: "agente de IA, sujeito a revisao humana"
 gaveta: visao-do-autor
 frente: MTCC-MEMORIA-AUTORAL
-unidades_lidas: 50
-estados_de_acesso: "20 LIDO_INTEGRAL · 13 LIDO_PARCIAL · 12 NAO_OBTIDO · 4 NAO_LIDO · 1 NAO_VERIFICAVEL"
+unidades_lidas: 55
+estados_de_acesso: "22 LIDO_INTEGRAL · 16 LIDO_PARCIAL · 12 NAO_OBTIDO · 4 NAO_LIDO · 1 NAO_VERIFICAVEL"
 fontes_proprias: 6
 artefatos_pre_existentes_medidos: 16
 declaracao_ia: "texto composto a partir das fichas da frente MTCC-MEMORIA-AUTORAL (00 a 06) e do ESTADOS_EPISTEMICOS.json; cada afirmacao remete a unidade Uxx"
@@ -52,9 +52,11 @@ Há um vídeo de fevereiro de 2015 com a "ponteira de aço e espuma vegetal para
 
 2018 é o ano em que a pesquisa sai da oficina e entra na instituição. O primeiro marco é o próprio curso, e ele é datado: **28 de abril a 1º de maio de 2018, no campus da Faculdade UnB Planaltina**, "Capacitação Básica para Manuseio do Bambu e Criação de Estruturas Arquitetônicas e Mobiliário — Impermeabilização, Imunização e Colagem com Poliuretano Vegetal de Mamona". O cartaz {{[U45]}} anuncia a montagem, no último dia, de um **icosaedro regular de 15 faces e 6 m de diâmetro**, com tratamento por fogo seguido de aplicação do PU vegetal impermeabilizante, ponteiras metálicas fixadas com PU expandível, e visita ao bambuzal do Parque das Sucupiras.
 
-A realização é da **Calangarte — Ateliê de Artes Livre e Economia Solidária**, com apoio da Faculdade UnB Planaltina e da Universidade de Brasília; a idealização e o projeto são do instrutor, Fabio Fernandes (Takwara Rapuy), apresentado como "pesquisador independente que há oito anos investiga o bambu na construção civil", que "foi desenvolvedor junto à empresa brasileira Imperveg Poliuretano Vegetal, do primeiro poliuretano vegetal expansível para fixação de partes metálicas no bambu". É a mesma geração técnica que o depoimento de 5 de dezembro descreve {{[U20]}}: ponteira, espuma e resina vegetal.
+A realização é da **Calangarte — Ateliê de Artes Livre e Economia Solidária** (em outros documentos, *CalangArte*), com apoio da Faculdade UnB Planaltina e da Universidade de Brasília; a idealização e o projeto são do instrutor, Fabio Fernandes Resk, o Takwara Rapuy, apresentado como "pesquisador independente que há oito anos investiga o bambu na construção civil", que "foi desenvolvedor junto à empresa brasileira Imperveg Poliuretano Vegetal, do primeiro poliuretano vegetal expansível para fixação de partes metálicas no bambu". É a mesma geração técnica que o depoimento de 5 de dezembro descreve {{[U20]}}: ponteira, espuma e resina vegetal.
 
-O depoimento do autor de 16 de dezembro de 2026 {{[U46]}} acrescenta o que o cartaz não mede: **foram cinco dias direto, com dezenas de alunos**, "uma produção interessante". O número de alunos não consta de peça deste corpus — o cartaz não o declara, e a proposta SIEX 60015, separada desta oficina, estima 75 participantes para a ação de maio {{[U47]}}.
+O depoimento do autor de 16 de dezembro de 2026 {{[U46]}} diz que foram **cinco dias direto, com dezenas de alunos**, "uma produção interessante". E aqui o corpus responde melhor do que o depoimento: o relatório do curso, escrito pelo próprio coletivo, registra **106 respostas no formulário de inscrição** e que, "de 106 inscrições, mais de 60 pessoas participaram do curso" {{[U54]}}, com taxa de R$ 40 antecipado e R$ 60 no dia, bolsas para pessoas em vulnerabilidade, e certificação pelo DEX/UnB sob a proposta de ação **60015** — a mesma SIEX cuja proposta estimava 75 participantes {{[U47]}} {{[U55]}}. Duas datas ficam registradas para o mesmo curso: o cartaz diz 28/04 a 1º/05; o relatório, 29/04 a 02/05.
+
+O relatório fecha uma pergunta que os Anais deixam aberta: **o LaPeCFaS foi criado em julho de 2018 como desdobramento desse curso**, no PEAC 60224, e o laboratório ainda não existia em abril {{[U52]}}.
 
 Depois disso se cruzam os outros três marcos institucionais:
 
@@ -65,6 +67,10 @@ Depois disso se cruzam os outros três marcos institucionais:
 Os relatórios mensais de outubro e novembro de 2018 {{[U23]}}{{[U24]}} descrevem a montagem inicial do forno, a câmara de vapor, a estrutura de sustentação e a estufa. O vocabulário primário é "**vaporização de tanino** e secagem em estufa a lenha".
 
 E aqui se abre uma contradição que treze rodadas de auditoria não viram: os Anais dizem "tratamento por **vapor alcalino**" {{[U37]}}, os relatórios de 2018 dizem **tanino**. Tanino e álcali não são a mesma química. Nenhuma peça do corpus nomeia o agente de forma a fechar a questão.
+
+O relatório final do PEAC, de 31/08/2019, assinado eletronicamente pelas duas coordenações (Fabio "Takwara" Resck, coordenador executivo; Tânia Cristina Cruz, coordenadora geral), dá o balanço oficial do contrato de 01/09/2018 a 30/06/2019 {{[U51]}}. Ele é **autoavaliação favorável e declaração de escassez, na mesma folha**: objetivos alcançados "integralmente", metodologia "integralmente adequada", parcerias "integralmente" alcançadas — e, na pergunta sobre recursos financeiros, "NÃO" suficientes, com assinalados bolsas, material de consumo, espaço físico, serviços especializados, documentação, transporte, alimentação, e a frase que explica como o projeto andou: *"A administração, custeio e execução da pesquisa e do projeto têm se mantido com os esforços e recursos pessoais do pesquisador/coordenador que assina este relatório."* O texto também registra que o PEAC se vinculou aos editais RIFB 40 e 41/2018 do IFB e que a repercussão de mídia foi TV Justiça e TV Brasil.
+
+E o relatório trimestral registra a matriz de tudo: julho–setembro de 2018, duas estruturas geodésicas, exposição no Banco do Brasil, e o manejo na ESECAE — de 03 a 06/09, cerca de **900 m²** de Phyllostachys pubescens cortados num bambuzal de cerca de 1 hectare, com retirada de ponteiras e transporte ao laboratório em 19/09/2018 {{[U52]}}. A mesma página diz que a finalidade dos corpos de prova era serem "submetidos a testes laboratoriais de resistência e degradação" — **planejamento, não resultado**.
 
 ### 2.5 2019: o Mutirão do Bem Viver
 
@@ -135,8 +141,8 @@ O que esta leitura fez foi diferente do que cada ficha isolada fez: ela **mede o
 
 | Estado de acesso | Unidades | O que quer dizer |
 |---|---:|---|
-| `LIDO_INTEGRAL` | 20 | conteúdo lido e conferido |
-| `LIDO_PARCIAL` | 13 | lido por escopo ou âncora |
+| `LIDO_INTEGRAL` | 22 | conteúdo lido e conferido |
+| `LIDO_PARCIAL` | 16 | lido por escopo ou âncora |
 | `NAO_OBTIDO` | 12 | procurado, não está no corpus |
 | `NAO_LIDO` | 4 | está disponível, não foi lido |
 | `NAO_VERIFICAVEL` | 1 | acesso barrado por decisão |
@@ -145,7 +151,7 @@ As 17 unidades que não sustentam nada (as 12 não obtidas, 4 não lidas, 1 não
 
 ## Parte 5 — O que o conjunto não permite concluir
 
-- **Não permite afirmar desempenho mecânico, durabilidade ou eficácia** de qualquer peça autoral: não há ensaio, laudo nem medição de retenção.
+- **Não permite afirmar desempenho mecânico, durabilidade ou eficácia** de qualquer peça autoral: não há ensaio, laudo nem medição de retenção. Os relatórios do PEAC **planejam** os ensaios ("corpos de prova a serem submetidos") e anunciam a observação de durabilidade das estruturas do Mutirão — mas não entregam resultado {{[U52]}}{{[U53]}}.
 - **Não permite datar a origem** em 2010 ou 2011 — só dizer que a data é do autor.
 - **Não permite chamar o sistema de patenteado, validado, certificado ou operando em escala.** Cada uma dessas palavras tem um documento no corpus que a contradiz.
 - **Não substitui a peça primária.** Os Anais, como síntese, não têm autoridade que o documento institucional não reivindica.
@@ -189,6 +195,11 @@ Essa é a frase que os Anais podem sustentar. Nada além dela.
 {{[U48]}} Proposta ao Edital CFDD — 15/10/2018, UnB, R$ 7.155.000,00 · arquivo `06a- OUT-18 Edital CFDD.pdf`.
 {{[U49]}} Resolução CFDD nº 33, de 04/12/2018 — primeiro ciclo de priorização do Banco de Projetos (DOU 05/12/2018, seção 1, p. 39-40) · verificação pública.
 {{[U50]}} Comprovante de deferimento da proposta CFDD (ata, processo SEI ou certidão) — não obtido.
+{{[U51]}} Relatório Final de Coordenador de PEAC — PEAC 60224, 31/08/2019, assinado por Fabio "Takwara" Resck e Tânia Cristina Cruz · arquivo `12 - AGO-19 Relatorio final (PEAC 60224)Educacao e Trabalho.docx`.
+{{[U52]}} Relatório de Atividades LaPeCFaS — julho a setembro de 2018 (criação do laboratório, manejo na ESECAE) · arquivo `04- JUL-18 Relatório de atividades.pdf`.
+{{[U53]}} Relatório de Atividades LaPeCFaS — dezembro/2018 a janeiro/2019, 3º Mutirão do Bem Viver · arquivo `10 - Jan -19 Relatório de atividades LaPeCFaS.pdf`.
+{{[U54]}} Relatório do Curso de Capacitação Básica do Manuseio do Bambu — CalangArte, 29/04 a 02/05/2018 · arquivo `01a- Mai18-Relatorio Curso...docx`.
+{{[U55]}} Número de participantes da oficina de abril–maio/2018: 106 inscrições, "mais de 60 pessoas participaram" · arquivo `01a`.
 
 ## Nota de autoria, assistência e responsabilidade
 

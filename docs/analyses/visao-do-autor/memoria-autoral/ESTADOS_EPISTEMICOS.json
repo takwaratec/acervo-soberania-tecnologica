@@ -364,12 +364,14 @@
    "estado_acesso": "LIDO_INTEGRAL",
    "registrado_em": "03 §3 (C)",
    "permite": [
-    "que a câmara de vapor foi soldada em novembro de 2018, com aquisição de mais seis tambores"
+    "que a câmara de vapor foi soldada em novembro de 2018, com aquisição de mais seis tambores",
+    "que a lista de materiais de novembro/2018 nomeia 'caldeira de pressão' acoplada ao queimador Rocket e '2 escotilhas (porta de pressão)' — único ponto do corpus que dá algum apoio à palavra 'pressurizado', e não o dá como sistema"
    ],
    "nao_permite": [
     "temperatura, pressão ou tempo de exposição",
     "ensaio de durabilidade"
-   ]
+   ],
+   "nota": "Relido integralmente na transcrição local em 16/12/2026: traz a lista de materiais (6 tambores de 200 L, barril de chope inox, tubo L inox, 2 escotilhas/porta de pressão, queimador Rocket, carenagem, mangueira de vapor quente, 8 barras de ferro) e registra a 'caldeira de pressão' — sem temperatura, pressão de operação ou tempo de exposição."
   },
   {
    "id": "U25",
@@ -777,6 +779,97 @@
     "que se saiba o desfecho da proposta: o único caminho é certidão formal ao CFDD"
    ],
    "nota": "A frase 'aprovado no mérito técnico pelo Conselho, porém sem alocação orçamentária' é relato do próprio proponente, registrado nos Anais (U37) e no depoimento (U46). Não tem documento de terceiro que a sustente."
+  },
+  {
+   "id": "U51",
+   "unidade": "Relatório Final de Coordenador de PEAC — PEAC 60224 (SIEX 60224), 31/08/2019",
+   "tipo": "documento_institucional",
+   "estado_acesso": "LIDO_INTEGRAL",
+   "registrado_em": "2026-12-16 (transcrição local; original `12 - AGO-19 Relatorio final (PEAC 60224)Educacao e Trabalho.docx`)",
+   "permite": [
+    "que o PEAC 60224 tem Relatório Final de Coordenador, assinado eletronicamente por Fabio 'Takwara' Resck (coordenador executivo) e Tânia Cristina Cruz (coordenadora geral), datado 31/08/2019, sob o edital Acordo UnB/MPT PAJ 000608.2009.10.000/8-01, período de vigência 01/09/2018 a 30/06/2019",
+    "que o relatório declara objetivos alcançados 'integralmente', metodologia 'integralmente adequada' e parcerias 'integramente' alcançadas — avaliação do coordenador sobre o próprio projeto, sem medir desempenho técnico",
+    "que as parcerias formalizadas foram IBRAM (ESECAE, Gesileu Darc), IFB campus Planaltina e Imperveg (PU vegetal doado)",
+    "que o relatório declara que os recursos financeiros NÃO foram suficientes (bolsas, material de consumo, espaço físico, documentação, transporte, alimentação) e que o projeto se manteve 'com os esforços e recursos pessoais do pesquisador/coordenador que assina este relatório'",
+    "que o relatório declara que a ação de extensão se vinculou aos editais RIFB 40 e 41/2018 (IFB) e que o projeto já estava sendo executado por dois editais do IFB",
+    "que a repercussão de mídia registrada é TV Justiça (23/02/2019) e TV Brasil Agro Nacional (14/07/2019)",
+    "que o relatório lista limites: falta de espaço físico, de material de consumo, de docentes, de tempo dos discentes, de bolsas, de recursos financeiros, e 'mora em formalização de parcerias e contratos'"
+   ],
+   "nao_permite": [
+    "eficácia dos tratamentos, durabilidade, autotermia ou qualquer resultado experimental — o relatório não mede",
+    "que o PEAC tenha sido encerrado em 2022: este relatório cobre a vigência até 30/06/2019; o encerramento de 2022 está nos Anais (U37) e não nesta peça"
+   ],
+   "nota": "Peça de 2019, anterior ao encerramento. A assinatura é eletrônica (duas assinaturas na mesma folha). O campo de avaliação é autoavaliação do coordenador."
+  },
+  {
+   "id": "U52",
+   "unidade": "Relatório de Atividades LaPeCFaS — julho, agosto e setembro de 2018 (arquivo `04- JUL-18 Relatório de atividades.pdf`)",
+   "tipo": "documento_institucional",
+   "estado_acesso": "LIDO_INTEGRAL",
+   "registrado_em": "2026-12-16 (transcrição local)",
+   "permite": [
+    "que o LaPeCFaS foi criado em julho de 2018 como desdobramento do curso de capacitação básica de manuseio do bambu realizado pelo projeto de extensão CalangArte+ na Faculdade UnB Planaltina",
+    "que em julho de 2018 houve participação na Exposição Banco do Brasil Papel Zero, com estrutura geodésica, escada, pirâmide e suporte de bambu e resina de mamona",
+    "que de 01 a 24 de agosto de 2018 foi confeccionada, com o coletivo @Mangarandú, uma estrutura geodésica cúbica frequência 2v com 84 peças",
+    "que nos dias 03–06 de setembro de 2018 houve manejo no bambuzal da ESECAE: cerca de 900 m² cortados de Phyllostachys pubescens, com retirada de ponteiras, e transporte em 19/09/2018 para o laboratório na Bica do DER, gleba D, casa 3",
+    "que o laboratório ficava em terreno de aproximadamente 1.500 m² alugado em Planaltina-DF, próximo ao IFB, e que se propunha adequar a residência preexistente ao IPTU Verde"
+   ],
+   "nao_permite": [
+    "resultado de qualquer ensaio: os corpos de prova são descritos como algo 'a serem submetidos a testes laboratoriais de resistência e degradação' — planejamento, não resultado",
+    "que a área de 900 m² cortados seja medição auditada: é número do relatório de campo"
+   ],
+   "nota": "Relatório trimestral do PEAC 60224, sem assinatura escaneada na transcrição. '900 m²' e '1 hectare' da área total do bambuzal vêm do próprio relatório."
+  },
+  {
+   "id": "U53",
+   "unidade": "Relatório de Atividades LaPeCFaS — dezembro de 2018 a janeiro de 2019 (arquivo `10 - Jan -19 Relatório de atividades LaPeCFaS.pdf`)",
+   "tipo": "documento_institucional",
+   "estado_acesso": "LIDO_PARCIAL",
+   "registrado_em": "2026-12-16 (transcrição local)",
+   "permite": [
+    "que de 23/12/2018 a 13/01/2019 o LaPeCFaS atuou em parceria com a organização Bem Viver no 3º Mutirão do Bem Viver, território indígena Recanto dos Encantados, Sobradinho (DF)",
+    "que as estruturas foram seis: banheiros secos, estrutura para caixa d'água de 500 L, encanamento de bambu verde e PET para águas cinzas, círculo de bananeiras, chalé icosaédrico e composteira",
+    "que as estruturas, exceto o círculo de bananeiras, foram feitas como temporárias e 'serão observadas como estruturas experimentais de pesquisa, para saber o tempo de duração usando os bambus verdes e não tratados' e algumas com resina expansível de mamona",
+    "que houve 'em média 50 pessoas por dia' no mutirão"
+   ],
+   "nao_permite": [
+    "que a observação de durabilidade tenha sido concluída: o relatório anuncia a observação, não o seu resultado",
+    "que o 'chalé icosaédrico' seja o domo de 10 m de 2012: é outra estrutura, outra data, outra técnica"
+   ],
+   "nota": "Lido parcialmente (introdução, objetivos, métodos). Os números de participantes ('em média 50 por dia') são estimativa do próprio relatório."
+  },
+  {
+   "id": "U54",
+   "unidade": "Relatório do Curso de Capacitação Básica do Manuseio do Bambu — CalangArte, 29/04 a 02/05/2018 (arquivo `01a- Mai18-Relatorio Curso...docx - Documentos Google.pdf`)",
+   "tipo": "documento_institucional",
+   "estado_acesso": "LIDO_PARCIAL",
+   "registrado_em": "2026-12-16 (transcrição local)",
+   "permite": [
+    "que o curso foi realizado pelo coletivo CalangArte de 29/04/2018 a 02/05/2018, na Faculdade UnB Planaltina, orientado por Takwara Rapuy (Fabio Fernandes Resk)",
+    "que a atividade foi inscrita e certificada pelo DEX/UnB sob a proposta de ação número 60015",
+    "que o formulário de inscrição teve 106 respostas e que 'de 106 inscrições, mais de 60 pessoas participaram do curso', com taxa de R$ 40 (antecipado) e R$ 60 (no dia), e bolsas para pessoas em vulnerabilidade",
+    "que, após o curso, a proposta de continuidade foi o PEAC 60224, com 1.500 m² alugados em Planaltina-DF para o laboratório, com a finalidade de 'dar suporte para a confecção das estruturas e corpos de prova a serem submetidos aos testes laboratoriais de resistência e degradação frente às intempéries naturais'",
+    "que a Imperveg apoiaria o PEAC por 10 meses, fornecendo 50 kg de resina por mês, e que as estruturas foram expostas no 1º Workshop de Cidadania Ambiental do Edifício Sede do BB (Green Towers), iniciativa do BB e da WWF Brasil"
+   ],
+   "nao_permite": [
+    "que os 'mais de 60' participantes sejam medição certificada: é o número do relatório",
+    "que exista relato de resultado dos testes de resistência: o relatório fala em 'corpos de prova a serem submetidos' — futuro"
+   ],
+   "nota": "Lido parcialmente (abertura, números do curso e encaminhamentos). O relatório diz '29/04 a 02/05', uma datação a mais que o cartaz (28/04 a 01/05)."
+  },
+  {
+   "id": "U55",
+   "unidade": "Nota de abertura do curso e proposta SIEX 60015 — de 106 inscrições, 'mais de 60 pessoas participaram' (arquivo `01a`)",
+   "tipo": "registro_historico",
+   "estado_acesso": "LIDO_PARCIAL",
+   "registrado_em": "2026-12-16",
+   "permite": [
+    "que o número de participantes da oficina de abril–maio de 2018 foi registrado como 'mais de 60 pessoas' a partir de 106 inscrições"
+   ],
+   "nao_permite": [
+    "que seja exatamente 60, nem que seja 'dezenas' de forma indefinida: há um número oficial"
+   ],
+   "nota": "Dado que responde ao depoimento de 16/12/2026 ('dezenas de alunos'): não era só qualitativo — há um registro quantificado."
   }
  ]
 }
