@@ -10,40 +10,44 @@ publico_alvo: "quem pesquisa reforma agrária, acampamentos e a parcela sem cré
 escopo: "reprocessamento R4 (rastreio) de obra da gaveta reforma-agraria-agrofloresta; lote MTCC R38 de 2026-12-17"
 licenca: "nao-declarada-na-fonte"
 doi: "10.47749/T/UNICAMP.1997.115457"
-fonte_primaria: "A revanche camponesa: cotidiano e história em assentamentos de Goiás (Pessoa, 1997) (1997) — 187 p., PDF no lote LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1 (custódia local; sem recibo no Drive)"
-pacote_privado: "mtcc-reforma-agraria-rastreamento-20261217"
-motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1)"
+fonte_primaria: "A revanche camponesa: cotidiano e história em assentamentos de Goiás — 380 p. (escaneamento sem camada de texto), PDF no lote LOTE-MTCC-REFORMA-AGRARIA-REQUISICAO-20261217-R1 (sha256 igual ao do Release 1)"
+pacote_privado: "mtcc-reforma-agraria-requisicao-20261217"
+motores: "nao executado: PDF sem camada de texto (0 blocos)"
 identificador: "FICHA-R4-pessoa-1997-revanche-camponesa"
-selo_id: "1218ecf787949259188a6078b3ec2bcfefdf437cf31b98ae9236440512494fdc"
-selo_documento: "SELO_pessoa-1997-revanche-camponesa.pdf.json"
+selo_id: "nao-aplicavel-sem-camada-de-texto"
+selo_documento: "nao-aplicavel"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
 ---
 
-# A revanche camponesa: cotidiano e história em assentamentos de Goiás (Pessoa, 1997) (1997)
+# A revanche camponesa: cotidiano e história em assentamentos de Goiás (Pessoa, 1997)
 
 ## O que a fonte é
 
-Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` como `pessoa-1997-revanche-camponesa.pdf`: **187 páginas com texto**, 1515088 bytes, sha256 `c2f864b964a4a5b29d1e6f0d3718c683be493ccaa7c9a22184c7b9bd276b09bc`, DOI 10.47749/T/UNICAMP.1997.115457. Reprocessamento R4 (2026-12-17) do binário rebaixado da web nesta rodada.
+Tese de doutorado de Jadir de Morais Pessoa (IFCH/UNICAMP, 1997; orientador Carlos Rodrigues Brandão), obtida no repositório da UNICAMP (acervo 115457; DOI 10.47749/T/UNICAMP.1997.115457) em 17/12/2026, com sessão validada no navegador: **380 páginas de imagem (escaneamento sem camada de texto)**, 16210327 bytes, sha256 `b20a890660af4b3833c8c3170228df13fe419c144a1cd3c5179000c6b8015ef1` — o mesmo hash registrado no Release 1. Por não ter camada de texto, o PDF rende 0 blocos e não é enumerável pelo MTCC; a leitura abaixo foi feita por OCR (Tesseract, português) página a página, e as páginas citadas são as do PDF.
+
+**Autoria e ano**: PESSOA, J. de M., 1997 [p. 1].
 
 ## O que a fonte sustenta
 
-- O medido no lote: **4731 blocos** no crivo, **3704 âncoras de corpo** (distribuição: {"fragmento": 985, "numeracao": 13, "corpo": 3704, "agradecimento": 1, "nao_analisavel": 12, "legenda": 14, "referencia": 2}).
-- Unidades do motor: **29 ACEITA**, 3549 REVISAR, 126 EXCLUÍDA (total 3704).
+- Sem camada de texto: **0 blocos** no crivo, **0 âncoras de corpo**; nada foi emitido pelo motor e não há selo.
+- O volume é de 380 páginas de imagem. A leitura por página depende de OCR e vale como leitura declarada, não como contagem.
 
-## Nota de integridade da custódia
+## Leitura (conferida por página)
 
-O PDF custodiado no lote LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1 sob este slug **não é a obra da ficha**. O arquivo tem 187 páginas, sha256 `c2f864b964a4a5b2…` e o seu conteúdo é Silva, R. L. B. R. da (2003), "Sobre o camponês do sertão: produção do espaço e identidade camponesa em assentamentos do município de Goiás-GO", dissertação de mestrado, UNESP, Presidente Prudente. Não houve leitura possível desta obra: a extração de blocos, âncoras e contagens do motor, bem como as afirmações desta ficha, referem-se ao arquivo trocado. A obra deve ser re-adquirida e o lote corrigido antes de qualquer citação.
+- Resumo. "Depois de quase dois séculos de exclusão do trabalhador rural em Goiás, agravada pela 'modernização conservadora' dos anos 50 e 60, a década de 70 foi marcada pelas primeiras resistências individuais ou coletivas ao processo de grilagem, pela retomada da sindicalização e pela formação da oposição ao sindicalismo permitido pelo Estado" [p. 10].
+- Introdução. O texto dá continuidade a pesquisa realizada entre 1994 e 1996 sobre as ocupações de terra em Goiás na década de 1980 e sobre assentamentos delas derivados; entre eles Mosquito, Rancho Grande e São João da Lavrinha (município de Goiás), Retiro e Velha (Itapirapuã) e Rio Paraíso (Jataí) [p. 12].
+- Sumário. Três partes: "A produção social da revanche"; "Vida cotidiana e produção entre os com terra"; "A significação social e cultural das ocupações"; a parte 1 traz o capítulo 4, "Do arrendo à propriedade", com o item 4.5 "Assentamentos da contra-reforma", e a parte 3 traz o capítulo 9, "Um novo camponês em Goiás?", com 9.5 "Assentamento e estabilização" e 9.6 "Camponês: camponeses" [p. 5-7].
+- Conclusão. O capítulo final, "Retrospectivas e prospectivas: uma antropologia do projeto, como quem conclui", abre com epígrafe de Riobaldo, do Grande Sertão, e observa que a literatura sobre o rural brasileiro vem acumulando estudos sobre ocupações, acampamentos e assentamentos, nos quais é recorrente a ideia de que os trabalhadores que se tornaram sujeitos dessa história o fizeram por se identificarem com um projeto de vida e de trabalho [p. 319].
 
 ## Limites declarados
 
-- A contagem é textual, bloco a bloco; um dado pode tratar do tema sem usar a palavra.
-- Contagem de ocorrências não substitui a análise de seção.
-- A página de citação deve ser a página do PDF, não a impressa quando as duas divergirem.
-- No lote, o campo `paginas` de LOTE/CUSTODIA/selos conta a última página **com texto**.
-- Identidade com a fonte remota: aquisição web em 2026-12-17 (`sha_conferido_por_download: true`), sem recibo de custódia no Drive.
+- A leitura é por OCR: a transcrição pode conter erros de reconhecimento, e os trechos acima foram conferidos visualmente apenas nas páginas citadas.
+- A numeração das páginas é a do PDF; o PDF mistura capa, sumário, siglas e texto, e a folha impressa pode divergir.
+- Sem camada de texto não há contagem de blocos, âncoras nem selo; o motor não foi aplicado.
+- Identidade com a fonte remota: sha256 idêntico ao registrado no Release 1 (`b20a8906…`); acesso aberto institucional, com download validado por sessão no navegador; sem recibo de custódia no Drive.
 
 ## Registro do motor (MTCC R38)
 
-Lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1`, documento `pessoa-1997-revanche-camponesa.pdf`, 187 páginas, 4731 blocos, 3704 âncoras de corpo. Unidades: **29 ACEITA**, 3549 REVISAR, 126 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_pessoa-1997-revanche-camponesa.pdf.json` (delivery_id `1218ecf787949259188a6078b3ec2bcfefdf437cf31b98ae9236440512494fdc`).
+Lote `LOTE-MTCC-REFORMA-AGRARIA-REQUISICAO-20261217-R1`, documento `pessoa-1997-revanche-camponesa.pdf`: 380 páginas de imagem, 0 blocos, 0 âncoras. O emissor não emitiu unidades e não há selo. O lote teve 27 unidades, todas do outro documento (Pontes Pereira), com motor **FAIL** (G3 = 19, G5 = 9, G6 = 1).
 
-Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-reforma-agraria-rastreamento-20261217/fontes/pessoa-1997-revanche-camponesa/original.pdf`; sha256 do PDF `c2f864b964a4a5b29d1e6f0d3718c683be493ccaa7c9a22184c7b9bd276b09bc`.
+Fonte do binário: `_privado/governanca-operacional/mtcc-reforma-agraria-requisicao-20261217/fontes/pessoa-1997-revanche-camponesa/original.pdf`; sha256 do PDF `b20a890660af4b3833c8c3170228df13fe419c144a1cd3c5179000c6b8015ef1`.

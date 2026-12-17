@@ -8,13 +8,13 @@ gaveta: reforma-agraria-agrofloresta
 frente: REFORMA-AGRARIA
 publico_alvo: "quem pesquisa reforma agrária, acampamentos e a parcela sem crédito no Brasil"
 escopo: "reprocessamento R4 (rastreio) de obra da gaveta reforma-agraria-agrofloresta; lote MTCC R38 de 2026-12-17"
-licenca: "nao-declarada-na-fonte"
+licenca: "site-declara-cc-by-nc-sa-3.0-br"
 doi: sem-doi-registrado
-fonte_primaria: "Pontes Pereira (2019) — Mutirão de práticas agroecológicas, economia feminista e solidária no Vale do Ribeira — 27 p., PDF no lote LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1 (custódia local; sem recibo no Drive)"
-pacote_privado: "mtcc-reforma-agraria-rastreamento-20261217"
-motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1)"
+fonte_primaria: "Pontes Pereira (2019) — Como foi o Mutirão de práticas agroecológicas, economia feminista e solidária no Vale do Ribeira — 8 p. (página da SOF salva em PDF em 2026-12-17; URL e data no rodapé), PDF no lote LOTE-MTCC-REFORMA-AGRARIA-REQUISICAO-20261217-R1"
+pacote_privado: "mtcc-reforma-agraria-requisicao-20261217"
+motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-REFORMA-AGRARIA-REQUISICAO-20261217-R1)"
 identificador: "FICHA-R4-pontes-pereira-2019-mutirao-agroecologia-vale-ribeira"
-selo_id: "b88c6f58a02d8e90e36fdfccc39684282de9cba4750412916677ea734c580cca"
+selo_id: "343f7e884ef79436218b46da29b61d9c052ff2f18c098d1592121f34f95461f6"
 selo_documento: "SELO_pontes-pereira-2019-mutirao-agroecologia-vale-ribeira.pdf.json"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
 ---
@@ -23,27 +23,31 @@ declaracao_ia: "produção assistida por inteligência artificial; conferência 
 
 ## O que a fonte é
 
-Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` como `pontes-pereira-2019-mutirao-agroecologia-vale-ribeira.pdf`: **27 páginas com texto** (PDF de 28 páginas; a última não tem texto), 298427 bytes, sha256 `3bd8c05b33336fdcf1353ed6a1c0f3760edf70beba0323cf186ec28f5a4a7598`, sem DOI registrado. Reprocessamento R4 (2026-12-17) do binário rebaixado da web nesta rodada.
+Página da Sempreviva Organização Feminista (SOF) salva em PDF por Chrome headless em 17/12/2026, com URL e data impressas no rodapé: artigo "Como foi o Mutirão de práticas agroecológicas, economia feminista e solidária no Vale do Ribeira", de Nilce Pontes Pereira (Quilombo Ribeirão Grande/Terra Seca, Barra do Turvo, SP; coordenação nacional da CONAQ) [p. 2]. **8 páginas com texto**, 1141531 bytes, sha256 `65cd9fab454fbf0db446ccceaa8b2b36fcd87e71a7c7dbe134062a7148afd994`, sem DOI registrado. O rodapé do site declara licença Creative Commons Atribuição-Uso Não Comercial-Partilha nos Mesmos Termos 3.0 Brasil.
+
+**Autoria e ano**: PONTES PEREIRA, N., 2019 — publicado pela SOF em 19/03/2019 conforme o registro da fonte; a data de publicação não está impressa no corpo do PDF, e o evento relatado é de 26/02/2019 [p. 2].
 
 ## O que a fonte sustenta
 
-- O medido no lote: **203 blocos** no crivo, **118 âncoras de corpo** (distribuição: {"fragmento": 54, "nao_analisavel": 30, "corpo": 118, "referencia": 1}).
-- Unidades do motor: **7 ACEITA**, 97 REVISAR, 14 EXCLUÍDA (total 118).
+- O medido no lote: **50 blocos** no crivo, **27 âncoras de corpo** (distribuição: {"corpo": 27, "fragmento": 13, "nao_analisavel": 9, "numeracao": 1}).
+- Unidades do motor: **0 ACEITA**, 24 REVISAR, 3 EXCLUÍDA (total 27).
 
-## Nota de integridade da custódia
+## Leitura (conferida por página)
 
-O PDF custodiado no lote LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1 sob este slug **não é a obra da ficha**. O arquivo tem 28 páginas, sha256 `3bd8c05b33336fdc…` e o seu conteúdo é Hillenkamp, I.; Nobre, M. (2018), "Agroecologia e feminismo no Vale do Ribeira: contribuição para o debate sobre reprodução social", Temáticas 26(52), p. 167-194. Não houve leitura possível desta obra: a extração de blocos, âncoras e contagens do motor, bem como as afirmações desta ficha, referem-se ao arquivo trocado. A obra deve ser re-adquirida e o lote corrigido antes de qualquer citação.
+- O relato. Texto em primeira pessoa de Nilce Pontes Pereira, do Quilombo Ribeirão Grande e da coordenação nacional da CONAQ [p. 2].
+- O mutirão. Em 26 de fevereiro de 2019, na comunidade do bairro Bela Vista, no município de Barra do Turvo (SP), realizou-se um mutirão de mulheres na terra da senhora Gasparina, agricultora familiar em processo de transição agroecológica; a atividade incluiu limpar as plantas e conversar sobre incremento de insumos orgânicos [p. 2].
+- O seminário. A segunda atividade do Seminário foi desenhar a horta a partir do conhecimento das mulheres apreendido no mutirão, refletindo sobre a distribuição de variedades, como mandioca, feijão, abóbora e milho, no mesmo espaço que outras variedades de produção [p. 3]; tratou-se de produção de biofertilizantes naturais com resíduos de cozinha, ervas e plantas medicinais e de um levantamento dos produtos para cada variação de lua, com as ferramentas de trabalho usadas [p. 3].
+- Educação das crianças. O texto discute a inclusão das mulheres na educação e a formação dos filhos, afirmando que o dinamismo do grupo está na participação das crianças nas atividades agrícolas, onde aprendem com conhecimento prático [p. 4].
 
 ## Limites declarados
 
+- É relato de experiência, não pesquisa sistematizada: não há amostra, metodologia formal nem dados quantitativos.
 - A contagem é textual, bloco a bloco; um dado pode tratar do tema sem usar a palavra.
-- Contagem de ocorrências não substitui a análise de seção.
 - A página de citação deve ser a página do PDF, não a impressa quando as duas divergirem.
-- No lote, o campo `paginas` de LOTE/CUSTODIA/selos conta a última página **com texto**.
 - Identidade com a fonte remota: aquisição web em 2026-12-17 (`sha_conferido_por_download: true`), sem recibo de custódia no Drive.
 
 ## Registro do motor (MTCC R38)
 
-Lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1`, documento `pontes-pereira-2019-mutirao-agroecologia-vale-ribeira.pdf`, 27 páginas, 203 blocos, 118 âncoras de corpo. Unidades: **7 ACEITA**, 97 REVISAR, 14 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_pontes-pereira-2019-mutirao-agroecologia-vale-ribeira.pdf.json` (delivery_id `b88c6f58a02d8e90e36fdfccc39684282de9cba4750412916677ea734c580cca`).
+Lote `LOTE-MTCC-REFORMA-AGRARIA-REQUISICAO-20261217-R1`, documento `pontes-pereira-2019-mutirao-agroecologia-vale-ribeira.pdf`, 8 páginas, 50 blocos, 27 âncoras de corpo. Unidades: **0 ACEITA**, 24 REVISAR, 3 EXCLUÍDA. Motor: **FAIL** — por gate G3 = 19, G5 = 9, G6 = 1; readiness NAO_READY. Selo: `SELO_pontes-pereira-2019-mutirao-agroecologia-vale-ribeira.pdf.json` (delivery_id `343f7e884ef79436218b46da29b61d9c052ff2f18c098d1592121f34f95461f6`); SELO_LOTE delivery_id `0d3ca68b1bf6265d7c22a301d1c086b94431c69af17e63954fd64274b41065cd`.
 
-Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-reforma-agraria-rastreamento-20261217/fontes/pontes-pereira-2019-mutirao-agroecologia-vale-ribeira/original.pdf`; sha256 do PDF `3bd8c05b33336fdcf1353ed6a1c0f3760edf70beba0323cf186ec28f5a4a7598`.
+Fonte do binário: `_privado/governanca-operacional/mtcc-reforma-agraria-requisicao-20261217/fontes/pontes-pereira-2019-mutirao-agroecologia-vale-ribeira/original.pdf`; sha256 do PDF `65cd9fab454fbf0db446ccceaa8b2b36fcd87e71a7c7dbe134062a7148afd994`.
