@@ -14,7 +14,7 @@ fonte_primaria: "Vosti et al. (2002) — Agricultural intensification by smallho
 pacote_privado: "mtcc-reforma-agraria-rastreamento-20261217"
 motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1)"
 identificador: "FICHA-R4-vosti-2002-agricultural-intensification-by-smallholders-"
-selo_id: "979a8b1f60dbfa237beab572a5dffd249336b5ba68349f74aa6a4090768b6f43"
+selo_id: "a84b2c3377e1026fefee2afedc85c0add997b41ad05d83c9dcc9e59f8ce99110"
 selo_documento: "SELO_vosti-2002-agricultural-intensification-by-smallholders-.pdf.json"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
 ---
@@ -23,7 +23,7 @@ declaracao_ia: "produção assistida por inteligência artificial; conferência 
 
 ## O que a fonte é
 
-Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` como `vosti-2002-agricultural-intensification-by-smallholders-.pdf`: **147 páginas com texto**, 939175 bytes, sha256 `6f9d23fa2d3b17addb82d768eef5460d7b9c3fe1ff96abc8604b18743db04128`, sem DOI registrado. Reprocessamento R4 (2026-12-17) do binário rebaixado da web nesta rodada (busca do auditor incluída).
+Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` como `vosti-2002-agricultural-intensification-by-smallholders-.pdf`: **147 páginas com texto**, 939175 bytes, sha256 `6f9d23fa2d3b17addb82d768eef5460d7b9c3fe1ff96abc8604b18743db04128`, sem DOI registrado. Reprocessamento R4 (2026-12-17) do binário rebaixado da web nesta rodada.
 
 ## O que a fonte sustenta
 
@@ -40,6 +40,6 @@ Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` co
 
 ## Registro do motor (MTCC R38)
 
-Lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1`, documento `vosti-2002-agricultural-intensification-by-smallholders-.pdf`, 147 páginas, 1905 blocos, 37 âncoras de corpo. Unidades: **0 ACEITA**, 14 REVISAR, 23 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_vosti-2002-agricultural-intensification-by-smallholders-.pdf.json` (delivery_id `979a8b1f60dbfa237beab572a5dffd249336b5ba68349f74aa6a4090768b6f43`).
+Lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1`, documento `vosti-2002-agricultural-intensification-by-smallholders-.pdf`, 147 páginas, 1905 blocos, 37 âncoras de corpo. Unidades: **0 ACEITA**, 14 REVISAR, 23 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_vosti-2002-agricultural-intensification-by-smallholders-.pdf.json` (delivery_id `a84b2c3377e1026fefee2afedc85c0add997b41ad05d83c9dcc9e59f8ce99110`).
 
 Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-reforma-agraria-rastreamento-20261217/fontes/vosti-2002-agricultural-intensification-by-smallholders-/original.pdf`; sha256 do PDF `6f9d23fa2d3b17addb82d768eef5460d7b9c3fe1ff96abc8604b18743db04128`.

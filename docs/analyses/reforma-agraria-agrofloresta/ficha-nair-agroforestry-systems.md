@@ -1,0 +1,45 @@
+---
+tipo_documental: ficha-cientifica
+estado_documental: em-revisao-documental
+titulo: "Nair (1993) — An Introduction to Agroforestry"
+data_revisao: 2026-12-17
+responsavel_curadoria: Fabio Takwara
+gaveta: reforma-agraria-agrofloresta
+frente: REFORMA-AGRARIA
+publico_alvo: "quem pesquisa reforma agrária, acampamentos e a parcela sem crédito no Brasil"
+escopo: "reprocessamento R4 (rastreio) de obra da gaveta reforma-agraria-agrofloresta; lote MTCC R38 de 2026-12-17"
+licenca: "nao-declarada-na-fonte"
+doi: sem-doi-registrado
+fonte_primaria: "Nair (1993) — An Introduction to Agroforestry (1993) — 489 p., PDF custodiado no lote LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1"
+pacote_privado: "mtcc-reforma-agraria-rastreamento-20261217"
+motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1)"
+identificador: "FICHA-R4-nair-agroforestry-systems"
+selo_id: "8b47b0b273cefcd66c4d494fbfe04881f1a326d40dff6ceaf4011c71df5a94d9"
+selo_documento: "SELO_nair-agroforestry-systems.pdf.json"
+declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
+---
+
+# Nair (1993) — An Introduction to Agroforestry (1993)
+
+## O que a fonte é
+
+Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` como `nair-agroforestry-systems.pdf`: **489 páginas com texto**, 8001107 bytes, sha256 `a42f1f00bea62ee0703dc5bf9ffca468e2e56cac64e6bb2c74147b5425e48719`, sem DOI registrado. Reprocessamento R4 (2026-12-17) do binário rebaixado da web nesta rodada.
+
+## O que a fonte sustenta
+
+- O medido no lote: **6856 blocos** no crivo, **3249 âncoras de corpo** (distribuição: {"fragmento": 3125, "nao_analisavel": 12, "corpo": 3249, "agradecimento": 2, "numeracao": 240, "legenda": 228}).
+- Unidades do motor: **241 ACEITA**, 2540 REVISAR, 468 EXCLUÍDA (total 3249).
+
+## Limites declarados
+
+- A contagem é textual, bloco a bloco; um dado pode tratar do tema sem usar a palavra.
+- Contagem de ocorrências não substitui a análise de seção.
+- A página de citação deve ser a página do PDF, não a impressa quando as duas divergirem.
+- No lote, o campo `paginas` de LOTE/CUSTODIA/selos conta a última página **com texto**.
+- Identidade com a fonte remota: aquisição web em 2026-12-17 (`sha_conferido_por_download: true`), sem recibo de custódia no Drive.
+
+## Registro do motor (MTCC R38)
+
+Lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1`, documento `nair-agroforestry-systems.pdf`, 489 páginas, 6856 blocos, 3249 âncoras de corpo. Unidades: **241 ACEITA**, 2540 REVISAR, 468 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_nair-agroforestry-systems.pdf.json` (delivery_id `8b47b0b273cefcd66c4d494fbfe04881f1a326d40dff6ceaf4011c71df5a94d9`).
+
+Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-reforma-agraria-rastreamento-20261217/fontes/nair-agroforestry-systems/original.pdf`; sha256 do PDF `a42f1f00bea62ee0703dc5bf9ffca468e2e56cac64e6bb2c74147b5425e48719`.

@@ -14,7 +14,7 @@ fonte_primaria: "Siliprandi (2011) — Resumo da tese na Revista Brasileira de A
 pacote_privado: "mtcc-reforma-agraria-rastreamento-20261217"
 motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1)"
 identificador: "FICHA-R4-siliprandi-2011-mulheres-agroecologia-resumo-rbagroecologia"
-selo_id: "ff5cf377eb802b19549d01c17d0680c36dd38b193026ed66e85e53ead8d936d0"
+selo_id: "d1776803ab8863c720bf6a540dc40e9f148dbe00c0c3f7f13bfb5f57381d04f7"
 selo_documento: "SELO_siliprandi-2011-mulheres-agroecologia-resumo-rbagroecologia.pdf.json"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
 ---
@@ -23,7 +23,7 @@ declaracao_ia: "produção assistida por inteligência artificial; conferência 
 
 ## O que a fonte é
 
-Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` como `siliprandi-2011-mulheres-agroecologia-resumo-rbagroecologia.pdf`: **3 páginas com texto**, 113664 bytes, sha256 `ae16cd9bf57d154069e12c3338961d98e12df4f29690fabc30d8659713e1b263`, sem DOI registrado. Reprocessamento R4 (2026-12-17) do binário rebaixado da base de aquisição da frente.
+Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` como `siliprandi-2011-mulheres-agroecologia-resumo-rbagroecologia.pdf`: **3 páginas com texto**, 113664 bytes, sha256 `ae16cd9bf57d154069e12c3338961d98e12df4f29690fabc30d8659713e1b263`, sem DOI registrado. Reprocessamento R4 (2026-12-17) do binário rebaixado da web nesta rodada.
 
 ## O que a fonte sustenta
 
@@ -36,10 +36,10 @@ Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` co
 - Contagem de ocorrências não substitui a análise de seção.
 - A página de citação deve ser a página do PDF, não a impressa quando as duas divergirem.
 - No lote, o campo `paginas` de LOTE/CUSTODIA/selos conta a última página **com texto**.
-- Identidade com a fonte remota: a aquisição foi feita na web em 2026-12-17 (`sha_conferido_por_download: true` no lote) e os PDFs ainda **não** têm recibo de custódia no Drive.
+- Identidade com a fonte remota: aquisição web em 2026-12-17 (`sha_conferido_por_download: true`), sem recibo de custódia no Drive.
 
 ## Registro do motor (MTCC R38)
 
-Lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1`, documento `siliprandi-2011-mulheres-agroecologia-resumo-rbagroecologia.pdf`, 3 páginas, 20 blocos, 9 âncoras de corpo. Unidades: **0 ACEITA**, 5 REVISAR, 4 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_siliprandi-2011-mulheres-agroecologia-resumo-rbagroecologia.pdf.json` (delivery_id `ff5cf377eb802b19549d01c17d0680c36dd38b193026ed66e85e53ead8d936d0`).
+Lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1`, documento `siliprandi-2011-mulheres-agroecologia-resumo-rbagroecologia.pdf`, 3 páginas, 20 blocos, 9 âncoras de corpo. Unidades: **0 ACEITA**, 5 REVISAR, 4 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_siliprandi-2011-mulheres-agroecologia-resumo-rbagroecologia.pdf.json` (delivery_id `d1776803ab8863c720bf6a540dc40e9f148dbe00c0c3f7f13bfb5f57381d04f7`).
 
 Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-reforma-agraria-rastreamento-20261217/fontes/siliprandi-2011-mulheres-agroecologia-resumo-rbagroecologia/original.pdf`; sha256 do PDF `ae16cd9bf57d154069e12c3338961d98e12df4f29690fabc30d8659713e1b263`.

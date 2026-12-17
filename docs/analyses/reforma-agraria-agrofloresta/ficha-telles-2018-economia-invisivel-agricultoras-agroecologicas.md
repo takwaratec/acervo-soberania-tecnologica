@@ -10,11 +10,11 @@ publico_alvo: "quem pesquisa reforma agrária, acampamentos e a parcela sem cré
 escopo: "reprocessamento R4 (rastreio) de obra da gaveta reforma-agraria-agrofloresta; lote MTCC R38 de 2026-12-17"
 licenca: "nao-declarada-na-fonte"
 doi: sem-doi-registrado
-fonte_primaria: "Telles (2018) — Desvelando a economia invisível das agricultoras agroecológicas (2018) — 186 p., PDF custodiado no lote LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1"
+fonte_primaria: "Telles (2018) — Desvelando a economia invisível das agricultoras agroecológicas (2018) — 185 p., PDF custodiado no lote LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1"
 pacote_privado: "mtcc-reforma-agraria-rastreamento-20261217"
 motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1)"
 identificador: "FICHA-R4-telles-2018-economia-invisivel-agricultoras-agroecologicas"
-selo_id: "6315727425ff6af936a35c0d1343954dc2cb93021c47e51d79c5d8ab6251723e"
+selo_id: "aa12e54e806608cb64ccc1a80b2d307ed594f1b40e4443e90c3b8119667fe5d5"
 selo_documento: "SELO_telles-2018-economia-invisivel-agricultoras-agroecologicas.pdf.json"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
 ---
@@ -23,7 +23,7 @@ declaracao_ia: "produção assistida por inteligência artificial; conferência 
 
 ## O que a fonte é
 
-Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` como `telles-2018-economia-invisivel-agricultoras-agroecologicas.pdf`: **186 páginas com texto**, 1846976 bytes, sha256 `9e055247be1d077c02b0ff6a4e03dbbb992397361e76ca81bfb35dec47c64cbe`, sem DOI registrado. Reprocessamento R4 (2026-12-17) do binário rebaixado da base de aquisição da frente.
+Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` como `telles-2018-economia-invisivel-agricultoras-agroecologicas.pdf`: **185 páginas com texto**, 1846976 bytes, sha256 `9e055247be1d077c02b0ff6a4e03dbbb992397361e76ca81bfb35dec47c64cbe`, sem DOI registrado. Reprocessamento R4 (2026-12-17) do binário rebaixado da web nesta rodada.
 
 ## O que a fonte sustenta
 
@@ -36,10 +36,10 @@ Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` co
 - Contagem de ocorrências não substitui a análise de seção.
 - A página de citação deve ser a página do PDF, não a impressa quando as duas divergirem.
 - No lote, o campo `paginas` de LOTE/CUSTODIA/selos conta a última página **com texto**.
-- Identidade com a fonte remota: a aquisição foi feita na web em 2026-12-17 (`sha_conferido_por_download: true` no lote) e os PDFs ainda **não** têm recibo de custódia no Drive.
+- Identidade com a fonte remota: aquisição web em 2026-12-17 (`sha_conferido_por_download: true`), sem recibo de custódia no Drive.
 
 ## Registro do motor (MTCC R38)
 
-Lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1`, documento `telles-2018-economia-invisivel-agricultoras-agroecologicas.pdf`, 186 páginas, 4742 blocos, 3835 âncoras de corpo. Unidades: **69 ACEITA**, 3653 REVISAR, 113 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_telles-2018-economia-invisivel-agricultoras-agroecologicas.pdf.json` (delivery_id `6315727425ff6af936a35c0d1343954dc2cb93021c47e51d79c5d8ab6251723e`).
+Lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1`, documento `telles-2018-economia-invisivel-agricultoras-agroecologicas.pdf`, 185 páginas, 4742 blocos, 3835 âncoras de corpo. Unidades: **69 ACEITA**, 3653 REVISAR, 113 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_telles-2018-economia-invisivel-agricultoras-agroecologicas.pdf.json` (delivery_id `aa12e54e806608cb64ccc1a80b2d307ed594f1b40e4443e90c3b8119667fe5d5`).
 
 Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-reforma-agraria-rastreamento-20261217/fontes/telles-2018-economia-invisivel-agricultoras-agroecologicas/original.pdf`; sha256 do PDF `9e055247be1d077c02b0ff6a4e03dbbb992397361e76ca81bfb35dec47c64cbe`.

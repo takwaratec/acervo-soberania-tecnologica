@@ -23,7 +23,7 @@ declaracao_ia: "produção assistida por inteligência artificial; conferência 
 
 ## O que a fonte é
 
-Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` como `agriculturas-2007-organizacoes-locais-desenvolvimento.pdf`: **36 páginas com texto**, 2376696 bytes, sha256 `3d3ea023cdbe583d78ebecb384116a7106e3f8713ce16aafeed991f9d8f5b035`, sem DOI registrado. Reprocessamento R4 (2026-12-17) do binário rebaixado da base de aquisição da frente.
+Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` como `agriculturas-2007-organizacoes-locais-desenvolvimento.pdf`: **36 páginas com texto**, 2376696 bytes, sha256 `3d3ea023cdbe583d78ebecb384116a7106e3f8713ce16aafeed991f9d8f5b035`, sem DOI registrado. Reprocessamento R4 (2026-12-17) do binário rebaixado da web nesta rodada.
 
 ## O que a fonte sustenta
 
@@ -36,7 +36,7 @@ Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` co
 - Contagem de ocorrências não substitui a análise de seção.
 - A página de citação deve ser a página do PDF, não a impressa quando as duas divergirem.
 - No lote, o campo `paginas` de LOTE/CUSTODIA/selos conta a última página **com texto**.
-- Identidade com a fonte remota: a aquisição foi feita na web em 2026-12-17 (`sha_conferido_por_download: true` no lote) e os PDFs ainda **não** têm recibo de custódia no Drive.
+- Identidade com a fonte remota: aquisição web em 2026-12-17 (`sha_conferido_por_download: true`), sem recibo de custódia no Drive.
 
 ## Registro do motor (MTCC R38)
 

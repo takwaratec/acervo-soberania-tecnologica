@@ -14,7 +14,7 @@ fonte_primaria: "Brancher (2010) — Estoque e ciclagem de carbono de sistemas a
 pacote_privado: "mtcc-reforma-agraria-rastreamento-20261217"
 motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1)"
 identificador: "FICHA-R4-tome-acu-brancher-2010-carbono"
-selo_id: "57a0c2df8237d53ca2ab50f77d2d726b12301602753f2521fb9979239ff5036b"
+selo_id: "54c51baf2715f749e023573043b2a0bae5c0829c323dcdcaecdcd7049e4c588c"
 selo_documento: "SELO_tome-acu-brancher-2010-carbono.pdf.json"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
 ---
@@ -23,7 +23,7 @@ declaracao_ia: "produção assistida por inteligência artificial; conferência 
 
 ## O que a fonte é
 
-Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` como `tome-acu-brancher-2010-carbono.pdf`: **55 páginas com texto**, 911360 bytes, sha256 `b9ebdba3ac9f5c72323d6d341eadfadaa9e2ed2e2819dfe27819c09f232f7a4f`, sem DOI registrado. Reprocessamento R4 (2026-12-17) do binário rebaixado da base de aquisição da frente.
+Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` como `tome-acu-brancher-2010-carbono.pdf`: **55 páginas com texto**, 911360 bytes, sha256 `b9ebdba3ac9f5c72323d6d341eadfadaa9e2ed2e2819dfe27819c09f232f7a4f`, sem DOI registrado. Reprocessamento R4 (2026-12-17) do binário rebaixado da web nesta rodada.
 
 ## O que a fonte sustenta
 
@@ -36,10 +36,10 @@ Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` co
 - Contagem de ocorrências não substitui a análise de seção.
 - A página de citação deve ser a página do PDF, não a impressa quando as duas divergirem.
 - No lote, o campo `paginas` de LOTE/CUSTODIA/selos conta a última página **com texto**.
-- Identidade com a fonte remota: a aquisição foi feita na web em 2026-12-17 (`sha_conferido_por_download: true` no lote) e os PDFs ainda **não** têm recibo de custódia no Drive.
+- Identidade com a fonte remota: aquisição web em 2026-12-17 (`sha_conferido_por_download: true`), sem recibo de custódia no Drive.
 
 ## Registro do motor (MTCC R38)
 
-Lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1`, documento `tome-acu-brancher-2010-carbono.pdf`, 55 páginas, 1070 blocos, 630 âncoras de corpo. Unidades: **12 ACEITA**, 598 REVISAR, 20 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_tome-acu-brancher-2010-carbono.pdf.json` (delivery_id `57a0c2df8237d53ca2ab50f77d2d726b12301602753f2521fb9979239ff5036b`).
+Lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1`, documento `tome-acu-brancher-2010-carbono.pdf`, 55 páginas, 1070 blocos, 630 âncoras de corpo. Unidades: **12 ACEITA**, 598 REVISAR, 20 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_tome-acu-brancher-2010-carbono.pdf.json` (delivery_id `54c51baf2715f749e023573043b2a0bae5c0829c323dcdcaecdcd7049e4c588c`).
 
 Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-reforma-agraria-rastreamento-20261217/fontes/tome-acu-brancher-2010-carbono/original.pdf`; sha256 do PDF `b9ebdba3ac9f5c72323d6d341eadfadaa9e2ed2e2819dfe27819c09f232f7a4f`.

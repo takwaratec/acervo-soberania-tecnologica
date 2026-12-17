@@ -23,7 +23,7 @@ declaracao_ia: "produção assistida por inteligência artificial; conferência 
 
 ## O que a fonte é
 
-Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` como `barreto-2006-human-pressure-on-the-brazilian-amazon-forest.pdf`: **85 páginas com texto**, 5468385 bytes, sha256 `80086e28adbea007a2a9a3188d2bf896071d459e715d68f9e64e2841f7cf87f8`, sem DOI registrado. Reprocessamento R4 (2026-12-17) do binário rebaixado da web nesta rodada (busca do auditor incluída).
+Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` como `barreto-2006-human-pressure-on-the-brazilian-amazon-forest.pdf`: **85 páginas com texto**, 5468385 bytes, sha256 `80086e28adbea007a2a9a3188d2bf896071d459e715d68f9e64e2841f7cf87f8`, sem DOI registrado. Reprocessamento R4 (2026-12-17) do binário rebaixado da web nesta rodada.
 
 ## O que a fonte sustenta
 

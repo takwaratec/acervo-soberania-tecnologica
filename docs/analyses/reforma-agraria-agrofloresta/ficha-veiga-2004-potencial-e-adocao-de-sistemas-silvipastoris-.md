@@ -14,7 +14,7 @@ fonte_primaria: "Veiga & Tourrand (2004) — Potencial e adoção de sistemas si
 pacote_privado: "mtcc-reforma-agraria-rastreamento-20261217"
 motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1)"
 identificador: "FICHA-R4-veiga-2004-potencial-e-adocao-de-sistemas-silvipastoris-"
-selo_id: "ea0bc716d270a373be67ae3e051377cfecabdd84d7df53c91596f6efd3795a3d"
+selo_id: "8718ccdc2dbabbd7ba10e5b8f1861e16cbef5ae7b3d2ee7ba4fbaaeeec459868"
 selo_documento: "SELO_veiga-2004-potencial-e-adocao-de-sistemas-silvipastoris-.pdf.json"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
 ---
@@ -23,7 +23,7 @@ declaracao_ia: "produção assistida por inteligência artificial; conferência 
 
 ## O que a fonte é
 
-Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` como `veiga-2004-potencial-e-adocao-de-sistemas-silvipastoris-.pdf`: **18 páginas com texto**, 9383341 bytes, sha256 `be9cb3e8d5cbdbb88d767cffc59381d9e854787d1002013b535fd5419aed90a6`, sem DOI registrado. Reprocessamento R4 (2026-12-17) do binário rebaixado da web nesta rodada (busca do auditor incluída).
+Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` como `veiga-2004-potencial-e-adocao-de-sistemas-silvipastoris-.pdf`: **18 páginas com texto**, 9383341 bytes, sha256 `be9cb3e8d5cbdbb88d767cffc59381d9e854787d1002013b535fd5419aed90a6`, sem DOI registrado. Reprocessamento R4 (2026-12-17) do binário rebaixado da web nesta rodada.
 
 ## O que a fonte sustenta
 
@@ -40,6 +40,6 @@ Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` co
 
 ## Registro do motor (MTCC R38)
 
-Lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1`, documento `veiga-2004-potencial-e-adocao-de-sistemas-silvipastoris-.pdf`, 18 páginas, 173 blocos, 101 âncoras de corpo. Unidades: **11 ACEITA**, 85 REVISAR, 5 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_veiga-2004-potencial-e-adocao-de-sistemas-silvipastoris-.pdf.json` (delivery_id `ea0bc716d270a373be67ae3e051377cfecabdd84d7df53c91596f6efd3795a3d`).
+Lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1`, documento `veiga-2004-potencial-e-adocao-de-sistemas-silvipastoris-.pdf`, 18 páginas, 173 blocos, 101 âncoras de corpo. Unidades: **11 ACEITA**, 85 REVISAR, 5 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_veiga-2004-potencial-e-adocao-de-sistemas-silvipastoris-.pdf.json` (delivery_id `8718ccdc2dbabbd7ba10e5b8f1861e16cbef5ae7b3d2ee7ba4fbaaeeec459868`).
 
 Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-reforma-agraria-rastreamento-20261217/fontes/veiga-2004-potencial-e-adocao-de-sistemas-silvipastoris-/original.pdf`; sha256 do PDF `be9cb3e8d5cbdbb88d767cffc59381d9e854787d1002013b535fd5419aed90a6`.

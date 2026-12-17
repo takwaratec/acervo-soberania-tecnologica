@@ -14,7 +14,7 @@ fonte_primaria: "Gugliano, Hecktheuer & Gabriel (2021) — Espaços participativ
 pacote_privado: "mtcc-reforma-agraria-rastreamento-20261217"
 motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1)"
 identificador: "FICHA-R4-reca-gugliano-hecktheuer-gabriel-2021-espacos-participativos"
-selo_id: "df0b80a37ff7bb37f89d36819034b8528eb34a046b7814fad1217a44bf45d758"
+selo_id: "c18f5c0ec0c1b132a25ba7a846e46b0f48c7febed2af7896c92b00b61548c197"
 selo_documento: "SELO_reca-gugliano-hecktheuer-gabriel-2021-espacos-participativos.pdf.json"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
 ---
@@ -23,7 +23,7 @@ declaracao_ia: "produção assistida por inteligência artificial; conferência 
 
 ## O que a fonte é
 
-Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` como `reca-gugliano-hecktheuer-gabriel-2021-espacos-participativos.pdf`: **19 páginas com texto**, 341947 bytes, sha256 `08fc63b32708cc97318a237cbad71dc43bae9831a3daad7807e63d12cebf212a`, DOI 10.5335/hdtv.20n.3.11602. Reprocessamento R4 (2026-12-17) do binário rebaixado da base de aquisição da frente.
+Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` como `reca-gugliano-hecktheuer-gabriel-2021-espacos-participativos.pdf`: **19 páginas com texto**, 341947 bytes, sha256 `08fc63b32708cc97318a237cbad71dc43bae9831a3daad7807e63d12cebf212a`, DOI 10.5335/hdtv.20n.3.11602. Reprocessamento R4 (2026-12-17) do binário rebaixado da web nesta rodada.
 
 ## O que a fonte sustenta
 
@@ -36,10 +36,10 @@ Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` co
 - Contagem de ocorrências não substitui a análise de seção.
 - A página de citação deve ser a página do PDF, não a impressa quando as duas divergirem.
 - No lote, o campo `paginas` de LOTE/CUSTODIA/selos conta a última página **com texto**.
-- Identidade com a fonte remota: a aquisição foi feita na web em 2026-12-17 (`sha_conferido_por_download: true` no lote) e os PDFs ainda **não** têm recibo de custódia no Drive.
+- Identidade com a fonte remota: aquisição web em 2026-12-17 (`sha_conferido_por_download: true`), sem recibo de custódia no Drive.
 
 ## Registro do motor (MTCC R38)
 
-Lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1`, documento `reca-gugliano-hecktheuer-gabriel-2021-espacos-participativos.pdf`, 19 páginas, 559 blocos, 404 âncoras de corpo. Unidades: **11 ACEITA**, 379 REVISAR, 14 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_reca-gugliano-hecktheuer-gabriel-2021-espacos-participativos.pdf.json` (delivery_id `df0b80a37ff7bb37f89d36819034b8528eb34a046b7814fad1217a44bf45d758`).
+Lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1`, documento `reca-gugliano-hecktheuer-gabriel-2021-espacos-participativos.pdf`, 19 páginas, 559 blocos, 404 âncoras de corpo. Unidades: **11 ACEITA**, 379 REVISAR, 14 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_reca-gugliano-hecktheuer-gabriel-2021-espacos-participativos.pdf.json` (delivery_id `c18f5c0ec0c1b132a25ba7a846e46b0f48c7febed2af7896c92b00b61548c197`).
 
 Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-reforma-agraria-rastreamento-20261217/fontes/reca-gugliano-hecktheuer-gabriel-2021-espacos-participativos/original.pdf`; sha256 do PDF `08fc63b32708cc97318a237cbad71dc43bae9831a3daad7807e63d12cebf212a`.

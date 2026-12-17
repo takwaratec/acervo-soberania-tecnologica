@@ -14,7 +14,7 @@ fonte_primaria: "A revanche camponesa: cotidiano e história em assentamentos de
 pacote_privado: "mtcc-reforma-agraria-rastreamento-20261217"
 motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1)"
 identificador: "FICHA-R4-pessoa-1997-revanche-camponesa"
-selo_id: "9eb9b67480ab6422afbee6d3ba88f653c9310b072cc26b3ff21ac481f5e6a3a4"
+selo_id: "e46d8b782c72067850f59e6d255bc205f981228268709ba9ff9d499ed651976c"
 selo_documento: "SELO_pessoa-1997-revanche-camponesa.pdf.json"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
 ---
@@ -23,7 +23,7 @@ declaracao_ia: "produção assistida por inteligência artificial; conferência 
 
 ## O que a fonte é
 
-Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` como `pessoa-1997-revanche-camponesa.pdf`: **187 páginas com texto**, 1515088 bytes, sha256 `c2f864b964a4a5b29d1e6f0d3718c683be493ccaa7c9a22184c7b9bd276b09bc`, DOI 10.47749/T/UNICAMP.1997.115457. Reprocessamento R4 (2026-12-17) do binário rebaixado da base de aquisição da frente.
+Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` como `pessoa-1997-revanche-camponesa.pdf`: **187 páginas com texto**, 1515088 bytes, sha256 `c2f864b964a4a5b29d1e6f0d3718c683be493ccaa7c9a22184c7b9bd276b09bc`, DOI 10.47749/T/UNICAMP.1997.115457. Reprocessamento R4 (2026-12-17) do binário rebaixado da web nesta rodada.
 
 ## O que a fonte sustenta
 
@@ -36,10 +36,10 @@ Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` co
 - Contagem de ocorrências não substitui a análise de seção.
 - A página de citação deve ser a página do PDF, não a impressa quando as duas divergirem.
 - No lote, o campo `paginas` de LOTE/CUSTODIA/selos conta a última página **com texto**.
-- Identidade com a fonte remota: a aquisição foi feita na web em 2026-12-17 (`sha_conferido_por_download: true` no lote) e os PDFs ainda **não** têm recibo de custódia no Drive.
+- Identidade com a fonte remota: aquisição web em 2026-12-17 (`sha_conferido_por_download: true`), sem recibo de custódia no Drive.
 
 ## Registro do motor (MTCC R38)
 
-Lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1`, documento `pessoa-1997-revanche-camponesa.pdf`, 187 páginas, 4731 blocos, 3704 âncoras de corpo. Unidades: **29 ACEITA**, 3549 REVISAR, 126 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_pessoa-1997-revanche-camponesa.pdf.json` (delivery_id `9eb9b67480ab6422afbee6d3ba88f653c9310b072cc26b3ff21ac481f5e6a3a4`).
+Lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1`, documento `pessoa-1997-revanche-camponesa.pdf`, 187 páginas, 4731 blocos, 3704 âncoras de corpo. Unidades: **29 ACEITA**, 3549 REVISAR, 126 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_pessoa-1997-revanche-camponesa.pdf.json` (delivery_id `e46d8b782c72067850f59e6d255bc205f981228268709ba9ff9d499ed651976c`).
 
 Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-reforma-agraria-rastreamento-20261217/fontes/pessoa-1997-revanche-camponesa/original.pdf`; sha256 do PDF `c2f864b964a4a5b29d1e6f0d3718c683be493ccaa7c9a22184c7b9bd276b09bc`.

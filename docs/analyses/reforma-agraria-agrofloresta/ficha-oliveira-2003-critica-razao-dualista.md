@@ -14,7 +14,7 @@ fonte_primaria: "Crítica à Razão Dualista / O Ornitorrinco (Oliveira, 2003) �
 pacote_privado: "mtcc-reforma-agraria-rastreamento-20261217"
 motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1)"
 identificador: "FICHA-R4-oliveira-2003-critica-razao-dualista"
-selo_id: "ad401d6fd65c49cc0b6d70e2f3ccc297a83e6563172ffe698437216e448f5eba"
+selo_id: "403b6c1df7265ae7cc5f1329f5c006f3b03bf62685a80ffc235d30e92124d27f"
 selo_documento: "SELO_oliveira-2003-critica-razao-dualista.pdf.json"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
 ---
@@ -23,7 +23,7 @@ declaracao_ia: "produção assistida por inteligência artificial; conferência 
 
 ## O que a fonte é
 
-Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` como `oliveira-2003-critica-razao-dualista.pdf`: **143 páginas com texto**, 612888 bytes, sha256 `ffb6f812cb523ffefd1545099a179a867b3b99599eae2050e3fc2a40a51d37cd`, DOI 10.7146/dl.v6i11.113643. Reprocessamento R4 (2026-12-17) do binário rebaixado da base de aquisição da frente.
+Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` como `oliveira-2003-critica-razao-dualista.pdf`: **143 páginas com texto**, 612888 bytes, sha256 `ffb6f812cb523ffefd1545099a179a867b3b99599eae2050e3fc2a40a51d37cd`, DOI 10.7146/dl.v6i11.113643. Reprocessamento R4 (2026-12-17) do binário rebaixado da web nesta rodada.
 
 ## O que a fonte sustenta
 
@@ -36,10 +36,10 @@ Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` co
 - Contagem de ocorrências não substitui a análise de seção.
 - A página de citação deve ser a página do PDF, não a impressa quando as duas divergirem.
 - No lote, o campo `paginas` de LOTE/CUSTODIA/selos conta a última página **com texto**.
-- Identidade com a fonte remota: a aquisição foi feita na web em 2026-12-17 (`sha_conferido_por_download: true` no lote) e os PDFs ainda **não** têm recibo de custódia no Drive.
+- Identidade com a fonte remota: aquisição web em 2026-12-17 (`sha_conferido_por_download: true`), sem recibo de custódia no Drive.
 
 ## Registro do motor (MTCC R38)
 
-Lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1`, documento `oliveira-2003-critica-razao-dualista.pdf`, 143 páginas, 790 blocos, 374 âncoras de corpo. Unidades: **14 ACEITA**, 336 REVISAR, 24 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_oliveira-2003-critica-razao-dualista.pdf.json` (delivery_id `ad401d6fd65c49cc0b6d70e2f3ccc297a83e6563172ffe698437216e448f5eba`).
+Lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1`, documento `oliveira-2003-critica-razao-dualista.pdf`, 143 páginas, 790 blocos, 374 âncoras de corpo. Unidades: **14 ACEITA**, 336 REVISAR, 24 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_oliveira-2003-critica-razao-dualista.pdf.json` (delivery_id `403b6c1df7265ae7cc5f1329f5c006f3b03bf62685a80ffc235d30e92124d27f`).
 
 Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-reforma-agraria-rastreamento-20261217/fontes/oliveira-2003-critica-razao-dualista/original.pdf`; sha256 do PDF `ffb6f812cb523ffefd1545099a179a867b3b99599eae2050e3fc2a40a51d37cd`.

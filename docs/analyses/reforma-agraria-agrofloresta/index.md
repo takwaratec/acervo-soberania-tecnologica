@@ -202,21 +202,23 @@ Fichas R4 geradas sobre o lote `LOTE-MTCC-REFORMA-AGRARIA-20261217-R1` (17 PDFs,
 - [Internalização da soberania alimentar (2022)](ficha-souza-schneider-2022-internalizacao-soberania-alimentar.md)
 - [Conflitos no Campo Brasil 2024](ficha-cpt-2024-conflitos-no-campo.md)
 
-## Reprocessamento R4 (rastreio 2026-12-17) — 28 fichas
+## Reprocessamento R4 (rastreio 2026-12-17) — 30 fichas
 
-Fichas R4 do lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` (28 PDFs rebaixados da web em 2026-12-17; 2.668 p. com texto, 45.111 blocos, 28.570 âncoras; sem recibo de custódia no Drive). As fichas anteriores da gaveta permanecem intactas.
+Fichas R4 do lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` (30 PDFs rebaixados da web em 2026-12-17; 3.164 p. com texto, 52.061 blocos, 31.837 âncoras; sem recibo de custódia no Drive). As fichas anteriores da gaveta permanecem intactas.
 
 - [Revista Agriculturas, v. 4, n. 2 (jul. 2007) — Organizações locais na promoção do desenvolvimento (2007)](ficha-agriculturas-2007-organizacoes-locais-desenvolvimento.md)
 - [Barreto et al. (2006) — Human pressure on the Brazilian Amazon forests (2006)](ficha-barreto-2006-human-pressure-on-the-brazilian-amazon-forest.md)
 - [Brienza Júnior et al. — Sistemas Agroflorestais na Amazônia Brasileira (s.d.)](ficha-brienza-junior-et-al-2011-sistemas-agroflorestais-amazonia.md)
 - [BRYANT, D.; NIELSEN, D.; TANGLEY, L. (1997)](ficha-bryant-1997-the-last-frontier-forests-ecosystems-and-econ.md)
 - [Cañas et al. (2004) — CmapTools: a knowledge modeling and sharing environment (2004)](ficha-canas-2004-cmaptools-a-knowledge-modeling-and-sharing-en.md)
+- [Carvalho et al. (1998) — Sistemas de pastejo rotacionado intensivo: manual técnico (1998)](ficha-carvalho-1998-sistemas-de-pastejo-rotacionado-intensivo-man.md)
 - [Ventura et al. (2016) — Identificação e caracterização da produção bibliográfica dos CBSAFs: 1994-2013 (2016)](ficha-cbsaf-ventura-et-al-2016-producao-bibliografica.md)
 - [CRAVO, M. da S.; CORTELETTI, J.; NOGUEIRA, O. L.; SMYTH, T. J.; SOUZA, B. D. L. de (2005)](ficha-cravo-2005-sistema-bragantino-agricultura-sustentavel-pa.md)
 - [Rede Ecovida de Agroecologia — Certificação participativa (s.d.)](ficha-ecovida-certificacao-participativa.md)
 - [Steppler & Nair (1987) — Agroforestry a Decade of Development (1987)](ficha-icraf-steppler-nair-1987-agroforestry-decade.md)
 - [Maneschy et al. (2005) — Uma análise sobre sistemas silvipastoris na Amazônia (2005)](ficha-maneschy-2005-uma-analise-sobre-sistemas-silvipastoris-na-a.md)
 - [Restauração Ecológica com Sistemas Agroflorestais (Miccolis et al., 2016) (2016)](ficha-miccolis-et-al-2016-restauracao-ecologica-safs.md)
+- [Nair (1993) — An Introduction to Agroforestry (1993)](ficha-nair-agroforestry-systems.md)
 - [Crítica à Razão Dualista / O Ornitorrinco (Oliveira, 2003) — a partir da resenha de Leonardo Mello e Silva (2003)](ficha-oliveira-2003-critica-razao-dualista.md)
 - [Embrapa Amazônia Oriental (2003) — Pesquisa e desenvolvimento no IAN-IPEAN/CPATU/Embrapa Amazônia Oriental (2003)](ficha-oriental-2003-pesquisa-desenvolvimento-ian-ipean-cpatu-embr.md)
 - [A revanche camponesa: cotidiano e história em assentamentos de Goiás (Pessoa, 1997) (1997)](ficha-pessoa-1997-revanche-camponesa.md)

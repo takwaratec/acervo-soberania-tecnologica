@@ -23,7 +23,7 @@ declaracao_ia: "produção assistida por inteligência artificial; conferência 
 
 ## O que a fonte é
 
-Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` como `canas-2004-cmaptools-a-knowledge-modeling-and-sharing-en.pdf`: **9 páginas com texto**, 999549 bytes, sha256 `5e1e055068f1383031dc9bef4de1aac09b64dcad3a4130c1d16794da171d5666`, sem DOI registrado. Reprocessamento R4 (2026-12-17) do binário rebaixado da web nesta rodada (busca do auditor incluída).
+Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` como `canas-2004-cmaptools-a-knowledge-modeling-and-sharing-en.pdf`: **9 páginas com texto**, 999549 bytes, sha256 `5e1e055068f1383031dc9bef4de1aac09b64dcad3a4130c1d16794da171d5666`, sem DOI registrado. Reprocessamento R4 (2026-12-17) do binário rebaixado da web nesta rodada.
 
 ## O que a fonte sustenta
 
