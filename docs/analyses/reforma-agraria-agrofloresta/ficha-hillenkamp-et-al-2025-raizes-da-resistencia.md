@@ -10,7 +10,7 @@ publico_alvo: "quem pesquisa reforma agrária, acampamentos e a parcela sem cré
 escopo: "reprocessamento R4 de obra da gaveta reforma-agraria-agrofloresta (lote MTCC R38 de 2026-12-17)"
 licenca: "nao-declarada-na-fonte"
 doi: sem-doi-registrado
-fonte_primaria: "Raízes da Resistência: construindo territórios feministas e agroecológicos (2025) — 305 p., PDF custodiado no lote LOTE-MTCC-REFORMA-AGRARIA-20261217-R1"
+fonte_primaria: "Raízes da Resistência: construindo territórios feministas e agroecológicos no Brasil (2025) — 305 p., PDF custodiado no lote LOTE-MTCC-REFORMA-AGRARIA-20261217-R1"
 pacote_privado: "mtcc-reforma-agraria-20261217"
 motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-REFORMA-AGRARIA-20261217-R1)"
 identificador: "FICHA-R4-hillenkamp-et-al-2025-raizes-da-resistencia"
