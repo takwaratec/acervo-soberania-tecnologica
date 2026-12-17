@@ -1,7 +1,7 @@
 ---
 tipo_documental: ficha-cientifica
 estado_documental: em-revisao-documental
-titulo: "Siliprandi (2011) — Resumo da tese na Revista Brasileira de Agroecologia"
+titulo: "Siliprandi (2009) — Resumo da tese na Revista Brasileira de Agroecologia"
 data_revisao: 2026-12-17
 responsavel_curadoria: Fabio Takwara
 gaveta: reforma-agraria-agrofloresta
@@ -19,7 +19,7 @@ selo_documento: "SELO_siliprandi-2011-mulheres-agroecologia-resumo-rbagroecologi
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
 ---
 
-# Siliprandi (2011) — Resumo da tese na Revista Brasileira de Agroecologia (2011)
+# Siliprandi (2009) — Resumo da tese na Revista Brasileira de Agroecologia (2009; slug com 2011)
 
 ## O que a fonte é
 
