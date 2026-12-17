@@ -280,9 +280,9 @@
     "a existência do vídeo",
     "qualquer dado da geração 2 que não venha do depoimento"
    ],
-   "tentativa": "busca nos três canais, por página pública e feed RSS",
+   "tentativa": "busca nos três canais, por página pública e feed RSS; declaração do autor em 17/12/2026 (U56) de que o vídeo existe no YouTube",
    "comando_registrado": "NAO_REGISTRADO",
-   "nota": "a geração de 2013 existe apenas por depoimento; não há peça datada"
+   "nota": "a geração de 2013 existe apenas por depoimento; não há peça datada | 17/12/2026: o autor declara que o vídeo existe e está publicado no YouTube (U56). O estado NAO_OBTIDO passa a significar 'não baixado neste disco', não 'não existe'."
   },
   {
    "id": "U19",
@@ -295,8 +295,9 @@
     "a existência do vídeo",
     "a data de 2018 por peça"
    ],
-   "tentativa": "busca nos três canais, por página pública e feed RSS",
-   "comando_registrado": "NAO_REGISTRADO"
+   "tentativa": "busca nos três canais, por página pública e feed RSS; declaração do autor em 17/12/2026 (U56) de que o vídeo existe no YouTube",
+   "comando_registrado": "NAO_REGISTRADO",
+   "nota": "| 17/12/2026: o autor declara que o vídeo existe e está publicado no YouTube (U56). O estado NAO_OBTIDO passa a significar 'não baixado neste disco', não 'não existe'."
   },
   {
    "id": "U20",
@@ -327,7 +328,7 @@
    ],
    "tentativa": "busca de menção à cidade em descrições, títulos e documentos do corpus",
    "comando_registrado": "NAO_REGISTRADO",
-   "nota": "nenhuma fonte documental cita a cidade"
+   "nota": "nenhuma fonte documental cita a cidade | 17/12/2026: o autor reafirma que a geodésica de 2012 é do Rio de Janeiro e que as três têm vídeo no YouTube (U56)."
   },
   {
    "id": "U22",
@@ -870,6 +871,27 @@
     "que seja exatamente 60, nem que seja 'dezenas' de forma indefinida: há um número oficial"
    ],
    "nota": "Dado que responde ao depoimento de 16/12/2026 ('dezenas de alunos'): não era só qualitativo — há um registro quantificado."
+  },
+  {
+   "id": "U56",
+   "unidade": "Depoimento do autor — 17/12/2026: as quatro geodesicas têm vídeo no YouTube; o backstage da confecção está em canal próprio",
+   "tipo": "experiencia_empirica_autoral",
+   "estado_acesso": "LIDO_INTEGRAL",
+   "registrado_em": "2026-12-17 (áudio transcrito)",
+   "permite": [
+    "que, conforme o autor, as quatro gerações de conexão — 2012 (RJ), 2013 (confeção / oficina Tacuara Rapuita), 2014 (cúpula geodésica) e 2018 (a do cubo) — têm vídeo publicado no canal do próprio autor",
+    "que há backstage da confecção das peças em um dos canais do autor, e que ele dispõe desses arquivos, ainda não custodiados nesta frente",
+    "que a ausência de vídeo registrada em U18 e U19 (2013 e 2018) é lacuna de busca desta frente, não ausência de peça",
+    "que o estado de U18 e U19 muda de NAO_OBTIDO para existência declarada pelo autor — o arquivo precisa ser localizado, baixado e custodiado para virar peça datada"
+   ],
+   "nao_permite": [
+    "a data de cada vídeo além do que a página do YouTube disser — o depoimento dá o ano e a existência, não a data exata",
+    "que o vídeo de 2013 ou o de 2018 já esteja custodiado — os arquivos do segundo e terceiro canais não estão em 00_CUSTODIA_R4/memoria-autoral-20261205",
+    "que a datação de 2013 e 2018 deixe de ser só depoimento: continua depoimento até o vídeo ser baixado e a data lida na página"
+   ],
+   "tentativa": "depoimento em áudio de 17/12/2026, transcrito; busca nos canais do autor ainda não refeita com o nome 'Tacuara Rapuita' nem com o terceiro e segundo canais",
+   "comando_registrado": "cone: transcrição de áudio do usuário (turno de 17/12/2026); busca yt-dlp não executada ainda",
+   "nota": "Corrige U18 e U19: os vídeos existem, afirmados pelo autor. O que falta é localizar, baixar e custodiar. Sem isso, as afirmações sobre a existência ficam como declaração do autor, não como peça datada."
   }
  ]
 }
