@@ -33,7 +33,6 @@ Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-20261216-R1` como `25-ju
 - A contagem é textual, bloco a bloco; um dado pode tratar do tema sem usar a palavra.
 - Contagem de ocorrências não substitui a análise de seção; a peça que cita esta fonte registra o que foi efetivamente lido.
 - A página citada nas peças é a página do PDF, não a impressa quando as duas divergirem.
-- No lote, o campo `paginas` de LOTE/CUSTODIA/selos conta a última página **com texto**; acumulou-se em 2026-12-16 divergência de 1 página em dois documentos do lote: MPI RGI 2025 (PDF 85) e SciELO SP 2022 (PDF 22), ambos com a última página sem texto (ver `index.md`).
 
 ## Registro do motor (MTCC R38)
 
