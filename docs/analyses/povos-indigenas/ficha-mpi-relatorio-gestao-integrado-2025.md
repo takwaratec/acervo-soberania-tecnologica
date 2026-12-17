@@ -10,7 +10,7 @@ publico_alvo: "quem pesquisa demarcação, violência e condições de vida dos 
 escopo: "documento oficial de prestação de contas do MPI (2025)"
 licenca: "MPI — público"
 doi: sem-doi-registrado
-fonte_primaria: "Ministério dos Povos Indígenas, Relatório de Gestão Integrado 2025 — 84 p., PDF custodiado no lote LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1"
+fonte_primaria: "Ministério dos Povos Indígenas, Relatório de Gestão Integrado 2025 — 85 p. (84 com texto; a p. 85 é contracapa ilustrada sem texto), PDF custodiado no lote LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1"
 pacote_privado: "mtcc-povos-indigenas-atualizacao-20261216"
 motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1)"
 selo_documento: "SELO_mpi-relatorio-gestao-integrado-2025.pdf.json"
@@ -21,7 +21,7 @@ declaracao_ia: "produção assistida por inteligência artificial; conferência 
 
 ## O que a fonte é
 
-Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1` como `mpi-relatorio-gestao-integrado-2025.pdf`: **84 páginas**, 13640522 bytes, sha256 `bee4e05697bd978142ec6db77a6698a66f4193fcca5a3a89b6b65907f8e30ec9`, sem DOI registrado. É documento oficial de prestação de contas do MPI (2025). eixo demarcação/fundiário: o que a gestão executou em 2025.
+Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1` como `mpi-relatorio-gestao-integrado-2025.pdf`: **85 páginas** (84 com texto; a p. 85 é contracapa ilustrada sem texto), 13640522 bytes, sha256 `bee4e05697bd978142ec6db77a6698a66f4193fcca5a3a89b6b65907f8e30ec9`, sem DOI registrado. É documento oficial de prestação de contas do MPI (2025). eixo demarcação/fundiário: o que a gestão executou em 2025.
 
 ## O que a fonte sustenta
 
@@ -38,10 +38,11 @@ Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`
 
 - A contagem é textual, bloco a bloco; um dado pode tratar do tema sem usar a palavra.
 - Contagem de ocorrências não substitui a análise de seção; a peça que cita esta fonte registra o que foi efetivamente lido.
-- A página citada nas peças é a página do PDF, não a impressa quando as duas divergirem. Nos PDFs das páginas gov.br a paginação é a da impressão do navegador, não a da página publicada.
+- A página citada nas peças é a página do PDF, não a impressa quando as duas divergirem.
+- No lote, o campo `paginas` de LOTE/CUSTODIA/selos conta a última página **com texto** (aqui 84); o PDF tem 85 (a última é contracapa ilustrada, sem bloco de texto). Nos PDFs das páginas gov.br a paginação é a da impressão do navegador, não a da página publicada.
 
 ## Registro do motor (MTCC R38)
 
-Lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`, documento `mpi-relatorio-gestao-integrado-2025.pdf`, 84 páginas, 1764 blocos, 681 âncoras de corpo. Unidades: **1 ACEITA**, 595 REVISAR, 85 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_mpi-relatorio-gestao-integrado-2025.pdf.json` (delivery_id `5cf0e4f4f591cbe674dcfed50f21249e41f223d5a4c62aff7e5a60492f2e7636`).
+Lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`, documento `mpi-relatorio-gestao-integrado-2025.pdf`, 84 páginas com texto (PDF de 85), 1764 blocos, 681 âncoras de corpo. Unidades: **1 ACEITA**, 595 REVISAR, 85 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_mpi-relatorio-gestao-integrado-2025.pdf.json` (delivery_id `5cf0e4f4f591cbe674dcfed50f21249e41f223d5a4c62aff7e5a60492f2e7636`).
 
 Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-povos-indigenas-atualizacao-20261216/fontes/mpi-relatorio-gestao-integrado-2025/original.pdf`; sha256 do PDF `bee4e05697bd978142ec6db77a6698a66f4193fcca5a3a89b6b65907f8e30ec9`.

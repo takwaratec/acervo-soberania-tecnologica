@@ -76,6 +76,8 @@ Busca externa de 16/12/2026: 18 documentos novos custodiados em `_privado/govern
 - `ficha-scielo-apropriacao-expropriacao-terras-indigenas-sp.md` — Oliveira; Zanetti; Gomes (2022), terras indígenas em São Paulo.
 - `ficha-jaragua-cotidiano-cultura-resistencia.md` — Oliveira; Papali; Gomes (2021), TI Guarani do Pico do Jaraguá.
 
+**Nota sobre `paginas`:** no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`, o campo `paginas` de `LOTE.json`, `CUSTODIA.json` e dos selos conta a última página **com texto** (o extrator descarta blocos vazios). Em dois documentos isso difere do total físico do PDF: MPI RGI 2025 (PDF 85, última é contracapa ilustrada sem texto → lote 84) e SciELO SP 2022 (PDF 22, última em branco → lote 21). Nenhuma âncora nem citação usa página além do último texto; a divergência é de nomenclatura do campo, registrada pelo Teco r8/r9.
+
 **Lacunas que permanecem:** o número de "20 homologadas" confere com a série do MPI (13 até 2024 + 7 em 2025 = 20); o eixo indígena urbano tem dado oficial e estudos de caso em Brasília (Pajés) e São Paulo (Jaraguá), mas não tem Ceilândia; o CNDH segue sem custódia (403).
 
 ## Lacunas declaradas
