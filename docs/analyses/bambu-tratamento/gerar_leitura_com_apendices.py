@@ -71,7 +71,7 @@ def com_tabela_rolavel(html):
 def montar():
     bruto = open(os.path.join(GAVETA, PECA), encoding="utf-8").read()
     fm, corpo_peca = P.frontmatter(bruto)
-    refs = P.refmap(corpo_peca)
+    refs = P.bibliografia(corpo_peca)
 
     molde = open(P.MOLDE, encoding="utf-8").read()
     m_css = re.search(r"<style>(.*?)</style>", molde, re.S)
