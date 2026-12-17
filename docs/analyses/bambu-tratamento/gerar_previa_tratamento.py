@@ -64,29 +64,21 @@ def junta(linhas):
     return out
 
 
-CIT = re.compile(r"\{\{\[(\d+)\](\s*,\s*([^{}]+?))?\s*\}\}")
-REF = {}
+# A v13 cita no corpo em Autor-ano-página (ABNT autor-data), não mais em {{[n]}}. A prévia não
+# reescreve a citação: só a embrulha em <span class="cit"> para a mesma tipografia e para os checks.
+CIT = re.compile(
+    r"\(([A-ZÁÉÍÓÚÂÊÔÃÕÇ][^()]*?"
+    r"(?:,\s*(?:1[89]|20)\d\d[a-z]?|,\s*s\.\s*d\.)[^()]*)\)"
+)
 
 
-def md(md_txt, refs):
+def md(md_txt, refs=None):
     linhas = junta(md_txt.strip().split("\n"))
     out, i, n = [], 0, len(linhas)
 
     def render(t):
         t = inline(t)
-
-        def rep(m):
-            num = int(m.group(1))
-            pag = re.sub(r"\s+", " ", (m.group(3) or "").strip())
-            autor, ano = refs.get(num, ("?", "?"))
-            pag = re.sub(r"^\s*,\s*", "", pag)
-            if re.search(r"pp?\.\s*\d", pag):
-                return f' <span class="cit">({autor}, {ano}, {pag})</span>'
-            if pag:
-                return f' <span class="cit">({autor}, {ano}, ao que se refere {pag})</span>'
-            return f' <span class="cit">({autor}, {ano})</span>'
-
-        return CIT.sub(rep, t).replace('<span class="cit"> ', '<span class="cit">')
+        return CIT.sub(lambda m: f'<span class="cit">({m.group(1)})</span>', t)
 
     while i < n:
         s = linhas[i].strip()
@@ -193,24 +185,21 @@ def autores(bloco):
     return nome + (" et al." if len(partes) > 1 else "")
 
 
-def refmap(corpo):
-    refs = {}
-    for ln in corpo.split("\n"):
-        m = re.match(r"^\[(\d+)\]\s+(.*)$", ln.strip())
-        if not m:
-            continue
-        num, resto = int(m.group(1)), m.group(2)
-        anos = re.findall(r"\b(1[89]\d\d|20\d\d)\b", resto)
-        if not anos:
-            continue
-        refs[num] = (autores(resto.split("*")[0]), anos[0])
-    return refs
+def bibliografia(corpo):
+    """Entradas da seção Referências: um parágrafo ABNT por obra (a intro não conta)."""
+    i = corpo.find("## Referências")
+    if i < 0:
+        return []
+    j = corpo.find("\n## ", i + 5)
+    sec = corpo[i:j if j > 0 else len(corpo)]
+    paras = [p.strip() for p in re.split(r"\n\s*\n", sec) if p.strip()]
+    return [p for p in paras[2:] if not p.startswith("#")]
 
 
 def montar():
     bruto = open(FONTE_MD, encoding="utf-8").read()
     fm, corpo = frontmatter(bruto)
-    refs = refmap(corpo)
+    refs = bibliografia(corpo)
     if len(refs) < 10:
         raise SystemExit(f"ABORTADO: só {len(refs)} entradas de bibliografia lidas")
 
@@ -265,7 +254,7 @@ def montar():
         elif dentro:
             nav_html.append(f'<a class="lvl2" href="#{sid}">{H.escape(rot)}</a>')
 
-    n_cit = len(re.findall(r"\{\{\[\d+\]|\{\[\d+\]", corpo))
+    n_cit = len(CIT.findall(corpo))
     palavras = len(re.findall(r"[A-Za-zÀ-ÿ]{2,}", re.sub(r"`[^`]*`", " ", corpo)))
     titulo = fm.get("titulo", "Estado da arte")
     subtitulo = ("O que as obras reunidas medem sobre durabilidade, exposição, perdas por lixiviação "
@@ -299,7 +288,7 @@ main p.ref {{ text-indent:-1.4em; padding-left:1.4em; margin-bottom:.7rem; font-
 <main>
 <h1 id="abertura">{H.escape(titulo)}</h1>
 <p class="lead">{H.escape(subtitulo)}</p>
-<div class="chips"><span class="alerta">Em revisão documental · não homologado</span><span>{len(refs)} obras referenciadas</span><span>{n_cit} citações no texto</span><span>{f'{palavras:,}'.replace(',', '.')} palavras</span><span>versão {fm.get('versao','?')} do manuscrito</span></div>
+<div class="chips"><span class="alerta">Em revisão documental · não homologado</span><span>{len(refs)} obras referenciadas</span><span>{n_cit} citações no texto</span><span>{f'{palavras:,}'.replace(',', '.')} palavras</span><span>revisão de {fm.get('data_revisao','?')}</span></div>
 {chr(10).join(html_corpo)}
 </main></div>
 <script>
@@ -358,7 +347,7 @@ def validar_falhas(doc, med):
                 return nome
         return None
     sem_pag = [c for c in cits if forma(c) is None]
-    sem_ano = [c for c in cits if not re.search(r"(19|20)\d\d", c)]
+    sem_ano = [c for c in cits if not re.search(r"(?:(19|20)\d\d|s\.\s*d\.)", c)]
     sem_autor = [c for c in cits if not re.match(r"^[A-ZÁÉÍÓÚÂÊÔÃÕÇ]", c)]
     conta = {k: sum(1 for c in cits if forma(c) == k) for k in FORMA}
     chk("3. citação autor, ano e localização", bool(cits) and not sem_pag and not sem_ano and not sem_autor,
