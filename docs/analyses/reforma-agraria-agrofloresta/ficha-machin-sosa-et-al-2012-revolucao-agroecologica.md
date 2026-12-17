@@ -29,6 +29,12 @@ Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-20261217-R1` como `machi
 - O medido no lote: **1571 blocos** no crivo, **903 âncoras de corpo** (distribuição: {"fragmento": 608, "corpo": 903, "agradecimento": 3, "nao_analisavel": 9, "numeracao": 15, "legenda": 33}).
 - Unidades do motor: **19 ACEITA**, 813 REVISAR, 71 EXCLUÍDA (total 903).
 
+## Leitura (conferida por página)
+
+- O alcance do movimento. A experiência de massas do método Camponês a Camponês envolveu muito mais do que as 110 mil famílias participantes do Movimento Agroecológico que a viabilizaram [p. 17 e p. 92].
+- Crescimento do quadro. O número de camponeses promotores subiu de 1,6 mil (antes da transformação em Movimento, 2002) para 11.935 em 2008; facilitadores de menos de 500 para mais de três mil; coordenadores, de 14 para 170 [p. 92].
+- Gênero. Dados de 2007 citados no livro: a mulher cubana representa 46% da força de trabalho do país, 66% da capacidade técnica e profissional, 55,5% dos médicos e 70,1% do corpo docente [p. 129].
+
 ## Limites declarados
 
 - A contagem é textual, bloco a bloco; um dado pode tratar do tema sem usar a palavra.

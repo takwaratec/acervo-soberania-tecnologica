@@ -29,6 +29,12 @@ Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-20261217-R1` como `lopes
 - O medido no lote: **117 blocos** no crivo, **79 âncoras de corpo** (distribuição: {"nao_analisavel": 23, "fragmento": 9, "corpo": 79, "legenda": 5, "agradecimento": 1}).
 - Unidades do motor: **8 ACEITA**, 68 REVISAR, 3 EXCLUÍDA (total 79).
 
+## Leitura (conferida por página)
+
+- A experiência. Registro do Projeto Assentamentos Agroecológicos, conquista do MST no Extremo Sul da Bahia com apoio do NACE-PTECA, da ESALQ/USP [p. 2]; enriquecimento de 500 quintais produtivos com espécies nativas, em um total de 23 espécies diferentes, intercaladas com leguminosas herbáceas e produção de culturas anuais [p. 4].
+- Coordenadas do processo. O enriquecimento conta com a parceria do Núcleo de Estudos em Agroecologia no Extremo Sul da Bahia (NEA Extremo Sul), criado em 2017 [p. 4]; o projeto enfrenta, entre as adversidades, veranicos prolongados que causam perda de semeaduras e mortalidade de mudas [p. 3].
+- Conclusão dos autores. Os quintais produtivos "são muito mais que espaços de produção de alimentos, são espaço de vida, cultura, saber, simbologia e resistência"; sem políticas públicas que efetivem extensão rural agroecológica, educação do campo, financiamento, saneamento e habitação os processos de transição não se potencializam [p. 12].
+
 ## Limites declarados
 
 - A contagem é textual, bloco a bloco; um dado pode tratar do tema sem usar a palavra.

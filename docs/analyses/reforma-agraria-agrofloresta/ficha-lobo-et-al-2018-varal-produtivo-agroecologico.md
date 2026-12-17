@@ -29,6 +29,12 @@ Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-20261217-R1` como `lobo-
 - O medido no lote: **62 blocos** no crivo, **29 âncoras de corpo** (distribuição: {"nao_analisavel": 20, "corpo": 29, "fragmento": 10, "legenda": 2, "agradecimento": 1}).
 - Unidades do motor: **0 ACEITA**, 22 REVISAR, 7 EXCLUÍDA (total 29).
 
+## Leitura (conferida por página)
+
+- A ferramenta. O "Varal Produtivo Agroecológico" é apresentado como metodologia de construção participativa de conhecimento em assentamentos rurais do Sul da Bahia [p. 1].
+- Como operou. A construção coletiva permitiu discussões sobre consórcios e espaçamentos, e levou o grupo a estabelecer uma área de observação com plantio consociado de milho, feijão, amendoim, melancia, abóbora e mandioca, em três formas distintas de arranjo [p. 1 e p. 4].
+- O croqui. Sementes e manivas foram expostas no chão para que agricultores, agricultoras e técnicos visualizassem e definissem os arranjos e consórcios de culturas anuais [p. 5].
+
 ## Limites declarados
 
 - A contagem é textual, bloco a bloco; um dado pode tratar do tema sem usar a palavra.

@@ -29,6 +29,12 @@ Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-20261217-R1` como `nasci
 - O medido no lote: **66 blocos** no crivo, **31 âncoras de corpo** (distribuição: {"nao_analisavel": 20, "fragmento": 12, "corpo": 31, "legenda": 2, "agradecimento": 1}).
 - Unidades do motor: **0 ACEITA**, 22 REVISAR, 9 EXCLUÍDA (total 31).
 
+## Leitura (conferida por página)
+
+- O objeto. Avaliação e monitoramento do assentamento agroecológico Bela Manhã, o mais antigo das 16 áreas de abrangência do Projeto Assentamentos Agroecológicos, no Extremo Sul da Bahia, após 9 anos de acampamento [p. 1-2].
+- O método. Entrevistas com famílias de alguns Núcleos de Base (NBs) representativos, para levantar os cultivos [p. 3]; a Tabela 1 lista as culturas anuais de 4 NBs: as quatro principais são aipim, feijão, mandioca e milho; mandioca e aipim são mais rústicos e cultivados com mais frequência pela adaptabilidade à baixa fertilidade do solo [p. 4].
+- Mercado. Frutas anuais e semiperenes (abacaxi, melancia, maracujá e morango) destinam-se ao consumo do núcleo familiar e, em alguns casos, à comercialização; em feiras agroecológicas e da reforma agrária, cujo público é mais consciente, as variedades são valorizadas e aceitas [p. 5].
+
 ## Limites declarados
 
 - A contagem é textual, bloco a bloco; um dado pode tratar do tema sem usar a palavra.

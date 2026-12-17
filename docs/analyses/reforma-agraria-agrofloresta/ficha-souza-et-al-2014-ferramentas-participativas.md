@@ -29,6 +29,13 @@ Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-20261217-R1` como `souza
 - O medido no lote: **171 blocos** no crivo, **126 âncoras de corpo** (distribuição: {"nao_analisavel": 17, "corpo": 126, "fragmento": 27, "referencia": 1}).
 - Unidades do motor: **4 ACEITA**, 118 REVISAR, 4 EXCLUÍDA (total 126).
 
+## Leitura (conferida por página)
+
+- O objeto. Uso de ferramentas participativas na construção do conhecimento agroecológico nos assentamentos Pirituba e Sepé Tiarajú, estado de São Paulo [p. 1].
+- Premissa dos autores. O agronegócio, além de provocar a expulsão de agricultores, causa a extinção da biodiversidade e a contaminação do ambiente; a agricultura familiar é apresentada como contraponto, em suas diferentes formas de manejo [p. 2].
+- O Sepé Tiarajú. É um projeto de assentamento de desenvolvimento sustentável (PDS) que busca aliar reprodução socioeconômica das famílias e gestão sustentável dos recursos naturais, com termo de ajustamento de conduta (TAC) firmado entre instituições e agricultores; o assentamento tem 80 famílias, em quatro núcleos [p. 7].
+- Discussão final. O objetivo foi mudar a matriz tecnológica e dar maior participação aos agricultores como protagonistas; um dos maiores avanços foi o conhecimento adquirido pelos técnicos na relação com as famílias, por meio de diálogos contínuos [p. 11].
+
 ## Limites declarados
 
 - A contagem é textual, bloco a bloco; um dado pode tratar do tema sem usar a palavra.
