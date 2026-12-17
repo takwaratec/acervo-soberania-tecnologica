@@ -15,7 +15,7 @@ versao: 1
 data_revisao: 2026-12-08
 responsavel_curadoria: Fabio F. Resck
 assistencia_documental: "agente de IA, sujeito a revisao humana"
-gaveta: bambu-tratamento
+gaveta: bambu-tratamento-sustentavel
 frente: BAMBU-TRATAMENTO
 fonte_primaria: "7 paginas, com camada de texto, sem OCR; extracao integral pagina a pagina"
 pacote_fonte_privado: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2024-pimentel-tratamento-bi-oleo-bambu/original.pdf"

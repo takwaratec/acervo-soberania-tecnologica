@@ -15,7 +15,7 @@ versao: 1
 data_revisao: 2026-12-08
 responsavel_curadoria: Fabio F. Resck
 assistencia_documental: "agente de IA, sujeito a revisao humana"
-gaveta: bambu-tratamento
+gaveta: bambu-tratamento-sustentavel
 frente: BAMBU-TRATAMENTO
 fonte_primaria: "10 páginas, com camada de texto, sem OCR"
 pacote_fonte_privado: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/governanca-operacional/frente-t02/espelho/T02-E06-Arsyad-2020-woodj.pdf"

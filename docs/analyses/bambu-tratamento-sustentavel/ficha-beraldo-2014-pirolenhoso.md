@@ -15,7 +15,7 @@ versao: 2
 data_revisao: 2026-12-10
 responsavel_curadoria: Fabio F. Resck
 assistencia_documental: "agente de IA, sujeito a revisao humana"
-gaveta: bambu-tratamento
+gaveta: bambu-tratamento-sustentavel
 frente: BAMBU-TRATAMENTO
 fonte_primaria: "10 paginas, todas com camada de texto, sem aviso de OCR no SINAL.json"
 pacote_fonte_privado: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/revisao-89/2014-beraldo-matsuoka-pirolenhoso/original.pdf"
