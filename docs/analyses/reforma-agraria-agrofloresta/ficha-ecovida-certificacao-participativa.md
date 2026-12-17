@@ -23,7 +23,7 @@ declaracao_ia: "produção assistida por inteligência artificial; conferência 
 
 ## O que a fonte é
 
-Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` como `ecovida-certificacao-participativa.pdf`: **47 páginas com texto**, 1480926 bytes, sha256 `af1111a8c8538b559dd9bd6426b9a3234ba72f82e8b3a08d7bf8a8971f5b9e51`, sem DOI registrado. Reprocessamento R4 (2026-12-17) do binário rebaixado da web nesta rodada.
+Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` como `ecovida-certificacao-participativa.pdf`: **47 páginas com texto** (PDF de 48 páginas; a última não tem texto), 1480926 bytes, sha256 `af1111a8c8538b559dd9bd6426b9a3234ba72f82e8b3a08d7bf8a8971f5b9e51`, sem DOI registrado. Reprocessamento R4 (2026-12-17) do binário rebaixado da web nesta rodada.
 
 ## O que a fonte sustenta
 

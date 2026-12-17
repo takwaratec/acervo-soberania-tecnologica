@@ -10,7 +10,7 @@ publico_alvo: "quem pesquisa reforma agrária, acampamentos e a parcela sem cré
 escopo: "reprocessamento R4 (rastreio) de obra da gaveta reforma-agraria-agrofloresta; lote MTCC R38 de 2026-12-17"
 licenca: "nao-declarada-na-fonte"
 doi: sem-doi-registrado
-fonte_primaria: "Barreto et al. (2006) — Human pressure on the Brazilian Amazon forests (2006) — 85 p., PDF no lote LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1 (custódia local; sem recibo no Drive)"
+fonte_primaria: "Barreto et al. (2006) — Human pressure on the Brazilian Amazon forests — 85 p., PDF no lote LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1 (custódia local; sem recibo no Drive)"
 pacote_privado: "mtcc-reforma-agraria-rastreamento-20261217"
 motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1)"
 identificador: "FICHA-R4-barreto-2006-human-pressure-on-the-brazilian-amazon-forest"
@@ -23,7 +23,7 @@ declaracao_ia: "produção assistida por inteligência artificial; conferência 
 
 ## O que a fonte é
 
-Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` como `barreto-2006-human-pressure-on-the-brazilian-amazon-forest.pdf`: **85 páginas com texto**, 5468385 bytes, sha256 `80086e28adbea007a2a9a3188d2bf896071d459e715d68f9e64e2841f7cf87f8`, sem DOI registrado. Reprocessamento R4 (2026-12-17) do binário rebaixado da web nesta rodada.
+Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` como `barreto-2006-human-pressure-on-the-brazilian-amazon-forest.pdf`: **85 páginas com texto** (PDF de 86 páginas; a última não tem texto), 5468385 bytes, sha256 `80086e28adbea007a2a9a3188d2bf896071d459e715d68f9e64e2841f7cf87f8`, sem DOI registrado. Reprocessamento R4 (2026-12-17) do binário rebaixado da web nesta rodada.
 
 ## O que a fonte sustenta
 

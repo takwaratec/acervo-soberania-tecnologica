@@ -10,7 +10,7 @@ publico_alvo: "quem pesquisa reforma agrária, acampamentos e a parcela sem cré
 escopo: "reprocessamento R4 (rastreio) de obra da gaveta reforma-agraria-agrofloresta; lote MTCC R38 de 2026-12-17"
 licenca: "nao-declarada-na-fonte"
 doi: "10.5335/hdtv.20n.3.11602"
-fonte_primaria: "Gugliano, Hecktheuer & Gabriel (2021) — Espaços participativos no Projeto RECA (2021) — 19 p., PDF no lote LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1 (custódia local; sem recibo no Drive)"
+fonte_primaria: "Gugliano, Hecktheuer & Gabriel (2021) — Espaços participativos no Projeto RECA — 19 p., PDF no lote LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1 (custódia local; sem recibo no Drive)"
 pacote_privado: "mtcc-reforma-agraria-rastreamento-20261217"
 motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1)"
 identificador: "FICHA-R4-reca-gugliano-hecktheuer-gabriel-2021-espacos-participativos"
