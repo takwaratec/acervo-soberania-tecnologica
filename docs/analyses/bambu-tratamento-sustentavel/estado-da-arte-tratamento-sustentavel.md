@@ -185,7 +185,7 @@ durabilidade do tratamento" (p. 95). O resultado é negativo e está demonstrado
 **4.3 O único resultado positivo — e a madeira em que foi medido.** Em Arsyad et al. (2020), a madeira não
 tratada teve a maior perda de massa, **24,811%**, e a maior taxa de alimentação, **0,085 mg/cupim/dia**; a
 tratada ficou entre **5,012%** e **6,835%** e entre **0,031** e **0,040 mg/cupim/dia** (p. 7). A
-classificação por norma passou de "muito pouco resistente (classe V)" para "resistente (classe II)" (p. 7). A
+classificação por norma passou de muito pouco resistente (classe V) para resistente (classe II) (p. 7). A
 análise de variância diz que o vinagre tem efeito significativo sobre a mortalidade — F = **6611,220**; p =
 **0,000** —, enquanto a temperatura de pirólise — p = **0,087** — e a interação vinagre × temperatura — p =
 **0,381** — não têm (p. 5). O painel é de seringueira (p. 2). O leitor que quiser transferir esse número para
