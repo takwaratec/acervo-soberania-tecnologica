@@ -46,3 +46,20 @@ A busca local feita em 2026-12-17 (nomes e títulos em `~/Documents`, `~/pesquis
 ## 5. O que esta nota não prova
 
 A ausência de cópia local não prova que a obra não exista em lugar algum; prova apenas que não está nos caminhos varridos. As informações sobre disponibilidade nas editoras são as observadas na consulta de 2026-12-17 e podem mudar.
+
+## 6. Resolução (2026-12-17)
+
+Nenhuma das 17 passou pelo MTCC e nenhuma tem ficha R4. O que se decidiu para cada uma:
+
+- **7 não são obras**: 4 fichas de autor (Altieri, Gliessman, Götsch, Kageyama e Almeida), a organização REBRAF, a localidade de Ouro Preto do Oeste (RO) e a base PRODES Digital do INPE. Ficam como fichas de referência do Release 1, sem citação por página; não há documento a custodiar.
+- **9 obras distintas** (mais um slug duplicado, `manual-agroflorestal-amazonia`, que é o mesmo DUBOIS et al. 1996) foram procuradas em 2026-12-17 e **não foram adquiridas**:
+  - *Polanyi, A grande transformação* — obra comercial protegida por direitos autorais; não adquirida.
+  - *Kato (1998a; 1998b)* — duas teses de doutorado (Cuvillier; Universidade de Göttingen, 144 p. e 132 p.), à venda na editora Cuvillier; não achadas em `ediss.uni-goettingen.de`; o acervo da Embrapa só devolve dois resumos de uma página de outro artigo, que não as substituem.
+  - *Cochrane & Schulze (1998a; 1998b)* — Conservation Biology 12(5):948-950 e Biotropica 31(1):2-16; a editora Wiley responde com bloqueio.
+  - *Sorrensen (2000)* — Forest Ecology and Management 128:11-25; editora Elsevier bloqueada.
+  - *Kaimowitz & Angelsen (1998)* — relatório do CIFOR; os endereços do CIFOR e do Landscape Alliance respondem 403, o CGSpace traz só metadados e o archive.org não tem o título.
+  - *Dubois, Viana e Anderson (1996), Manual agroflorestal para a Amazônia* — a REBRAF está extinta; o Acervo ISA tem a catalogação do volume 1 sem PDF público.
+  - *UFRRJ, indicadores edáficos (Wanderson Henrique do Couto, 2010)* — o repositório RIMA/UFRRJ estava com certificado inválido e, depois, em manutenção na data; o espelho da UFV exige verificação anti-bot. Fica pendente até o repositório voltar.
+- O registro das tentativas (endereço e resultado) está em `TENTATIVAS_CUSTODIA.json`, no diretório privado `resolucao-17` da aquisição.
+
+Consequência: o corpus efetivo da gaveta é de **54 fichas R4, todas com leitura conferida**; estas 17 permanecem como referências existentes e não custodiadas, e só voltam a ser trabalhadas se houver documento.
