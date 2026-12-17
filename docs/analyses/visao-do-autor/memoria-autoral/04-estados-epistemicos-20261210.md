@@ -27,15 +27,15 @@ frente: MTCC-MEMORIA-AUTORAL
 | `NAO_OBTIDO` | procurado e não localizado; sustenta nada |
 | `NAO_VERIFICAVEL` | existe, mas o acesso está barrado por decisão ou por bloqueio; sustenta nada |
 
-**A regra, e é a razão de existir deste documento:** `NAO_LIDO`, `NAO_OBTIDO` e `NAO_VERIFICAVEL` **nunca contam como PASS**, e nenhum deles pode ser citado como se fosse fonte. Hoje são **17 de 56 unidades** nessa condição.
+**A regra, e é a razão de existir deste documento:** `NAO_LIDO`, `NAO_OBTIDO` e `NAO_VERIFICAVEL` **nunca contam como PASS**, e nenhum deles pode ser citado como se fosse fonte. Hoje são **17 de 58 unidades** nessa condição.
 
 ## 2. Os dez tipos documentais, e quantas unidades há em cada
 
 | Tipo | Unidades |
 |---|---|
-| `registro_historico` | 16 |
+| `registro_historico` | 17 |
 | `documento_institucional` | 24 |
-| `experiencia_empirica_autoral` | 5 |
+| `experiencia_empirica_autoral` | 6 |
 | `prototipo` | 0 |
 | `resultado_experimental` | 1 |
 | `pesquisa_academica_colaborativa` | 2 |
@@ -74,7 +74,7 @@ frente: MTCC-MEMORIA-AUTORAL
 | U18 | Vídeo de 2013 com a geração vegetal (espuma expansiva + res… | `registro_historico` | **NAO_OBTIDO** | 02 §3.2, §6 |
 | U19 | Vídeo do domo de 2018 | `registro_historico` | **NAO_OBTIDO** | 02 §3.4, §6 |
 | U20 | Depoimento do autor — 05/12/2026 (áudio transcrito) | `experiencia_empirica_autoral` | **LIDO_INTEGRAL** | 02 §3; 00 §3 |
-| U21 | Cúpula de 2012 no Rio de Janeiro | `experiencia_empirica_autoral` | **NAO_OBTIDO** | 02 §6 |
+| U21 | Cúpula de 2012 — Jacarepaguá, Rio de Janeiro, na Rio+20 | `experiencia_empirica_autoral` | **NAO_OBTIDO** | 02 §6 |
 | U22 | Projeto submetido ao Edital 41/RIFB — 16/11/2018 | `documento_institucional` | **LIDO_INTEGRAL** | 03 §2 (A) |
 | U23 | Relatório mensal LaPeCFaS — outubro/2018 | `registro_historico` | **LIDO_INTEGRAL** | 03 §3 (B) |
 | U24 | Relatório mensal LaPeCFaS — novembro/2018 | `registro_historico` | **LIDO_INTEGRAL** | 03 §3 (C) |
@@ -110,8 +110,10 @@ frente: MTCC-MEMORIA-AUTORAL
 | U54 | Relatório do Curso de Capacitação Básica do Manuseio do Bam… | `documento_institucional` | **LIDO_PARCIAL** | 2026-12-16 (transcrição local) |
 | U55 | Nota de abertura do curso e proposta SIEX 60015 — de 106 in… | `registro_historico` | **LIDO_PARCIAL** | 2026-12-16 |
 | U56 | Depoimento do autor — 17/12/2026: as quatro geodesicas têm … | `experiencia_empirica_autoral` | **LIDO_INTEGRAL** | 2026-12-17 (áudio transcrito) |
+| U57 | Depoimento do autor — 17/12/2026: a cúpula do Rio de Janeir… | `experiencia_empirica_autoral` | **LIDO_INTEGRAL** | 2026-12-17 (áudio transcrito) |
+| U58 | Aldeia Maracanã em 2012 — contexto verificado: casarão do D… | `registro_historico` | **LIDO_PARCIAL** | 2026-12-17 (web aberta; 8 URLs, títulos e descrições) |
 
-Totais por estado: LIDO_INTEGRAL **23** · LIDO_PARCIAL **16** · NAO_LIDO **4** · NAO_OBTIDO **12** · NAO_VERIFICAVEL **1** — soma **56**.
+Totais por estado: LIDO_INTEGRAL **24** · LIDO_PARCIAL **17** · NAO_LIDO **4** · NAO_OBTIDO **12** · NAO_VERIFICAVEL **1** — soma **58**.
 
 ## 4. Ficha por unidade
 
@@ -300,16 +302,17 @@ Cada unidade traz, em campos separados, **o que permite** e **o que não permite
 - **Não permite:** fidelidade literal da transcrição ao áudio: feita por modelo, não conferida por escuta humana
 - **Nota:** o documento marca a transcrição como não conferida por escuta humana; o estado LIDO_INTEGRAL refere-se ao texto transcrito, não ao áudio
 
-### U21 — Cúpula de 2012 no Rio de Janeiro
+### U21 — Cúpula de 2012 — Jacarepaguá, Rio de Janeiro, na Rio+20
 
 **Tipo:** `experiencia_empirica_autoral` · **Estado:** `NAO_OBTIDO` · **Registrado em:** 02 §6
 
-- **Permite afirmar:** nada. Esta unidade não sustenta nenhuma afirmação.
-- **Não permite:** a cidade
+- **Permite afirmar:** que, conforme o autor (U57), a cúpula foi em Jacarepaguá, na Rio+20, e depois levada à aldeia Maracanã
 - **Não permite:** a data por peça
+- **Não permite:** a data exata da montagem (dia)
+- **Não permite:** que a cidade ou o evento estejam em descrição de vídeo ou documento
 - **Tentativa:** busca de menção à cidade em descrições, títulos e documentos do corpus
 - **Comando registrado:** `NAO_REGISTRADO`
-- **Nota:** nenhuma fonte documental cita a cidade | 17/12/2026: o autor reafirma que a geodésica de 2012 é do Rio de Janeiro e que as três têm vídeo no YouTube (U56).
+- **Nota:** nenhuma fonte documental cita a cidade | 17/12/2026: o autor reafirma que a geodésica de 2012 é do Rio de Janeiro e que as três têm vídeo no YouTube (U56). | 17/12/2026: o autor declara lugar (Jacarepaguá), evento (Rio+20) e destino (aldeia Maracanã, cacique Afonso Apurinã; batismo 'Takwara Rapuy') — U57.
 
 ### U22 — Projeto submetido ao Edital 41/RIFB — 16/11/2018
 
@@ -678,9 +681,44 @@ Cada unidade traz, em campos separados, **o que permite** e **o que não permite
 - **Comando registrado:** `cone: transcrição de áudio do usuário (turno de 17/12/2026); busca yt-dlp não executada ainda`
 - **Nota:** Corrige U18 e U19: os vídeos existem, afirmados pelo autor. O que falta é localizar, baixar e custodiar. Sem isso, as afirmações sobre a existência ficam como declaração do autor, não como peça datada.
 
+### U57 — Depoimento do autor — 17/12/2026: a cúpula do Rio de Janeiro foi em Jacarepaguá, na Rio+20; levada à aldeia Maracanã, onde o conselho presidido pelo cacique Afonso Apurinã a recebeu; a vara passou de mão em mão e um ancião proferiu o veredito, traduzido por outro ancião — 'Você agora Takwara Rapuy'
+
+**Tipo:** `experiencia_empirica_autoral` · **Estado:** `LIDO_INTEGRAL` · **Registrado em:** 2026-12-17 (áudio transcrito)
+
+- **Permite afirmar:** que, conforme o autor (17/12/2026), a cúpula de 2012 foi montada em Jacarepaguá, no Rio de Janeiro, durante a Rio+20
+- **Permite afirmar:** que ela foi depois levada à aldeia Maracanã e apresentada ao conselho indígena presidido pelo cacique Afonso Apurinã, que o levou ao conselho
+- **Permite afirmar:** que, sentados os líderes em roda, a vara de bambu e as fotos do domo passaram pela mão de todos, e um ancião proferiu algumas palavras, traduzidas por outro ancião: 'Você agora Takwara Rapuy' — 'nós aceitamos a sua casa de branco como casa de índio'
+- **Permite afirmar:** que logo depois o autor foi embora e o conselho fez a conta: aceitou indenização e a ocupação perdeu a disputa
+- **Permite afirmar:** que a cidade e a ocasião da cúpula de 2012 deixam de ser 'sem fonte': são declaração do autor com lugar, evento e passagem nomeados
+- **Não permite:** o nome do ancião que proferiu o veredito nem o do ancião que traduziu — o depoimento e o relato público do autor (Takwara-Tech, Indigenas.md; bem-vindo.md §2) não os nomeiam; o relato anota que o tradutor seria professor de línguas indígenas, possivelmente numa universidade do Rio, sem nome
+- **Não permite:** a data exata (dia) da montagem em Jacarepaguá — o depoimento dá o evento (Rio+20, junho de 2012), não o dia
+- **Não permite:** que exista peça escrita que registre o batismo fora dos relatos do próprio autor
+- **Não permite:** que a cúpula de 2012 seja confirmada por descrição de vídeo: nenhuma descrição cita cidade nem evento (U21)
+- **Tentativa:** depoimento em áudio de 17/12/2026, transcrito; conferência contra o relato maior do autor (Takwara-Tech, Indigenas.md: a peça passou de mão em mão; um ancião a entregou a outro ancião que a devolveu e sentenciou 'Você agora Takwara Rapuy'; 'liderado por figuras como o cacique Afonso Apurinã') e contra a imprensa (MST-RJ 2012; Agência Pública 2013; El País/Cimi 2015); busca por nome de linguista indígena professor no Rio não identificou os anciãos
+- **Comando registrado:** `transcrição de áudio do usuário (turno de 17/12/2026)`
+- **Nota:** Corrigida em três rodadas em 17/12/2026: (1) 'Purimã' (transcrição de 'a Purinã/Purinam') → 'Afonso Apurinã', como o autor apontou; (2) o autor esclareceu que 'foi um ancião quem me batizou' e que Apurinã 'foi quem me abriu as portas para o conselho' — o batismo não é do cacique; (3) ordem do autor: 'vamos simplificar… citar só o cacique Apurinã, que me levou até o conselho, onde, depois das fotos e da vara de bambu passar pela mão de todos, um ancião proferiu algumas palavras e um outro ancião que nos recebeu traduziu'. A versão 'professor de línguas e dialetos indígenas, possivelmente da UFRJ' vem do relato do autor em Indigenas.md e é mantida só nas fichas (02, 04), não na peça em primeira pessoa. Reprodução corrigida do que o autor disse: 'Agora está com a rapua' é a transcrição de 'Você agora Takwara Rapuy'; 'fizeram uma conta' é a conta/indenização do conselho.
+
+### U58 — Aldeia Maracanã em 2012 — contexto verificado: casarão do Duque de Saxe, SPI 1910, Museu do Índio 1953-1977, ocupação 2006, Rio+20 jun/2012, manifestações 2013
+
+**Tipo:** `registro_historico` · **Estado:** `LIDO_PARCIAL` · **Registrado em:** 2026-12-17 (web aberta; 8 URLs, títulos e descrições)
+
+- **Permite afirmar:** que o prédio da aldeia é o antigo Museu do Índio, na Rua Mata Machado, Maracanã, Rio de Janeiro, casarão doado pelo Duque de Saxe à União (Projecto Colabora; Prefeitura do Rio)
+- **Permite afirmar:** que ali funcionaram o SPI (criado em 1910, Rondon) e o primeiro Museu do Índio (1953-1977) (Funai; Prefeitura do Rio)
+- **Permite afirmar:** que indígenas de várias etnias ocupam o prédio desde 2006 (Funai)
+- **Permite afirmar:** que em junho de 2012 a Rio+20 e a Cúpula dos Povos ocorreram no Rio e a aldeia resistia à desocupação (Agência Pública; IHU; Carta Capital)
+- **Permite afirmar:** que em fev./mar. 2013 houve manifestações públicas em defesa da aldeia (02/02/2013 em frente ao prédio; 16/03/2013 contra a privatização do complexo; 22/03/2013 em frente à ALERJ) (UOL; Agência Brasil; JB)
+- **Permite afirmar:** que o cacique Afonso Apurinã é nomeado na imprensa de 2012–2013 como liderança da aldeia e, no relato do próprio autor (Indigenas.md; bem-vindo.md §2), é quem comunica a proposta ao conselho e o leva ao conselho — 'ele quem me abriu as portas para o conselho'
+- **Não permite:** a data exata (dia) da montagem da cúpula na aldeia
+- **Não permite:** que exista peça escrita que registre o batismo fora dos relatos do autor — as fontes de imprensa não relatam o batismo
+- **Não permite:** que a aldeia tenha sido recebida em consulado: 'consulado indígena' é expressão do relato do autor (Indigenas.md) para o casarão; as fontes achadas citam o prédio do antigo Museu do Índio (casarão), não consulado
+- **Não permite:** o nome do ancião-linguista que batizou o autor
+- **Tentativa:** web aberta em 17/12/2026: buscas 'Aldeia Maracanã', 'casarão', 'Duque de Saxe', 'manifestação', 'Afonso Apurinã' (que aparece em MST-RJ 20/11/2012, Agência Pública 2013, El País/Cimi 2015)
+- **Comando registrado:** `web_search/curl sobre 8 URLs públicas (Projecto Colabora, Funai, Prefeitura do Rio, Agência Pública, IHU, Carta Capital, UOL, Agência Brasil, JB, piauí)`
+- **Nota:** Acrescenta o entorno verificável à U57. Afonso Apurinã: imprensa 2012–2013 (MST-RJ 20/11/2012; Agência Pública 2013; El País/Cimi 2015) e relato do autor (Indigenas.md; bem-vindo.md §2). O relato maior do autor (Indigenas.md) diz que a peça de bambu passou de mão em mão pela roda de líderes até o ancião, que a entregou a um professor de línguas e dialetos indígenas, possivelmente da UFRJ, e foi esse professor quem sentenciou o nome. O tipo 'registro_historico' é o único da taxonomia do contrato que cobre a imprensa sobre o prédio.
+
 ## 5. O que a classificação revela, e não estava declarado antes
 
-**5.1 — 17 de 56 unidades não sustentam nada.** U08, U09, U10, U12, U13, U14, U18, U19, U21, U31, U32, U33, U34, U35, U40, U41, U50. Elas estão no corpus e não são evidência de coisa alguma; o que fazem é **nomear o que falta**.
+**5.1 — 17 de 58 unidades não sustentam nada.** U08, U09, U10, U12, U13, U14, U18, U19, U21, U31, U32, U33, U34, U35, U40, U41, U50. Elas estão no corpus e não são evidência de coisa alguma; o que fazem é **nomear o que falta**.
 
 **5.2 — 6 unidades não têm comando registrado,** e o critério 5 pede o comando tentado: U10, U12, U14, U18, U19, U21.
 

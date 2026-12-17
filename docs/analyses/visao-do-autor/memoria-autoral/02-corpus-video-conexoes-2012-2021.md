@@ -104,7 +104,8 @@ Nenhuma linha desta tabela corrige documento do Acervo: elas corrigem **afirmaç
 |---|---|---|---|
 | "o domo de 10 m é de 2014 (Geranium)" | **afirmação do executor desta frente**, feita ao autor em relatório de sessão — não consta de nenhum documento do Acervo | há domo de **10 m em julho de 2012**, 120 varas, 5 pessoas, 2 h, sem ferramenta | `7UWw7zRl5mw`, descrição do vídeo |
 | "a montagem rápida é do sistema atual" | idem, mesma origem | a montagem rápida de 2012 era **epóxi**, e falhou em 15 dias | depoimento do autor, literal |
-| "o domo de 2012 é do Rio de Janeiro" | declaração do autor, sem peça | **nenhuma descrição cita cidade**; há oficina em Conceição do Rio Verde (MG) e domo de pátio sem lugar declarado | descrições dos vídeos |
+| "o domo de 2012 é do Rio de Janeiro" | declaração do autor | **nenhuma descrição cita cidade**; há oficina em Conceição do Rio Verde (MG) e domo de pátio sem lugar declarado | descrições dos vídeos |
+| "a cúpula de 2012 não tem cidade confirmada" | esta frente | o autor declara em 17/12/2026: montada em **Jacarepaguá, Rio de Janeiro, na Rio+20**; levada à **aldeia Maracanã**; o conselho indígena presidido pelo cacique **Afonso Apurinã** o recebeu e o levou ao conselho: a vara passou de mão em mão e **um ancião proferiu o veredito, traduzido por outro ancião — 'Você agora Takwara Rapuy'** (U57). Sem peça escrita que o diga: a confirmação viria do vídeo ou foto de 2012 | depoimento do autor, 17/12/2026 |
 
 O que o inventário anterior de fato diz sobre 2014 é outra coisa: uma **fotografia de conexão de 08/05/2014**. Fotografia de conexão em 2014 não é o domo de 10 m de 2014, e a confusão entre as duas foi minha — está registrada aqui para não se repetir.
 
@@ -112,7 +113,7 @@ O que o inventário anterior de fato diz sobre 2014 é outra coisa: uma **fotogr
 
 ## 6. O que continua sem confirmação
 
-- **A cúpula de 2012 no Rio de Janeiro** — o autor reafirmou em 17/12/2026 que a geodésica de 2012 é do Rio de Janeiro e que tem vídeo publicado (U56). Nenhuma descrição de vídeo cita a cidade: a cidade segue como **declaração do autor**, agora com a afirmação de que o vídeo pode confirmá-la — falta baixá-lo e ler o título/descrição.
+- **A cúpula de 2012 — lugar, evento e aldeia** — declarados pelo autor em 17/12/2026: montada em **Jacarepaguá, Rio de Janeiro, na Rio+20**; depois levada à **aldeia Maracanã**, apresentada ao conselho presidido pelo cacique **Afonso Apurinã**, que o levou ao conselho; a vara passou pela mão de todos e um ancião proferiu o veredito, traduzido por outro ancião — **"Você agora Takwara Rapuy"** (U57). O entorno da aldeia está verificado em fonte aberta (U58): o prédio é o antigo casarão do Duque de Saxe, sede do SPI (1910) e do primeiro Museu do Índio (1953–1977), ocupado desde 2006, e em 2013 houve manifestações públicas em sua defesa; o cacique Afonso Apurinã o levou ao conselho; o relato do autor (Takwara-Tech, Indigenas.md) registra um ancião proferindo o veredito e outro ancião o traduzindo, e anota que esse tradutor seria professor de línguas indígenas, possivelmente numa universidade do Rio — sem nomeá-lo; nenhuma fonte nomeia esses anciãos (imprensa 2012–2013; bem-vindo §2). Nenhuma descrição de vídeo cita cidade ou evento; a datação continua depoimento até a peça ser baixada e lida.
 - **Vídeo de 2013 com a geração vegetal** — existe no YouTube, por declaração do autor (U56); não baixado.
 - **Vídeo do domo de 2018** — existe no YouTube, por declaração do autor (U56); não baixado.
 - **Datação de 2013 e 2018** — por enquanto por depoimento; a data da página de cada vídeo existirá assim que eles forem baixados.
