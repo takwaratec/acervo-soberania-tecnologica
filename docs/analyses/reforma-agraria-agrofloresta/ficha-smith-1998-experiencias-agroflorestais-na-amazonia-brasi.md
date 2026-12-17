@@ -30,6 +30,13 @@ Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RECUPERADOS-20261217-R1`
 - O medido no lote: **796 blocos** no crivo, **589 âncoras de corpo** (distribuição: {"corpo": 589, "fragmento": 129, "numeracao": 68, "agradecimento": 1, "legenda": 8, "referencia": 1}).
 - Unidades do motor: **32 ACEITA**, 500 REVISAR, 57 EXCLUÍDA (total 589).
 
+## Leitura (conferida por página)
+
+- Por que agrofloresta pode desacelerar o desmatamento. Primeiro, estende o período de produção agrícola em áreas já desmatadas, reduzindo a necessidade de derrubar mais floresta; segundo, há evidência crescente de que a agrofloresta, sobretudo os sistemas modernos orientados a mercado, melhora o padrão de vida dos agricultores [p. 7].
+- Restrições apontadas. A maior parte da pesquisa pública em agrofloresta ainda é conduzida de cima para baixo, com arranjos concebidos por cientistas e pouca ou nenhuma participação dos agricultores locais; falta atenção a mercados existentes e potenciais, em parte pela escassez de economistas e especialistas de mercado [p. 8].
+- Mensagem final do estudo. A agrofloresta não é panaceia; com maior compromisso dos setores público e privado, pode começar a desempenhar papel importante na contenção do desmatamento e na melhoria dos meios de vida da Amazônia [p. 11].
+- Autores e origem. Nigel Smith, Jean Dubois, Dean Current, Ernst Lutz e Charles Clement; estudo do Pilot Program to Conserve the Brazilian Rain Forest, ligado ao World Bank, 1998 [p. 3-5].
+
 ## Limites declarados
 
 - A contagem é textual, bloco a bloco; um dado pode tratar do tema sem usar a palavra.

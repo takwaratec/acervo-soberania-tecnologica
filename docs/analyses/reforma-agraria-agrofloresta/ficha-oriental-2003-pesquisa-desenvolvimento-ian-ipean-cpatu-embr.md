@@ -30,6 +30,12 @@ Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` co
 - O medido no lote: **1385 blocos** no crivo, **529 âncoras de corpo** (distribuição: {"fragmento": 779, "corpo": 529, "numeracao": 65, "nao_analisavel": 12}).
 - Unidades do motor: **2 ACEITA**, 504 REVISAR, 23 EXCLUÍDA (total 529).
 
+## Leitura (conferida por página)
+
+- Linha sucessória da instituição. Sucessora do Instituto Agronômico do Norte (IAN, 1939-1962), passando pelo Instituto de Pesquisa e Experimentação Agropecuária do Norte (IPEAN, 1962-1976) e pelo Centro de Pesquisa Agropecuária do Trópico Úmido (CPATU, 1976-1994); Embrapa Amazônia Oriental a partir de 1994, uma das 39 unidades de pesquisa da Embrapa [p. 7].
+- O que é o volume. Balanço de pesquisa e desenvolvimento da unidade, com mais de seis décadas de trabalho na Amazônia, organizado por área: recursos naturais (clima, solo, vegetação), recursos genéticos, floresta (manejo florestal, reflorestamento, sistemas agroflorestais), produção vegetal, fitossanidade, produção pecuária e agroindústria [p. 1 e p. 3].
+- Sumário. Os sistemas agroflorestais são tratados no bloco de floresta, ao lado de manejo florestal e reflorestamento [p. 3].
+
 ## Limites declarados
 
 - A contagem é textual, bloco a bloco; um dado pode tratar do tema sem usar a palavra.

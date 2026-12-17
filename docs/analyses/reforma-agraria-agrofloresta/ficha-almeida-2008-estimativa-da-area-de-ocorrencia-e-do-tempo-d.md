@@ -30,6 +30,12 @@ Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RECUPERADOS-20261217-R1`
 - O medido no lote: **1855 blocos** no crivo, **1235 âncoras de corpo** (distribuição: {"fragmento": 437, "corpo": 1235, "numeracao": 121, "nao_analisavel": 18, "agradecimento": 1, "legenda": 37, "referencia": 6}).
 - Unidades do motor: **23 ACEITA**, 1138 REVISAR, 74 EXCLUÍDA (total 1235).
 
+## Leitura (conferida por página)
+
+- Tema. A vegetação secundária, formada pela regeneração natural de áreas desmatadas e depois abandonadas, tem funções na paisagem: fixação de carbono atmosférico, manutenção da biodiversidade e da conectividade entre remanescentes florestais e recuperação da fertilidade do solo, esta aproveitada em sistemas agrícolas de baixa tecnologia [p. 13].
+- Objetivo e método. Estimar a área e o tempo de permanência da vegetação secundária na Amazônia Legal Brasileira (AML) em 2006; amostragem estratificada pelo grau de desflorestamento nas 229 cenas LANDSAT-TM que recobrem a AML, desenhada para manter o erro da estimativa de área abaixo de 5%; 26 cenas selecionadas em quatro datas (1997, 2000, 2003 e 2006), em sete estratos conforme o percentual de desflorestamento (0-1%, 1-5%, 5-10%, 10-20%, 20-30%, 30-55% e mais de 55%) [p. 13].
+- O modelo. Regressão para estimar a área de vegetação secundária nas demais imagens, com variáveis independentes de desflorestamento, hidrografia (mapa do PRODES), estrutura agrária (IBGE) e áreas das unidades de conservação (IBAMA); R2 ajustado de 0,84, com coeficientes positivos para a proporção de hidrografia na imagem (2,055) e para a estrutura agrária [p. 13].
+
 ## Limites declarados
 
 - A contagem é textual, bloco a bloco; um dado pode tratar do tema sem usar a palavra.

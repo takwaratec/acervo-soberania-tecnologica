@@ -30,6 +30,13 @@ Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` co
 - O medido no lote: **51 blocos** no crivo, **21 âncoras de corpo** (distribuição: {"fragmento": 27, "corpo": 21, "numeracao": 2, "nao_analisavel": 1}).
 - Unidades do motor: **0 ACEITA**, 18 REVISAR, 3 EXCLUÍDA (total 21).
 
+## Leitura (conferida por página)
+
+- Premissa da obra. Uma das principais premissas da Embrapa Amazônia Oriental ao desenvolver nova tecnologia é que as práticas agrícolas tenham base sustentável: a inovação deve visar não só o aumento de produtividade e receitas adicionais ao produtor, mas também ser compatível com os cuidados do ambiente amazônico; apresenta o "Sistema Bragantino" [p. 14].
+- O ponto de partida histórico. Historicamente o sistema agrícola do Nordeste Paraense foi o itinerante, baseado no processo de derruba e queima da vegetação, responsável pela substituição quase que total da floresta primária pela atual capoeira [p. 18].
+- O que o volume traz. Caracterização da região e dos sistemas de produção em uso, considerações sobre alternativas de rotação e consórcios, etapas do trabalho, sugestões de adubação e calagem, e coeficientes técnicos [p. 16].
+- Identificação. Documentos 218, Embrapa Amazônia Oriental, novembro de 2005, ISSN 1517-2201; autoria de M. S. Cravo, J. Corteletti, O. L. Nogueira, T. J. Smyth e B. D. L. Souza [p. 1 e p. 18].
+
 ## Limites declarados
 
 - A contagem é textual, bloco a bloco; um dado pode tratar do tema sem usar a palavra.

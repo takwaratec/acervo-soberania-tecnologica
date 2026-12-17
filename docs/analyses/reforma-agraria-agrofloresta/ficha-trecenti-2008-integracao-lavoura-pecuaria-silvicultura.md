@@ -30,6 +30,13 @@ Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RECUPERADOS-20261217-R1`
 - O medido no lote: **1161 blocos** no crivo, **428 âncoras de corpo** (distribuição: {"fragmento": 612, "corpo": 428, "numeracao": 80, "nao_analisavel": 3, "legenda": 28, "referencia": 10}).
 - Unidades do motor: **3 ACEITA**, 398 REVISAR, 27 EXCLUÍDA (total 428).
 
+## Leitura (conferida por página)
+
+- O que é ILPF. A integração lavoura-pecuária-floresta otimiza o uso do solo, com produção de grãos em áreas de pastagem, e melhora a produtividade das pastagens pela renovação com aproveitamento da adubação residual da lavoura, maior ciclagem de nutrientes e incremento de matéria orgânica no solo; abre oportunidade de diversificar a renda, com o componente florestal gerando renda extra em madeira ou energia [p. 4].
+- Quem publica. Boletim técnico do Ministério da Agricultura, Pecuária e Abastecimento (MAPA), Brasília 2009, 54 p.; editores Ronaldo Trecenti, Maurício Carvalho de Oliveira, Günter Hass e Marcos de Matos Ramos [p. 2-3].
+- Condições de financiamento. Carência de até 2 anos para financiamentos destinados só à correção de solos e de até 3 anos para as outras possibilidades; prazos de 5 a 12 anos, até 5 anos apenas correção de solo, 8 anos para investimentos em solos, equipamentos e benfeitorias, e até 12 anos quando inclui o componente florestal; o agente financeiro exige projeto técnico detalhado [p. 55 (impressa 53)].
+- Itens financiáveis. Máquinas e equipamentos via PRODUSA ou MODERFROTA; adequação de solo, sementes e mudas para pastagem e construção e modernização de benfeitorias, entre outros [p. 54 (impressa 52)].
+
 ## Limites declarados
 
 - A contagem é textual, bloco a bloco; um dado pode tratar do tema sem usar a palavra.
