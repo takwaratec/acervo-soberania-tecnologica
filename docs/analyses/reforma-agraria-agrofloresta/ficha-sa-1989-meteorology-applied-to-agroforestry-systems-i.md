@@ -14,8 +14,8 @@ fonte_primaria: "SÁ, T. D. A. (1989) — 11 p., PDF no lote LOTE-MTCC-REFORMA-A
 pacote_privado: "mtcc-reforma-agraria-recuperados-20261217"
 motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-REFORMA-AGRARIA-RECUPERADOS-20261217-R1)"
 identificador: "FICHA-R4-sa-1989-meteorology-applied-to-agroforestry-systems-i"
-selo_id: "PENDENTE"
-selo_documento: "PENDENTE"
+selo_id: "36b8f1bd561a8a962da3ffee9c179ef2e533599f401ff266cc1a4f1ee5117340"
+selo_documento: "SELO_sa-1989-meteorology-applied-to-agroforestry-systems-i.pdf.json"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
 ---
 
@@ -40,6 +40,6 @@ Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RECUPERADOS-20261217-R1`
 
 ## Registro do motor (MTCC R38)
 
-Lote `LOTE-MTCC-REFORMA-AGRARIA-RECUPERADOS-20261217-R1`, documento `sa-1989-meteorology-applied-to-agroforestry-systems-i.pdf`, 11 páginas, 203 blocos, 93 âncoras de corpo. Unidades: **2 ACEITA**, 73 REVISAR, 18 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_sa-1989-meteorology-applied-to-agroforestry-systems-i.pdf.json` (delivery_id PENDENTE).
+Lote `LOTE-MTCC-REFORMA-AGRARIA-RECUPERADOS-20261217-R1`, documento `sa-1989-meteorology-applied-to-agroforestry-systems-i.pdf`, 11 páginas, 203 blocos, 93 âncoras de corpo. Unidades: **2 ACEITA**, 73 REVISAR, 18 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_sa-1989-meteorology-applied-to-agroforestry-systems-i.pdf.json` (delivery_id `36b8f1bd561a8a962da3ffee9c179ef2e533599f401ff266cc1a4f1ee5117340`).
 
 Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-reforma-agraria-recuperados-20261217/fontes/sa-1989-meteorology-applied-to-agroforestry-systems-i/original.pdf`; sha256 do PDF `dd626383eb072edc003f4bdef77749ec79615af5af44f6bae05dab7cd6d21097`.

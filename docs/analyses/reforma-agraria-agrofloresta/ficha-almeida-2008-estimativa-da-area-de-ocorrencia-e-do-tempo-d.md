@@ -14,8 +14,8 @@ fonte_primaria: "ALMEIDA, C. A. (2008) — 133 p., PDF no lote LOTE-MTCC-REFORMA
 pacote_privado: "mtcc-reforma-agraria-recuperados-20261217"
 motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-REFORMA-AGRARIA-RECUPERADOS-20261217-R1)"
 identificador: "FICHA-R4-almeida-2008-estimativa-da-area-de-ocorrencia-e-do-tempo-d"
-selo_id: "PENDENTE"
-selo_documento: "PENDENTE"
+selo_id: "68a09d00c1d75b4ac7fc95c8425282148952ac578b99e55f98b4b08a8461c4ff"
+selo_documento: "SELO_almeida-2008-estimativa-da-area-de-ocorrencia-e-do-tempo-d.pdf.json"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
 ---
 
@@ -40,6 +40,6 @@ Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RECUPERADOS-20261217-R1`
 
 ## Registro do motor (MTCC R38)
 
-Lote `LOTE-MTCC-REFORMA-AGRARIA-RECUPERADOS-20261217-R1`, documento `almeida-2008-estimativa-da-area-de-ocorrencia-e-do-tempo-d.pdf`, 133 páginas, 1855 blocos, 1235 âncoras de corpo. Unidades: **23 ACEITA**, 1138 REVISAR, 74 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_almeida-2008-estimativa-da-area-de-ocorrencia-e-do-tempo-d.pdf.json` (delivery_id PENDENTE).
+Lote `LOTE-MTCC-REFORMA-AGRARIA-RECUPERADOS-20261217-R1`, documento `almeida-2008-estimativa-da-area-de-ocorrencia-e-do-tempo-d.pdf`, 133 páginas, 1855 blocos, 1235 âncoras de corpo. Unidades: **23 ACEITA**, 1138 REVISAR, 74 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_almeida-2008-estimativa-da-area-de-ocorrencia-e-do-tempo-d.pdf.json` (delivery_id `68a09d00c1d75b4ac7fc95c8425282148952ac578b99e55f98b4b08a8461c4ff`).
 
 Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-reforma-agraria-recuperados-20261217/fontes/almeida-2008-estimativa-da-area-de-ocorrencia-e-do-tempo-d/original.pdf`; sha256 do PDF `6a4824e78ce50560440dda37a2495146dcaff45a8a03cb44ef4f72c6471edeaf`.

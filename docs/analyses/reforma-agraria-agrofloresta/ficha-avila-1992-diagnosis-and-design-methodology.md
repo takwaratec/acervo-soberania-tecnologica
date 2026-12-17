@@ -14,8 +14,8 @@ fonte_primaria: "ÁVILA, M.; MINAE, S. (1992) — 24 p., PDF no lote LOTE-MTCC-R
 pacote_privado: "mtcc-reforma-agraria-recuperados-20261217"
 motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-REFORMA-AGRARIA-RECUPERADOS-20261217-R1)"
 identificador: "FICHA-R4-avila-1992-diagnosis-and-design-methodology"
-selo_id: "PENDENTE"
-selo_documento: "PENDENTE"
+selo_id: "cc095f956a5acfd080d7e4ae5aed5857092e743120e8b9d62c37702b33fe764d"
+selo_documento: "SELO_avila-1992-diagnosis-and-design-methodology.pdf.json"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
 ---
 
@@ -47,6 +47,6 @@ Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RECUPERADOS-20261217-R1`
 
 ## Registro do motor (MTCC R38)
 
-Lote `LOTE-MTCC-REFORMA-AGRARIA-RECUPERADOS-20261217-R1`, documento `avila-1992-diagnosis-and-design-methodology.pdf`, 24 páginas, 562 blocos, 243 âncoras de corpo. Unidades: **5 ACEITA**, 221 REVISAR, 17 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_avila-1992-diagnosis-and-design-methodology.pdf.json` (delivery_id PENDENTE).
+Lote `LOTE-MTCC-REFORMA-AGRARIA-RECUPERADOS-20261217-R1`, documento `avila-1992-diagnosis-and-design-methodology.pdf`, 24 páginas, 562 blocos, 243 âncoras de corpo. Unidades: **5 ACEITA**, 221 REVISAR, 17 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_avila-1992-diagnosis-and-design-methodology.pdf.json` (delivery_id `cc095f956a5acfd080d7e4ae5aed5857092e743120e8b9d62c37702b33fe764d`).
 
 Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-reforma-agraria-recuperados-20261217/fontes/avila-1992-diagnosis-and-design-methodology/original.pdf`; sha256 do PDF `8f9f6e0ed6aebd780473c1ab8e1328e1c53961586739623b2037abb46f1ca8bf`.

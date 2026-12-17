@@ -14,8 +14,8 @@ fonte_primaria: "TRECENTI, R.; OLIVEIRA, M. C. de; HASS, G. (2008) — 56 p., PD
 pacote_privado: "mtcc-reforma-agraria-recuperados-20261217"
 motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-REFORMA-AGRARIA-RECUPERADOS-20261217-R1)"
 identificador: "FICHA-R4-trecenti-2008-integracao-lavoura-pecuaria-silvicultura"
-selo_id: "PENDENTE"
-selo_documento: "PENDENTE"
+selo_id: "8b53a71e3179ccbed6ac18b059a02702a63589bf27d72446fda84438a75ecc26"
+selo_documento: "SELO_trecenti-2008-integracao-lavoura-pecuaria-silvicultura.pdf.json"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
 ---
 
@@ -40,6 +40,6 @@ Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RECUPERADOS-20261217-R1`
 
 ## Registro do motor (MTCC R38)
 
-Lote `LOTE-MTCC-REFORMA-AGRARIA-RECUPERADOS-20261217-R1`, documento `trecenti-2008-integracao-lavoura-pecuaria-silvicultura.pdf`, 56 páginas, 1161 blocos, 428 âncoras de corpo. Unidades: **3 ACEITA**, 398 REVISAR, 27 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_trecenti-2008-integracao-lavoura-pecuaria-silvicultura.pdf.json` (delivery_id PENDENTE).
+Lote `LOTE-MTCC-REFORMA-AGRARIA-RECUPERADOS-20261217-R1`, documento `trecenti-2008-integracao-lavoura-pecuaria-silvicultura.pdf`, 56 páginas, 1161 blocos, 428 âncoras de corpo. Unidades: **3 ACEITA**, 398 REVISAR, 27 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_trecenti-2008-integracao-lavoura-pecuaria-silvicultura.pdf.json` (delivery_id `8b53a71e3179ccbed6ac18b059a02702a63589bf27d72446fda84438a75ecc26`).
 
 Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-reforma-agraria-recuperados-20261217/fontes/trecenti-2008-integracao-lavoura-pecuaria-silvicultura/original.pdf`; sha256 do PDF `a116d5628f72ca1b88e9f6cd35437ae239408dc9bc77d0dd2a020b99f38eefc3`.
