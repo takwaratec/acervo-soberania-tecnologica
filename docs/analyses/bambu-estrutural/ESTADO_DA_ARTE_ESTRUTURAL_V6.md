@@ -11,6 +11,7 @@ responsavel_curadoria: Fabio Takwara
 escopo: "100 fichas citadas na bibliografia (52 da v5 + 48 da coleção Advances in Bamboo Science) mais 2 obras externas não custodiadas"
 fichas_no_eixo: 128
 fontes_ancoradas: 100
+referencias: 102
 fidelidade_fontes: "100 das 100 com marca de conferência (52 da v5: 33 PASS, 17 REVISAO, 2 área vizinha; 48 Advances: 42 FIEL, 6 FIEL_COM_RESSALVA) · 2 externas não custodiadas"
 corpus_auditado: "88 fichas (TECO 2026-12-02, R0 e R1) + 48 fichas Advances (Teco 2026-12-17, 4 rodadas: 42 FIEL, 6 FIEL_COM_RESSALVA, 0 DIVERGE); ver conferencia/AUDITORIA_TECO_APLICADA_20261202.md e conferencia/AUDITORIA_TECO_BAMBUSCIENCE_20261217/ADJUDICACAO_E_ESTADO_FINAL.md"
 origem_lote: "coleção Advances in Bamboo Science (Elsevier), 254 artigos, 10 volumes; 54 classificados como estrutura; 5 duplicidades (3 na gaveta, 2 em tratamento); 48 fichados em 2026-12-17 (conferencia/LOTE_BAMBUSCIENCE_20261217.json)"
