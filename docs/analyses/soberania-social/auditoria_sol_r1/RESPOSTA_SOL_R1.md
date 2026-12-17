@@ -70,9 +70,15 @@ O índice de custódia do Drive recebeu os mesmos quatro rótulos corrigidos, co
 e identificadores preservados; o arquivo passou de sha256 `971f775a77afebac` para
 `f3bda77d778121ed`.
 
-Fica fora do escopo desta frente a ficha de Liese de `docs/analyses/bambu-tratamento/`,
-que ainda declara 1986 e depende da frente BAMBU-TRATAMENTO. A ficha do boro já está
-sem ano.
+**Fechamento (2026-12-17).** A frente BAMBU-TRATAMENTO corrigiu as duas fichas de
+Liese na PR #382 (merge `e1d80e83`): `ano: null`, nota de data dizendo que o ano não é
+declarado na fonte, `veiculo` = "não identificado na fonte" e texto distinguindo a
+Academy Lecture do IUFRO World Congress 1986, sobre "Research on Bamboo", da ocasião
+deste texto, posterior a 2001. O estado da arte v13 e a leitura pública daquela frente
+passaram a citar `Liese, s. d.`; os documentos de rodadas anteriores e os nomes dos
+arquivos custodiados mantêm o rótulo antigo como histórico. A ficha do boro já estava
+sem ano. Pendência F07 fechada. A frase do `BRIEF_SOL_R2.md` que diz que a ficha
+"continua com 1986" registra o estado em 2026-12-16 e fica superada por esta nota.
 
 ## Leitura de propagação
 
