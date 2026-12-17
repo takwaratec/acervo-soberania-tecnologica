@@ -1,0 +1,205 @@
+{
+ "schema": "MANIFESTO_FICHAS_SANEAMENTO_ACERVO_R1",
+ "gaveta": "analyses/saneamento",
+ "frente": "SANEAMENTO",
+ "data": "2026-12-17",
+ "total": 37,
+ "auditoria": {
+  "auditor": "Teco (Codex/Luna, gpt-6-luna)",
+  "rodada_final": "R16",
+  "veredito": "APROVADO",
+  "defeitos": 0,
+  "confirmacao": "R46 idêntica byte a byte (37/37 das 37 do pacote)",
+  "registro": "REGISTRO_CONFERENCIA_ESTADO_DA_ARTE_SANEAMENTO_20261205.json"
+ },
+ "origem": "ops/command-center/entrega-externa/saneamento-20261208/corpus/fichas (lab, main)",
+ "o_que_mudou": "apenas o cabeçalho YAML: tipo_documental ficha-leitura->ficha-cientifica (taxonomia do acervo); acrescentados estado_documental, responsavel_curadoria, frente, identificador, origem_ficha, ficha_original_sha256, adaptacao. Corpo preservado byte a byte.",
+ "adaptacao_autorizada_por": "FABIO_SOBERANO 2026-12-17 (audio: 'Frontmater autorizado.')",
+ "fichas": [
+  {
+   "arquivo": "04_FUNASA_2019_PNSR.md",
+   "sha256_original_auditado": "b677ec07b3828716c07622e3c4c8a36ac58a5fde92984860e46a3b27addc1e31",
+   "sha256_acervo": "0e5e93b5bd6f02e34532e340e34873e11fc32444b43eb7e805dbc88762b289d2"
+  },
+  {
+   "arquivo": "05_FUNASA_Manual_Boas_Praticas.md",
+   "sha256_original_auditado": "6e2d393fba9c4295e38744cfc7b2cdae638b27ad2fe9bdea630899d46b9da396",
+   "sha256_acervo": "1a60c3e421d61177a0d1fe2eba930b9107e169e12c159bb1d09bdcc201c53251"
+  },
+  {
+   "arquivo": "10_11606_d_18_2009_tde_12012010_140706.md",
+   "sha256_original_auditado": "05dc0e1ac24d87273f65ee7aab86f0fb633cc3cfa415a0942cecc83f81d5b9f7",
+   "sha256_acervo": "df4e8ed7e0291f5be0d95b600b6552deb3962a0a854544e8f2d2bf6d68b10383"
+  },
+  {
+   "arquivo": "10_11606_d_3_2008_tde_04092008_162340.md",
+   "sha256_original_auditado": "9da2583f1c9a24e30cc42c58958dda93537e96363283f1bed714ac89b9cd8cf2",
+   "sha256_acervo": "bf2fc863c46f382be9cc101f33bb06bc1e06e565e0b1ec754fdfb41baf2524cd"
+  },
+  {
+   "arquivo": "10_11606_d_96_2007_tde_18072007_095214.md",
+   "sha256_original_auditado": "af5342a2a7f1b3a27b2e28d26efea4cf5fcf9324d8e3cfd13a2617eb42684250",
+   "sha256_acervo": "4fb4d2cbba762d173dd4b69518d9f5a530cbf4772c8775da73558de51be470fd"
+  },
+  {
+   "arquivo": "10_11606_issn_1984_4867_v18i1p73_93.md",
+   "sha256_original_auditado": "1135b27571a421aa260df338c2c73f04d54a4a8a55eb6953e83db99dc7fa10ff",
+   "sha256_acervo": "162a44fe5e7e315b433b772da90cd57ea09d541b8450e0f91e6f679f3bb88753"
+  },
+  {
+   "arquivo": "10_11606_t_16_2016_tde_29022016_160455.md",
+   "sha256_original_auditado": "06eed51114e0ed8d50efa64449d45ec7e15613b349b38c2f569a5f70bb4ff8b6",
+   "sha256_acervo": "57c40e97e98e46f96e6d12b63cd534a57e02bf75611e227abfd063a5d963545e"
+  },
+  {
+   "arquivo": "10_11606_t_18_2025_tde_25112025_153454.md",
+   "sha256_original_auditado": "a243f1af8cf2d4b29114ae1154fb1b97d20e5c370fed19bd1d7d4501ef8b84e9",
+   "sha256_acervo": "3cab461fd8df44713cd961fd37d72c2a3819659af0187eb889cca82338d56a12"
+  },
+  {
+   "arquivo": "10_14210_tva_v26_19714.md",
+   "sha256_original_auditado": "d6447bd5c4c9f09f9538434b5aa203dbf3d265309544fb269675cd620c631135",
+   "sha256_acervo": "bce08769c1784c04852a398608634f9024b89fa104da6bd2d7809bfdfe071ae4"
+  },
+  {
+   "arquivo": "10_14295_holos_v15i2_9580.md",
+   "sha256_original_auditado": "a83bd0107f70a3c7b5d9b62c7e64b2bf73f0e5a724903231a8cdd4e4b94b0eee",
+   "sha256_acervo": "5a58690f4c606b6b21b79848f120b4a19d08f0776dea1689af33f6b6b4aba1b1"
+  },
+  {
+   "arquivo": "10_14393_ufu_di_2019_1316.md",
+   "sha256_original_auditado": "c79df4c3a34bb0201560fbd0e1fc5b450cd5013ba415d1bbfa140300d6ff4bae",
+   "sha256_acervo": "786411d9f18ed233937faecc7cdca97bc0e718c6a42be4e6ed7fce1154ba87e5"
+  },
+  {
+   "arquivo": "10_1590_1414_462x202199010455.md",
+   "sha256_original_auditado": "34eb37eda4bca3a62234c28f0a5dd01fc131b33af0cbb347b2c1b4b35de8ab74",
+   "sha256_acervo": "9efd162ea377e74d71b9f49e1b82ebabc89d66febd1ccd6522993cbd9d6d0823"
+  },
+  {
+   "arquivo": "10_17771_pucrio_acad_42539.md",
+   "sha256_original_auditado": "5fa88c6c18af6c741deae3f81bb1eaa96e4725d3647fd038a59c9c353228ef2a",
+   "sha256_acervo": "a01205de14d54240dc1d65bec8a6a5142593ca6382ef967ac23472b3331d7529"
+  },
+  {
+   "arquivo": "10_18472_cvt_18n3_2018_1372.md",
+   "sha256_original_auditado": "84b67bbc3539a503392544e24f797841ed07bd29d854976ceb3040e95e9da8b9",
+   "sha256_acervo": "2c4b2728e122fcbcf1f9955a09b93c15755613635b31bb0519243a859abb56ec"
+  },
+  {
+   "arquivo": "10_21680_2177_8396_2023v35n3id31350.md",
+   "sha256_original_auditado": "2816baa6dc1d8d858efe601f7458caff92a8e0fddb626d509a6618d7c26dbb06",
+   "sha256_acervo": "c68d4f474285a45e4fecf8990c908e1a57eec7ed2a18000acd18a3e0413d3f28"
+  },
+  {
+   "arquivo": "10_26512_2014_10_d_17394.md",
+   "sha256_original_auditado": "971b0812472b911b234106db1e61b0f0af6ec850029661246de03fad93f39a63",
+   "sha256_acervo": "cac9569c35e6e4e8486cd575647e51feb04f77561b9c458ad3e2f574f16ed6ab"
+  },
+  {
+   "arquivo": "10_26512_2017_tcc_18974.md",
+   "sha256_original_auditado": "63a1e05cb9c0b1281ef754b7bb58fb500358d2fe7d1c5422dfc63d2923293480",
+   "sha256_acervo": "2b7eccf0033fa7276170afa055c5cff0e6b72e1f8ce69a282cc55e95597bc379"
+  },
+  {
+   "arquivo": "10_26669_2448_4091_2026_621.md",
+   "sha256_original_auditado": "5630c43049cdaa64d420acf5dfcfa3fd934357d435b9f196339f53744ea0c8f0",
+   "sha256_acervo": "6c60a06b44e2531d652423f9e74cdd915e51f292ee793d0032f76d7ec3a93d86"
+  },
+  {
+   "arquivo": "10_31406_relap2022_v16_e202120.md",
+   "sha256_original_auditado": "7da5cc03b45a406d53e654ed0ad15651f64bc2fb32b02f2ea0a1f2b5ae5e4f70",
+   "sha256_acervo": "0b065de7e547a4537c030cb2a4808e3b430847eaf07296c7e1930c473c268f50"
+  },
+  {
+   "arquivo": "10_33448_rsd_v13i1_44738.md",
+   "sha256_original_auditado": "733d8a3e066d30e7a26ca46ac6e3adb4c8e0c13e813e1793cc3108f3d8cd0406",
+   "sha256_acervo": "84a1b495054312a2bdc3f05bba2a3188a871e86f9e8755fbf8666cd6e0393d77"
+  },
+  {
+   "arquivo": "10_34024_81kx9y61.md",
+   "sha256_original_auditado": "cab3e4c6908d0f8ca295d57b7a6c924fc63c59c89a85e6553aec1f7d24036758",
+   "sha256_acervo": "7f59830b76a43f27edf0f499d70f915beec722ab4f7fcacf4075a64b08074f8b"
+  },
+  {
+   "arquivo": "10_34024_rbecotur_2022_v15_12929.md",
+   "sha256_original_auditado": "fafa912785c0d8619ef5b3cf11f3153cf43dd3a9ef429d00a3d36bc5191d65c7",
+   "sha256_acervo": "0c5afd94db58e414aef2be71919ce4be3bf76f0128ceed617c22ab5dca592029"
+  },
+  {
+   "arquivo": "10_36659_dae_2022_029.md",
+   "sha256_original_auditado": "2ffaf047cc3fddcfeca35b9fe6d4d4124182b91f94b875ec456d2311f3c1429d",
+   "sha256_acervo": "52f1922bf188c5d5c34defc3668ed1ae0de36f3f7f0a450b1b476a6e93b9b876"
+  },
+  {
+   "arquivo": "10_37423_2023_edcl771.md",
+   "sha256_original_auditado": "0540885b44d1a8639b7576f6e02a35d9f19d8307e7de8532b9b41f7891a8f817",
+   "sha256_acervo": "40426224ff806e4c2b46c045ef89c9516f0bd1d2943f8d5532ee93cc830deb09"
+  },
+  {
+   "arquivo": "10_37423_230507778.md",
+   "sha256_original_auditado": "152eae62ed4d545b5c20328102e604c11e057f2e5ca8cc21b622b03a3acf56fa",
+   "sha256_acervo": "3af3be18ceecae6443512bb29d4b69aaf509efb0f12b026e990c9a417a5612af"
+  },
+  {
+   "arquivo": "10_46848_950034.md",
+   "sha256_original_auditado": "aef560ba7eff8e89ed5719b30911508a780611a5b0ff1423bc4cc1a1898cc72d",
+   "sha256_acervo": "10494463ab77cd236b74f4be29a8e70dc6384d379e7c6db9e678bee42821322f"
+  },
+  {
+   "arquivo": "10_5007_2177_5230_2024_e93037.md",
+   "sha256_original_auditado": "3c55face7efe3c1c589c68d80572815475736fc8697dce1a37cb94af781a4c97",
+   "sha256_acervo": "e49b12fd3a07b930680b35f0730949b107b99d5ef740368e569f571948d2aa79"
+  },
+  {
+   "arquivo": "10_51189_coneamb2023_21444.md",
+   "sha256_original_auditado": "391d943c71c311caece7f5cd201076b303b1db0678b778ef17779d44d0b76764",
+   "sha256_acervo": "c196acf3d07be32aa1892c39504ddd9576086f00875b8e70567fa0a298d05a4a"
+  },
+  {
+   "arquivo": "10_55449_conresol_7_24_i_030.md",
+   "sha256_original_auditado": "04494b9e2ebe65418173d2a3931deb94df3b2f7acebf114bf42359eee9f96ac0",
+   "sha256_acervo": "7f136faa242cc16999a7c2dacff1185da647336d713096f28fcfbb131dc06cd6"
+  },
+  {
+   "arquivo": "10_5894_rgci345.md",
+   "sha256_original_auditado": "6361ec18552a2a0c08cb8cbfd7b2a68afc49c13879dbfd245aaace13513e2438",
+   "sha256_acervo": "40991e1c6a6ab6375b0e651064da69a16afbd47718216091f2f5e6b588e13524"
+  },
+  {
+   "arquivo": "10_66205_mabra_v2i4_74.md",
+   "sha256_original_auditado": "74912bac2c5cdddc96276d064297c6e249bed3167f44a892499a703067856b78",
+   "sha256_acervo": "81b8dd727c4f5da229c1ce3807adaa7ce2ed736489bf1699a35410668f2312fd"
+  },
+  {
+   "arquivo": "10_9771_ccrh_v18i45_18542.md",
+   "sha256_original_auditado": "5f987d81bebfd5e873ab860aad4df11cb276b021699b5c439cf1cba60584e4a7",
+   "sha256_acervo": "02479de40a3261dc46fe4151561340f0abb1dd6818c798558569d13191b1accc"
+  },
+  {
+   "arquivo": "11_CONAMA_274_2000_Balneabilidade.md",
+   "sha256_original_auditado": "44272a61f88148a8960da439fbcfff92468fc8e2fb9d405a55c18e17b862ff10",
+   "sha256_acervo": "0420d6dd0f69cf48b9f5dc8a79ed9978c8be6dae1714f8549f8c7ebbe42ffa6c"
+  },
+  {
+   "arquivo": "pnsb-2008.md",
+   "sha256_original_auditado": "075688ad582a1519c4b15e280ac34e296410d8c07cd4da61832b281dd7256a0f",
+   "sha256_acervo": "ff3a3450ebc16350e99f77ed25cb092ade5543ac2a560750997425cf0df0b1a6"
+  },
+  {
+   "arquivo": "snis-ae-2022.md",
+   "sha256_original_auditado": "1a1ef6ed961a15770c95bfb24c024769e52b5e8ed9a88f693dd57de086d1a1a4",
+   "sha256_acervo": "78c2596734fc903970a2c052ca08b46bf054f94f102b25bdecd4090de572c448"
+  },
+  {
+   "arquivo": "trata-brasil-2022.md",
+   "sha256_original_auditado": "3b867e53777165c0ad101f202c5cdf4678bd9d923922989906bd95f2e1fefc93",
+   "sha256_acervo": "8d58a11282ea8decdb3e53e3f8c9744481d8e3650f03d5bdf915458afd0de6d4"
+  },
+  {
+   "arquivo": "trata-brasil-amazonia-legal-2025.md",
+   "sha256_original_auditado": "11b4eacb32555624a9ff1bbb79ed1214cd9fd6c2b72a9b6801a399d808a9d1f2",
+   "sha256_acervo": "d87095ca51e7aff23f3e5fc49710ea33cdacda197a5f32b173fc9cc4937b48db"
+  }
+ ]
+}

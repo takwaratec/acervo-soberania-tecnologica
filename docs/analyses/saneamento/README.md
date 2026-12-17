@@ -53,15 +53,19 @@ Nomear o que fica fora é o que impede a repetição do defeito de escopo:
 
 ## Estado honesto
 
-`SEM_FICHAS_MEDIDAS`. A gaveta nasce com este README e nenhuma ficha. Declarar cobertura que não
-existe seria inventar medição.
+**37 fichas de leitura em `fichas/`** — as obras citadas no documento `ESTADO_DA_ARTE_SANEAMENTO_20261205`
+do pacote de leitura externa (`entrega-externa/saneamento-20261208`), promovidas do laboratório em 2026-12-17.
+Cada uma é a ficha auditada pelo Teco (Codex/Luna, rodada R16 APROVADA, 0 defeitos; cópia idêntica à da R46):
+756 transcrições conferidas página a página contra os binários custodiados. O front matter foi adaptado
+à taxonomia do acervo (só o cabeçalho YAML mudou; o corpo é byte a byte o da ficha auditada) — sha256
+original e novo em `MANIFESTO_FICHAS.json`.
 
-O que existe hoje é **corpus medido, não ficha**: 95 obras distintas identificadas na varredura de
-2026-12-02, 39 com binário custodiado no Drive e 56 fora. A etapa vigente da frente é **custódia antes
-da produção de fichas** — nenhuma ficha nasce antes de o binário estar custodiado com hash conferido.
+A custódia do corpus: **97 obras custodiadas** em 98 da tabela (1 pendência de identidade,
+`10_1590_scielopreprints.17591`); as 37 fichas estão entre essas 97 custodiadas — não são soma, são
+subconjunto. O documento está na gaveta do laboratório (`ops/command-center/entrega-externa/...`), não
+aqui; este acervo recebe as fichas.
 
-**Limite declarado:** 42 das 95 obras não têm PDF no disco nem no Drive. Enquanto isso durar, o corpus
-não pode ser citado como "conferido na fonte" — apenas como "texto extraído, documento não custodiado".
+**Limite declarado:** fichas em `em-revisao-documental` — homologação é ato do soberano, não do agente.
 
 ## Como entra material aqui
 
