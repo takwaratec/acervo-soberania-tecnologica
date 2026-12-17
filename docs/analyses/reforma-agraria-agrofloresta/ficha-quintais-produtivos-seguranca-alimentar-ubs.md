@@ -24,10 +24,18 @@ declaracao_ia: "produção assistida por inteligência artificial; conferência 
 
 Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-20261217-R1` como `quintais-produtivos-seguranca-alimentar-ubs.pdf`: **143 páginas**, 4085908 bytes, sha256 `23bc7689fbc1f909f7f7a150b48d504d0ea893d9e9bfde39fe6027fb127cc64e`, DOI 10.36229/978-65-86127-78-2.cap.02. Reprocessamento R4 (2026-12-17) do binário já adquirido pela frente.
 
+**Autoria e ano**: FERREIRA, J. M. de P., 2020 [p. 19].
+
 ## O que a fonte sustenta
 
 - O medido no lote: **1927 blocos** no crivo, **1306 âncoras de corpo** (distribuição: {"fragmento": 292, "numeracao": 133, "corpo": 1306, "nao_analisavel": 160, "legenda": 36}).
 - Unidades do motor: **69 ACEITA**, 1183 REVISAR, 54 EXCLUÍDA (total 1306).
+
+## Leitura (conferida por página)
+
+- O capítulo. "Quintais produtivos: contribuição à segurança alimentar no assentamento Ubá, Santa Quitéria-Ceará", de Janaiára Maria de Paiva Ferreira, capítulo 2 de "Tópicos em Ciências Sociais — Volume 4" (Editora Poisson, Belo Horizonte, 2020) [p. 2 e p. 19].
+- Objetivo e definição. Analisar os quintais produtivos e sua contribuição para a segurança alimentar dos pequenos agricultores do assentamento Ubá; os quintais são sistema de produção de frutas, hortaliças e ervas medicinais voltado à alimentação da unidade familiar; procedimentos: revisão bibliográfica e pesquisa de campo [p. 19].
+- Composição do volume. O capítulo 1 do mesmo volume trata da conquista da terra no assentamento Ubá (Santa Quitéria-Ceará) [p. 4].
 
 ## Limites declarados
 

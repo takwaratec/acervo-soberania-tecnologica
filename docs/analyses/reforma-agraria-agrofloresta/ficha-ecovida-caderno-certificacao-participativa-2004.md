@@ -24,10 +24,18 @@ declaracao_ia: "produção assistida por inteligência artificial; conferência 
 
 Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-20261217-R1` como `ecovida-caderno-certificacao-participativa-2004.pdf`: **47 páginas com texto** (PDF de 48 páginas; a última não tem texto), 1480926 bytes, sha256 `af1111a8c8538b559dd9bd6426b9a3234ba72f82e8b3a08d7bf8a8971f5b9e51`, sem DOI registrado. Reprocessamento R4 (2026-12-17) do binário já adquirido pela frente.
 
+**Autoria e ano**: REDE ECOVIDA DE AGROECOLOGIA, 2004 [p. 2].
+
 ## O que a fonte sustenta
 
 - O medido no lote: **1331 blocos** no crivo, **388 âncoras de corpo** (distribuição: {"fragmento": 743, "agradecimento": 1, "corpo": 388, "numeracao": 199}).
 - Unidades do motor: **2 ACEITA**, 370 REVISAR, 16 EXCLUÍDA (total 388).
+
+## Leitura (conferida por página)
+
+- O caderno. "Caderno de Formação: certificação participativa de produtos ecológicos", Rede Ecovida de Agroecologia, Florianópolis, 2004, 48 p.; organização de Daniela de Oliveira e Luiz Carlos Rebelatto dos Santos [p. 2].
+- Apresentação. É a primeira versão oficial do caderno, resultado da sistematização de uma nova metodologia de certificação que a Rede Ecovida construía [p. 5].
+- Origem da certificação. O texto registra que a certificação não nasceu por exigência do mercado nem do governo: teve início no começo do século XX, na França, quando pequenos produtores de vinho quiseram diferenciar suas bebidas das feitas em escala industrial [p. 8].
 
 ## Limites declarados
 

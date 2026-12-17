@@ -24,10 +24,18 @@ declaracao_ia: "produção assistida por inteligência artificial; conferência 
 
 Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-20261217-R1` como `souza-schneider-2022-internalizacao-soberania-alimentar.pdf`: **34 páginas**, 697323 bytes, sha256 `e652806c2c06982a57969b2f9e6745ea7b6f518d3e034e98eaf5c6546139de66`, sem DOI registrado. Reprocessamento R4 (2026-12-17) do binário já adquirido pela frente.
 
+**Autoria e ano**: SOUZA, A. L. de; SCHNEIDER, S., 2022 [p. 1].
+
 ## O que a fonte sustenta
 
 - O medido no lote: **311 blocos** no crivo, **148 âncoras de corpo** (distribuição: {"fragmento": 46, "nao_analisavel": 38, "corpo": 148, "numeracao": 34, "referencia": 45}).
 - Unidades do motor: **13 ACEITA**, 128 REVISAR, 7 EXCLUÍDA (total 148).
+
+## Leitura (conferida por página)
+
+- O artigo. "Internalização da soberania alimentar: desafios do MST em construir caminhos alternativos", Revista Retratos de Assentamentos, v. 25, n. 2 (2022), DOI 10.25059/2527-2594/retratosdeassentamentos/2022.v25i2.497 [p. 1].
+- Objetivo e método. Analisar como o MST e os assentados assimiliam, internalizam e praticam a compreensão da soberania alimentar; abordagem qualitativa com revisão teórica, análise de documentos produzidos pelo MST e entrevistas semiestruturadas com 10 assentados da região Oeste do Paraná [p. 1-2].
+- Ponto de método. Os autores recusam o maniqueísmo "agronegócio versus agricultura familiar", argumentando que a disputa se desdobra em outros antagonismos, como produção para o mercado versus produção para o autoconsumo [p. 3].
 
 ## Limites declarados
 
