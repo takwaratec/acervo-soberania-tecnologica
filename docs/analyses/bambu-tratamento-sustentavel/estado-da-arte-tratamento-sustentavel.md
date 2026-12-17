@@ -10,7 +10,7 @@ fontes_custodiadas: 4
 obras_citadas: 4
 obras_academicas_e_tecnicas: 4
 fontes_legais_normativas_e_administrativas: 0
-tese: "as quatro obras descrevem processos de baixo custo, mas nenhuma demonstra contra a testemunha que o tratamento preserva o bambu; o que existe é parâmetro de processo e um resultado positivo medido em seringueira, não em bambu"
+tese: "as quatro obras descrevem processos simples, executáveis em bancada, mas nenhuma demonstra contra a testemunha que o tratamento preserva o bambu; o que existe é parâmetro de processo e um resultado positivo medido em seringueira, não em bambu"
 pergunta_de_ligacao: "quanto tempo essa peça dura na minha obra: a mesma pergunta da peça irmã, agora para o agente que se apresenta como menos agressivo"
 declaracao_ia: "texto composto pelo autor a partir das obras citadas, com cada número e cada página conferidos contra a fonte; a assistência de IA é declarada na nota final"
 ---
@@ -29,7 +29,7 @@ declaracao_ia: "texto composto pelo autor a partir das obras citadas, com cada n
 
 **A tese.** Quatro obras descrevem tratamentos de bambu feitos com agente de origem biológica ou renovável
 — imersão em ácido pirolenhoso aquecido, banho de óleo vegetal em dois tempos, vinagre de bambu pirolisado.
-Os processos são baratos e montáveis sem autoclave. Nenhum deles, porém, demonstra contra a testemunha que
+Os processos são executáveis em bancada; o de bi-óleo dispensa autoclave e se apresenta como barato (Pimentel, s. d., p. 3), e as demais obras não declaram custo. Nenhum deles, porém, demonstra contra a testemunha que
 preserva o bambu: dois dos quatro ensaios medem resultado nulo contra a testemunha, um mede resultado positivo em madeira
 de seringueira — não em bambu — e o quarto não chega a medir eficácia.
 
@@ -281,7 +281,7 @@ exposição do aplicador.
 
 **7.1 O que se pode afirmar.**
 
-- Os quatro processos são executáveis em bancada, com equipamento simples e à pressão atmosférica; o de
+- Os quatro processos são executáveis em bancada, com equipamento de bancada e à pressão atmosférica; o de
   bi-óleo, sem autoclave nem vácuo aplicado (Pimentel, s. d., p. 3); o de vinagre, com um forno de
   laboratório (Arsyad et al., 2020, p. 642).
 - O resultado brasileiro é nulo quanto à preservação: em Beraldo, a testemunha não perdeu massa em 16

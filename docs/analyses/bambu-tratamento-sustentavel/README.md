@@ -51,7 +51,7 @@ Tratamento com pirolenhoso muda de pergunta. Num preservante industrial, a pergu
 ## O estado da arte
 
 [`estado-da-arte-tratamento-sustentavel.md`](estado-da-arte-tratamento-sustentavel.md) é a peça da gaveta,
-escrita a partir das quatro fichas. A tese é que os quatro processos são viáveis e baratos, mas nenhum
+escrita a partir das quatro fichas. A tese é que os quatro processos são executáveis em bancada, mas nenhum
 demonstra contra a testemunha que preserva o bambu: os dois ensaios brasileiros medem resultado nulo (fungo e
 broca), o resultado positivo foi medido em seringueira, e o relatório de bi-óleo é proposta de método. A peça
 tem oito partes e glossário para leitor leigo.
