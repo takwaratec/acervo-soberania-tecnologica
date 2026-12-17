@@ -55,7 +55,7 @@ A síntese que se pode fazer é esta: o indígena urbano deixa de ser invisível
 
 ## O que a peça recusa afirmar
 
-**Não afirma nexo causal entre a falta de conclusão demarcatória e o deslocamento urbano ou a violência.** As fontes registram estoque de terras paradas, população fora das terras e casos de violência; a relação entre esses dados é leitura das fontes (o CIMI a formula sobre a morosidade), não medição causal.
+**Não afirma nexo causal entre a falta de conclusão demarcatória e o deslocamento urbano ou a violência.** As fontes registram estoque de terras paradas, população fora das terras e casos de violência; a relação entre esses dados não é medida por nenhuma delas e a peça não a afirma.
 
 **Não afirma que o governo não demarcou nada.** A série da FUNAI e do MPI registra vinte homologações desde 2023, com cerca de dois milhões e meio de hectares, e dezenas de declarações, delimitações e reservas. A série registra, de um lado, o estoque parado — 897 terras pendentes em 2025 e 149 estudos em andamento em 2024 — e, de outro, o fluxo de atos concluídos em cada ano. Os números medem coisas distintas e o texto não os soma nem os compara como taxa.
 
