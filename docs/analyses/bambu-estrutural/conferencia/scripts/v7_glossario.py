@@ -11,7 +11,7 @@ GLOSS = r"""
 
 **Aderência (bond stress).** Tensão que se opõe ao escorregamento entre a armadura e o concreto que a envolve.
 Unidade: MPa. Se a aderência falha antes do concreto, a armadura não trabalha. Neste corpus: 3,12 a 7,19 MPa em
-tiras de bambu Navarro (2011, p. 51).
+tiras de bambu (Navarro, 2011, p. 51).
 
 **Anisotropia.** Propriedade de um material que tem comportamento diferente conforme a direção em que se mede. A
 madeira e o bambu são fortemente anisotrópicos: a resistência ao longo das fibras é dezenas de vezes maior que a
@@ -19,7 +19,7 @@ resistência transversal. Consequência: todo número de material anisotrópico 
 
 **Compressão paralela às fibras.** Esforço que aperta a peça no sentido do comprimento das fibras. Unidade: MPa.
 No bambu, é tipicamente a propriedade de referência do projeto. Neste corpus: 70,3 MPa sem nó e 63,4 MPa com nó
-em ripa de *D. giganteus* Pereira (2012, p. 104).
+em ripa de *D. giganteus* (Pereira, 2012, p. 104).
 
 **Compressão perpendicular.** Esforço que aperta a peça atravessando as fibras, como no caso de uma viga que se apoia sobre outra. Muito menor que a paralela. Neste corpus: 1,4 MPa, e **só com o entrenó preenchido**
 Marçal (2018, p. 116).
@@ -34,15 +34,15 @@ Krause (2009, p. 110–112).
 **Flambagem.** Perda de estabilidade de uma peça esbelta sob compressão: ela encurva e colapsa muito antes de o
 material atingir a resistência. Unidade de carga: kN. A fórmula de Euler prevê a carga crítica em função de
 rigidez e comprimento. Neste corpus, a fórmula errou por −14% e por +33% em dois corpos de prova do mesmo
-comprimento Sánchez Cruz (2002, p. 98 e 104).
+comprimento (Sánchez Cruz, 2002, p. 98 e 104).
 
 **Fluência.** Deformação lenta ao longo do tempo, sob carga constante. Relevante em estruturas de bambu, sobretudo
 sob umidade alta.
 
 **Módulo de elasticidade (MOE, E).** Rigidez do material na fase elástica: quanta tensão é precisa para produzir
 uma unidade de deformação. Unidade: GPa (1 GPa = 1.000 MPa). Quanto maior, menos a peça se deforma. Neste corpus:
-8,28 a 10,81 GPa no módulo **dinâmico** de três espécies Rosa (2005, p. 67), e 18,3
-a 24,6 GPa no módulo **estático** de *Dendrocalamus* Azadeh (2018, p. 127).
+8,28 a 10,81 GPa no módulo **dinâmico** de três espécies (Rosa, 2005, p. 67), e 18,3
+a 24,6 GPa no módulo **estático** de *Dendrocalamus* (Azadeh, 2018, p. 127).
 
 **Módulo de ruptura (MOR).** Tensão máxima de flexão que a peça suporta antes de romper. Unidade: MPa. Não é uma
 propriedade pura do material: depende da seção e do esquema de ensaio.
@@ -63,14 +63,14 @@ liberada, kJ/m²). Neste corpus: K_IIC = 2,12 ± 0,15 MPa·m^0,5 e G_IIC = 0,45 
 Rusinque Guatibonza (2009, p. 60).
 
 **Torção.** Esforço que gira uma seção em relação à outra, como o que um cabo de chave de fenda faz. Unidade de
-momento: kN·mm. Neste corpus: 445 a 800 kN·mm em colmo inteiro Kravtsova (2011, p. 83–89).
+momento: kN·mm. Neste corpus: 445 a 800 kN·mm em colmo inteiro (Kravtsova, 2011, p. 83–89).
 
 ## B. Estados, modos e teoria de fratura
 
 **Modo I, II e III de fratura.** Três formas clássicas de a trinca se abrir: I = abertura perpendicular ao plano
 (a "tração" da trinca); II = deslizamento no plano, no sentido do carregamento; III = rasgamento fora do plano.
 **K_IC** é a tenacidade em modo I. Este corpus mostra que, no bambu, o modo I **não se realiza** como previsto: a
-trinca desvia e corre paralela às fibras Rusinque Guatibonza (2009, p. 55 e 62).
+trinca desvia e corre paralela às fibras (Rusinque Guatibonza, 2009, p. 55 e 62).
 
 **Cisalhamento interlaminar.** Deslizamento entre camadas de fibra. É o modo de ruptura típico das ligações em
 bambu laminado (tipo 3, "rasgamento"), e o que governa a carga de 10 kN do nó
@@ -109,7 +109,7 @@ começa a ocupar os vazios. Acima dele, o material praticamente não incha nem g
 
 **Tensões admissíveis.** Método de projeto em que se compara a tensão solicitante a uma fração da resistência:
 σ_adm = f_último / FS. Mais simples que estados limites e mais conservador. É o método da ISO 22156 e da norma
-equatoriana Trujillo (2025, p. 31) Morán Ubidia (2016, p. 39).
+equatoriana (Trujillo, 2025, p. 31; Morán Ubidia, 2016, p. 39).
 
 **Estados limites.** Método de projeto que separa duas verificações: **último** (ruptura ou instabilidade: a estrutura não cai) e **de serviço** (deformação e vibração: a estrutura não incomoda). Usa coeficientes parciais
 de majoração das ações e de minoração da resistência. O manual da ISO declara que o bambu **ainda não tem dados**
@@ -120,7 +120,7 @@ de bambu, o **percentil 5**, ou seja, o valor abaixo do qual ficam só 5% dos re
 média, e não é um valor de projeto: para chegar ao valor de cálculo, ainda se divide por um coeficiente.
 
 **Percentil 5.** Numa série de ensaios ordenada, o valor que deixa 5% dos resultados abaixo dele. A norma
-equatoriana exige no mínimo **20 ensaios** para estimá-lo Morán Ubidia (2016, p. 39); a ISO
+equatoriana exige no mínimo **20 ensaios** para estimá-lo (Morán Ubidia, 2016, p. 39); a ISO
 recomenda **30 corpos de prova** por ensaio, por classe
 Trujillo (2025, p. 32).
 
@@ -131,7 +131,7 @@ sobre a peça que está na sua frente.
 
 **Fator de segurança (FS).** Número pelo qual se divide a resistência para obter a tensão admissível. Quanto mais
 variável o material, maior o FS. A ISO usa **FS = 2** no comportamento longitudinal e **FS = 4** onde há
-fendilhamento Trujillo (2025, p. 31–32).
+fendilhamento (Trujillo, 2025, p. 31–32).
 
 **Esbeltez (λ).** Relação entre o comprimento da peça e a sua menor dimensão transversal (λ = L/i, onde i é o raio
 de giração). Quanto maior, mais a peça flamba. A norma equatoriana proíbe λ acima de **150** em colunas
@@ -144,7 +144,7 @@ Trujillo (2025, p. 35).
 
 **Entrenó (internó) e nó.** O nó é o diafragma transversal que interrompe o colmo; o entrenó é o trecho de parede
 lisa entre dois nós. As propriedades mudam de um para o outro, e o comprimento do entrenó é máximo na região
-central do colmo Ghavami (2003, p. 5).
+central do colmo (Ghavami, 2003, p. 5).
 
 ## E. Produtos de bambu engenheirado
 
@@ -158,7 +158,7 @@ Alves (2025, p. 381).
 
 **Bambu densificado.** Colmo aquecido e prensado até fechar os vazios e reduzir a espessura da parede. Ganha
 resistência (MOR de 170 para até 312 MPa) e perde estabilidade dimensional (quatro ciclos de estabilização contra
-um) "Sá (2022, p. 59 e 66).
+um; Sá, 2022, p. 59 e 66).
 
 **Compósito cimentício com bambu.** Mistura de fibra, partícula ou cinza de bambu em matriz de cimento ou
 argamassa. Neste corpus, medido em argamassa Mendonça (2018) e em bioconcreto
@@ -177,18 +177,18 @@ de **estrutura**: numa obra real, ligações e atrito dominam.
 
 **Frequência natural (f).** Frequência em que a estrutura vibra livremente. Unidade: Hz (ciclos por segundo). Cai
 quando a estrutura é mais flexível. Neste corpus: 8,28 a 11,25 Hz em segmentos de bambu, contra 20,5 Hz do aço na
-mesma geometria Rosa (2005, p. 67).
+mesma geometria (Rosa, 2005, p. 67).
 
 **Modo de vibração.** Forma característica de deformação associada a uma frequência. O 1º modo é a forma mais
 simples (uma curva só); o 2º tem duas curvas, e assim por diante.
 
 **Módulo dinâmico (E_din).** Módulo de elasticidade obtido por vibração, não por ensaio estático. Costuma ser
 maior que o estático, porque a vibração é rápida demais para a fluência atuar. Neste corpus: razão E_din/E_est de
-0,91 a 1,15 Rosa (2005, p. 71).
+0,91 a 1,15 (Rosa, 2005, p. 71).
 
 **Deriva (drift).** Deslocamento horizontal relativo entre dois pavimentos consecutivos, dividido pela altura do
 pavimento. Adimensional, expressa em "por mil". É o critério de desempenho sísmico mais usado. Neste corpus:
-7,6 por mil num modelo misto bambu-concreto — admissível para bambu ou madeira (limite de 10 por mil), acima do limite de 7 por mil para concreto armado na norma peruana que o autor adota Alvarez (2014, p. 110; PDF p. 12).
+7,6 por mil num modelo misto bambu-concreto — admissível para bambu ou madeira (limite de 10 por mil), acima do limite de 7 por mil para concreto armado na norma peruana que o autor adota (Alvarez, 2014, p. 110; PDF p. 12).
 
 **Distorção de pavimento.** A deriva propriamente dita. Medir "deslocamento relativo" e converter por cálculo é
 diferente de medir distorção diretamente, e a diferença importa quando o resultado fica perto do limite.
@@ -224,18 +224,18 @@ Não é medida de material, é medida de processo, e nenhuma das 100 obras custo
 **Idade de corte.** Idade em que o colmo tem a maturidade certa para uso estrutural. Abaixo dela, o colmo ainda não
 fechou as fibras; acima, começa a ficar quebradiço. Neste corpus: **4 a 6 anos**, com maturidade entre 4 e 5
 Botero Cortés (2006, p. 25). O manual de 1981 exige 3 anos ou mais para estrutura
-permanente Hidalgo López (1981, p. 7).
+permanente (Hidalgo López, 1981, p. 7).
 
 **Produtividade do guadual.** Número de colmos que uma touceira produz por hectare por ano. Neste corpus: 1.200 a
-1.350 colmos/ha/ano para *G. angustifolia* Botero Cortés (2006, p. 25).
+1.350 colmos/ha/ano para *G. angustifolia* (Botero Cortés, 2006, p. 25).
 
 **Entresaca.** Corte seletivo de parte dos colmos, preservando a touceira. Neste corpus: no máximo 50% dos colmos
-comerciais, a cada 12 a 18 meses Botero Cortés (2006, p. 25).
+comerciais, a cada 12 a 18 meses (Botero Cortés, 2006, p. 25).
 
 **Fissura longitudinal.** Trinca que corre ao longo das fibras do colmo, típica de furos e de secagem rápida. É o defeito que mais compromete ligações: retira 70% a 75% do torque de uma seção
 Kravtsova (2011, p. 83–89).
 
 **Conicidade.** Redução gradual do diâmetro do colmo ao longo do comprimento. A norma equatoriana tabela desvio
-máximo de conicidade por trecho Morán Ubidia (2016, p. 41).
+máximo de conicidade por trecho (Morán Ubidia, 2016, p. 41).
 
 """
