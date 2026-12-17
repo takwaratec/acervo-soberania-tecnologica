@@ -27,14 +27,14 @@ frente: MTCC-MEMORIA-AUTORAL
 | `NAO_OBTIDO` | procurado e não localizado; sustenta nada |
 | `NAO_VERIFICAVEL` | existe, mas o acesso está barrado por decisão ou por bloqueio; sustenta nada |
 
-**A regra, e é a razão de existir deste documento:** `NAO_LIDO`, `NAO_OBTIDO` e `NAO_VERIFICAVEL` **nunca contam como PASS**, e nenhum deles pode ser citado como se fosse fonte. Hoje são **16 de 47 unidades** nessa condição.
+**A regra, e é a razão de existir deste documento:** `NAO_LIDO`, `NAO_OBTIDO` e `NAO_VERIFICAVEL` **nunca contam como PASS**, e nenhum deles pode ser citado como se fosse fonte. Hoje são **17 de 50 unidades** nessa condição.
 
 ## 2. Os dez tipos documentais, e quantas unidades há em cada
 
 | Tipo | Unidades |
 |---|---|
 | `registro_historico` | 15 |
-| `documento_institucional` | 17 |
+| `documento_institucional` | 20 |
 | `experiencia_empirica_autoral` | 4 |
 | `prototipo` | 0 |
 | `resultado_experimental` | 1 |
@@ -101,8 +101,11 @@ frente: MTCC-MEMORIA-AUTORAL
 | U45 | Cartaz da oficina de 28/04 a 1º/05/2018 — FUP/UnB, realizaç… | `registro_historico` | **LIDO_INTEGRAL** | 2026-12-16 (a partir de documento local; sem hash calculado nesta rodada e fora de contagem anterior) |
 | U46 | Depoimento do autor — 16/12/2026 (áudio transcrito) | `experiencia_empirica_autoral` | **LIDO_INTEGRAL** | 2026-12-16 |
 | U47 | Proposta de Ação de Extensão SIEX 60015 — UnB/DEX, 26 a 30/… | `documento_institucional` | **LIDO_PARCIAL** | 2026-12-16 |
+| U48 | Proposta ao Edital CFDD — 15/10/2018, UnB (arquivo `06a- OU… | `documento_institucional` | **LIDO_INTEGRAL** | 2026-12-16 |
+| U49 | Resolução CFDD nº 33, de 04/12/2018 — resultado do primeiro… | `documento_institucional` | **LIDO_INTEGRAL** | 2026-12-16 |
+| U50 | Comprovante de deferimento da proposta do CFDD (ata do CFDD… | `documento_institucional` | **NAO_OBTIDO** | 2026-12-16 |
 
-Totais por estado: LIDO_INTEGRAL **18** · LIDO_PARCIAL **13** · NAO_LIDO **4** · NAO_OBTIDO **11** · NAO_VERIFICAVEL **1** — soma **47**.
+Totais por estado: LIDO_INTEGRAL **20** · LIDO_PARCIAL **13** · NAO_LIDO **4** · NAO_OBTIDO **12** · NAO_VERIFICAVEL **1** — soma **50**.
 
 ## 4. Ficha por unidade
 
@@ -557,9 +560,42 @@ Cada unidade traz, em campos separados, **o que permite** e **o que não permite
 - **Não permite:** que o número de 75 seja o público efetivo de qualquer das duas
 - **Nota:** Lido parcialmente (primeiras páginas). Ações distintas: U45 (abril-maio, Calangarte/FUP) e U47 (maio, SIEX 60015, coordenação Tânia Cruz).
 
+### U48 — Proposta ao Edital CFDD — 15/10/2018, UnB (arquivo `06a- OUT-18 Edital CFDD.pdf`, 4 páginas)
+
+**Tipo:** `documento_institucional` · **Estado:** `LIDO_INTEGRAL` · **Registrado em:** 2026-12-16
+
+- **Permite afirmar:** que existe proposta formal encaminhada ao CFDD, datada de 15/10/2018, esfera federal, eixo I, linha 'Promoção do consumo sustentável e da educação ambiental voltada para a sustentabilidade'
+- **Permite afirmar:** que a proposta é da Universidade de Brasília, com coordenação da Profa. Dra. Tânia Cristina da Silva Cruz e representante legal a Reitora Márcia Abrahão Moura
+- **Permite afirmar:** que o projeto 'Construções e Fazeres sustentáveis com Bambu: educação ambiental, tecnologia social e sustentabilidade para a promoção do Bem Viver' pedia R$ 7.155.000,00, com duração prevista de 03/2019 a 03/2021
+- **Não permite:** deferimento, aprovação ou reconhecimento de mérito: a peça é formulário de proposta, sem qualquer ato de apreciação
+- **Não permite:** que o projeto tenha sido incluído no Banco de Projetos ou que exista dotação própria para ele
+- **Nota:** Peça de 4 páginas, lida por inteiro em 16/12/2026. É formulário (Anexo II — Formulário — Proposta de Trabalho 2019/2020), sem carimbo, despacho ou número de processo de avaliação.
+
+### U49 — Resolução CFDD nº 33, de 04/12/2018 — resultado do primeiro ciclo de priorização do Banco de Projetos (DOU 05/12/2018, seção 1, p. 39-40)
+
+**Tipo:** `documento_institucional` · **Estado:** `LIDO_INTEGRAL` · **Registrado em:** 2026-12-16
+
+- **Permite afirmar:** que o CFDD divulgou em 04/12/2018 o resultado do primeiro ciclo de priorização de propostas do poder público ao Banco de Projetos, 'a depender da disponibilidade orçamentária e financeira no ano de 2019'
+- **Permite afirmar:** que a lista publicada contém dois projetos da Universidade de Brasília (pesticidas e micotoxinas; centro de investigação de defeitos em veículos) e não contém o projeto de bambu
+- **Permite afirmar:** que o chamamento público do Banco de Projetos correu de 17/09 a 28/10/2018 — a proposta de 15/10/2018 (U48) cai dentro desse prazo
+- **Não permite:** que a proposta tenha sido recusada no mérito: nenhuma peça localizada aprecia o mérito dela
+- **Não permite:** que a proposta tenha sido apresentada ou tramitada em outro ciclo: nada além desta resolução foi encontrado, e os ciclos seguintes não foram varridos
+- **Nota:** Verificado por busca pública em 16/12/2026 (bibliotecadigital.mj.gov.br, bitstream 1/2780, RES_CFDD_2018_33; referência de mesmo teor na Base do Conhecimento da CGU, handle 1/3401). O texto declara expressamente que não substitui o original publicado no DOU. A ausência na lista não é decisão de mérito.
+
+### U50 — Comprovante de deferimento da proposta do CFDD (ata do CFDD, processo SEI ou certidão)
+
+**Tipo:** `documento_institucional` · **Estado:** `NAO_OBTIDO` · **Registrado em:** 2026-12-16
+
+- **Permite afirmar:** nada. Esta unidade não sustenta nenhuma afirmação.
+- **Não permite:** qualquer afirmação de aprovação, mérito reconhecido ou inclusão no Banco de Projetos — nenhuma peça sustenta a afirmação
+- **Não permite:** que se saiba o desfecho da proposta: o único caminho é certidão formal ao CFDD
+- **Tentativa:** busca pública em 16/12/2026 e leitura da proposta U48; a página 'Banco de Projetos' do CFDD exige autenticação; o resultado disponível é a Resolução 33/2018 (U49), que não lista o projeto tampouco registra deliberação sobre ele.
+- **Comando registrado:** `web_search 'CFDD edital 2018 resultado Construções e Fazeres sustentáveis bambu UnB'; curl https://bibliotecadigital.mj.gov.br/bitstream/1/2780/2/RES_CFDD_2018_33.html (HTTP 200, 54.398 bytes, grep 'bambu'/'Construções' = 0)`
+- **Nota:** A frase 'aprovado no mérito técnico pelo Conselho, porém sem alocação orçamentária' é relato do próprio proponente, registrado nos Anais (U37) e no depoimento (U46). Não tem documento de terceiro que a sustente.
+
 ## 5. O que a classificação revela, e não estava declarado antes
 
-**5.1 — 16 de 47 unidades não sustentam nada.** U08, U09, U10, U12, U13, U14, U18, U19, U21, U31, U32, U33, U34, U35, U40, U41. Elas estão no corpus e não são evidência de coisa alguma; o que fazem é **nomear o que falta**.
+**5.1 — 17 de 50 unidades não sustentam nada.** U08, U09, U10, U12, U13, U14, U18, U19, U21, U31, U32, U33, U34, U35, U40, U41, U50. Elas estão no corpus e não são evidência de coisa alguma; o que fazem é **nomear o que falta**.
 
 **5.2 — 6 unidades não têm comando registrado,** e o critério 5 pede o comando tentado: U10, U12, U14, U18, U19, U21.
 
