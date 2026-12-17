@@ -312,7 +312,7 @@ Cada unidade traz, em campos separados, **o que permite** e **o que não permite
 - **Não permite:** que a cidade ou o evento estejam em descrição de vídeo ou documento
 - **Tentativa:** busca de menção à cidade em descrições, títulos e documentos do corpus
 - **Comando registrado:** `NAO_REGISTRADO`
-- **Nota:** nenhuma fonte documental cita a cidade | 17/12/2026: o autor reafirma que a geodésica de 2012 é do Rio de Janeiro e que as três têm vídeo no YouTube (U56). | 17/12/2026: o autor declara lugar (Jacarepaguá), evento (Rio+20) e destino (aldeia Maracanã, cacique Purimã; batismo 'Takwara Rapuy') — U57.
+- **Nota:** nenhuma fonte documental cita a cidade | 17/12/2026: o autor reafirma que a geodésica de 2012 é do Rio de Janeiro e que as três têm vídeo no YouTube (U56). | 17/12/2026: o autor declara lugar (Jacarepaguá), evento (Rio+20) e destino (aldeia Maracanã, cacique Afonso Apurinã; batismo 'Takwara Rapuy') — U57.
 
 ### U22 — Projeto submetido ao Edital 41/RIFB — 16/11/2018
 
@@ -681,21 +681,20 @@ Cada unidade traz, em campos separados, **o que permite** e **o que não permite
 - **Comando registrado:** `cone: transcrição de áudio do usuário (turno de 17/12/2026); busca yt-dlp não executada ainda`
 - **Nota:** Corrige U18 e U19: os vídeos existem, afirmados pelo autor. O que falta é localizar, baixar e custodiar. Sem isso, as afirmações sobre a existência ficam como declaração do autor, não como peça datada.
 
-### U57 — Depoimento do autor — 17/12/2026: a cúpula do Rio de Janeiro foi em Jacarepaguá, na Rio+20, e depois levada à aldeia Maracanã
+### U57 — Depoimento do autor — 17/12/2026: a cúpula do Rio de Janeiro foi em Jacarepaguá, na Rio+20, e depois levada à aldeia Maracanã, onde o cacique Afonso Apurinã o batizou Takwara Rapuy
 
 **Tipo:** `experiencia_empirica_autoral` · **Estado:** `LIDO_INTEGRAL` · **Registrado em:** 2026-12-17 (áudio transcrito)
 
-- **Permite afirmar:** que, conforme o autor, a cúpula de 2012 foi montada em Jacarepaguá, no Rio de Janeiro, durante a Rio+20
-- **Permite afirmar:** que ela foi depois levada à aldeia Maracanã, onde foi apresentada ao cacique Purimã, que o batizou Takwara Rapuy
+- **Permite afirmar:** que, conforme o autor (17/12/2026), a cúpula de 2012 foi montada em Jacarepaguá, no Rio de Janeiro, durante a Rio+20
+- **Permite afirmar:** que ela foi depois levada à aldeia Maracanã, onde foi apresentada ao cacique Afonso Apurinã, que o batizou Takwara Rapuy
 - **Permite afirmar:** que a cidade e a ocasião da cúpula de 2012 deixam de ser 'sem fonte': são declaração do autor com lugar, evento e passagem nomeados
-- **Permite afirmar:** que o batismo do nome Tukano 'Takwara Rapuy' foi dada pelo cacique Purimã, na aldeia Maracanã — e não é dado por nenhuma peça de papel
+- **Permite afirmar:** que o batismo do nome Tukano 'Takwara Rapuy' foi dado pelo cacique Afonso Apurinã, na aldeia Maracanã — e não é dado por nenhuma peça de papel
 - **Não permite:** a data exata (dia) da montagem em Jacarepaguá — o depoimento dá o evento (Rio+20, junho de 2012), não o dia
-- **Não permite:** que exista peça escrita que registre a passagem pela aldeia Maracanã ou o batismo — só a declaração do autor
+- **Não permite:** que exista peça escrita que registre a passagem pela aldeia Maracanã ou o batismo — só a declaração do autor (e, para o episódio, o relato público do próprio autor em Takwara-Tech, sem datação exata)
 - **Não permite:** que a cúpula de 2012 seja confirmada por descrição de vídeo: nenhuma descrição cita cidade nem evento (U21)
-- **Não permite:** a grafia do nome do cacique que o batizou — 'Purimã' é transcrição e segue a confirmar pelo autor
-- **Tentativa:** depoimento em áudio de 17/12/2026, transcrito; busca nos canais por 'Rio', 'Rio+20', 'Jacarepaguá' não executada ainda; conferência do nome em web aberta em 17/12/2026: nada com 'Purimã' nem 'Purinam' (U58); transcrição refeita ouve 'Purimã'
+- **Tentativa:** depoimento em áudio de 17/12/2026, transcrito; conferência do nome contra o relato do próprio autor (Takwara-Tech, docs/bem-vindo.md §2: 'conselho indígena, liderado pelo cacique Afonso Apurinã') e contra a imprensa de 2012-2013 (MST-RJ, Agência Pública, El País/Cimi); a transcrição inicial ouviu 'Purimã', que corresponde a 'Apurinã'
 - **Comando registrado:** `transcrição de áudio do usuário (turno de 17/12/2026)`
-- **Nota:** Completa U21 (que dizia só 'Rio de Janeiro, sem fonte'): o autor nomeia Jacarepaguá, a Rio+20 e a aldeia Maracanã. A datação continua depoimento; a peça digitada (vídeo, foto) tem de ser baixada para confirmar. | 17/12/2026: o autor pediu conferir o nome ('salvo engano é a Purinam'); a transcrição refeita ouve 'Purimã'; nenhuma fonte escrita traz o nome. Decisão do autor: manter 'Purimã' como está e acrescentar o entorno verificado (U58).
+- **Nota:** Completa U21 (que dizia só 'Rio de Janeiro, sem fonte'): o autor nomeia Jacarepaguá, a Rio+20 e a aldeia Maracanã. A datação continua depoimento; a peça digitada (vídeo, foto) tem de ser baixada para confirmar. | 17/12/2026: o autor pediu conferir o nome do cacique; a transcrição inicial ouviu 'Purimã'/'Purinam', que é 'Apurinã' — o próprio relato do autor (Takwara-Tech, docs/bem-vindo.md §2) diz 'conselho indígena, liderado pelo cacique Afonso Apurinã, e após uma análise silenciosa, um ancião proferiu o veredito'. O autor confirmou por áudio: 'Afonso Apurinã como vc identificou!!!' — o nome é Afonso Apurinã. Corrigido de Purimã para Afonso Apurinã em U57 e nas peças.
 
 ### U58 — Aldeia Maracanã em 2012 — contexto verificado: casarão do Duque de Saxe, SPI 1910, Museu do Índio 1953-1977, ocupação 2006, Rio+20 jun/2012, manifestações 2013
 
@@ -707,14 +706,13 @@ Cada unidade traz, em campos separados, **o que permite** e **o que não permite
 - **Permite afirmar:** que em junho de 2012 a Rio+20 e a Cúpula dos Povos ocorreram no Rio e a aldeia resistia à desocupação (Agência Pública; IHU; Carta Capital)
 - **Permite afirmar:** que em fev./mar. 2013 houve manifestações públicas em defesa da aldeia (02/02/2013 em frente ao prédio; 16/03/2013 contra a privatização do complexo; 22/03/2013 em frente à ALERJ) (UOL; Agência Brasil; JB)
 - **Permite afirmar:** que Afonso Apurinã aparece na imprensa de 2012-2013 como uma das lideranças da aldeia, e José Urutau Guajajara como cacique (MST-RJ; Agência Pública; piauí)
-- **Permite afirmar:** que o nome do cacique que batizou o autor não aparece em nenhuma dessas fontes: a grafia 'Purimã' é da transcrição do áudio (U57) e se mantém como está, a confirmar pelo autor
+- **Permite afirmar:** que o cacique que presidia o conselho indígena era Afonso Apurinã, conforme o relato do próprio autor (Takwara-Tech, docs/bem-vindo.md §2, 'De Fabio Resck a Takwara Rapuy', datado Rio de Janeiro, jul./2012) e a imprensa de 2012-2013 (MST-RJ 20/11/2012; Agência Pública 2013; El País/Cimi 2015, 'Xamakiry... passou a ser chamado de Afonso Apurinã')
 - **Não permite:** a data exata (dia) da montagem da cúpula na aldeia
-- **Não permite:** que exista peça escrita que registre o batismo ou o nome 'Purimã'
+- **Não permite:** que exista peça escrita que registre o batismo ou o veredito fora do relato do autor — as fontes de imprensa citam Afonso Apurinã como liderança, não o batismo
 - **Não permite:** que a aldeia tenha sido recebida em consulado: as fontes achadas citam o prédio do antigo Museu do Índio (casarão), não consulado
-- **Não permite:** identidade do cacique que batizou o autor
-- **Tentativa:** web aberta em 17/12/2026: buscas 'Aldeia Maracanã', 'casarão', 'Duque de Saxe', 'manifestação', 'Purimã/Purinam cacique' (sem resultado para o nome)
+- **Tentativa:** web aberta em 17/12/2026: buscas 'Aldeia Maracanã', 'casarão', 'Duque de Saxe', 'manifestação', 'Afonso Apurinã' (que aparece em MST-RJ 20/11/2012, Agência Pública 2013, El País/Cimi 2015)
 - **Comando registrado:** `web_search/curl sobre 8 URLs públicas (Projecto Colabora, Funai, Prefeitura do Rio, Agência Pública, IHU, Carta Capital, UOL, Agência Brasil, JB, piauí)`
-- **Nota:** Acrescenta o entorno verificável à U57. O nome do cacique que batizou o autor: a transcrição desta rodada (áudio do autor de 17/12/2026, 'confira o nome do cacique... salvo engano é a Purinam') foi refeita e ouve 'Purimã'. Nenhuma fonte escrita traz 'Purimã' nem 'Purinam'. O autor decidiu manter 'Purimã' como está e só acrescentar o entorno verificado. O tipo 'registro_historico' é o único da taxonomia do contrato que cobre a imprensa sobre o prédio; a taxonomia não tem tipo 'fonte aberta'.
+- **Nota:** Acrescenta o entorno verificável à U57. O cacique que batizou o autor é Afonso Apurinã: está no relato do próprio autor (Takwara-Tech, docs/bem-vindo.md §2) e a imprensa de 2012-2013 o nomeia como liderança da aldeia (Xamakiry, depois 'Afonso Apurinã'); a transcrição inicial do áudio ouviu 'Purimã', que é 'Apurinã'. O tipo 'registro_historico' é o único da taxonomia do contrato que cobre a imprensa sobre o prédio; a taxonomia não tem tipo 'fonte aberta'.
 
 ## 5. O que a classificação revela, e não estava declarado antes
 

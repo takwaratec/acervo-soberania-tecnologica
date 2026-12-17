@@ -131,7 +131,7 @@ Cinco afirmações sustentadas; duas que o corpus derruba; três contradições 
 
 **Quem assina como orientador na capa PIBITI** continua não identificado: a capa traz "Vicente de Paulo Borges Virgolino da Silva", que o autor também distingue do coordenador que reconhece.
 
-**A cúpula de 2012** tem lugar declarado pelo autor em 17/12/2026: montada em **Jacarepaguá, Rio de Janeiro, na Rio+20**, e depois levada à **aldeia Maracanã**, onde foi apresentada ao cacique Purimã, que o batizou **Takwara Rapuy** {{[U57]}}. O entorno da aldeia está verificado em fonte aberta {{[U58]}}: o prédio é o antigo casarão do Duque de Saxe, sede do SPI (1910) e do primeiro Museu do Índio (1953–1977), ocupado desde 2006; em 2013 houve manifestações públicas em sua defesa (02/02, 16/03 contra a privatização do complexo, 22/03 em frente à ALERJ). A grafia 'Purimã' é da transcrição e segue a confirmar pelo autor; nenhuma descrição de vídeo nem documento cita lugar ou evento {{[U21]}}; a datação fica como depoimento até a peça ser lida.
+**A cúpula de 2012** tem lugar declarado pelo autor em 17/12/2026: montada em **Jacarepaguá, Rio de Janeiro, na Rio+20**, e depois levada à **aldeia Maracanã**, onde foi apresentada ao cacique **Afonso Apurinã**, que o batizou **Takwara Rapuy** {{[U57]}}. O entorno da aldeia está verificado em fonte aberta {{[U58]}}: o prédio é o antigo casarão do Duque de Saxe, sede do SPI (1910) e do primeiro Museu do Índio (1953–1977), ocupado desde 2006; em 2013 houve manifestações públicas em sua defesa (02/02, 16/03 contra a privatização do complexo, 22/03 em frente à ALERJ). O cacique Afonso Apurinã presidiu o conselho onde o veredito foi dado (relato do próprio autor, Takwara-Tech, bem-vindo §2; imprensa 2012–2013); nenhuma descrição de vídeo nem documento cita lugar ou evento {{[U21]}}; a datação fica como depoimento até a peça ser lida.
 
 **Os 4 vídeos não catalogados** dos 19 declarados no canal 1 {{[U15]}} seguem sem identificação; e o domo de 2018 tem vídeo no YouTube, declarado pelo autor {{[U56]}}, ainda não baixado nem custodiado {{[U19]}}.
 
@@ -201,7 +201,7 @@ Essa é a frase que os Anais podem sustentar. Nada além dela.
 {{[U54]}} Relatório do Curso de Capacitação Básica do Manuseio do Bambu — CalangArte, 29/04 a 02/05/2018 · arquivo `01a- Mai18-Relatorio Curso...docx`.
 {{[U55]}} Número de participantes da oficina de abril–maio/2018: 106 inscrições, "mais de 60 pessoas participaram" · arquivo `01a`.
 {{[U56]}} Depoimento do autor — 17/12/2026: as três geodésicas têm vídeo no YouTube; a de 2013 é a confecção, oficina Tacuara Rapuita · áudio transcrito.
-{{[U57]}} Depoimento do autor — 17/12/2026: cúpula de 2012 em Jacarepaguá na Rio+20; levada à aldeia Maracanã; cacique Purimã a batizou Takwara Rapuy (grafia da transcrição, a confirmar) · áudio transcrito.
+{{[U57]}} Depoimento do autor — 17/12/2026: cúpula de 2012 em Jacarepaguá na Rio+20; levada à aldeia Maracanã; cacique Afonso Apurinã a batizou Takwara Rapuy · áudio transcrito; cf. Takwara-Tech bem-vindo §2.
 {{[U58]}} Entorno verificado da Aldeia Maracanã — casarão do Duque de Saxe, SPI 1910, Museu do Índio 1953–1977, ocupação 2006, manifestações 2013 · web aberta, 17/12/2026.
 
 ## Nota de autoria, assistência e responsabilidade
