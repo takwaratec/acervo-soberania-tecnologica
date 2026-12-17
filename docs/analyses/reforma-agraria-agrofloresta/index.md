@@ -237,3 +237,6 @@ Fichas R4 do lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` (30 PDFs reba
 - [Veiga & Tourrand (2004) — Potencial e adoção de sistemas silvipastoris na Amazônia Oriental (2004)](ficha-veiga-2004-potencial-e-adocao-de-sistemas-silvipastoris-.md)
 - [Vosti et al. (2002) — Agricultural intensification by smallholders in the Western Brazilian Amazon (2002)](ficha-vosti-2002-agricultural-intensification-by-smallholders-.md)
 
+## Estado da arte em prosa (2026-12-17)
+
+- [A terra repartida e a parcela que não fecha: o que a reforma agrária mede, e o que ainda não mede](estado-da-arte-em-prosa.md) — texto de leitura em três partes (prosa, glossário, bibliografia ABNT); 15 obras com texto integral analisado; citação por página conferida; [versão HTML](estado-da-arte-em-prosa.html)
