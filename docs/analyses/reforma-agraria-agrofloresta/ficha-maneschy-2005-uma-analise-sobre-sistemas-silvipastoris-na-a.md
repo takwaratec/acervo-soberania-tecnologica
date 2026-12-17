@@ -30,6 +30,14 @@ Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` co
 - O medido no lote: **96 blocos** no crivo, **72 âncoras de corpo** (distribuição: {"fragmento": 20, "corpo": 72, "referencia": 2, "legenda": 1, "nao_analisavel": 1}).
 - Unidades do motor: **1 ACEITA**, 65 REVISAR, 6 EXCLUÍDA (total 72).
 
+## Leitura (conferida por página)
+
+- Escopo da revisão. Levantamento em BDPAWeb e no acervo de pesquisadores da Embrapa Amazônia Oriental, com 42 trabalhos publicados entre 1983 e 2004; análise por estatística descritiva [p. 2].
+- Distribuição geográfica. Pará concentra 34% dos trabalhos, Rondônia 27%, Acre 17%, Amapá 15% e Amazonas 7% [p. 2].
+- Onde o esforço está. Por área de conhecimento: componente forrageiro 27%, componente arbóreo/arbustivo 26%, levantamento de SSP 20%, outros temas 16%, componente animal 7%, avaliação econômica 2% e componente solo 1% [p. 2-3].
+- Tamanho do setor. A pecuária responde por 80% do valor da produção agropecuária da Amazônia brasileira, com efetivo em torno de 65 milhões de cabeças [p. 1].
+- Conclusão dos autores. Os resultados são preliminares e biológicos pontuais; mais de 50% dos trabalhos tratam da seleção de espécies; faltam estudos de interação solo-planta-animal e estudos socioeconômicos de longo prazo que gerem índices para fomento e crédito [p. 3].
+
 ## Limites declarados
 
 - A contagem é textual, bloco a bloco; um dado pode tratar do tema sem usar a palavra.

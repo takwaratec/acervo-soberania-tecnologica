@@ -30,6 +30,12 @@ Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` co
 - O medido no lote: **113 blocos** no crivo, **86 âncoras de corpo** (distribuição: {"corpo": 86, "fragmento": 18, "nao_analisavel": 4, "legenda": 4, "agradecimento": 1}).
 - Unidades do motor: **3 ACEITA**, 57 REVISAR, 26 EXCLUÍDA (total 86).
 
+## Leitura (conferida por página)
+
+- O que o trabalho apresenta. O CmapTools, ambiente de software do Institute for Human & Machine Cognition (IHMC), para construir, compartilhar e publicar mapas conceituais; gratuito para uso educacional e sem fins lucrativos, com servidores públicos de mapas [p. 1].
+- Como está a arquitetura. Cliente-servidor, com publicação em servidores (CmapServers) e ligação dos mapas a outros mapas e a imagens, vídeos e páginas; recursos de colaboração síncrona e assíncrona, com comentários e revisão por pares [p. 1].
+- O que é um mapa conceitual. Conceitos em caixas ligados por arcos com frases de ligação, formando proposições; organização hierárquica, do conceito mais geral no topo ao mais específico abaixo [p. 2].
+
 ## Limites declarados
 
 - A contagem é textual, bloco a bloco; um dado pode tratar do tema sem usar a palavra.
