@@ -1,7 +1,7 @@
 ---
 tipo_documental: ficha-cientifica
 estado_documental: em-revisao-documental
-titulo: "Raízes da Resistência: construindo territórios feministas e agroecológicos"
+titulo: "Raízes da Resistência: construindo territórios feministas e agroecológicos no Brasil"
 data_revisao: 2026-12-17
 responsavel_curadoria: Fabio Takwara
 gaveta: reforma-agraria-agrofloresta
@@ -18,7 +18,7 @@ selo_documento: "SELO_hillenkamp-et-al-2025-raizes-da-resistencia.pdf.json"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
 ---
 
-# Raízes da Resistência: construindo territórios feministas e agroecológicos (2025)
+# Raízes da Resistência: construindo territórios feministas e agroecológicos no Brasil (2025)
 
 ## O que a fonte é
 
