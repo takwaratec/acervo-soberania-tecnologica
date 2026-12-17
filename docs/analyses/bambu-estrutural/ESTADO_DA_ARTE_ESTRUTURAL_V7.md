@@ -30,6 +30,15 @@ declaracao_ia: "produção assistida por inteligência artificial; conferência 
 ## O número não é do bambu: é do bambu mais a regra com que se mediu
 
 Antes de qualquer número, o que ele mede. Quase tudo o que se lê aqui aparece em **MPa** (*mega pascal*) ou em **kN** (*quilonewton*), e as duas unidades respondem a perguntas diferentes. **1 pascal é a pressão de 1 newton espalhado em 1 metro quadrado** — um newton é mais ou menos o peso de um pacote de manteiga de 100 g. Um **MPa** é um milhão de pascals, e como a área de uma seção de bambu se mede em milímetros quadrados, o MPa cabe exatamente nela: **1 MPa = 1 newton por milímetro quadrado** — um pacote de manteiga apoiado num quadradinho de 1 mm de lado. Um **kN** é mil newtons, cerca de 100 kg, o peso de um saco de cimento. A regra prática: **MPa mede a força por área** (a *tensão*); **kN mede a força inteira** (a *carga* — quanto a peça suporta no total, o que depende da seção e do comprimento). E duas palavras que se confundem não são a mesma coisa: **tensão** é o esforço calculado para uma peça sob carga — a força dividida pela área que a recebe; **resistência** é um limite medido do material — a tensão máxima que um corpo de prova suportou antes de romper, nas condições do ensaio. O MPa mede as duas; o texto diz sempre qual está em jogo. **70 MPa** diz "cada milímetro quadrado aguenta 70 newtons"; **10 kN** diz "a peça suporta 10 mil newtons". O primeiro número diz do material; o segundo, da peça. Um MPa é aproximadamente 10 kgf/cm² — o peso de 10 kg sobre um centímetro quadrado; um quilo de força por centímetro quadrado é o que uma boa tabela antiga de madeira associa a "50 kg/cm² num CP 5×5". 
+
+De onde vem o corpus. Este texto lê o acervo da coleção *Advances in Bamboo Science* (Elsevier) em **fascículos** — os volumes da revista (Vol. 1 a Vol. 16), e não uma edição única: cada obra entra no acervo pelo fascículo de onde saiu, e a citação traz o volume e a página da fonte como o exemplar custodiado os numera. Por isso o leitor encontra duas convenções de página convivendo, todas declaradas:
+
+- **p. N** — a página impressa pela fonte (a da revista, do livro ou, nas teses, a folha numerada no corpo da tese — a "tese N");
+- **PDF p. M** ou **PDF M** — a página do arquivo integral custodiado, e depois **tese N; PDF M** nas teses, porque a folha da tese e a folha do arquivo não têm o mesmo número;
+- **fólio N** — quando o exemplar é digitalizado de um original sem numeração impressa e a página vem do registro de fólios do instrumento de leitura.
+
+A cita sem a marca "PDF" é a página da fonte. O que importa para conferir é saber em qual das duas convenções o número está: ao abrir o PDF custodiado, é o "PDF p." que permite achar a página a que a citação se refere; ao buscar o exemplar impresso, é o "p.".
+
 Quem pede a um engenheiro "a resistência do bambu" recebe um número, e o número parece uma resposta. Aqui, convenção de escrita: uma tensão aparece em MPa e a tensão equivalente em kg de força por cm² entre parênteses só quando ajuda — a conversão é aproximada, 1 MPa ≈ 10,2 kgf/cm². Só que o número é o resultado de três escolhas feitas antes de qualquer cálculo: **de que espécie se fala**, **em que umidade a peça estava** e **por qual norma foi ensaiada**. Trocar qualquer uma das três troca o número, e às vezes troca por um fator de três.
 
 A demonstração mais crua está numa comparação internacional de normas. A mesma *Guadua angustifolia*, no mesmo teor de 12% de umidade, é dimensionada com **15 MPa** de resistência à flexão na Colômbia e no Equador e com **5 MPa** no Peru (Marçal, 2018, p. 122). Em linguagem de obra: 15 MPa equivalem a cerca de 150 kg de força por centímetro quadrado, e 5 MPa a 50 kg — a mesma planta recebe um número três vezes menor só porque a norma que a dimensiona mudou. Mesmo bambu, mesmo clima, mesma engenharia; muda a régua. A diferença decorre dos critérios de cálculo de cada norma, não da planta.
@@ -635,7 +644,10 @@ máximo de conicidade por trecho (Morán Ubidia, 2016, p. 41).
 > `PASS`: a ficha se comprovou no original; `REVISAO`: a fonte confere, mas uma afirmação específica precisa de
 > ajuste; `ÁREA VIZINHA`: a obra é de área próxima e só sustenta o que este texto declara expressamente. As
 > 48 entradas de *Advances in Bamboo Science* trazem `[PASS · auditoria Teco r1–r4]` (sem ressalva) ou
-> `[PASS · auditoria Teco r1–r4, com ressalva]` (com ressalva anotada na ficha).
+> `[PASS · auditoria Teco r1–r4, com ressalva]` (com ressalva anotada na ficha) e seguem a ABNT para
+> artigo periódico: autor, título, **v.** (volume do fascículo), **n.** (número do artigo — a coleção não
+> numera fascículos nem páginas por fascículo, numera cada artigo), ano, nome da revista, **ISSN 2773-1391**
+> e **DOI**. Não há ISBN: é periódico, não livro.
 > Nenhuma entrada está em `FAIL`. Duas delas,
 > Zhu & Lv (2012) e Vengala & Rao (2020), são **externas**: achadas por busca, resumo lido, fonte **não
 > custodiada**, e por isso entram sem marca de conferência.
@@ -649,26 +661,26 @@ máximo de conicidade por trecho (Morán Ubidia, 2016, p. 41).
 
 ALVES, Larissa Fé. **Bambu engenheirado estrutural, caracterização da indústria global e uma revisão sobre o cross-laminated bamboo (CLB)**. 2025. Dissertação (Mestrado em Engenharia Civil) — UFSCar, São Carlos. Registro 20.500.14289/21502. [PASS]
 
-AMARAL, LEO MAIA DO; RODRIGUES, CONRADO DE SOUZA; POGGIALI, FLÁVIA SPITALE JACQUES. **Assessment of physical, mechanical, and chemical properties of Dendrocalamus asper bamboo after application of wetting and drying cycles**. 2023. *Advances in Bamboo Science*. DOI 10.1016/j.bamboo.2022.100014. [PASS · auditoria Teco r1–r4]
+AMARAL, LEO MAIA DO; RODRIGUES, CONRADO DE SOUZA; POGGIALI, FLÁVIA SPITALE JACQUES. **Assessment of physical, mechanical, and chemical properties of Dendrocalamus asper bamboo after application of wetting and drying cycles**. v. 2, n. 100014, 2023. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2022.100014. [PASS · auditoria Teco r1–r4]
 
-ATOYEBI, OLUMOYEWA D.; KOLAJO, OLUWAFEMI O.; ALADEGBOYE, OLUWASEGUN J.; et al.. **Durability and strength sustainability assessment of rockwool-bamboo reinforced ceiling boards**. 2023. *Advances in Bamboo Science*. DOI 10.1016/j.bamboo.2023.100046. [PASS · auditoria Teco r1–r4, com ressalva]
+ATOYEBI, OLUMOYEWA D.; KOLAJO, OLUWAFEMI O.; ALADEGBOYE, OLUWASEGUN J.; et al.. **Durability and strength sustainability assessment of rockwool-bamboo reinforced ceiling boards**. v. 5, n. 100046, 2023. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2023.100046. [PASS · auditoria Teco r1–r4, com ressalva]
 
-AWOTWE-MENSAH, MICHAEL; MITCHUAL, STEPHEN JOBSON; APPIAH-KUBI, EMMANUEL; et al.. **Assessment of the drying behaviour of young and mature Bambusa vulgaris from Ghana**. 2023. *Advances in Bamboo Science*. DOI 10.1016/j.bamboo.2023.100044. [PASS · auditoria Teco r1–r4]
+AWOTWE-MENSAH, MICHAEL; MITCHUAL, STEPHEN JOBSON; APPIAH-KUBI, EMMANUEL; et al.. **Assessment of the drying behaviour of young and mature Bambusa vulgaris from Ghana**. v. 5, n. 100044, 2023. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2023.100044. [PASS · auditoria Teco r1–r4]
 
 AZADEH, Arash. **Influence of heat on physical and mechanical properties of Dendrocalamus giganteus bamboo**. 2018. Tese (Doutorado em Engenharia Civil) — Pontifícia Universidade Católica do Rio de Janeiro, Rio de Janeiro. [PASS]
 
-BARRILE, VINCENZO; GENOVESE, EMANUELA. **Bamboo structures: Innovative methods and applications for structural health monitoring and dissemination**. 2024. *Advances in Bamboo Science*. DOI 10.1016/j.bamboo.2024.100079. [PASS · auditoria Teco r1–r4]
+BARRILE, VINCENZO; GENOVESE, EMANUELA. **Bamboo structures: Innovative methods and applications for structural health monitoring and dissemination**. v. 7, n. 100079, 2024. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2024.100079. [PASS · auditoria Teco r1–r4]
 
-BORUAH, RADHA PALPI; MOHANADHAS, BERLIN; KAMALANATHAN, JAYAKESH. **A comparative study of the shear strength of a poorly graded soil using Bacillus subtilis, vetiver fibre and bamboo fibre**. 2025. *Advances in Bamboo Science*. DOI 10.1016/j.bamboo.2025.100146. [PASS · auditoria Teco r1–r4]
+BORUAH, RADHA PALPI; MOHANADHAS, BERLIN; KAMALANATHAN, JAYAKESH. **A comparative study of the shear strength of a poorly graded soil using Bacillus subtilis, vetiver fibre and bamboo fibre**. v. 11, n. 100146, 2025. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2025.100146. [PASS · auditoria Teco r1–r4]
 
 BOTERO CORTÉS, Luis Fernando. **Manual de industrialización del bambú**: guía técnica para la producción de
 latillas, tableros y elementos laminados de *Guadua angustifolia*. Armenia, Colômbia: [s.n.], 2006. [PASS]
 
 BUSSINGER, Brianna Catharina. **Bambu: sistemas estruturais contemporâneos na prática arquitetônica**. 2024. Dissertação (Mestrado em Arquitetura e Urbanismo) — FAU-USP, São Paulo. DOI 10.11606/D.16.2024.tde-21012025-125540. [PASS]
 
-CERRÓN-OYAGUE, TANIA; RUIZ-SANCHEZ, EDUARDO; TORRES-ZULES, GONZALO; et al.. **Anatomy of the culm of Dendrocalamus asper (Bambusoideae: Bambuseae) to determine its mature status: Case study of its use in construction**. 2025. *Advances in Bamboo Science*. DOI 10.1016/j.bamboo.2025.100155. [PASS · auditoria Teco r1–r4]
+CERRÓN-OYAGUE, TANIA; RUIZ-SANCHEZ, EDUARDO; TORRES-ZULES, GONZALO; et al.. **Anatomy of the culm of Dendrocalamus asper (Bambusoideae: Bambuseae) to determine its mature status: Case study of its use in construction**. v. 11, n. 100155, 2025. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2025.100155. [PASS · auditoria Teco r1–r4]
 
-CHUKWUNEKE, J.L.; DIGITEMIE, I.E.; ACHEBE, C.H.; et al.. **Enhancing mechanical, structural and wear properties of Al-Mg-Si-Ni-based biocomposites: Additives of hybrid high-temperature materials and bamboo leaf particulates**. 2025. *Advances in Bamboo Science*. DOI 10.1016/j.bamboo.2025.100185. [PASS · auditoria Teco r1–r4]
+CHUKWUNEKE, J.L.; DIGITEMIE, I.E.; ACHEBE, C.H.; et al.. **Enhancing mechanical, structural and wear properties of Al-Mg-Si-Ni-based biocomposites: Additives of hybrid high-temperature materials and bamboo leaf particulates**. v. 12, n. 100185, 2025. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2025.100185. [PASS · auditoria Teco r1–r4]
 
 CONSÓRCIO TECNOLÓGICO DO ACRE (CONTECC). **Espécies nativas de bambu da Amazônia para a construção civil**:
 revisão técnica. Rio Branco: CONTECC, 2025. [PASS]
@@ -680,11 +692,11 @@ CORDERO, Rubens. **Casas de painéis de bambu-argamassa para habitação de baix
 tratamentos. 1990. Dissertação (Mestrado em Engenharia Civil) — Escola Politécnica, Universidade de São Paulo,
 São Paulo, 1990. [PASS]
 
-DAVOR, WONDER SALAMI; DAMOAH, LUCAS NANA WIREDU; AGYEI-TUFFOUR, BENJAMIN. **Bamboo as a sustainable alternative construction material: A review**. 2026. *Advances in Bamboo Science*. DOI 10.1016/j.bamboo.2026.100243. [PASS · auditoria Teco r1–r4]
+DAVOR, WONDER SALAMI; DAMOAH, LUCAS NANA WIREDU; AGYEI-TUFFOUR, BENJAMIN. **Bamboo as a sustainable alternative construction material: A review**. v. 15, n. 100243, 2026. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2026.100243. [PASS · auditoria Teco r1–r4]
 
-DE SÁ, A. D.; KADIVAR, M.; BARBIRATO, G. H. A.; et al.. **Influence of the outer skin on the flexural properties and thermal conductivity of densified Dendrocalamus asper bamboo**. 2023. *Advances in Bamboo Science*. DOI 10.1016/j.bamboo.2023.100041. [PASS · auditoria Teco r1–r4]
+DE SÁ, A. D.; KADIVAR, M.; BARBIRATO, G. H. A.; et al.. **Influence of the outer skin on the flexural properties and thermal conductivity of densified Dendrocalamus asper bamboo**. v. 5, n. 100041, 2023. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2023.100041. [PASS · auditoria Teco r1–r4]
 
-DHYANI, NIRMAL; KHALI, DWARIKA PRASAD; RAWAT, RAKESH SINGH. **Physical and mechanical properties of bamboo reconstituted destructured boards/scrimbers prepared from Bambusa nutans Wall. ex Munro using phenol formaldehyde (PF) adhesive**. 2025. *Advances in Bamboo Science*. DOI 10.1016/j.bamboo.2025.100136. [PASS · auditoria Teco r1–r4]
+DHYANI, NIRMAL; KHALI, DWARIKA PRASAD; RAWAT, RAKESH SINGH. **Physical and mechanical properties of bamboo reconstituted destructured boards/scrimbers prepared from Bambusa nutans Wall. ex Munro using phenol formaldehyde (PF) adhesive**. v. 10, n. 100136, 2025. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2025.100136. [PASS · auditoria Teco r1–r4]
 
 DRUMOND, Patrícia Maria; WIEDMAN, Guilherme (org.). **Bambus no Brasil**: da biologia à tecnologia. Brasília:
 Embrapa; Instituto Ciência Hoje; MCTIC, 2017. 659 p. Publicação integrante do **Memorando de Entendimento
@@ -692,13 +704,13 @@ Brasil–China de 2011** (MCTI × MOST), **Projeto 04.15.00.008**, executoras Em
 coordenação Embrapa Acre (PDF p. 4 e 7). **Coletânea de capítulos, não revisão**: citar por capítulo.
 [PASS · custodiado na cópia da Infoteca-e, idêntica à que já existia no acervo local]
 
-FABIANI, MARCO; TOMBARI, ALESSANDRO; BIONDI, SAMUELE. **Influence of tapered geometry on modal frequencies of bamboo frames**. 2026. *Advances in Bamboo Science*. DOI 10.1016/j.bamboo.2026.100235. [PASS · auditoria Teco r1–r4]
+FABIANI, MARCO; TOMBARI, ALESSANDRO; BIONDI, SAMUELE. **Influence of tapered geometry on modal frequencies of bamboo frames**. v. 15, n. 100235, 2026. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2026.100235. [PASS · auditoria Teco r1–r4]
 
-FRANCK, PASCAL; BLETZ-MÜHLDORFER, OLIVER; WEIL, MICHAEL; et al.. **Teaching students about sustainable construction dealing with bamboo building and trial investigations on mechanical properties of the bamboo culms**. 2024. *Advances in Bamboo Science*. DOI 10.1016/j.bamboo.2024.100086. [PASS · auditoria Teco r1–r4, com ressalva]
+FRANCK, PASCAL; BLETZ-MÜHLDORFER, OLIVER; WEIL, MICHAEL; et al.. **Teaching students about sustainable construction dealing with bamboo building and trial investigations on mechanical properties of the bamboo culms**. v. 7, n. 100086, 2024. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2024.100086. [PASS · auditoria Teco r1–r4, com ressalva]
 
-FRITZ, HENRIEKE; KRAUS, MATTHIAS. **Natural geometrical variations of Italian Phyllostachys edulis bamboo culms for construction purposes**. 2024. *Advances in Bamboo Science*. DOI 10.1016/j.bamboo.2024.100116. [PASS · auditoria Teco r1–r4]
+FRITZ, HENRIEKE; KRAUS, MATTHIAS. **Natural geometrical variations of Italian Phyllostachys edulis bamboo culms for construction purposes**. v. 9, n. 100116, 2024. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2024.100116. [PASS · auditoria Teco r1–r4]
 
-FUQAHA, SAMEH; ZAKI, AHMAD; NUGROHO, GUNTUR. **A hybrid IVIF-MDL-MARCOS framework for sustainable selection of bamboo composites in green construction**. 2025. *Advances in Bamboo Science*. DOI 10.1016/j.bamboo.2025.100213. [PASS · auditoria Teco r1–r4]
+FUQAHA, SAMEH; ZAKI, AHMAD; NUGROHO, GUNTUR. **A hybrid IVIF-MDL-MARCOS framework for sustainable selection of bamboo composites in green construction**. v. 13, n. 100213, 2025. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2025.100213. [PASS · auditoria Teco r1–r4]
 
 GHANEM, Khalil. **Bamboo connections**. [S.l.]: INBAR Technical Series, 2002. Tradução do acervo. [REVISAO]
 
@@ -706,24 +718,24 @@ GHAVAMI, Khosrow; MARINHO, Albanise Barbosa. Propriedades geométricas e mecâni
 GHAVAMI, Khosrow (org.). **Construções com bambu**: manual técnico. Rio de Janeiro: PUC-Rio, 2003. cap. 1.
 [PASS]
 
-GHIMIRE, PRAMOD; LAMICHHANE, UCHITA. **Importance of bamboo for immediate earthquake recovery: A study from Nepal**. 2024. *Advances in Bamboo Science*. DOI 10.1016/j.bamboo.2024.100059. [PASS · auditoria Teco r1–r4]
+GHIMIRE, PRAMOD; LAMICHHANE, UCHITA. **Importance of bamboo for immediate earthquake recovery: A study from Nepal**. v. 6, n. 100059, 2024. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2024.100059. [PASS · auditoria Teco r1–r4]
 
 GODOY JÚNIOR, José Almir de. **Pré-tratamento alcalino para densificação de bambu**: efeitos sobre a tensão de
 prensagem e as propriedades mecânicas. 2024. Dissertação (Mestrado em Engenharia de Materiais) — Universidade
 Estadual Paulista, Bauru, 2024. [REVISAO]
 
-GOONEWARDENA, JANESHKA; SUBHANI, MAHBUBE; REINER, JOHANNES; et al.. **Behaviour of short and long columns made from bamboo scrimber subjected to uniaxial compression**. 2024. *Advances in Bamboo Science*. DOI 10.1016/j.bamboo.2024.100082. [PASS · auditoria Teco r1–r4, com ressalva]
+GOONEWARDENA, JANESHKA; SUBHANI, MAHBUBE; REINER, JOHANNES; et al.. **Behaviour of short and long columns made from bamboo scrimber subjected to uniaxial compression**. v. 7, n. 100082, 2024. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2024.100082. [PASS · auditoria Teco r1–r4, com ressalva]
 
 GUTIÉRREZ-GONZÁLEZ, Mateo; TAKEUCHI-TAMAYO, Caori Patricia. Efecto de la humedad en las propiedades mecánicas de
 la guadua angustifolia. **Revista de Ingeniería**, 2014. [REVISAO]
 
-HARRIES, KENT A.. **Material characterisation of bamboo for glued-laminated products**. 2023. *Advances in Bamboo Science*. DOI 10.1016/j.bamboo.2023.100023. [PASS · auditoria Teco r1–r4]
+HARRIES, KENT A.. **Material characterisation of bamboo for glued-laminated products**. v. 3, n. 100023, 2023. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2023.100023. [PASS · auditoria Teco r1–r4]
 
 HIDALGO LÓPEZ, Oscar. **Manual de construcción con bambú**. Bogotá: Estudios Técnicos Colombianos; Centro de
 Investigación de Bambú y Madera, Universidad Nacional de Colombia, 1981. [PASS · conferido por página renderizada,
 porque o OCR do exemplar é incompleto]
 
-HINDMAN, DANIEL; SATIR, ESRA; RARA, ANGELA; et al.. **Evaluation of Tre Gai bamboo (Bambusa spinosa) bending strength perpendicular-to-fibre along the culm length**. 2024. *Advances in Bamboo Science*. DOI 10.1016/j.bamboo.2024.100066. [PASS · auditoria Teco r1–r4]
+HINDMAN, DANIEL; SATIR, ESRA; RARA, ANGELA; et al.. **Evaluation of Tre Gai bamboo (Bambusa spinosa) bending strength perpendicular-to-fibre along the culm length**. v. 7, n. 100066, 2024. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2024.100066. [PASS · auditoria Teco r1–r4]
 
 HONG, Chaokun; LI, Haitao; LORENZO, Rodolfo; WU, Gang; CORBI, Ileana; CORBI, Ottavia; XIONG, Zhenhua; YANG,
 Dong; ZHANG, Huizhong. Review on connections for original bamboo structures. **Journal of Renewable Materials**,
@@ -735,22 +747,22 @@ tecnologia (TOTEM)**: preservação da seiva. [S.l.]: INBAR, 2001. [REVISAO]
 INTERNATIONAL ORGANIZATION FOR STANDARDIZATION. **ISO 22156:2021**: Bamboo structures — Bamboo culms — Structural
 design. Geneva: ISO, 2022. [REVISAO]
 
-INZUNZA-ARAGÓN, INDIRA; AMAYA-GALLARDO, EDMUNDO; LLAVEN-JOSÉ, HÉCTOR DANIEL; et al.. **Estimation of stress–strain curves and elastic modulus of a native Mexican bamboo (Otatea fimbriata Soderstr.)**. 2026. *Advances in Bamboo Science*. DOI 10.1016/j.bamboo.2026.100222. [PASS · auditoria Teco r1–r4]
+INZUNZA-ARAGÓN, INDIRA; AMAYA-GALLARDO, EDMUNDO; LLAVEN-JOSÉ, HÉCTOR DANIEL; et al.. **Estimation of stress–strain curves and elastic modulus of a native Mexican bamboo (Otatea fimbriata Soderstr.)**. v. 14, n. 100222, 2026. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2026.100222. [PASS · auditoria Teco r1–r4]
 
-JACINTO, JHUN M.. **Buckling behaviour of cold-formed steel beam C-lipped sections using Bambusa spinosa Roxb. (Thorny Bamboo) strips as stiffening elements**. 2025. *Advances in Bamboo Science*. DOI 10.1016/j.bamboo.2025.100168. [PASS · auditoria Teco r1–r4]
+JACINTO, JHUN M.. **Buckling behaviour of cold-formed steel beam C-lipped sections using Bambusa spinosa Roxb. (Thorny Bamboo) strips as stiffening elements**. v. 11, n. 100168, 2025. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2025.100168. [PASS · auditoria Teco r1–r4]
 
-JIMENEZ JR., JUANITO P.; RAMOS, JAMES EDELBERT C.. **Glue-bond performance of oil-heat-treated bamboo using cold-setting and thermosetting adhesives for engineered bamboo applications**. 2025. *Advances in Bamboo Science*. DOI 10.1016/j.bamboo.2025.100140. [PASS · auditoria Teco r1–r4]
+JIMENEZ JR., JUANITO P.; RAMOS, JAMES EDELBERT C.. **Glue-bond performance of oil-heat-treated bamboo using cold-setting and thermosetting adhesives for engineered bamboo applications**. v. 11, n. 100140, 2025. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2025.100140. [PASS · auditoria Teco r1–r4]
 
-JIYAS, N.; SASIDHARAN, INDU; BINDU KUMAR, K.. **Tensile properties and morphological insights into chemically modified fibres of Pseudoxytenanthera bamboo species as sustainable reinforcements in composites**. 2023. *Advances in Bamboo Science*. DOI 10.1016/j.bamboo.2023.100050. [PASS · auditoria Teco r1–r4]
+JIYAS, N.; SASIDHARAN, INDU; BINDU KUMAR, K.. **Tensile properties and morphological insights into chemically modified fibres of Pseudoxytenanthera bamboo species as sustainable reinforcements in composites**. v. 5, n. 100050, 2023. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2023.100050. [PASS · auditoria Teco r1–r4]
 
-KALANZI, FRED; MWANJA, CHRISTINE KALEMBE. **Effect of nodal cutting position and plant growth regulator on bud sprouting of Dendrocalamus giganteus Wall. Ex Munro in Uganda**. 2023. *Advances in Bamboo Science*. DOI 10.1016/j.bamboo.2023.100016. [PASS · auditoria Teco r1–r4]
+KALANZI, FRED; MWANJA, CHRISTINE KALEMBE. **Effect of nodal cutting position and plant growth regulator on bud sprouting of Dendrocalamus giganteus Wall. Ex Munro in Uganda**. v. 2, n. 100016, 2023. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2023.100016. [PASS · auditoria Teco r1–r4]
 
 KAMINSKI, Sebastian; LAWRENCE, Andrew; TRUJILLO, David. **Uso estrutural do bambu. Parte 2**: durabilidade e
 preservação. [S.l.]: INBAR, 2016. [PASS]
 
-KELKAR, B. U.; SHUKLA, S. R.; NAGRAIK, P.; et al.. **Structural bamboo composites: A review of processing, factors affecting properties and recent advances**. 2023. *Advances in Bamboo Science*. DOI 10.1016/j.bamboo.2023.100026. [PASS · auditoria Teco r1–r4]
+KELKAR, B. U.; SHUKLA, S. R.; NAGRAIK, P.; et al.. **Structural bamboo composites: A review of processing, factors affecting properties and recent advances**. v. 3, n. 100026, 2023. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2023.100026. [PASS · auditoria Teco r1–r4]
 
-KHAJOUEI-NEZHAD, MOHAMMAD; SEMPLE, KATE; NASIR, VAHID; et al.. **Advances in engineered bamboo processing: Material conversion and structure**. 2023. *Advances in Bamboo Science*. DOI 10.1016/j.bamboo.2023.100045. [PASS · auditoria Teco r1–r4]
+KHAJOUEI-NEZHAD, MOHAMMAD; SEMPLE, KATE; NASIR, VAHID; et al.. **Advances in engineered bamboo processing: Material conversion and structure**. v. 5, n. 100045, 2023. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2023.100045. [PASS · auditoria Teco r1–r4]
 
 KRAUSE, João Queiroz. **Desenvolvimento de elementos especiais de bambu para treliças espaciais**. 2009. Dissertação (Mestrado em Engenharia Civil) — Pontifícia Universidade Católica do Rio de Janeiro, Rio de Janeiro. Orientador: Khosrow Ghavami. [PASS]
 
@@ -758,20 +770,20 @@ KRAUSE, João Queiroz. **Micro e macromecânica de lâminas de bambu Dendrocalam
 
 KRAVTSOVA, Daria. **Estudo experimental de bambu da espécie “Phyllostachys Pubescens” sob torção e flexão**. 2011. Pontifícia Universidade Católica do Rio de Janeiro — Certificação Digital Nº 0912748/CB. [PASS]
 
-KUMAR, SANJIE DUTT A.; MANGGAPIS, FRANKLYN F.; LUCENA, JOE ROBERT PAUL G.; et al.. **Investigation of the flexural capacity of glue-laminated Bambusa spinosa Roxb. beams using an experimental procedure and finite element analysis**. 2025. *Advances in Bamboo Science*. DOI 10.1016/j.bamboo.2025.100183. [PASS · auditoria Teco r1–r4]
+KUMAR, SANJIE DUTT A.; MANGGAPIS, FRANKLYN F.; LUCENA, JOE ROBERT PAUL G.; et al.. **Investigation of the flexural capacity of glue-laminated Bambusa spinosa Roxb. beams using an experimental procedure and finite element analysis**. v. 12, n. 100183, 2025. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2025.100183. [PASS · auditoria Teco r1–r4]
 
-KUMAR, SHAILENDRA. **Studies on microwave vacuum drying of round Bambusa tulda**. 2024. *Advances in Bamboo Science*. DOI 10.1016/j.bamboo.2023.100053. [PASS · auditoria Teco r1–r4]
+KUMAR, SHAILENDRA. **Studies on microwave vacuum drying of round Bambusa tulda**. v. 6, n. 100053, 2024. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2023.100053. [PASS · auditoria Teco r1–r4]
 
 LAO, Hange. **Conexões para estruturas de bambu**. 2021. University College London; IOP Conference Series: Earth and Environmental Science, v. 783, 012028. DOI 10.1088/1755-1315/783/1/012028. [REVISAO · volume e página não conferidos]
 
-LIU, JIAXING; KHAMAKSORN, ACHARA; HANSAPINYO, CHAYANON; et al.. **A knowledge management and innovation diffusion framework for bamboo building design and construction: A systematic literature review**. 2025. *Advances in Bamboo Science*. DOI 10.1016/j.bamboo.2025.100145. [PASS · auditoria Teco r1–r4]
+LIU, JIAXING; KHAMAKSORN, ACHARA; HANSAPINYO, CHAYANON; et al.. **A knowledge management and innovation diffusion framework for bamboo building design and construction: A systematic literature review**. v. 11, n. 100145, 2025. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2025.100145. [PASS · auditoria Teco r1–r4]
 
 LONGUINHO, Rogério. **Estudo das propriedades mecânicas do bambu**: aplicação a mobiliário de baixo custo. 2006.
 Dissertação (Mestrado) — Universidade Federal do Rio de Janeiro, Rio de Janeiro, 2006. [PASS]
 
-MADDALWAR, SHRIRANG; KUMAR, TINKU; TIJARE, GAYATRI; et al.. **A global perspective on a bioengineering approach to landslide mitigation using bamboo diversity**. 2024. *Advances in Bamboo Science*. DOI 10.1016/j.bamboo.2024.100093. [PASS · auditoria Teco r1–r4]
+MADDALWAR, SHRIRANG; KUMAR, TINKU; TIJARE, GAYATRI; et al.. **A global perspective on a bioengineering approach to landslide mitigation using bamboo diversity**. v. 8, n. 100093, 2024. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2024.100093. [PASS · auditoria Teco r1–r4]
 
-MANGGAPIS, FRANKLYN; LUCENA, JOE ROBERT PAUL; KUMAR, SANJIE DUTT; et al.. **Influence of slenderness ratio and eccentricity on the load-bearing capacity of laminated bamboo lumber (LBL) columns derived from Bambusa spinosa Roxb**. 2026. *Advances in Bamboo Science*. DOI 10.1016/j.bamboo.2026.100252. [PASS · auditoria Teco r1–r4]
+MANGGAPIS, FRANKLYN; LUCENA, JOE ROBERT PAUL; KUMAR, SANJIE DUTT; et al.. **Influence of slenderness ratio and eccentricity on the load-bearing capacity of laminated bamboo lumber (LBL) columns derived from Bambusa spinosa Roxb**. v. 16, n. 100252, 2026. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2026.100252. [PASS · auditoria Teco r1–r4]
 
 MARÇAL, Vitor Hugo Silva. **Análise comparativa de normas técnicas internacionais para o emprego do bambu-colmo em estruturas prediais**. 2018. Dissertação (Mestrado em Arquitetura e Urbanismo) — UnB, Brasília. [REVISAO]
 
@@ -782,7 +794,7 @@ v. 23, n. 2, p. 201-205, 2013. DOI 10.1590/S0104-14282013005000007. [PASS]
 MARTINS, Rodrigo. **Industrialização do bambu laminado**: rota de sete etapas e aproveitamento de matéria-prima.
 2021. Dissertação (Mestrado em Engenharia Civil) — Universidade Estadual de Campinas, Campinas, 2021. [REVISAO]
 
-MEBRATIE, BERIHUN ABEBAW; AYELE, BEKALU SINTAYEHU; MEKU, ADDISU ALAMIREW. **Investigating the tensile and flexural strength of sunflower oil treated Ethiopian Highland bamboo fibre reinforced polyester composites**. 2023. *Advances in Bamboo Science*. DOI 10.1016/j.bamboo.2023.100021. [PASS · auditoria Teco r1–r4, com ressalva]
+MEBRATIE, BERIHUN ABEBAW; AYELE, BEKALU SINTAYEHU; MEKU, ADDISU ALAMIREW. **Investigating the tensile and flexural strength of sunflower oil treated Ethiopian Highland bamboo fibre reinforced polyester composites**. v. 3, n. 100021, 2023. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2023.100021. [PASS · auditoria Teco r1–r4, com ressalva]
 
 MENDONÇA, Maria Cecília de. **Substituição parcial do cimento Portland por cinza de bambu em argamassas**. 2018.
 Dissertação (Mestrado em Engenharia Civil) — Universidade Federal de Viçosa, Viçosa, 2018. [PASS]
@@ -799,25 +811,25 @@ MOREIRA, Luís Eustáquio. **Resistência mecânica dos bambus**: cinco espécie
 MOREIRA, Luís Eustáquio; SILVA, Renato. **Viga de bambu protendido com cabos externos**. Brasil: patente, 2022.
 [REVISAO · número do depósito não transcrito]
 
-MOSQUERA G., S.; MARIÑO C., A.; LUNA T., P.. **Influence of dry etching plasma treatment energy on the Young’s modulus and surface appearance of bamboo fibres**. 2025. *Advances in Bamboo Science*. DOI 10.1016/j.bamboo.2025.100180. [PASS · auditoria Teco r1–r4]
+MOSQUERA G., S.; MARIÑO C., A.; LUNA T., P.. **Influence of dry etching plasma treatment energy on the Young’s modulus and surface appearance of bamboo fibres**. v. 12, n. 100180, 2025. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2025.100180. [PASS · auditoria Teco r1–r4]
 
-MUHTAR. **The use of a bamboo reinforced concrete foundation for a simple environmentally friendly house in Indonesia**. 2024. *Advances in Bamboo Science*. DOI 10.1016/j.bamboo.2024.100056. [PASS · auditoria Teco r1–r4]
+MUHTAR. **The use of a bamboo reinforced concrete foundation for a simple environmentally friendly house in Indonesia**. v. 6, n. 100056, 2024. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2024.100056. [PASS · auditoria Teco r1–r4]
 
-MUHTAR; GUNASTI, AMRI; MANGGALA, ADHITYA SURYA; et al.. **Lateral cyclic performance of bamboo reinforced concrete columns with pilecap systems and incorporated rebar strengthening**. 2025. *Advances in Bamboo Science*. DOI 10.1016/j.bamboo.2025.100198. [PASS · auditoria Teco r1–r4]
+MUHTAR; GUNASTI, AMRI; MANGGALA, ADHITYA SURYA; et al.. **Lateral cyclic performance of bamboo reinforced concrete columns with pilecap systems and incorporated rebar strengthening**. v. 13, n. 100198, 2025. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2025.100198. [PASS · auditoria Teco r1–r4]
 
 NACCACHE, Anna Carolina Aiex. **Tratamentos do bambu como reforço em concreto**. Rio de Janeiro: Pontifícia
 Universidade Católica do Rio de Janeiro, Departamento de Engenharia Civil, [s.d.]. Orientador: Khosrow Ghavami.
 13 p. [PASS · fonte custodiada; mede absorção de água, não aderência]
 
-NAPOLITANO, FLÁVIO; DOS SANTOS, JÚLIO CESAR; DA SILVA, RODRIGO JOSÉ; et al.. **Moisture ageing effects on the mechanical performance of eco-friendly sandwich panels made of aluminium skins, bamboo ring core and bio-based adhesives**. 2024. *Advances in Bamboo Science*. DOI 10.1016/j.bamboo.2024.100115. [PASS · auditoria Teco r1–r4]
+NAPOLITANO, FLÁVIO; DOS SANTOS, JÚLIO CESAR; DA SILVA, RODRIGO JOSÉ; et al.. **Moisture ageing effects on the mechanical performance of eco-friendly sandwich panels made of aluminium skins, bamboo ring core and bio-based adhesives**. v. 9, n. 100115, 2024. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2024.100115. [PASS · auditoria Teco r1–r4]
 
 NAVARRO, Sandra. **Bambu: material de alta tecnologia para reforço de concreto**. 2011. Tese (Doutorado em
 Engenharia Civil) — Pontifícia Universidade Católica do Rio de Janeiro, Rio de Janeiro, 2011. Orientador:
 Khosrow Ghavami. [PASS]
 
-NISHA, S. A.; SANTHOSHKUMAR, R.. **Effect of growth parameters on fibre traits of Ochlandra wightii (Munro) C.E.C. Fisch.: Variation with age of culms, height of culms and wall layers of culms**. 2025. *Advances in Bamboo Science*. DOI 10.1016/j.bamboo.2025.100187. [PASS · auditoria Teco r1–r4]
+NISHA, S. A.; SANTHOSHKUMAR, R.. **Effect of growth parameters on fibre traits of Ochlandra wightii (Munro) C.E.C. Fisch.: Variation with age of culms, height of culms and wall layers of culms**. v. 12, n. 100187, 2025. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2025.100187. [PASS · auditoria Teco r1–r4]
 
-PANMEI, LUMGAILU; SELVAN, THIRU; DURAI, JAYARAMAN; et al.. **Ecological restoration of fragile Eastern Himalayan landscapes through bamboo bioengineering**. 2025. *Advances in Bamboo Science*. DOI 10.1016/j.bamboo.2025.100203. [PASS · auditoria Teco r1–r4]
+PANMEI, LUMGAILU; SELVAN, THIRU; DURAI, JAYARAMAN; et al.. **Ecological restoration of fragile Eastern Himalayan landscapes through bamboo bioengineering**. v. 13, n. 100203, 2025. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2025.100203. [PASS · auditoria Teco r1–r4]
 
 PEREIRA, Marco Antonio dos Reis. **Projeto Bambu — introdução de espécies, manejo, caracterização e aplicações**. 2012. Livre-Docência — Unesp/Bauru. [REVISAO]
 
@@ -825,9 +837,9 @@ PUMA ALVAREZ, Eduardo. **Desempenho sísmico de sistema misto bambu-concreto arm
 (Mestrado em Engenharia Civil) — Pontifícia Universidade Católica do Rio de Janeiro, Rio de Janeiro, 2014.
 [REVISAO]
 
-RANJAN, MANISH; KUSHWAHA, PRADEEP KR.; NANDANWAR, ANAND; et al.. **Development of bamboo reinforced cement bonded particle board**. 2024. *Advances in Bamboo Science*. DOI 10.1016/j.bamboo.2024.100095. [PASS · auditoria Teco r1–r4]
+RANJAN, MANISH; KUSHWAHA, PRADEEP KR.; NANDANWAR, ANAND; et al.. **Development of bamboo reinforced cement bonded particle board**. v. 8, n. 100095, 2024. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2024.100095. [PASS · auditoria Teco r1–r4]
 
-REDDY, P. MAHESWAR; SEN, TARA; PAL, JOYANTA. **Comprehensive characterization of Bengal bamboo (Bambusa tulda Roxb.) for advanced material applications: Physical, mechanical, thermal and microstructural insights**. 2025. *Advances in Bamboo Science*. DOI 10.1016/j.bamboo.2025.100214. [PASS · auditoria Teco r1–r4]
+REDDY, P. MAHESWAR; SEN, TARA; PAL, JOYANTA. **Comprehensive characterization of Bengal bamboo (Bambusa tulda Roxb.) for advanced material applications: Physical, mechanical, thermal and microstructural insights**. v. 13, n. 100214, 2025. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2025.100214. [PASS · auditoria Teco r1–r4]
 
 REGHIN, Fernando. **Bambu laminado colado com poliuretano de mamona**: densidade e resistência à compressão. 2018.
 Dissertação (Mestrado em Engenharia Civil) — Universidade Estadual Paulista, Bauru, 2018. [REVISAO]
@@ -835,7 +847,7 @@ Dissertação (Mestrado em Engenharia Civil) — Universidade Estadual Paulista,
 RINCÓN, Juan Pablo; CHOQUE, Bregy. Caracterización mecánica comparativa de la Guadua angustifolia en seis
 localidades. 2025. [PASS · veículo não conferido]
 
-RIVERA-SEGURA, RAQUEL; MOYA, RÓGER; GAITÁN-ALVAREZ, JOHANA; et al.. **Analysis of the physical-mechanical properties of Dendrocalamus asper (Schult.) versus two Guadua angustifolia (Kunth) varieties, South and Caribe in the Atlantic Region of Costa Rica**. 2024. *Advances in Bamboo Science*. DOI 10.1016/j.bamboo.2024.100057. [PASS · auditoria Teco r1–r4, com ressalva]
+RIVERA-SEGURA, RAQUEL; MOYA, RÓGER; GAITÁN-ALVAREZ, JOHANA; et al.. **Analysis of the physical-mechanical properties of Dendrocalamus asper (Schult.) versus two Guadua angustifolia (Kunth) varieties, South and Caribe in the Atlantic Region of Costa Rica**. v. 6, n. 100057, 2024. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2024.100057. [PASS · auditoria Teco r1–r4, com ressalva]
 
 RODRIGUES, Cláudio. **Efeito da adição de cinza de casca de arroz no comportamento de compósitos de polpa de bambu
 e cimento**. 2004. Tese (Doutorado em Engenharia Civil) — Pontifícia Universidade Católica do Rio de Janeiro,
@@ -873,7 +885,7 @@ Dissertação (Mestrado em Engenharia de Materiais) — Universidade Federal de 
 SANTOS, Carolina. **Poética e narrativa tectônica do bambu**: o ginásio The ARC e a prática construtiva
 brasileira. 2024. Tese (Doutorado em Arquitetura) — Universidade de Brasília, Brasília, 2024. [ÁREA VIZINHA]
 
-SARMAH, RICHA RASHMI; DEKA, AMBARISH RAJ; NEOG, DIPANKAR. **Fibrils of Bambusa tulda Roxb. as a sustainable material for composites: Their characteristics within the culm wall**. 2025. *Advances in Bamboo Science*. DOI 10.1016/j.bamboo.2025.100138. [PASS · auditoria Teco r1–r4]
+SARMAH, RICHA RASHMI; DEKA, AMBARISH RAJ; NEOG, DIPANKAR. **Fibrils of Bambusa tulda Roxb. as a sustainable material for composites: Their characteristics within the culm wall**. v. 11, n. 100138, 2025. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2025.100138. [PASS · auditoria Teco r1–r4]
 
 SASAHARA, Antonio Toshiharu. **Estudo da aderência do bambu ao concreto**. 2025. Trabalho de conclusão —
 Instituto Federal de Educação, Ciência e Tecnologia do Amazonas, Manaus, 2025. 64 p. [PASS · custodiada em
@@ -882,15 +894,15 @@ Instituto Federal de Educação, Ciência e Tecnologia do Amazonas, Manaus, 2025
 SCHARFENBERG, Eduardo. **Flexão em três espécies de bambu no Brasil**: efeito do nó e da espécie. 2024.
 Dissertação (Mestrado em Engenharia Civil) — Universidade Estadual Paulista, Bauru, 2024. [REVISAO]
 
-SEIXAS, MARIO; CARDOSO, DANIEL; MOREIRA, LUÍS EUSTÁQUIO; et al.. **Influence of elastic properties and nodes on the flexural behaviour of bamboo culms**. 2024. *Advances in Bamboo Science*. DOI 10.1016/j.bamboo.2024.100100. [PASS · auditoria Teco r1–r4]
+SEIXAS, MARIO; CARDOSO, DANIEL; MOREIRA, LUÍS EUSTÁQUIO; et al.. **Influence of elastic properties and nodes on the flexural behaviour of bamboo culms**. v. 9, n. 100100, 2024. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2024.100100. [PASS · auditoria Teco r1–r4]
 
-SHIKUR, BEHARU D.; ZERAYOHANNES, GIRMA; TAREKEGN, ABRHAM GEBRE. **Predictive structural grading of Ethiopian highland bamboo (Oldeania alpina (K.Schum.) Stapleton) culms using regression analyses of compression properties**. 2026. *Advances in Bamboo Science*. DOI 10.1016/j.bamboo.2026.100240. [PASS · auditoria Teco r1–r4]
+SHIKUR, BEHARU D.; ZERAYOHANNES, GIRMA; TAREKEGN, ABRHAM GEBRE. **Predictive structural grading of Ethiopian highland bamboo (Oldeania alpina (K.Schum.) Stapleton) culms using regression analyses of compression properties**. v. 15, n. 100240, 2026. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2026.100240. [PASS · auditoria Teco r1–r4]
 
 SIQUEIRA, Thaís Pinto Lôbo. **Desenvolvimento de vigas compósitas de bambu laminado colado–bioconcreto de
 bambu**: experimentação e modelagem. 2025. Tese (Doutorado em Ciências em Engenharia Civil) — COPPE/UFRJ, Rio de
 Janeiro, 2025. Orientadores: Romildo Dias Toledo Filho e M'hamed Yassin Rajiv da Gloria. 236 p. [PASS]
 
-TANGPHADUNGRAT, PANUMAT; BUACHART, CHINNAPAT; SUWAN, TEEWARA; et al.. **A PCA-assisted machine learning framework for non-destructive multi-strength prediction of structural bamboo (Dendrocalamus sericeus Munro)**. 2026. *Advances in Bamboo Science*. DOI 10.1016/j.bamboo.2026.100260. [PASS · auditoria Teco r1–r4]
+TANGPHADUNGRAT, PANUMAT; BUACHART, CHINNAPAT; SUWAN, TEEWARA; et al.. **A PCA-assisted machine learning framework for non-destructive multi-strength prediction of structural bamboo (Dendrocalamus sericeus Munro)**. v. 16, n. 100260, 2026. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2026.100260. [PASS · auditoria Teco r1–r4]
 
 TARVERDI, Abasalt. **Investigation of the effect of orientations and different side arrangements of Glued Flattened-Densified Bamboo Panels on Physical and Mechanical Properties**. 2024. Dissertação (Mestrado) — USP-FZEA, Pirassununga. [REVISAO · veículo não conferido]
 
@@ -899,18 +911,18 @@ Freitas; ROCHA, Joyce Gonçalves; LOPES, Laís Ferreira; MELO, Cristhian Kelvin 
 bambu-MDF com tratamento termomecânico. **Pesquisa Florestal Brasileira**, v. 42, e202002091, p. 1-9, 2022. DOI
 10.4336/2022.pfb.42e202002091. [PASS]
 
-THAKUR, NITESH; RAMYASREE, PUDI; MALLIK, MAINAK; et al.. **A novel dataset for green bamboo compressive strength analysis**. 2024. *Advances in Bamboo Science*. DOI 10.1016/j.bamboo.2024.100113. [PASS · auditoria Teco r1–r4]
+THAKUR, NITESH; RAMYASREE, PUDI; MALLIK, MAINAK; et al.. **A novel dataset for green bamboo compressive strength analysis**. v. 9, n. 100113, 2024. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2024.100113. [PASS · auditoria Teco r1–r4]
 
 TRUJILLO, David; HARRIES, Kent A.; KAMINSKI, Sebastian et al. **Manual for the design of bamboo structures
 according to ISO 22156**. [S.l.]: INBAR; IStructE, 2025. [PASS]
 
-VASCONCELOS, PEDRO QUEIROZ DE FREITAS; PACIORNIK, SIDNEI; SILVA, FLÁVIO DE ANDRADE. **Mechanical behaviour of bamboo slat structural beams**. 2026. *Advances in Bamboo Science*. DOI 10.1016/j.bamboo.2026.100228. [PASS · auditoria Teco r1–r4, com ressalva]
+VASCONCELOS, PEDRO QUEIROZ DE FREITAS; PACIORNIK, SIDNEI; SILVA, FLÁVIO DE ANDRADE. **Mechanical behaviour of bamboo slat structural beams**. v. 15, n. 100228, 2026. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2026.100228. [PASS · auditoria Teco r1–r4, com ressalva]
 
 VENGALA, Jagadish; RAO, Raghunath Seshagiri. Sustainable bamboo housing for the earthquake prone areas. **IOP Conference Series: Materials Science and Engineering**, v. 955, art. 012019, 2020. DOI 10.1088/1757-899X/955/1/012019. [EXTERNA · resumo lido; fonte não custodiada]
 
-WIDAYANTO, ERNO; WISWAMITRA, KETUT A.; SUBCHAN, BAGAS R.. **Flexural behaviour of bamboo-reinforced concrete beams soaked in salt solution and molasse treatments and wrapped in fibreglass tape: An experimental and numerical study**. 2025. *Advances in Bamboo Science*. DOI 10.1016/j.bamboo.2025.100147. [PASS · auditoria Teco r1–r4]
+WIDAYANTO, ERNO; WISWAMITRA, KETUT A.; SUBCHAN, BAGAS R.. **Flexural behaviour of bamboo-reinforced concrete beams soaked in salt solution and molasse treatments and wrapped in fibreglass tape: An experimental and numerical study**. v. 11, n. 100147, 2025. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2025.100147. [PASS · auditoria Teco r1–r4]
 
-ZHAO, JIAN-CHEN; QIU, HONG-XING. **Seismic performance assessment of a multi-story bamboo frame structure**. 2023. *Advances in Bamboo Science*. DOI 10.1016/j.bamboo.2022.100011. [PASS · auditoria Teco r1–r4]
+ZHAO, JIAN-CHEN; QIU, HONG-XING. **Seismic performance assessment of a multi-story bamboo frame structure**. v. 2, n. 100011, 2023. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2022.100011. [PASS · auditoria Teco r1–r4]
 
 ZHU, Jin; LV, Qingfang. Shake Table Test of a Bamboo Frame Structure. **Key Engineering Materials**, v. 517, p. 217-221, 2012. DOI 10.4028/www.scientific.net/KEM.517.217. [EXTERNA · resumo lido; PDF sob paywall, não custodiada]
 

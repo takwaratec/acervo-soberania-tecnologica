@@ -65,7 +65,10 @@ PARTE3 = """# PARTE III. Bibliografia (ABNT NBR 6023:2018)
 > `PASS`: a ficha se comprovou no original; `REVISAO`: a fonte confere, mas uma afirmação específica precisa de
 > ajuste; `ÁREA VIZINHA`: a obra é de área próxima e só sustenta o que este texto declara expressamente. As
 > 48 entradas de *Advances in Bamboo Science* trazem `[PASS · auditoria Teco r1–r4]` (sem ressalva) ou
-> `[PASS · auditoria Teco r1–r4, com ressalva]` (com ressalva anotada na ficha).
+> `[PASS · auditoria Teco r1–r4, com ressalva]` (com ressalva anotada na ficha) e seguem a ABNT para
+> artigo periódico: autor, título, **v.** (volume do fascículo), **n.** (número do artigo — a coleção não
+> numera fascículos nem páginas por fascículo, numera cada artigo), ano, nome da revista, **ISSN 2773-1391**
+> e **DOI**. Não há ISBN: é periódico, não livro.
 > Nenhuma entrada está em `FAIL`. Duas delas,
 > Zhu & Lv (2012) e Vengala & Rao (2020), são **externas**: achadas por busca, resumo lido, fonte **não
 > custodiada**, e por isso entram sem marca de conferência.
