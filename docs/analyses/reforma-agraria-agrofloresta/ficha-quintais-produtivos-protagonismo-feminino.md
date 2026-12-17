@@ -13,6 +13,7 @@ doi: "10.29327/9786527226680.1504765"
 fonte_primaria: "Quintais produtivos, segurança alimentar e protagonismo feminino: uma análise integrativa (2024) — 20 p., PDF custodiado no lote LOTE-MTCC-REFORMA-AGRARIA-20261217-R1"
 pacote_privado: "mtcc-reforma-agraria-20261217"
 motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-REFORMA-AGRARIA-20261217-R1)"
+identificador: "FICHA-R4-quintais-produtivos-protagonismo-feminino"
 selo_documento: "SELO_quintais-produtivos-protagonismo-feminino.pdf.json"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
 ---
@@ -27,7 +28,6 @@ Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-20261217-R1` como `quint
 
 - O medido no lote: **514 blocos** no crivo, **354 âncoras de corpo** (distribuição: {"fragmento": 142, "corpo": 354, "nao_analisavel": 3, "legenda": 14, "referencia": 1}).
 - Unidades do motor: **7 ACEITA**, 329 REVISAR, 18 EXCLUÍDA (total 354).
-- As peças de leitura da gaveta citam esta fonte com página e conferem o que o texto afirma (ver `index.md`).
 
 ## Limites declarados
 

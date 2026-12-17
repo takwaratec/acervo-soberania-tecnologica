@@ -13,6 +13,7 @@ doi: sem-doi-registrado
 fonte_primaria: "Raízes da Resistência: construindo territórios feministas e agroecológicos (2025) — 305 p., PDF custodiado no lote LOTE-MTCC-REFORMA-AGRARIA-20261217-R1"
 pacote_privado: "mtcc-reforma-agraria-20261217"
 motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-REFORMA-AGRARIA-20261217-R1)"
+identificador: "FICHA-R4-hillenkamp-et-al-2025-raizes-da-resistencia"
 selo_documento: "SELO_hillenkamp-et-al-2025-raizes-da-resistencia.pdf.json"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
 ---
@@ -21,13 +22,12 @@ declaracao_ia: "produção assistida por inteligência artificial; conferência 
 
 ## O que a fonte é
 
-Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-20261217-R1` como `hillenkamp-et-al-2025-raizes-da-resistencia.pdf`: **305 páginas**, 18075501 bytes, sha256 `288cf7533fbdb2bd8531802495005bed3bc69b9704c36774bea7a1fe48f897d0`, sem DOI registrado. Reprocessamento R4 (2026-12-17) do binário já adquirido pela frente.
+Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-20261217-R1` como `hillenkamp-et-al-2025-raizes-da-resistencia.pdf`: **305 páginas com texto** (PDF de 306 páginas; a última não tem texto), 18075501 bytes, sha256 `288cf7533fbdb2bd8531802495005bed3bc69b9704c36774bea7a1fe48f897d0`, sem DOI registrado. Reprocessamento R4 (2026-12-17) do binário já adquirido pela frente.
 
 ## O que a fonte sustenta
 
 - O medido no lote: **1970 blocos** no crivo, **1394 âncoras de corpo** (distribuição: {"fragmento": 498, "nao_analisavel": 7, "corpo": 1394, "legenda": 67, "referencia": 4}).
 - Unidades do motor: **87 ACEITA**, 1092 REVISAR, 215 EXCLUÍDA (total 1394).
-- As peças de leitura da gaveta citam esta fonte com página e conferem o que o texto afirma (ver `index.md`).
 
 ## Limites declarados
 

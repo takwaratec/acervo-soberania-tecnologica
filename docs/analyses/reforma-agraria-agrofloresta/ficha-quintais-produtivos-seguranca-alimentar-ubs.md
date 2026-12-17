@@ -13,6 +13,7 @@ doi: "10.36229/978-65-86127-78-2.cap.02"
 fonte_primaria: "Quintais produtivos e segurança alimentar no Assentamento Ubá (2024) — 143 p., PDF custodiado no lote LOTE-MTCC-REFORMA-AGRARIA-20261217-R1"
 pacote_privado: "mtcc-reforma-agraria-20261217"
 motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-REFORMA-AGRARIA-20261217-R1)"
+identificador: "FICHA-R4-quintais-produtivos-seguranca-alimentar-ubs"
 selo_documento: "SELO_quintais-produtivos-seguranca-alimentar-ubs.pdf.json"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
 ---
@@ -27,7 +28,6 @@ Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-20261217-R1` como `quint
 
 - O medido no lote: **1927 blocos** no crivo, **1306 âncoras de corpo** (distribuição: {"fragmento": 292, "numeracao": 133, "corpo": 1306, "nao_analisavel": 160, "legenda": 36}).
 - Unidades do motor: **69 ACEITA**, 1183 REVISAR, 54 EXCLUÍDA (total 1306).
-- As peças de leitura da gaveta citam esta fonte com página e conferem o que o texto afirma (ver `index.md`).
 
 ## Limites declarados
 

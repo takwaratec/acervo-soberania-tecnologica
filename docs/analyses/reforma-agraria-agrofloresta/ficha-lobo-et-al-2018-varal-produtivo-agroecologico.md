@@ -13,6 +13,7 @@ doi: sem-doi-registrado
 fonte_primaria: "Varal produtivo agroecológico como ferramenta de construção participativa (2018) — 6 p., PDF custodiado no lote LOTE-MTCC-REFORMA-AGRARIA-20261217-R1"
 pacote_privado: "mtcc-reforma-agraria-20261217"
 motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-REFORMA-AGRARIA-20261217-R1)"
+identificador: "FICHA-R4-lobo-et-al-2018-varal-produtivo-agroecologico"
 selo_documento: "SELO_lobo-et-al-2018-varal-produtivo-agroecologico.pdf.json"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
 ---
@@ -27,7 +28,6 @@ Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-20261217-R1` como `lobo-
 
 - O medido no lote: **62 blocos** no crivo, **29 âncoras de corpo** (distribuição: {"nao_analisavel": 20, "corpo": 29, "fragmento": 10, "legenda": 2, "agradecimento": 1}).
 - Unidades do motor: **0 ACEITA**, 22 REVISAR, 7 EXCLUÍDA (total 29).
-- As peças de leitura da gaveta citam esta fonte com página e conferem o que o texto afirma (ver `index.md`).
 
 ## Limites declarados
 

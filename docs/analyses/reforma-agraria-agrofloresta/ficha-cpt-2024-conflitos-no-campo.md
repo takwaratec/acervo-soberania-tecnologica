@@ -13,6 +13,7 @@ doi: sem-doi-registrado
 fonte_primaria: "Conflitos no Campo Brasil 2024 (2024) — 221 p., PDF custodiado no lote LOTE-MTCC-REFORMA-AGRARIA-20261217-R1"
 pacote_privado: "mtcc-reforma-agraria-20261217"
 motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-REFORMA-AGRARIA-20261217-R1)"
+identificador: "FICHA-R4-cpt-2024-conflitos-no-campo"
 selo_documento: "SELO_cpt-2024-conflitos-no-campo.pdf.json"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
 ---
@@ -27,7 +28,6 @@ Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-20261217-R1` como `cpt-2
 
 - O medido no lote: **5752 blocos** no crivo, **2324 âncoras de corpo** (distribuição: {"fragmento": 3220, "corpo": 2324, "nao_analisavel": 13, "legenda": 55, "numeracao": 139, "referencia": 1}).
 - Unidades do motor: **18 ACEITA**, 925 REVISAR, 1381 EXCLUÍDA (total 2324).
-- As peças de leitura da gaveta citam esta fonte com página e conferem o que o texto afirma (ver `index.md`).
 
 ## Limites declarados
 

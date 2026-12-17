@@ -13,6 +13,7 @@ doi: "10.26512/2016.07.d.22974"
 fonte_primaria: "Estudo da política de implementação de assentamentos com foco no desenvolvimento (2016) — 226 p., PDF custodiado no lote LOTE-MTCC-REFORMA-AGRARIA-20261217-R1"
 pacote_privado: "mtcc-reforma-agraria-20261217"
 motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-REFORMA-AGRARIA-20261217-R1)"
+identificador: "FICHA-R4-estudo-politica-implementacao-assentamentos"
 selo_documento: "SELO_estudo-politica-implementacao-assentamentos.pdf.json"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
 ---
@@ -27,7 +28,6 @@ Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-20261217-R1` como `estud
 
 - O medido no lote: **5246 blocos** no crivo, **2816 âncoras de corpo** (distribuição: {"fragmento": 2002, "corpo": 2816, "agradecimento": 10, "nao_analisavel": 9, "referencia": 12, "legenda": 111, "numeracao": 286}).
 - Unidades do motor: **49 ACEITA**, 2630 REVISAR, 137 EXCLUÍDA (total 2816).
-- As peças de leitura da gaveta citam esta fonte com página e conferem o que o texto afirma (ver `index.md`).
 
 ## Limites declarados
 

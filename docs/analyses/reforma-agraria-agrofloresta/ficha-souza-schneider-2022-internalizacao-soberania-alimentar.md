@@ -13,6 +13,7 @@ doi: sem-doi-registrado
 fonte_primaria: "Internalização da soberania alimentar: desafios do assentamento (2022) — 34 p., PDF custodiado no lote LOTE-MTCC-REFORMA-AGRARIA-20261217-R1"
 pacote_privado: "mtcc-reforma-agraria-20261217"
 motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-REFORMA-AGRARIA-20261217-R1)"
+identificador: "FICHA-R4-souza-schneider-2022-internalizacao-soberania-alimentar"
 selo_documento: "SELO_souza-schneider-2022-internalizacao-soberania-alimentar.pdf.json"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
 ---
@@ -27,7 +28,6 @@ Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-20261217-R1` como `souza
 
 - O medido no lote: **311 blocos** no crivo, **148 âncoras de corpo** (distribuição: {"fragmento": 46, "nao_analisavel": 38, "corpo": 148, "numeracao": 34, "referencia": 45}).
 - Unidades do motor: **13 ACEITA**, 128 REVISAR, 7 EXCLUÍDA (total 148).
-- As peças de leitura da gaveta citam esta fonte com página e conferem o que o texto afirma (ver `index.md`).
 
 ## Limites declarados
 

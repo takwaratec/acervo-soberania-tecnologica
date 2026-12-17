@@ -13,6 +13,7 @@ doi: sem-doi-registrado
 fonte_primaria: "Caderno de Formação: Certificação Participativa de Produtos Ecológicos (2004) — 47 p., PDF custodiado no lote LOTE-MTCC-REFORMA-AGRARIA-20261217-R1"
 pacote_privado: "mtcc-reforma-agraria-20261217"
 motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-REFORMA-AGRARIA-20261217-R1)"
+identificador: "FICHA-R4-ecovida-caderno-certificacao-participativa-2004"
 selo_documento: "SELO_ecovida-caderno-certificacao-participativa-2004.pdf.json"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
 ---
@@ -21,13 +22,12 @@ declaracao_ia: "produção assistida por inteligência artificial; conferência 
 
 ## O que a fonte é
 
-Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-20261217-R1` como `ecovida-caderno-certificacao-participativa-2004.pdf`: **47 páginas**, 1480926 bytes, sha256 `af1111a8c8538b559dd9bd6426b9a3234ba72f82e8b3a08d7bf8a8971f5b9e51`, sem DOI registrado. Reprocessamento R4 (2026-12-17) do binário já adquirido pela frente.
+Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-20261217-R1` como `ecovida-caderno-certificacao-participativa-2004.pdf`: **47 páginas com texto** (PDF de 48 páginas; a última não tem texto), 1480926 bytes, sha256 `af1111a8c8538b559dd9bd6426b9a3234ba72f82e8b3a08d7bf8a8971f5b9e51`, sem DOI registrado. Reprocessamento R4 (2026-12-17) do binário já adquirido pela frente.
 
 ## O que a fonte sustenta
 
 - O medido no lote: **1331 blocos** no crivo, **388 âncoras de corpo** (distribuição: {"fragmento": 743, "agradecimento": 1, "corpo": 388, "numeracao": 199}).
 - Unidades do motor: **2 ACEITA**, 370 REVISAR, 16 EXCLUÍDA (total 388).
-- As peças de leitura da gaveta citam esta fonte com página e conferem o que o texto afirma (ver `index.md`).
 
 ## Limites declarados
 

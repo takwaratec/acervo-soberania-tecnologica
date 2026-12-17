@@ -13,6 +13,7 @@ doi: sem-doi-registrado
 fonte_primaria: "A utilização de ferramentas participativas na construção do conhecimento agroecológico nos assentamentos Pirituba e Sepé Tiarajú (2014) — 14 p., PDF custodiado no lote LOTE-MTCC-REFORMA-AGRARIA-20261217-R1"
 pacote_privado: "mtcc-reforma-agraria-20261217"
 motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-REFORMA-AGRARIA-20261217-R1)"
+identificador: "FICHA-R4-souza-et-al-2014-ferramentas-participativas"
 selo_documento: "SELO_souza-et-al-2014-ferramentas-participativas.pdf.json"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
 ---
@@ -27,7 +28,6 @@ Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-20261217-R1` como `souza
 
 - O medido no lote: **171 blocos** no crivo, **126 âncoras de corpo** (distribuição: {"nao_analisavel": 17, "corpo": 126, "fragmento": 27, "referencia": 1}).
 - Unidades do motor: **4 ACEITA**, 118 REVISAR, 4 EXCLUÍDA (total 126).
-- As peças de leitura da gaveta citam esta fonte com página e conferem o que o texto afirma (ver `index.md`).
 
 ## Limites declarados
 

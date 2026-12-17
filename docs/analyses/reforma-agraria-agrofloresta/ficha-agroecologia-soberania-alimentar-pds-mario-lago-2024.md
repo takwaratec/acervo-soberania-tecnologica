@@ -13,6 +13,7 @@ doi: sem-doi-registrado
 fonte_primaria: "Agroecologia e soberania alimentar: o caso do PDS Mário Lago (2024) — 5 p., PDF custodiado no lote LOTE-MTCC-REFORMA-AGRARIA-20261217-R1"
 pacote_privado: "mtcc-reforma-agraria-20261217"
 motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-REFORMA-AGRARIA-20261217-R1)"
+identificador: "FICHA-R4-agroecologia-soberania-alimentar-pds-mario-lago-2024"
 selo_documento: "SELO_agroecologia-soberania-alimentar-pds-mario-lago-2024.pdf.json"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
 ---
@@ -27,7 +28,6 @@ Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-20261217-R1` como `agroe
 
 - O medido no lote: **48 blocos** no crivo, **36 âncoras de corpo** (distribuição: {"corpo": 36, "nao_analisavel": 7, "fragmento": 5}).
 - Unidades do motor: **7 ACEITA**, 20 REVISAR, 9 EXCLUÍDA (total 36).
-- As peças de leitura da gaveta citam esta fonte com página e conferem o que o texto afirma (ver `index.md`).
 
 ## Limites declarados
 

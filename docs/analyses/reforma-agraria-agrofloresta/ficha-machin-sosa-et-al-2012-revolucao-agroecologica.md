@@ -13,6 +13,7 @@ doi: sem-doi-registrado
 fonte_primaria: "Revolução Agroecológica: o Movimento de Camponês a Camponês da ANAP em Cuba (2012) — 153 p., PDF custodiado no lote LOTE-MTCC-REFORMA-AGRARIA-20261217-R1"
 pacote_privado: "mtcc-reforma-agraria-20261217"
 motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-REFORMA-AGRARIA-20261217-R1)"
+identificador: "FICHA-R4-machin-sosa-et-al-2012-revolucao-agroecologica"
 selo_documento: "SELO_machin-sosa-et-al-2012-revolucao-agroecologica.pdf.json"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
 ---
@@ -27,7 +28,6 @@ Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-20261217-R1` como `machi
 
 - O medido no lote: **1571 blocos** no crivo, **903 âncoras de corpo** (distribuição: {"fragmento": 608, "corpo": 903, "agradecimento": 3, "nao_analisavel": 9, "numeracao": 15, "legenda": 33}).
 - Unidades do motor: **19 ACEITA**, 813 REVISAR, 71 EXCLUÍDA (total 903).
-- As peças de leitura da gaveta citam esta fonte com página e conferem o que o texto afirma (ver `index.md`).
 
 ## Limites declarados
 

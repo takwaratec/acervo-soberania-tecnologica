@@ -13,6 +13,7 @@ doi: sem-doi-registrado
 fonte_primaria: "Método de Análise Econômico-Ecológica de Agroecossistemas (2017) — 248 p., PDF custodiado no lote LOTE-MTCC-REFORMA-AGRARIA-20261217-R1"
 pacote_privado: "mtcc-reforma-agraria-20261217"
 motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-REFORMA-AGRARIA-20261217-R1)"
+identificador: "FICHA-R4-petersen-et-al-2017-metodo-analise-agroecossistemas"
 selo_documento: "SELO_petersen-et-al-2017-metodo-analise-agroecossistemas.pdf.json"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
 ---
@@ -21,13 +22,12 @@ declaracao_ia: "produção assistida por inteligência artificial; conferência 
 
 ## O que a fonte é
 
-Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-20261217-R1` como `petersen-et-al-2017-metodo-analise-agroecossistemas.pdf`: **248 páginas**, 5581035 bytes, sha256 `e6d9dca0fbadb0f9e41f980acaaa98596420e7393d3927aba9e3729f58bf9250`, sem DOI registrado. Reprocessamento R4 (2026-12-17) do binário já adquirido pela frente.
+Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-20261217-R1` como `petersen-et-al-2017-metodo-analise-agroecossistemas.pdf`: **248 páginas com texto** (PDF de 250 páginas; a última não tem texto), 5581035 bytes, sha256 `e6d9dca0fbadb0f9e41f980acaaa98596420e7393d3927aba9e3729f58bf9250`, sem DOI registrado. Reprocessamento R4 (2026-12-17) do binário já adquirido pela frente.
 
 ## O que a fonte sustenta
 
 - O medido no lote: **2282 blocos** no crivo, **802 âncoras de corpo** (distribuição: {"fragmento": 1001, "corpo": 802, "numeracao": 346, "legenda": 81, "nao_analisavel": 1, "referencia": 51}).
 - Unidades do motor: **21 ACEITA**, 753 REVISAR, 28 EXCLUÍDA (total 802).
-- As peças de leitura da gaveta citam esta fonte com página e conferem o que o texto afirma (ver `index.md`).
 
 ## Limites declarados
 

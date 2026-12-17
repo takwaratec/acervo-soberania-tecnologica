@@ -13,6 +13,7 @@ doi: sem-doi-registrado
 fonte_primaria: "Produção agroecológica em assentamentos de Teixeira de Freitas (2018) — 6 p., PDF custodiado no lote LOTE-MTCC-REFORMA-AGRARIA-20261217-R1"
 pacote_privado: "mtcc-reforma-agraria-20261217"
 motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-REFORMA-AGRARIA-20261217-R1)"
+identificador: "FICHA-R4-nascimento-et-al-2018-producao-agroecologica-assentamentos"
 selo_documento: "SELO_nascimento-et-al-2018-producao-agroecologica-assentamentos.pdf.json"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
 ---
@@ -27,7 +28,6 @@ Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-20261217-R1` como `nasci
 
 - O medido no lote: **66 blocos** no crivo, **31 âncoras de corpo** (distribuição: {"nao_analisavel": 20, "fragmento": 12, "corpo": 31, "legenda": 2, "agradecimento": 1}).
 - Unidades do motor: **0 ACEITA**, 22 REVISAR, 9 EXCLUÍDA (total 31).
-- As peças de leitura da gaveta citam esta fonte com página e conferem o que o texto afirma (ver `index.md`).
 
 ## Limites declarados
 

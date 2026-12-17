@@ -13,6 +13,7 @@ doi: sem-doi-registrado
 fonte_primaria: "Enriquecimento de 500 quintais produtivos com espécies nativas (2018) — 12 p., PDF custodiado no lote LOTE-MTCC-REFORMA-AGRARIA-20261217-R1"
 pacote_privado: "mtcc-reforma-agraria-20261217"
 motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-REFORMA-AGRARIA-20261217-R1)"
+identificador: "FICHA-R4-lopes-et-al-2018-enriquecimento-500-quintais"
 selo_documento: "SELO_lopes-et-al-2018-enriquecimento-500-quintais.pdf.json"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
 ---
@@ -27,7 +28,6 @@ Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-20261217-R1` como `lopes
 
 - O medido no lote: **117 blocos** no crivo, **79 âncoras de corpo** (distribuição: {"nao_analisavel": 23, "fragmento": 9, "corpo": 79, "legenda": 5, "agradecimento": 1}).
 - Unidades do motor: **8 ACEITA**, 68 REVISAR, 3 EXCLUÍDA (total 79).
-- As peças de leitura da gaveta citam esta fonte com página e conferem o que o texto afirma (ver `index.md`).
 
 ## Limites declarados
 

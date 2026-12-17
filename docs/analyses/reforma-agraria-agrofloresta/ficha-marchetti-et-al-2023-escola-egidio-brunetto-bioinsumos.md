@@ -13,6 +13,7 @@ doi: sem-doi-registrado
 fonte_primaria: "Experiências agroecológicas da Escola Popular de Agroecologia Egídio Brunetto (2023) — 21 p., PDF custodiado no lote LOTE-MTCC-REFORMA-AGRARIA-20261217-R1"
 pacote_privado: "mtcc-reforma-agraria-20261217"
 motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-REFORMA-AGRARIA-20261217-R1)"
+identificador: "FICHA-R4-marchetti-et-al-2023-escola-egidio-brunetto-bioinsumos"
 selo_documento: "SELO_marchetti-et-al-2023-escola-egidio-brunetto-bioinsumos.pdf.json"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
 ---
@@ -27,7 +28,6 @@ Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-20261217-R1` como `march
 
 - O medido no lote: **549 blocos** no crivo, **408 âncoras de corpo** (distribuição: {"corpo": 408, "nao_analisavel": 84, "fragmento": 55, "legenda": 2}).
 - Unidades do motor: **7 ACEITA**, 379 REVISAR, 22 EXCLUÍDA (total 408).
-- As peças de leitura da gaveta citam esta fonte com página e conferem o que o texto afirma (ver `index.md`).
 
 ## Limites declarados
 

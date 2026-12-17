@@ -13,6 +13,7 @@ doi: sem-doi-registrado
 fonte_primaria: "Promovendo a soberania alimentar: a experiência agroecológica do Assentamento Dois Riachões, Litoral Sul da Bahia (2024) — 6 p., PDF custodiado no lote LOTE-MTCC-REFORMA-AGRARIA-20261217-R1"
 pacote_privado: "mtcc-reforma-agraria-20261217"
 motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-REFORMA-AGRARIA-20261217-R1)"
+identificador: "FICHA-R4-promovendo-soberania-alimentar-dois-riachoes-2024"
 selo_documento: "SELO_promovendo-soberania-alimentar-dois-riachoes-2024.pdf.json"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
 ---
@@ -27,7 +28,6 @@ Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-20261217-R1` como `promo
 
 - O medido no lote: **57 blocos** no crivo, **37 âncoras de corpo** (distribuição: {"fragmento": 8, "corpo": 37, "nao_analisavel": 8, "numeracao": 3, "referencia": 1}).
 - Unidades do motor: **0 ACEITA**, 26 REVISAR, 11 EXCLUÍDA (total 37).
-- As peças de leitura da gaveta citam esta fonte com página e conferem o que o texto afirma (ver `index.md`).
 
 ## Limites declarados
 
