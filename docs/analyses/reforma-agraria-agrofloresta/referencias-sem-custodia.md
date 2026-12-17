@@ -41,7 +41,7 @@ A busca local feita em 2026-12-17 (nomes e títulos em `~/Documents`, `~/pesquis
 
 - Nenhuma das 17 pode ser citada enquanto não houver documento custodiado com hash, origem e recibo.
 - As 8 referências do manifesto de Brienza que ficaram sem custódia na recuperação de 2026-12-17 (cochrane 1998a e 1998b, kato 1998a e 1998b, kaimowitz 1998, sorrensen 2000, dubois 1996, PRODES) estão nesta lista; os nomes se repetem porque as duas contagens olham a mesma referenciação.
-- Duas fichas com PDF custodiado nesta gaveta (pessoa-1997-revanche-camponesa e pontes-pereira-2019-mutirao-agroecologia-vale-ribeira) têm nota de integridade: o arquivo do lote de rastreio é de outra obra e essas duas precisam de reaquisição.
+- As duas fichas do lote de rastreio que estavam com custódia trocada (pessoa-1997-revanche-camponesa e pontes-pereira-2019-mutirao-agroecologia-vale-ribeira) foram re-adquiridas em 2026-12-17 no lote LOTE-MTCC-REFORMA-AGRARIA-REQUISICAO-20261217-R1; o registro da troca está em `TROCA_DE_CUSTODIA.md`, no lote de rastreio.
 
 ## 5. O que esta nota não prova
 
