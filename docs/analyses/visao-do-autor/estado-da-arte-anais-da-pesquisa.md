@@ -10,8 +10,8 @@ responsavel_curadoria: Fabio F. Resck
 assistencia_documental: "agente de IA, sujeito a revisao humana"
 gaveta: visao-do-autor
 frente: MTCC-MEMORIA-AUTORAL
-unidades_lidas: 55
-estados_de_acesso: "22 LIDO_INTEGRAL · 16 LIDO_PARCIAL · 12 NAO_OBTIDO · 4 NAO_LIDO · 1 NAO_VERIFICAVEL"
+unidades_lidas: 56
+estados_de_acesso: "23 LIDO_INTEGRAL · 16 LIDO_PARCIAL · 12 NAO_OBTIDO · 4 NAO_LIDO · 1 NAO_VERIFICAVEL"
 fontes_proprias: 6
 artefatos_pre_existentes_medidos: 16
 declaracao_ia: "texto composto a partir das fichas da frente MTCC-MEMORIA-AUTORAL (00 a 06) e do ESTADOS_EPISTEMICOS.json; cada afirmacao remete a unidade Uxx"
@@ -40,9 +40,9 @@ O depoimento do autor, de 5 de dezembro de 2026, diz o que o vídeo não diz {{[
 
 Isso é a coisa mais importante desta parte. O recorde de velocidade — 10 metros em 2 horas, cinco pessoas, sem ferramenta — e a falha estrutural são **o mesmo experimento**. Um texto que cite "2 h para 10 m" sem a rachadura apresenta a metade favorável de um ensaio que terminou mal. A velocidade de 2012 não é prova de mérito do sistema atual: é registro de que o caminho sem PU vegetal era rápido e frágil.
 
-### 2.2 2013: a geração que trocou o epóxi pelo vegetal — e não tem vídeo
+### 2.2 2013: a geração que trocou o epóxi pelo vegetal — e tem vídeo
 
-Em 2013, pelo depoimento, a conexão passou a usar **espuma expansiva vegetal, resina vegetal e cabo de aço flexível** {{[U20]}}. É a geração que sustenta toda a narrativa técnica posterior — e é exatamente a que **não tem peça filmada localizada** {{[U18]}}: a custódia audiovisual e a custódia documental não se encontram nesse ponto.
+Em 2013, pelo depoimento, a conexão passou a usar **espuma expansiva vegetal, resina vegetal e cabo de aço flexível** {{[U20]}}. É a geração que sustenta toda a narrativa técnica posterior — e **tem vídeo**: o autor declarou em 17/12/2026 que publicou no YouTube a confecção e a oficina Tacuara Rapuita, num dos seus canais {{[U56]}}; o arquivo ainda não foi baixado nem custodiado {{[U18]}}.
 
 ### 2.3 2014–2017: a ponteira de aço e a espera
 
@@ -115,7 +115,7 @@ Cinco afirmações sustentadas; duas que o corpus derruba; três contradições 
 | Houve uma unidade de tratamento de bambu construída no IFB Planaltina, em projeto Pró-Grupos 2018–2021 | projeto {{[U22]}}, relatórios mensais {{[U23]}}{{[U24]}}, relatório final {{[U28]}} | construção, não operação em escala |
 | A pesquisa se apoiou em extensão universitária com financiamento público (UnB/MPT) | anais {{[U37]}}, relatórios PEAC {{[U23]}}{{[U24]}} | participação, não vínculo empregatício {{[U02]}} |
 | Existiu, em 2023, um desenho de programa de ensino do bambu para escolas técnicas | formulário {{[U04]}}, proposta São Thomé {{[U11]}} | desenho, não currículo executado |
-| A conexão de bambu atravessou quatro gerações, de 2012 a 2018 | vídeos {{[U15]}}, depoimento {{[U20]}} | duas gerações sem peça filmada {{[U18]}}{{[U19]}} |
+| A conexão de bambu atravessou quatro gerações, de 2012 a 2018 | vídeos {{[U15]}}, depoimento {{[U20]}} | os vídeos de 2013 e de 2018 existem no YouTube, declarados pelo autor {{[U56]}}, e ainda não foram baixados {{[U18]}}{{[U19]}} |
 | Em outubro de 2023 havia plano escrito de validação laboratorial | roteiro TTR {{[U36]}} | plano, sem execução |
 
 ### 3.2 O que o corpus derruba
@@ -133,7 +133,7 @@ Cinco afirmações sustentadas; duas que o corpus derruba; três contradições 
 
 **A cúpula de 2012 no Rio de Janeiro** não tem cidade confirmada por nenhuma peça {{[U21]}} — nenhum vídeo nem documento cita lugar.
 
-**Os 4 vídeos não catalogados** dos 19 declarados no canal 1 {{[U15]}} seguem sem identificação; e o domo de 2018 não foi filmado em nenhum dos três canais {{[U19]}}.
+**Os 4 vídeos não catalogados** dos 19 declarados no canal 1 {{[U15]}} seguem sem identificação; e o domo de 2018 tem vídeo no YouTube, declarado pelo autor {{[U56]}}, ainda não baixado nem custodiado {{[U19]}}.
 
 ## Parte 4 — Como se mediu, e o que não foi lido
 
@@ -174,8 +174,8 @@ Essa é a frase que os Anais podem sustentar. Nada além dela.
 {{[U09]}} Laudo de ensaio destrutivo do bambu tratado — não obtido · `00` §4.
 {{[U11]}} Peça programática São Thomé das Letras, 2023 · `01` §4.
 {{[U15]}} Canal 1 — 15 vídeos catalogados, arquivos custodiados · `02` §1.
-{{[U18]}} Vídeo de 2013 com a geração vegetal — não localizado · `02` §6.
-{{[U19]}} Vídeo do domo de 2018 — não localizado · `02` §6.
+{{[U18]}} Vídeo de 2013 com a geração vegetal — existe no YouTube (U56); não baixado · `02` §6.
+{{[U19]}} Vídeo do domo de 2018 — existe no YouTube (U56); não baixado · `02` §6.
 {{[U20]}} Depoimento do autor — 05/12/2026 (áudio transcrito) · `02` §3.
 {{[U21]}} Cúpula de 2012 no Rio de Janeiro — sem fonte de cidade · `02` §6.
 {{[U22]}} Projeto submetido ao Edital 41/RIFB — 16/11/2018 · `03` §2.
@@ -200,6 +200,7 @@ Essa é a frase que os Anais podem sustentar. Nada além dela.
 {{[U53]}} Relatório de Atividades LaPeCFaS — dezembro/2018 a janeiro/2019, 3º Mutirão do Bem Viver · arquivo `10 - Jan -19 Relatório de atividades LaPeCFaS.pdf`.
 {{[U54]}} Relatório do Curso de Capacitação Básica do Manuseio do Bambu — CalangArte, 29/04 a 02/05/2018 · arquivo `01a- Mai18-Relatorio Curso...docx`.
 {{[U55]}} Número de participantes da oficina de abril–maio/2018: 106 inscrições, "mais de 60 pessoas participaram" · arquivo `01a`.
+{{[U56]}} Depoimento do autor — 17/12/2026: as três geodésicas têm vídeo no YouTube; a de 2013 é a confecção, oficina Tacuara Rapuita · áudio transcrito.
 
 ## Nota de autoria, assistência e responsabilidade
 

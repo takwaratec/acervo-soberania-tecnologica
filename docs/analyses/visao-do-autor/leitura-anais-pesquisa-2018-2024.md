@@ -40,7 +40,7 @@ Em 2013 a conexão passou a usar espuma expansiva vegetal, resina vegetal e cabo
 
 ### 2014–2017: a ponteira de aço e a espera
 
-Há um vídeo de fevereiro de 2015 com a "ponteira de aço e espuma vegetal para bambu" [2], o mesmo sistema que reaparece no painel de 2018, filmado três anos antes. E há uma fotografia de conexão de 8 de maio de 2014, que não é "o domo de 2014".
+Tenho também o vídeo da cúpula geodésica de 2014 e fotos de 2017 [2] — as três geodésicas têm vídeo, e a de 2014 é a cúpula [6]. E há um vídeo de fevereiro de 2015 com a "ponteira de aço e espuma vegetal para bambu" [2], o mesmo sistema que reaparece no painel de 2018, filmado três anos antes. E há uma fotografia de conexão de 8 de maio de 2014, que não é "o domo de 2014".
 
 ### 2018: a oficina do Primeiro de Maio, o forno e a institucionalização
 
@@ -105,7 +105,7 @@ Cinco afirmações eu sustento; duas eu retiro; três contradições ficam abert
 | Houve uma unidade de tratamento de bambu construída no IFB Planaltina, em projeto Pró-Grupos 2018–2021 | projeto [11], relatórios mensais [12, 13], relatório final [16] | construção, não operação em escala |
 | A pesquisa se apoiou em extensão universitária com financiamento público (UnB/MPT) | anais [1], relatórios PEAC [12, 13] | participação, não vínculo empregatício [25] |
 | Existiu, em 2023, um desenho de programa de ensino do bambu para escolas técnicas | formulário [19], proposta São Thomé [26] | desenho, não currículo executado |
-| A conexão de bambu atravessou quatro gerações, de 2012 a 2018 | vídeos [2], depoimento [3] | duas gerações sem peça filmada [4, 27] |
+| A conexão de bambu atravessou quatro gerações, de 2012 a 2018 | vídeos [2], depoimento [3] | os vídeos de 2013 e de 2018 existem e ainda não foram baixados [4, 27] |
 | Em outubro de 2023 havia plano escrito de validação laboratorial | roteiro TTR [28] | plano, sem execução |
 
 ### O que eu retiro
@@ -123,7 +123,7 @@ Cinco afirmações eu sustento; duas eu retiro; três contradições ficam abert
 
 **A cúpula de 2012 no Rio de Janeiro** não tem cidade confirmada por nenhuma peça [32]: nenhum vídeo nem documento cita lugar.
 
-**Os 4 vídeos não catalogados** dos 19 declarados no canal 1 [2] seguem sem identificação, e o domo de 2018 não foi filmado em nenhum dos três canais [27].
+**Os 4 vídeos não catalogados** dos 19 declarados no canal 1 [2] seguem sem identificação. Os vídeos de 2013 e o do domo de 2018 existem (eu os tenho no YouTube) e ainda não foram baixados nem custodiados [27, 4].
 
 ## O que ainda não foi medido
 
@@ -143,7 +143,7 @@ Essa é a frase que eu consigo sustentar. Nada além dela.
 [1] Anais da pesquisa 2018–2024, v3.0.
 [2] canal de vídeos 2012–2021.
 [3] depoimento, 5/12/2026.
-[4] vídeo de 2013 (não localizado).
+[4] vídeo de 2013, a confecção — oficina Tacuara Rapuita (no YouTube, não baixado).
 [5] cartaz da oficina, 28/04–1º/05/2018.
 [6] depoimento, 16/12/2026.
 [7] relatório do curso de abril–maio/2018.
@@ -166,7 +166,7 @@ Essa é a frase que eu consigo sustentar. Nada além dela.
 [24] PIBIT UniCEUB, painel acústico 2020–2021.
 [25] IFB, declaração institucional 2022.
 [26] peça programática São Thomé das Letras 2023.
-[27] vídeo do domo de 2018 (não localizado).
+[27] vídeo do domo de 2018 (no YouTube, não baixado).
 [28] roteiro de ensaios TTR, 20/10/2023.
 [29] página do laboratório CEFET-MG 2023.
 [30] laudo de ensaio destrutivo (não obtido).

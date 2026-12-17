@@ -27,7 +27,7 @@ frente: MTCC-MEMORIA-AUTORAL
 | `NAO_OBTIDO` | procurado e não localizado; sustenta nada |
 | `NAO_VERIFICAVEL` | existe, mas o acesso está barrado por decisão ou por bloqueio; sustenta nada |
 
-**A regra, e é a razão de existir deste documento:** `NAO_LIDO`, `NAO_OBTIDO` e `NAO_VERIFICAVEL` **nunca contam como PASS**, e nenhum deles pode ser citado como se fosse fonte. Hoje são **17 de 55 unidades** nessa condição.
+**A regra, e é a razão de existir deste documento:** `NAO_LIDO`, `NAO_OBTIDO` e `NAO_VERIFICAVEL` **nunca contam como PASS**, e nenhum deles pode ser citado como se fosse fonte. Hoje são **17 de 56 unidades** nessa condição.
 
 ## 2. Os dez tipos documentais, e quantas unidades há em cada
 
@@ -35,7 +35,7 @@ frente: MTCC-MEMORIA-AUTORAL
 |---|---|
 | `registro_historico` | 16 |
 | `documento_institucional` | 24 |
-| `experiencia_empirica_autoral` | 4 |
+| `experiencia_empirica_autoral` | 5 |
 | `prototipo` | 0 |
 | `resultado_experimental` | 1 |
 | `pesquisa_academica_colaborativa` | 2 |
@@ -109,8 +109,9 @@ frente: MTCC-MEMORIA-AUTORAL
 | U53 | Relatório de Atividades LaPeCFaS — dezembro de 2018 a janei… | `documento_institucional` | **LIDO_PARCIAL** | 2026-12-16 (transcrição local) |
 | U54 | Relatório do Curso de Capacitação Básica do Manuseio do Bam… | `documento_institucional` | **LIDO_PARCIAL** | 2026-12-16 (transcrição local) |
 | U55 | Nota de abertura do curso e proposta SIEX 60015 — de 106 in… | `registro_historico` | **LIDO_PARCIAL** | 2026-12-16 |
+| U56 | Depoimento do autor — 17/12/2026: as quatro geodesicas têm … | `experiencia_empirica_autoral` | **LIDO_INTEGRAL** | 2026-12-17 (áudio transcrito) |
 
-Totais por estado: LIDO_INTEGRAL **22** · LIDO_PARCIAL **16** · NAO_LIDO **4** · NAO_OBTIDO **12** · NAO_VERIFICAVEL **1** — soma **55**.
+Totais por estado: LIDO_INTEGRAL **23** · LIDO_PARCIAL **16** · NAO_LIDO **4** · NAO_OBTIDO **12** · NAO_VERIFICAVEL **1** — soma **56**.
 
 ## 4. Ficha por unidade
 
@@ -274,9 +275,9 @@ Cada unidade traz, em campos separados, **o que permite** e **o que não permite
 - **Permite afirmar:** nada. Esta unidade não sustenta nenhuma afirmação.
 - **Não permite:** a existência do vídeo
 - **Não permite:** qualquer dado da geração 2 que não venha do depoimento
-- **Tentativa:** busca nos três canais, por página pública e feed RSS
+- **Tentativa:** busca nos três canais, por página pública e feed RSS; declaração do autor em 17/12/2026 (U56) de que o vídeo existe no YouTube
 - **Comando registrado:** `NAO_REGISTRADO`
-- **Nota:** a geração de 2013 existe apenas por depoimento; não há peça datada
+- **Nota:** a geração de 2013 existe apenas por depoimento; não há peça datada | 17/12/2026: o autor declara que o vídeo existe e está publicado no YouTube (U56). O estado NAO_OBTIDO passa a significar 'não baixado neste disco', não 'não existe'.
 
 ### U19 — Vídeo do domo de 2018
 
@@ -285,8 +286,9 @@ Cada unidade traz, em campos separados, **o que permite** e **o que não permite
 - **Permite afirmar:** nada. Esta unidade não sustenta nenhuma afirmação.
 - **Não permite:** a existência do vídeo
 - **Não permite:** a data de 2018 por peça
-- **Tentativa:** busca nos três canais, por página pública e feed RSS
+- **Tentativa:** busca nos três canais, por página pública e feed RSS; declaração do autor em 17/12/2026 (U56) de que o vídeo existe no YouTube
 - **Comando registrado:** `NAO_REGISTRADO`
+- **Nota:** | 17/12/2026: o autor declara que o vídeo existe e está publicado no YouTube (U56). O estado NAO_OBTIDO passa a significar 'não baixado neste disco', não 'não existe'.
 
 ### U20 — Depoimento do autor — 05/12/2026 (áudio transcrito)
 
@@ -307,7 +309,7 @@ Cada unidade traz, em campos separados, **o que permite** e **o que não permite
 - **Não permite:** a data por peça
 - **Tentativa:** busca de menção à cidade em descrições, títulos e documentos do corpus
 - **Comando registrado:** `NAO_REGISTRADO`
-- **Nota:** nenhuma fonte documental cita a cidade
+- **Nota:** nenhuma fonte documental cita a cidade | 17/12/2026: o autor reafirma que a geodésica de 2012 é do Rio de Janeiro e que as três têm vídeo no YouTube (U56).
 
 ### U22 — Projeto submetido ao Edital 41/RIFB — 16/11/2018
 
@@ -661,9 +663,24 @@ Cada unidade traz, em campos separados, **o que permite** e **o que não permite
 - **Não permite:** que seja exatamente 60, nem que seja 'dezenas' de forma indefinida: há um número oficial
 - **Nota:** Dado que responde ao depoimento de 16/12/2026 ('dezenas de alunos'): não era só qualitativo — há um registro quantificado.
 
+### U56 — Depoimento do autor — 17/12/2026: as quatro geodesicas têm vídeo no YouTube; o backstage da confecção está em canal próprio
+
+**Tipo:** `experiencia_empirica_autoral` · **Estado:** `LIDO_INTEGRAL` · **Registrado em:** 2026-12-17 (áudio transcrito)
+
+- **Permite afirmar:** que, conforme o autor, as quatro gerações de conexão — 2012 (RJ), 2013 (confeção / oficina Tacuara Rapuita), 2014 (cúpula geodésica) e 2018 (a do cubo) — têm vídeo publicado no canal do próprio autor
+- **Permite afirmar:** que há backstage da confecção das peças em um dos canais do autor, e que ele dispõe desses arquivos, ainda não custodiados nesta frente
+- **Permite afirmar:** que a ausência de vídeo registrada em U18 e U19 (2013 e 2018) é lacuna de busca desta frente, não ausência de peça
+- **Permite afirmar:** que o estado de U18 e U19 muda de NAO_OBTIDO para existência declarada pelo autor — o arquivo precisa ser localizado, baixado e custodiado para virar peça datada
+- **Não permite:** a data de cada vídeo além do que a página do YouTube disser — o depoimento dá o ano e a existência, não a data exata
+- **Não permite:** que o vídeo de 2013 ou o de 2018 já esteja custodiado — os arquivos do segundo e terceiro canais não estão em 00_CUSTODIA_R4/memoria-autoral-20261205
+- **Não permite:** que a datação de 2013 e 2018 deixe de ser só depoimento: continua depoimento até o vídeo ser baixado e a data lida na página
+- **Tentativa:** depoimento em áudio de 17/12/2026, transcrito; busca nos canais do autor ainda não refeita com o nome 'Tacuara Rapuita' nem com o terceiro e segundo canais
+- **Comando registrado:** `cone: transcrição de áudio do usuário (turno de 17/12/2026); busca yt-dlp não executada ainda`
+- **Nota:** Corrige U18 e U19: os vídeos existem, afirmados pelo autor. O que falta é localizar, baixar e custodiar. Sem isso, as afirmações sobre a existência ficam como declaração do autor, não como peça datada.
+
 ## 5. O que a classificação revela, e não estava declarado antes
 
-**5.1 — 17 de 55 unidades não sustentam nada.** U08, U09, U10, U12, U13, U14, U18, U19, U21, U31, U32, U33, U34, U35, U40, U41, U50. Elas estão no corpus e não são evidência de coisa alguma; o que fazem é **nomear o que falta**.
+**5.1 — 17 de 56 unidades não sustentam nada.** U08, U09, U10, U12, U13, U14, U18, U19, U21, U31, U32, U33, U34, U35, U40, U41, U50. Elas estão no corpus e não são evidência de coisa alguma; o que fazem é **nomear o que falta**.
 
 **5.2 — 6 unidades não têm comando registrado,** e o critério 5 pede o comando tentado: U10, U12, U14, U18, U19, U21.
 

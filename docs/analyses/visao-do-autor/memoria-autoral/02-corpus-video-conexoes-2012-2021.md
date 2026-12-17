@@ -61,15 +61,17 @@ Esta é a espinha do corpus. Cada geração tem vídeo ou depoimento, e nem semp
 
 ### 3.2 Geração 2 — 2013: espuma expansiva vegetal + resina vegetal + cabo flexível
 
-**Depoimento:** *"Em 2013, eu já utilizei, então, a espuma expansiva vegetal e a resina vegetal com cabo de aço flexível."*
+**Depoimento (5/12/2026):** *"Em 2013, eu já utilizei, então, a espuma expansiva vegetal e a resina vegetal com cabo de aço flexível."*
 
-**Sem vídeo localizado até agora.** Este é o ponto onde a custódia audiovisual e a custódia documental não se encontram: a geração que **substituiu o epóxi por vegetal** é a que sustenta toda a narrativa técnica da obra, e não há peça filmada localizada.
+**Vídeo existe — declarado pelo autor em 17/12/2026.** A confecção de 2013 está publicada no YouTube, num dos canais do autor, como oficina **Tacuara Rapuita** (U56). O arquivo ainda **não foi baixado nem custodiado**: a custódia de 5/12 cobriu só o primeiro canal. O que muda: a existência do vídeo deixa de ser dúvida; o que falta é o id, a data da página e o arquivo.
 
 ### 3.3 Geração 3 — 2015: ponteira de aço com espuma vegetal
 
 **Vídeo:** `5-FpmpN0axg` (08/02/2015, "PONTEIRA DE AÇO E ESPUMA VEGETAL PARA BAMBU") — conforme leitura do inventário dos 19. É o sistema que reaparece no **painel de 2018**: filmado três anos antes do painel.
 
 ### 3.4 Geração 4 — 2018: aprimoramento de custo
+
+**Vídeo existe — declarado pelo autor em 17/12/2026** (a geodésica do cubo, 2018), ainda não baixado (U56).
 
 **Depoimento:** *"E em 2018, um aprimoramento dessas primeiras conexões de 2013, reduzindo o custo da conexão, o custo com PU vegetal, com cabo, com presilhas, enfim, foi um aprimoramento, embora tenha sido mais lenta a montagem, o que não foi tanta coisa, diferença de meia hora, e, ainda assim, é um recorde, acho que ninguém monta uma geodésica tão rápido assim."*
 
@@ -110,10 +112,10 @@ O que o inventário anterior de fato diz sobre 2014 é outra coisa: uma **fotogr
 
 ## 6. O que continua sem confirmação
 
-- **A cúpula de 2012 no Rio de Janeiro** — nenhum vídeo, nenhuma descrição, nenhum documento cita a cidade. Fica como **declaração do autor**, sem fonte, e não deve ser datada nem geolocalizada por escrito sem que surja peça.
-- **Vídeo de 2013 com a geração vegetal** — não localizado.
-- **Vídeo do domo de 2018** — não localizado nos três canais.
-- **Datação de 2013 e 2018** — hoje só existem por depoimento, não por peça datada.
+- **A cúpula de 2012 no Rio de Janeiro** — o autor reafirmou em 17/12/2026 que a geodésica de 2012 é do Rio de Janeiro e que tem vídeo publicado (U56). Nenhuma descrição de vídeo cita a cidade: a cidade segue como **declaração do autor**, agora com a afirmação de que o vídeo pode confirmá-la — falta baixá-lo e ler o título/descrição.
+- **Vídeo de 2013 com a geração vegetal** — existe no YouTube, por declaração do autor (U56); não baixado.
+- **Vídeo do domo de 2018** — existe no YouTube, por declaração do autor (U56); não baixado.
+- **Datação de 2013 e 2018** — por enquanto por depoimento; a data da página de cada vídeo existirá assim que eles forem baixados.
 
 ---
 
@@ -130,5 +132,5 @@ Para custódia futura, o que precisa ser preservado por vídeo: id, título, des
 - **Não viu os vídeos.** Nenhuma afirmação aqui é sobre imagem: todas são sobre título e descrição. O que a filmagem mostra — a ponteira achatada de 2012, a espuma de 2015 — foi relatado por quem leu o inventário dos 19, não por este documento.
 - **Não ouviu o áudio.** O depoimento foi transcrito por modelo e é citado do transcrito. Erro de transcrição é possível e não foi medido contra a gravação.
 - **Não conta com verificação técnica independente** de nenhuma das falhas relatadas — nem a rachadura em 15 dias, nem a espessura, nem o custo.
-- **Não datou 2013 nem 2018 por peça.** Essas duas gerações existem hoje só na fala do autor.
+- **Não datou 2013 nem 2018 por peça.** Existe a fala do autor (U56) de que os vídeos estão no YouTube; id, data e arquivo ainda não foram obtidos.
 
