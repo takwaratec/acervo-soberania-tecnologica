@@ -10,8 +10,8 @@ responsavel_curadoria: Fabio F. Resck
 assistencia_documental: "agente de IA, sujeito a revisao humana"
 gaveta: visao-do-autor
 frente: MTCC-MEMORIA-AUTORAL
-unidades_lidas: 44
-estados_de_acesso: "16 LIDO_INTEGRAL · 12 LIDO_PARCIAL · 11 NAO_OBTIDO · 4 NAO_LIDO · 1 NAO_VERIFICAVEL"
+unidades_lidas: 50
+estados_de_acesso: "20 LIDO_INTEGRAL · 13 LIDO_PARCIAL · 12 NAO_OBTIDO · 4 NAO_LIDO · 1 NAO_VERIFICAVEL"
 fontes_proprias: 6
 artefatos_pre_existentes_medidos: 16
 declaracao_ia: "texto composto a partir das fichas da frente MTCC-MEMORIA-AUTORAL (00 a 06) e do ESTADOS_EPISTEMICOS.json; cada afirmacao remete a unidade Uxx"
@@ -135,13 +135,13 @@ O que esta leitura fez foi diferente do que cada ficha isolada fez: ela **mede o
 
 | Estado de acesso | Unidades | O que quer dizer |
 |---|---:|---|
-| `LIDO_INTEGRAL` | 16 | conteúdo lido e conferido |
-| `LIDO_PARCIAL` | 12 | lido por escopo ou âncora |
-| `NAO_OBTIDO` | 11 | procurado, não está no corpus |
+| `LIDO_INTEGRAL` | 20 | conteúdo lido e conferido |
+| `LIDO_PARCIAL` | 13 | lido por escopo ou âncora |
+| `NAO_OBTIDO` | 12 | procurado, não está no corpus |
 | `NAO_LIDO` | 4 | está disponível, não foi lido |
 | `NAO_VERIFICAVEL` | 1 | acesso barrado por decisão |
 
-As 17 unidades que não sustentam nada (as 11 não obtidas, 4 não lidas, 1 não verificável e 1 negativa qualificada) estão nomeadas no `04-estados-epistemicos`. Há uma lacuna de registro, não de busca: seis unidades (U10, U12, U14, U18, U19, U21) não têm o comando que as procurou.
+As 17 unidades que não sustentam nada (as 12 não obtidas, 4 não lidas, 1 não verificável e 1 negativa qualificada) estão nomeadas no `04-estados-epistemicos`. Há uma lacuna de registro, não de busca: seis unidades (U10, U12, U14, U18, U19, U21) não têm o comando que as procurou.
 
 ## Parte 5 — O que o conjunto não permite concluir
 
@@ -149,7 +149,7 @@ As 17 unidades que não sustentam nada (as 11 não obtidas, 4 não lidas, 1 não
 - **Não permite datar a origem** em 2010 ou 2011 — só dizer que a data é do autor.
 - **Não permite chamar o sistema de patenteado, validado, certificado ou operando em escala.** Cada uma dessas palavras tem um documento no corpus que a contradiz.
 - **Não substitui a peça primária.** Os Anais, como síntese, não têm autoridade que o documento institucional não reivindica.
-- **Não permite dizer que o projeto do CFDD foi executado.** Os Anais registram que ele foi aprovado no mérito técnico e **não teve os recursos liberados** {{[U37]}}; o depoimento do autor acrescenta que o LaPeCFaS o teve contemplado num edital do CFDD que nunca foi liberado, e que há **menção do PEAC em frente ligada à CPI das ONGs** {{[U46]}} — o documento dessa frente não foi procurado nem verificado nesta rodada, e a menção fica declarada, não confirmada.
+- **Não permite dizer que o projeto do CFDD foi aprovado — nem que foi executado.** O que existe no disco é a **proposta** de 15/10/2018, R$ 7.155.000,00, da UnB sob coordenação da Profa. Dra. Tânia Cristina da Silva Cruz {{[U48]}} — e proposta não é decisão. A frase "aprovado no mérito técnico pelo Conselho, porém sem alocação orçamentária" é **relato do próprio proponente**, registrado nos Anais {{[U37]}} e repetida no depoimento {{[U46]}}; não há conferência de terceiro. Busca pública em 16/12/2026 achou a **Resolução CFDD nº 33, de 04/12/2018**, que divulga o primeiro ciclo de priorização do Banco de Projetos: a lista traz dois projetos da UnB e **não traz o do bambu** {{[U49]}}, embora a proposta caia dentro do prazo do chamamento (17/09 a 28/10/2018). Isso não é recusa de mérito — simplesmente **não há documento de deferimento** {{[U50]}}. O que fecha a questão é certidão formal ao CFDD (ata da reunião que deliberou, ou processo SEI). Quanto à **CPI das ONGs**, a menção que o autor lembra fica como **declaração não verificada**.
 
 O que o conjunto **permite** é mais estreito e mais honesto: que houve vinte anos de prática construtiva documentada em peças datadas; que ela se institucionalizou entre 2018 e 2022 com três instituições públicas; que produziu uma unidade de tratamento construída, um programa de ensino desenhado e uma cadeia de conexões com quatro gerações e três peças filmadas; e que **a validação laboratorial, embora planejada em outubro de 2023, não foi executada no corpus**.
 
@@ -186,6 +186,9 @@ Essa é a frase que os Anais podem sustentar. Nada além dela.
 {{[U45]}} Cartaz da oficina "Capacitação Básica para Manuseio do Bambu e Criação de Estruturas Arquitetônicas e Mobiliário" — 28/04 a 1º/05/2018, FUP/UnB, realização Calangarte · arquivo `01- ABR-18 Oficina FUP.pdf`.
 {{[U46]}} Depoimento do autor — 16/12/2026 (áudio transcrito) · `02` §3.
 {{[U47]}} Proposta de Ação de Extensão SIEX 60015 — UnB/DEX, 26 a 30/05/2018, coordenação Tânia Cristina da Silva Cruz · arquivo `02-MAI-18 SIEX-60015.pdf`.
+{{[U48]}} Proposta ao Edital CFDD — 15/10/2018, UnB, R$ 7.155.000,00 · arquivo `06a- OUT-18 Edital CFDD.pdf`.
+{{[U49]}} Resolução CFDD nº 33, de 04/12/2018 — primeiro ciclo de priorização do Banco de Projetos (DOU 05/12/2018, seção 1, p. 39-40) · verificação pública.
+{{[U50]}} Comprovante de deferimento da proposta CFDD (ata, processo SEI ou certidão) — não obtido.
 
 ## Nota de autoria, assistência e responsabilidade
 

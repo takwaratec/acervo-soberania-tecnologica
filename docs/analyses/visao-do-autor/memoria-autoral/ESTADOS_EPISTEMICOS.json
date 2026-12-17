@@ -728,6 +728,55 @@
     "que o número de 75 seja o público efetivo de qualquer das duas"
    ],
    "nota": "Lido parcialmente (primeiras páginas). Ações distintas: U45 (abril-maio, Calangarte/FUP) e U47 (maio, SIEX 60015, coordenação Tânia Cruz)."
+  },
+  {
+   "id": "U48",
+   "unidade": "Proposta ao Edital CFDD — 15/10/2018, UnB (arquivo `06a- OUT-18 Edital CFDD.pdf`, 4 páginas)",
+   "tipo": "documento_institucional",
+   "estado_acesso": "LIDO_INTEGRAL",
+   "registrado_em": "2026-12-16",
+   "permite": [
+    "que existe proposta formal encaminhada ao CFDD, datada de 15/10/2018, esfera federal, eixo I, linha 'Promoção do consumo sustentável e da educação ambiental voltada para a sustentabilidade'",
+    "que a proposta é da Universidade de Brasília, com coordenação da Profa. Dra. Tânia Cristina da Silva Cruz e representante legal a Reitora Márcia Abrahão Moura",
+    "que o projeto 'Construções e Fazeres sustentáveis com Bambu: educação ambiental, tecnologia social e sustentabilidade para a promoção do Bem Viver' pedia R$ 7.155.000,00, com duração prevista de 03/2019 a 03/2021"
+   ],
+   "nao_permite": [
+    "deferimento, aprovação ou reconhecimento de mérito: a peça é formulário de proposta, sem qualquer ato de apreciação",
+    "que o projeto tenha sido incluído no Banco de Projetos ou que exista dotação própria para ele"
+   ],
+   "nota": "Peça de 4 páginas, lida por inteiro em 16/12/2026. É formulário (Anexo II — Formulário — Proposta de Trabalho 2019/2020), sem carimbo, despacho ou número de processo de avaliação."
+  },
+  {
+   "id": "U49",
+   "unidade": "Resolução CFDD nº 33, de 04/12/2018 — resultado do primeiro ciclo de priorização do Banco de Projetos (DOU 05/12/2018, seção 1, p. 39-40)",
+   "tipo": "documento_institucional",
+   "estado_acesso": "LIDO_INTEGRAL",
+   "registrado_em": "2026-12-16",
+   "permite": [
+    "que o CFDD divulgou em 04/12/2018 o resultado do primeiro ciclo de priorização de propostas do poder público ao Banco de Projetos, 'a depender da disponibilidade orçamentária e financeira no ano de 2019'",
+    "que a lista publicada contém dois projetos da Universidade de Brasília (pesticidas e micotoxinas; centro de investigação de defeitos em veículos) e não contém o projeto de bambu",
+    "que o chamamento público do Banco de Projetos correu de 17/09 a 28/10/2018 — a proposta de 15/10/2018 (U48) cai dentro desse prazo"
+   ],
+   "nao_permite": [
+    "que a proposta tenha sido recusada no mérito: nenhuma peça localizada aprecia o mérito dela",
+    "que a proposta tenha sido apresentada ou tramitada em outro ciclo: nada além desta resolução foi encontrado, e os ciclos seguintes não foram varridos"
+   ],
+   "nota": "Verificado por busca pública em 16/12/2026 (bibliotecadigital.mj.gov.br, bitstream 1/2780, RES_CFDD_2018_33; referência de mesmo teor na Base do Conhecimento da CGU, handle 1/3401). O texto declara expressamente que não substitui o original publicado no DOU. A ausência na lista não é decisão de mérito."
+  },
+  {
+   "id": "U50",
+   "unidade": "Comprovante de deferimento da proposta do CFDD (ata do CFDD, processo SEI ou certidão)",
+   "tipo": "documento_institucional",
+   "estado_acesso": "NAO_OBTIDO",
+   "registrado_em": "2026-12-16",
+   "tentativa": "busca pública em 16/12/2026 e leitura da proposta U48; a página 'Banco de Projetos' do CFDD exige autenticação; o resultado disponível é a Resolução 33/2018 (U49), que não lista o projeto tampouco registra deliberação sobre ele.",
+   "comando_registrado": "web_search 'CFDD edital 2018 resultado Construções e Fazeres sustentáveis bambu UnB'; curl https://bibliotecadigital.mj.gov.br/bitstream/1/2780/2/RES_CFDD_2018_33.html (HTTP 200, 54.398 bytes, grep 'bambu'/'Construções' = 0)",
+   "permite": [],
+   "nao_permite": [
+    "qualquer afirmação de aprovação, mérito reconhecido ou inclusão no Banco de Projetos — nenhuma peça sustenta a afirmação",
+    "que se saiba o desfecho da proposta: o único caminho é certidão formal ao CFDD"
+   ],
+   "nota": "A frase 'aprovado no mérito técnico pelo Conselho, porém sem alocação orçamentária' é relato do próprio proponente, registrado nos Anais (U37) e no depoimento (U46). Não tem documento de terceiro que a sustente."
   }
  ]
 }
