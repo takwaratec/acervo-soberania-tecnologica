@@ -54,7 +54,7 @@ Tratamento com pirolenhoso muda de pergunta. Num preservante industrial, a pergu
 escrita a partir das quatro fichas. A tese é que os quatro processos são executáveis em bancada, mas nenhum
 demonstra contra a testemunha que preserva o bambu: os dois ensaios brasileiros medem resultado nulo (fungo e
 broca), o resultado positivo foi medido em seringueira, e o relatório de bi-óleo é proposta de método. A peça
-tem oito partes e glossário para leitor leigo.
+tem oito partes e glossário para leitor leigo. A edição de leitura está em [`LEITURA_estado-da-arte-tratamento-sustentavel.md`](LEITURA_estado-da-arte-tratamento-sustentavel.md) e em [`LEITURA_tratamento-sustentavel.html`](LEITURA_tratamento-sustentavel.html), gerada por [`gerar_leitura_tratamento_sustentavel.py`](gerar_leitura_tratamento_sustentavel.py).
 
 ## Estado
 
