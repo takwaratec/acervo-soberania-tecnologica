@@ -14,6 +14,7 @@ fonte_primaria: "Revista Agriculturas, v. 4, n. 2 (jul. 2007) — Organizações
 pacote_privado: "mtcc-reforma-agraria-rastreamento-20261217"
 motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1)"
 identificador: "FICHA-R4-agriculturas-2007-organizacoes-locais-desenvolvimento"
+selo_id: "9f3d0527cb82e6d1c9df5504875d5fcbd1e4df696cba6d84a3861f3493ef5298"
 selo_documento: "SELO_agriculturas-2007-organizacoes-locais-desenvolvimento.pdf.json"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
 ---

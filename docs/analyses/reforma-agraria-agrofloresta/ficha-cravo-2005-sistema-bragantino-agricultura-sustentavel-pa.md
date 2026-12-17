@@ -14,6 +14,7 @@ fonte_primaria: "CRAVO, M. da S.; CORTELETTI, J.; NOGUEIRA, O. L.; SMYTH, T. J.;
 pacote_privado: "mtcc-reforma-agraria-rastreamento-20261217"
 motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1)"
 identificador: "FICHA-R4-cravo-2005-sistema-bragantino-agricultura-sustentavel-pa"
+selo_id: "41e38524335466d9061aa279400e58ad7133e30f73c5fe6fbfa046035fe8e53b"
 selo_documento: "SELO_cravo-2005-sistema-bragantino-agricultura-sustentavel-pa.pdf.json"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
 ---

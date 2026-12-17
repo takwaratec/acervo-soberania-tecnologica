@@ -14,6 +14,7 @@ fonte_primaria: "Rede Ecovida de Agroecologia — Certificação participativa (
 pacote_privado: "mtcc-reforma-agraria-rastreamento-20261217"
 motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1)"
 identificador: "FICHA-R4-ecovida-certificacao-participativa"
+selo_id: "0f145ab296f0323d477066ff29ca4502699c6e144209de8db444513ec387a8a5"
 selo_documento: "SELO_ecovida-certificacao-participativa.pdf.json"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
 ---

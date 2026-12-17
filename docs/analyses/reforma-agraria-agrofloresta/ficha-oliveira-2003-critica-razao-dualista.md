@@ -14,6 +14,7 @@ fonte_primaria: "Crítica à Razão Dualista / O Ornitorrinco (Oliveira, 2003) �
 pacote_privado: "mtcc-reforma-agraria-rastreamento-20261217"
 motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1)"
 identificador: "FICHA-R4-oliveira-2003-critica-razao-dualista"
+selo_id: "f741d2110703e8e901517345f5679d3c1e96b8f96505ede294a3d62069b243c7"
 selo_documento: "SELO_oliveira-2003-critica-razao-dualista.pdf.json"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
 ---

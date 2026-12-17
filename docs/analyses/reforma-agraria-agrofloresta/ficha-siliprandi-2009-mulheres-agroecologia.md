@@ -14,6 +14,7 @@ fonte_primaria: "Siliprandi (2009) — Mulheres e agroecologia: a construção d
 pacote_privado: "mtcc-reforma-agraria-rastreamento-20261217"
 motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1)"
 identificador: "FICHA-R4-siliprandi-2009-mulheres-agroecologia"
+selo_id: "bcfa0c7a051aa59fe07494a5d842cc8dbae50213a2a929fbc76203182a93d086"
 selo_documento: "SELO_siliprandi-2009-mulheres-agroecologia.pdf.json"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
 ---

@@ -14,6 +14,7 @@ fonte_primaria: "Petrone (1966) — A Baixada do Ribeira: estudo de geografia hu
 pacote_privado: "mtcc-reforma-agraria-rastreamento-20261217"
 motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1)"
 identificador: "FICHA-R4-petrone-1966-baixada-ribeira"
+selo_id: "ada189ede7f65338e9ae6dbae47896a9324795989c0b3c00636904aa99a612f1"
 selo_documento: "SELO_petrone-1966-baixada-ribeira.pdf.json"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
 ---

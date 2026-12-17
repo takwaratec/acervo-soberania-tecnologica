@@ -14,6 +14,7 @@ fonte_primaria: "Souza (2013) — Fluxo de óxido nitroso (N2O) do solo em siste
 pacote_privado: "mtcc-reforma-agraria-rastreamento-20261217"
 motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1)"
 identificador: "FICHA-R4-tome-acu-souza-2013-n2o"
+selo_id: "d64d7c92526a2a56a54e9ac262f590ff61df420d3c0e4dd8372cc223065d2dec"
 selo_documento: "SELO_tome-acu-souza-2013-n2o.pdf.json"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
 ---

@@ -14,6 +14,7 @@ fonte_primaria: "Pontes Pereira (2019) — Mutirão de práticas agroecológicas
 pacote_privado: "mtcc-reforma-agraria-rastreamento-20261217"
 motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1)"
 identificador: "FICHA-R4-pontes-pereira-2019-mutirao-agroecologia-vale-ribeira"
+selo_id: "84c55b7d7c248fbd013c8b79384694d3590b49cf2c89ccfa3ca1ad1db2893522"
 selo_documento: "SELO_pontes-pereira-2019-mutirao-agroecologia-vale-ribeira.pdf.json"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
 ---

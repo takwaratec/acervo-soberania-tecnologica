@@ -14,6 +14,7 @@ fonte_primaria: "FGV (2016) — Projeto Conexão Local: Projeto RECA (2016) — 
 pacote_privado: "mtcc-reforma-agraria-rastreamento-20261217"
 motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1)"
 identificador: "FICHA-R4-reca-fgv-2016-conexao-local"
+selo_id: "3401741bc1ee9c1ee0a44b6ff3e432a05d284ca0605fd8da47eb34d37b841f3f"
 selo_documento: "SELO_reca-fgv-2016-conexao-local.pdf.json"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
 ---

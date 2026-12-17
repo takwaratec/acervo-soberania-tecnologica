@@ -14,6 +14,7 @@ fonte_primaria: "Restauração Ecológica com Sistemas Agroflorestais (Miccolis 
 pacote_privado: "mtcc-reforma-agraria-rastreamento-20261217"
 motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1)"
 identificador: "FICHA-R4-miccolis-et-al-2016-restauracao-ecologica-safs"
+selo_id: "2253aff0df9e4c8fc8c4c39775507274dcd53d92554d54ee6b22b8f67804d928"
 selo_documento: "SELO_miccolis-et-al-2016-restauracao-ecologica-safs.pdf.json"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
 ---

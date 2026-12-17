@@ -14,6 +14,7 @@ fonte_primaria: "Oliveira Neto et al. (2022) — Sistemas agroflorestais associa
 pacote_privado: "mtcc-reforma-agraria-rastreamento-20261217"
 motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1)"
 identificador: "FICHA-R4-tome-acu-oliveira-neto-et-al-2022-regeneracao-natural"
+selo_id: "f04acdc176c4c4fb8a8e8cf3c23bd77f43b6ac55e520abcc8d971b6333044fca"
 selo_documento: "SELO_tome-acu-oliveira-neto-et-al-2022-regeneracao-natural.pdf.json"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
 ---

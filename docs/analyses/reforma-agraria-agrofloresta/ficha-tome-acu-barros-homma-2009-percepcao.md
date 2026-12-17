@@ -14,6 +14,7 @@ fonte_primaria: "Barros & Homma (2009) — Percepção dos agricultores nipo-bra
 pacote_privado: "mtcc-reforma-agraria-rastreamento-20261217"
 motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1)"
 identificador: "FICHA-R4-tome-acu-barros-homma-2009-percepcao"
+selo_id: "9775a494c3761b35178e59bb531cc6107076e94bf5feeac1d2afa97dc506fd0e"
 selo_documento: "SELO_tome-acu-barros-homma-2009-percepcao.pdf.json"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
 ---

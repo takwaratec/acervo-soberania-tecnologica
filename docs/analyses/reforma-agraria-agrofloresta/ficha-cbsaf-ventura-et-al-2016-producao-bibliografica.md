@@ -14,6 +14,7 @@ fonte_primaria: "Ventura et al. (2016) — Identificação e caracterização da
 pacote_privado: "mtcc-reforma-agraria-rastreamento-20261217"
 motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1)"
 identificador: "FICHA-R4-cbsaf-ventura-et-al-2016-producao-bibliografica"
+selo_id: "5a18c3b323a107db4882a2472b909aa95217e8ba3a8e89f40553069e5582a1f5"
 selo_documento: "SELO_cbsaf-ventura-et-al-2016-producao-bibliografica.pdf.json"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
 ---

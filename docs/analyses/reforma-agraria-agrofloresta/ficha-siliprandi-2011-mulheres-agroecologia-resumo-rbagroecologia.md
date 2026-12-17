@@ -14,6 +14,7 @@ fonte_primaria: "Siliprandi (2011) — Resumo da tese na Revista Brasileira de A
 pacote_privado: "mtcc-reforma-agraria-rastreamento-20261217"
 motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1)"
 identificador: "FICHA-R4-siliprandi-2011-mulheres-agroecologia-resumo-rbagroecologia"
+selo_id: "93d3e2a63a180c789430c387b0c5d46d49874fd2117635a68678803fc16d5eb3"
 selo_documento: "SELO_siliprandi-2011-mulheres-agroecologia-resumo-rbagroecologia.pdf.json"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
 ---

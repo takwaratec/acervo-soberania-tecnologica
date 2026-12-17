@@ -14,6 +14,7 @@ fonte_primaria: "Telles (2018) — Desvelando a economia invisível das agricult
 pacote_privado: "mtcc-reforma-agraria-rastreamento-20261217"
 motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1)"
 identificador: "FICHA-R4-telles-2018-economia-invisivel-agricultoras-agroecologicas"
+selo_id: "47056ca42a09ab198b6df410363b0a88de333d90dcb59025b1abe63fddb65f11"
 selo_documento: "SELO_telles-2018-economia-invisivel-agricultoras-agroecologicas.pdf.json"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
 ---

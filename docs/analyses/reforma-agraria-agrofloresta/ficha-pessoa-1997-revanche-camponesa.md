@@ -14,6 +14,7 @@ fonte_primaria: "A revanche camponesa: cotidiano e história em assentamentos de
 pacote_privado: "mtcc-reforma-agraria-rastreamento-20261217"
 motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1)"
 identificador: "FICHA-R4-pessoa-1997-revanche-camponesa"
+selo_id: "8ae53681b4a6c2ce4fbad12cdbfe7f025bd1e306ee5d4e13689bf8c54e2e2670"
 selo_documento: "SELO_pessoa-1997-revanche-camponesa.pdf.json"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
 ---

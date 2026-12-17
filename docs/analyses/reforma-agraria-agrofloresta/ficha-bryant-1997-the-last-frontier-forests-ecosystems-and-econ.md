@@ -14,6 +14,7 @@ fonte_primaria: "BRYANT, D.; NIELSEN, D.; TANGLEY, L. (1997) (1997) — 57 p., P
 pacote_privado: "mtcc-reforma-agraria-rastreamento-20261217"
 motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1)"
 identificador: "FICHA-R4-bryant-1997-the-last-frontier-forests-ecosystems-and-econ"
+selo_id: "b9798197aaf4f74025a20e0fffe5efeca2ee74f0e2268e55ea73117ab9b8b06e"
 selo_documento: "SELO_bryant-1997-the-last-frontier-forests-ecosystems-and-econ.pdf.json"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
 ---

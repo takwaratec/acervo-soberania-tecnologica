@@ -14,6 +14,7 @@ fonte_primaria: "Gugliano, Hecktheuer & Gabriel (2021) — Espaços participativ
 pacote_privado: "mtcc-reforma-agraria-rastreamento-20261217"
 motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1)"
 identificador: "FICHA-R4-reca-gugliano-hecktheuer-gabriel-2021-espacos-participativos"
+selo_id: "fffacaf73bccebd695d3f45a897e88016e8f4da2717e78c8e7e4ea0849b3f70b"
 selo_documento: "SELO_reca-gugliano-hecktheuer-gabriel-2021-espacos-participativos.pdf.json"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
 ---

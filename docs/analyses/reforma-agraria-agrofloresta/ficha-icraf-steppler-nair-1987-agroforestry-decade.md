@@ -14,6 +14,7 @@ fonte_primaria: "Steppler & Nair (1987) — Agroforestry a Decade of Development
 pacote_privado: "mtcc-reforma-agraria-rastreamento-20261217"
 motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1)"
 identificador: "FICHA-R4-icraf-steppler-nair-1987-agroforestry-decade"
+selo_id: "ad4ba40f4c38080af882ad39d4c8bbadd3036a77bb2d14ed56bb182133498654"
 selo_documento: "SELO_icraf-steppler-nair-1987-agroforestry-decade.pdf.json"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
 ---

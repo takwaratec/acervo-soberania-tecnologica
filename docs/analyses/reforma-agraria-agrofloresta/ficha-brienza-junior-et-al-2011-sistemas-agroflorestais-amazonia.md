@@ -14,6 +14,7 @@ fonte_primaria: "Brienza Júnior et al. — Sistemas Agroflorestais na Amazônia
 pacote_privado: "mtcc-reforma-agraria-rastreamento-20261217"
 motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1)"
 identificador: "FICHA-R4-brienza-junior-et-al-2011-sistemas-agroflorestais-amazonia"
+selo_id: "f5ef41e16123569fdc9234e722ffeed6d11c3ac94dba92c19f1826e690a29381"
 selo_documento: "SELO_brienza-junior-et-al-2011-sistemas-agroflorestais-amazonia.pdf.json"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
 ---
