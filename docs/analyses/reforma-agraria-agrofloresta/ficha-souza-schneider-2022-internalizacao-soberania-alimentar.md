@@ -32,9 +32,9 @@ Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-20261217-R1` como `souza
 ## Limites declarados
 
 - A contagem é textual, bloco a bloco; um dado pode tratar do tema sem usar a palavra.
-- Contagem de ocorrências não substitui a análise de seção; a peça que cita esta fonte registra o que foi efetivamente lido.
-- A página citada nas peças é a página do PDF, não a impressa quando as duas divergirem.
-- No lote, o campo `paginas` de LOTE/CUSTODIA/selos conta a última página **com texto**; onde o PDF tem página final sem texto, a contagem do lote é uma a menos que a do PDF (ver `index.md`).
+- Contagem de ocorrências não substitui a análise de seção.
+- A página de citação deve ser a página do PDF, não a impressa quando as duas divergirem.
+- No lote, o campo `paginas` de LOTE/CUSTODIA/selos conta a última página **com texto**; onde o PDF tem página final sem texto, a contagem do lote é uma a menos que a do PDF.
 
 ## Registro do motor (MTCC R38)
 
