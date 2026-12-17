@@ -1,13 +1,14 @@
 ---
 schema: ACERVO_FICHA_R1
 tipo_documental: ficha-academica
-titulo: "Liese 1986 — o limite do descarte já estava escrito, e ninguém o retomou"
+titulo: "Liese — o limite do descarte já estava escrito, e ninguém o retomou"
 titulo_original: "Preservation of Bamboo in Service"
 autores:
   - Liese, Walter
-ano: 1986
+ano: null
+nota_de_data: "ano de publicação não declarado no texto nem localizado em fonte primária. O arquivo custodiado foi gerado em 2004-09-23 (metadado do PDF: Acrobat PDFMaker 6.0 por Word). A data 1986 que constava aqui vinha de índice externo, não da fonte; foi retirada por falta de prova. A p. 1 distingue as duas coisas: a Academy Lecture do IUFRO World Congress 1986 (Ljubljana) tratou de 'Research on Bamboo'; este texto é outra ocasião ('on this occasion', 'this conference'), posterior a 2001 (cita EXPO 2000/Hannover e INBAR 2001)."
 instituicao: "Chair for Wood Biology, Hamburg University (Alemanha)"
-veiculo: "Academy Lecture, IUFRO World Congress 1986 (Ljubljana)"
+veiculo: "não identificado na fonte — texto da Cátedra de Biologia da Madeira (Univ. de Hamburgo); não é a Academy Lecture do IUFRO World Congress 1986 (Ljubljana), que tratou de Research on Bamboo (p. 1)"
 identificador: "sem-doi-registrado"
 paginas: 1-5
 estado_documental: em-revisao-documental
@@ -25,13 +26,14 @@ frente: BAMBU-SCIENCE
 declaracao_ia: "ficha produzida com assistencia de IA a partir de leitura integral do PDF custodiado; conferencia humana pendente"
 ---
 
-# Liese 1986 — o limite do descarte já estava escrito, e ninguém o retomou
+# Liese — o limite do descarte já estava escrito, e ninguém o retomou
 
 ## 1. O que a obra é
 
-Palestra de academia (Academy Lecture) proferida por Walter Liese no Congresso Mundial da
-IUFRO em 1986, em Ljubljana. Liese era catedrático de Biologia da Madeira na Universidade de
-Hamburgo e é o autor que estrutura a preservação de bambu como campo técnico. O texto tem
+Texto de Walter Liese, catedrático de Biologia da Madeira na Universidade de Hamburgo. A data não está
+declarada: a p. 1 distingue a Academy Lecture do IUFRO World Congress 1986 (Ljubljana), que tratou de
+"Research on Bamboo", de este texto, que é "on this occasion" — outra ocasião — e cita EXPO 2000 e
+INBAR 2001, portanto posterior a 2001. O arquivo custodiado foi gerado em 2004-09-23 (metadado do PDF). e é o autor que estrutura a preservação de bambu como campo técnico. O texto tem
 cinco páginas e passa por resistência natural do colmo, tratamento sem produto químico,
 preservantes, métodos de impregnação e — o que interessa aqui — consequências ambientais.
 
@@ -80,14 +82,14 @@ comandos da seção 6.
 
 | Ano | Marco | Número medido |
 |---|---|---|
-| 1986 | Liese formula o limite do descarte (p. 4 desta ficha) | **0 citações rastreáveis** — a obra não está indexada em nenhuma base de citação |
+| s. d. (antes de 2001) | Liese formula o limite do descarte (p. 4 desta ficha) | **0 citações rastreáveis** — a obra não está indexada em nenhuma base de citação |
 | 2003 | Liese & Kumar, *Bamboo preservation compendium* | 46 citações |
 | 2015 | Liese & Tang, "Preservation and Drying of Bamboo", em *Bamboo: The Plant and its Uses* | 68 citações |
 | 2006 | Liese, *Preservation of bamboo structures* | 3 citações |
 | 2020 | Scharfenberg (UFTM) mede a fitotoxicidade do efluente de tratamento cobre+boro no Brasil: germinação zero até diluição 1/10 | ficha própria na mesma gaveta |
-| 1986–2026 | Trabalhos que ligam bambu tratado a aterro/descarte | **48** |
-| 1986–2026 | Trabalhos que ligam preservante de bambu a lixiviação/lixiviado | **23** |
-| 1986–2026 | Trabalhos que ligam CCA, boro ou boráx a descarte, aterro ou resíduo | **12** |
+| 2001–2026 | Trabalhos que ligam bambu tratado a aterro/descarte | **48** |
+| 2001–2026 | Trabalhos que ligam preservante de bambu a lixiviação/lixiviado | **23** |
+| 2001–2026 | Trabalhos que ligam CCA, boro ou boráx a descarte, aterro ou resíduo | **12** |
 
 E o número que decide a tese — **de quem cita o Liese, quem olha o resíduo**:
 
@@ -108,7 +110,7 @@ completo", que seria afirmação sobre um corpus não lido; é o medido: **1 em 
   é uma amostra de citação, não o universo.
 - **Não autoriza** a existência de um vazio regulatório absoluto no Brasil. O que se mediu é
   outra coisa, e mais precisa — ver seção 4.5 abaixo.
-- **Não autoriza** extrapolar de 1986 para a cadeia industrial de hoje: o autor descreve
+- **Não autoriza** extrapolar do tempo do autor (texto sem data, posterior a 2001) para a cadeia industrial de hoje: o autor descreve
   instalações simples e rurais do seu tempo; a escala industrial contemporânea não foi objeto.
 
 ### 5.1 O estatuto regulatório brasileiro, como ele está — e como não está
@@ -143,7 +145,7 @@ não os alcança por escrito.
 Consulta à API pública OpenAlex em 2026-11-28, sem chave:
 
 ```
-# obra de 1986 indexada?
+# obra indexada (busca por título e ano 1986)?
 /works?filter=title.search:preservation of bamboo in service,publication_year:1986   → 0
 
 # citações de cada obra do Liese
@@ -156,14 +158,14 @@ Consulta à API pública OpenAlex em 2026-11-28, sem chave:
 /works?filter=cites:W136718782,title_and_abstract.search:residue OR waste OR disposal OR landfill OR leaching  → 6
 
 # universos
-"...bamboo AND (treated OR preservative) AND (landfill OR disposal)",1986-2026 → 48
+"...bamboo AND (treated OR preservative) AND (landfill OR disposal)",1986-2026 → 48 (recorte de busca da rodada de 2026-11-28; o texto de Liese é de antes de 2001)
 "...bamboo AND preservative AND (leaching OR leachate)"                          → 23
 "...bamboo AND (CCA OR boron OR borax) AND (disposal OR landfill OR residue)"    → 12
 ```
 
 **Limites desta medição, declarados:** (a) a contagem é de base aberta e não substitui
 levantamento sistemático com bases fechadas; (b) `title_and_abstract.search` alcança título e
-resumo, não o corpo — trabalho que discute resíduo só no corpo não é contado; (c) a obra de 1986
+resumo, não o corpo — trabalho que discute resíduo só no corpo não é contado; (c) a obra
 não é indexada, então a citação dela **não é medível** por este instrumento: os 46 e os 68 são
 das obras indexadas, e o zero da primeira linha é ausência de registro, não ausência de uso.
 

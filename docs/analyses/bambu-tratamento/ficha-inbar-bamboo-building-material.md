@@ -169,7 +169,7 @@ A lição, que fica registrada: **duas âncoras iguais não provam deslocamento 
 
 - **Autoria e ano.** O objeto não os traz. Confirmar exige a edição com página de rosto, que esta pesquisa não tem.
 - **Direitos.** Não declarados no PDF.
-- **Os outros três arquivos do lote.** Foram movidos junto e estão custodiados com hash, mas **não têm ficha**: o artigo de Liese de 1986, o de Kumar/Shukla/Dev/Dobriyal de 1994 e a digitalização de Liese de 1994. Custódia feita não é curadoria feita.
+- **Os outros três arquivos do lote.** Foram movidos junto e estão custodiados com hash, mas **não têm ficha**: o texto de Liese (sem data declarada no próprio texto; posterior a 2001), o de Kumar/Shukla/Dev/Dobriyal de 1994 e a digitalização de Liese de 1994. Custódia feita não é curadoria feita.
 - **A cópia de estágio continua no disco.** A movimentação foi cópia verificada, não remoção — o staging será limpo pelo próprio cache.
 
 ## Autoria, assistência e responsabilidade

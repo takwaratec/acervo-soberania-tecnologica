@@ -59,7 +59,7 @@ Esse ultimo trecho e o mais importante desta nota, e a razao esta no item 4.
 
 ## 3. O que as outras obras dizem
 
-**Liese 1986** da a razao do abandono:
+**Liese** (texto sem data declarada; posterior a 2001) da a razao do abandono:
 
 > "Creosote is rarely used anymore due to the unpleasant handling of the culms and the environmental side-effects." (PDF p. 3)
 

@@ -1,13 +1,14 @@
 ---
 schema: ACERVO_FICHA_R1
 tipo_documental: ficha-academica
-titulo: "Liese 1986: por que o bambu aceita mal o preservante e o que sobra depois"
+titulo: "Liese: por que o bambu aceita mal o preservante e o que sobra depois"
 titulo_original: "Preservation of Bamboo in Service"
 autores:
   - Liese, Walter
-ano: 1986
+ano: null
+nota_de_data: "ano de publicação não declarado no texto nem localizado em fonte primária. O arquivo custodiado foi gerado em 2004-09-23 (metadado do PDF: Acrobat PDFMaker 6.0 por Word). A data 1986 que constava aqui vinha de índice externo, não da fonte; foi retirada por falta de prova. A p. 1 distingue as duas coisas: a Academy Lecture do IUFRO World Congress 1986 (Ljubljana) tratou de 'Research on Bamboo'; este texto é outra ocasião ('on this occasion', 'this conference'), posterior a 2001 (cita EXPO 2000/Hannover e INBAR 2001)."
 instituicao: "Chair for Wood Biology, Hamburg University (Alemanha)"
-veiculo: "Academy Lecture, IUFRO World Congress 1986 (Ljubljana)"
+veiculo: "não identificado na fonte — texto da Cátedra de Biologia da Madeira (Univ. de Hamburgo); não é a Academy Lecture do IUFRO World Congress 1986 (Ljubljana), que tratou de Research on Bamboo (p. 1)"
 identificador: "sem-doi-registrado"
 paginas: "5 no PDF"
 estado_documental: em-revisao-documental
@@ -31,12 +32,15 @@ duplicata_declarada: "o mesmo arquivo esta em corpus-bambu-20261130/fontes/liese
 declaracao_ia: "ficha produzida com assistencia de IA a partir de leitura integral da extracao da obra custodiada; conferencia humana pendente"
 ---
 
-# Liese 1986: por que o bambu aceita mal o preservante e o que sobra depois
+# Liese: por que o bambu aceita mal o preservante e o que sobra depois
 
 ## 1. O que a obra é
 
-Conferência de academia proferida por Walter Liese no Congresso Mundial da IUFRO em 1986, em Ljubljana. Na primeira
-página o autor é identificado assim: *"Walter Liese (Chair for Wood Biology, Hamburg University, Germany)"*
+Texto de Walter Liese, então catedrático de Biologia da Madeira na Universidade de Hamburgo. A data não está
+declarada no documento. A p. 1 distingue este texto da Academy Lecture do IUFRO World Congress 1986, em
+Ljubljana, que tratou de "Research on Bamboo": este, diz o autor, é "on this occasion" — outra ocasião, e o
+próprio texto fala de "this conference" e cita EXPO 2000 (Hannover) e INBAR 2001, o que o põe depois de 2001.
+O arquivo custodiado foi gerado em 2004-09-23 (metadado do PDF). Na primeira página o autor é identificado assim: *"Walter Liese (Chair for Wood Biology, Hamburg University, Germany)"*
 (PDF p. 1). Liese
 era catedrático de Biologia da Madeira na Universidade de Hamburgo e é o autor que estrutura a preservação de
 bambu como campo técnico. O texto tem cinco páginas e passa por resistência natural do colmo, proteção sem
@@ -85,7 +89,7 @@ termina na outra.
 O que a obra autoriza dizer: **calor elevado melhora durabilidade e destrói propriedade mecânica**. O que ela
 não autoriza: transferir esse achado para a chama de maçarico na oficina, porque a obra não mede a temperatura
 que o colmo atinge quando alguém passa fogo nele. É a mesma cautela que a linha de bambu estrutural deste
-acervo adota, e aqui ela está declarada pela fonte primária de 1986.
+acervo adota, e aqui ela está declarada pela fonte primária.
 
 ## 4. O resíduo, na letra
 
@@ -119,7 +123,7 @@ declarada de abandono. É pouco, e a ficha diz que é pouco: a frente não tem, 
 
 ## 6. O que a obra prova, e o que ela não prova
 
-**Prova:** que em 1986 a anatomia do colmo já explicava a baixa tratabilidade radial; que o tratamento térmico
+**Prova:** que a anatomia do colmo já explicava a baixa tratabilidade radial antes dos estudos de 2020 em diante; que o tratamento térmico
 acima de 200 °C aumenta durabilidade e reduz resistência mecânica; que o resíduo tratado tem destinação difícil
 e que os aterros comuns só absorvem quantidade limitada; que a fragilidade está na instalação rural sem
 controle.
@@ -133,7 +137,7 @@ aplicação com chama, que é a pergunta da oficina.
 Porque muda o sujeito da frase. A discussão corrente pergunta qual preservante usar. Liese mostra que a
 pergunta anterior é onde esse preservante vai ser aplicado, por quem, e para onde vai o que sobrar. Numa
 instalação rural sem aterro licenciado, o preservante eficaz é o que cria passivo no fim da vida, e a obra
-escreveu isso trinta e oito anos antes desta ficha.
+escreveu isso antes de a pauta do resíduo voltar à literatura.
 
 ## Autoria, assistência e responsabilidade
 
