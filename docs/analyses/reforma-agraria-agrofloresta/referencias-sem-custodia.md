@@ -31,7 +31,7 @@ A busca local feita em 2026-12-17 (nomes e títulos em `~/Documents`, `~/pesquis
 
 - `cochrane-1998a-forest-fires-in-the-brazilian-amazon` e `cochrane-1998b-fire-as-a-recurrent-event-in-tropical-forests` — dois artigos de Cochrane e Schulze (1998); as páginas de editora consultadas em 2026-12-17 responderam com bloqueio ou não abriram resumo.
 - `kato-1998a-fire-free-land-preparation-as-an-alternative-` e `kato-1998b-fire-free-land-preparation-as-an-alternative-` — dois autores distintos (Kato, M. do S. A. e Kato, O. R.); a editora Cuvillier só expõe título e preço (obra paga, não adquirida).
-- `kaimowitz-1998-economic-models-of-tropical-deforestation-a-r` — CIFOR; as páginas do CIFOR e do CGPACE responderam com bloqueio.
+- `kaimowitz-1998-economic-models-of-tropical-deforestation-a-r` — CIFOR; as páginas do CIFOR e do Landscape Alliance responderam 403 e o CGSpace traz só metadados.
 - `sorrensen-2000-linking-smallholder-land-use-and-fire-activit` — Elsevier; editora bloqueada.
 - `dubois-1996-manual-agroflorestal-para-a-amazonia` e `manual-agroflorestal-amazonia` — a mesma obra (DUBOIS; VIANA; ANDERSON, Manual agroflorestal para a Amazônia, REBRAF, 1996), registrada em dois slugs; o acervo digital da REBRAF não está disponível.
 - `polanyi-1944-grande-transformacao` — obra comercial protegida por direitos autorais.
