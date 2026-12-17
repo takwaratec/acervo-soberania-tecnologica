@@ -24,10 +24,19 @@ declaracao_ia: "produção assistida por inteligência artificial; conferência 
 
 Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-20261217-R1` como `estudo-politica-implementacao-assentamentos.pdf`: **226 páginas**, 9553782 bytes, sha256 `d25ba00651ccef3385331ab18c9aa292aa1c773628236fb83ee2b7f278f8e60d`, DOI 10.26512/2016.07.d.22974. Reprocessamento R4 (2026-12-17) do binário já adquirido pela frente.
 
+**Autoria e ano**: ZUNIGA LEITE, A., 2016 [p. 1 e p. 7].
+
 ## O que a fonte sustenta
 
 - O medido no lote: **5246 blocos** no crivo, **2816 âncoras de corpo** (distribuição: {"fragmento": 2002, "corpo": 2816, "agradecimento": 10, "nao_analisavel": 9, "referencia": 12, "legenda": 111, "numeracao": 286}).
 - Unidades do motor: **49 ACEITA**, 2630 REVISAR, 137 EXCLUÍDA (total 2816).
+
+## Leitura (conferida por página)
+
+- A obra. Dissertação de mestrado (PPG-MADER/UnB, 2016, 222 p.), "Estudo da política de implementação de assentamentos com foco no desenvolvimento socioeconômico das famílias assentadas", de Acácio Zuniga Leite, orientador Sérgio Sauer [p. 1 e p. 7].
+- Problema. Desde a colonização o acesso à terra foi controlado para restringi-lo às classes dominantes; o que se pratica, especialmente a partir de 1985, é uma política compensatória [p. 7].
+- Resultado declarado. As análises demonstram resultados positivos de melhoria nas condições de vida das famílias, mas diferenças significativas no acesso aos mecanismos promotores de direitos e de estruturação produtiva; uma política uniforme de desenvolvimento não é a melhor resposta para realidades distintas [p. 7].
+- Base de dados. A análise nacional usa dados do Incra de 2010 (INCRA, 2011b), para relacionar a percepção das famílias sobre suas condições de vida e os mecanismos institucionais [p. 20].
 
 ## Limites declarados
 

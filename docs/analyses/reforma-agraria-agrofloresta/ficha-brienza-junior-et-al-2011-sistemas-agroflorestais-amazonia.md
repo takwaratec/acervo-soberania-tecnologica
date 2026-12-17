@@ -25,10 +25,18 @@ declaracao_ia: "produção assistida por inteligência artificial; conferência 
 
 Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` como `brienza-junior-et-al-2011-sistemas-agroflorestais-amazonia.pdf`: **10 páginas com texto**, 561706 bytes, sha256 `2cebac53eb3503c40bb5d0cabc2b440c1b340ffbbac0cecbd6f7b55eb412ad47`, sem DOI registrado. Reprocessamento R4 (2026-12-17) do binário rebaixado da web nesta rodada.
 
+**Autoria e ano**: BRIENZA JÚNIOR, S.; MANESCHY, R. Q.; MOURÃO JÚNIOR, M.; GAZEL FILHO, A. B.; YARED, J. A. G.; GONÇALVES, D.; GAMA, M. B., 2009 [p. 1-2].
+
 ## O que a fonte sustenta
 
 - O medido no lote: **170 blocos** no crivo, **67 âncoras de corpo** (distribuição: {"corpo": 67, "fragmento": 48, "nao_analisavel": 12, "legenda": 8, "numeracao": 15, "referencia": 20}).
 - Unidades do motor: **2 ACEITA**, 47 REVISAR, 18 EXCLUÍDA (total 67).
+
+## Leitura (conferida por página)
+
+- A publicação. "Sistemas agroflorestais na Amazônia brasileira: análise de 25 anos de pesquisas", Pesquisa Florestal Brasileira, Colombo, n. 60, p. 67-76, dez. 2009 (edição especial); embora o slug traga 2011, a publicação é de 2009 [p. 2].
+- Método. Levantamento documental no acervo da Embrapa Amazônia Oriental e na Base de Dados da Pesquisa Agropecuária (BDPAWeb); classificação por ano, instituição responsável, local e uso do componente arbóreo; foram catalogadas 460 referências bibliográficas sobre SAFs na Amazônia brasileira [p. 1].
+- Conclusão dos autores. A produção científica sobre SAFs na Amazônia tem forte relação com os eventos da área, especialmente o Congresso Brasileiro de Sistemas Agroflorestais, e o crescimento indica condições para subsidiar periódicos dedicados ao tema [p. 9].
 
 ## Limites declarados
 

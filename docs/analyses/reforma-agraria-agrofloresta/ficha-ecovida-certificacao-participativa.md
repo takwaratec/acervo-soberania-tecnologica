@@ -25,10 +25,17 @@ declaracao_ia: "produção assistida por inteligência artificial; conferência 
 
 Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` como `ecovida-certificacao-participativa.pdf`: **47 páginas com texto** (PDF de 48 páginas; a última não tem texto), 1480926 bytes, sha256 `af1111a8c8538b559dd9bd6426b9a3234ba72f82e8b3a08d7bf8a8971f5b9e51`, sem DOI registrado. Reprocessamento R4 (2026-12-17) do binário rebaixado da web nesta rodada.
 
+**Autoria e ano**: REDE ECOVIDA DE AGROECOLOGIA, 2004 [p. 2].
+
 ## O que a fonte sustenta
 
 - O medido no lote: **1331 blocos** no crivo, **388 âncoras de corpo** (distribuição: {"fragmento": 743, "agradecimento": 1, "corpo": 388, "numeracao": 199}).
 - Unidades do motor: **2 ACEITA**, 370 REVISAR, 16 EXCLUÍDA (total 388).
+
+## Leitura (conferida por página)
+
+- Arquivo duplicado. Este PDF é idêntico, byte a byte (sha256 af1111a8c853…), ao da ficha ecovida-caderno-certificacao-participativa-2004; os dois vieram de pacotes distintos do MTCC. As duas fichas não devem ser somadas como obras diferentes.
+- Conteúdo. O mesmo caderno "Certificação participativa de produtos ecológicos", Rede Ecovida de Agroecologia, Florianópolis, 2004, 48 p., organização de Daniela de Oliveira e Luiz Carlos Rebelatto dos Santos [p. 2]; a leitura por página está registrada na ficha do outro slug: primeira versão oficial do caderno [p. 5]; origem da certificação no início do século XX, na França [p. 8].
 
 ## Limites declarados
 
