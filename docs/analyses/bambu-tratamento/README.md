@@ -74,7 +74,7 @@ gaveta, e não devem ser usados.
   18 `norma-ou-regulamento` e 6 `ficha-tecnica-de-produto` (as três de acabamento — Osmocolor, Cetol e
   Sayermar — entraram em 14/12/2026). Das 21 que estão em `fichas-normas/`,
   18 são fichas de norma e 2 são as fontes de cadeia mineral (o resumo do USGS e a inspeção de Qaidam).
-  O critério é o campo, não o nome do arquivo: a ficha de Liese 1986 se chama
+  O critério é o campo, não o nome do arquivo: a ficha de Liese se chama
   `liese-1986-preservation-bamboo-service.md`, não começa com `ficha-`, e é ficha acadêmica.
 - Somando as gavetas `bambu-tratamento`, `boro` e `cobre`: **224 arquivos `.md`**, medidos por
   `tipo_documental` em 15/12/2026 — 56 `ficha-academica`, 58 `instrumento-de-pesquisa`,
@@ -119,8 +119,7 @@ profundidade, e serve para o leitor saber onde procurar.
 **Cobre.** 43 fichas. Entra como sulfato, como cobre-arsênio e como cobre-cromo. É onde está a maior
 massa de pesquisa brasileira, inclusive a série S11 de custódia e leitura.
 
-**Boro.** 38 fichas. É o preservante mais usado em colmo sob cobertura, e o próprio Liese escreveu em
-1986 por quê: contato com água ou solo induz lixiviação. Tem a base mais densa da gaveta, e é o
+**Boro.** 38 fichas. É o preservante mais usado em colmo sob cobertura, e o próprio Liese escreveu (texto sem data declarada) por quê: contato com água ou solo induz lixiviação. Tem a base mais densa da gaveta, e é o
 elemento com a correção de enquadramento mais importante desta rodada: a produção mundial dominante é
 mineral, e quem apresenta total mundial de boro soma minério com óxido.
 
