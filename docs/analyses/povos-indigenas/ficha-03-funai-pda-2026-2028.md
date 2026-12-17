@@ -21,7 +21,7 @@ declaracao_ia: "produção assistida por inteligência artificial; conferência 
 
 ## O que a fonte é
 
-Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-20261216-R1` como `03-funai-pda-2026-2028.pdf`: **42 páginas**, 3162114 bytes, sha256 `6bcbfd93e316da94b6002d0836d2926e2685d65c43c3083b07027e902376f64c`, sem DOI registrado. É um documento de planejamento da FUNAI.
+Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-20261216-R1` como `03-funai-pda-2026-2028.pdf`: **42 páginas**, 3162114 bytes, sha256 `6bcbfd93e316da94b6002d0836d2926e2685d65c43c3083b07027e902376f64c`, sem DOI registrado. É documento de planejamento da FUNAI.
 
 ## O que a fonte sustenta
 

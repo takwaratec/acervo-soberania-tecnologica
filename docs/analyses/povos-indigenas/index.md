@@ -15,7 +15,7 @@ Gaveta da frente POVOS-INDIGENAS. Objeto declarado: a distância entre o discurs
 ## Recorte e cobertura declarada
 
 - Eixos: violência · fundiário · indígena urbano.
-- Cobertura declarada no registro da frente: violência COBERTO; fundiário PARCIAL; indígena urbano **LACUNA**.
+- Cobertura declarada no registro da frente em 06/12/2026: violência COBERTO; fundiário PARCIAL; indígena urbano **LACUNA**. Após a atualização de 16/12/2026: indígena urbano passa a PARCIAL (IBGE urbano/rural, Pajés, Jaraguá, 8 estudos), sem Ceilândia; fundiário segue PARCIAL com a série FUNAI/MPI 2023-2026.
 - Não entra nesta gaveta: debate antropológico sobre identidade e etnografia; as obras de referência literária (Kopenawa, Krenak, Potiguar) são objeto de pesquisa separada.
 
 ## Corpus custodiado e fichas do lote MTCC R38
@@ -48,9 +48,41 @@ Lote `LOTE-MTCC-POVOS-INDIGENAS-20261216-R1`: 25 documentos custodiados em `_pri
 - `ficha-27-marco-temporal-agronegocio-2024-scielo.md` — 27-marco-temporal-agronegocio-2024-scielo.pdf, 22 p., 228 blocos, 130 âncoras
 - `ficha-isa-ti-mapa-2024.md` — isa-ti-mapa-2024.pdf, 1 p., 2312 blocos, 37 âncoras
 
+## Atualização 2026-12-16 — demarcação 2023-2026 e indígenas urbanos
+
+Busca externa de 16/12/2026: 18 documentos novos custodiados em `_privado/governanca-operacional/mtcc-povos-indigenas-atualizacao-20261216/` (lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`; 18 selos conferidos).
+
+**Eixo demarcação (gestão 2023-2026):**
+
+- `ficha-mpi-relatorio-gestao-integrado-2025.md` — MPI, Relatório de Gestão Integrado 2025.
+- `ficha-mpi-relatorio-gestao-2023.md` — MPI, Relatório de Gestão 2023.
+- `ficha-mpi-balanco-4-anos-cnpi-2026.md` — Balanço de quatro anos na 8ª Reunião do CNPI (2026).
+- `ficha-funai-retrospectiva-2024.md` — FUNAI, retrospectiva 2024 (5 homologações, 11 declarações de limites).
+- `ficha-funai-20-terras-homologadas-2025.md` — FUNAI, 20 TI homologadas até 18/11/2025.
+- `ficha-funai-149-estudos-em-andamento-2024.md` — FUNAI, 149 estudos em andamento (04/12/2024).
+- `ficha-funai-fases-processo-administrativo.md` — FUNAI, fases do processo administrativo.
+
+**Eixo indígena urbano:**
+
+- `ficha-ibge-indigenas-domicilios-urbano-rural-2022.md` — IBGE, pessoas e domicílios por situação urbana ou rural (Censo 2022).
+- `ficha-codeplan-td78-santuario-dos-pajes-2021.md` — Codeplan/IPE-DF, TD 78: Santuário dos Pajés.
+- `ficha-unb-tcc-santuario-sagrado-dos-pajes-2025.md` — monografia UnB (2025) sobre o Santuário dos Pajés.
+- `ficha-scielo-indigenas-urbanos-brasil-desafios.md` — Silva et al. (2026), indígenas urbanos no Brasil.
+- `ficha-scielo-desacostumar-olhar-presenca-indigena-urbano.md` — Stock & Fonseca (2013).
+- `ficha-scielo-aqui-nao-e-igual-aldeia-xingu.md` — indígenas do Xingu em Canarana (2023).
+- `ficha-scielo-populacao-indigena-belem.md` — Ponte (2009), população indígena de Belém.
+- `ficha-scielo-migracao-satere-mawe.md` — Teixeira; Mainbourg; Brasil (2009), Sateré-Mawé.
+- `ficha-scielo-sonhos-infancia-guarani-jaragua.md` — Motta & Lima (2016), infância Guarani no Jaraguá.
+- `ficha-scielo-apropriacao-expropriacao-terras-indigenas-sp.md` — Oliveira; Zanetti; Gomes (2022), terras indígenas em São Paulo.
+- `ficha-jaragua-cotidiano-cultura-resistencia.md` — Oliveira; Papali; Gomes (2021), TI Guarani do Pico do Jaraguá.
+
+**Nota sobre `paginas`:** no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`, o campo `paginas` de `LOTE.json`, `CUSTODIA.json` e dos selos conta a última página **com texto** (o extrator descarta blocos vazios). Em dois documentos isso difere do total físico do PDF: MPI RGI 2025 (PDF 85, última é contracapa ilustrada sem texto → lote 84) e SciELO SP 2022 (PDF 22, última em branco → lote 21). Nenhuma âncora nem citação usa página além do último texto; a divergência é de nomenclatura do campo, registrada pelo Teco r8/r9.
+
+**Lacunas que permanecem:** o número de "20 homologadas" confere com a série do MPI (13 até 2024 + 7 em 2025 = 20); o eixo indígena urbano tem dado oficial e estudos de caso em Brasília (Pajés) e São Paulo (Jaraguá), mas não tem Ceilândia; o CNDH segue sem custódia (403).
+
 ## Lacunas declaradas
 
 - **ISA, Terras Indígenas no Brasil (mapa 2024)**: incorporado ao lote nesta rodada (uma página; 2.312 blocos, 37 âncoras de corpo, 0 ACEITA).
 - **CNDH**: devolveu 403 no portal gov.br; não custodiado.
 - **Funai geoprocessamento**: portal, não é PDF.
-- **Indígena urbano**: nenhuma fonte custodiada até 2026-12-16; é a busca seguinte.
+- **Indígena urbano (abertura, 06/12/2026)**: nenhuma fonte custodiada na abertura. Coberto parcialmente pela atualização de 16/12/2026 (IBGE situação urbana/rural; Codeplan TD 78 e TCC UnB sobre os Pajés; 8 artigos SciELO; Jaraguá); Ceilândia segue sem fonte.
