@@ -30,6 +30,14 @@ Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` co
 - O medido no lote: **94 blocos** no crivo, **18 âncoras de corpo** (distribuição: {"fragmento": 69, "corpo": 18, "legenda": 5, "numeracao": 1, "referencia": 1}).
 - Unidades do motor: **0 ACEITA**, 15 REVISAR, 3 EXCLUÍDA (total 18).
 
+## Leitura (conferida por página)
+
+- O que é. Manual técnico "Sistemas de pastejo rotacionado intensivo", editado por Luiz Octávio Danin de Moura Carvalho e Norton Amador da Costa (Embrapa-CPATU, 1998); a cópia custodiada tem 11 páginas, parte do manual [p. 1-2].
+- Forrageiras apontadas. Gramíneas dos gêneros Brachiaria (quicuio-da-amazônia e braquiarão), Panicum (colonião, tanzânia, mombaça e tobiatã) e Andropogon, além da grama estrela [p. 3].
+- Sistemas de manejo. O pastejo contínuo predomina na região; o rotacionado e o rotacionado intensivo aparecem como alternativas com mais uso de tecnologia [p. 4].
+- Como dimensionar. O número de piquetes é a razão entre dias de descanso e dias de permanência mais um (exemplo: 33/3 + 1) [p. 6]; o exemplo de capacidade de suporte dado é de 3,1 UA/ha/ano [p. 7].
+- Resultados citados. Em fazendas do Pará com lotação de 2 a 3 UA/ha, ganhos de 500 a 600 kg/ha/ano, ganho diário de 0,450 a 0,540 kg em nelorados, e lucratividade de R$ 206,00 a R$ 260,00/ha/ano [p. 10].
+
 ## Limites declarados
 
 - A contagem é textual, bloco a bloco; um dado pode tratar do tema sem usar a palavra.

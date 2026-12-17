@@ -30,6 +30,12 @@ Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` co
 - O medido no lote: **626 blocos** no crivo, **350 âncoras de corpo** (distribuição: {"corpo": 350, "fragmento": 244, "nao_analisavel": 26, "legenda": 6}).
 - Unidades do motor: **4 ACEITA**, 318 REVISAR, 28 EXCLUÍDA (total 350).
 
+## Leitura (conferida por página)
+
+- O estado das florestas. Quase metade da cobertura florestal original do planeta desapareceu, muito dela nas três últimas décadas; um quinto do original permanece em grandes remanescentes relativamente intactos, o que o WRI chama de frontier forest [p. 4].
+- Onde está. Rússia, Canadá e Brasil abrigam quase 70% da fronteira florestal remanescente; 40% da floresta atual qualifica-se como fronteira [p. 4].
+- O nível da perda e da ameaça. Dos 76 países avaliados, todos perderam inteiramente a sua fronteira florestal; 39% da fronteira restante está ameaçada por extração de madeira, limpeza agrícola e outras atividades humanas; só 3% está inteiramente protegida [p. 4].
+
 ## Limites declarados
 
 - A contagem é textual, bloco a bloco; um dado pode tratar do tema sem usar a palavra.
