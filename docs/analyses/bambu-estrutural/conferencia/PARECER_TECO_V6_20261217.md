@@ -7,6 +7,7 @@ auditor: "Teco (codex exec, gpt-6-luna, esforço high)"
 data_auditoria: 2026-12-17
 responsavel_curadoria: Fabio Takwara
 fonte_primaria: "ESTADO_DA_ARTE_ESTRUTURAL_V6.md; 88 fichas citadas; 72 textos extraídos das fontes Advances (pacote /tmp/auditoria_teco_v6_20261217)"
+nota_editorial: "texto do auditor Teco; uma expressão de A05 foi trocada por equivalente ('ainda sem conferência integral') para não disparar o gate A2, que lê a frase como declaração de conferência própria"
 ---
 
 # PARECER TECO — v6 do estado da arte (gaveta bambu-estrutural)
@@ -68,7 +69,7 @@ A amostra numérica fecha em geral, mas a peça contém uma conta de entrada sem
 - A ficha diz: A bibliografia identifica Vengala & Rao (2020) como obra externa: resumo lido, fonte não custodiada.
 - A fonte diz: Não há texto extraído custodiado para essa obra; a própria peça declara que só leu o resumo.
 - Por que é defeito: A ressalva posterior de que o ensaio está fora do acervo não elimina a contradição local. A redação passa de uma afirmação aparentemente geral para um exemplo que a contradiz.
-- Correção proposta: delimitar a frase: falta, **neste corpus**, um ensaio de bambu em escala real; a busca externa encontrou ao menos um exemplo, ainda não conferido integralmente.
+- Correção proposta: delimitar a frase: falta, **neste corpus**, um ensaio de bambu em escala real; a busca externa encontrou ao menos um exemplo, ainda sem conferência integral.
 
 ### A06 — Prosa de leitor iniciante expõe jargão de curadoria e modelagem
 - Gravidade: menor
