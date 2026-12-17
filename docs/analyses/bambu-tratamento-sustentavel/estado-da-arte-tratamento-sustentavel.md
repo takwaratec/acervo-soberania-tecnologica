@@ -36,21 +36,21 @@ de seringueira — não em bambu — e o quarto não chega a medir eficácia.
 **Um.** Em 16 semanas de apodrecimento acelerado em solo, taliscas de bambu tratadas com ácido pirolenhoso
 não perderam massa — e a testemunha sem tratamento também não. O ataque ficou no nível de manchas
 superficiais, e a conclusão do artigo se apoia nessa ausência: os tratamentos "se mostraram eficientes"
-(Matsuoka & Beraldo, 2014, p. 7), mas a própria discussão admite que o tempo "ainda não tenha sido
-suficiente" (p. 7). O maior efeito medido no ensaio não foi do produto: foi do solo (p. 7).
+(Matsuoka & Beraldo, 2014, p. 17), mas a própria discussão admite que o tempo "ainda não tenha sido
+suficiente" (p. 17). O maior efeito medido no ensaio não foi do produto: foi do solo (p. 17).
 
 **Dois.** Em 20 semanas, com **900** adultos de *Dinoderus minutus* e **105** corpos de prova de
 *Dendrocalamus giganteus*, a avaliação visual classificou **46,67%** das peças como intactas, **42,86%**
 como atacadas e **10,48%** como penetradas; mas "não houve diferença significativa" entre testemunha, peças
-tratadas só com água e peças tratadas com ácido (Silva, 2011, p. 75). O teste que confronta cada tratamento
-com a testemunha não separou nenhuma diluição da testemunha (p. 84), e a variação de massa, de **0,99%**, foi
-explicada pela umidade do ar (p. 80).
+tratadas só com água e peças tratadas com ácido (Silva, 2011, p. 53). O teste que confronta cada tratamento
+com a testemunha não separou nenhuma diluição da testemunha (p. 62), e a variação de massa, de **0,99%**, foi
+explicada pela umidade do ar (p. 58).
 
 **Três.** O único resultado positivo vem de um ensaio contra cupim subterrâneo: a perda de massa caiu de
 **24,811%** na madeira não tratada para a faixa de **5,012% a 6,835%** nas tratadas, e a classificação de
-resistência subiu da classe V para a classe II (Arsyad et al., 2020, p. 7). O ensaio usou blocos de
-**seringueira** (*Hevea brasiliensis*), não de bambu (p. 2), e mostrou que o efeito seguiu a espécie de bambu
-que gerou o vinagre, não a temperatura de pirólise (p. 5).
+resistência subiu da classe V para a classe II (Arsyad et al., 2020, p. 647). O ensaio usou blocos de
+**seringueira** (*Hevea brasiliensis*), não de bambu (p. 642), e mostrou que o efeito seguiu a espécie de bambu
+que gerou o vinagre, não a temperatura de pirólise (p. 645).
 
 **Quatro.** A obra sobre bi-óleo é proposta de método, não ensaio de eficácia: sete páginas sem ano, sem
 veículo e sem ensaio biológico. Ela mede massa e trinca. E registra a falha: **três** das **seis** amostras
@@ -59,7 +59,7 @@ seis não trincou (Pimentel, s. d., p. 5).
 
 **Cinco.** Nenhuma das quatro obras caracteriza quimicamente o que aplica — não há pH, densidade, teor de
 ácido acético ou lista de compostos no ácido pirolenhoso de Beraldo e de Silva, nem no bi-óleo. A única que
-caracteriza (Arsyad et al., 2020, p. 4) mede fenol total e acidez total, não componentes individuais.
+caracteriza (Arsyad et al., 2020, p. 644) mede fenol total e acidez total, não componentes individuais.
 
 **O que fica.** O conjunto entrega parâmetros de processo — concentração, tempo, temperatura, diâmetro de
 banho —, um registro de falha (a trinca) e uma lista de perguntas em aberto. Não entrega a prova de que o tratamento
@@ -77,12 +77,12 @@ A obra de **Matsuoka e Beraldo (2014)** é artigo de pesquisa publicado em *Flor
 n. 1, p. 11–20, jan./mar. 2014, com os autores filiados à UNICAMP. É um ensaio de apodrecimento acelerado:
 trata taliscas de bambu-gigante com ácido pirolenhoso, enterra as taliscas em solo e mede o que acontece
 com a massa, com o módulo de elasticidade e com a flexão, depois de 6 e de 16 semanas (Matsuoka & Beraldo,
-2014, p. 1).
+2014, p. 11).
 
 A **dissertação de Silva (2011)** é da mesma faculdade — banca de 19 de julho de 2011, orientação de
 Antonio Ludovico Beraldo — e mede o efeito do ácido pirolenhoso contra a broca do bambu, *Dinoderus
 minutus*. São 157 páginas no arquivo, 105 corpos de prova de *Dendrocalamus giganteus* Munro, **900**
-insetos adultos e vinte semanas de ensaio (Silva, 2011, p. 75).
+insetos adultos e vinte semanas de ensaio (Silva, 2011, p. 53).
 
 O **relatório de Pimentel (s. d.)** tem sete páginas de texto corrido, com o cabeçalho "Departamento de
 Engenharia Civil" em todas, e nenhuma indicação de periódico, volume, ISSN ou DOI. A folha de rosto diz
@@ -95,23 +95,23 @@ O artigo de **Arsyad, Efiyanti e Trisatya (2020)** é de outro país e de outro 
 *Journal of the Korean Wood Science and Technology*, v. 48, n. 5, p. 641–650, com DOI
 **10.5658/WOOD.2020.48.5.641**. Produz seis vinagres de bambu — três espécies, a 300 °C e a 400 °C — em reator de laboratório,
 caracteriza cada um por pH, densidade, fenol total e acidez total, e testa os vinagres contra o cupim subterrâneo *Coptotermes
-curvignathus* (Arsyad et al., 2020, p. 1).
+curvignathus* (Arsyad et al., 2020, p. 641).
 
 **O que é ensaiado não é o colmo inteiro.** As taliscas das duas obras da Unicamp são material usinado,
 com as camadas interna e externa do colmo já retiradas. Em Beraldo, as taliscas medem 15 × 2,0 × 0,6 cm e
 foram fornecidas pela empresa Oré Brasil, que compra colmos de vários produtores (Matsuoka & Beraldo, 2014,
-p. 3). Em Silva, os corpos de prova medem 20 × 2 × 1,5 cm e também vieram da Oré Brasil (Silva, 2011,
-p. 59), com as camadas rica em parênquima e externa descartadas antes da confecção (p. 63). Não é o bambu
+p. 13). Em Silva, os corpos de prova medem 20 × 2 × 1,5 cm e também vieram da Oré Brasil (Silva, 2011,
+p. 37), com as camadas rica em parênquima e externa descartadas antes da confecção (p. 41). Não é o bambu
 natural que está em prova: é o miolo beneficiado, que a própria dissertação chama de "bambu melhorado
-mecanicamente" (p. 96). Na Indonésia, os corpos de prova são de seringueira, cortados em 5 × 5 × 2,5 cm
-(Arsyad et al., 2020, p. 2) — madeira, não bambu.
+mecanicamente" (p. 74). Na Indonésia, os corpos de prova são de seringueira, cortados em 5 × 5 × 2,5 cm
+(Arsyad et al., 2020, p. 642) — madeira, não bambu.
 
 **O que nenhuma das quatro fez.** Nenhuma expôs peça em campo, ao tempo, por mais de um ciclo; nenhuma
 comparou o tratamento com um preservante industrial na mesma unidade; nenhuma mediu a retenção do produto no
-tecido do bambu, com a exceção de Arsyad et al. (2020, p. 5); nenhuma caracterizou a composição química do
+tecido do bambu, com a exceção de Arsyad et al. (2020, p. 645); nenhuma caracterizou a composição química do
 que aplicou, com a exceção parcial do mesmo artigo; só Silva declara a espécie e, mesmo assim, não declara
-a idade do colmo nem a posição de retirada (Silva, 2011, p. 95). A obra de 2014 usa "bambu-gigante" como
-designação popular e não nomeia a espécie das taliscas ensaiadas (Matsuoka & Beraldo, 2014, p. 3).
+a idade do colmo nem a posição de retirada (Silva, 2011, p. 73). A obra de 2014 usa "bambu-gigante" como
+designação popular e não nomeia a espécie das taliscas ensaiadas (Matsuoka & Beraldo, 2014, p. 13).
 
 **Para que servem estas páginas.** Quem chega ao tema procurando "o que usar" encontra aqui o inverso: uma
 lista do que foi testado e do que o teste não conseguiu provar. É pouco, e é o que existe.
@@ -121,30 +121,30 @@ lista do que foi testado e do que o teste não conseguiu provar. É pouco, e é 
 **3.1 O fungo.** O ensaio de Beraldo e Matsuoka é o de apodrecimento acelerado por contato com solo. As
 taliscas ficam em caixas plásticas com Latossolo Vermelho distroférrico típico, umidade ajustada a **80%** da
 capacidade de retenção de água, em câmara climatizada, por 6 semanas e depois por mais 10 — dezesseis no
-total (Matsuoka & Beraldo, 2014, p. 3). O inóculo é a microbiota do próprio solo, pelo método IPT 1.157,
+total (Matsuoka & Beraldo, 2014, p. 13). O inóculo é a microbiota do próprio solo, pelo método IPT 1.157,
 dirigido a fungos de podridão mole: não há cepa identificada nem contagem de inóculo. O desenho cruza cinco
 concentrações — **0, 5, 10, 20 e 30%** — com quatro tempos — **15, 45, 90 e 180 minutos** —, em banho de
 ebulição, com dez corpos de prova por variável, seis em solo não estéril e quatro em solo estéril, mais dez
-testemunhas (p. 3). O resultado é lido por inspeção visual, perda de massa, ultrassom e flexão estática
-(p. 1).
+testemunhas (p. 13). O resultado é lido por inspeção visual, perda de massa, ultrassom e flexão estática
+(p. 11).
 
 **3.2 A broca.** O ensaio de Silva é bioensaio com insetos criados em laboratório. A colônia veio de colmos
 infestados do Campo Experimental da FEAGRI, mantidos a 26 °C; **900** adultos de *D. minutus* foram
 retirados e colocados em contato com os corpos de prova na primeira semana, número fixado por cálculo
-binomial para garantir quatro casais por peça (Silva, 2011, p. 61). O desenho cruza quatro soluções — **0,
+binomial para garantir quatro casais por peça (Silva, 2011, p. 39). O desenho cruza quatro soluções — **0,
 10, 20 e 30%** de ácido em água — com cinco tempos — **15, 30, 60, 120 e 180 minutos** —, mais um grupo
-testemunha sem tratamento, com cinco corpos de prova por combinação, o que soma 105 peças (p. 67). O dano é
+testemunha sem tratamento, com cinco corpos de prova por combinação, o que soma 105 peças (p. 45). O dano é
 lido de três formas: classe visual — intacta, atacada ou penetrada —, variação de massa e variação da
 velocidade do pulso ultrassônico (VPU). O período é de 20 semanas, com medições em 0, 4, 8, 12, 16 e 20
-semanas (p. 72). Um dos tratamentos usou apenas água em ebulição, para isolar o efeito da água (p. 66).
+semanas (p. 50). Um dos tratamentos usou apenas água em ebulição, para isolar o efeito da água (p. 44).
 
 **3.3 O cupim.** O ensaio indonésio segue a norma nacional **SNI 7207-2014** e usa um cupim subterrâneo,
 *Coptotermes curvignathus*, em frascos de vidro com areia úmida. São **200** operárias por repetição, cinco
 repetições por tratamento, em sala de 25 °C a 30 °C e umidade relativa de 80% a 90%, por quatro semanas
-(Arsyad et al., 2020, p. 3). O vinagre é aplicado por imersão dos blocos de seringueira por **24 horas**,
-seguida de duas semanas de condicionamento até peso constante (p. 2). A mortalidade é apurada ao final, em
+(Arsyad et al., 2020, p. 643). O vinagre é aplicado por imersão dos blocos de seringueira por **24 horas**,
+seguida de duas semanas de condicionamento até peso constante (p. 642). A mortalidade é apurada ao final, em
 ponto único, e o artigo assume que a mortalidade é linear no tempo para calcular a taxa de alimentação
-(p. 3). As respostas são mortalidade, perda de massa e taxa de alimentação.
+(p. 643). As respostas são mortalidade, perda de massa e taxa de alimentação.
 
 **3.4 O calor.** O relatório de Pimentel não tem alvo biológico. Descreve um processo de dois banhos: o
 primeiro em óleo de colza entre **110 °C e 200 °C**, com valor usual perto de **140 °C**, por cerca de
@@ -165,41 +165,41 @@ leitor que precisa de "tratamento que cubra tudo" não vai encontrar, aqui, nem 
 **4.1 O que a testemunha de Beraldo já dizia.** Em um ensaio de preservação, a testemunha é a peça sem
 tratamento: é contra ela que se mede o efeito. No ensaio de 2014, a testemunha não perdeu massa. "A análise
 visual indicou apenas um ataque superficial nas taliscas, não evidenciando perda de massa" (Matsuoka &
-Beraldo, 2014, p. 1). E a discussão registra que as taliscas "se mostravam ainda aparentemente intactas e
-sem apresentarem nenhum sinal evidente de deterioração por parte dos fungos" (p. 6). Quando a testemunha não
+Beraldo, 2014, p. 11). E a discussão registra que as taliscas "se mostravam ainda aparentemente intactas e
+sem apresentarem nenhum sinal evidente de deterioração por parte dos fungos" (p. 16). Quando a testemunha não
 adoece, o ensaio não tem como mostrar remédio: o resultado que os autores chamam de eficácia é a ausência de
 diferença entre tratados e não tratados. A discussão admite a explicação — "o tempo de exposição ainda não
-tenha sido suficiente para propiciar um ataque efetivo das taliscas" (p. 7) —, e a leitura que a obra
+tenha sido suficiente para propiciar um ataque efetivo das taliscas" (p. 17) —, e a leitura que a obra
 autoriza é a de um ensaio sem sensibilidade no prazo adotado, não a de um tratamento aprovado.
 
 **4.2 O que a estatística de Silva mostra — e o que ela não mostra.** A dissertação encontrou diferenças
 entre grupos: o teste de Tukey separou a diluição C (**20%**) das demais quanto à variação de massa, com
-R² = **0,28** (Silva, 2011, p. 89), e a diluição B (**10%**) de C e D quanto à VPU, com R² = **0,08**
-(p. 82–83). Mas o teste de Dunnett, que confronta cada tratamento com a testemunha, não separou nenhuma
-diluição da testemunha na VPU (p. 84). Ou seja: há diferença entre grupos tratados, não há diferença contra
+R² = **0,28** (Silva, 2011, p. 67), e a diluição B (**10%**) de C e D quanto à VPU, com R² = **0,08**
+(p. 60–61). Mas o teste de Dunnett, que confronta cada tratamento com a testemunha, não separou nenhuma
+diluição da testemunha na VPU (p. 62). Ou seja: há diferença entre grupos tratados, não há diferença contra
 quem não foi tratado — e o modelo explica pouco (R² de 0,08 a 0,28). A massa média subiu **0,99%** em 20
-semanas (p. 97), acompanhando a umidade relativa do período (p = **0,79** na correlação, p. 80), e a VPU caiu
-**1,70%** (p. 96). A própria autoria conclui que o período "não permite inferir dados a respeito da
-durabilidade do tratamento" (p. 95). O resultado é negativo e está demonstrado com números.
+semanas (p. 75), acompanhando a umidade relativa do período (p = **0,79** na correlação, p. 80), e a VPU caiu
+**1,70%** (p. 74). A própria autoria conclui que o período "não permite inferir dados a respeito da
+durabilidade do tratamento" (p. 73). O resultado é negativo e está demonstrado com números.
 
 **4.3 O único resultado positivo — e a madeira em que foi medido.** Em Arsyad et al. (2020), a madeira não
 tratada teve a maior perda de massa, **24,811%**, e a maior taxa de alimentação, **0,085 mg/cupim/dia**; a
-tratada ficou entre **5,012%** e **6,835%** e entre **0,031** e **0,040 mg/cupim/dia** (p. 7). A
-classificação por norma passou de muito pouco resistente (classe V) para resistente (classe II) (p. 7). A
+tratada ficou entre **5,012%** e **6,835%** e entre **0,031** e **0,040 mg/cupim/dia** (p. 647). A
+classificação por norma passou de muito pouco resistente (classe V) para resistente (classe II) (p. 647). A
 análise de variância diz que o vinagre tem efeito significativo sobre a mortalidade — F = **6611,220**; p =
 **0,000** —, enquanto a temperatura de pirólise — p = **0,087** — e a interação vinagre × temperatura — p =
-**0,381** — não têm (p. 5). O painel é de seringueira (p. 2). O leitor que quiser transferir esse número para
+**0,381** — não têm (p. 645). O painel é de seringueira (p. 642). O leitor que quiser transferir esse número para
 o bambu precisa de um ensaio que o conjunto não tem.
 
 **4.4 Concentração, tempo e o teto do efeito.** No ensaio de Beraldo, a concentração tem efeito
 significativo sobre o módulo de elasticidade (Em0) — F = **5,37**; p = **0,0004** — e não tem sobre o módulo
 de ruptura (p = 0,0894); o tempo tem efeito sobre os dois — Em0: F = **4,05**, p = **0,0083**; MOR: F =
-**7,19**, p = **0,0001** (p. 7). O efeito do solo sobre o MOR é o maior do ensaio — F = **42,54**; p =
-**0,0000** —, maior que qualquer efeito de tratamento (p. 7). A curva do Em0 a 90 minutos sobe de **14,86**
+**7,19**, p = **0,0001** (p. 17). O efeito do solo sobre o MOR é o maior do ensaio — F = **42,54**; p =
+**0,0000** —, maior que qualquer efeito de tratamento (p. 17). A curva do Em0 a 90 minutos sobe de **14,86**
 GPa (0%) para **15,77** (5%), **16,65** (10%), **17,66** (20%) e recua para **16,69** (30%); a de 180
-minutos sobe até 18,10 GPa em 10% e cai para **13,55** em 20% (p. 8) — dispersão, não curva monotônica.
-Os autores falam de "tendência da influência positiva" até 20% de concentração (p. 8) e recomendam **10% por
-90 minutos** como "compromisso" entre custo de produto e de energia (p. 8), não como ótimo biológico.
+minutos sobe até 18,10 GPa em 10% e cai para **13,55** em 20% (p. 18) — dispersão, não curva monotônica.
+Os autores falam de "tendência da influência positiva" até 20% de concentração (p. 18) e recomendam **10% por
+90 minutos** como "compromisso" entre custo de produto e de energia (p. 18), não como ótimo biológico.
 
 **4.5 Peso e trinca: a medida que existe.** No relatório de Pimentel, o que se mede é massa antes, massa
 após 24 h e abertura de trinca em milímetros. Três das seis amostras de compressão de *D. giganteus*
@@ -210,7 +210,7 @@ resistência mecânica, nem ensaio com inseto.
 
 **4.6 Retenção: quanto produto ficou na peça.** Retenção é a massa de preservante que fica retida por volume
 ou por massa de madeira, depois do banho. É o parâmetro que diz quanto produto a peça de fato carrega — e,
-sem ele, o resultado de um banho não é comparável com o de outro. Beraldo não a mediu: não há valor de absorção, retenção ou ganho de massa em nenhuma página do artigo. Silva não a mediu; Pimentel não a mediu. Só Arsyad et al. (2020, p. 5) registram retenção: **26,13 a 26,66 kg/m³** nos tratados,
+sem ele, o resultado de um banho não é comparável com o de outro. Beraldo não a mediu: não há valor de absorção, retenção ou ganho de massa em nenhuma página do artigo. Silva não a mediu; Pimentel não a mediu. Só Arsyad et al. (2020, p. 645) registram retenção: **26,13 a 26,66 kg/m³** nos tratados,
 **0,00 kg/m³** no controle, com 26,28 e 26,66 kg/m³ no vinagre de *D. latiflorus* a 300 °C e 400 °C.
 
 **4.7 A trinca é o achado prático.** As fichas do processo de bi-óleo registram um modo de falha que aparece
@@ -221,28 +221,26 @@ relatório não os traz.
 ## Parte 5 — Quando a fonte discorda de si mesma
 
 **5.1 Beraldo e Matsuoka.** O resumo afirma que solo e concentração não influenciaram Em0 e MOR; a conclusão
-afirma influência da concentração sobre Em0 até 20% (Matsuoka & Beraldo, 2014, p. 1, 8). A legenda de
+afirma influência da concentração sobre Em0 até 20% (Matsuoka & Beraldo, 2014, p. 11, 18). A legenda de
 concentração traz "0% (puro)" — uma solução a 0% seria água sem produto, e a testemunha é declarada à parte
-(p. 3). O desenho nominal — cinco concentrações por quatro tempos, dez corpos de prova por variável, mais
+(p. 13). O desenho nominal — cinco concentrações por quatro tempos, dez corpos de prova por variável, mais
 dez testemunhas — soma **210** peças; as tabelas de análise de variância registram **187** observações para
-Em0 e **192** para MOR (p. 7), sem explicação para a diferença. A espécie das taliscas não é declarada
-(p. 3). A água aparece como "água fervente" no resumo e "água destilada" no método (p. 1, 3).
+Em0 e **192** para MOR (p. 17), sem explicação para a diferença. A espécie das taliscas não é declarada
+(p. 13). A água aparece como "água fervente" no resumo e "água destilada" no método (p. 11, 13).
 
 **5.2 Silva.** A conclusão chama de "diluição de 10%" o tratamento C, que a Tabela 4 define como **20%**
-(Silva, 2011, p. 97; p. 67) — e a frase sai com o erro de concordância do original, "mas a o modelo". As
+(Silva, 2011, p. 75; p. 45) — e a frase sai com o erro de concordância do original, "mas a o modelo". As
 porcentagens das testemunhas somam **90%** (40, 40 e 10) para cinco peças, quando 2, 2 e 1 correspondem a
 40%, 40% e 20%; e o grupo de 30% traz "40% (11)" com 12 + 11 + 3 = **26** peças para um grupo de 25, enquanto
-a Tabela 30 registra 12 intactas, 10 atacadas e 3 penetradas (p. 75, 99). A obra registra tudo isso e não
+a Tabela 30 registra 12 intactas, 10 atacadas e 3 penetradas (p. 53, 77). A obra registra tudo isso e não
 corrige.
 
-**5.3 Arsyad et al.** Na página 6 o artigo afirma que o vinagre de *D. latiflorus* tem a mais forte atividade termiticida
-(Arsyad et al., 2020, p. 6); na página 7, a mesma vantagem aparece associada à menor mortalidade de cupins
-(p. 7). As duas frases apontam para direções opostas, e a Figura 1, que traria os
-números, não é legível na extração (p. 6). O delineamento declarado é fatorial 3 × 2, mas a Tabela 2 traz
+**5.3 Arsyad et al.** Na página 646 o artigo afirma que o vinagre de *D. latiflorus* tem a mais forte atividade termiticida
+(Arsyad et al., 2020, p. 646); na página 647, a mesma vantagem aparece associada à menor mortalidade de cupins
+(p. 647). As duas frases apontam para direções opostas, e a Figura 1, que traria os
+números, não é legível na extração (p. 646). O delineamento declarado é fatorial 3 × 2, mas a Tabela 2 traz
 quatro níveis de vinagre, um grau de liberdade para temperatura e 40 observações — o que corresponde a oito
-tratamentos com cinco repetições (p. 5). O método diz "seco em estufa a 105 °C por 24 h até peso constante e
-45% de umidade" (p. 2) — peso constante e 45% de umidade não combinam. O resumo diz análise "por métodos
-gravimétricos", e o item 2.3 descreve titulometria, pHmetria e picnometria (p. 1, 4).
+tratamentos com cinco repetições (p. 645). O método diz que as amostras foram secas em estufa a 105 °C por 24 h até peso constante e chegaram a 45% de umidade (p. 642) — peso constante e 45% de umidade não combinam. O resumo diz que a análise foi por métodos gravimétricos, e o item 2.3 descreve titulometria, pHmetria e picnometria (p. 641, 644).
 
 **5.4 Pimentel.** O texto afirma que o processo "reduz significantemente a umidade do bambu" (Pimentel,
 s. d., p. 6) — sem número de umidade inicial ou final, sem corpo de prova de controle, sem protocolo. Não há
@@ -258,8 +256,8 @@ onde a fonte discorda de si mesma, o número não pode ser citado como se fosse 
 condensado de fumaça de pirólise, cuja composição muda com a madeira de origem e com a temperatura do
 forno. Beraldo e Matsuoka compraram o produto de um produtor de carvão vegetal de Santa Catarina, que usa
 "diversas espécies não especificadas de madeiras da região", e não declaram densidade, pH, teor de ácido
-acético ou metanol (Matsuoka & Beraldo, 2014, p. 3). Silva recebeu o produto pronto da Oré Brasil, sem
-caracterização (Silva, 2011, p. 65). Arsyad et al. (2020, p. 4) ao menos medem pH (**2,88 a 3,17**),
+acético ou metanol (Matsuoka & Beraldo, 2014, p. 13). Silva recebeu o produto pronto da Oré Brasil, sem
+caracterização (Silva, 2011, p. 43). Arsyad et al. (2020, p. 644) ao menos medem pH (**2,88 a 3,17**),
 densidade (**1,019 a 1,045**), fenol total (**13,52% a 22,98%**) e acidez total (**8,33% a 12,37%**) — mas
 não identificam compostos. Sem essa caracterização, o resultado de um banho não se transporta para outro:
 não se sabe se é o mesmo produto.
@@ -270,8 +268,7 @@ favor do tratamento sustentável é ambiental; enquanto o resíduo não é medid
 na origem do insumo, não no que o processo devolve. A peça irmã sobre tratamento químico reúne o quadro
 normativo e o destino do resíduo.
 
-**6.3 Nem todo bi-óleo é sem biocida.** O próprio método de Pimentel diz que, "como a intenção da segunda
-fase é o tratamento do bambu, o óleo pode ser adicionado junto com algum tipo de pesticida" (Pimentel,
+**6.3 Nem todo bi-óleo é sem biocida.** O próprio método de Pimentel diz que, "como a intenção dessa segunda fase é o tratamento do bambu, o óleo pode ser adicionado junto com algum tipo de pesticida" (Pimentel,
 s. d., p. 3). Quem buscar tratamento sem aditivo tóxico precisa ler essa ressalva: o método descrito não
 fecha a porta para o biocida.
 
@@ -286,21 +283,24 @@ exposição do aplicador.
 
 - Os quatro processos são executáveis em bancada, com equipamento simples e à pressão atmosférica; o de
   bi-óleo, sem autoclave nem vácuo aplicado (Pimentel, s. d., p. 3); o de vinagre, com um forno de
-  laboratório (Arsyad et al., 2020, p. 2).
-- O resultado brasileiro é nulo: em 16 e em 20 semanas, os tratamentos não se separaram da testemunha
-  (Matsuoka & Beraldo, 2014, p. 7; Silva, 2011, p. 75, 84).
+  laboratório (Arsyad et al., 2020, p. 642).
+- O resultado brasileiro é nulo quanto à preservação: em Beraldo, a testemunha não perdeu massa em 16
+  semanas, como nenhum tratamento (Matsuoka & Beraldo, 2014, p. 17) — a concentração teve efeito estatístico
+  sobre Em0 e o tempo sobre Em0 e MOR, mas nenhuma peça perdeu massa; em Silva, nenhuma diluição se separou da
+  testemunha na classificação visual nem na VPU (Silva, 2011, p. 53, 62), embora o teste de Tukey tenha
+  separado grupos tratados entre si.
 - A única evidência positiva foi obtida em madeira de seringueira, contra cupim subterrâneo, com vinagre não
-  diluído (Arsyad et al., 2020, p. 2, 7).
+  diluído (Arsyad et al., 2020, p. 642, 647).
 - No ensaio de cupim, o que decidiu a mortalidade foi a espécie de bambu que gerou o vinagre, não a
-  temperatura de pirólise (Arsyad et al., 2020, p. 5).
-- O nó do colmo concentrou a entrada da broca: **10** das **11** penetrações (Silva, 2011, p. 95).
+  temperatura de pirólise (Arsyad et al., 2020, p. 645).
+- O nó do colmo concentrou a entrada da broca: **10** das **11** penetrações (Silva, 2011, p. 73).
 - A trinca é o modo de falha do banho quente em peça úmida: três das seis amostras de compressão aos 7
   minutos (Pimentel, s. d., p. 5).
 
 **7.2 O que não se pode afirmar.**
 
 - Que o ácido pirolenhoso preserva o bambu contra fungos ou brocas; os ensaios não separaram tratamento de
-  testemunha.
+  testemunha na perda de massa, na classificação visual nem na VPU.
 - Que o vinagre de bambu preserva o bambu; o ensaio positivo é em seringueira.
 - Que a temperatura de pirólise, sozinha, define a qualidade do vinagre; a variável que decidiu foi a
   matéria-prima.
@@ -320,9 +320,9 @@ exposição do aplicador.
 5. **Comparação com preservante industrial.** Não há, na mesma base de cálculo.
 6. **Resíduo do banho e exposição do aplicador.** Não medidos por nenhuma das quatro.
 7. **Identidade do material.** Idade do colmo, posição de retirada e data de corte não constam em Silva
-   (p. 95); a espécie das taliscas não é declarada em Beraldo (p. 3).
+   (p. 73); a espécie das taliscas não é declarada em Beraldo (p. 13).
 8. **Concentração letal.** Arsyad et al. não calculam CL50 nem CL90; a correspondência entre fenol total e
-   mortalidade é associação entre seis vinagres, não curva de dose (p. 6).
+   mortalidade é associação entre seis vinagres, não curva de dose (p. 646).
 
 **7.4 Como se fecharia a conta.** Um ensaio que fechasse a lacuna precisaria: declarar espécie, idade e
 posição do colmo; caracterizar o agente (pH, densidade, acidez, fenol, e de preferência os compostos);
@@ -347,11 +347,11 @@ ativo. Nas obras de Beraldo e de Silva, o produto foi aplicado diluído em água
 
 **Vinagre de bambu pirolisado** é o mesmo tipo de condensado, feito com colmos de bambu a 300 °C ou 400 °C.
 O artigo indonésio o caracteriza por pH, densidade, fenol total e acidez total — e não identifica seus
-componentes (Arsyad et al., 2020, p. 4).
+componentes (Arsyad et al., 2020, p. 644).
 
 **Bi-óleo**, no relatório da PUC-Rio, é óleo vegetal usado como meio de transferência de calor em dois
 banhos: óleo de colza quente e, depois, óleo de linhaça à temperatura ambiente. O texto não o define
-quimicamente; diz de onde vem o processo — um método francês de tratamento "bi-oleotérmico" — e descreve o
+quimicamente; diz de onde vem o processo — um método francês de tratamento bi-oleothermal — e descreve o
 que o banho faz (Pimentel, s. d., p. 3).
 
 ### 8.2 Os organismos
@@ -372,22 +372,25 @@ diferença entre ele e a testemunha. Um ensaio em que a testemunha não adoece n
 
 **Perda de massa** é a diferença de peso da peça antes e depois do ensaio, em porcentagem. É uma medida
 indireta do que o organismo consumiu. Ela só é confiável se a umidade for controlada: o bambu absorve água
-do ar, e o ganho de massa por umidade pode esconder a perda por ataque (Silva, 2011, p. 98).
+do ar, e o ganho de massa por umidade pode esconder a perda por ataque (Silva, 2011, p. 76).
 
 **VPU** é a velocidade do pulso ultrassônico: o tempo que um som leva para atravessar a peça. Madeira
 atacada tende a conduzir o som mais devagar. No ensaio de Silva, a queda medida em 20 semanas foi de
-1,70%, e o próprio autor conclui que a técnica não se mostrou eficaz naquele prazo (p. 96).
+1,70%, e o próprio autor conclui que a técnica não se mostrou eficaz naquele prazo (p. 74).
 
 **Em0** é o módulo de elasticidade — a rigidez do material — obtido no ensaio de flexão estática; mede o
 quanto a peça enverga antes de quebrar. **MOR** é o módulo de ruptura: a tensão em que a peça quebra.
 Ambos são propriedades mecânicas, medidas em gigapascal (GPa) e megapascal (MPa), respectivamente.
+
+**CL50** e **CL90** são a concentração letal para 50% e para 90% do grupo de insetos expostos, num
+prazo determinado; Arsyad et al. não as calculam (p. 646).
 
 **Retenção** é a massa de produto que fica presa na peça, por unidade de volume (kg/m³) ou de massa. Diz
 quanto preservante a peça carrega de fato — e é o número que falta em três das quatro obras.
 
 **Classe de resistência** é a nota que uma norma dá à madeira depois do ensaio de ataque: a norma indonésia
 **SNI 7207-2014** vai da classe I (mais resistente) à classe V (muito pouco resistente). No ensaio de
-Arsyad et al., a madeira não tratada ficou em V e a tratada em II (2020, p. 7).
+Arsyad et al., a madeira não tratada ficou em V e a tratada em II (2020, p. 647).
 
 ### 8.4 A conta estatística
 
@@ -410,7 +413,7 @@ observado; R² = 0,08, apenas 8%.
 **UNICAMP** — Universidade Estadual de Campinas; **FEAGRI** é a sua Faculdade de Engenharia Agrícola.
 **PUC-Rio** — Pontifícia Universidade Católica do Rio de Janeiro. **BLC** — bambu laminado colado: peças
 feitas de taliscas de bambu coladas entre si; é o produto de onde vêm as taliscas dos ensaios de Beraldo e
-de Silva. **BambuSC** e **UFSC** aparecem como parceiras do fornecimento de material a Silva (2011, p. 59).
+de Silva. **BambuSC** e **UFSC** aparecem como parceiras do fornecimento de material a Silva (2011, p. 37).
 **SNI** — Standar Nasional Indonesia, a norma nacional da Indonésia. **DOI** — identificador de objeto
 digital, o código que localiza um artigo.
 
