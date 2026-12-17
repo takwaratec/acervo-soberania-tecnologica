@@ -262,7 +262,7 @@ footer {{ font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; fo
 <main>
 <h1 id="abertura">{H.escape(titulo)}</h1>
 <p class="lead">{H.escape(subtitulo)}</p>
-<div class="chips"><span class="alerta">Em revisão documental · não homologado</span><span>{len(refs)} referências</span><span>{n_pal} palavras</span></div>
+<div class="chips"><span>{len(refs)} referências</span><span>{n_pal} palavras</span></div>
 {chr(10).join(html_corpo)}
 </main></div>
 <script>
@@ -289,7 +289,8 @@ footer {{ font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; fo
 
 BASTIDOR = ["PDF", "custód", "hash", "sha256", "gate", "binário", "Markdown", "versão anterior",
             "fonte da verdade", "truncad", "extraç", "BAM-", "ficha-", "Uxx", "{{[", "bastidor",
-            "prévia", "auditoria", "manifesto", "commit", "frente MTCC", "andaime", "conferência de ficha"]
+            "prévia", "auditoria", "manifesto", "commit", "frente MTCC", "andaime", "conferência de ficha",
+            "governança", "não homologado", "em revisão"]
 
 
 def validar_falhas(doc, med):
@@ -361,7 +362,7 @@ def validar_falhas(doc, med):
     v.feed(doc)
     chk("13. estrutura HTML", not (v.e or v.p), f"fecha-errado={len(v.e)} abertas={len(v.p)}")
 
-    chk("14. estado em revisão", "não homologado" in doc, "etiqueta da capa")
+    chk("14. sem tarja editorial nem de estado", not re.search(r"não homologado|em revisão|revisão documental", doc, re.I), "capa limpa")
 
     print(f"\n  seções: {med['secoes']} | citações: {med['citacoes']} | referências: {med['refs']} | "
           f"palavras: {med['palavras']:,} | {os.path.getsize(SAIDA):,} bytes")
@@ -387,7 +388,7 @@ def self_test():
         ("bastidor", "12.", doc.replace("</main>", "<p>andaime de bastidor da frente</p></main>", 1), med),
         ("truncagem de extração", "12.", doc.replace("</main>", "<p>a tabela saiu truncada na extração</p></main>", 1), med),
         ("tag órfã", "13.", doc.replace("</main>", "<p><section></main>", 1), med),
-        ("estado homologado", "14.", doc.replace("não homologado", "homologado"), med),
+        ("tarja de estado", "14.", doc.replace("</main>", "<p>não homologado</p></main>", 1), med),
     ]
     base = validar_falhas(doc, med)
     print(f"\n  base: {len(base)} falha(s)" + (f" — {base}" if base else " (nenhuma)"))
