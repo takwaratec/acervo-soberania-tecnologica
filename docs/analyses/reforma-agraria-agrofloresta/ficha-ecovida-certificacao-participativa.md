@@ -14,7 +14,7 @@ fonte_primaria: "Rede Ecovida de Agroecologia — Certificação participativa (
 pacote_privado: "mtcc-reforma-agraria-rastreamento-20261217"
 motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1)"
 identificador: "FICHA-R4-ecovida-certificacao-participativa"
-selo_id: "0f145ab296f0323d477066ff29ca4502699c6e144209de8db444513ec387a8a5"
+selo_id: "f9d9e18849181b5948acdec6bf93856f89b0dfb3b24139319ac20b2cf3ac1886"
 selo_documento: "SELO_ecovida-certificacao-participativa.pdf.json"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
 ---
@@ -40,6 +40,6 @@ Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` co
 
 ## Registro do motor (MTCC R38)
 
-Lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1`, documento `ecovida-certificacao-participativa.pdf`, 48 páginas, 1331 blocos, 388 âncoras de corpo. Unidades: **2 ACEITA**, 370 REVISAR, 16 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_ecovida-certificacao-participativa.pdf.json` (delivery_id `0f145ab296f0323d477066ff29ca4502699c6e144209de8db444513ec387a8a5`).
+Lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1`, documento `ecovida-certificacao-participativa.pdf`, 48 páginas, 1331 blocos, 388 âncoras de corpo. Unidades: **2 ACEITA**, 370 REVISAR, 16 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_ecovida-certificacao-participativa.pdf.json` (delivery_id `f9d9e18849181b5948acdec6bf93856f89b0dfb3b24139319ac20b2cf3ac1886`).
 
 Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-reforma-agraria-rastreamento-20261217/fontes/ecovida-certificacao-participativa/original.pdf`; sha256 do PDF `af1111a8c8538b559dd9bd6426b9a3234ba72f82e8b3a08d7bf8a8971f5b9e51`.

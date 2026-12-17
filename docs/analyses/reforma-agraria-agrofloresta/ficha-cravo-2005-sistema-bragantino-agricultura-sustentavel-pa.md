@@ -14,7 +14,7 @@ fonte_primaria: "CRAVO, M. da S.; CORTELETTI, J.; NOGUEIRA, O. L.; SMYTH, T. J.;
 pacote_privado: "mtcc-reforma-agraria-rastreamento-20261217"
 motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1)"
 identificador: "FICHA-R4-cravo-2005-sistema-bragantino-agricultura-sustentavel-pa"
-selo_id: "41e38524335466d9061aa279400e58ad7133e30f73c5fe6fbfa046035fe8e53b"
+selo_id: "bb7c34bc2b1fae84da313cb5dbc1e7e2af3fd720fdca6059888204b998f291e4"
 selo_documento: "SELO_cravo-2005-sistema-bragantino-agricultura-sustentavel-pa.pdf.json"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
 ---
@@ -40,6 +40,6 @@ Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` co
 
 ## Registro do motor (MTCC R38)
 
-Lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1`, documento `cravo-2005-sistema-bragantino-agricultura-sustentavel-pa.pdf`, 2 páginas, 51 blocos, 21 âncoras de corpo. Unidades: **0 ACEITA**, 18 REVISAR, 3 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_cravo-2005-sistema-bragantino-agricultura-sustentavel-pa.pdf.json` (delivery_id `41e38524335466d9061aa279400e58ad7133e30f73c5fe6fbfa046035fe8e53b`).
+Lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1`, documento `cravo-2005-sistema-bragantino-agricultura-sustentavel-pa.pdf`, 2 páginas, 51 blocos, 21 âncoras de corpo. Unidades: **0 ACEITA**, 18 REVISAR, 3 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_cravo-2005-sistema-bragantino-agricultura-sustentavel-pa.pdf.json` (delivery_id `bb7c34bc2b1fae84da313cb5dbc1e7e2af3fd720fdca6059888204b998f291e4`).
 
 Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-reforma-agraria-rastreamento-20261217/fontes/cravo-2005-sistema-bragantino-agricultura-sustentavel-pa/original.pdf`; sha256 do PDF `49a4711b31186ed5ee364e02b66b988acd9838388e9184b301f1b7a4e489a8b9`.

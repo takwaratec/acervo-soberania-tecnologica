@@ -14,7 +14,7 @@ fonte_primaria: "Pontes Pereira (2019) — Mutirão de práticas agroecológicas
 pacote_privado: "mtcc-reforma-agraria-rastreamento-20261217"
 motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1)"
 identificador: "FICHA-R4-pontes-pereira-2019-mutirao-agroecologia-vale-ribeira"
-selo_id: "84c55b7d7c248fbd013c8b79384694d3590b49cf2c89ccfa3ca1ad1db2893522"
+selo_id: "dc953ccb41e741507d8126b7c53a40d71b233e3be3900b337d618a991087b837"
 selo_documento: "SELO_pontes-pereira-2019-mutirao-agroecologia-vale-ribeira.pdf.json"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
 ---
@@ -40,6 +40,6 @@ Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` co
 
 ## Registro do motor (MTCC R38)
 
-Lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1`, documento `pontes-pereira-2019-mutirao-agroecologia-vale-ribeira.pdf`, 28 páginas, 203 blocos, 118 âncoras de corpo. Unidades: **7 ACEITA**, 97 REVISAR, 14 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_pontes-pereira-2019-mutirao-agroecologia-vale-ribeira.pdf.json` (delivery_id `84c55b7d7c248fbd013c8b79384694d3590b49cf2c89ccfa3ca1ad1db2893522`).
+Lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1`, documento `pontes-pereira-2019-mutirao-agroecologia-vale-ribeira.pdf`, 28 páginas, 203 blocos, 118 âncoras de corpo. Unidades: **7 ACEITA**, 97 REVISAR, 14 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_pontes-pereira-2019-mutirao-agroecologia-vale-ribeira.pdf.json` (delivery_id `dc953ccb41e741507d8126b7c53a40d71b233e3be3900b337d618a991087b837`).
 
 Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-reforma-agraria-rastreamento-20261217/fontes/pontes-pereira-2019-mutirao-agroecologia-vale-ribeira/original.pdf`; sha256 do PDF `3bd8c05b33336fdcf1353ed6a1c0f3760edf70beba0323cf186ec28f5a4a7598`.

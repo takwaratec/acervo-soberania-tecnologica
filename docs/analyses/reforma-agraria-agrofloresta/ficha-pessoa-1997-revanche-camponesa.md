@@ -14,7 +14,7 @@ fonte_primaria: "A revanche camponesa: cotidiano e história em assentamentos de
 pacote_privado: "mtcc-reforma-agraria-rastreamento-20261217"
 motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1)"
 identificador: "FICHA-R4-pessoa-1997-revanche-camponesa"
-selo_id: "8ae53681b4a6c2ce4fbad12cdbfe7f025bd1e306ee5d4e13689bf8c54e2e2670"
+selo_id: "9eb9b67480ab6422afbee6d3ba88f653c9310b072cc26b3ff21ac481f5e6a3a4"
 selo_documento: "SELO_pessoa-1997-revanche-camponesa.pdf.json"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
 ---
@@ -40,6 +40,6 @@ Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` co
 
 ## Registro do motor (MTCC R38)
 
-Lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1`, documento `pessoa-1997-revanche-camponesa.pdf`, 187 páginas, 4731 blocos, 3704 âncoras de corpo. Unidades: **29 ACEITA**, 3549 REVISAR, 126 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_pessoa-1997-revanche-camponesa.pdf.json` (delivery_id `8ae53681b4a6c2ce4fbad12cdbfe7f025bd1e306ee5d4e13689bf8c54e2e2670`).
+Lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1`, documento `pessoa-1997-revanche-camponesa.pdf`, 187 páginas, 4731 blocos, 3704 âncoras de corpo. Unidades: **29 ACEITA**, 3549 REVISAR, 126 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_pessoa-1997-revanche-camponesa.pdf.json` (delivery_id `9eb9b67480ab6422afbee6d3ba88f653c9310b072cc26b3ff21ac481f5e6a3a4`).
 
 Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-reforma-agraria-rastreamento-20261217/fontes/pessoa-1997-revanche-camponesa/original.pdf`; sha256 do PDF `c2f864b964a4a5b29d1e6f0d3718c683be493ccaa7c9a22184c7b9bd276b09bc`.

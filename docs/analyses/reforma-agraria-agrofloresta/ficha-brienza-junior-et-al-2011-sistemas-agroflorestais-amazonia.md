@@ -14,7 +14,7 @@ fonte_primaria: "Brienza Júnior et al. — Sistemas Agroflorestais na Amazônia
 pacote_privado: "mtcc-reforma-agraria-rastreamento-20261217"
 motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1)"
 identificador: "FICHA-R4-brienza-junior-et-al-2011-sistemas-agroflorestais-amazonia"
-selo_id: "f5ef41e16123569fdc9234e722ffeed6d11c3ac94dba92c19f1826e690a29381"
+selo_id: "93be10a58491a3f5370e79bf1f802bdde1be38a1aa2304fb23c9f4509b7645c3"
 selo_documento: "SELO_brienza-junior-et-al-2011-sistemas-agroflorestais-amazonia.pdf.json"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
 ---
@@ -40,6 +40,6 @@ Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` co
 
 ## Registro do motor (MTCC R38)
 
-Lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1`, documento `brienza-junior-et-al-2011-sistemas-agroflorestais-amazonia.pdf`, 10 páginas, 170 blocos, 67 âncoras de corpo. Unidades: **2 ACEITA**, 47 REVISAR, 18 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_brienza-junior-et-al-2011-sistemas-agroflorestais-amazonia.pdf.json` (delivery_id `f5ef41e16123569fdc9234e722ffeed6d11c3ac94dba92c19f1826e690a29381`).
+Lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1`, documento `brienza-junior-et-al-2011-sistemas-agroflorestais-amazonia.pdf`, 10 páginas, 170 blocos, 67 âncoras de corpo. Unidades: **2 ACEITA**, 47 REVISAR, 18 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_brienza-junior-et-al-2011-sistemas-agroflorestais-amazonia.pdf.json` (delivery_id `93be10a58491a3f5370e79bf1f802bdde1be38a1aa2304fb23c9f4509b7645c3`).
 
 Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-reforma-agraria-rastreamento-20261217/fontes/brienza-junior-et-al-2011-sistemas-agroflorestais-amazonia/original.pdf`; sha256 do PDF `2cebac53eb3503c40bb5d0cabc2b440c1b340ffbbac0cecbd6f7b55eb412ad47`.

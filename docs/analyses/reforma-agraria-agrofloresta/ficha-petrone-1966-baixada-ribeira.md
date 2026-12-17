@@ -14,7 +14,7 @@ fonte_primaria: "Petrone (1966) — A Baixada do Ribeira: estudo de geografia hu
 pacote_privado: "mtcc-reforma-agraria-rastreamento-20261217"
 motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1)"
 identificador: "FICHA-R4-petrone-1966-baixada-ribeira"
-selo_id: "ada189ede7f65338e9ae6dbae47896a9324795989c0b3c00636904aa99a612f1"
+selo_id: "1acc855016c0c7e20c1d13f3346dcf6d3617460ea726814fa151d807456fb6e9"
 selo_documento: "SELO_petrone-1966-baixada-ribeira.pdf.json"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
 ---
@@ -40,6 +40,6 @@ Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` co
 
 ## Registro do motor (MTCC R38)
 
-Lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1`, documento `petrone-1966-baixada-ribeira.pdf`, 432 páginas, 6226 blocos, 4024 âncoras de corpo. Unidades: **123 ACEITA**, 3625 REVISAR, 276 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_petrone-1966-baixada-ribeira.pdf.json` (delivery_id `ada189ede7f65338e9ae6dbae47896a9324795989c0b3c00636904aa99a612f1`).
+Lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1`, documento `petrone-1966-baixada-ribeira.pdf`, 432 páginas, 6226 blocos, 4024 âncoras de corpo. Unidades: **123 ACEITA**, 3625 REVISAR, 276 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_petrone-1966-baixada-ribeira.pdf.json` (delivery_id `1acc855016c0c7e20c1d13f3346dcf6d3617460ea726814fa151d807456fb6e9`).
 
 Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-reforma-agraria-rastreamento-20261217/fontes/petrone-1966-baixada-ribeira/original.pdf`; sha256 do PDF `30d2269a690b8682869afe54bc13a28a3b75a09b29796426b14da86fc205d6d5`.

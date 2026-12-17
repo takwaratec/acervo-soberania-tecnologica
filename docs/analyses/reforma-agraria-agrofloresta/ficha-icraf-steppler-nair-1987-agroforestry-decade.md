@@ -14,7 +14,7 @@ fonte_primaria: "Steppler & Nair (1987) — Agroforestry a Decade of Development
 pacote_privado: "mtcc-reforma-agraria-rastreamento-20261217"
 motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1)"
 identificador: "FICHA-R4-icraf-steppler-nair-1987-agroforestry-decade"
-selo_id: "ad4ba40f4c38080af882ad39d4c8bbadd3036a77bb2d14ed56bb182133498654"
+selo_id: "9f5bc740fc504fee0eb8e431043330825469a5a258badb7884c71c8dfd99d579"
 selo_documento: "SELO_icraf-steppler-nair-1987-agroforestry-decade.pdf.json"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
 ---
@@ -40,6 +40,6 @@ Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` co
 
 ## Registro do motor (MTCC R38)
 
-Lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1`, documento `icraf-steppler-nair-1987-agroforestry-decade.pdf`, 345 páginas, 4423 blocos, 2418 âncoras de corpo. Unidades: **273 ACEITA**, 1870 REVISAR, 275 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_icraf-steppler-nair-1987-agroforestry-decade.pdf.json` (delivery_id `ad4ba40f4c38080af882ad39d4c8bbadd3036a77bb2d14ed56bb182133498654`).
+Lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1`, documento `icraf-steppler-nair-1987-agroforestry-decade.pdf`, 345 páginas, 4423 blocos, 2418 âncoras de corpo. Unidades: **273 ACEITA**, 1870 REVISAR, 275 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_icraf-steppler-nair-1987-agroforestry-decade.pdf.json` (delivery_id `9f5bc740fc504fee0eb8e431043330825469a5a258badb7884c71c8dfd99d579`).
 
 Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-reforma-agraria-rastreamento-20261217/fontes/icraf-steppler-nair-1987-agroforestry-decade/original.pdf`; sha256 do PDF `c00db6a6cdc7ad997ac5316faaba26e352da32e3a65df1be486a6286f54ec92d`.

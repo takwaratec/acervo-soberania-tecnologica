@@ -14,7 +14,7 @@ fonte_primaria: "Oliveira Neto et al. (2022) — Sistemas agroflorestais associa
 pacote_privado: "mtcc-reforma-agraria-rastreamento-20261217"
 motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1)"
 identificador: "FICHA-R4-tome-acu-oliveira-neto-et-al-2022-regeneracao-natural"
-selo_id: "f04acdc176c4c4fb8a8e8cf3c23bd77f43b6ac55e520abcc8d971b6333044fca"
+selo_id: "e1cd9b37458099682486a7c1c5b74264b254d67c183e87ce3a989316e4e7ef8a"
 selo_documento: "SELO_tome-acu-oliveira-neto-et-al-2022-regeneracao-natural.pdf.json"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
 ---
@@ -40,6 +40,6 @@ Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` co
 
 ## Registro do motor (MTCC R38)
 
-Lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1`, documento `tome-acu-oliveira-neto-et-al-2022-regeneracao-natural.pdf`, 14 páginas, 185 blocos, 79 âncoras de corpo. Unidades: **9 ACEITA**, 65 REVISAR, 5 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_tome-acu-oliveira-neto-et-al-2022-regeneracao-natural.pdf.json` (delivery_id `f04acdc176c4c4fb8a8e8cf3c23bd77f43b6ac55e520abcc8d971b6333044fca`).
+Lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1`, documento `tome-acu-oliveira-neto-et-al-2022-regeneracao-natural.pdf`, 14 páginas, 185 blocos, 79 âncoras de corpo. Unidades: **9 ACEITA**, 65 REVISAR, 5 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_tome-acu-oliveira-neto-et-al-2022-regeneracao-natural.pdf.json` (delivery_id `e1cd9b37458099682486a7c1c5b74264b254d67c183e87ce3a989316e4e7ef8a`).
 
 Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-reforma-agraria-rastreamento-20261217/fontes/tome-acu-oliveira-neto-et-al-2022-regeneracao-natural/original.pdf`; sha256 do PDF `75ddd4594ed6cf4b688bfdc66224f77b4fbc10d7f7f5436ce1491b010e6c219e`.

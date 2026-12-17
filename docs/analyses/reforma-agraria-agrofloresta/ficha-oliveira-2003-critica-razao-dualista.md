@@ -14,7 +14,7 @@ fonte_primaria: "Crítica à Razão Dualista / O Ornitorrinco (Oliveira, 2003) �
 pacote_privado: "mtcc-reforma-agraria-rastreamento-20261217"
 motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1)"
 identificador: "FICHA-R4-oliveira-2003-critica-razao-dualista"
-selo_id: "f741d2110703e8e901517345f5679d3c1e96b8f96505ede294a3d62069b243c7"
+selo_id: "ad401d6fd65c49cc0b6d70e2f3ccc297a83e6563172ffe698437216e448f5eba"
 selo_documento: "SELO_oliveira-2003-critica-razao-dualista.pdf.json"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
 ---
@@ -40,6 +40,6 @@ Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` co
 
 ## Registro do motor (MTCC R38)
 
-Lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1`, documento `oliveira-2003-critica-razao-dualista.pdf`, 143 páginas, 790 blocos, 374 âncoras de corpo. Unidades: **14 ACEITA**, 336 REVISAR, 24 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_oliveira-2003-critica-razao-dualista.pdf.json` (delivery_id `f741d2110703e8e901517345f5679d3c1e96b8f96505ede294a3d62069b243c7`).
+Lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1`, documento `oliveira-2003-critica-razao-dualista.pdf`, 143 páginas, 790 blocos, 374 âncoras de corpo. Unidades: **14 ACEITA**, 336 REVISAR, 24 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_oliveira-2003-critica-razao-dualista.pdf.json` (delivery_id `ad401d6fd65c49cc0b6d70e2f3ccc297a83e6563172ffe698437216e448f5eba`).
 
 Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-reforma-agraria-rastreamento-20261217/fontes/oliveira-2003-critica-razao-dualista/original.pdf`; sha256 do PDF `ffb6f812cb523ffefd1545099a179a867b3b99599eae2050e3fc2a40a51d37cd`.

@@ -14,7 +14,7 @@ fonte_primaria: "Brancher (2010) — Estoque e ciclagem de carbono de sistemas a
 pacote_privado: "mtcc-reforma-agraria-rastreamento-20261217"
 motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1)"
 identificador: "FICHA-R4-tome-acu-brancher-2010-carbono"
-selo_id: "7308b0546cacf98a3d58514e4583c67e91a4cb2f4744fb911059a4b032d1ff2d"
+selo_id: "57a0c2df8237d53ca2ab50f77d2d726b12301602753f2521fb9979239ff5036b"
 selo_documento: "SELO_tome-acu-brancher-2010-carbono.pdf.json"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
 ---
@@ -40,6 +40,6 @@ Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` co
 
 ## Registro do motor (MTCC R38)
 
-Lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1`, documento `tome-acu-brancher-2010-carbono.pdf`, 55 páginas, 1070 blocos, 630 âncoras de corpo. Unidades: **12 ACEITA**, 598 REVISAR, 20 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_tome-acu-brancher-2010-carbono.pdf.json` (delivery_id `7308b0546cacf98a3d58514e4583c67e91a4cb2f4744fb911059a4b032d1ff2d`).
+Lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1`, documento `tome-acu-brancher-2010-carbono.pdf`, 55 páginas, 1070 blocos, 630 âncoras de corpo. Unidades: **12 ACEITA**, 598 REVISAR, 20 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_tome-acu-brancher-2010-carbono.pdf.json` (delivery_id `57a0c2df8237d53ca2ab50f77d2d726b12301602753f2521fb9979239ff5036b`).
 
 Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-reforma-agraria-rastreamento-20261217/fontes/tome-acu-brancher-2010-carbono/original.pdf`; sha256 do PDF `b9ebdba3ac9f5c72323d6d341eadfadaa9e2ed2e2819dfe27819c09f232f7a4f`.

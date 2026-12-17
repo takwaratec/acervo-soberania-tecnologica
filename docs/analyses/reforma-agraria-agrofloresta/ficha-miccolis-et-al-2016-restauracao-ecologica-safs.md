@@ -14,7 +14,7 @@ fonte_primaria: "Restauração Ecológica com Sistemas Agroflorestais (Miccolis 
 pacote_privado: "mtcc-reforma-agraria-rastreamento-20261217"
 motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1)"
 identificador: "FICHA-R4-miccolis-et-al-2016-restauracao-ecologica-safs"
-selo_id: "2253aff0df9e4c8fc8c4c39775507274dcd53d92554d54ee6b22b8f67804d928"
+selo_id: "c226ecf2e105fb4c679275bc0b0577ecc73693618764c3700c69145327f12126"
 selo_documento: "SELO_miccolis-et-al-2016-restauracao-ecologica-safs.pdf.json"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
 ---
@@ -40,6 +40,6 @@ Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` co
 
 ## Registro do motor (MTCC R38)
 
-Lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1`, documento `miccolis-et-al-2016-restauracao-ecologica-safs.pdf`, 266 páginas, 2739 blocos, 1289 âncoras de corpo. Unidades: **21 ACEITA**, 1230 REVISAR, 38 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_miccolis-et-al-2016-restauracao-ecologica-safs.pdf.json` (delivery_id `2253aff0df9e4c8fc8c4c39775507274dcd53d92554d54ee6b22b8f67804d928`).
+Lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1`, documento `miccolis-et-al-2016-restauracao-ecologica-safs.pdf`, 266 páginas, 2739 blocos, 1289 âncoras de corpo. Unidades: **21 ACEITA**, 1230 REVISAR, 38 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_miccolis-et-al-2016-restauracao-ecologica-safs.pdf.json` (delivery_id `c226ecf2e105fb4c679275bc0b0577ecc73693618764c3700c69145327f12126`).
 
 Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-reforma-agraria-rastreamento-20261217/fontes/miccolis-et-al-2016-restauracao-ecologica-safs/original.pdf`; sha256 do PDF `2803d40a79d7e92e5a9da662f82270295ed0f0efa2dc6ed252f0615bf68e417f`.

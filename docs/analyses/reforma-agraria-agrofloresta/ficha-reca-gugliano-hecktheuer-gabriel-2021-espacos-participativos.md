@@ -14,7 +14,7 @@ fonte_primaria: "Gugliano, Hecktheuer & Gabriel (2021) — Espaços participativ
 pacote_privado: "mtcc-reforma-agraria-rastreamento-20261217"
 motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1)"
 identificador: "FICHA-R4-reca-gugliano-hecktheuer-gabriel-2021-espacos-participativos"
-selo_id: "fffacaf73bccebd695d3f45a897e88016e8f4da2717e78c8e7e4ea0849b3f70b"
+selo_id: "df0b80a37ff7bb37f89d36819034b8528eb34a046b7814fad1217a44bf45d758"
 selo_documento: "SELO_reca-gugliano-hecktheuer-gabriel-2021-espacos-participativos.pdf.json"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
 ---
@@ -40,6 +40,6 @@ Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` co
 
 ## Registro do motor (MTCC R38)
 
-Lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1`, documento `reca-gugliano-hecktheuer-gabriel-2021-espacos-participativos.pdf`, 19 páginas, 559 blocos, 404 âncoras de corpo. Unidades: **11 ACEITA**, 379 REVISAR, 14 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_reca-gugliano-hecktheuer-gabriel-2021-espacos-participativos.pdf.json` (delivery_id `fffacaf73bccebd695d3f45a897e88016e8f4da2717e78c8e7e4ea0849b3f70b`).
+Lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1`, documento `reca-gugliano-hecktheuer-gabriel-2021-espacos-participativos.pdf`, 19 páginas, 559 blocos, 404 âncoras de corpo. Unidades: **11 ACEITA**, 379 REVISAR, 14 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_reca-gugliano-hecktheuer-gabriel-2021-espacos-participativos.pdf.json` (delivery_id `df0b80a37ff7bb37f89d36819034b8528eb34a046b7814fad1217a44bf45d758`).
 
 Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-reforma-agraria-rastreamento-20261217/fontes/reca-gugliano-hecktheuer-gabriel-2021-espacos-participativos/original.pdf`; sha256 do PDF `08fc63b32708cc97318a237cbad71dc43bae9831a3daad7807e63d12cebf212a`.

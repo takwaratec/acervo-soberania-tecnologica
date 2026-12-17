@@ -14,7 +14,7 @@ fonte_primaria: "Barros & Homma (2009) — Percepção dos agricultores nipo-bra
 pacote_privado: "mtcc-reforma-agraria-rastreamento-20261217"
 motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1)"
 identificador: "FICHA-R4-tome-acu-barros-homma-2009-percepcao"
-selo_id: "9775a494c3761b35178e59bb531cc6107076e94bf5feeac1d2afa97dc506fd0e"
+selo_id: "2917ff7efac77fbad32e99afc98e1e4e5bb9bf2d246f00de72f44a640795ae0a"
 selo_documento: "SELO_tome-acu-barros-homma-2009-percepcao.pdf.json"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
 ---
@@ -40,6 +40,6 @@ Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` co
 
 ## Registro do motor (MTCC R38)
 
-Lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1`, documento `tome-acu-barros-homma-2009-percepcao.pdf`, 5 páginas, 12 blocos, 9 âncoras de corpo. Unidades: **1 ACEITA**, 5 REVISAR, 3 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_tome-acu-barros-homma-2009-percepcao.pdf.json` (delivery_id `9775a494c3761b35178e59bb531cc6107076e94bf5feeac1d2afa97dc506fd0e`).
+Lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1`, documento `tome-acu-barros-homma-2009-percepcao.pdf`, 5 páginas, 12 blocos, 9 âncoras de corpo. Unidades: **1 ACEITA**, 5 REVISAR, 3 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_tome-acu-barros-homma-2009-percepcao.pdf.json` (delivery_id `2917ff7efac77fbad32e99afc98e1e4e5bb9bf2d246f00de72f44a640795ae0a`).
 
 Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-reforma-agraria-rastreamento-20261217/fontes/tome-acu-barros-homma-2009-percepcao/original.pdf`; sha256 do PDF `1d55ab89f9347cec0f434a33687886cfd6bc18f684d31b7dd179fb72fe9a91e6`.

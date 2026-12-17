@@ -14,7 +14,7 @@ fonte_primaria: "USP — A pecuária e os SAFs no Projeto RECA (s.d.) — 127 p.
 pacote_privado: "mtcc-reforma-agraria-rastreamento-20261217"
 motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1)"
 identificador: "FICHA-R4-reca-usp-pecuaria-safs"
-selo_id: "ad7e001bdfc90ba05bf8f5d71c7b6ca1b9e9462aa684047c2eab7c02fe7a3a19"
+selo_id: "a271c38f57fc79823fc7657efe582698f50c2ae14eab4b981387f1f5c4921787"
 selo_documento: "SELO_reca-usp-pecuaria-safs.pdf.json"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
 ---
@@ -40,6 +40,6 @@ Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` co
 
 ## Registro do motor (MTCC R38)
 
-Lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1`, documento `reca-usp-pecuaria-safs.pdf`, 127 páginas, 3380 blocos, 2120 âncoras de corpo. Unidades: **52 ACEITA**, 1986 REVISAR, 82 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_reca-usp-pecuaria-safs.pdf.json` (delivery_id `ad7e001bdfc90ba05bf8f5d71c7b6ca1b9e9462aa684047c2eab7c02fe7a3a19`).
+Lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1`, documento `reca-usp-pecuaria-safs.pdf`, 127 páginas, 3380 blocos, 2120 âncoras de corpo. Unidades: **52 ACEITA**, 1986 REVISAR, 82 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_reca-usp-pecuaria-safs.pdf.json` (delivery_id `a271c38f57fc79823fc7657efe582698f50c2ae14eab4b981387f1f5c4921787`).
 
 Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-reforma-agraria-rastreamento-20261217/fontes/reca-usp-pecuaria-safs/original.pdf`; sha256 do PDF `8595f413975fab91a28b928f164b0a4296933d08dd77e559dca20b76c767f508`.

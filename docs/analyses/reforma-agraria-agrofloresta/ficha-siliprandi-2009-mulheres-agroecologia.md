@@ -14,7 +14,7 @@ fonte_primaria: "Siliprandi (2009) — Mulheres e agroecologia: a construção d
 pacote_privado: "mtcc-reforma-agraria-rastreamento-20261217"
 motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1)"
 identificador: "FICHA-R4-siliprandi-2009-mulheres-agroecologia"
-selo_id: "bcfa0c7a051aa59fe07494a5d842cc8dbae50213a2a929fbc76203182a93d086"
+selo_id: "27d5eb4ebf7e5ab2fb0b96001ed26792289d37419595cf69806120875e1a94ba"
 selo_documento: "SELO_siliprandi-2009-mulheres-agroecologia.pdf.json"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
 ---
@@ -40,6 +40,6 @@ Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` co
 
 ## Registro do motor (MTCC R38)
 
-Lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1`, documento `siliprandi-2009-mulheres-agroecologia.pdf`, 292 páginas, 7395 blocos, 6325 âncoras de corpo. Unidades: **54 ACEITA**, 6061 REVISAR, 210 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_siliprandi-2009-mulheres-agroecologia.pdf.json` (delivery_id `bcfa0c7a051aa59fe07494a5d842cc8dbae50213a2a929fbc76203182a93d086`).
+Lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1`, documento `siliprandi-2009-mulheres-agroecologia.pdf`, 292 páginas, 7395 blocos, 6325 âncoras de corpo. Unidades: **54 ACEITA**, 6061 REVISAR, 210 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_siliprandi-2009-mulheres-agroecologia.pdf.json` (delivery_id `27d5eb4ebf7e5ab2fb0b96001ed26792289d37419595cf69806120875e1a94ba`).
 
 Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-reforma-agraria-rastreamento-20261217/fontes/siliprandi-2009-mulheres-agroecologia/original.pdf`; sha256 do PDF `729d03a9dc40c4b5ffa52dd953d30456246d6f2224f1f757de0ffb294ea31d0a`.

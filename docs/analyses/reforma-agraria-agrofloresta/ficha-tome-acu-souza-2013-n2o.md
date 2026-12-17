@@ -14,7 +14,7 @@ fonte_primaria: "Souza (2013) — Fluxo de óxido nitroso (N2O) do solo em siste
 pacote_privado: "mtcc-reforma-agraria-rastreamento-20261217"
 motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1)"
 identificador: "FICHA-R4-tome-acu-souza-2013-n2o"
-selo_id: "d64d7c92526a2a56a54e9ac262f590ff61df420d3c0e4dd8372cc223065d2dec"
+selo_id: "8ebeeb737f26756ef65fd85d6b865f783cb51ee24180cb0460354eb8a923b74d"
 selo_documento: "SELO_tome-acu-souza-2013-n2o.pdf.json"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
 ---
@@ -40,6 +40,6 @@ Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` co
 
 ## Registro do motor (MTCC R38)
 
-Lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1`, documento `tome-acu-souza-2013-n2o.pdf`, 49 páginas, 1252 blocos, 673 âncoras de corpo. Unidades: **15 ACEITA**, 629 REVISAR, 29 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_tome-acu-souza-2013-n2o.pdf.json` (delivery_id `d64d7c92526a2a56a54e9ac262f590ff61df420d3c0e4dd8372cc223065d2dec`).
+Lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1`, documento `tome-acu-souza-2013-n2o.pdf`, 49 páginas, 1252 blocos, 673 âncoras de corpo. Unidades: **15 ACEITA**, 629 REVISAR, 29 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_tome-acu-souza-2013-n2o.pdf.json` (delivery_id `8ebeeb737f26756ef65fd85d6b865f783cb51ee24180cb0460354eb8a923b74d`).
 
 Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-reforma-agraria-rastreamento-20261217/fontes/tome-acu-souza-2013-n2o/original.pdf`; sha256 do PDF `e1767e5b2d2045b52b1af3e4e3f94360dc98f66e8eb0da850b6816bbaa112021`.

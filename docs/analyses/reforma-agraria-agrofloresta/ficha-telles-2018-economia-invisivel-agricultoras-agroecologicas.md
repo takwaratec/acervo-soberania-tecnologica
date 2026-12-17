@@ -14,7 +14,7 @@ fonte_primaria: "Telles (2018) — Desvelando a economia invisível das agricult
 pacote_privado: "mtcc-reforma-agraria-rastreamento-20261217"
 motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1)"
 identificador: "FICHA-R4-telles-2018-economia-invisivel-agricultoras-agroecologicas"
-selo_id: "47056ca42a09ab198b6df410363b0a88de333d90dcb59025b1abe63fddb65f11"
+selo_id: "6315727425ff6af936a35c0d1343954dc2cb93021c47e51d79c5d8ab6251723e"
 selo_documento: "SELO_telles-2018-economia-invisivel-agricultoras-agroecologicas.pdf.json"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
 ---
@@ -40,6 +40,6 @@ Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` co
 
 ## Registro do motor (MTCC R38)
 
-Lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1`, documento `telles-2018-economia-invisivel-agricultoras-agroecologicas.pdf`, 186 páginas, 4742 blocos, 3835 âncoras de corpo. Unidades: **69 ACEITA**, 3653 REVISAR, 113 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_telles-2018-economia-invisivel-agricultoras-agroecologicas.pdf.json` (delivery_id `47056ca42a09ab198b6df410363b0a88de333d90dcb59025b1abe63fddb65f11`).
+Lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1`, documento `telles-2018-economia-invisivel-agricultoras-agroecologicas.pdf`, 186 páginas, 4742 blocos, 3835 âncoras de corpo. Unidades: **69 ACEITA**, 3653 REVISAR, 113 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_telles-2018-economia-invisivel-agricultoras-agroecologicas.pdf.json` (delivery_id `6315727425ff6af936a35c0d1343954dc2cb93021c47e51d79c5d8ab6251723e`).
 
 Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-reforma-agraria-rastreamento-20261217/fontes/telles-2018-economia-invisivel-agricultoras-agroecologicas/original.pdf`; sha256 do PDF `9e055247be1d077c02b0ff6a4e03dbbb992397361e76ca81bfb35dec47c64cbe`.
