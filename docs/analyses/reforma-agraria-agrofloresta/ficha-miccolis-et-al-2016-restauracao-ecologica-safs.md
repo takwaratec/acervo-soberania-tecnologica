@@ -10,11 +10,11 @@ publico_alvo: "quem pesquisa reforma agrária, acampamentos e a parcela sem cré
 escopo: "reprocessamento R4 (rastreio) de obra da gaveta reforma-agraria-agrofloresta; lote MTCC R38 de 2026-12-17"
 licenca: "nao-declarada-na-fonte"
 doi: sem-doi-registrado
-fonte_primaria: "Restauração Ecológica com Sistemas Agroflorestais (Miccolis et al., 2016) (2016) — 266 p., PDF custodiado no lote LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1"
+fonte_primaria: "Restauração Ecológica com Sistemas Agroflorestais (Miccolis et al., 2016) (2016) — 266 p., PDF no lote LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1 (custódia local; sem recibo no Drive)"
 pacote_privado: "mtcc-reforma-agraria-rastreamento-20261217"
 motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1)"
 identificador: "FICHA-R4-miccolis-et-al-2016-restauracao-ecologica-safs"
-selo_id: "b150d1d3e36e621f5431cdf9b9548100179166e73b0d51a03ce081369449e543"
+selo_id: "a7184d63935f67c0c7490d0a1db50556f5a0152c9728eaf4cb7b1bc01e1f2c36"
 selo_documento: "SELO_miccolis-et-al-2016-restauracao-ecologica-safs.pdf.json"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
 ---
@@ -40,6 +40,6 @@ Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` co
 
 ## Registro do motor (MTCC R38)
 
-Lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1`, documento `miccolis-et-al-2016-restauracao-ecologica-safs.pdf`, 266 páginas, 2739 blocos, 1289 âncoras de corpo. Unidades: **21 ACEITA**, 1230 REVISAR, 38 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_miccolis-et-al-2016-restauracao-ecologica-safs.pdf.json` (delivery_id `b150d1d3e36e621f5431cdf9b9548100179166e73b0d51a03ce081369449e543`).
+Lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1`, documento `miccolis-et-al-2016-restauracao-ecologica-safs.pdf`, 266 páginas, 2739 blocos, 1289 âncoras de corpo. Unidades: **21 ACEITA**, 1230 REVISAR, 38 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_miccolis-et-al-2016-restauracao-ecologica-safs.pdf.json` (delivery_id `a7184d63935f67c0c7490d0a1db50556f5a0152c9728eaf4cb7b1bc01e1f2c36`).
 
 Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-reforma-agraria-rastreamento-20261217/fontes/miccolis-et-al-2016-restauracao-ecologica-safs/original.pdf`; sha256 do PDF `2803d40a79d7e92e5a9da662f82270295ed0f0efa2dc6ed252f0615bf68e417f`.

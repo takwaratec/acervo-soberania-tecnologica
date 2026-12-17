@@ -10,11 +10,11 @@ publico_alvo: "quem pesquisa reforma agrária, acampamentos e a parcela sem cré
 escopo: "reprocessamento R4 (rastreio) de obra da gaveta reforma-agraria-agrofloresta; lote MTCC R38 de 2026-12-17"
 licenca: "nao-declarada-na-fonte"
 doi: sem-doi-registrado
-fonte_primaria: "FGV (2016) — Projeto Conexão Local: Projeto RECA (2016) — 21 p., PDF custodiado no lote LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1"
+fonte_primaria: "FGV (2016) — Projeto Conexão Local: Projeto RECA (2016) — 21 p., PDF no lote LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1 (custódia local; sem recibo no Drive)"
 pacote_privado: "mtcc-reforma-agraria-rastreamento-20261217"
 motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1)"
 identificador: "FICHA-R4-reca-fgv-2016-conexao-local"
-selo_id: "00977e31f3bdab6726b771a6fc6af4fa476a6b34bdc9c884b146525212cf701b"
+selo_id: "8c18d6eb7a01d0e12829f89a20ab6a2f9835bce0fcfda07b768fd72b2f6386b3"
 selo_documento: "SELO_reca-fgv-2016-conexao-local.pdf.json"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
 ---
@@ -40,6 +40,6 @@ Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` co
 
 ## Registro do motor (MTCC R38)
 
-Lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1`, documento `reca-fgv-2016-conexao-local.pdf`, 21 páginas, 227 blocos, 147 âncoras de corpo. Unidades: **7 ACEITA**, 139 REVISAR, 1 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_reca-fgv-2016-conexao-local.pdf.json` (delivery_id `00977e31f3bdab6726b771a6fc6af4fa476a6b34bdc9c884b146525212cf701b`).
+Lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1`, documento `reca-fgv-2016-conexao-local.pdf`, 21 páginas, 227 blocos, 147 âncoras de corpo. Unidades: **7 ACEITA**, 139 REVISAR, 1 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_reca-fgv-2016-conexao-local.pdf.json` (delivery_id `8c18d6eb7a01d0e12829f89a20ab6a2f9835bce0fcfda07b768fd72b2f6386b3`).
 
 Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-reforma-agraria-rastreamento-20261217/fontes/reca-fgv-2016-conexao-local/original.pdf`; sha256 do PDF `768cb8c150cc84d3e5855d435790732c48274fc30676f24aada9ae2dd8674b54`.

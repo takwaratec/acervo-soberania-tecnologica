@@ -10,11 +10,11 @@ publico_alvo: "quem pesquisa reforma agrária, acampamentos e a parcela sem cré
 escopo: "reprocessamento R4 (rastreio) de obra da gaveta reforma-agraria-agrofloresta; lote MTCC R38 de 2026-12-17"
 licenca: "nao-declarada-na-fonte"
 doi: sem-doi-registrado
-fonte_primaria: "Ventura et al. (2016) — Identificação e caracterização da produção bibliográfica dos CBSAFs: 1994-2013 (2016) — 3 p., PDF custodiado no lote LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1"
+fonte_primaria: "Ventura et al. (2016) — Identificação e caracterização da produção bibliográfica dos CBSAFs: 1994-2013 (2016) — 3 p., PDF no lote LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1 (custódia local; sem recibo no Drive)"
 pacote_privado: "mtcc-reforma-agraria-rastreamento-20261217"
 motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1)"
 identificador: "FICHA-R4-cbsaf-ventura-et-al-2016-producao-bibliografica"
-selo_id: "79dfc3133e15364dcacc6d793d05dfc56346a191b87f3910bfd3824964bc213c"
+selo_id: "270765a9f56333de6b0d938f1a33773e07308371d65d400b0965058910f57365"
 selo_documento: "SELO_cbsaf-ventura-et-al-2016-producao-bibliografica.pdf.json"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
 ---
@@ -40,6 +40,6 @@ Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` co
 
 ## Registro do motor (MTCC R38)
 
-Lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1`, documento `cbsaf-ventura-et-al-2016-producao-bibliografica.pdf`, 3 páginas, 24 blocos, 13 âncoras de corpo. Unidades: **0 ACEITA**, 7 REVISAR, 6 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_cbsaf-ventura-et-al-2016-producao-bibliografica.pdf.json` (delivery_id `79dfc3133e15364dcacc6d793d05dfc56346a191b87f3910bfd3824964bc213c`).
+Lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1`, documento `cbsaf-ventura-et-al-2016-producao-bibliografica.pdf`, 3 páginas, 24 blocos, 13 âncoras de corpo. Unidades: **0 ACEITA**, 7 REVISAR, 6 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_cbsaf-ventura-et-al-2016-producao-bibliografica.pdf.json` (delivery_id `270765a9f56333de6b0d938f1a33773e07308371d65d400b0965058910f57365`).
 
 Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-reforma-agraria-rastreamento-20261217/fontes/cbsaf-ventura-et-al-2016-producao-bibliografica/original.pdf`; sha256 do PDF `f9e88bcd50516fb5edc39896e3b693f61d60dea7516d55dc273b2f97c063903c`.

@@ -10,11 +10,11 @@ publico_alvo: "quem pesquisa reforma agrária, acampamentos e a parcela sem cré
 escopo: "reprocessamento R4 (rastreio) de obra da gaveta reforma-agraria-agrofloresta; lote MTCC R38 de 2026-12-17"
 licenca: "nao-declarada-na-fonte"
 doi: sem-doi-registrado
-fonte_primaria: "Brancher (2010) — Estoque e ciclagem de carbono de sistemas agroflorestais em Tomé-Açu (2010) — 55 p., PDF custodiado no lote LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1"
+fonte_primaria: "Brancher (2010) — Estoque e ciclagem de carbono de sistemas agroflorestais em Tomé-Açu (2010) — 55 p., PDF no lote LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1 (custódia local; sem recibo no Drive)"
 pacote_privado: "mtcc-reforma-agraria-rastreamento-20261217"
 motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1)"
 identificador: "FICHA-R4-tome-acu-brancher-2010-carbono"
-selo_id: "54c51baf2715f749e023573043b2a0bae5c0829c323dcdcaecdcd7049e4c588c"
+selo_id: "6ac1ce70b75b4bd1d0b451f04faa361f712b3ed46d1a339dbeacbfcef8fb0ebf"
 selo_documento: "SELO_tome-acu-brancher-2010-carbono.pdf.json"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
 ---
@@ -40,6 +40,6 @@ Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` co
 
 ## Registro do motor (MTCC R38)
 
-Lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1`, documento `tome-acu-brancher-2010-carbono.pdf`, 55 páginas, 1070 blocos, 630 âncoras de corpo. Unidades: **12 ACEITA**, 598 REVISAR, 20 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_tome-acu-brancher-2010-carbono.pdf.json` (delivery_id `54c51baf2715f749e023573043b2a0bae5c0829c323dcdcaecdcd7049e4c588c`).
+Lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1`, documento `tome-acu-brancher-2010-carbono.pdf`, 55 páginas, 1070 blocos, 630 âncoras de corpo. Unidades: **12 ACEITA**, 598 REVISAR, 20 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_tome-acu-brancher-2010-carbono.pdf.json` (delivery_id `6ac1ce70b75b4bd1d0b451f04faa361f712b3ed46d1a339dbeacbfcef8fb0ebf`).
 
 Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-reforma-agraria-rastreamento-20261217/fontes/tome-acu-brancher-2010-carbono/original.pdf`; sha256 do PDF `b9ebdba3ac9f5c72323d6d341eadfadaa9e2ed2e2819dfe27819c09f232f7a4f`.

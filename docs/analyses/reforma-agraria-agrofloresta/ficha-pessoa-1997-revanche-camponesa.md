@@ -10,11 +10,11 @@ publico_alvo: "quem pesquisa reforma agrária, acampamentos e a parcela sem cré
 escopo: "reprocessamento R4 (rastreio) de obra da gaveta reforma-agraria-agrofloresta; lote MTCC R38 de 2026-12-17"
 licenca: "nao-declarada-na-fonte"
 doi: "10.47749/T/UNICAMP.1997.115457"
-fonte_primaria: "A revanche camponesa: cotidiano e história em assentamentos de Goiás (Pessoa, 1997) (1997) — 187 p., PDF custodiado no lote LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1"
+fonte_primaria: "A revanche camponesa: cotidiano e história em assentamentos de Goiás (Pessoa, 1997) (1997) — 187 p., PDF no lote LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1 (custódia local; sem recibo no Drive)"
 pacote_privado: "mtcc-reforma-agraria-rastreamento-20261217"
 motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1)"
 identificador: "FICHA-R4-pessoa-1997-revanche-camponesa"
-selo_id: "e46d8b782c72067850f59e6d255bc205f981228268709ba9ff9d499ed651976c"
+selo_id: "1218ecf787949259188a6078b3ec2bcfefdf437cf31b98ae9236440512494fdc"
 selo_documento: "SELO_pessoa-1997-revanche-camponesa.pdf.json"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
 ---
@@ -40,6 +40,6 @@ Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` co
 
 ## Registro do motor (MTCC R38)
 
-Lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1`, documento `pessoa-1997-revanche-camponesa.pdf`, 187 páginas, 4731 blocos, 3704 âncoras de corpo. Unidades: **29 ACEITA**, 3549 REVISAR, 126 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_pessoa-1997-revanche-camponesa.pdf.json` (delivery_id `e46d8b782c72067850f59e6d255bc205f981228268709ba9ff9d499ed651976c`).
+Lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1`, documento `pessoa-1997-revanche-camponesa.pdf`, 187 páginas, 4731 blocos, 3704 âncoras de corpo. Unidades: **29 ACEITA**, 3549 REVISAR, 126 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_pessoa-1997-revanche-camponesa.pdf.json` (delivery_id `1218ecf787949259188a6078b3ec2bcfefdf437cf31b98ae9236440512494fdc`).
 
 Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-reforma-agraria-rastreamento-20261217/fontes/pessoa-1997-revanche-camponesa/original.pdf`; sha256 do PDF `c2f864b964a4a5b29d1e6f0d3718c683be493ccaa7c9a22184c7b9bd276b09bc`.

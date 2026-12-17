@@ -10,11 +10,11 @@ publico_alvo: "quem pesquisa reforma agrária, acampamentos e a parcela sem cré
 escopo: "reprocessamento R4 (rastreio) de obra da gaveta reforma-agraria-agrofloresta; lote MTCC R38 de 2026-12-17"
 licenca: "nao-declarada-na-fonte"
 doi: sem-doi-registrado
-fonte_primaria: "Cañas et al. (2004) — CmapTools: a knowledge modeling and sharing environment (2004) — 9 p., PDF custodiado no lote LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1"
+fonte_primaria: "Cañas et al. (2004) — CmapTools: a knowledge modeling and sharing environment (2004) — 9 p., PDF no lote LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1 (custódia local; sem recibo no Drive)"
 pacote_privado: "mtcc-reforma-agraria-rastreamento-20261217"
 motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1)"
 identificador: "FICHA-R4-canas-2004-cmaptools-a-knowledge-modeling-and-sharing-en"
-selo_id: "42d9bdc486124b32aa688f6fc42463f55bd8478b08ccf5616bace2fef89ed9c8"
+selo_id: "07f0b3034ae5205f57be7e0fc3dc42e5c99dcd32b2d2309f432b534573c57044"
 selo_documento: "SELO_canas-2004-cmaptools-a-knowledge-modeling-and-sharing-en.pdf.json"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
 ---
@@ -40,6 +40,6 @@ Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` co
 
 ## Registro do motor (MTCC R38)
 
-Lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1`, documento `canas-2004-cmaptools-a-knowledge-modeling-and-sharing-en.pdf`, 9 páginas, 113 blocos, 86 âncoras de corpo. Unidades: **3 ACEITA**, 57 REVISAR, 26 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_canas-2004-cmaptools-a-knowledge-modeling-and-sharing-en.pdf.json` (delivery_id `42d9bdc486124b32aa688f6fc42463f55bd8478b08ccf5616bace2fef89ed9c8`).
+Lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1`, documento `canas-2004-cmaptools-a-knowledge-modeling-and-sharing-en.pdf`, 9 páginas, 113 blocos, 86 âncoras de corpo. Unidades: **3 ACEITA**, 57 REVISAR, 26 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_canas-2004-cmaptools-a-knowledge-modeling-and-sharing-en.pdf.json` (delivery_id `07f0b3034ae5205f57be7e0fc3dc42e5c99dcd32b2d2309f432b534573c57044`).
 
 Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-reforma-agraria-rastreamento-20261217/fontes/canas-2004-cmaptools-a-knowledge-modeling-and-sharing-en/original.pdf`; sha256 do PDF `5e1e055068f1383031dc9bef4de1aac09b64dcad3a4130c1d16794da171d5666`.

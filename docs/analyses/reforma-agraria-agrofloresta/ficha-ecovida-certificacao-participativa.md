@@ -10,11 +10,11 @@ publico_alvo: "quem pesquisa reforma agrária, acampamentos e a parcela sem cré
 escopo: "reprocessamento R4 (rastreio) de obra da gaveta reforma-agraria-agrofloresta; lote MTCC R38 de 2026-12-17"
 licenca: "nao-declarada-na-fonte"
 doi: sem-doi-registrado
-fonte_primaria: "Rede Ecovida de Agroecologia — Certificação participativa (s.d.) — 47 p., PDF custodiado no lote LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1"
+fonte_primaria: "Rede Ecovida de Agroecologia — Certificação participativa (s.d.) — 47 p., PDF no lote LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1 (custódia local; sem recibo no Drive)"
 pacote_privado: "mtcc-reforma-agraria-rastreamento-20261217"
 motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1)"
 identificador: "FICHA-R4-ecovida-certificacao-participativa"
-selo_id: "3685672f1ecc436b340c1b4e606e471362035c3632e0d3ac5c64563dd7b18b18"
+selo_id: "29c6036f8266503fa48973ae6782ed879df4fefc5557af3f694766f824bf0463"
 selo_documento: "SELO_ecovida-certificacao-participativa.pdf.json"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
 ---
@@ -40,6 +40,6 @@ Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` co
 
 ## Registro do motor (MTCC R38)
 
-Lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1`, documento `ecovida-certificacao-participativa.pdf`, 47 páginas, 1331 blocos, 388 âncoras de corpo. Unidades: **2 ACEITA**, 370 REVISAR, 16 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_ecovida-certificacao-participativa.pdf.json` (delivery_id `3685672f1ecc436b340c1b4e606e471362035c3632e0d3ac5c64563dd7b18b18`).
+Lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1`, documento `ecovida-certificacao-participativa.pdf`, 47 páginas, 1331 blocos, 388 âncoras de corpo. Unidades: **2 ACEITA**, 370 REVISAR, 16 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_ecovida-certificacao-participativa.pdf.json` (delivery_id `29c6036f8266503fa48973ae6782ed879df4fefc5557af3f694766f824bf0463`).
 
 Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-reforma-agraria-rastreamento-20261217/fontes/ecovida-certificacao-participativa/original.pdf`; sha256 do PDF `af1111a8c8538b559dd9bd6426b9a3234ba72f82e8b3a08d7bf8a8971f5b9e51`.

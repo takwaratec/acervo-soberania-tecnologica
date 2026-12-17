@@ -10,11 +10,11 @@ publico_alvo: "quem pesquisa reforma agrária, acampamentos e a parcela sem cré
 escopo: "reprocessamento R4 (rastreio) de obra da gaveta reforma-agraria-agrofloresta; lote MTCC R38 de 2026-12-17"
 licenca: "nao-declarada-na-fonte"
 doi: sem-doi-registrado
-fonte_primaria: "Nair (1993) — An Introduction to Agroforestry (1993) — 489 p., PDF custodiado no lote LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1"
+fonte_primaria: "Nair (1993) — An Introduction to Agroforestry (1993) — 489 p., PDF no lote LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1 (custódia local; sem recibo no Drive)"
 pacote_privado: "mtcc-reforma-agraria-rastreamento-20261217"
 motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1)"
 identificador: "FICHA-R4-nair-agroforestry-systems"
-selo_id: "8b47b0b273cefcd66c4d494fbfe04881f1a326d40dff6ceaf4011c71df5a94d9"
+selo_id: "1b91c61755a2e309d342219e7f015c1f4b160d633b1cf8c18c03988cbdcbf2d6"
 selo_documento: "SELO_nair-agroforestry-systems.pdf.json"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
 ---
@@ -40,6 +40,6 @@ Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` co
 
 ## Registro do motor (MTCC R38)
 
-Lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1`, documento `nair-agroforestry-systems.pdf`, 489 páginas, 6856 blocos, 3249 âncoras de corpo. Unidades: **241 ACEITA**, 2540 REVISAR, 468 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_nair-agroforestry-systems.pdf.json` (delivery_id `8b47b0b273cefcd66c4d494fbfe04881f1a326d40dff6ceaf4011c71df5a94d9`).
+Lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1`, documento `nair-agroforestry-systems.pdf`, 489 páginas, 6856 blocos, 3249 âncoras de corpo. Unidades: **241 ACEITA**, 2540 REVISAR, 468 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_nair-agroforestry-systems.pdf.json` (delivery_id `1b91c61755a2e309d342219e7f015c1f4b160d633b1cf8c18c03988cbdcbf2d6`).
 
 Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-reforma-agraria-rastreamento-20261217/fontes/nair-agroforestry-systems/original.pdf`; sha256 do PDF `a42f1f00bea62ee0703dc5bf9ffca468e2e56cac64e6bb2c74147b5425e48719`.

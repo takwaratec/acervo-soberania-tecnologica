@@ -10,11 +10,11 @@ publico_alvo: "quem pesquisa reforma agrária, acampamentos e a parcela sem cré
 escopo: "reprocessamento R4 (rastreio) de obra da gaveta reforma-agraria-agrofloresta; lote MTCC R38 de 2026-12-17"
 licenca: "nao-declarada-na-fonte"
 doi: sem-doi-registrado
-fonte_primaria: "Barreto et al. (2006) — Human pressure on the Brazilian Amazon forests (2006) — 85 p., PDF custodiado no lote LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1"
+fonte_primaria: "Barreto et al. (2006) — Human pressure on the Brazilian Amazon forests (2006) — 85 p., PDF no lote LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1 (custódia local; sem recibo no Drive)"
 pacote_privado: "mtcc-reforma-agraria-rastreamento-20261217"
 motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1)"
 identificador: "FICHA-R4-barreto-2006-human-pressure-on-the-brazilian-amazon-forest"
-selo_id: "44a666e0c3fd49f557c190ad950b82ce65260ab5d7614150e720f9a4f3f79c0a"
+selo_id: "63ac680cb7196c84a7a54bc095909e43283799a52d5401c919e64da2abc7c0bb"
 selo_documento: "SELO_barreto-2006-human-pressure-on-the-brazilian-amazon-forest.pdf.json"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
 ---
@@ -40,6 +40,6 @@ Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` co
 
 ## Registro do motor (MTCC R38)
 
-Lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1`, documento `barreto-2006-human-pressure-on-the-brazilian-amazon-forest.pdf`, 85 páginas, 766 blocos, 443 âncoras de corpo. Unidades: **6 ACEITA**, 381 REVISAR, 56 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_barreto-2006-human-pressure-on-the-brazilian-amazon-forest.pdf.json` (delivery_id `44a666e0c3fd49f557c190ad950b82ce65260ab5d7614150e720f9a4f3f79c0a`).
+Lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1`, documento `barreto-2006-human-pressure-on-the-brazilian-amazon-forest.pdf`, 85 páginas, 766 blocos, 443 âncoras de corpo. Unidades: **6 ACEITA**, 381 REVISAR, 56 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_barreto-2006-human-pressure-on-the-brazilian-amazon-forest.pdf.json` (delivery_id `63ac680cb7196c84a7a54bc095909e43283799a52d5401c919e64da2abc7c0bb`).
 
 Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-reforma-agraria-rastreamento-20261217/fontes/barreto-2006-human-pressure-on-the-brazilian-amazon-forest/original.pdf`; sha256 do PDF `80086e28adbea007a2a9a3188d2bf896071d459e715d68f9e64e2841f7cf87f8`.

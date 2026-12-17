@@ -10,11 +10,11 @@ publico_alvo: "quem pesquisa reforma agrária, acampamentos e a parcela sem cré
 escopo: "reprocessamento R4 (rastreio) de obra da gaveta reforma-agraria-agrofloresta; lote MTCC R38 de 2026-12-17"
 licenca: "nao-declarada-na-fonte"
 doi: sem-doi-registrado
-fonte_primaria: "Siliprandi (2011) — Resumo da tese na Revista Brasileira de Agroecologia (2011) — 3 p., PDF custodiado no lote LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1"
+fonte_primaria: "Siliprandi (2011) — Resumo da tese na Revista Brasileira de Agroecologia (2011) — 3 p., PDF no lote LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1 (custódia local; sem recibo no Drive)"
 pacote_privado: "mtcc-reforma-agraria-rastreamento-20261217"
 motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1)"
 identificador: "FICHA-R4-siliprandi-2011-mulheres-agroecologia-resumo-rbagroecologia"
-selo_id: "d1776803ab8863c720bf6a540dc40e9f148dbe00c0c3f7f13bfb5f57381d04f7"
+selo_id: "7dfeed6948cca78611f224ab05c2ec4f820054dfc2896e423e56a861334e61dc"
 selo_documento: "SELO_siliprandi-2011-mulheres-agroecologia-resumo-rbagroecologia.pdf.json"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
 ---
@@ -40,6 +40,6 @@ Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` co
 
 ## Registro do motor (MTCC R38)
 
-Lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1`, documento `siliprandi-2011-mulheres-agroecologia-resumo-rbagroecologia.pdf`, 3 páginas, 20 blocos, 9 âncoras de corpo. Unidades: **0 ACEITA**, 5 REVISAR, 4 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_siliprandi-2011-mulheres-agroecologia-resumo-rbagroecologia.pdf.json` (delivery_id `d1776803ab8863c720bf6a540dc40e9f148dbe00c0c3f7f13bfb5f57381d04f7`).
+Lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1`, documento `siliprandi-2011-mulheres-agroecologia-resumo-rbagroecologia.pdf`, 3 páginas, 20 blocos, 9 âncoras de corpo. Unidades: **0 ACEITA**, 5 REVISAR, 4 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_siliprandi-2011-mulheres-agroecologia-resumo-rbagroecologia.pdf.json` (delivery_id `7dfeed6948cca78611f224ab05c2ec4f820054dfc2896e423e56a861334e61dc`).
 
 Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-reforma-agraria-rastreamento-20261217/fontes/siliprandi-2011-mulheres-agroecologia-resumo-rbagroecologia/original.pdf`; sha256 do PDF `ae16cd9bf57d154069e12c3338961d98e12df4f29690fabc30d8659713e1b263`.

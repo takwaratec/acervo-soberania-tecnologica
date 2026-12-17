@@ -10,11 +10,11 @@ publico_alvo: "quem pesquisa reforma agrária, acampamentos e a parcela sem cré
 escopo: "reprocessamento R4 (rastreio) de obra da gaveta reforma-agraria-agrofloresta; lote MTCC R38 de 2026-12-17"
 licenca: "nao-declarada-na-fonte"
 doi: sem-doi-registrado
-fonte_primaria: "Petrone (1966) — A Baixada do Ribeira: estudo de geografia humana (1966) — 432 p., PDF custodiado no lote LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1"
+fonte_primaria: "Petrone (1966) — A Baixada do Ribeira: estudo de geografia humana (1966) — 432 p., PDF no lote LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1 (custódia local; sem recibo no Drive)"
 pacote_privado: "mtcc-reforma-agraria-rastreamento-20261217"
 motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1)"
 identificador: "FICHA-R4-petrone-1966-baixada-ribeira"
-selo_id: "fb3c13711e07c01a57b60b8553194e0504dc671c75bdc389bd02cc56e8f29225"
+selo_id: "1f4c2f456db663488cfa961b392e2622fb58e10e52895c195271953ccf1c8dd2"
 selo_documento: "SELO_petrone-1966-baixada-ribeira.pdf.json"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
 ---
@@ -40,6 +40,6 @@ Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` co
 
 ## Registro do motor (MTCC R38)
 
-Lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1`, documento `petrone-1966-baixada-ribeira.pdf`, 432 páginas, 6226 blocos, 4024 âncoras de corpo. Unidades: **123 ACEITA**, 3625 REVISAR, 276 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_petrone-1966-baixada-ribeira.pdf.json` (delivery_id `fb3c13711e07c01a57b60b8553194e0504dc671c75bdc389bd02cc56e8f29225`).
+Lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1`, documento `petrone-1966-baixada-ribeira.pdf`, 432 páginas, 6226 blocos, 4024 âncoras de corpo. Unidades: **123 ACEITA**, 3625 REVISAR, 276 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_petrone-1966-baixada-ribeira.pdf.json` (delivery_id `1f4c2f456db663488cfa961b392e2622fb58e10e52895c195271953ccf1c8dd2`).
 
 Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-reforma-agraria-rastreamento-20261217/fontes/petrone-1966-baixada-ribeira/original.pdf`; sha256 do PDF `30d2269a690b8682869afe54bc13a28a3b75a09b29796426b14da86fc205d6d5`.

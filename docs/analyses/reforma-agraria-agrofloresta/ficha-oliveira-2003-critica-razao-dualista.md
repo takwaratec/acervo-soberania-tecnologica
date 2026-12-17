@@ -10,11 +10,11 @@ publico_alvo: "quem pesquisa reforma agrária, acampamentos e a parcela sem cré
 escopo: "reprocessamento R4 (rastreio) de obra da gaveta reforma-agraria-agrofloresta; lote MTCC R38 de 2026-12-17"
 licenca: "nao-declarada-na-fonte"
 doi: "10.7146/dl.v6i11.113643"
-fonte_primaria: "Crítica à Razão Dualista / O Ornitorrinco (Oliveira, 2003) — a partir da resenha de Leonardo Mello e Silva (2003) — 143 p., PDF custodiado no lote LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1"
+fonte_primaria: "Crítica à Razão Dualista / O Ornitorrinco (Oliveira, 2003) — a partir da resenha de Leonardo Mello e Silva (2003) — 143 p., PDF no lote LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1 (custódia local; sem recibo no Drive)"
 pacote_privado: "mtcc-reforma-agraria-rastreamento-20261217"
 motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1)"
 identificador: "FICHA-R4-oliveira-2003-critica-razao-dualista"
-selo_id: "403b6c1df7265ae7cc5f1329f5c006f3b03bf62685a80ffc235d30e92124d27f"
+selo_id: "74d2a4ddc04e3ce889c53558628f96d7809da8e86b7ee4fd2e94f0f3321adc25"
 selo_documento: "SELO_oliveira-2003-critica-razao-dualista.pdf.json"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
 ---
@@ -40,6 +40,6 @@ Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` co
 
 ## Registro do motor (MTCC R38)
 
-Lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1`, documento `oliveira-2003-critica-razao-dualista.pdf`, 143 páginas, 790 blocos, 374 âncoras de corpo. Unidades: **14 ACEITA**, 336 REVISAR, 24 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_oliveira-2003-critica-razao-dualista.pdf.json` (delivery_id `403b6c1df7265ae7cc5f1329f5c006f3b03bf62685a80ffc235d30e92124d27f`).
+Lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1`, documento `oliveira-2003-critica-razao-dualista.pdf`, 143 páginas, 790 blocos, 374 âncoras de corpo. Unidades: **14 ACEITA**, 336 REVISAR, 24 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_oliveira-2003-critica-razao-dualista.pdf.json` (delivery_id `74d2a4ddc04e3ce889c53558628f96d7809da8e86b7ee4fd2e94f0f3321adc25`).
 
 Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-reforma-agraria-rastreamento-20261217/fontes/oliveira-2003-critica-razao-dualista/original.pdf`; sha256 do PDF `ffb6f812cb523ffefd1545099a179a867b3b99599eae2050e3fc2a40a51d37cd`.

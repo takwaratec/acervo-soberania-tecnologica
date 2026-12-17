@@ -10,11 +10,11 @@ publico_alvo: "quem pesquisa reforma agrária, acampamentos e a parcela sem cré
 escopo: "reprocessamento R4 (rastreio) de obra da gaveta reforma-agraria-agrofloresta; lote MTCC R38 de 2026-12-17"
 licenca: "nao-declarada-na-fonte"
 doi: "10.18472/SustDeb.v13n1.2022.40855"
-fonte_primaria: "Oliveira Neto et al. (2022) — Sistemas agroflorestais associados à regeneração natural em Tomé-Açu (2022) — 14 p., PDF custodiado no lote LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1"
+fonte_primaria: "Oliveira Neto et al. (2022) — Sistemas agroflorestais associados à regeneração natural em Tomé-Açu (2022) — 14 p., PDF no lote LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1 (custódia local; sem recibo no Drive)"
 pacote_privado: "mtcc-reforma-agraria-rastreamento-20261217"
 motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1)"
 identificador: "FICHA-R4-tome-acu-oliveira-neto-et-al-2022-regeneracao-natural"
-selo_id: "4f89482810706227c39d64bd9b17e67e640cf830b2bd72be16d15f64d68439ce"
+selo_id: "edc79de3af77982abb681f027e1a64419723cc3a86ea9ee2143a16c9a83d9d42"
 selo_documento: "SELO_tome-acu-oliveira-neto-et-al-2022-regeneracao-natural.pdf.json"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
 ---
@@ -40,6 +40,6 @@ Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` co
 
 ## Registro do motor (MTCC R38)
 
-Lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1`, documento `tome-acu-oliveira-neto-et-al-2022-regeneracao-natural.pdf`, 14 páginas, 185 blocos, 79 âncoras de corpo. Unidades: **9 ACEITA**, 65 REVISAR, 5 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_tome-acu-oliveira-neto-et-al-2022-regeneracao-natural.pdf.json` (delivery_id `4f89482810706227c39d64bd9b17e67e640cf830b2bd72be16d15f64d68439ce`).
+Lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1`, documento `tome-acu-oliveira-neto-et-al-2022-regeneracao-natural.pdf`, 14 páginas, 185 blocos, 79 âncoras de corpo. Unidades: **9 ACEITA**, 65 REVISAR, 5 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_tome-acu-oliveira-neto-et-al-2022-regeneracao-natural.pdf.json` (delivery_id `edc79de3af77982abb681f027e1a64419723cc3a86ea9ee2143a16c9a83d9d42`).
 
 Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-reforma-agraria-rastreamento-20261217/fontes/tome-acu-oliveira-neto-et-al-2022-regeneracao-natural/original.pdf`; sha256 do PDF `75ddd4594ed6cf4b688bfdc66224f77b4fbc10d7f7f5436ce1491b010e6c219e`.

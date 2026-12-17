@@ -10,11 +10,11 @@ publico_alvo: "quem pesquisa reforma agrária, acampamentos e a parcela sem cré
 escopo: "reprocessamento R4 (rastreio) de obra da gaveta reforma-agraria-agrofloresta; lote MTCC R38 de 2026-12-17"
 licenca: "nao-declarada-na-fonte"
 doi: sem-doi-registrado
-fonte_primaria: "Embrapa Amazônia Oriental (2003) — Pesquisa e desenvolvimento no IAN-IPEAN/CPATU/Embrapa Amazônia Oriental (2003) — 80 p., PDF custodiado no lote LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1"
+fonte_primaria: "Embrapa Amazônia Oriental (2003) — Pesquisa e desenvolvimento no IAN-IPEAN/CPATU/Embrapa Amazônia Oriental (2003) — 80 p., PDF no lote LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1 (custódia local; sem recibo no Drive)"
 pacote_privado: "mtcc-reforma-agraria-rastreamento-20261217"
 motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1)"
 identificador: "FICHA-R4-oriental-2003-pesquisa-desenvolvimento-ian-ipean-cpatu-embr"
-selo_id: "a76243caafb9df3a651c51d6c39a0eda61892292924b35e90f2d97d51b6dcf0f"
+selo_id: "25029e04bf92ab728536e7f28c1afb854514f460f31216da509144bfbbbf2b8f"
 selo_documento: "SELO_oriental-2003-pesquisa-desenvolvimento-ian-ipean-cpatu-embr.pdf.json"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
 ---
@@ -40,6 +40,6 @@ Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` co
 
 ## Registro do motor (MTCC R38)
 
-Lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1`, documento `oriental-2003-pesquisa-desenvolvimento-ian-ipean-cpatu-embr.pdf`, 80 páginas, 1385 blocos, 529 âncoras de corpo. Unidades: **2 ACEITA**, 504 REVISAR, 23 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_oriental-2003-pesquisa-desenvolvimento-ian-ipean-cpatu-embr.pdf.json` (delivery_id `a76243caafb9df3a651c51d6c39a0eda61892292924b35e90f2d97d51b6dcf0f`).
+Lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1`, documento `oriental-2003-pesquisa-desenvolvimento-ian-ipean-cpatu-embr.pdf`, 80 páginas, 1385 blocos, 529 âncoras de corpo. Unidades: **2 ACEITA**, 504 REVISAR, 23 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_oriental-2003-pesquisa-desenvolvimento-ian-ipean-cpatu-embr.pdf.json` (delivery_id `25029e04bf92ab728536e7f28c1afb854514f460f31216da509144bfbbbf2b8f`).
 
 Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-reforma-agraria-rastreamento-20261217/fontes/oriental-2003-pesquisa-desenvolvimento-ian-ipean-cpatu-embr/original.pdf`; sha256 do PDF `c3b089f46e7f82a20097d5b9a4d9abd5523afd0a4782af8dc3cb4e0328fa864e`.

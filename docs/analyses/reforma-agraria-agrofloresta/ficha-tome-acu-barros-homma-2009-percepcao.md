@@ -10,11 +10,11 @@ publico_alvo: "quem pesquisa reforma agrária, acampamentos e a parcela sem cré
 escopo: "reprocessamento R4 (rastreio) de obra da gaveta reforma-agraria-agrofloresta; lote MTCC R38 de 2026-12-17"
 licenca: "nao-declarada-na-fonte"
 doi: sem-doi-registrado
-fonte_primaria: "Barros & Homma (2009) — Percepção dos agricultores nipo-brasileiros de Tomé-Açu sobre SAFs (2009) — 5 p., PDF custodiado no lote LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1"
+fonte_primaria: "Barros & Homma (2009) — Percepção dos agricultores nipo-brasileiros de Tomé-Açu sobre SAFs (2009) — 5 p., PDF no lote LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1 (custódia local; sem recibo no Drive)"
 pacote_privado: "mtcc-reforma-agraria-rastreamento-20261217"
 motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1)"
 identificador: "FICHA-R4-tome-acu-barros-homma-2009-percepcao"
-selo_id: "0d3bd57939d430b0bfb8ac90be5652810dd8dad7e783e75e9e3867bf3efdf8ed"
+selo_id: "b530cde4fd9b7c543fd07f8af945342d4c34d5ec687cb034f47568a80fa3485a"
 selo_documento: "SELO_tome-acu-barros-homma-2009-percepcao.pdf.json"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
 ---
@@ -40,6 +40,6 @@ Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` co
 
 ## Registro do motor (MTCC R38)
 
-Lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1`, documento `tome-acu-barros-homma-2009-percepcao.pdf`, 5 páginas, 12 blocos, 9 âncoras de corpo. Unidades: **1 ACEITA**, 5 REVISAR, 3 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_tome-acu-barros-homma-2009-percepcao.pdf.json` (delivery_id `0d3bd57939d430b0bfb8ac90be5652810dd8dad7e783e75e9e3867bf3efdf8ed`).
+Lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1`, documento `tome-acu-barros-homma-2009-percepcao.pdf`, 5 páginas, 12 blocos, 9 âncoras de corpo. Unidades: **1 ACEITA**, 5 REVISAR, 3 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_tome-acu-barros-homma-2009-percepcao.pdf.json` (delivery_id `b530cde4fd9b7c543fd07f8af945342d4c34d5ec687cb034f47568a80fa3485a`).
 
 Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-reforma-agraria-rastreamento-20261217/fontes/tome-acu-barros-homma-2009-percepcao/original.pdf`; sha256 do PDF `1d55ab89f9347cec0f434a33687886cfd6bc18f684d31b7dd179fb72fe9a91e6`.

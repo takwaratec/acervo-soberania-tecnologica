@@ -10,11 +10,11 @@ publico_alvo: "quem pesquisa reforma agrária, acampamentos e a parcela sem cré
 escopo: "reprocessamento R4 (rastreio) de obra da gaveta reforma-agraria-agrofloresta; lote MTCC R38 de 2026-12-17"
 licenca: "nao-declarada-na-fonte"
 doi: sem-doi-registrado
-fonte_primaria: "Maneschy et al. (2005) — Uma análise sobre sistemas silvipastoris na Amazônia (2005) — 4 p., PDF custodiado no lote LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1"
+fonte_primaria: "Maneschy et al. (2005) — Uma análise sobre sistemas silvipastoris na Amazônia (2005) — 4 p., PDF no lote LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1 (custódia local; sem recibo no Drive)"
 pacote_privado: "mtcc-reforma-agraria-rastreamento-20261217"
 motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1)"
 identificador: "FICHA-R4-maneschy-2005-uma-analise-sobre-sistemas-silvipastoris-na-a"
-selo_id: "f152d95b498a5bb4a9533c7b630661ead983f474f9da4e778f0a6e64b156889b"
+selo_id: "6eac290cabd10d972a285597b4afbd8768d62c1d4305f1ca2e26561c6a5b2376"
 selo_documento: "SELO_maneschy-2005-uma-analise-sobre-sistemas-silvipastoris-na-a.pdf.json"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
 ---
@@ -40,6 +40,6 @@ Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` co
 
 ## Registro do motor (MTCC R38)
 
-Lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1`, documento `maneschy-2005-uma-analise-sobre-sistemas-silvipastoris-na-a.pdf`, 4 páginas, 96 blocos, 72 âncoras de corpo. Unidades: **1 ACEITA**, 65 REVISAR, 6 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_maneschy-2005-uma-analise-sobre-sistemas-silvipastoris-na-a.pdf.json` (delivery_id `f152d95b498a5bb4a9533c7b630661ead983f474f9da4e778f0a6e64b156889b`).
+Lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1`, documento `maneschy-2005-uma-analise-sobre-sistemas-silvipastoris-na-a.pdf`, 4 páginas, 96 blocos, 72 âncoras de corpo. Unidades: **1 ACEITA**, 65 REVISAR, 6 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_maneschy-2005-uma-analise-sobre-sistemas-silvipastoris-na-a.pdf.json` (delivery_id `6eac290cabd10d972a285597b4afbd8768d62c1d4305f1ca2e26561c6a5b2376`).
 
 Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-reforma-agraria-rastreamento-20261217/fontes/maneschy-2005-uma-analise-sobre-sistemas-silvipastoris-na-a/original.pdf`; sha256 do PDF `b9808a4cc4297ef776d5dd59008560b9f2c48911013e6b1e1908ae1d2494a172`.

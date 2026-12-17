@@ -10,11 +10,11 @@ publico_alvo: "quem pesquisa reforma agrária, acampamentos e a parcela sem cré
 escopo: "reprocessamento R4 (rastreio) de obra da gaveta reforma-agraria-agrofloresta; lote MTCC R38 de 2026-12-17"
 licenca: "nao-declarada-na-fonte"
 doi: sem-doi-registrado
-fonte_primaria: "USP — A pecuária e os SAFs no Projeto RECA (s.d.) — 127 p., PDF custodiado no lote LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1"
+fonte_primaria: "USP — A pecuária e os SAFs no Projeto RECA (s.d.) — 127 p., PDF no lote LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1 (custódia local; sem recibo no Drive)"
 pacote_privado: "mtcc-reforma-agraria-rastreamento-20261217"
 motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1)"
 identificador: "FICHA-R4-reca-usp-pecuaria-safs"
-selo_id: "c5de6efb72406469d570c82cd8b9af222600f31ba80c1610a22d8f9237e19b2f"
+selo_id: "d053b0e742f3a60a929857fdd72f9a906c4436bae0aeacfdc3c135a7b33df378"
 selo_documento: "SELO_reca-usp-pecuaria-safs.pdf.json"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
 ---
@@ -40,6 +40,6 @@ Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` co
 
 ## Registro do motor (MTCC R38)
 
-Lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1`, documento `reca-usp-pecuaria-safs.pdf`, 127 páginas, 3380 blocos, 2120 âncoras de corpo. Unidades: **52 ACEITA**, 1986 REVISAR, 82 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_reca-usp-pecuaria-safs.pdf.json` (delivery_id `c5de6efb72406469d570c82cd8b9af222600f31ba80c1610a22d8f9237e19b2f`).
+Lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1`, documento `reca-usp-pecuaria-safs.pdf`, 127 páginas, 3380 blocos, 2120 âncoras de corpo. Unidades: **52 ACEITA**, 1986 REVISAR, 82 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_reca-usp-pecuaria-safs.pdf.json` (delivery_id `d053b0e742f3a60a929857fdd72f9a906c4436bae0aeacfdc3c135a7b33df378`).
 
 Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-reforma-agraria-rastreamento-20261217/fontes/reca-usp-pecuaria-safs/original.pdf`; sha256 do PDF `8595f413975fab91a28b928f164b0a4296933d08dd77e559dca20b76c767f508`.
