@@ -30,6 +30,13 @@ Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` co
 - O medido no lote: **173 blocos** no crivo, **101 âncoras de corpo** (distribuição: {"nao_analisavel": 11, "corpo": 101, "fragmento": 39, "numeracao": 18, "legenda": 2, "referencia": 2}).
 - Unidades do motor: **11 ACEITA**, 85 REVISAR, 5 EXCLUÍDA (total 101).
 
+## Leitura (conferida por página)
+
+- O que o trabalho propõe. Os sistemas silvipastoris são tratados como alternativa promissora para aliar benefícios ambientais do plantio arbóreo à produção animal, mas os fundamentos precisam de comprovação nas condições regionais; o sucesso depende do equilíbrio das interações árvore, pastagem e animal [p. 2].
+- Estado do conhecimento. Na região ainda não existe conjunto de informações básicas que sustente o uso seguro desses sistemas nas propriedades; os estudos ainda tratam de questões muito básicas, com pouca relação com os problemas reais [p. 2].
+- Limitações tecnológicas observadas. Falta de persistência da pastagem no sub-bosque, danos às árvores provocados pelos animais e redução do crescimento das árvores [p. 2].
+- O que propõe como agenda. Intensificar a pesquisa básica (seleção de germoplasma, arranjo espacial e temporal, manejo dos componentes) e desenvolver estudos socioeconômicos sobre as barreiras à adoção por tipo de produtor [p. 2].
+
 ## Limites declarados
 
 - A contagem é textual, bloco a bloco; um dado pode tratar do tema sem usar a palavra.

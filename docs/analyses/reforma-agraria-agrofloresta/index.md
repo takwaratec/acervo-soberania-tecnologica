@@ -237,3 +237,14 @@ Fichas R4 do lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` (30 PDFs reba
 - [Veiga & Tourrand (2004) — Potencial e adoção de sistemas silvipastoris na Amazônia Oriental (2004)](ficha-veiga-2004-potencial-e-adocao-de-sistemas-silvipastoris-.md)
 - [Vosti et al. (2002) — Agricultural intensification by smallholders in the Western Brazilian Amazon (2002)](ficha-vosti-2002-agricultural-intensification-by-smallholders-.md)
 
+## Recuperação R4 das referências do manifesto Brienza (2026-12-17)
+
+Sete obras que estavam só como registro bibliográfico ganharam PDF custodiado e ficha R4:
+
+- [Almeida (2008) — Estimativa da área e do tempo de permanência da vegetação secundária na Amazônia Legal (2008)](ficha-almeida-2008-estimativa-da-area-de-ocorrencia-e-do-tempo-d.md)
+- [Arco-Verde et al. (2004) — Diagnóstico socioeconômico em áreas de pequenos produtores rurais de Roraima (2004)](ficha-arcoverde-2004-diagnostico-socio-economico-em-areas-de-peque.md)
+- [Ávila & Minae (1992) — Diagnosis and Design Methodology (1992)](ficha-avila-1992-diagnosis-and-design-methodology.md)
+- [Brienza Júnior (1999) — Biomass Dynamics of Fallow Vegetation Enriched with Leguminous Trees (1999)](ficha-junior-1999-biomass-dynamics-of-fallow-vegetation-enriche.md)
+- [Sá (1989) — Meteorology applied to agroforestry systems in the Brazilian Amazon region (1989)](ficha-sa-1989-meteorology-applied-to-agroforestry-systems-i.md)
+- [Smith et al. (1998) — Experiências agroflorestais na Amazônia brasileira (1998)](ficha-smith-1998-experiencias-agroflorestais-na-amazonia-brasi.md)
+- [Trecenti et al. (2008) — Integração lavoura-pecuária-silvicultura (2008)](ficha-trecenti-2008-integracao-lavoura-pecuaria-silvicultura.md)

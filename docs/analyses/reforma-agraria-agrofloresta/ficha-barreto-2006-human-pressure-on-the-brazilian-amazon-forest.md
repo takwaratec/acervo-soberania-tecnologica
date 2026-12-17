@@ -30,6 +30,12 @@ Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` co
 - O medido no lote: **766 blocos** no crivo, **443 âncoras de corpo** (distribuição: {"fragmento": 127, "nao_analisavel": 80, "corpo": 443, "legenda": 40, "numeracao": 76}).
 - Unidades do motor: **6 ACEITA**, 381 REVISAR, 56 EXCLUÍDA (total 443).
 
+## Leitura (conferida por página)
+
+- O tamanho da pressão. Em 2002, cerca de 47% da Amazônia brasileira estava sob algum tipo de pressão humana: áreas desmatadas, zonas urbanas, assentamentos de reforma agrária, áreas de mineração e exploração mineral e áreas com incidência de fogo [p. 12].
+- O que restava. O estudo indicou que ainda havia floresta sem evidência de pressão suficiente para cumprir a meta de expandir o sistema de áreas protegidas, incluindo cerca de 1 milhão de km² considerados prioritários para novas áreas protegidas e florestas públicas de produção; como a pressão aumentava, o governo precisava agir rápido [p. 12].
+- O lugar da reforma agrária no livro. A ocupação humana é tratada por vetor, com seção própria sobre assentamentos de reforma agrária e séries de área de assentamentos e de projetos na Amazônia Legal entre 1995 e 2002 [p. 6-7].
+
 ## Limites declarados
 
 - A contagem é textual, bloco a bloco; um dado pode tratar do tema sem usar a palavra.
