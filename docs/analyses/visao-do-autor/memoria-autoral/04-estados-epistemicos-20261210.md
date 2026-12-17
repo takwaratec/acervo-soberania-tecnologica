@@ -27,13 +27,13 @@ frente: MTCC-MEMORIA-AUTORAL
 | `NAO_OBTIDO` | procurado e não localizado; sustenta nada |
 | `NAO_VERIFICAVEL` | existe, mas o acesso está barrado por decisão ou por bloqueio; sustenta nada |
 
-**A regra, e é a razão de existir deste documento:** `NAO_LIDO`, `NAO_OBTIDO` e `NAO_VERIFICAVEL` **nunca contam como PASS**, e nenhum deles pode ser citado como se fosse fonte. Hoje são **17 de 57 unidades** nessa condição.
+**A regra, e é a razão de existir deste documento:** `NAO_LIDO`, `NAO_OBTIDO` e `NAO_VERIFICAVEL` **nunca contam como PASS**, e nenhum deles pode ser citado como se fosse fonte. Hoje são **17 de 58 unidades** nessa condição.
 
 ## 2. Os dez tipos documentais, e quantas unidades há em cada
 
 | Tipo | Unidades |
 |---|---|
-| `registro_historico` | 16 |
+| `registro_historico` | 17 |
 | `documento_institucional` | 24 |
 | `experiencia_empirica_autoral` | 6 |
 | `prototipo` | 0 |
@@ -111,8 +111,9 @@ frente: MTCC-MEMORIA-AUTORAL
 | U55 | Nota de abertura do curso e proposta SIEX 60015 — de 106 in… | `registro_historico` | **LIDO_PARCIAL** | 2026-12-16 |
 | U56 | Depoimento do autor — 17/12/2026: as quatro geodesicas têm … | `experiencia_empirica_autoral` | **LIDO_INTEGRAL** | 2026-12-17 (áudio transcrito) |
 | U57 | Depoimento do autor — 17/12/2026: a cúpula do Rio de Janeir… | `experiencia_empirica_autoral` | **LIDO_INTEGRAL** | 2026-12-17 (áudio transcrito) |
+| U58 | Aldeia Maracanã em 2012 — contexto verificado: casarão do D… | `registro_historico` | **LIDO_PARCIAL** | 2026-12-17 (web aberta; 8 URLs, títulos e descrições) |
 
-Totais por estado: LIDO_INTEGRAL **24** · LIDO_PARCIAL **16** · NAO_LIDO **4** · NAO_OBTIDO **12** · NAO_VERIFICAVEL **1** — soma **57**.
+Totais por estado: LIDO_INTEGRAL **24** · LIDO_PARCIAL **17** · NAO_LIDO **4** · NAO_OBTIDO **12** · NAO_VERIFICAVEL **1** — soma **58**.
 
 ## 4. Ficha por unidade
 
@@ -691,13 +692,33 @@ Cada unidade traz, em campos separados, **o que permite** e **o que não permite
 - **Não permite:** a data exata (dia) da montagem em Jacarepaguá — o depoimento dá o evento (Rio+20, junho de 2012), não o dia
 - **Não permite:** que exista peça escrita que registre a passagem pela aldeia Maracanã ou o batismo — só a declaração do autor
 - **Não permite:** que a cúpula de 2012 seja confirmada por descrição de vídeo: nenhuma descrição cita cidade nem evento (U21)
-- **Tentativa:** depoimento em áudio de 17/12/2026, transcrito; busca nos canais por 'Rio', 'Rio+20', 'Jacarepaguá' não executada ainda
+- **Não permite:** a grafia do nome do cacique que o batizou — 'Purimã' é transcrição e segue a confirmar pelo autor
+- **Tentativa:** depoimento em áudio de 17/12/2026, transcrito; busca nos canais por 'Rio', 'Rio+20', 'Jacarepaguá' não executada ainda; conferência do nome em web aberta em 17/12/2026: nada com 'Purimã' nem 'Purinam' (U58); transcrição refeita ouve 'Purimã'
 - **Comando registrado:** `transcrição de áudio do usuário (turno de 17/12/2026)`
-- **Nota:** Completa U21 (que dizia só 'Rio de Janeiro, sem fonte'): o autor nomeia Jacarepaguá, a Rio+20 e a aldeia Maracanã. A datação continua depoimento; a peça digitada (vídeo, foto) tem de ser baixada para confirmar.
+- **Nota:** Completa U21 (que dizia só 'Rio de Janeiro, sem fonte'): o autor nomeia Jacarepaguá, a Rio+20 e a aldeia Maracanã. A datação continua depoimento; a peça digitada (vídeo, foto) tem de ser baixada para confirmar. | 17/12/2026: o autor pediu conferir o nome ('salvo engano é a Purinam'); a transcrição refeita ouve 'Purimã'; nenhuma fonte escrita traz o nome. Decisão do autor: manter 'Purimã' como está e acrescentar o entorno verificado (U58).
+
+### U58 — Aldeia Maracanã em 2012 — contexto verificado: casarão do Duque de Saxe, SPI 1910, Museu do Índio 1953-1977, ocupação 2006, Rio+20 jun/2012, manifestações 2013
+
+**Tipo:** `registro_historico` · **Estado:** `LIDO_PARCIAL` · **Registrado em:** 2026-12-17 (web aberta; 8 URLs, títulos e descrições)
+
+- **Permite afirmar:** que o prédio da aldeia é o antigo Museu do Índio, na Rua Mata Machado, Maracanã, Rio de Janeiro, casarão doado pelo Duque de Saxe à União (Projecto Colabora; Prefeitura do Rio)
+- **Permite afirmar:** que ali funcionaram o SPI (criado em 1910, Rondon) e o primeiro Museu do Índio (1953-1977) (Funai; Prefeitura do Rio)
+- **Permite afirmar:** que indígenas de várias etnias ocupam o prédio desde 2006 (Funai)
+- **Permite afirmar:** que em junho de 2012 a Rio+20 e a Cúpula dos Povos ocorreram no Rio e a aldeia resistia à desocupação (Agência Pública; IHU; Carta Capital)
+- **Permite afirmar:** que em fev./mar. 2013 houve manifestações públicas em defesa da aldeia (02/02/2013 em frente ao prédio; 16/03/2013 contra a privatização do complexo; 22/03/2013 em frente à ALERJ) (UOL; Agência Brasil; JB)
+- **Permite afirmar:** que Afonso Apurinã aparece na imprensa de 2012-2013 como uma das lideranças da aldeia, e José Urutau Guajajara como cacique (MST-RJ; Agência Pública; piauí)
+- **Permite afirmar:** que o nome do cacique que batizou o autor não aparece em nenhuma dessas fontes: a grafia 'Purimã' é da transcrição do áudio (U57) e se mantém como está, a confirmar pelo autor
+- **Não permite:** a data exata (dia) da montagem da cúpula na aldeia
+- **Não permite:** que exista peça escrita que registre o batismo ou o nome 'Purimã'
+- **Não permite:** que a aldeia tenha sido recebida em consulado: as fontes achadas citam o prédio do antigo Museu do Índio (casarão), não consulado
+- **Não permite:** identidade do cacique que batizou o autor
+- **Tentativa:** web aberta em 17/12/2026: buscas 'Aldeia Maracanã', 'casarão', 'Duque de Saxe', 'manifestação', 'Purimã/Purinam cacique' (sem resultado para o nome)
+- **Comando registrado:** `web_search/curl sobre 8 URLs públicas (Projecto Colabora, Funai, Prefeitura do Rio, Agência Pública, IHU, Carta Capital, UOL, Agência Brasil, JB, piauí)`
+- **Nota:** Acrescenta o entorno verificável à U57. O nome do cacique que batizou o autor: a transcrição desta rodada (áudio do autor de 17/12/2026, 'confira o nome do cacique... salvo engano é a Purinam') foi refeita e ouve 'Purimã'. Nenhuma fonte escrita traz 'Purimã' nem 'Purinam'. O autor decidiu manter 'Purimã' como está e só acrescentar o entorno verificado. O tipo 'registro_historico' é o único da taxonomia do contrato que cobre a imprensa sobre o prédio; a taxonomia não tem tipo 'fonte aberta'.
 
 ## 5. O que a classificação revela, e não estava declarado antes
 
-**5.1 — 17 de 57 unidades não sustentam nada.** U08, U09, U10, U12, U13, U14, U18, U19, U21, U31, U32, U33, U34, U35, U40, U41, U50. Elas estão no corpus e não são evidência de coisa alguma; o que fazem é **nomear o que falta**.
+**5.1 — 17 de 58 unidades não sustentam nada.** U08, U09, U10, U12, U13, U14, U18, U19, U21, U31, U32, U33, U34, U35, U40, U41, U50. Elas estão no corpus e não são evidência de coisa alguma; o que fazem é **nomear o que falta**.
 
 **5.2 — 6 unidades não têm comando registrado,** e o critério 5 pede o comando tentado: U10, U12, U14, U18, U19, U21.
 

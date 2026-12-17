@@ -911,11 +911,37 @@
    "nao_permite": [
     "a data exata (dia) da montagem em Jacarepaguá — o depoimento dá o evento (Rio+20, junho de 2012), não o dia",
     "que exista peça escrita que registre a passagem pela aldeia Maracanã ou o batismo — só a declaração do autor",
-    "que a cúpula de 2012 seja confirmada por descrição de vídeo: nenhuma descrição cita cidade nem evento (U21)"
+    "que a cúpula de 2012 seja confirmada por descrição de vídeo: nenhuma descrição cita cidade nem evento (U21)",
+    "a grafia do nome do cacique que o batizou — 'Purimã' é transcrição e segue a confirmar pelo autor"
    ],
-   "tentativa": "depoimento em áudio de 17/12/2026, transcrito; busca nos canais por 'Rio', 'Rio+20', 'Jacarepaguá' não executada ainda",
+   "tentativa": "depoimento em áudio de 17/12/2026, transcrito; busca nos canais por 'Rio', 'Rio+20', 'Jacarepaguá' não executada ainda; conferência do nome em web aberta em 17/12/2026: nada com 'Purimã' nem 'Purinam' (U58); transcrição refeita ouve 'Purimã'",
    "comando_registrado": "transcrição de áudio do usuário (turno de 17/12/2026)",
-   "nota": "Completa U21 (que dizia só 'Rio de Janeiro, sem fonte'): o autor nomeia Jacarepaguá, a Rio+20 e a aldeia Maracanã. A datação continua depoimento; a peça digitada (vídeo, foto) tem de ser baixada para confirmar."
+   "nota": "Completa U21 (que dizia só 'Rio de Janeiro, sem fonte'): o autor nomeia Jacarepaguá, a Rio+20 e a aldeia Maracanã. A datação continua depoimento; a peça digitada (vídeo, foto) tem de ser baixada para confirmar. | 17/12/2026: o autor pediu conferir o nome ('salvo engano é a Purinam'); a transcrição refeita ouve 'Purimã'; nenhuma fonte escrita traz o nome. Decisão do autor: manter 'Purimã' como está e acrescentar o entorno verificado (U58)."
+  },
+  {
+   "id": "U58",
+   "unidade": "Aldeia Maracanã em 2012 — contexto verificado: casarão do Duque de Saxe, SPI 1910, Museu do Índio 1953-1977, ocupação 2006, Rio+20 jun/2012, manifestações 2013",
+   "tipo": "registro_historico",
+   "estado_acesso": "LIDO_PARCIAL",
+   "registrado_em": "2026-12-17 (web aberta; 8 URLs, títulos e descrições)",
+   "permite": [
+    "que o prédio da aldeia é o antigo Museu do Índio, na Rua Mata Machado, Maracanã, Rio de Janeiro, casarão doado pelo Duque de Saxe à União (Projecto Colabora; Prefeitura do Rio)",
+    "que ali funcionaram o SPI (criado em 1910, Rondon) e o primeiro Museu do Índio (1953-1977) (Funai; Prefeitura do Rio)",
+    "que indígenas de várias etnias ocupam o prédio desde 2006 (Funai)",
+    "que em junho de 2012 a Rio+20 e a Cúpula dos Povos ocorreram no Rio e a aldeia resistia à desocupação (Agência Pública; IHU; Carta Capital)",
+    "que em fev./mar. 2013 houve manifestações públicas em defesa da aldeia (02/02/2013 em frente ao prédio; 16/03/2013 contra a privatização do complexo; 22/03/2013 em frente à ALERJ) (UOL; Agência Brasil; JB)",
+    "que Afonso Apurinã aparece na imprensa de 2012-2013 como uma das lideranças da aldeia, e José Urutau Guajajara como cacique (MST-RJ; Agência Pública; piauí)",
+    "que o nome do cacique que batizou o autor não aparece em nenhuma dessas fontes: a grafia 'Purimã' é da transcrição do áudio (U57) e se mantém como está, a confirmar pelo autor"
+   ],
+   "nao_permite": [
+    "a data exata (dia) da montagem da cúpula na aldeia",
+    "que exista peça escrita que registre o batismo ou o nome 'Purimã'",
+    "que a aldeia tenha sido recebida em consulado: as fontes achadas citam o prédio do antigo Museu do Índio (casarão), não consulado",
+    "identidade do cacique que batizou o autor"
+   ],
+   "tentativa": "web aberta em 17/12/2026: buscas 'Aldeia Maracanã', 'casarão', 'Duque de Saxe', 'manifestação', 'Purimã/Purinam cacique' (sem resultado para o nome)",
+   "comando_registrado": "web_search/curl sobre 8 URLs públicas (Projecto Colabora, Funai, Prefeitura do Rio, Agência Pública, IHU, Carta Capital, UOL, Agência Brasil, JB, piauí)",
+   "nota": "Acrescenta o entorno verificável à U57. O nome do cacique que batizou o autor: a transcrição desta rodada (áudio do autor de 17/12/2026, 'confira o nome do cacique... salvo engano é a Purinam') foi refeita e ouve 'Purimã'. Nenhuma fonte escrita traz 'Purimã' nem 'Purinam'. O autor decidiu manter 'Purimã' como está e só acrescentar o entorno verificado. O tipo 'registro_historico' é o único da taxonomia do contrato que cobre a imprensa sobre o prédio; a taxonomia não tem tipo 'fonte aberta'."
   }
  ]
 }

@@ -113,7 +113,7 @@ O que o inventário anterior de fato diz sobre 2014 é outra coisa: uma **fotogr
 
 ## 6. O que continua sem confirmação
 
-- **A cúpula de 2012 — lugar, evento e aldeia** — declarados pelo autor em 17/12/2026: montada em **Jacarepaguá, Rio de Janeiro, na Rio+20**; depois levada à **aldeia Maracanã**, apresentada ao cacique **Purimã**, que o batizou **Takwara Rapuy** (U57). Nenhuma descrição de vídeo cita cidade ou evento; a datação continua depoimento até a peça ser baixada e lida.
+- **A cúpula de 2012 — lugar, evento e aldeia** — declarados pelo autor em 17/12/2026: montada em **Jacarepaguá, Rio de Janeiro, na Rio+20**; depois levada à **aldeia Maracanã**, apresentada ao cacique **Purimã** (grafia da transcrição, a confirmar), que o batizou **Takwara Rapuy** (U57). O entorno da aldeia está verificado em fonte aberta (U58): o prédio é o antigo casarão do Duque de Saxe, sede do SPI (1910) e do primeiro Museu do Índio (1953–1977), ocupado desde 2006, e em 2013 houve manifestações públicas em sua defesa; a grafia 'Purimã' é da transcrição e segue a confirmar pelo autor. Nenhuma descrição de vídeo cita cidade ou evento; a datação continua depoimento até a peça ser baixada e lida.
 - **Vídeo de 2013 com a geração vegetal** — existe no YouTube, por declaração do autor (U56); não baixado.
 - **Vídeo do domo de 2018** — existe no YouTube, por declaração do autor (U56); não baixado.
 - **Datação de 2013 e 2018** — por enquanto por depoimento; a data da página de cada vídeo existirá assim que eles forem baixados.

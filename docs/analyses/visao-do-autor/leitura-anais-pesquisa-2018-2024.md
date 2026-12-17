@@ -56,7 +56,7 @@ O que não está na tabela, e que é preciso dizer uma vez: eu tenho o meu arqui
 
 Em 2012 eu montei o primeiro domo em Jacarepaguá, no Rio de Janeiro, durante a Rio+20: geodésica de bambu 3V, 10 metros de diâmetro, 120 varas, sem uso de ferramenta, cinco pessoas em duas horas [1, 28]. A conexão era um esticador de cabo de aço partido ao meio, unido à ponta do bambu com resina epóxi. O domo rachou em quinze dias. O poliuretano vegetal ainda não existia.
 
-Depois a levei à aldeia Maracanã, onde a apresentei ao cacique Purimã, que me batizou Takwara Rapuy [28].
+Depois a levei à aldeia Maracanã, onde a apresentei ao cacique Purimã, que me batizou Takwara Rapuy [28]. A aldeia é o antigo casarão do Duque de Saxe, onde funcionaram o SPI (1910) e o primeiro Museu do Índio (1953–1977); ocupado por indígenas de várias etnias desde 2006, o prédio resistia à demolição para dar lugar ao estacionamento do estádio, e em 2013 houve manifestações públicas em sua defesa — em 2 de fevereiro, em 16 de março contra a privatização do complexo, em 22 de março em frente à ALERJ [29].
 
 O recorde de velocidade e a falha estrutural são o mesmo experimento. Dez metros em duas horas, cinco pessoas, sem ferramenta — e quinze dias de vida. Quem cita "2 h para 10 m" sem a rachadura leva só a metade favorável de um ensaio que terminou mal. A velocidade de 2012 não prova mérito do sistema que veio depois; mostra que o caminho sem poliuretano vegetal era rápido e frágil.
 
@@ -172,7 +172,8 @@ Documentos:
 [25] depoimento, 5/12/2026.
 [26] vídeos de 2013 (a confecção, oficina Tacuara Rapuita) e do domo de 2018, no YouTube.
 [27] roteiro de ensaios TTR, 20/10/2023.
-[28] depoimento, 17/12/2026 (cúpula de 2012 em Jacarepaguá, na Rio+20; aldeia Maracanã; cacique Purimã).
+[28] depoimento, 17/12/2026 (cúpula de 2012 em Jacarepaguá, na Rio+20; aldeia Maracanã; cacique Purimã — grafia da transcrição, a confirmar).
+[29] imprensa aberta sobre a Aldeia Maracanã: Projecto Colabora 2018; Funai 2013; Agência Pública 2013; UOL 02/02/2013; Agência Brasil 16/03/2013; JB 22/03/2013 (entorno verificado em 17/12/2026).
 
 ## Nota de autoria e assistência
 
