@@ -180,3 +180,25 @@ Fichas de registro bibliográfico derivadas do manifesto de referências citadas
 - produzir fichas pelo método documental do Acervo;
 - criar estados da arte somente quando houver conjunto suficiente de fontes auditadas.
 
+## Reprocessamento R4 (lote MTCC 2026-12-17) — 17 fichas
+
+Fichas R4 geradas sobre o lote `LOTE-MTCC-REFORMA-AGRARIA-20261217-R1` (17 PDFs, 1.473 p., 22.043 blocos, 11.232 unidades), com `pacote_privado` `mtcc-reforma-agraria-20261217`, `selo_documento` e `frente: REFORMA-AGRARIA`. As fichas anteriores da gaveta (release 1) permanecem intactas.
+
+- [Agroecologia e soberania alimentar: o caso do PDS Mário Lago (2024)](ficha-agroecologia-soberania-alimentar-pds-mario-lago-2024.md)
+- [Caderno de Formação: Certificação Participativa de Produtos Ecológicos (2004)](ficha-ecovida-caderno-certificacao-participativa-2004.md)
+- [Raízes da Resistência (2025)](ficha-hillenkamp-et-al-2025-raizes-da-resistencia.md)
+- [Varal produtivo agroecológico (2018)](ficha-lobo-et-al-2018-varal-produtivo-agroecologico.md)
+- [Enriquecimento de 500 quintais produtivos (2018)](ficha-lopes-et-al-2018-enriquecimento-500-quintais.md)
+- [Revolução Agroecológica: o Movimento de Camponês a Camponês da ANAP em Cuba (2012)](ficha-machin-sosa-et-al-2012-revolucao-agroecologica.md)
+- [Escola Popular de Agroecologia Egídio Brunetto (2023)](ficha-marchetti-et-al-2023-escola-egidio-brunetto-bioinsumos.md)
+- [Produção agroecológica em assentamentos de Teixeira de Freitas (2018)](ficha-nascimento-et-al-2018-producao-agroecologica-assentamentos.md)
+- [Método de Análise Econômico-Ecológica de Agroecossistemas (2017)](ficha-petersen-et-al-2017-metodo-analise-agroecossistemas.md)
+- [Promovendo a soberania alimentar: Dois Riachões (2024)](ficha-promovendo-soberania-alimentar-dois-riachoes-2024.md)
+- [Quintais produtivos em assentamentos agroecológicos (2024)](ficha-quintais-produtivos-assentamentos-agroecologicos-2024.md)
+- [Estudo da política de implementação de assentamentos (2016)](ficha-estudo-politica-implementacao-assentamentos.md)
+- [Quintais produtivos e segurança alimentar no Assentamento Ubá (2024)](ficha-quintais-produtivos-seguranca-alimentar-ubs.md)
+- [Quintais produtivos, segurança alimentar e protagonismo feminino (2024)](ficha-quintais-produtivos-protagonismo-feminino.md)
+- [Ferramentas participativas em assentamento (2014)](ficha-souza-et-al-2014-ferramentas-participativas.md)
+- [Internalização da soberania alimentar (2022)](ficha-souza-schneider-2022-internalizacao-soberania-alimentar.md)
+- [Conflitos no Campo Brasil 2024](ficha-cpt-2024-conflitos-no-campo.md)
+
