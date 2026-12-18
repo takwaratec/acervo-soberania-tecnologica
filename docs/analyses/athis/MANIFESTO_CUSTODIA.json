@@ -22,13 +22,13 @@
   },
   "pdf": {
    "arquivo": "estado-da-arte.pdf",
-   "sha256": "58cff278c761dc9c036434c70fbb0033ce0b89e532ed18dcc04cf9aec4eed386",
-   "bytes": 119924,
+   "sha256": "746dab3a0375c836ff420a1e600677c3a1e68acf1b7bf342d6887b66d14f8dab",
+   "bytes": 119920,
    "caminho_no_drive": "TakwaraTec_Acervo/00_CUSTODIA_R4/his-athis-gaveta-r4-20261210/peca/estado-da-arte.pdf",
    "drive_id": "1BJzkWvM_2gYA8eB9llHCGUq7qF3Aj6Fk",
-   "nota": "edicao de 14/12/2026, com encerramento critico, ligacao com o bambu, glossario e bibliografia",
-   "paginas": 15,
-   "data": "2026-12-14"
+   "nota": "edicao de 17/12/2026, com encerramento critico, ligacao com o bambu, glossario e bibliografia",
+   "paginas": 22,
+   "data": "2026-12-17"
   },
   "edicoes_anteriores": [
    {
@@ -71,6 +71,12 @@
     "data": "2026-12-14",
     "bytes": 109871,
     "sha256": "6e18067661e6a643",
+    "estado": "substituida"
+   },
+   {
+    "data": "2026-12-15",
+    "bytes": 119924,
+    "sha256": "58cff278c761dc9c036434c70fbb0033ce0b89e532ed18dcc04cf9aec4eed386",
     "estado": "substituida"
    }
   ]
