@@ -51,10 +51,14 @@ forma), e como o Release 2 deve apresentá-los ao leitor.
 
 ### Mapa do corpus do Release 2 (medido em 18/12/2026, `main` = `47000cfc`)
 
-Universal: 31 gavetas em `docs/analyses/` (mais `docs/analyses/index.md` na raiz), 1.215 arquivos `.md` (contados por `tipo_documental`:
-329 `ficha-cientifica`, 278 `ficha-academica`, 213 `instrumento-de-pesquisa`, 62
-`estado-da-arte`, 51 `laudo-ou-certificado-de-ensaio`, 46 `sintese-critica`, 40
-`norma-ou-regulamento`, 30 `documento-institucional` etc.).
+Universal (medido na `main` de 18/12/2026, **antes** do pacote R3): 31 gavetas em `docs/analyses/`
+(mais `docs/analyses/index.md` na raiz), 1.216 arquivos `.md` somando as 31 gavetas e o índice da
+raiz — a cópia congelada tem os 1.216 mais 47 arquivos `.md` do próprio pacote R3
+(`auditoria_sol_r3/`), e a contagem feita sobre a cópia dá 1.263 (é a cópia, não a `main`, que
+acrescenta 47). Por `tipo_documental` (só os da `main`, antes do pacote): 329 `ficha-cientifica`,
+278 `ficha-academica`, 214 `instrumento-de-pesquisa`, 62 `estado-da-arte`, 51
+`laudo-ou-certificado-de-ensaio`, 46 `sintese-critica`, 40 `norma-ou-regulamento`, 30
+`documento-institucional`, 24 `indice` e o resto até 1.216.
 
 Gavetas com estado da arte publicado (`tipo_documental: estado-da-arte`), data do front matter:
 - `reforma-agraria-agrofloresta` — «Reforma agrária, agroecologia e sistemas agroflorestais: o
