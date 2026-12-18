@@ -28,15 +28,15 @@
  "fontes": [
   {
    "caminho_no_repositorio": "docs/analyses/athis/estado-da-arte.md",
-   "bytes": 53829,
-   "sha256": "863f6c61cce29aab9920c741f74a425b101ade75d6c3f3b16c65ebe988474a2c",
+   "bytes": 76565,
+   "sha256": "1fefa89f4f8a25e88d56876e85a87aaa1eec258a6267b870bd78804d1cea9f8c",
    "metodo": "git_show_no_commit",
    "papel": "OBJETO AUDITADO"
   },
   {
    "caminho_no_repositorio": "docs/analyses/athis/MANIFESTO_CUSTODIA.json",
-   "bytes": 39642,
-   "sha256": "b33f4eabef7bb85c1e39dcaf8441f43ee5d4b91bce084d4182acd8e833a09718",
+   "bytes": 39960,
+   "sha256": "1b42f9b60ebbcd58c891d380c200b0600ef06a05a76d3b49837da30dbd96e6f5",
    "metodo": "git_show_no_commit",
    "papel": "custódia declarada das obras"
   },
@@ -87,8 +87,8 @@
   },
   "pdf_da_peca": {
    "caminho": "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/his-athis-gaveta-r4-20261210/peca/estado-da-arte.pdf",
-   "bytes": 87395,
-   "sha256": "ec8280b3a664936376da4191fdb036f355bcb3bf2a64c86b7de3527d6ff33aae",
+   "bytes": 119924,
+   "sha256": "58cff278c761dc9c036434c70fbb0033ce0b89e532ed18dcc04cf9aec4eed386",
    "paginas": 15,
    "nota": "edicao revisada. A edicao anterior, de 79370 bytes e sha 7fa6, fica no bloco edicoes_anteriores do manifesto de custodia"
   },
@@ -374,7 +374,7 @@
   "GATE_VALORES_EDICAO_REVISADA.json": "mede esta edicao, e e o aparato que responde ao furo F03"
  },
  "contagens_da_edicao_revisada": {
-  "secoes": 16,
+  "secoes": 23,
   "grupos_de_citacao": 150,
   "ocorrencias_autor_ano": 151,
   "referencias_distintas": 27,

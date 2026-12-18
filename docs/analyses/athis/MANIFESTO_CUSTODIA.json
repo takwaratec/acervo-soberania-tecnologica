@@ -17,16 +17,16 @@
  "peca": {
   "markdown": {
    "arquivo": "docs/analyses/athis/estado-da-arte.md",
-   "bytes": 53829,
-   "sha256": "863f6c61cce29aab9920c741f74a425b101ade75d6c3f3b16c65ebe988474a2c"
+   "bytes": 76565,
+   "sha256": "1fefa89f4f8a25e88d56876e85a87aaa1eec258a6267b870bd78804d1cea9f8c"
   },
   "pdf": {
    "arquivo": "estado-da-arte.pdf",
-   "sha256": "ec8280b3a664936376da4191fdb036f355bcb3bf2a64c86b7de3527d6ff33aae",
-   "bytes": 87395,
+   "sha256": "58cff278c761dc9c036434c70fbb0033ce0b89e532ed18dcc04cf9aec4eed386",
+   "bytes": 119924,
    "caminho_no_drive": "TakwaraTec_Acervo/00_CUSTODIA_R4/his-athis-gaveta-r4-20261210/peca/estado-da-arte.pdf",
    "drive_id": "1BJzkWvM_2gYA8eB9llHCGUq7qF3Aj6Fk",
-   "nota": "edicao de fechamento da segunda leitura, com os dez itens acatados",
+   "nota": "edicao de 14/12/2026, com encerramento critico, ligacao com o bambu, glossario e bibliografia",
    "paginas": 15,
    "data": "2026-12-14"
   },
@@ -59,6 +59,18 @@
     "data": "2026-12-14",
     "bytes": 87483,
     "sha256": "a5582f8ed0414e7c",
+    "estado": "substituida"
+   },
+   {
+    "data": "2026-12-14",
+    "bytes": 87395,
+    "sha256": "ec8280b3a6649363",
+    "estado": "substituida"
+   },
+   {
+    "data": "2026-12-14",
+    "bytes": 109871,
+    "sha256": "6e18067661e6a643",
     "estado": "substituida"
    }
   ]
@@ -902,7 +914,9 @@
   "referencias_no_texto": 27,
   "trabalhos_citados": 26,
   "fontes_normativas_citadas": 1,
-  "nota_de_campo_legado": "o campo texto_cita, que declarava 23, foi removido em 2026-12-14. Ele media a versao anterior do texto e contradizia referencias_no_texto"
+  "nota_de_campo_legado": "o campo texto_cita, que declarava 23, foi removido em 2026-12-14. Ele media a versao anterior do texto e contradizia referencias_no_texto",
+  "secoes": 23,
+  "bibliografia_com_entradas": 27
  },
  "identidades_corrigidas": {
   "quando": "2026-12-13",
