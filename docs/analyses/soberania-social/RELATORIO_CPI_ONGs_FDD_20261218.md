@@ -631,27 +631,30 @@ SENADO FEDERAL. **Notas taquigráficas da 32ª reunião da CPI das ONGs**, de 12
 Senado Federal, 2023. [LACUNA · citadas por indicação do inventário; arquivo de notas não está na custódia deste
 corpo — os números de reuniões, oitivas, ofícios e diligências vêm delas]
 
-SENADO FEDERAL. **PL nº 6.047/2023** — Transparência e governança das OSCs; quarentena de agentes públicos.
-Autoria: CPI das ONGs. Brasília: Senado Federal, 14 dez. 2023. 5 p. [PASS · `PL6047-2023_original-CPI-das-ONGs.pdf`,
-sha256 `ebe0b813…`]
-
-SENADO FEDERAL. **PL nº 6.048/2023** — Liminares em ações civis públicas e obras estruturantes. 5 p. [PASS]
-SENADO FEDERAL. **PL nº 6.049/2023** — Normas gerais do Fundo Amazônia. 6 p. [PASS]
-SENADO FEDERAL. **PL nº 6.050/2023** — Atividades econômicas em terras indígenas. 20 p. [PASS]
-SENADO FEDERAL. **PL nº 6.051/2023** — Conflito de interesses e revogação de dispositivos. 6 p. [PASS]
-SENADO FEDERAL. **PL nº 6.052/2023** — Publicidade de doações estrangeiras a OSCs. 3 p. [PASS]
-SENADO FEDERAL. **PL nº 6.053/2023** — Laudos técnicos em demarcação de terras indígenas. 4 p. [PASS]
-SENADO FEDERAL. **PL nº 6.054/2023** — Conflito de interesses entre terceiro setor e Administração Pública.
-4 p. [PASS]
-
 SENADO FEDERAL. **Parecer da CTFC ao PL nº 6.047/2023** (2024), rel. Sen. Styvenson Valentim — quatro emendas
 sem numeração. Brasília: Senado Federal, 2024. 8 p. [PASS · `PL6047-2023_parecer-CTFC-2024-quatro-emendas-sem-numeracao.pdf`]
 
 SENADO FEDERAL. **Pauta da 2ª Reunião da CTFC (12/03/2025)**, contém PL 6.047 e PL 3.953. Brasília: Senado
 Federal, 2025. 69 p. [PASS · não é avulso do PL 6.047; o PL ocupa as pp. 33–45]
 
-SENADO FEDERAL. **RQS nº 292/2023**: consulta à tramitação. Brasília: Senado Federal, 2026.
-[PASS · snapshot `senado_materia_RQS-292-2023.html`]
+SENADO FEDERAL. **PL nº 6.047/2023** — Transparência e governança das OSCs; quarentena de agentes públicos.
+Autoria: CPI das ONGs. Brasília: Senado Federal, 14 dez. 2023. 5 p. [PASS · `PL6047-2023_original-CPI-das-ONGs.pdf`,
+sha256 `ebe0b813…`]
+
+SENADO FEDERAL. **PL nº 6.048/2023** — Liminares em ações civis públicas e obras estruturantes. 5 p. [PASS]
+
+SENADO FEDERAL. **PL nº 6.049/2023** — Normas gerais do Fundo Amazônia. 6 p. [PASS]
+
+SENADO FEDERAL. **PL nº 6.050/2023** — Atividades econômicas em terras indígenas. 20 p. [PASS]
+
+SENADO FEDERAL. **PL nº 6.051/2023** — Conflito de interesses e revogação de dispositivos. 6 p. [PASS]
+
+SENADO FEDERAL. **PL nº 6.052/2023** — Publicidade de doações estrangeiras a OSCs. 3 p. [PASS]
+
+SENADO FEDERAL. **PL nº 6.053/2023** — Laudos técnicos em demarcação de terras indígenas. 4 p. [PASS]
+
+SENADO FEDERAL. **PL nº 6.054/2023** — Conflito de interesses entre terceiro setor e Administração Pública.
+4 p. [PASS]
 
 SENADO FEDERAL. **Relatório final da CPI das ONGs (2007–2010)**: Comissão Parlamentar de Inquérito sobre a
 atuação de ONGs. Requerimento 201/2007-SF; Presidente: Sen. Heráclito Fortes; Relator: Sen. Inácio Arruda.
@@ -663,11 +666,14 @@ atuação de organizações não governamentais. Relator: Sen. Marcio Bittar; Pr
 Brasília: Senado Federal, 5 dez. 2023. 274 p. Registro SF/23563.90220-77. [PASS · `cpi-ongs-relatorio-final-2023.pdf`,
 sha256 `d1cb7d8c…`]
 
+SENADO FEDERAL. **RQS nº 292/2023**: consulta à tramitação. Brasília: Senado Federal, 2026.
+[PASS · snapshot `senado_materia_RQS-292-2023.html`]
+
 TAKWARA, F. F. **Anais da Pesquisa 2018–2024**, fluxo LaPeCFaS. Brasília, s.d. [PASS · registro do próprio
 autor — a única fonte da frase 'aprovado no mérito técnico pelo Conselho, porém sem alocação orçamentária ou
 liberação de verbas'; é relato do proponente, não fonte independente]
 
-### Lacunas de referência declaradas
+## Lacunas de referência declaradas
 
 **O corpus traz lacunas reais**, e a lacuna é declarada aqui em vez de preenchida com estimativa.
 
