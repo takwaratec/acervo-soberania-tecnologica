@@ -90,7 +90,7 @@ Gavetas com estado da arte publicado (`tipo_documental: estado-da-arte`), data d
 
 Gavetas **sem** estado da arte (só fichas/índice): `povos-indigenas` (44 `.md`, 43 fichas
 científicas, lote MTCC de 16/12/2026), `saneamento` (37 fichas, Teco R16), `fundamentos` (25
-`.md`; absorvida pela SOBERANIA-SOCIAL em 17/12/2026), `politica-habitacional` (15 `.md`),
+`.md`; absorção declarada por ato de 17/12/2026, vale pelo `write_scope`, mas a migração dos .md ainda não foi feita), `politica-habitacional` (15 `.md`),
 `percecao-social` (9), `avaliacao-pos-ocupacao` (5), `grandes-obras-amazonia` (4), `tecnologia-takwara`
 (17), `respaldo-academico` (14), `bambusc-catalogo-20261119` (9), `boro` (34), `cobre` (69).
 
@@ -117,7 +117,8 @@ contradição entre "tecnologia própria nenhuma" e citar gavetas técnicas.
 
 **P3 — O Release 2 como conjunto.** Qual é, na sua leitura, o eixo de abertura do Release 2, o
 que entra junto com a soberania social e o que fica para release posterior? Considere: (a) a
-gaveta soberania social absorve `fundamentos` (ato de 17/12/2026); (b) há 19 gavetas com estado
+gaveta soberania social absorve `fundamentos` por ato de 17/12/2026 — escopo declarado, arquivos
+ainda em `docs/analyses/fundamentos/` (25 `.md`); (b) há 19 gavetas com estado
 da arte e 12 sem; (c) o recorte social R1 (122 fichas, 29/11/2026) é anterior às 54 fichas R4 de
 reforma agrária e às 43 de povos indígenas. Critério: proposta executável, dizendo o que muda
 no `index` e no que existe hoje.

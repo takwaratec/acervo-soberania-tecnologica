@@ -20,25 +20,23 @@ direcionar o leitor ao acervo científico contido no repositório.*
 
 ## Entrada
 
-- `auditoria_sol_r3/BRIEF_SOL_R3_CONSULTORIA_EDITORIAL.md` — o pedido, com P1–P5, critério de
+- `BRIEF_SOL_R3_CONSULTORIA_EDITORIAL.md` — o pedido, com P1–P5, critério de
   cada pergunta, mapa do corpus do Release 2 e defeitos conhecidos (esta rodada).
-- Objeto de leitura editorial: `docs/analyses/soberania-social/ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V12.md`
+- Objeto de leitura editorial: `ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V12.md` (link relativo à gaveta)
   (78.602 B, sha256 `50c6d06da444e693…`), cópia congelada em
-  `auditoria_sol_r3/material/PUBLICADO_prosa.md` (mesmos bytes e sha256).
+  `material/PUBLICADO_prosa.md` (mesmos bytes e sha256).
 - Derivado: `ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V12.html` (88.075 B, `a3a47e1fb01e021f…`),
-  cópia em `auditoria_sol_r3/material/PUBLICADO_leitura.html`; gerador determinístico
+  cópia em `material/PUBLICADO_leitura.html`; gerador determinístico
   versionado na gaveta (`gerar_html_estado_da_arte_soberania.py`, confere o sha do fonte).
 
 ## Material de consulta (no pacote)
 
 - `material/fichas/*.md` — as 41 fichas das obras citadas na v12 (cópia do estado de 18/12/2026);
-- `auditoria_sol_r1/MANIFESTO_FONTES_SOL.json` — 46 PDFs em custódia privada: obra, arquivo,
-  bytes, sha256, gaveta, ficha (caminho no repositório: `auditoria_sol_r1/`);
+- `material/MANIFESTO_FONTES_SOL.json` — 46 PDFs em custódia privada: obra, arquivo, bytes,
+  sha256, gaveta, ficha (cópia idêntica à de `auditoria_sol_r1/MANIFESTO_FONTES_SOL.json`);
 - `material/CONFERENCIA_DE_CUSTODIA_20261218.md` — conferência da custódia da frente (46 de
   46 arquivos com sha em igualdade ao manifesto em 18/12/2026), cópia no pacote;
 - `material/REVISITA_FRENTES_20261218.md` — estado medido das gavetas citadas, cópia no pacote;
-- `material/MANIFESTO_FONTES_SOL.json` — 46 PDFs em custódia privada (obra, arquivo, bytes,
-  sha256, gaveta, ficha), cópia do estado de `auditoria_sol_r1/`;
 - `material/os-tupinamba-em-rouen-e-o-horror-de-montaigne.md` — nota que entrou na v12 em
   18/12/2026 (cópia no pacote para o link interno da v12 resolver).
 
