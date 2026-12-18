@@ -1,290 +1,214 @@
 ---
 tipo_documental: estado-da-arte
 estado_documental: em-revisao-documental
-fonte_primaria: fichas do eixo com fonte integral conferida (66 fichas)
-titulo: "Estado da Arte — Reforma Agrária, Agroecologia e Sistemas Agroflorestais no Brasil"
-data_revisao: 2026-08-10
+titulo: "Reforma agrária, agroecologia e sistemas agroflorestais: o que 53 leituras medem e o que ainda não medem"
+data_revisao: 2026-12-17
 responsavel_curadoria: Fabio Takwara
 gaveta: reforma-agraria-agrofloresta
-fontes_analisadas: 27
-fontes_registro: 39
+fonte_primaria: "54 fichas R4 da gaveta, 53 com leitura conferida por página e uma com leitura bloqueada declarada"
+fichas_no_corpus: 54
+fichas_lidas_por_pagina: 53
+fichas_com_leitura_bloqueada: 1
+referencias_sem_custodia: 17
+obras_citadas: 43
+declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
 ---
 
-# Estado da Arte: Reforma Agrária, Agroecologia e Sistemas Agroflorestais no Brasil
+# Reforma agrária, agroecologia e sistemas agroflorestais: o que 53 leituras medem e o que ainda não medem
 
-*Síntese Curatorial Baseada em Evidências*
+> **Nota de leitura.** A Parte I é prosa corrida sobre o corpus da gaveta. A Parte II é a bibliografia em ABNT. A página citada é a do PDF custodiado, conferida na leitura; quando a folha impressa diverge, a divergência está anotada na ficha e não se transporta para cá.
 
-## Síntese
+## A pergunta que estas leituras não respondem
 
-Esta síntese organiza o conjunto documental da gaveta `reforma-agraria-agrofloresta` em seis eixos, cobrindo o recorte 1966–2025. O fundo é composto por 66 fichas: **27 com texto integral ou análise de conteúdo conferida** (10 em estado `edicao-publica-conformada` e 17 em `em-revisao-documental`) e **39 registros bibliográficos** sem texto integral analisado (4 nas conformadas e 35 em revisão). O recorte privilegia fontes brasileiras (e um conjunto cubano de referência metodológica) sobre agroecologia, reforma agrária, sistemas agroflorestais (SAFs), soberania alimentar e economia feminista. A escrita segue a regra do Acervo: **não fabricar dados** — onde a fonte é um registro, ela aparece como tal; onde é análise de conteúdo, as afirmações são atribuídas à ficha-fonte. Os 39 registros **não sustentam afirmações de conteúdo**: aparecem apenas como indicadores de campo bibliográfico ou pendência.
+Não é objeto deste texto dizer se a reforma agrária brasileira funcionou. A pergunta é o que 53 leituras, feitas contra o arquivo custodiado e com página conferida, medem de fato, com que números, e onde o conjunto para de medir. Uma obra do corpus, Vosti et al. (2002), tem camada de texto corrompida e não sustenta afirmativa alguma com página; dezessete referências antigas do acervo são fichas de autor, de organismo ou de base de dados, ou referências citadas sem documento, e também não entram na conta. O que se afirma adiante vale para o corpus que foi lido.
 
-## Resumo Executivo
+O recorte é o Brasil, com uma exceção metodológica de Cuba (MACHIN SOSA et al., 2012) e uma obra de referência da ICRAF sobre a história da agrofloresta (NAIR, 1993). O corpus cobre de 1966 a 2025. São regiões, décadas e métodos diferentes. É justamente por isso que as convergências contam.
 
-- ✓ **Convergência documental moderada** — a reforma agrária não se resume à titulação: a reprodução social cotidiana, os conflitos de geração e a inserção no mercado condicionam a estabilização camponesa ([Pessoa 1997](pessoa-1997-revanche-camponesa.md); [Petrone 1966](petrone-1966-baixada-ribeira.md); [Souza & Schneider 2022](souza-schneider-2022-internalizacao-soberania-alimentar.md)).
-- ✓ **Convergência documental moderada** — o método participativo é transversal ao conjunto documental: da análise econômico-ecológica de agroecossistemas da AS-PTA ([Petersen et al. 2017](petersen-et-al-2017-metodo-analise-agroecossistemas.md)) ao Camponês a Camponês cubano ([Machín Sosa et al. 2012](machin-sosa-et-al-2012-revolucao-agroecologica.md)) e às ferramentas aplicadas em assentamentos paulistas ([Souza et al. 2014](souza-et-al-2014-ferramentas-participativas.md)).
-- ⚠ **Evidência qualitativa convergente, com confiança baixa a moderada** — as fontes descrevem os quintais produtivos do Extremo Sul da Bahia como unidades de segurança e soberania alimentar e registram sua contribuição para a diversidade produtiva, dentro dos limites das amostras estudadas ([Lopes et al. 2018](lopes-et-al-2018-enriquecimento-500-quintais.md); [Quintais Produtivos 2024](quintais-produtivos-assentamentos-agroecologicos-2024.md); [Nascimento et al. 2018](nascimento-et-al-2018-producao-agroecologica-assentamentos.md)).
-- ✓ **Confiança moderada a alta** — a economia feminista e o trabalho invisível das agricultoras são dimensões centrais da agroecologia ([Telles 2018](telles-2018-economia-invisivel-agricultoras-agroecologicas.md); [Siliprandi 2009](siliprandi-2009-mulheres-agroecologia.md); [Hillenkamp et al. 2025](hillenkamp-et-al-2025-raizes-da-resistencia.md)).
-- ⚠ **Evidência moderada** — SAFs como restauração produtiva: recomendações consolidadas em guia técnico ([Miccolis et al. 2016](miccolis-et-al-2016-restauracao-ecologica-safs.md)) e indícios biogeoquímicos em Tomé-Açu ([Brancher 2010](tome-acu-brancher-2010-carbono.md); [Souza 2013](tome-acu-souza-2013-n2o.md); [Oliveira Neto et al. 2022](tome-acu-oliveira-neto-et-al-2022-regeneracao-natural.md)), com parte das fontes ainda em revisão documental.
-- ⚠ **Evidência moderada** — a soberania alimentar é interiorizada como discurso, mas não se converte automaticamente em prática produtiva ([Souza & Schneider 2022](souza-schneider-2022-internalizacao-soberania-alimentar.md)) — em tensão com os casos baianos de prática consolidada ([Dois Riachões 2024](promovendo-soberania-alimentar-dois-riachoes-2024.md); [PDS Mário Lago 2024](agroecologia-soberania-alimentar-pds-mario-lago-2024.md)).
-- ✗ **Sem evidência (na gaveta)** — funcionamento normativo detalhado da certificação participativa: Ecovida e SPG/MAPA permanecem registros, sem documento normativo integral analisado ([Ecovida](ecovida-certificacao-participativa.md)).
-- ✗ **Sem evidência** — economia quantitativa consolidada dos assentamentos: os resumos baianos são descritivos, sem balanços econômicos (ver seção 9, lacuna L7).
-- ✗ **Sem evidência** — o período 1970–1990 da luta pela terra: a gaveta não contém fontes sobre ocupações, militância e formação dos assentamentos nesse intervalo (ver seção 9, lacuna L6).
+O quadro conceitual do período foi fixado antes de o corpus começar. Oliveira (2003, p. 5) recorda que Crítica à razão dualista nasceu em 1972, nos anos do governo Médici, e identificava o subdesenvolvimento como produto da evolução capitalista. A operação era criticar o dualismo (OLIVEIRA, 2003, p. 17) e mostrar, no que se chamava de atraso, o modo de compatibilizar a acumulação global (OLIVEIRA, 2003, p. 55). A modernização conservadora de que falam Pessoa e a política compensatória de que fala Zuniga Leite são, as duas, leituras dessa tese.
 
-## Mapa de evidências (resumo)
+## A reforma que distribui terra e não distribui condição
 
-Contagem por eixo sobre as 66 fichas da gaveta; fichas que dialogam com mais de um eixo foram alocadas no eixo principal de leitura deste documento. Apenas as 27 fichas com texto integral ou análise de conteúdo conferida sustentam afirmações; os 39 registros são indicados separadamente como **não analisados**.
+O ponto de partida mais antigo do corpus é o relato de campo. Pessoa (1997, p. 10) resume a formação goiana como resultado de quase dois séculos de exclusão do trabalhador rural, agravada pela modernização conservadora dos anos 50 e 60, com a década de 70 marcada pelas primeiras resistências ao processo de grilagem e pela retomada da sindicalização. O autor pesquisou entre 1994 e 1996 as ocupações do campo goiano na década de 80 e os assentamentos derivados, entre eles Mosquito, Rancho Grande e São João da Lavrinha, no município de Goiás, Retiro e Velha, em Itapirapuã, e Rio Paraíso, em Jataí (PESSOA, 1997, p. 12). O que ele conclui, no capítulo final, é que esses trabalhadores passaram da utopia a um projeto (PESSOA, 1997, p. 319). O assentamento não fecha a história que a ocupação abriu.
 
-| Tema | Evidência | Nº de estudos |
-|---|---|---|
-| Campesinato, reforma agrária e território | Confiança moderada (fontes densas; lacuna 1970–1990) | 4 |
-| Agroecologia e transição sociotécnica | Confiança moderada (métodos participativos convergentes) | 3 |
-| Mulheres, agroecologia e economia feminista | Confiança moderada a alta (eixo mais maduro da gaveta) | 5 |
-| SAFs e restauração produtiva | Confiança moderada (maior massa bibliográfica; estados documentais diversos) | 12 |
-| Assentamentos, quintais e soberania alimentar | Confiança baixa a moderada (resumos de congresso descritivos) | 7 |
-| Panorama institucional e certificação | Evidência insuficiente (apenas registros) | 0 |
-| Registros bibliográficos sem texto integral | Não analisados — não sustentam afirmações | 35 |
-| **Total** |  | **66** |
+Antes da reforma, há a descrição da região que a receberia. Petrone (1966, p. 1) estuda a Baixada do Ribeira como geografia humana, com observações diretas em diferentes partes da região e recurso à bibliografia (PETRONE, 1966, p. 7). O texto é de 1966 e a introdução é datada de 1960 (PETRONE, 1966, p. 9). A série histórica do conflito tem, por sua vez, registro próprio. A CPT (2025, p. 9-10) completa 50 anos em 2025 e seu setor de documentação, criado em 1985, faz 40 anos; o primeiro caderno de conflitos é de 1986. Registro de conflito não é o mesmo que registro de política. Mas é o único no corpus que mede a violência ano a ano.
 
-**Níveis de confiança (escala curatorial, inspirada no GRADE, sem adoção formal — decisão do curador):** *Confiança alta* — múltiplas fichas independentes e convergentes; *Confiança moderada* — evidência consistente, porém limitada em número, escopo ou natureza (estudo de caso, relato de experiência ou registro documental); *Confiança baixa* — poucas fontes ou fontes de natureza frágil; *Hipótese promissora* — achado expressivo aguardando validação em escala ou desenho comparativo; *Evidência insuficiente* — a gaveta não contém base documental para a afirmação (ex.: funcionamento normativo da certificação participativa, período 1970–1990, economia quantitativa dos assentamentos).
+O mesmo aparece trinta anos depois. Zuniga Leite (2016, p. 7) mostra que desde 1985 se pratica uma política compensatória, e que os resultados, embora apontem melhora nas condições de vida das famílias, esbarram em diferenças significativas no acesso aos mecanismos promotores de direitos e de estruturação produtiva. A análise nacional da dissertação usa dados do Incra de 2010 (ZUNIGA LEITE, 2016, p. 20). A falha que os dados revelam não é de ausência de terra. É de acesso desigual ao que transforma a terra em unidade produtiva.
 
-## Linha do tempo (1966–2025)
+Essa reforma também é desenhada em campo de conflito. O relatório da CPT (2025, p. 11) descreve 2024 como ano de enchentes, inundações, secas severas, incêndios criminosos e contaminações por agrotóxicos, com projetos de lei em assembleias estaduais e no Congresso que buscam legalizar investidas do setor que o texto chama de agro-hidro-mínero-carbono-negócio. Barreto et al. (2006, p. 12) já mostravam que, em 2002, cerca de 47% da Amazônia brasileira estava sob algum tipo de pressão humana, entre áreas desmatadas, zonas urbanas, assentamentos de reforma agrária, áreas de mineração e zonas de incidência de fogo. A reforma agrária aparece em ambos os textos como parte de uma geografia de pressão, não como política que substitui a fronteira. Esse cenário volta em toda a Parte I.
 
-- **1966** — [Petrone](petrone-1966-baixada-ribeira.md): *A Baixada do Ribeira* (USP) — antecedente histórico do eixo.
-- **1987** — [ICRAF / Steppler & Nair](icraf-steppler-nair-1987-agroforestry-decade.md): *Agroforestry: A Decade of Development* — consolidação da agenda internacional de agrofloresta.
-- **1997** — [Pessoa](pessoa-1997-revanche-camponesa.md): tese *A revanche camponesa* (UNICAMP), sobre assentamentos de Goiás (campo 1994–1996).
-- **2003** — [Oliveira](oliveira-2003-critica-razao-dualista.md): *Crítica à Razão Dualista / O Ornitorrinco* (Boitempo) — registro via resenha acadêmica.
-- **2007** — [Revista Agriculturas v. 4 n. 2 (AS-PTA)](agriculturas-2007-organizacoes-locais-desenvolvimento.md): organizações locais e desenvolvimento.
-- **2009** — [Siliprandi](siliprandi-2009-mulheres-agroecologia.md): tese sobre mulheres como sujeito político na ANA (UnB); [Barros & Homma](tome-acu-barros-homma-2009-percepcao.md): percepção de 96 agricultores nipo-brasileiros sobre SAFs em Tomé-Açu.
-- **2010** — [Brancher](tome-acu-brancher-2010-carbono.md): estoque e ciclagem de carbono em SAFs de Tomé-Açu (UFPA).
-- **2011** — [Siliprandi](siliprandi-2011-mulheres-agroecologia-resumo-rbagroecologia.md): resumo da tese na RBA; [Brienza Júnior et al.](brienza-junior-et-al-2011-sistemas-agroflorestais-amazonia.md): análise de 25 anos de pesquisas em SAFs na Amazônia.
-- **2012** — [Machín Sosa et al.](machin-sosa-et-al-2012-revolucao-agroecologica.md): *Revolução Agroecológica* (MACAC/ANAP, Cuba; 1.ª ed. em português, 2012 conforme ficha CIP).
-- **2013** — [Souza](tome-acu-souza-2013-n2o.md): fluxos de N₂O do solo em SAF de Tomé-Açu (UFPA).
-- **2014** — [Souza et al.](souza-et-al-2014-ferramentas-participativas.md): ferramentas participativas nos assentamentos Pirituba e Sepé Tiarajú (RBA v. 9 n. 1).
-- **2016** — [Miccolis et al.](miccolis-et-al-2016-restauracao-ecologica-safs.md): restauração ecológica com SAFs no Cerrado e na Caatinga (ISPN/ICRAF); [CBSAF / Ventura et al.](cbsaf-ventura-et-al-2016-producao-bibliografica.md): produção bibliográfica dos CBSAFs 1994–2013; [FGV](reca-fgv-2016-conexao-local.md): relatório Conexão Local sobre o Projeto RECA.
-- **2017** — [Petersen et al.](petersen-et-al-2017-metodo-analise-agroecossistemas.md): método de análise econômico-ecológica de agroecossistemas (AS-PTA).
-- **2018** — [Nascimento et al.](nascimento-et-al-2018-producao-agroecologica-assentamentos.md): produção agroecológica e soberania no ES da Bahia; [Lopes et al.](lopes-et-al-2018-enriquecimento-500-quintais.md): enriquecimento de 500 quintais com nativas; [Lobo et al.](lobo-et-al-2018-varal-produtivo-agroecologico.md): varal produtivo agroecológico; [Telles](telles-2018-economia-invisivel-agricultoras-agroecologicas.md): economia invisível das agricultoras de Barra do Turvo (UFV).
-- **2021** — [Gugliano, Hecktheuer & Gabriel](reca-gugliano-hecktheuer-gabriel-2021-espacos-participativos.md): espaços participativos no Projeto RECA.
-- **2022** — [Souza & Schneider](souza-schneider-2022-internalizacao-soberania-alimentar.md): internalização da soberania alimentar no MST (Oeste do Paraná); [Oliveira Neto et al.](tome-acu-oliveira-neto-et-al-2022-regeneracao-natural.md): SAFs associados à regeneração natural em Tomé-Açu.
-- **2023** — [Marchetti et al.](marchetti-et-al-2023-escola-egidio-brunetto-bioinsumos.md): EPAAEB e bioinsumos no Extremo Sul da Bahia.
-- **2024** — [Quintais Produtivos](quintais-produtivos-assentamentos-agroecologicos-2024.md): serviços ecossistêmicos de 18 quintais; [Dois Riachões](promovendo-soberania-alimentar-dois-riachoes-2024.md): cacau cabruca agroecológico e mulheres agricultoras; [PDS Mário Lago](agroecologia-soberania-alimentar-pds-mario-lago-2024.md): EBIA e soberania alimentar em Ribeirão Preto-SP.
-- **2025** — [Hillenkamp et al.](hillenkamp-et-al-2025-raizes-da-resistencia.md): *Raízes da Resistência* — territórios feministas e agroecológicos no Brasil (Expressão Popular/IRD).
+## A unidade que alimenta o lote é o quintal
 
----
+A inversão que o corpus sustenta começa num número descrito no Extremo Sul da Bahia. Lopes et al. (2018, p. 4) registraram o enriquecimento de 500 quintais produtivos com 23 espécies nativas, intercaladas com leguminosas herbáceas e culturas anuais, no âmbito do Projeto Assentamentos Agroecológicos, com apoio do Núcleo de Estudos em Agroecologia criado em 2017 (LOPES et al., 2018, p. 2). Silva e Lopes (2024, p. 1) descrevem esses quintais como ferramenta de fortalecimento do projeto. Nos quintais, as espécies nativas não são só plantadas, entram também pela dispersão de sementes pela fauna local (SILVA; LOPES, 2024, p. 2).
 
-## 1. Recorte, metodologia e contabilidade de fontes
+O que define a unidade é a função que ela cumpre. Ferreira (2020, p. 19) estuda os quintais do assentamento Ubá, em Santa Quitéria, no Ceará, e os define como sistema de produção de frutas, hortaliças e ervas medicinais voltado para a alimentação da unidade familiar. A definição não é uma metáfora de segurança alimentar. É uma descrição do que não sai do lote. A revisão integrativa de Mota et al. (2024, p. 1), que cruzou 200 estudos e reteve 14, trabalhando com a interface entre segurança alimentar, quintais produtivos e mulheres rurais, confirma que a linha de pesquisa existe, mas é pequena em relação ao que se publica sobre produção para mercado.
 
-A gaveta foi construída a partir de três movimentos de curadoria:
+O quintal tem instrumento próprio. Lobo et al. (2018, p. 1) descrevem o varal produtivo agroecológico como método de construção participativa de conhecimento nos assentamentos do Sul da Bahia, com área de observação plantada em consórcio de milho, feijão, amendoim, melancia, abóbora e mandioca em três arranjos distintos (LOBO et al., 2018, p. 4). O desenho é simples. É a unidade de produção que o lote esconde.
 
-1. **Fichas clássicas e amazônicas** — autores fundadores (Altieri, Gliessman, Nair, Götsch, Kageyama & Almeida), manuais técnicos e a linha de pesquisa de SAFs na Amazônia (Brienza Júnior et al., 2011; Tomé-Açu; RECA; CBSAF).
-2. **P1 do Plano de Decoupagem/Fichamento Agroecologia** — seis obras completas: Petersen et al. (2017), Lopes et al. (2018), Hillenkamp et al. (2025), Miccolis et al. (2016), Pessoa (1997) e Nascimento et al. (2018).
-3. **P2/P3/P4 do mesmo plano** — nove fichas adicionadas em 2026-07-31: Machín Sosa et al. (2012), Souza et al. (2014), Souza & Schneider (2022), Marchetti et al. (2023), Lobo et al. (2018), Quintais Produtivos (2024), Dois Riachões (2024), PDS Mário Lago (2024) e Oliveira (2003, via resenha acadêmica).
+## O trabalho que a conta não mostra
 
-A **distinção analítica** adotada é simples: uma ficha soma ao estado da arte enquanto argumento quando sustenta uma citação com trecho do texto integral; uma ficha de registro aparece apenas como indicador de campo bibliográfico ou pendência. Por isso, a maior parte do corpo do texto abaixo recai sobre as 31 fontes analisadas; as 35 restantes são citadas de forma restrita, quando o estado documental permite.
+Se o quintal é a unidade, boa parte do seu produto sai de trabalho que os indicadores não cobram. Telles (2018, p. 8) dedica o capítulo 7 da dissertação a "A economia do cuidado e o trabalho invisível das mulheres", com um item sobre a prestação de serviços e o Programa Bolsa Família como estratégia de construção de autonomia (capítulo 7, item 7.3). A análise de Telles é sobre Barra do Turvo, em São Paulo, e mostra que a renda das agricultoras não se lê pela produção que sai da roça.
 
----
+O mesmo tema atravessa a tese de Siliprandi (2009, p. 1), premiada pela leitura de trajetórias de mulheres que participam de movimentos agroecológicos formados nos trinta anos anteriores (SILIPRANDI, 2009, p. 1). A autora registra nos agradecimentos que muitas agricultoras já estão cansadas da discussão acadêmica e sentem-se usadas por pesquisadores cujos resultados não retornam à comunidade (SILIPRANDI, 2009, p. 6). A coletânea de Hillenkamp et al. (2025, p. 1) recoloca a discussão em escala nacional, com a segunda parte sobre ameaças aos territórios em chave feminista e decolonial e o capítulo 4 sobre agrotóxicos e gênero (HILLENKAMP et al., 2025, p. 1).
 
-## 2. Campesinato, reforma agrária e território
+O resumo da tese publicado na Revista Brasileira de Agroecologia (SILIPRANDI, 2009, p. 1) repete o argumento em outra chave, ao analisar trajetórias de vida de mulheres que participam de movimentos agroecológicos formados nos trinta anos anteriores. A autora anota que, sem as vertentes construtivistas do ecofeminismo, não é possível entender os entraves à participação plena dessas mulheres na luta política (SILIPRANDI, 2009, p. 2).
 
-### 2.1. Formação histórica e tensões fundiárias
+O relato de Pontes Pereira (2019, p. 2) fica no nível do chão. Em 26 de fevereiro de 2019, no bairro Bela Vista, em Barra do Turvo, um mutirão de mulheres trabalhou na terra da senhora Gasparina, agricultora em transição agroecológica. A atividade incluiu limpar as plantas, discutir incremento de insumos orgânicos, produzir biofertilizantes naturais com resíduos de cozinha, ervas e plantas medicinais, e levantar os produtos para cada variação de lua (PONTES PEREIRA, 2019, p. 2-3). A autora também discute a inclusão das mulheres na educação e a participação das crianças no trabalho agrícola (PONTES PEREIRA, 2019, p. 4). São itens de cuidado, e não de produção, nos termos do corpus.
 
-A [ficha de Petrone (1966)](petrone-1966-baixada-ribeira.md) traça a formação da ocupação na Baixada do Ribeira (SP) como processo de assentamento paulista vinculado a cafeicultura, ciclos econômicos e relações de trabalho que antecedem a reforma agrária institucional. A [tese de Pessoa (1997)](pessoa-1997-revanche-camponesa.md), por sua vez, analisa cinco assentamentos de Goiás no pós-constituinte de 1988, destacando a tensão entre a **revanche camponesa** — a reinvenção cotidiana da vida no assentamento — e os limites impostos pela estrutura fundiária e pelas políticas públicas. O texto insiste no **cotidiano como história**: a reforma agrária não é apenas ocupação e titulação, mas reprodução social, conflito de gerações, memória e relação com o mercado.
+## O instrumento desenha uma média, e o assentamento é outro
 
-### 2.2. Crítica estrutural do desenvolvimento brasileiro
+O corpus não discute a política em abstrato. Discute implantações concretas. Nascimento et al. (2018, p. 1-2) avaliam o assentamento Bela Manhã, o mais antigo das 16 áreas de abrangência do Projeto Assentamentos Agroecológicos no Extremo Sul da Bahia, depois de nove anos de acampamento, entrevistando famílias de Núcleos de Base (NASCIMENTO et al., 2018, p. 3). Nove anos de acampamento antes do lote é um dado de processo, não de titulação.
 
-A [ficha de Oliveira (2003)](oliveira-2003-critica-razao-dualista.md) é um registro construído a partir da resenha de Leonardo Mello e Silva sobre os ensaios *Crítica à razão dualista* (1972) e *O Ornitorrinco* (fim dos anos 1990). A obra não foi lida integralmente por ser comercial protegida; a resenha permite, contudo, situar o argumento central: o **capitalismo brasileiro como "ornitorrinco"** — uma formação híbrida que naturaliza o apartheid social sob instituições democráticas. A dualização entre "moderno" e "atrasado", longe de ser um atraso, funciona como mecanismo de acumulação primitiva contínua. Esse argumento atravessa a leitura dos assentamentos: a reforma agrária pode ser tanto revanche quanto reprodução de desigualdades, dependendo das condições de inserção no mercado.
+Souza e Schneider (2022, p. 1-2) entrevistaram dez assentados da região Oeste do Paraná e analisaram documentos do MST. Os autores recusam o maniqueísmo entre agronegócio e agricultura familiar, porque a disputa se desdobra em outros antagonismos, como produção para o mercado e produção para o autoconsumo (SOUZA; SCHNEIDER, 2022, p. 3). Dois casos ensinam o mesmo. O PDS Mário Lago foi escolhido por Veron e Carvalho (2024, p. 2) porque seu modelo de produção contrasta com o setor sucroalcooleiro da região de Ribeirão Preto, que os autores chamam de capital nacional do agronegócio. Em Dois Riachões, no Litoral Sul da Bahia, Santana e Freitas (2024, p. 2) lembram que 125,2 milhões de brasileiros passaram por algum grau de insegurança alimentar e 33,1 milhões não têm o que comer, enquanto cerca de 1% dos estabelecimentos rurais detêm 47,5% das terras usadas para a produção agropecuária, segundo o IBGE de 2017.
 
-### 2.3. Discurso e prática da soberania alimentar no MST
+Souza et al. (2014, p. 1) comparam Pirituba e Sepé Tiarajú, em São Paulo, e usam ferramentas participativas na construção do conhecimento agroecológico. Marchetti et al. (2023, p. 1) descrevem a Escola Popular de Agroecologia e Agrofloresta Egídio Brunetto e seu potencial para bioinsumos no Extremo Sul da Bahia. As organizações locais aparecem como agência nesse processo. O editorial de Agriculturas (2007, p. 2) as trata como expressão da criatividade cultural das populações rurais, manifestada em redes de relações sociais.
 
-A [ficha de Souza & Schneider (2022)](souza-schneider-2022-internalizacao-soberania-alimentar.md) aprofunda a tensão entre discurso e prática. A pesquisa, conduzida em dez assentamentos do Oeste do Paraná, constata que os assentados **interiorizam o discurso** da soberania alimentar, mas **não o praticam** de forma generalizada: produção voltada a commodities, endividamento, trabalho fora do lote e compra de alimentos industrializados. A análise não culpa os assentados, mas aponta a **estrutura de mercado, crédito e políticas públicas** como condicionantes da (im)possibilidade de soberania alimentar. O achado é convergente com Petrone e Pessoa: a reforma agrária cria espaço político, mas não resolve sozinha a reprodução social.
+Uma política que trate esses casos como iguais erra o alvo. Zuniga Leite (2016, p. 7) diz isso com todas as letras ao concluir que uma política uniforme de desenvolvimento não é a ferramenta que apresenta a melhor resposta para atender as diferentes realidades.
 
-### 2.4. Estado deste eixo
+## A agrofloresta está descrita e repetida, e ainda depende do mercado
 
-**Confiança moderada** (fontes densas, porém poucas; recorte regional). Este eixo está bem sustentado por três fontes densas (Pessoa, Petrone, Souza & Schneider) e uma quarta de registro (Oliveira, via resenha — que **não** sustenta citações do texto integral da obra). A lacuna principal é a **ausência de fontes sobre o período 1970–1990** (ocupações, militância, criação dos assentamentos), o que impede uma narrativa contínua (lacuna L6).
+Do lado técnico, o acervo é denso. Steppler e Nair (1987, p. 6) organizam a primeira década da ICRAF em seções de história, perspectiva e desenvolvimento. Nair (1993, p. 16) registra que, nos anos 1970, a reavaliação de políticas de desenvolvimento pelo Banco Mundial e a revisão das políticas florestais da FAO ajudaram a fixar a agrofloresta como sistema de manejo da terra aplicável a lavoura e floresta. Miccolis et al. (2016, p. 7-8) sistematizam opções para Cerrado e Caatinga, incluindo quintais agroflorestais. Smith et al. (1998, p. 7) sustentam que a agrofloresta desacelera o desmatamento porque estende o período de produção agrícola em áreas já desmatadas e reduz a necessidade de derrubar mais floresta; reconhecem, porém, que a pesquisa pública ainda é conduzida de cima para baixo, com arranjos concebidos por cientistas e pouca participação dos agricultores (SMITH et al., 1998, p. 8).
 
----
+A produção brasileira desse campo foi mapeada duas vezes. Brienza Júnior et al. (2009, p. 1) catalogaram 460 referências sobre sistemas agroflorestais na Amazônia brasileira e concluíram que o Congresso Brasileiro de Sistemas Agroflorestais impulsionou a produção científica (BRIENZA JÚNIOR et al., 2009, p. 9). Ventura et al. (2016, p. 1) propõem caracterizar a produção bibliográfica dos nove congressos entre 1994 e 2013. Maneschy et al. (2005, p. 2) revisaram 42 trabalhos sobre sistemas silvipastoris publicados entre 1983 e 2004, com o Pará concentrando 34% e Rondônia 27%.
 
-## 3. Agroecologia e transição sociotécnica
+Há uma família técnica menos agroflorestal e mais pecuária. Carvalho e Costa (1998, p. 1-2) publicam manual de pastejo rotacionado intensivo da Embrapa CPATU e listam forrageiras de Brachiaria, Panicum e Andropogon (CARVALHO; COSTA, 1998, p. 3). Veiga e Tourrand (2004, p. 2) tratam os sistemas silvipastoris como alternativa promissora cujos fundamentos ainda precisam de comprovação nas condições regionais. Trecenti et al. (2009, p. 4) apresentam a integração lavoura-pecuária-floresta como uso que otimiza o solo e diversifica renda.
 
-### 3.1. Fundamentos e método de análise
+O caso de Tomé-Açu confirma que o campo tem amostra, não só ensaio. Barros e Homma (2009, p. 1-2) entrevistaram 96 agricultores nipo-brasileiros de um universo de 122 associados da cooperativa local, com 274 questionários preenchidos e 198 aproveitados, e observam que o freijó, apesar de apontado como espécie de interesse, apresenta redução de copa a partir do 15º ano de plantio no município (BARROS; HOMMA, 2009, p. 4). Oliveira Neto et al. (2022, p. 1) entrevistaram 46 agricultores familiares, selecionaram 12 sistemas e acharam 17% dos SAFs com corredores de regeneração natural, com índice de Shannon de 2,5. Os números medem desenho de sistema. Não medem política de crédito nem política de mercado.
 
-A [ficha de Petersen et al. (2017)](petersen-et-al-2017-metodo-analise-agroecossistemas.md) oferece o método de análise econômico-ecológica de agroecossistemas desenvolvido pela AS-PTA. O livro de 250 páginas sistematiza indicadores para avaliar transição agroecológica: eficiência do uso de recursos, biodiversidade, reciclagem de nutrientes, sinergias, economia, equidade social, resiliência e autonomia. O método é **propositalmente híbrido**: une ciências naturais, ciências sociais e prática camponesa, sem reduzir a agroecologia a uma lista de técnicas.
+## O carbono dos sistemas é medido, e o carbono dos assentamentos não
 
-### 3.2. Camponês a Camponês como método de massas
+Onde o corpus tem unidade e método, é na biogeoquímica. Brancher (2010, p. 8) mediu estoques de carbono no solo, na serrapilheira e na biomassa aérea de quatro sistemas agroflorestais de 9 e 14 anos, mais uma capoeira, com quatro parcelas amostrais por sistema, e fluxo de carbono entre outubro de 2008 e setembro de 2009. Souza (2013, p. 8) comparou a contribuição de uma leguminosa e do cacaueiro nas emissões de óxido nitroso do solo com câmaras estáticas, e concluiu que as maiores emissões vieram de Inga edulis em relação a Theobroma cacao (SOUZA, 2013, p. 44). Os dois têm escopo estreito. O de Brancher é de quatro sistemas. O de Souza, de um plantio.
 
-A [ficha de Machín Sosa et al. (2012)](machin-sosa-et-al-2012-revolucao-agroecologica.md) registra a experiência do Movimento Agroecológico de Camponês a Camponês (MACAC) da ANAP em Cuba, entre 1997 e 2009. A sistematização participativa aponta resultados quantitativos: **110 mil famílias** incorporadas, crescimento de **1,6 mil para 11.935 promotores** e de 14 para 170 coordenadores municipais entre 2002 e 2008. A metodologia — com cinco passos (diagnóstico, planejamento, execução, monitoramento, avaliação), intercâmbios e **promotores camponeses** — é apresentada como alternativa à extensão vertical. A ficha registra, contudo, que os números vêm da própria ANAP e que a transferência mecânica Cuba–Brasil é limitada pelo contexto institucional e histórico distinto.
+Há ainda a família da integração lavoura-pecuária-floresta. Trecenti et al. (2009, p. 4) a tratam como uso que otimiza o solo, renova a pastagem com a adubação residual da lavoura e diversifica a renda pela madeira ou pela energia. O argumento é o mesmo dos sistemas agroflorestais, com entrada pela pecuária. Os dados de campo não são.
 
-### 3.3. Ferramentas participativas em assentamentos paulistas
+O mesmo vale para o estoque fora dos sistemas. Almeida (2008, p. 13) estima a área e o tempo de permanência da vegetação secundária na Amazônia Legal em 2006, com amostragem estratificada em 229 cenas Landsat desenhada para manter o erro abaixo de 5%. A vegetação secundária cumpre funções de fixação de carbono, biodiversidade e fertilidade do solo, e é justamente ela que os sistemas agroflorestais depois aproveitam. O carbono do sistema não chegou a ser contado na escala do assentamento.
 
-A [ficha de Souza et al. (2014)](souza-et-al-2014-ferramentas-participativas.md) analisa a aplicação de ferramentas participativas (matriz de ação, diagrama de círculos de influência, diagrama de árvore de problemas, caminhada transect) nos assentamentos Pirituba e Sepé Tiarajú, no Pontal do Paranapanema. O estudo mostra que as ferramentas não são apenas técnicas de coleta de dados, mas **dispositivos de conscientização** que permitem aos assentados visualizar relações de causa e efeito, priorizar demandas e planejar ações coletivas. A metodologia é convergente com Petersen e Machín Sosa: a transição agroecológica exige processos sociais de aprendizagem, não apenas adoção de práticas.
+## O fundo é o monocultivo, e ele aparece em quem mede
 
-### 3.4. Estado deste eixo
+A floresta em pé também tem escala global. Bryant, Nielsen e Tangley (1997, p. 4) escrevem que quase metade da cobertura florestal original do planeta desapareceu, muito dela nas três décadas anteriores, e que pouco mais de um quinto permanece em grandes remanescentes relativamente intactos. O número serve de pano de fundo e não de medida.
 
-**Confiança moderada** (métodos participativos convergentes entre fontes independentes). O eixo tem três pilares analíticos sólidos (método de análise, método CAC, ferramentas participativas). Os autores clássicos (Altieri, Gliessman, Götsch, Nair, Kageyama & Almeida) estão na gaveta como **registros**, não como fontes integrais analisadas — o estado da arte não pode atribuir a eles argumentos detalhados (lacuna L2).
+Nenhum dos casos medidos está fora da economia que os cerca. O Extremo Sul da Bahia é apresentado por Silva e Lopes (2024, p. 3) como território onde predominam monocultivos de eucalipto, com a Suzano Celulose como maior produtora do país, com 2,3 milhões de hectares e meta de 9 milhões. Os conflitos agrários das décadas anteriores resultaram em 17 assentamentos do MST, cerca de 1.650 famílias em nove municípios (SILVA; LOPES, 2024, p. 3). Os números descrevem a resistência e, ao mesmo tempo, a escala do que a cerca.
 
----
+A experiência cubana é o contraponto. Machin Sosa et al. (2012, p. 17) escrevem que o método Camponês a Camponês envolveu muito mais do que as 110 mil famílias do Movimento Agroecológico, e registram o crescimento do quadro de promotores de 1,6 mil, antes de 2002, para 11.935 em 2008 (MACHIN SOSA et al., 2012, p. 92). A mulher cubana representava 46% da força de trabalho em 2007, segunda os dados que o livro cita (MACHIN SOSA et al., 2012, p. 129).
 
-## 4. Mulheres, agroecologia e economia feminista
+## O instrumento existe, e quem paga é o produtor
 
-### 4.1. Mulheres como sujeito político da agroecologia
+Os instrumentos que o corpus conhece não são só técnicos. O manual de certificação participativa da Rede Ecovida (2004, p. 5) foi escrito para sistematizar uma metodologia própria; o caderno registra que a certificação não nasceu por exigência do mercado nem do governo, e remonta a França do início do século XX, quando pequenos produtores de vinho quiseram diferenciar seu produto (REDE ECOVIDA, 2004, p. 8). No crédito, o relatório do Projeto RECA (2016, p. 1) descreve a cooperativa de Ponta do Abunã, em Rondônia, nascida de política de povoamento delegada ao Incra (SILVA; SUÁREZ, 2016, p. 4). O achado aparece na página 13. Os produtores foram fiadores uns dos outros na conclusão dos contratos de financiamento de tratores (SILVA; SUÁREZ, 2016, p. 13). Gugliano et al. (2021, p. 2) tratam o RECA como caso de espaços participativos em projeto cooperativo sustentável. A dissertação de Leite (2023, p. 9) pergunta se o pagamento por serviços ambientais é o incentivo que faltava, diante de um modelo que convive com o avanço da pecuária extensiva.
 
-A [tese de Siliprandi (2009)](siliprandi-2009-mulheres-agroecologia.md), com [resumo em RBA (2011)](siliprandi-2011-mulheres-agroecologia-resumo-rbagroecologia.md), investiga a construção das mulheres como **sujeito político** nos movimentos agroecológicos brasileiros. O argumento central é que a agroecologia não é neutra em gênero: ela pode tanto reforçar a invisibilidade do trabalho feminino quanto criar espaços de protagonismo. A [ficha de Agriculturas v. 4 n. 2 (2007)](agriculturas-2007-organizacoes-locais-desenvolvimento.md) complementa o quadro ao analisar como organizações locais de base (cooperativas, associações, redes) medeiam o desenvolvimento rural e a democratização do conhecimento técnico.
+A pesquisa pública tem uma linha sucessória longa. A Embrapa Amazônia Oriental (2003, p. 7) descreve sua origem no Instituto Agronômico do Norte, de 1939, passando pelo IPEAN e pelo CPATU até 1994, quando a unidade assume o nome atual, entre 39 unidades de pesquisa. O Diagnóstico e Desenho da ICRAF, de Ávila e Minae (1992, p. 1), é apresentado como metodologia para iniciar, monitorar e avaliar programas agroflorestais. O método da AS-PTA avalia o agroecossistema em plano de subsistência, no mercado, no dinheiro e no bem-estar, atribuindo centralidade ao trabalho e à invisibilização do trabalho (PETERSEN et al., 2017, p. 7).
 
-### 4.2. Economia invisível das agricultoras
+## O que nenhuma das 53 leituras mede
 
-A [dissertação de Telles (2018)](telles-2018-economia-invisivel-agricultoras-agroecologicas.md) dá densidade empírica ao argumento: analisa a **economia invisível das agricultoras de Barra do Turvo** (SP), mostrando como a reprodução social, a troca não monetária, o cuidado e a biodiversidade cultivada nos quintais são externalizadas pelas métricas convencionais de produtividade. A ficha situa a economia invisível como **contraponto metodológico** ao modelo de assentamento produtivista.
+- **Ninguém mediu quanto do consumo da família sai do quintal, em série.** Há o registro do enriquecimento de 500 quintais (LOPES et al., 2018, p. 4) e há definições funcionais (FERREIRA, 2020, p. 19), mas não há série de consumo que diga se isso substitui renda.
+- **Ninguém mediu o custo do cuidado.** Telles (2018, p. 8) nomeia o trabalho invisível das mulheres como objeto de pesquisa; nenhuma das leituras lhe atribui valor monetário.
+- **Ninguém acompanhou o mesmo assentamento por mais de uma década.** Os estudos do corpus têm recorte transversal, com exceção do acampamento de nove anos (NASCIMENTO et al., 2018, p. 1-2).
+- **Ninguém mediu o retorno do crédito.** O caso do financiamento de tratores é descrito (SILVA; SUÁREZ, 2016, p. 13), e a avaliação da política informa diferenças de acesso (ZUNIGA LEITE, 2016, p. 7); a taxa não está nas leituras.
+- **Ninguém estimou a assistência técnica por assentamento.** Os números existentes são de amostra (96 de 122 agricultores em Tomé-Açu, 46 entrevistas em outro caso) e não fazem retrato do serviço.
+- **Ninguém fez a conta do carbono do assentamento.** Os estoques medidos são de quatro sistemas e de uma cena.
 
-### 4.3. Territórios feministas e agroecológicos
+## Fronteira da evidência
 
-A [ficha de Hillenkamp et al. (2025)](hillenkamp-et-al-2025-raizes-da-resistencia.md), embora em `em-revisao-documental`, oferece o panorama mais amplo: um livro de 306 páginas sobre **territórios feministas e agroecológicos** na América Latina, articulando economia feminista, cuidado, autonomia e resistência. A obra permite conectar o sujeito político (Siliprandi) à economia invisível (Telles) e ao território como categoria de análise.
+Autoriza afirmar que o assentamento não se estabiliza pelo título. Pessoa (1997), Zuniga Leite (2016) e Nascimento et al. (2018) medem condições de vida, acesso a direitos e tempo de acampamento, e mostram que a política distribui terra sem distribuir o que mantém a família no lote.
 
-### 4.4. Estado deste eixo
+Autoriza afirmar que a unidade de produção que alimenta o assentamento é o quintal e o trabalho das mulheres. Os cinco estudos sobre quintais (LOPES et al., 2018; FERREIRA, 2020; MOTA et al., 2024; SILVA; LOPES, 2024; LOBO et al., 2018) convergem, e a renda invisível é o tema central de Telles (2018) e Siliprandi (2009).
 
-**Confiança moderada a alta** (eixo mais maduro da gaveta). Este é o eixo **mais maduro** da gaveta: cinco fontes integrais densas e complementares (Siliprandi 2009; Siliprandi 2011; Agriculturas 2007; Telles 2018; Hillenkamp et al. 2025). A principal limitação é a ausência de fontes que tratem especificamente de **gênero e agrofloresta** (SAFs, quintais florestais, manejo de frutíferas), deixando a interface mulheres–árvores–reforma agrária subexplorada.
+Autoriza afirmar que os sistemas agroflorestais têm base científica acumulada e produção bibliográfica medida. Há 460 referências catalogadas até 2009 (BRIENZA JÚNIOR et al., 2009, p. 1), nove congressos mapeados (VENTURA et al., 2016, p. 1) e estoques de carbono e emissões de óxido nitroso medidos em campo (BRANCHER, 2010, p. 8; SOUZA, 2013, p. 44).
 
----
+Não autoriza afirmar que a agrofloresta resolve a renda do assentamento. Os próprios autores que a recomendam apontam a falta de mercado e de atenção a mercados existentes (SMITH et al., 1998, p. 8); a expansão depende do mercado das plantas componentes (BARROS; HOMMA, 2009, p. 4).
 
-## 5. Sistemas agroflorestais e restauração produtiva
+Não autoriza afirmar que o quintal substitui a política. Ele aparece na amostra do extremo sul baiano e num assentamento do Ceará, e a revisão de Mota et al. (2024) encontrou 14 estudos em 200 identificados. Transpor esse resultado para o país é extrapolação que o corpus não compra.
 
-### 5.1. Panorama institucional e histórico dos SAFs na Amazônia
+Não autoriza afirmar que a diferença de acesso é de desenho e não de vontade. Zuniga Leite (2016, p. 7) mede diferenças entre famílias no acesso a mecanismos de direitos e de estruturação produtiva; não isola a vontade política como causa. Dizer que a razão é só de desenho seria afirmar mais do que a fonte mediu.
 
-A [ficha de Brienza Júnior et al. (2011)](brienza-junior-et-al-2011-sistemas-agroflorestais-amazonia.md) oferece uma revisão de 25 anos de pesquisas sobre SAFs na Amazônia brasileira, enfatizando a experiência de **Tomé-Açu** (PA) como caso emblemático. A [ficha de ICRAF/Steppler & Nair (1987)](icraf-steppler-nair-1987-agroforestry-decade.md) situa historicamente a agenda internacional de agrofloresta, enquanto a [ficha de CBSAF/Ventura et al. (2016)](cbsaf-ventura-et-al-2016-producao-bibliografica.md) mapeia a produção bibliográfica dos congressos brasileiros de SAFs.
+Não autoriza afirmar que o crédito e a assistência não funcionam. O corpus tem casos de financiamento coletivo (SILVA; SUÁREZ, 2016, p. 13) e uma avaliação nacional de acesso (ZUNIGA LEITE, 2016, p. 7); não tem taxa de retorno nem de cobertura.
 
-### 5.2. Dados biogeoquímicos em Tomé-Açu
+O acervo acrescenta ao que se publica uma leitura de conjunto que nenhum dos trabalhos faz. Ao cruzar os números de área, de família, de quintal, de trabalho e de carbono, o que aparece é um sistema em que o Estado mede o lote, e a família produz no quintal. Quem for escrever o artigo desta frente tem, ali, a tese.
 
-O conjunto de Tomé-Açu permite afirmações com medidas: [Barros & Homma (2009)](tome-acu-barros-homma-2009-percepcao.md) analisa percepção e dinâmica de manejo; [Brancher (2010)](tome-acu-brancher-2010-carbono.md) trata de estoque de carbono; [Souza (2013)](tome-acu-souza-2013-n2o.md) de emissões de N₂O; e [Oliveira Neto et al. (2022)](tome-acu-oliveira-neto-et-al-2022-regeneracao-natural.md) de regeneração natural. Juntas, as fichas sustentam uma leitura de **SAF como sistema produtivo que também presta serviços ambientais**, ainda que ainda em `em-revisao-documental`.
+## Bibliografia
 
-### 5.3. Restauração ecológica com SAFs
+OLIVEIRA, F. de. **Crítica à razão dualista / O ornitorrinco**. Edição eletrônica, 2003.
 
-A [ficha de Miccolis et al. (2016)](miccolis-et-al-2016-restauracao-ecologica-safs.md) é a principal referência para o argumento de **restauração produtiva**: a adoção de SAFs em áreas de Cerrado e Caatinga degradadas pode recuperar cobertura florestal, biodiversidade e funções ecossistêmicas enquanto gera renda. A ficha, construída a partir do livro de 266 páginas, identifica a mediação entre conservação e produção como central: a restauração não precisa excluir o uso humano para ser efetiva.
+AGRICULTURAS. **Revista Agriculturas**, [S. l.], v. 4, n. 2, jul. 2007. ISSN 1807-491X. Dossiê "Organizações locais na promoção do desenvolvimento".
 
-### 5.4. RECA e organização social
+ALMEIDA, C. A. de. **Estimativa da área de ocorrência e do tempo de permanência da vegetação secundária na Amazônia Legal Brasileira**. 2008. 133 p.
 
-A gaveta também inclui o caso [RECA](reca-fgv-2016-conexao-local.md) (Rede de Cooperativas da Amazônia): [FGV (2016)](reca-fgv-2016-conexao-local.md), [Gugliano, Hecktheuer & Gabriel (2021)](reca-gugliano-hecktheuer-gabriel-2021-espacos-participativos.md), [UFRRJ (indicadores edáficos)](reca-ufrrj-indicadores-edaficos.md) e [USP (pecuária e SAFs)](reca-usp-pecuaria-safs.md). O conjunto permite afirmar que a RECA é tanto um **arranjo produtivo** (cocoa, açaí, cupuaçu, madeira) quanto um **dispositivo institucional** de participação e comercialização coletiva. As fichas UFRRJ e USP são integrais mas ainda em revisão (lacuna L4).
+ÁVILA, M.; MINAE, S. **Diagnosis and design methodology**. [S. l.]: ICRAF, 1992. 24 p.
 
-### 5.5. Estado deste eixo
+BARRETO, P. et al. **Human pressure on the Brazilian Amazon forests**. 2006. 85 p.
 
-**Confiança moderada** (maior massa bibliográfica da gaveta, com diversidade de estados documentais). O eixo tem a **maior massa bibliográfica** (12 fichas analisadas + registros), mas também a maior **diversidade de estados documentais**. A controvérsia central — SAFs como restauração produtiva vs. conservação estrita — pode ser mediada por Miccolis e pelos dados de Tomé-Açu, desde que se declare que a maior parte das fontes amazônicas ainda está em revisão curatorial.
+BARROS, A. V. L. de; HOMMA, A. K. O. Percepção dos agricultores nipo-brasileiros do município de Tomé-Açu, Pará, sobre sistemas agroflorestais. 2009. 5 p.
 
----
+BRYANT, D.; NIELSEN, D.; TANGLEY, L. **The last frontier forests: ecosystems and economies on the edge**. 1997.
 
-## 6. Assentamentos agroecológicos, soberania alimentar e quintais — caso-síntese do Extremo Sul da Bahia
+BRANCHER, T. **Estoque e ciclagem de carbono de sistemas agroflorestais em Tomé-Açu, Amazônia Oriental**. 2010. 55 p. Dissertação (Mestrado em Ciências Ambientais) – Universidade Federal do Pará, Belém, 2010.
 
-Este eixo é o **corpo empírico mais coeso** da gaveta: sete fontes sobre o mesmo território, mesmas instituições (EPAAEB/ESALQ/MST) e janela temporal 2018–2024.
+CARVALHO, L. O. D. de M.; COSTA, N. A. da. **Sistemas de pastejo rotacionado intensivo**. Belém: Embrapa-CPATU, 1998. 11 p. (parte do manual).
 
-### 6.1. Produção agroecológica e soberania alimentar
+BRIENZA JÚNIOR, S. et al. Sistemas agroflorestais na Amazônia brasileira: análise de 25 anos de pesquisas. **Pesquisa Florestal Brasileira**, Colombo, n. 60, p. 67-76, dez. 2009. Edição especial.
 
-A [ficha de Nascimento et al. (2018)](nascimento-et-al-2018-producao-agroecologica-assentamentos.md) analisa a produção agroecológica em assentamentos do Extremo Sul da Bahia, enquanto a [ficha de Lopes et al. (2018)](lopes-et-al-2018-enriquecimento-500-quintais.md) documenta o **enriquecimento de 500 quintais produtivos** com espécies nativas. Ambas tratam a reforma agrária como processo de **reconstrução biocultural**: os quintais funcionam como centros de irradiação de biodiversidade e como unidades de soberania alimentar.
+EMBRAPA AMAZÔNIA ORIENTAL. **Pesquisa e desenvolvimento no IAN-IPEAN/CPATU/Embrapa Amazônia Oriental**. Belém, 2003. 80 p.
 
-### 6.2. Varal produtivo e ferramenta participativa
+FERREIRA, J. M. de P. Quintais produtivos: contribuição à segurança alimentar no assentamento Ubá, Santa Quitéria-Ceará. In: **Tópicos em Ciências Sociais**. Belo Horizonte: Editora Poisson, 2020. v. 4, cap. 2, p. 19.
 
-A [ficha de Lobo et al. (2018)](lobo-et-al-2018-varal-produtivo-agroecologico.md) resolve uma ambiguidade de autoria (REF-AMB-01): a obra é de Lobo et al., não de Nascimento et al. A pesquisa descreve o **varal produtivo agroecológico** como ferramenta de construção participativa do conhecimento, organizando a linha do tempo fenológica de culturas consorciadas (milho, feijão, amendoim, melancia, abóbora, mandioca).
+GUGLIANO, A. A.; HECKTHEUER, F. R.; GABRIEL, M. R. Espaços participativos em projetos cooperativos sustentáveis: o caso do Projeto RECA, na Amazônia brasileira. **Revista História: Debates e Tendências**, Passo Fundo, v. 21, n. 1, p. 256-273, jan./abr. 2021.
 
-### 6.3. Quintais produtivos como serviços ecossistêmicos
+HILLENKAMP, I. et al. (org.). **Raízes da Resistência: construindo territórios feministas e agroecológicos no Brasil**. 2025.
 
-A [ficha de Quintais Produtivos (2024)](quintais-produtivos-assentamentos-agroecologicos-2024.md) aprofunda a análise de serviços ecossistêmicos: 18 quintais em duas áreas (Jacy Rocha, Prado, 167 famílias, 3.960 ha; Bela Manhã, Teixeira de Freitas, 134 famílias, 2.231 ha), com pelo menos **16 serviços ecossistêmicos** identificados, média de 13 espécies e 71 árvores nativas por quintal, e mais de **836 quintais de 1 ha** no projeto, beneficiando cerca de **1.650 famílias** em 17 assentamentos do MST.
+LEITE, N. C. M. **A pecuária e os SAFs no Projeto RECA, Amazônia: é o PSA o incentivo que faltava?** 2023. 127 p. Dissertação (Mestrado em Ciências Ambientais) – Universidade de São Paulo, São Paulo, 2023.
 
-### 6.4. Soberania alimentar em Dois Riachões e PDS Mário Lago
+LOBO, S. C. et al. Varal produtivo agroecológico como ferramenta de construção participativa. 2018.
 
-A [ficha de Dois Riachões (2024)](promovendo-soberania-alimentar-dois-riachoes-2024.md) analisa a consolidação do **cacau cabruca agroecológico** com certificação participativa (AMMA Chocolates, PAA, Slow Food), tendo como fio condutor as **22 mulheres agricultoras** entre 37 famílias entrevistadas no Mutirão "Pés no Chão" (2019). A [ficha de PDS Mário Lago (2024)](agroecologia-soberania-alimentar-pds-mario-lago-2024.md) aplica o questionário da EBIA a três moradoras do assentamento em Ribeirão Preto-SP, constatando produção orgânica sem agrotóxicos voltada ao autoconsumo, mas também problematizando a **adequação do instrumento EBIA** à realidade assentada.
+LOPES, P. R. et al. Enriquecimento de 500 quintais produtivos com espécies nativas. 2018.
 
-### 6.5. Escola Egídio Brunetto e bioinsumos
+MACHIN SOSA, B. et al. **Revolução Agroecológica: o Movimento de Camponês a Camponês da ANAP em Cuba**. 2012.
 
-A [ficha de Marchetti et al. (2023)](marchetti-et-al-2023-escola-egidio-brunetto-bioinsumos.md) fecha o ciclo produtivo: descreve a **Escola Popular de Agroecologia e Agrofloresta Egídio Brunetto** (EPAAEB), cursos populares de bioinsumos, pesquisas em escala local (bokashi, farinha de caranguejo-uçá) e o diagnóstico territorial de 178 casas de farinha em 51 assentamentos, com produção efetiva de **339.744 kg/mês** e proposta do Centro de Produção de Tecnologias Camponesas Ana Primavesi, com meta de **1.848 toneladas/ano** de compostos.
+MANESCHY, R. Q. et al. Uma análise sobre sistemas silvipastoris na Amazônia. 2005. 4 p.
 
-### 6.6. Estado deste eixo
+MICCOLIS, A. et al. **Restauração ecológica com sistemas agroflorestais: como conciliar conservação com produção. Opções para Cerrado e Caatinga**. Brasília, DF: ICRAF Brasil, 2016. 266 p.
 
-**Confiança baixa a moderada** (corpo coeso, porém descritivo). Este é o eixo que **melhor sustenta uma síntese** — não apenas justaposição de fontes. As sete fichas partilham território, instituições, método participativo e vocabulário (quintais, varal produtivo, soberania alimentar, bioinsumos, cacau cabruca). A limitação é a **fragilidade das evidências**: a maioria são resumos expandidos de anais de congresso (5–6 páginas), descritivos e sem desenho comparativo ou controles experimentais (lacuna L7).
+MARCHETTI, F. F. et al. Experiências agroecológicas da Escola Popular de Agroecologia Egídio Brunetto. **Revista Brasileira de Agroecologia**, v. 18, n. 1, p. 193-213, 2023. DOI 10.33240/rba.v18i1.23695.
 
----
+MOTA, S. M. et al. Quintais produtivos, segurança alimentar e protagonismo feminino: uma análise integrativa. 2024.
 
-## 7. Panorama institucional da pesquisa e política pública
+NAIR, P. K. R. **An Introduction to Agroforestry**. Dordrecht: Kluwer Academic Publishers; ICRAF, 1993. ISBN 0-7923-2134-0.
 
-### 7.1. Produção bibliográfica e congressos
+NASCIMENTO, M. V. do et al. Produção agroecológica em assentamentos: soberania e segurança alimentar. 2018.
 
-A [ficha de Brienza Júnior et al. (2011)](brienza-junior-et-al-2011-sistemas-agroflorestais-amazonia.md) e a [ficha de CBSAF/Ventura et al. (2016)](cbsaf-ventura-et-al-2016-producao-bibliografica.md) permitem traçar o panorama institucional da pesquisa em SAFs no Brasil. O primeiro artigo sintetiza 25 anos de pesquisa; o segundo mapeia a produção dos congressos brasileiros. Juntos, indicam uma comunidade científica consolidada em torno da Embrapa, universidades regionais e redes de pesquisa participativa.
+OLIVEIRA NETO, M. M.; ALVES, L. de F. N.; SCHWARTZ, G. Sistemas agroflorestais associados à regeneração natural: alternativas praticadas por agricultores familiares de Tomé-Açu, Pará. **Sustainability in Debate**, Brasília, v. 13, n. 1, p. 299-312, abr. 2022.
 
-### 7.2. Certificação participativa e política de orgânicos
+PESSOA, J. de M. **A revanche camponesa: cotidiano e história em assentamentos de Goiás**. Tese (Doutorado em Antropologia Social) – Instituto de Filosofia e Ciências Humanas, Universidade Estadual de Campinas, Campinas, 1997. Orientador: Carlos Rodrigues Brandão.
 
-A [ficha de Rede Ecovida](ecovida-certificacao-participativa.md) é um **registro institucional** construído a partir da página web da Rede Ecovida. A ficha aponta para a certificação participativa e as normas da Rede, mas **não contém análise de conteúdo** de documento normativo integral. O PDF do MAPA sobre o Sistema Participativo de Garantia (SPG) está protegido por login no gov.br e não foi obtido. Portanto, este eixo sustenta afirmações sobre a **existência institucional** da certificação participativa, mas não sobre seu funcionamento normativo detalhado.
+PETERSEN, P. et al. **Método de análise econômico-ecológica de agroecossistemas**. Rio de Janeiro: AS-PTA, 2017. 248 p.
 
-### 7.3. Estado deste eixo
+PONTES PEREIRA, N. **Como foi o Mutirão de práticas agroecológicas, economia feminista e solidária no Vale do Ribeira**. São Paulo: Sempreviva Organização Feminista, 2019.
 
-**Confiança baixa / evidência insuficiente** (dimensão político-institucional apoiada apenas em registros). O eixo é mais fraco que os demais. A produção acadêmica está mapeada (Brienza, CBSAF), mas a **dimensão político-institucional** (SPG, PAA, INCRA, política de orgânicos) depende de registros pontuais e não permite síntese aprofundada (lacuna L1).
+REDE ECOVIDA DE AGROECOLOGIA. **Caderno de formação: certificação participativa de produtos ecológicos**. Florianópolis, 2004. 48 p.
 
----
+SANTANA, L. da S.; FREITAS, H. I. de. Promovendo a soberania alimentar: a experiência agroecológica do Assentamento Dois Riachões, Litoral Sul da Bahia. 2024.
 
-## Convergências do conjunto documental
+SILIPRANDI, E. C. **Mulheres e agroecologia: a construção de novos sujeitos políticos na agricultura familiar**. 2009. 292 p. Tese (Doutorado em Desenvolvimento Sustentável) – Universidade de Brasília, Brasília, 2009.
 
-- **Método participativo como espinha dorsal.** Fichas independentes convergem para a construção coletiva do conhecimento como condição da transição agroecológica — da análise econômico-ecológica de agroecossistemas ([Petersen et al. 2017](petersen-et-al-2017-metodo-analise-agroecossistemas.md)) ao Camponês a Camponês de massas ([Machín Sosa et al. 2012](machin-sosa-et-al-2012-revolucao-agroecologica.md)), às ferramentas em assentamentos paulistas ([Souza et al. 2014](souza-et-al-2014-ferramentas-participativas.md)), ao varal produtivo baiano ([Lobo et al. 2018](lobo-et-al-2018-varal-produtivo-agroecologico.md)) e ao diagnóstico participativo da restauração ([Miccolis et al. 2016](miccolis-et-al-2016-restauracao-ecologica-safs.md)).
-- **Mulheres e economia feminista como chave de leitura.** A invisibilização do trabalho das mulheres é tratada como problema analítico central em fontes independentes ([Siliprandi 2009](siliprandi-2009-mulheres-agroecologia.md); [Telles 2018](telles-2018-economia-invisivel-agricultoras-agroecologicas.md); [Hillenkamp et al. 2025](hillenkamp-et-al-2025-raizes-da-resistencia.md)) e fundamenta o próprio método da AS-PTA ([Petersen et al. 2017](petersen-et-al-2017-metodo-analise-agroecossistemas.md)).
-- **Quintais como unidades de soberania alimentar.** O quintal produtivo aparece como centro de irradiação de biodiversidade e base da segurança alimentar em fichas de territórios e anos diferentes ([Lopes et al. 2018](lopes-et-al-2018-enriquecimento-500-quintais.md); [Nascimento et al. 2018](nascimento-et-al-2018-producao-agroecologica-assentamentos.md); [Quintais Produtivos 2024](quintais-produtivos-assentamentos-agroecologicos-2024.md)).
-- **SAFs como restauração produtiva.** A mediação entre conservação e produção é sustentada por fichas independentes: guia técnico para Cerrado e Caatinga ([Miccolis et al. 2016](miccolis-et-al-2016-restauracao-ecologica-safs.md)), dados biogeoquímicos de Tomé-Açu ([Brancher 2010](tome-acu-brancher-2010-carbono.md); [Souza 2013](tome-acu-souza-2013-n2o.md); [Oliveira Neto et al. 2022](tome-acu-oliveira-neto-et-al-2022-regeneracao-natural.md)) e o caso institucional do [RECA](reca-fgv-2016-conexao-local.md).
-- **Reforma agrária como reprodução social.** A estabilização camponesa depende do cotidiano, do mercado e das políticas — não apenas da titulação — em convergência entre [Petrone 1966](petrone-1966-baixada-ribeira.md), [Pessoa 1997](pessoa-1997-revanche-camponesa.md) e [Souza & Schneider 2022](souza-schneider-2022-internalizacao-soberania-alimentar.md).
-- **Discurso e prática da soberania alimentar como tensão empírica.** A distância entre discurso e prática documentada no Oeste do Paraná ([Souza & Schneider 2022](souza-schneider-2022-internalizacao-soberania-alimentar.md)) contrasta com os casos baianos de prática consolidada ([Lopes et al. 2018](lopes-et-al-2018-enriquecimento-500-quintais.md); [Dois Riachões 2024](promovendo-soberania-alimentar-dois-riachoes-2024.md); [PDS Mário Lago 2024](agroecologia-soberania-alimentar-pds-mario-lago-2024.md)) — a mediação é territorial e institucional, não automática.
+SILIPRANDI, E. C. Mulheres e agroecologia: a construção de novos sujeitos políticos na agricultura familiar. **Revista Brasileira de Agroecologia**, [S. l.], v. 4, n. 3, p. 114-116, 2009. Resumo de tese.
 
----
+SILVA, F. O. C.; LOPES, P. R. Os quintais produtivos como ferramenta de fortalecimento do Projeto dos Assentamentos Agroecológicos do Extremo Sul da Bahia. 2024.
 
-## 8. Controvérsias e mediações
+SILVA, F. R. M. da; SUÁREZ, N. L. C. **Relatório final do Projeto Conexão Local: Projeto RECA**. 2016. 21 p.
 
-1. **SAF como conservação produtiva vs. conservação estrita**: Miccolis et al. (2016) e os dados de Tomé-Açu medeiam a controvérsia ao mostrar que SAFs podem recuperar funções ecológicas enquanto mantêm produção, mas a evidência ainda é local e em revisão.
+SMITH, N. et al. **Experiências agroflorestais na Amazônia brasileira**. 1998. 84 p.
 
-2. **Discurso vs. prática da soberania alimentar**: Souza & Schneider (2022) mostram a distância entre o discurso do MST e a prática em assentamentos paranaenses; as experiências baianas (Lopes, Nascimento, Lobo, Quintais, Dois Riachões, Marchetti) mostram casos de prática consolidada. A mediação não é simples: depende de território, organização, mercado e políticas públicas.
+SOUZA, A. L. de; SCHNEIDER, S. Internalização da soberania alimentar: desafios do MST em construir caminhos alternativos. **Revista Retratos de Assentamentos**, v. 25, n. 2, 2022. DOI 10.25059/2527-2594/retratosdeassentamentos/2022.v25i2.497.
 
-3. **Economia invisível vs. métricas produtivistas**: Telles (2018) e Hillenkamp et al. (2025) oferecem o contraponto metodológico; a ausência de dados econômicos quantitativos consolidados nos resumos baianos impede, porém, a integração plena.
+SOUZA, T. J. M. et al. A utilização de ferramentas participativas na construção do conhecimento agroecológico. 2014.
 
-4. **Transferência de métodos**: Machín Sosa et al. (2012) oferecem um método de massas (CAC), mas seu contexto cubano (bloqueio, propriedade estatal, organização de massas) não é replicável mecanicamente ao Brasil. Souza et al. (2014) e as experiências baianas mostram adaptações locais.
+SOUZA, G. N. B. de. **Fluxo de óxido nitroso (N2O) do solo em um sistema agroflorestal em Tomé Açu, Nordeste do Pará**. 2013. 49 p. Dissertação (Mestrado em Ciências Ambientais) – Universidade Federal do Pará, Belém, 2013.
 
-5. **Adequação de instrumentos técnicos**: PDS Mário Lago (2024) questiona a EBIA como medida de insegurança alimentar em assentamentos coletivamente organizados; isso ressoa com a crítica de Petersen et al. (2017) à redução da agroecologia a indicadores descontextualizados.
+STEPPLER, H. A.; NAIR, P. K. R. (ed.). **Agroforestry: a decade of development**. Nairobi: International Council for Research in Agroforestry, 1987.
 
----
+TELLES, L. **Desvelando a economia invisível das agricultoras agroecológicas: a experiência das mulheres de Barra do Turvo, SP**. 2018. 171 f. Dissertação (Mestrado em Extensão Rural) – Universidade Federal de Viçosa, Viçosa, 2018.
 
-## 9. Lacunas e pendências
+TRECENTI, R.; OLIVEIRA, M. C. de; HASS, G.; RAMOS, M. de M. (ed.). **Integração lavoura-pecuária-floresta**. Brasília, DF: Ministério da Agricultura, Pecuária e Abastecimento, 2009. 54 p. Boletim técnico.
 
-1. **L1 — Certificação participativa**: Ecovida e SPG/MAPA carecem de documento normativo integral analisado.
-2. **L2 — Autores clássicos**: Altieri, Gliessman, Götsch, Nair, Kageyama & Almeida são registros, não fontes analisadas.
-3. **L3 — Referências do artigo Brienza**: 24 registros sem texto integral analisado.
-4. **L4 — RECA UFRRJ e USP**: fontes integrais em revisão documental.
-5. **L5 — Polanyi (1944)**: obra comercial protegida, sem texto integral.
-6. **L6 — Período 1970–1990**: ausência de fontes sobre ocupações, militância e formação dos assentamentos.
-7. **L7 — Economia quantitativa dos assentamentos**: os resumos baianos são descritivos; não há balanços econômicos consolidados.
+VENTURA, J. P. et al. Identificação e caracterização da produção bibliográfica dos CBSAFs: 1994-2013. 2016. 3 p.
 
----
+VERON, A. C. O.; CARVALHO, J. G. de. Agroecologia e soberania alimentar: o caso do PDS Mário Lago. 2024.
 
-## 10. Referências das fichas utilizadas
-
-As fichas citadas neste estado da arte são documentos do próprio Acervo, localizados na mesma gaveta:
-
-- [Agriculturas v. 4 n. 2 (2007) — organizações locais e desenvolvimento](agriculturas-2007-organizacoes-locais-desenvolvimento.md)
-- [Brienza Júnior et al. (2011) — sistemas agroflorestais na Amazônia](brienza-junior-et-al-2011-sistemas-agroflorestais-amazonia.md)
-- [CBSAF / Ventura et al. (2016) — produção bibliográfica](cbsaf-ventura-et-al-2016-producao-bibliografica.md)
-- [Hillenkamp et al. (2025) — Raízes da Resistência](hillenkamp-et-al-2025-raizes-da-resistencia.md)
-- [ICRAF / Steppler & Nair (1987) — Agroforestry: A Decade of Development](icraf-steppler-nair-1987-agroforestry-decade.md)
-- [Lobo et al. (2018) — varal produtivo agroecológico](lobo-et-al-2018-varal-produtivo-agroecologico.md)
-- [Lopes et al. (2018) — enriquecimento de 500 quintais](lopes-et-al-2018-enriquecimento-500-quintais.md)
-- [Machín Sosa et al. (2012) — Revolução Agroecológica](machin-sosa-et-al-2012-revolucao-agroecologica.md)
-- [Marchetti et al. (2023) — Escola Egídio Brunetto e bioinsumos](marchetti-et-al-2023-escola-egidio-brunetto-bioinsumos.md)
-- [Miccolis et al. (2016) — restauração ecológica com SAFs](miccolis-et-al-2016-restauracao-ecologica-safs.md)
-- [Nascimento et al. (2018) — produção agroecológica em assentamentos](nascimento-et-al-2018-producao-agroecologica-assentamentos.md)
-- [Oliveira (2003) — Crítica à Razão Dualista / O Ornitorrinco](oliveira-2003-critica-razao-dualista.md)
-- [Pessoa (1997) — A revanche camponesa](pessoa-1997-revanche-camponesa.md)
-- [Petersen et al. (2017) — método de análise de agroecossistemas](petersen-et-al-2017-metodo-analise-agroecossistemas.md)
-- [Petrone (1966) — A Baixada do Ribeira](petrone-1966-baixada-ribeira.md)
-- [Quintais produtivos (2024) — Assentamentos Agroecológicos do ES](quintais-produtivos-assentamentos-agroecologicos-2024.md)
-- [RECA — FGV (2016) — conexão local](reca-fgv-2016-conexao-local.md)
-- [RECA — Gugliano, Hecktheuer & Gabriel (2021) — espaços participativos](reca-gugliano-hecktheuer-gabriel-2021-espacos-participativos.md)
-- [RECA — UFRRJ — indicadores edáficos](reca-ufrrj-indicadores-edaficos.md)
-- [RECA — USP — pecuária e SAFs](reca-usp-pecuaria-safs.md)
-- [Rede Ecovida — certificação participativa](ecovida-certificacao-participativa.md)
-- [Siliprandi (2009) — mulheres e agroecologia](siliprandi-2009-mulheres-agroecologia.md)
-- [Siliprandi (2011) — resumo em RBA](siliprandi-2011-mulheres-agroecologia-resumo-rbagroecologia.md)
-- [Souza et al. (2014) — ferramentas participativas](souza-et-al-2014-ferramentas-participativas.md)
-- [Souza & Schneider (2022) — internalização da soberania alimentar](souza-schneider-2022-internalizacao-soberania-alimentar.md)
-- [Souza (2013) — emissões de N₂O em Tomé-Açu](tome-acu-souza-2013-n2o.md)
-- [Barros & Homma (2009) — percepção e dinâmica em Tomé-Açu](tome-acu-barros-homma-2009-percepcao.md)
-- [Brancher (2010) — estoque de carbono em Tomé-Açu](tome-acu-brancher-2010-carbono.md)
-- [Oliveira Neto et al. (2022) — regeneração natural em Tomé-Açu](tome-acu-oliveira-neto-et-al-2022-regeneracao-natural.md)
-- [Telles (2018) — economia invisível das agricultoras](telles-2018-economia-invisivel-agricultoras-agroecologicas.md)
-- [PDS Mário Lago (2024) — agroecologia e soberania alimentar](agroecologia-soberania-alimentar-pds-mario-lago-2024.md)
-- [Dois Riachões (2024) — promovendo a soberania alimentar](promovendo-soberania-alimentar-dois-riachoes-2024.md)
-
-> **Nota metodológica:** este documento é uma síntese curatorial de fontes já fichadas. Números, citações e interpretações são atribuídos às respectivas fichas-fonte. Registros sem texto integral são tratados como indicadores bibliográficos, não como evidência analisada. A gaveta está em curadoria contínua: 27 fontes analisadas, 39 registros.
+VOSTI, S. A. et al. **Agricultural intensification by smallholders in the Western Brazilian Amazon**. 2002. Leitura bloqueada no acervo, porque a camada de texto do PDF está corrompida.
