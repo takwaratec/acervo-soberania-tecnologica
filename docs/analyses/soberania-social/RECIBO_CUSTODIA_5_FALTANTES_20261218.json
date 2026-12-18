@@ -1,0 +1,73 @@
+{
+ "schema": "SOBERANIA-SOCIAL/RECIBO_CUSTODIA_5_FALTANTES/1",
+ "frente": "SOBERANIA-SOCIAL",
+ "gaveta": "soberania-social",
+ "data": "2026-12-18",
+ "motivo": "a conferência de custódia (PR #393) achou 5 obras do manifesto só no remoto histórico gdrive-custodia, não no canônico",
+ "origem": "<remoto-historico>:CustodiaAcervo/soberania-social-auditoria-20261206/pdf/",
+ "destino_canonico": "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/soberania-social-auditoria-20261205/pdf/",
+ "metodo": "rclone copyto por arquivo (server-side), sha256 lido do canônico com rclone hashsum SHA256, casado com MANIFESTO_FONTES_SOL.json",
+ "resultado_antes": {
+  "no_canonico_20261205": 41,
+  "ausentes": 5
+ },
+ "resultado_depois": {
+  "no_canonico_20261205": 46,
+  "conferem_com_manifesto": 45,
+  "divergem": 1
+ },
+ "arquivos": [
+  {
+   "obra": "Arinos 1937",
+   "arquivo": "pdf/arinos-1937-indio-brasileiro-revolucao-francesa.pdf",
+   "bytes": 56100814,
+   "sha256": "dbf38bacdd48f9b2e6a3ba3222f629c74b0dafa5716aa3b7b24683f84c26eb96",
+   "sha256_bate_com_manifesto": true,
+   "origem_remota": "<remoto-historico>:CustodiaAcervo/soberania-social-auditoria-20261206/pdf/arinos-1937-indio-brasileiro-revolucao-francesa.pdf"
+  },
+  {
+   "obra": "Brasil 2022 EC 127",
+   "arquivo": "pdf/brasil-2022-ec-127.pdf",
+   "bytes": 198410,
+   "sha256": "75e95fe4d64f1552121e3e0e1dba34087c7531d601338fdd588673d1d46cb66d",
+   "sha256_bate_com_manifesto": true,
+   "origem_remota": "<remoto-historico>:CustodiaAcervo/soberania-social-auditoria-20261206/pdf/brasil-2022-ec-127.pdf"
+  },
+  {
+   "obra": "Dela Bandera 2025",
+   "arquivo": "pdf/dela-bandera-2025-tupinamba-wendat.pdf",
+   "bytes": 317823,
+   "sha256": "8c94eb7bb236380906b01a976d204c225e53eb9feaf9a629dbd771c6733c58d9",
+   "sha256_bate_com_manifesto": true,
+   "origem_remota": "<remoto-historico>:CustodiaAcervo/soberania-social-auditoria-20261206/pdf/dela-bandera-2025-tupinamba-wendat.pdf"
+  },
+  {
+   "obra": "Lahontan 1704",
+   "arquivo": "pdf/lahontan-1704-dialogues-avec-un-sauvage.pdf",
+   "bytes": 112156098,
+   "sha256": "904f2b6a1c8d7b09aaf15f0b8ca5ec525ff6f99dbbeea0a20d2049e72c2c2fae",
+   "sha256_bate_com_manifesto": true,
+   "origem_remota": "<remoto-historico>:CustodiaAcervo/soberania-social-auditoria-20261206/pdf/lahontan-1704-dialogues-avec-un-sauvage.pdf"
+  },
+  {
+   "obra": "Oswald 1928",
+   "arquivo": "pdf/oswald-1928-manifesto-antropofago.pdf",
+   "bytes": 75684,
+   "sha256": "951c09fd85b8369149df7bfa6da0b1714891084f3b38fcd6d7d45ac2397cbdc0",
+   "sha256_bate_com_manifesto": true,
+   "origem_remota": "<remoto-historico>:CustodiaAcervo/soberania-social-auditoria-20261206/pdf/oswald-1928-manifesto-antropofago.pdf"
+  }
+ ],
+ "divergencia_conhecida": {
+  "arquivo": "pdf/graeber-e-wengrow-2021.pdf",
+  "no_canonico": "1.700.089 B, sha256 6d97bc843bd70bb8b52d76d1b17f306d3859d6edfd0eae6d66e8995b107399d2 (extrato em texto UTF-8, marcadores [PDF p.N])",
+  "manifesto": "38.647.248 B, sha256 62060f2cda6b4576cbc75eb3478c8094187c099868ed3663eef1cc735847ea8f (exemplar ode_B.pdf)",
+  "exemplar_no_canonico": "lote-SOBERANIA-SOCIAL-graeber-wengrow-20261130/quarentena-obra-central/ode_B.pdf, mesmo sha256"
+ },
+ "fora_da_conta": "34 obras do manifesto têm ficha em outra gaveta e não são custódia desta frente; não foram tocadas",
+ "o_que_esta_custodia_nao_prova": [
+  "integridade do byte: provada por sha256 do provedor lido de volta",
+  "página citada: não reverificada nesta rodada; a conferência anterior já apontava as fichas do eixo",
+  "acessibilidade pública das fontes de origem: não medida"
+ ]
+}

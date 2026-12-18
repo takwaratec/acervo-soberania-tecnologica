@@ -19,6 +19,17 @@ texto cita (percecao-social, avaliacao-pos-ocupacao, politica-habitacional,
 reforma-agraria-agrofloresta, bioeconomia-amazonica, grandes-obras-amazonia) não entram
 nesta conta: são material de outras frentes, custodiado por elas ou não.
 
+## Atualização (2026-12-18, depois da #393)
+
+Os 5 binários que a conferência não achou no canônico foram copiados do remoto histórico
+`<remoto-historico>:CustodiaAcervo/soberania-social-auditoria-20261206/pdf/` para
+`gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/soberania-social-auditoria-20261205/pdf/`,
+por `rclone copyto`; sha256 lido de volta do canônico confere com o manifesto nos cinco.
+A pasta fica com 46 arquivos; 45 batem com o manifesto e 1 diverge, o Graeber (abaixo) —
+o exemplar dele já está no canônico em `lote-SOBERANIA-SOCIAL-graeber-wengrow-20261130/quarentena-obra-central/ode_B.pdf`.
+Recibo: `RECIBO_CUSTODIA_5_FALTANTES_20261218.json`. O resultado acima é o estado anterior
+a essa cópia.
+
 ## O que foi medido
 
 - método: `rclone hashsum SHA256` de cada pasta `soberania-social-*` e de cada lote
