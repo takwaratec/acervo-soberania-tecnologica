@@ -12,6 +12,7 @@ data_revisao: 2026-12-18
 responsavel_curadoria: Fabio Takwara
 assistencia_documental: "agente de IA, sujeito a revisao humana"
 escopo: "estado da arte em prosa — corpus da CPI das ONGs (Senado) com o recorte do FDD; material custodiado em 2026-12-18"
+natureza_declarada: "relatório dos apanhados em prosa, restrito ao corpus custodiado — CPI das ONGs com o recorte do FDD; não é estado da arte de literatura nem síntese de busca sistemática"
 estrutura: "Parte I em prosa (sem tabelas) · Parte II glossário técnico · Parte III bibliografia ABNT NBR 6023"
 publico: "leitor não especialista em direito público ou contabilidade pública; servidor e parlamentar que recebe o dossiê"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
@@ -33,9 +34,9 @@ declaracao_ia: "produção assistida por inteligência artificial; conferência 
 > de direito difuso. Não é estado da arte no sentido de mapear uma literatura; é o relatório dos apanhados da
 > CPI em prosa, no molde do estado da arte do bambu estrutural.
 
-# PARTE I. O que a CPI das ONGs mediu, e o que ainda não mede
+## PARTE I. O que a CPI das ONGs mediu, e o que ainda não mede
 
-## A pergunta que organiza o texto
+### A pergunta que organiza o texto
 
 Quando o Estado brasileiro arrecada dinheiro carimbado — dinheiro de condenação judicial, de multa, de acordo
 coletivo, destinado por lei a reparar um dano — e não o aplica naquilo para que foi arrecadado, quem responde,
@@ -50,7 +51,7 @@ vigente, até onde este corpo documenta. Esta é uma afirmação sobre o que foi
 ou inexistência absoluta. O caminho até ela passa por entender o que a comissão fez, com que limite, e o que
 ela deixou de medir.
 
-## O objeto: a CPI das ONGs e o que ela produziu
+### O objeto: a CPI das ONGs e o que ela produziu
 
 A comissão foi instalada no Senado Federal como Comissão Parlamentar de Inquérito destinada a investigar a
 atuação de organizações não governamentais, e encerrou os trabalhos em **15 de dezembro de 2023**. O relatório
@@ -71,7 +72,7 @@ tramitando, nenhuma transformada em lei. Estão listadas na bibliografia deste t
 uma na data da consulta, e o ponto que as une é simples: **o Congresso aprovou uma versão enfraquecida do
 projeto principal e não a levou adiante.**
 
-## O achado que a comissão não escreveu como número
+### O achado que a comissão não escreveu como número
 
 O relatório afirma que "o grupo de elite dessas ONGs, composto de algumas dezenas de instituições ambientalistas
 e indigenistas, opera com somas que chegam à casa dos bilhões de reais" (p. 97). **Bilhão sem número** — a
@@ -97,7 +98,7 @@ trecho sobre interesses ocultos, tráfico e espionagem apoia-se em declaração 
 aspas dentro do relatório (p. 97), e não em documento. Citar isso como achado medido seria transformar
 depoimento em dado.
 
-## O quadro de transparência: doze entidades, quarenta e oito células, e o que ele não mede
+### O quadro de transparência: doze entidades, quarenta e oito células, e o que ele não mede
 
 O relatório monta, na **página 129**, um quadro de presença ou ausência de **relatório de atividades** e
 **demonstrações financeiras** para 2021 e 2022, por organização.
@@ -149,7 +150,7 @@ documentos**, não aplicação de recursos. Uma entidade em verde publicou o bal
 bem. A inversão lógica, de "publicou" para "aplicou", é justamente a que a comissão não fez e este texto não
 pode fazer.
 
-## Os números de receita declarada: o que quatro entidades informam
+### Os números de receita declarada: o que quatro entidades informam
 
 A comissão detalha as receitas de quatro entidades, na seção 4 do relatório (pp. 121–146). Os valores abaixo
 estão no relatório; nenhum foi estimado aqui. As somas foram recalculadas, e onde a fonte diverge de si mesma
@@ -188,7 +189,7 @@ entidade, não desvio comprovado, que exige prova. A formulação que sobrevive 
 *"a CPI constatou ausência de transparência suficiente para que o cidadão saiba a origem e o destino dos
 recursos"*. Dizer mais que isso é o ponto em que este texto cai.
 
-## Repasses do Fundo Amazônia e convênios federais: quanto entra, e de onde
+### Repasses do Fundo Amazônia e convênios federais: quanto entra, e de onde
 
 A pergunta natural, depois das receitas declaradas, é quanto de **recurso público** cada entidade recebeu. O
 levantamento cruzou a carteira oficial do Fundo Amazônia (157 projetos) e a API de convênios do Portal da
@@ -228,7 +229,7 @@ especial.** Omitir isso enfraquece o texto inteiro quando o adversário checar.
 *Armadilha técnica, que custou duas rodadas:* o filtro da API de convênios é por **nome da razão social**, não
 por CNPJ. Quem consultar por CNPJ obtém zero e conclui erradamente que não há repasse.
 
-## O FDD: o dinheiro carimbado que não é aplicado, e a lei que o libera
+### O FDD: o dinheiro carimbado que não é aplicado, e a lei que o libera
 
 O outro corpo é o **Fundo de Defesa de Direitos Difusos**. Ele foi criado pela Lei 7.347/1985 (Lei da Ação
 Civil Pública) e regulamentado pela Lei 9.008/1995. Suas receitas não vêm de tributo: vêm de condenações em
@@ -311,7 +312,7 @@ sustenta o ato administrativo, e ainda não foi analisada neste corpo: lacuna de
 é anterior e multipartidário. O que a LC 211/2024 fez foi **converter uma prática administrativa em autorização
 legal**.
 
-## E não há edital
+### E não há edital
 
 A página oficial "Seleções em andamento" do FDD, **atualizada em 08/07/2026**, responde: **"Não há"**. O
 último chamamento de **seleção de projetos** do fundo é de **2020**. Em 2022 houve edital, mas de outro objeto:
@@ -328,7 +329,7 @@ propostas sugeridas — ou
 seja: em junho de 2025, o edital ainda era intenção. **O paradoxo:** o fundo arrecada recorde, acumula R$ 7,3 bi
 de superávit, não abre edital — e o superávit tem destino legal definido fora da reparação.
 
-## Os oito projetos de lei, e o que o Congresso fez com o principal
+### Os oito projetos de lei, e o que o Congresso fez com o principal
 
 As oito proposições derivadas da CPI, todas de 14/12/2023, tramitam; nenhuma virou lei na data da consulta. O
 PL **6.047/2023** — transparência e governança de OSCs, quarentena de agentes públicos — é o principal, e o que
@@ -346,7 +347,7 @@ relator designado**.
 incluem proposições acrescidas por aditamento ao relatório. Citar as duas contagens com a explicação evita a
 leitura de número inflado.
 
-## O caso PEAC 60224: onde a proposta esbarra no fundo que não abre edital
+### O caso PEAC 60224: onde a proposta esbarra no fundo que não abre edital
 
 **Declaração de interesse:** o autor deste dossiê integrou o projeto como instrutor, sob coordenação da Profa.
 Dra. Tânia Cristina da Silva Cruz. O caso é apresentado como observação participante declarada, não como
@@ -379,7 +380,7 @@ queda para 11,0% em 2020, que se repete em 2021; a série de 2018 não está em 
 exercício.
 **Afirmar causalidade direta é o erro que derruba o dossiê.**
 
-## O limite do conjunto, e o que a legislação 2027 pode fazer
+### O limite do conjunto, e o que a legislação 2027 pode fazer
 
 **Não se afirma crime.** O TCU julgou improcedente; o TRF-3 validou a incorporação de R$ 3.198.177.688,74 do FDD
 ao Tesouro (o MPF tentou reverter; a AGU venceu). O enquadramento defensável é **esvaziamento da função legal do
@@ -404,7 +405,7 @@ reparação socioambiental — área prioritária do governo; perder R$ 7,3 bi d
 política pública. Para a oposição: a LC 211/2024 é do governo atual e nomeia o fundo expressamente. É o raro
 tema em que os dois lados têm argumento — e o dossiê deve dizer isso abertamente.
 
-## As evidências paralelas: consultas ao sistema do Legislativo e o que elas provam
+### As evidências paralelas: consultas ao sistema do Legislativo e o que elas provam
 
 O trabalho de consulta deixou snapshots de páginas e respostas de API: o requerimento **RQS 292/2023** aparece
 com tramitação encerrada em 13/03/2024; há as páginas das matérias do PL 6047/2023 e dos oito projetos, a
@@ -416,7 +417,7 @@ sistema do Senado em 29/11/2026, não há registro de nova comissão instalada s
 mostra a tramitação encerrada em 13/03/2024. Isso prova o que foi consultado naquela data, **não prova ausência
 no mundo**: busca em sistema não é inventário exaustivo do Legislativo.
 
-## O que estas obras juntas revelam
+### O que estas obras juntas revelam
 
 Um só mecanismo descreve os dois corpos deste texto, e ele é de controle, não de substância: **o recurso sai
 de onde foi carimbado para outro destino, e — no que este corpus mede — não há, na cadeia documentada, quem
@@ -432,7 +433,7 @@ pobreza sobre a qual ele opera é medida por instituto de pesquisa citado em not
 sustenta: que o dinheiro tenha sido desviado, ou que sua ausência explicasse a pobreza. Para um eixo que mede
 desigualdade, a obra serve como descrição do aparato de repasse, e nada além disso.
 
-## O que a busca externa encontrou fora do corpus
+### O que a busca externa encontrou fora do corpus
 
 Quatro documentos pertinentes ao tema não estão no corpus citado, e isso é deliberado: entrar no texto exige
 leitura, e leitura de resumo não sustenta afirmação. Declarar a existência e declarar a ausência da leitura é o
@@ -447,12 +448,12 @@ Ministério da Justiça, dariam a execução por ação 00YA e o comparativo com
 **atas do CFDD de 2024–2026** mostrariam quantos projetos foram deliberados por reunião — quatro de cerca de
 trinta estão em custódia.
 
-# PARTE II. Glossário técnico
+## PARTE II. Glossário técnico
 
 > Para quem está começando. Cada verbete traz a definição, a unidade quando há grandeza, e, quando relevante,
 > o número que este corpus mediu.
 
-## A. Orçamento e execução
+### A. Orçamento e execução
 
 **Arrecadação.** Valor efetivamente ingressado no fundo no exercício — aqui, condenações, multas, acordos. Não
 é sinônimo de dotação nem de disponibilidade. No FDD 2025: **R$ 721 milhões** (declaração da Senacon).
@@ -476,7 +477,7 @@ recurso ao Tesouro). No FDD há os três mecanismos em série, em períodos dist
 (crédito operado pelo BNDES), com devolução aos fundos a partir de 2031 — o que a Portaria 1.464/2026 fez com
 **R$ 118,5 mi** do FDD. Não é pagamento de dívida; é mudança de categoria.
 
-## B. O fundo e a comissão
+### B. O fundo e a comissão
 
 **FDD — Fundo de Defesa de Direitos Difusos.** Criado pela Lei 7.347/1985 e regulamentado pela Lei 9.008/1995;
 gestão pelo **CFDD** (Conselho Federal Gestor), no Ministério da Justiça e Senacon. Receita não tributária, por
@@ -518,7 +519,7 @@ portarias STN de maio de 2026 e aparece como a fonte oficial dos **R$ 180,3 mi**
 projetos cujo desembolso foi cruzado aqui: **26 projetos das entidades da CPI, R$ 740,8 mi de apoio, R$ 427,9
 mi desembolsados (57,8%)**.
 
-## C. Os documentos do aparato de controle
+### C. Os documentos do aparato de controle
 
 **Snapshot de consulta.** Cópia da página ou da resposta de API, salva na data da consulta, com hash. Prova o
 que foi consultado naquela data, **não prova ausência no mundo**.
@@ -533,7 +534,7 @@ o parâmetro `convenente` aceita nome da razão social, não CNPJ; consulta por 
 original), `EXTERNA` (achada por busca, resumo lido, fonte não custodiada), `REVISAO` (a fonte confere, uma
 afirmação precisa de ajuste), `LACUNA` (dado incompleto declarado).
 
-# PARTE III. Bibliografia (ABNT NBR 6023:2018)
+## PARTE III. Bibliografia (ABNT NBR 6023:2018)
 
 > **Como ler esta lista.** As entradas estão em ordem alfabética pelo primeiro elemento. Ao fim de cada uma vem
 > a **marca de conferência**: `PASS` (a ficha se comprovou no original custodiado); `EXTERNA` (achada por
@@ -542,7 +543,7 @@ afirmação precisa de ajuste), `LACUNA` (dado incompleto declarado).
 > do PDF custodiado (para o relatório da CPI de 2023, 274 pp., SF/23563.90220-77, sha256 `d1cb7d8c…`), em que o
 > fólio impresso coincide com a página do arquivo; outras cópias do relatório têm paginação deslocada.
 
-## Referências
+### Referências
 
 AGÊNCIA SENADO. **Notícia de 12 de dezembro de 2023 sobre o relatório final da CPI das ONGs** — registra "seis
 projetos legislativos" e o número de diligências. Brasília: Agência Senado, 2023. [LACUNA · citada por indicação
@@ -666,7 +667,7 @@ TAKWARA, F. F. **Anais da Pesquisa 2018–2024**, fluxo LaPeCFaS. Brasília, s.d
 autor — a única fonte da frase 'aprovado no mérito técnico pelo Conselho, porém sem alocação orçamentária ou
 liberação de verbas'; é relato do proponente, não fonte independente]
 
-## Lacunas de referência declaradas
+### Lacunas de referência declaradas
 
 **O corpus traz lacunas reais**, e a lacuna é declarada aqui em vez de preenchida com estimativa.
 
@@ -683,7 +684,7 @@ liberação de verbas'; é relato do proponente, não fonte independente]
 7. **Página 'Seleções Anteriores' do FDD:** fecharia a prova de ausência de chamamento no período; não foi
    capturada.
 
-## O que a custódia de 18/12/2026 cobre
+### O que a custódia de 18/12/2026 cobre
 
 O material binário deste core (relatório da CPI 2023, relatório de 2010, PL 6047 original, as demais
 proposições, a evidência do FDD, atas, portarias e snapshots de consulta) está custodiado no destino canônico
