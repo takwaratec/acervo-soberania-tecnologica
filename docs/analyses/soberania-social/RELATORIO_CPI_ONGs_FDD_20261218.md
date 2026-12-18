@@ -1,6 +1,6 @@
 ---
-schema: ACERVO_RELATORIO_EM_PROSA
-tipo_documental: relatorio-em-prosa
+schema: ACERVO_SINTESE_CRITICA
+tipo_documental: sintese-critica
 subtitulo: "A CPI das ONGs, 2007-2010 e 2023, com o recorte do Fundo de Defesa de Direitos Difusos"
 titulo: "O dinheiro carimbado e a prestação de contas: o que a CPI das ONGs mediu, e o que ainda não mede"
 estado_documental: em-revisao-documental
