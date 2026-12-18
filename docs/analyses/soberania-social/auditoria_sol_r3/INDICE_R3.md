@@ -59,3 +59,9 @@ direcionar o leitor ao acervo científico contido no repositório.*
 - **Não há inventário de programas públicos.** O corpus é de obras.
 - **A v12 está em revisão documental**; a consultoria editorial não é homologação. Homologação
   é reservada ao autor.
+
+## Auditoria interna do pacote (Teco/Luna)
+
+Quatro rodadas — `auditoria_teco/` (briefs, pareceres e `AUDITORIA_TECO_R3.md` com o acatamento):
+T1 e T2 `CORRIGIR_ANTES_PACOTE` (material ausente; prefixos; contradição sobre `fundamentos`),
+T3 `CORRIGIR_ANTES_PACOTE` (contagem do mapa), **T4 `OK`** — pacote fechado para encaminhar ao Sol.
