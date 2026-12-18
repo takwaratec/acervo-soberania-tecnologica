@@ -1,0 +1,85 @@
+{
+  "schema": "TAKWARATEC/RECIBO_CUSTODIA_SOBERANIA_SOCIAL_DOSSIE_LEGISLATURA/1",
+  "frente": "SOBERANIA-SOCIAL",
+  "gaveta": "soberania-social",
+  "gerado_em": "2026-12-18",
+  "pedido": "conferir a custódia de todo o material usado na frente do dossiê à Legislatura 2027 (Caderno FDD + Caderno CPI das ONGs) e subir ao Drive (A11: oauth renovado)",
+  "destino_canonico": "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/",
+  "escopo_medido": {
+    "raizes": [
+      "acervo-soberania-tecnologica/_privado/fontes-documentais/soberania-social-cpi-2026-12-06/",
+      "acervo-soberania-tecnologica/_privado/fontes-documentais/soberania-social-cpi-corpus-2026-12-16/",
+      "Mulheres_Bioeconomia_Amazonia/docs/Arquivo Takwara/06_REFERENCIAS/_evidencia_fdd/",
+      "Mulheres_Bioeconomia_Amazonia/docs/Arquivo Takwara/06_REFERENCIAS/_evidencia_consulta/"
+    ],
+    "arquivos_locais": 81,
+    "hashes_distintos": 81,
+    "bytes_locais": 29373422,
+    "por_conjunto": {
+      "soberania-social-cpi-2026-12-06": 5,
+      "soberania-social-cpi-corpus-2026-12-16": 42,
+      "_evidencia_fdd": 22,
+      "_evidencia_consulta": 12
+    }
+  },
+  "estado_antes": {
+    "ja_no_canonico_por_hash": 0,
+    "so_no_gdrive-custodia": 29,
+    "so_no_canonico_(logico)": 0,
+    "em_lugar_nenhum": 52,
+    "observacao": "Os 4 arquivos de soberania-social-cpi-2026-12-06 nao estavam em nenhum Drive: o MANIFESTO daquela pasta declara custodia de 2026-12-06, mas a subida nunca ocorreu (a pendencia de invalid_grant de entao). Os 13 PDFs do corpus-16 estavam apenas em gdrive-custodia:CustodiaAcervo/soberania-social-cpi-corpus-2026-12-16/, que o A11 classifica como origem historica, NAO destino.",
+    "erros_medidos": {
+      "gdrive-pessoal-rw": "about OK (5497558138880 total, 98670033885 usado) e sonda de escrita OK",
+      "drive": "invalid_grant (remote morto, fora do escopo)",
+      "gdrive-pessoal-ro": "empty token (remote morto, fora do escopo)"
+    }
+  },
+  "execucao": [
+    {
+      "passo": 1,
+      "metodo": "cruzamento por sha256 local contra rclone lsjson -R --hash dos dois remotos",
+      "achado": "29 de 81 presentes (todos em gdrive-custodia), 52 ausentes (12478819 bytes)"
+    },
+    {
+      "passo": 2,
+      "metodo": "staging por lista explicita (/tmp/stage_ss_faltantes_lista.json), validacao %PDF, rclone copy --checksum",
+      "destino": "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/soberania-social-cpi-2026-12-06/ (4) e .../soberania-social-evidencia-fdd-20261218/ (48)",
+      "hashsum_provedor": "52/52",
+      "reabertura": "cpi-ongs-relatorio-final-2023.pdf baixado de volta: sha256 d1cb7d8cc3922b1c7... igual ao local, 274 paginas, p.129 abre com o texto do quadro"
+    },
+    {
+      "passo": 3,
+      "metodo": "faltavam ainda os 13 PDFs do corpus-16 no canonico (estavam so no gdrive-custodia); copiados para .../soberania-social-cpi-corpus-2026-12-16/",
+      "hashsum_provedor": "27/27",
+      "reabertura": "PL6047-2023_original-CPI-das-ONGs.pdf baixado de volta: sha256 ebe0b8131144ddb3... igual ao local"
+    },
+    {
+      "passo": 4,
+      "metodo": "dois PDFs de soberania-social-cpi-2026-12-06 (dela-bandera, rousseau-critique) ja estavam no canonico sob nome de lote anterior: lote-SOBERANIA-SOCIAL-graeber-wengrow-20261130/originais/RC-PDF-48.pdf e PR-PDF-49.pdf, com sha256 identico (a39b760a..., 018aadc2...). Copiados para a pasta da frente por rclone copyto, para a pasta refletir os 5 arquivos do MANIFESTO daquele dia.",
+      "observacao": "O hashes ja estavam no canonico desde antes; o que faltava era o nome com que o MANIFESTO de 06/12 os declara."
+    }
+  ],
+  "estado_depois": {
+    "cobertura_canonica_por_hash": "81/81",
+    "objetos_no_canonico": 2366,
+    "hashes_distintos_no_canonico": 2086,
+    "faltantes": 0,
+    "extras_no_staging": 0,
+    "pastas_da_frente": [
+      "soberania-social-auditoria-20261205/",
+      "soberania-social-cpi-2026-12-06/",
+      "soberania-social-cpi-corpus-2026-12-16/",
+      "soberania-social-evidencia-fdd-20261218/"
+    ]
+  },
+  "o_que_esta_custodia_nao_prova": [
+    "Integridade do byte e pagina citada: provadas por hash do provedor + reabertura.",
+    "Acessibilidade publica dos documentos nos sites das ONGs: nao medida (fora do escopo desta rodada).",
+    "Que o relatorio de 2010 (1478 p.) foi lido integralmente: apenas custodiado.",
+    "Que o PEAC 60224 tem desfecho documentado: continua NAO VERIFICADO (ver FDD_EDITAIS_E_PEAC60224_INVENTARIO.md)."
+  ],
+  "fontes_de_leitura": [
+    "AGENTS_LOCAL.md §A11 (destino unico e literal)",
+    "drive-custodia-rclone (skill): cobertura por camada, hash do provedor + reabertura, recibo vence a cada edicao"
+  ]
+}
