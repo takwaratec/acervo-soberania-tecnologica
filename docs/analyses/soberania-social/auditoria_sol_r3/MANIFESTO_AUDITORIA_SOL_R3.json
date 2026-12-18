@@ -240,9 +240,14 @@
    "arquivo": "material/gerar_html_estado_da_arte_soberania.py",
    "bytes": 10703,
    "sha256": "a2542685551d2143d7c82e3ac219f86dfe5199bec46fe6201af925aed3e9023d"
+  },
+  {
+   "arquivo": "material/os-tupinamba-em-rouen-e-o-horror-de-montaigne.md",
+   "bytes": 8021,
+   "sha256": "a55b86666707646187997dab7029c0e1181888e39a8f6354e16f4040f766ef00"
   }
  ],
- "total_material": 44,
+ "total_material": 45,
  "o_que_nao_viaja": "PDFs de terceiros: custodia privada <remoto>:CustodiaAcervo/soberania-social-auditoria-20261206/pdf/ com sha256; canonico gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/soberania-social-auditoria-20261205/pdf/, 46 de 46 conferidos em 2026-12-18",
  "rodadas_anteriores": {
   "R1": {
