@@ -35,11 +35,11 @@ O objeto desta consultoria é o conjunto abaixo, em dois planos:
   editorial da prosa.
 - `material/PUBLICADO_leitura.html` — a mesma peça em HTML (88.075 B, `a3a47e1fb01e021f…`).
 - `material/fichas/*.md` — as 41 fichas das obras citadas no texto.
-- `MANIFESTO_FONTES_SOL.json` — 46 PDFs em custódia privada: obra, arquivo, bytes, sha256,
-  gaveta, ficha.
-- `CONFERENCIA_DE_CUSTODIA_20261218.md` e `REVISITA_FRENTES_20261218.md` — o que a frente
-  custodiou (46 de 46 conferem com o manifesto em 18/12/2026) e o estado medido das gavetas
-  que o texto cita.
+- `material/MANIFESTO_FONTES_SOL.json` — 46 PDFs em custódia privada: obra, arquivo, bytes,
+  sha256, gaveta, ficha (cópia do estado de `auditoria_sol_r1/`).
+- `material/CONFERENCIA_DE_CUSTODIA_20261218.md` e `material/REVISITA_FRENTES_20261218.md` —
+  o que a frente custodiou (46 de 46 conferem com o manifesto em 18/12/2026) e o estado
+  medido das gavetas que o texto cita.
 - `material/os-tupinamba-em-rouen-e-o-horror-de-montaigne.md` — nota de 18/12/2026 sobre a cena de
   Rouen e a leitura do horror em Montaigne (acabou de entrar na v12; cópia no pacote para o link
   da v12 resolver).
@@ -139,9 +139,9 @@ proposta sem invenção de fonte, com o critério de entrada; a decisão de adqu
 |---|---|
 | tese da soberania social, 13 seções e a definição | `material/PUBLICADO_prosa.md`; front matter nomeia `recorte`, `natureza_declarada`, `tecnologia_propria` |
 | bibliografia (53 entradas) e citações por página | `material/PUBLICADO_prosa.md`, seção «Bibliografia»; `material/fichas/*.md` |
-| custódia e o que é de outras gavetas | `CONFERENCIA_DE_CUSTODIA_20261218.md`; `REVISITA_FRENTES_20261218.md` |
-| estado medido das gavetas citadas | `git log` em `origin/main` por `docs/analyses/<gaveta>` |
-| mapa do corpus e contagem por tipo | `docs/analyses/*` em `origin/main` (18/12/2026) |
+| custódia e o que é de outras gavetas | `material/CONFERENCIA_DE_CUSTODIA_20261218.md`; `material/REVISITA_FRENTES_20261218.md` |
+| estado medido das gavetas citadas | `material/REVISITA_FRENTES_20261218.md` |
+| mapa do corpus e contagem por tipo | `docs/analyses/*` na cópia congelada (18/12/2026; medido na `main` antes do pacote) |
 | estados da arte das gavetas | `docs/analyses/<gaveta>/estado-da-arte*.md` (títulos e datas acima) |
 
 ## O que este pacote é e o que não é (limites que NÃO devem ser lidos como falha)
@@ -178,7 +178,7 @@ proposta sem invenção de fonte, com o critério de entrada; a decisão de adqu
 ## Defeitos conhecidos, escritos aqui para que você não os descubra sozinho
 
 1. **Nenhuma das 53 entradas da bibliografia redistribui PDF de terceiros.** Os binários estão
-   em custódia privada, referenciados por sha256 no `MANIFESTO_FONTES_SOL.json` (46 PDFs no
+   em custódia privada, referenciados por sha256 no `material/MANIFESTO_FONTES_SOL.json` (46 PDFs no
    Drive, 46 de 46 conferidos em 18/12/2026).
 2. **A v12 está em revisão documental** e já foi auditada (Sol R1, 2026-12-16, `CORRIGIR_ANTES`,
    achados F01–F10 corrigidos; R2 enviada sem parecer registrado no repositório). Nesta rodada

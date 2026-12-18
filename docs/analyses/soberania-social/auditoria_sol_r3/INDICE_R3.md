@@ -34,9 +34,11 @@ direcionar o leitor ao acervo científico contido no repositório.*
 - `material/fichas/*.md` — as 41 fichas das obras citadas na v12 (cópia do estado de 18/12/2026);
 - `auditoria_sol_r1/MANIFESTO_FONTES_SOL.json` — 46 PDFs em custódia privada: obra, arquivo,
   bytes, sha256, gaveta, ficha (caminho no repositório: `auditoria_sol_r1/`);
-- `CONFERENCIA_DE_CUSTODIA_20261218.md` — conferência da custódia da frente (46 de 46
-  arquivos com sha em igualdade ao manifesto em 18/12/2026);
-- `REVISITA_FRENTES_20261218.md` — estado medido das gavetas citadas;
+- `material/CONFERENCIA_DE_CUSTODIA_20261218.md` — conferência da custódia da frente (46 de
+  46 arquivos com sha em igualdade ao manifesto em 18/12/2026), cópia no pacote;
+- `material/REVISITA_FRENTES_20261218.md` — estado medido das gavetas citadas, cópia no pacote;
+- `material/MANIFESTO_FONTES_SOL.json` — 46 PDFs em custódia privada (obra, arquivo, bytes,
+  sha256, gaveta, ficha), cópia do estado de `auditoria_sol_r1/`;
 - `material/os-tupinamba-em-rouen-e-o-horror-de-montaigne.md` — nota que entrou na v12 em
   18/12/2026 (cópia no pacote para o link interno da v12 resolver).
 

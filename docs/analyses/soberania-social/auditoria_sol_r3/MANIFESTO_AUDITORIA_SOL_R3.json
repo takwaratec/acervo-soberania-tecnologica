@@ -22,6 +22,16 @@
  },
  "material_de_consulta": [
   {
+   "arquivo": "material/CONFERENCIA_DE_CUSTODIA_20261218.md",
+   "bytes": 13366,
+   "sha256": "7d45591d40838fe05caf2672ae4c4e32515be8cad052747fe9286381f64b91fd"
+  },
+  {
+   "arquivo": "material/MANIFESTO_FONTES_SOL.json",
+   "bytes": 13276,
+   "sha256": "9cd6b32355169366b8c732702c45fccce28fa9959f5c19ae25713f7fcc81c822"
+  },
+  {
    "arquivo": "material/PUBLICADO_leitura.html",
    "bytes": 88075,
    "sha256": "a3a47e1fb01e021fbfc81df68596bb638a7bf6474c9b31ce28000dd55a3070cc"
@@ -30,6 +40,11 @@
    "arquivo": "material/PUBLICADO_prosa.md",
    "bytes": 78602,
    "sha256": "50c6d06da444e693db8ccc65618230d96af4ffcf6ddbaf7f6899e502faf1f7c0"
+  },
+  {
+   "arquivo": "material/REVISITA_FRENTES_20261218.md",
+   "bytes": 3353,
+   "sha256": "b74cd362674d57ced57d60c55133ec611d862370ce8d58991d51b3b652c59b33"
   },
   {
    "arquivo": "material/fichas/abreu-2025-benchmarking-construtibilidade-his.md",
@@ -247,7 +262,7 @@
    "sha256": "a55b86666707646187997dab7029c0e1181888e39a8f6354e16f4040f766ef00"
   }
  ],
- "total_material": 45,
+ "total_material": 48,
  "o_que_nao_viaja": "PDFs de terceiros: custodia privada <remoto>:CustodiaAcervo/soberania-social-auditoria-20261206/pdf/ com sha256; canonico gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/soberania-social-auditoria-20261205/pdf/, 46 de 46 conferidos em 2026-12-18",
  "rodadas_anteriores": {
   "R1": {
