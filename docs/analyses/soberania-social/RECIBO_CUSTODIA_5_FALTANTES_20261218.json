@@ -4,7 +4,7 @@
  "gaveta": "soberania-social",
  "data": "2026-12-18",
  "motivo": "a conferência de custódia (PR #393) achou 5 obras do manifesto só no remoto histórico gdrive-custodia, não no canônico",
- "origem": "gdrive-custodia:CustodiaAcervo/soberania-social-auditoria-20261206/pdf/",
+ "origem": "<remoto-historico>:CustodiaAcervo/soberania-social-auditoria-20261206/pdf/",
  "destino_canonico": "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/soberania-social-auditoria-20261205/pdf/",
  "metodo": "rclone copyto por arquivo (server-side), sha256 lido do canônico com rclone hashsum SHA256, casado com MANIFESTO_FONTES_SOL.json",
  "resultado_antes": {
@@ -23,7 +23,7 @@
    "bytes": 56100814,
    "sha256": "dbf38bacdd48f9b2e6a3ba3222f629c74b0dafa5716aa3b7b24683f84c26eb96",
    "sha256_bate_com_manifesto": true,
-   "origem_remota": "gdrive-custodia:CustodiaAcervo/soberania-social-auditoria-20261206/pdf/arinos-1937-indio-brasileiro-revolucao-francesa.pdf"
+   "origem_remota": "<remoto-historico>:CustodiaAcervo/soberania-social-auditoria-20261206/pdf/arinos-1937-indio-brasileiro-revolucao-francesa.pdf"
   },
   {
    "obra": "Brasil 2022 EC 127",
@@ -31,7 +31,7 @@
    "bytes": 198410,
    "sha256": "75e95fe4d64f1552121e3e0e1dba34087c7531d601338fdd588673d1d46cb66d",
    "sha256_bate_com_manifesto": true,
-   "origem_remota": "gdrive-custodia:CustodiaAcervo/soberania-social-auditoria-20261206/pdf/brasil-2022-ec-127.pdf"
+   "origem_remota": "<remoto-historico>:CustodiaAcervo/soberania-social-auditoria-20261206/pdf/brasil-2022-ec-127.pdf"
   },
   {
    "obra": "Dela Bandera 2025",
@@ -39,7 +39,7 @@
    "bytes": 317823,
    "sha256": "8c94eb7bb236380906b01a976d204c225e53eb9feaf9a629dbd771c6733c58d9",
    "sha256_bate_com_manifesto": true,
-   "origem_remota": "gdrive-custodia:CustodiaAcervo/soberania-social-auditoria-20261206/pdf/dela-bandera-2025-tupinamba-wendat.pdf"
+   "origem_remota": "<remoto-historico>:CustodiaAcervo/soberania-social-auditoria-20261206/pdf/dela-bandera-2025-tupinamba-wendat.pdf"
   },
   {
    "obra": "Lahontan 1704",
@@ -47,7 +47,7 @@
    "bytes": 112156098,
    "sha256": "904f2b6a1c8d7b09aaf15f0b8ca5ec525ff6f99dbbeea0a20d2049e72c2c2fae",
    "sha256_bate_com_manifesto": true,
-   "origem_remota": "gdrive-custodia:CustodiaAcervo/soberania-social-auditoria-20261206/pdf/lahontan-1704-dialogues-avec-un-sauvage.pdf"
+   "origem_remota": "<remoto-historico>:CustodiaAcervo/soberania-social-auditoria-20261206/pdf/lahontan-1704-dialogues-avec-un-sauvage.pdf"
   },
   {
    "obra": "Oswald 1928",
@@ -55,7 +55,7 @@
    "bytes": 75684,
    "sha256": "951c09fd85b8369149df7bfa6da0b1714891084f3b38fcd6d7d45ac2397cbdc0",
    "sha256_bate_com_manifesto": true,
-   "origem_remota": "gdrive-custodia:CustodiaAcervo/soberania-social-auditoria-20261206/pdf/oswald-1928-manifesto-antropofago.pdf"
+   "origem_remota": "<remoto-historico>:CustodiaAcervo/soberania-social-auditoria-20261206/pdf/oswald-1928-manifesto-antropofago.pdf"
   }
  ],
  "divergencia_conhecida": {
