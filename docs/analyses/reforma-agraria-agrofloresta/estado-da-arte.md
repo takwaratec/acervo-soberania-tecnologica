@@ -22,11 +22,11 @@ declaracao_ia: "produção assistida por inteligência artificial; conferência 
 
 Não é objeto deste texto dizer se a reforma agrária brasileira funcionou. A pergunta é o que 53 leituras, feitas contra o arquivo custodiado e com página conferida, medem de fato, com que números, e onde o conjunto para de medir. Uma obra do corpus, Vosti et al. (2002), tem camada de texto corrompida e não sustenta afirmativa alguma com página; dezessete referências antigas do acervo são fichas de autor, de organismo ou de base de dados, ou referências citadas sem documento, e também não entram na conta. O que se afirma adiante vale para o corpus que foi lido.
 
-O recorte é o Brasil, com uma exceção metodológica de Cuba (MACHIN SOSA et al., 2012) e uma obra de referência da ICRAF sobre a história da agrofloresta (NAIR, 1993). O corpus cobre de 1966 a 2025. São regiões, décadas e métodos diferentes. As convergências entre eles são o que sustenta a parte afirmativa do fecho.
+O recorte é o Brasil, com uma exceção metodológica de Cuba (MACHIN SOSA et al., 2012) e uma obra de referência da ICRAF sobre a história da agrofloresta (NAIR, 1993). O corpus cobre de 1966 a 2025. São regiões, décadas e métodos diferentes. Cada um cobre período, região e método próprios, e o fecho diz o que cada um mede.
 
 O quadro conceitual do período foi fixado antes de o corpus começar. Oliveira (2003, p. 5) recorda que Crítica à razão dualista nasceu em 1972, nos anos do governo Médici, e identificava o subdesenvolvimento como produto da evolução capitalista. A operação era criticar o dualismo (OLIVEIRA, 2003, p. 17) e mostrar, no que se chamava de atraso, o modo de compatibilizar a acumulação global (OLIVEIRA, 2003, p. 55). 
 
-## A reforma que distribui terra e não distribui condição
+## A política compensatória e as diferenças de acesso
 
 O ponto de partida mais antigo do corpus é o relato de campo. Pessoa (1997, p. 10) resume a formação goiana como resultado de quase dois séculos de exclusão do trabalhador rural, agravada pela modernização conservadora dos anos 50 e 60, com a década de 70 marcada pelas primeiras resistências ao processo de grilagem e pela retomada da sindicalização. O autor pesquisou entre 1994 e 1996 as ocupações do campo goiano na década de 80 e os assentamentos derivados, entre eles Mosquito, Rancho Grande e São João da Lavrinha, no município de Goiás, Retiro e Velha, em Itapirapuã, e Rio Paraíso, em Jataí (PESSOA, 1997, p. 12). O que ele conclui, no capítulo final, é que esses trabalhadores passaram da utopia a um projeto (PESSOA, 1997, p. 319). O assentamento não fecha a história que a ocupação abriu.
 
@@ -36,7 +36,7 @@ O mesmo aparece trinta anos depois. Zuniga Leite (2016, p. 7) mostra que desde 1
 
 Essa reforma também é desenhada em campo de conflito. O relatório da CPT (2025, p. 11) descreve 2024 como ano de enchentes, inundações, secas severas, incêndios criminosos e contaminações por agrotóxicos, com projetos de lei em assembleias estaduais e no Congresso que buscam legalizar investidas do setor que o texto chama de agro-hidro-mínero-carbono-negócio. Barreto et al. (2006, p. 12) já mostravam que, em 2002, cerca de 47% da Amazônia brasileira estava sob algum tipo de pressão humana, entre áreas desmatadas, zonas urbanas, assentamentos de reforma agrária, áreas de mineração e zonas de incidência de fogo. A reforma agrária aparece em ambos os textos como parte de uma geografia de pressão, não como política que substitui a fronteira. Esse cenário volta em toda a Parte I.
 
-## A unidade que alimenta o lote é o quintal
+## O quintal que o lote não mostra
 
 A inversão que o corpus sustenta começa num número descrito no Extremo Sul da Bahia. Lopes et al. (2018, p. 4) registraram o enriquecimento de 500 quintais produtivos com 23 espécies nativas, intercaladas com leguminosas herbáceas e culturas anuais, no âmbito do Projeto Assentamentos Agroecológicos, com apoio do Núcleo de Estudos em Agroecologia criado em 2017 (LOPES et al., 2018, p. 2). Silva e Lopes (2024, p. 1) descrevem esses quintais como ferramenta de fortalecimento do projeto. Nos quintais, as espécies nativas não são só plantadas, entram também pela dispersão de sementes pela fauna local (SILVA; LOPES, 2024, p. 2).
 
@@ -109,9 +109,9 @@ Ausência aqui é ausência no que foi lido, e não afirmação sobre a literatu
 
 ## Fronteira da evidência
 
-Autoriza afirmar que, nas três obras lidas, a terra chega sem a estrutura que a mantém produtiva. Zuniga Leite (2016, p. 7) mede diferenças de acesso aos mecanismos de direitos e de estruturação produtiva; Pessoa (1997, p. 319) descreve os assentados como quem passou da utopia a um projeto; Nascimento et al. (2018, p. 1-2) registram nove anos de acampamento antes do lote.
+Autoriza afirmar que, entre os assentados estudados, a terra não vem acompanhada do acesso aos mecanismos de direitos e de estruturação produtiva. A afirmação se apoia em Zuniga Leite (2016, p. 7), que mede diferenças nesse acesso, e em Bela Manhã, onde o lote veio depois de nove anos de acampamento (NASCIMENTO et al., 2018, p. 1-2).
 
-Autoriza afirmar que, nos casos lidos, o quintal e o trabalho das mulheres sustentam a alimentação do lote. Cinco estudos sobre quintais (LOPES et al., 2018; FERREIRA, 2020; MOTA et al., 2024; SILVA; LOPES, 2024; LOBO et al., 2018) tratam o quintal como unidade de produção e consumo, e o trabalho invisível é o objeto central de Telles (2018) e Siliprandi (2009).
+Autoriza afirmar que, nos casos medidos, o quintal é tratado como sistema de produção de alimentos da unidade familiar (FERREIRA, 2020, p. 19), que 500 quintais foram enriquecidos com 23 espécies nativas (LOPES et al., 2018, p. 4) e que o trabalho de cuidado é objeto próprio de pesquisa (TELLES, 2018, p. 8; SILIPRANDI, 2009, p. 6).
 
 Autoriza afirmar que há revisão bibliográfica acumulada sobre sistemas agroflorestais. Há 460 referências catalogadas até 2009 (BRIENZA JÚNIOR et al., 2009, p. 1), nove congressos mapeados (VENTURA et al., 2016, p. 1) e estoques de carbono e emissões de óxido nitroso medidos em campo (BRANCHER, 2010, p. 8; SOUZA, 2013, p. 44).
 
