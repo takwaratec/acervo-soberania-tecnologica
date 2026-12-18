@@ -44,8 +44,11 @@ não governamentais, e o que produziu foi um inventário de fluxos e de lacunas 
 inventário para chegar à pergunta de controle: **existe hoje um mecanismo que obrigue o gestor a aplicar o
 recurso finalístico na finalidade para a qual ele foi arrecadado — e que o responsabilize quando não aplica?**
 
-A resposta documentada é **não**. E o caminho até ela passa por entender o que a comissão fez, com que limite,
-e o que ela deixou de medir.
+**O mecanismo de controle não aparece no corpus revisado.** O que a série de execução e as autorizações de
+redirecionamento mostram é que a obrigação de aplicar o recurso na finalidade não é exigível no desenho legal
+vigente, até onde este corpo documenta. Esta é uma afirmação sobre o que foi medido aqui, não sobre a existência
+ou inexistência absoluta. O caminho até ela passa por entender o que a comissão fez, com que limite, e o que
+ela deixou de medir.
 
 ## O objeto: a CPI das ONGs e o que ela produziu
 
@@ -104,9 +107,12 @@ texto não converte: saem como um caractere ilegível. A extração por texto pu
 foi extrair a **cor dos glifos** direto do PDF: vermelho (`#c00000`) e verde (`#385623`). O resultado foi
 conferido com leitura visual da página, e os dois métodos coincidem.
 
-**A legenda não está no quadro — está na prosa do capítulo 6.4.** O quadro em si não traz legenda; mas o
-capítulo "Opacidade das contas apresentadas pelas ONGs", nas **pp. 203–207**, escreve por extenso o que cada
-cor registra, e cada célula se confere contra uma frase do texto. Pelo lado do **vermelho** (documento não
+**O quadro não traz legenda; a prosa do capítulo 6.4 descreve o que cada linha registrou.** As pp. 203–207 do
+capítulo "Opacidade das contas apresentadas pelas ONGs" escrevem por extenso, para várias das doze entidades,
+se o documento foi localizado ou ausente — por exemplo, "não divulga demonstrações financeiras" ao lado do
+nome. Nenhuma frase do capítulo lê-se como legenda que defina a cor; o código vermelho = documento não
+localizado, verde = documento localizado é aqui **reconstruído por correspondência** entre as frases e as
+células, e cada célula se confere contra uma frase do texto. Pelo lado do **vermelho** (documento não
 localizado): a TNC Brasil — "A TNC Brasil não divulga demonstrações financeiras, apesar de informar nos
 relatórios de 2021 e 2022 movimentar mais de 70 milhões" (p. 207) — tem as duas células de demonstrações em
 vermelho; o Instituto Arayara — "Não há no seu website demonstrações financeiras, relatórios de atividades e
@@ -128,7 +134,8 @@ categoria**: a FAS nomeia 2022 para o relatório de atividades (p. 203); o IPÊ 
 demonstrações financeiras (pp. 205 e 206); a outra categoria de cada linha não recebe ano explícito no
 capítulo, e nenhuma frase do capítulo diz "2021" para essas três. Para o ISA, a tabela comparativa 2021/2022
 transcrita nas pp. 130–135 fecha os dois anos. As quatro linhas restantes — IPAM, 350.Org, Arapyaú e IEB — não
-têm frase própria no capítulo; a cor decorre só do quadro. **Nenhuma frase do documento contradiz o código.**
+têm frase própria no capítulo; a cor decorre só do quadro. **Nenhuma frase do documento contradiz o código assim reconstruído**, e nas quatro linhas sem frase própria a
+cor decorre só do quadro.
 
 O resultado: de 48 células (12 entidades × 4), **25 verdes e 23 vermelhas**. Quatro entidades — 350.Org,
 Arapyaú, Arayara e Instituto Internacional de Sustentabilidade — não apresentaram nada em nenhum dos dois
@@ -151,8 +158,9 @@ a divergência é declarada.
 rotulada 2021 soma **R$ 67.941.230**. Mas o relatório imprime **R$ 67.941.229** na coluna de 2022 e
 **R$ 69.549.590** na de 2021 — ou seja, **os totais impressos estão trocados de coluna**, e o próprio relatório
 reconhece: "a primeira constatação a ser feita é a que os valores totais de receitas estão trocados" (p. 131).
-O total correto é 2022 = R$ 69.549.590 e 2021 = R$ 67.941.229. A diferença de R$ 1,00 é arredondamento do
-documento. **Mais de 80% das receitas são de origem estrangeira**, nos dois exercícios. A despesa de pessoal
+O total correto é 2022 = R$ 69.549.590 e 2021 = R$ 67.941.229. A diferença de R$ 1,00 entre a soma recalculada de 2021 (R$ 67.941.230) e o total impresso (R$ 67.941.229)
+foi observada e sua causa não está demonstrada na fonte — o conjunto dos cinco itens soma o que soma, e o
+documento não explica. **Mais de 80% das receitas são de origem estrangeira**, nos dois exercícios. A despesa de pessoal
 em 2022 foi de **R$ 27.405.316** — mais de 40% das receitas.
 
 **Instituto do Homem e Meio Ambiente da Amazônia (Imazon).** Receitas por financiador em 2021 totalizam, como
@@ -287,7 +295,7 @@ para projetos.
 **A série histórica do esvaziamento, em cinco mecanismos distintos.** Cada um tem regime jurídico próprio, e
 a distinção é essencial: (1) **contingenciamento crônico (até 2020)** — o Relatório de Gestão FDD 2014, documento
 oficial do Ministério da Justiça, diz que "o orçamento disponível equivale a 3% do que foi arrecadado pelo
-CFDD no exercício de 2014"; em 14 anos, de R$ 4,65 bi arrecadados, apenas **R$ 789,4 milhões** foram
+CFDD no exercício de 2014" (fólio 22, PDF p. 25); em 14 anos, de R$ 4,65 bi arrecadados, apenas **R$ 789,4 milhões** foram
 empenhados, menos de 20% (Lacerda Junior, UFPA/NAEA, 2023); (2) **EC 109/2021**, que abriu a desvinculação do
 superávit de fundos públicos para amortização de dívida (2021–2022), e cuja representação foi julgada
 **improcedente** pelo TCU no Acórdão 4113/2023, 1ª Câmara, que classificou o FDD como fundo público do Poder
@@ -364,8 +372,9 @@ proponente.** O caso entra como **proposta apresentada, sem desfecho documentado
 água, saneamento, habitação, formação de 500 famílias em vulnerabilidade — apresentado a um fundo cuja
 finalidade legal é exatamente essa, num momento em que o fundo arrecadava e não executava. **O que não
 ilustra:** que a retirada de R$ 180 milhões em 2026 tenha causado a não execução deste projeto. O problema é
-anterior e estrutural — em 2018–2020 o fundo já operava com execução inferior a 20% da arrecadação. **Afirmar
-causalidade direta é o erro que derruba o dossiê.**
+anterior e estrutural — a série orçamentária em custódia (2019–2026) mostra a baixa execução já em 2019–2020
+(há 88,3% em 2019, mas 11,0% em 2020); a série de 2018 não está em disco e não se afirma aquele exercício.
+**Afirmar causalidade direta é o erro que derruba o dossiê.**
 
 ## O limite do conjunto, e o que a legislação 2027 pode fazer
 
@@ -407,7 +416,8 @@ no mundo**: busca em sistema não é inventário exaustivo do Legislativo.
 ## O que estas obras juntas revelam
 
 Um só mecanismo descreve os dois corpos deste texto, e ele é de controle, não de substância: **o recurso sai
-de onde foi carimbado para outro destino, e ninguém é obrigado a prestar contas do trajeto.** No FDD, o
+de onde foi carimbado para outro destino, e — no que este corpus mede — não há, na cadeia documentada, quem
+responda pelo trajeto.** No FDD, o
 não-aplicar virou autorização legal no art. 2º da LC 211/2024 — o dinheiro arrecadado por condenações tem, por
 lei, destino fora da reparação, e uma série orçamentária mostra execução entre 10% e 26% da dotação entre 2020 e
 2026. Nas entidades, a comissão mediu **fluxo e transparência** — quatro entidades receberam, em 2021-2022,
@@ -425,12 +435,14 @@ Quatro documentos pertinentes ao tema não estão no corpus citado, e isso é de
 leitura, e leitura de resumo não sustenta afirmação. Declarar a existência e declarar a ausência da leitura é o
 que separa uma lista de referências de um índice de intenções.
 
-| Obra | O que é | Por que importa |
-|---|---|---|
-| Portaria STN/MF nº 1.464/2026, íntegra | ato que destina R$ 118,5 mi do FDD a financiamento reembolsável (21/05/2026) | a URL do DOU retorna 404; o valor está confirmado pelo RIC 1772/2026, mas o ato deve ser baixado antes de citar — e é o que fixa a base do percentual |
-| Acórdão 4113/2023 do TCU (1ª Câmara) | julgamento de improcedência da representação | fundamenta o enquadramento; deve ser lido na íntegra antes de citar |
-| Relatórios de gestão do FDD 2021–2025 | documentos oficiais do Ministério da Justiça | dariam a execução por ação 00YA e o comparativo com os exercícios anteriores |
-| Atas do CFDD de 2024–2026 | atas das reuniões do Conselho Federal Gestor | mostrariam quantos projetos foram deliberados por reunião — quatro de ~30 estão em custódia |
+A **Portaria STN/MF nº 1.464/2026** na íntegra é o primeiro deles: é o ato que destina R$ 118,5 mi do FDD a
+financiamento reembolsável (21/05/2026), a URL do DOU retorna 404, e o valor está confirmado pelo RIC
+1772/2026; o ato deve ser baixado antes de citar, porque é ele que fixa a base do percentual de 25%. O
+**Acórdão 4113/2023 do TCU** (1ª Câmara), que julgou improcedente a representação, fundamenta o enquadramento
+e deve ser lido na íntegra antes de citar. Os **relatórios de gestão do FDD 2021–2025**, documentos oficiais do
+Ministério da Justiça, dariam a execução por ação 00YA e o comparativo com os exercícios anteriores. E as
+**atas do CFDD de 2024–2026** mostrariam quantos projetos foram deliberados por reunião — quatro de cerca de
+trinta estão em custódia.
 
 # PARTE II. Glossário técnico
 
@@ -632,6 +644,23 @@ SENADO FEDERAL. **Comissão 2597 — CPI das ONGs**: página de comissão. Bras�
 
 SENADO FEDERAL. **Matéria do PL nº 6.047/2023**: consulta à tramitação. Brasília: Senado Federal, 2026.
 [PASS · snapshot `senado_materia_PL-6047-2023.html`]
+
+SENADO FEDERAL. **Notas taquigráficas da 32ª reunião da CPI das ONGs**, de 12 de dezembro de 2023. Brasília:
+Senado Federal, 2023. [LACUNA · citadas por indicação do inventário; arquivo de notas não está na custódia deste
+corpo — os números de reuniões, oitivas, ofícios e diligências vêm delas]
+
+AGÊNCIA SENADO. **Matéria sobre o relatório final da CPI das ONGs**, de 12 de dezembro de 2023. Brasília:
+Agência Senado, 2023. [LACUNA · citada por indicação do inventário; página não está na custódia deste corpo]
+
+LACERDA JUNIOR, D. **Análise da execução orçamentária do Fundo de Defesa de Direitos Difusos**. Belém:
+UFPA/NAEA, 2023. [LACUNA · citado por indicação do inventário; PDF não está na custódia deste corpo]
+
+FUNDAÇÃO UNIVERSIDADE DE BRASÍLIA. **Anexo II — Formulário 'Proposta de Trabalho 2019/2020'**, de 15 de outubro
+de 2018, da proposta PEAC 60224 ao FDD. Brasília, 2018. [PASS · arquivado com o autor; ver inventário do FDD]
+
+TAKWARA, F. F. **Anais da Pesquisa 2018–2024**, fluxo LaPeCFaS. Brasília, s.d. [PASS · registro do próprio
+autor — a única fonte da frase 'aprovado no mérito técnico pelo Conselho, porém sem alocação orçamentária ou
+liberação de verbas'; é relato do proponente, não fonte independente]
 
 ## Lacunas de referência declaradas
 
