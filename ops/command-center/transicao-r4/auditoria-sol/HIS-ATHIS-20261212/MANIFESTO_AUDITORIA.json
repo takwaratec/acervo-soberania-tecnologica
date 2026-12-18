@@ -87,10 +87,10 @@
   },
   "pdf_da_peca": {
    "caminho": "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/his-athis-gaveta-r4-20261210/peca/estado-da-arte.pdf",
-   "bytes": 119924,
-   "sha256": "58cff278c761dc9c036434c70fbb0033ce0b89e532ed18dcc04cf9aec4eed386",
-   "paginas": 15,
-   "nota": "edicao revisada. A edicao anterior, de 79370 bytes e sha 7fa6, fica no bloco edicoes_anteriores do manifesto de custodia"
+   "bytes": 119920,
+   "sha256": "746dab3a0375c836ff420a1e600677c3a1e68acf1b7bf342d6887b66d14f8dab",
+   "paginas": 22,
+   "nota": "edicao de 17/12/2026 com as 23 secoes. A de 119.924 bytes (58cff278) ficou registrada como anterior"
   },
   "nao_esta_no_repositorio": "o PDF não entra no repositório por regra de governança que recusa binário rastreado; o texto-fonte versionado é o mesmo conteúdo",
   "nota_de_localizacao": "a custódia declarada acompanha a obra e mora em docs/analyses/athis/, não em governanca/athis/"
