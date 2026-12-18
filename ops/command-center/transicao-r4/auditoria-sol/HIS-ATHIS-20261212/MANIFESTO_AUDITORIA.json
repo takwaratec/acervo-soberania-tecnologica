@@ -35,8 +35,8 @@
   },
   {
    "caminho_no_repositorio": "docs/analyses/athis/MANIFESTO_CUSTODIA.json",
-   "bytes": 39960,
-   "sha256": "1b42f9b60ebbcd58c891d380c200b0600ef06a05a76d3b49837da30dbd96e6f5",
+   "bytes": 40128,
+   "sha256": "a33582d1d1afcbe22eaa2779df4d1b81d8ea260cf7e220420ee3ba18485fbdf8",
    "metodo": "git_show_no_commit",
    "papel": "custódia declarada das obras"
   },
