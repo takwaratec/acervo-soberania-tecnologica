@@ -73,7 +73,7 @@ Fichas de registro bibliográfico derivadas do manifesto de referências citadas
 
 ### Estado da arte
 
-- [Estado da Arte (Síntese Curatorial Baseada em Evidências)](estado-da-arte.md)
+- [Estado da Arte (o que 53 leituras medem e o que ainda não medem)](estado-da-arte.md)
 - [Mapa de Evidências](mapa-de-evidencias.md)
 - [Mapa de Lacunas](mapa-de-lacunas.md)
 - [Agenda de Pesquisa](agenda-de-pesquisa.md)
