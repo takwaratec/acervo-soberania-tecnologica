@@ -40,8 +40,9 @@ O objeto desta consultoria é o conjunto abaixo, em dois planos:
 - `CONFERENCIA_DE_CUSTODIA_20261218.md` e `REVISITA_FRENTES_20261218.md` — o que a frente
   custodiou (46 de 46 conferem com o manifesto em 18/12/2026) e o estado medido das gavetas
   que o texto cita.
-- `os-tupinamba-em-rouen-e-o-horror-de-montaigne.md` — nota de 18/12/2026 sobre a cena de
-  Rouen e a leitura do horror em Montaigne (acabou de entrar na v12).
+- `material/os-tupinamba-em-rouen-e-o-horror-de-montaigne.md` — nota de 18/12/2026 sobre a cena de
+  Rouen e a leitura do horror em Montaigne (acabou de entrar na v12; cópia no pacote para o link
+  da v12 resolver).
 
 **Plano 2 — o corpus do repositório (o acervo científico que o leitor pode alcançar).**
 As outras gavetas de `docs/analyses/` e seus estados da arte. A consultoria pede um conselho de
