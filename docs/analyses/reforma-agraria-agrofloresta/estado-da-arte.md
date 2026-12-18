@@ -22,7 +22,7 @@ declaracao_ia: "produção assistida por inteligência artificial; conferência 
 
 Não é objeto deste texto dizer se a reforma agrária brasileira funcionou. A pergunta é o que 53 leituras, feitas contra o arquivo custodiado e com página conferida, medem de fato, com que números, e onde o conjunto para de medir. Uma obra do corpus, Vosti et al. (2002), tem camada de texto corrompida e não sustenta afirmativa alguma com página; dezessete referências antigas do acervo são fichas de autor, de organismo ou de base de dados, ou referências citadas sem documento, e também não entram na conta. O que se afirma adiante vale para o corpus que foi lido.
 
-O recorte é o Brasil, com uma exceção metodológica de Cuba (MACHIN SOSA et al., 2012) e uma obra de referência da ICRAF sobre a história da agrofloresta (NAIR, 1993). O corpus cobre de 1966 a 2025. São regiões, décadas e métodos diferentes. Cada um cobre período, região e método próprios, e o fecho diz o que cada um mede.
+O recorte é o Brasil, com uma exceção metodológica de Cuba (MACHIN SOSA et al., 2012) e uma obra de referência da ICRAF sobre a história da agrofloresta (NAIR, 1993). O corpus cobre de 1966 a 2025. São regiões, décadas e métodos diferentes. Cada um cobre período, região e método próprios. Há convergência onde três levantamentos de métodos distintos apontam a mesma coisa. O trabalho de Brienza Júnior et al. (2009, p. 1), feito por levantamento documental em acervo da Embrapa, o de Maneschy et al. (2005, p. 2), que revisou 42 publicações, e o de Ventura et al. (2016, p. 1), que partiu dos anais de nove congressos, encontram produção crescente e concentrada nos eventos da área.
 
 O quadro conceitual do período foi fixado antes de o corpus começar. Oliveira (2003, p. 5) recorda que Crítica à razão dualista nasceu em 1972, nos anos do governo Médici, e identificava o subdesenvolvimento como produto da evolução capitalista. A operação era criticar o dualismo (OLIVEIRA, 2003, p. 17) e mostrar, no que se chamava de atraso, o modo de compatibilizar a acumulação global (OLIVEIRA, 2003, p. 55). 
 
@@ -36,7 +36,7 @@ O mesmo aparece trinta anos depois. Zuniga Leite (2016, p. 7) mostra que desde 1
 
 Essa reforma também é desenhada em campo de conflito. O relatório da CPT (2025, p. 11) descreve 2024 como ano de enchentes, inundações, secas severas, incêndios criminosos e contaminações por agrotóxicos, com projetos de lei em assembleias estaduais e no Congresso que buscam legalizar investidas do setor que o texto chama de agro-hidro-mínero-carbono-negócio. Barreto et al. (2006, p. 12) já mostravam que, em 2002, cerca de 47% da Amazônia brasileira estava sob algum tipo de pressão humana, entre áreas desmatadas, zonas urbanas, assentamentos de reforma agrária, áreas de mineração e zonas de incidência de fogo. A reforma agrária aparece em ambos os textos como parte de uma geografia de pressão, não como política que substitui a fronteira. Esse cenário volta em toda a Parte I.
 
-## O quintal que o lote não mostra
+## Os quintais produtivos nos casos estudados
 
 A inversão que o corpus sustenta começa num número descrito no Extremo Sul da Bahia. Lopes et al. (2018, p. 4) registraram o enriquecimento de 500 quintais produtivos com 23 espécies nativas, intercaladas com leguminosas herbáceas e culturas anuais, no âmbito do Projeto Assentamentos Agroecológicos, com apoio do Núcleo de Estudos em Agroecologia criado em 2017 (LOPES et al., 2018, p. 2). Silva e Lopes (2024, p. 1) descrevem esses quintais como ferramenta de fortalecimento do projeto. Nos quintais, as espécies nativas não são só plantadas, entram também pela dispersão de sementes pela fauna local (SILVA; LOPES, 2024, p. 2).
 
@@ -109,7 +109,7 @@ Ausência aqui é ausência no que foi lido, e não afirmação sobre a literatu
 
 ## Fronteira da evidência
 
-Autoriza afirmar que, entre os assentados estudados, a terra não vem acompanhada do acesso aos mecanismos de direitos e de estruturação produtiva. A afirmação se apoia em Zuniga Leite (2016, p. 7), que mede diferenças nesse acesso, e em Bela Manhã, onde o lote veio depois de nove anos de acampamento (NASCIMENTO et al., 2018, p. 1-2).
+Autoriza afirmar que, na avaliação nacional de Zuniga Leite (2016, p. 7), os assentados acessam os mecanismos de direitos e de estruturação produtiva de forma desigual, e que, em Bela Manhã, o lote veio depois de nove anos de acampamento (NASCIMENTO et al., 2018, p. 1-2).
 
 Autoriza afirmar que, nos casos medidos, o quintal é tratado como sistema de produção de alimentos da unidade familiar (FERREIRA, 2020, p. 19), que 500 quintais foram enriquecidos com 23 espécies nativas (LOPES et al., 2018, p. 4) e que o trabalho de cuidado é objeto próprio de pesquisa (TELLES, 2018, p. 8; SILIPRANDI, 2009, p. 6).
 
@@ -123,7 +123,7 @@ Não autoriza afirmar que a diferença de acesso é de desenho e não de vontade
 
 Não autoriza afirmar que o crédito e a assistência não funcionam. O corpus tem casos de financiamento coletivo (SILVA; SUÁREZ, 2016, p. 13) e uma avaliação nacional de acesso (ZUNIGA LEITE, 2016, p. 7); não tem taxa de retorno nem de cobertura.
 
-O que o acervo acrescenta é a reunião, em um só texto, do que os trabalhos tratam separadamente, a terra, o quintal, o cuidado e o carbono. Essa reunião é leitura de conjunto, e não resultado de uma das obras. Em uma frase, os dados disponíveis descrevem o lote, e o que alimenta a família está fora deles. Quem for escrever o artigo desta frente tem, ali, a tese.
+O que o acervo acrescenta é a reunião, em um só texto, do que os trabalhos tratam separadamente, a terra, o quintal, o cuidado e o carbono. Essa reunião é leitura de conjunto, e não resultado de uma das obras. Quem for escrever o artigo desta frente tem, ali, a tese.
 
 ## Bibliografia
 
