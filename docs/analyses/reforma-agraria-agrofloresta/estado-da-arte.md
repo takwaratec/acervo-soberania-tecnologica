@@ -22,7 +22,7 @@ declaracao_ia: "produção assistida por inteligência artificial; conferência 
 
 Não é objeto deste texto dizer se a reforma agrária brasileira funcionou. A pergunta é o que 53 leituras, feitas contra o arquivo custodiado e com página conferida, medem de fato, com que números, e onde o conjunto para de medir. Uma obra do corpus, Vosti et al. (2002), tem camada de texto corrompida e não sustenta afirmativa alguma com página; dezessete referências antigas do acervo são fichas de autor, de organismo ou de base de dados, ou referências citadas sem documento, e também não entram na conta. O que se afirma adiante vale para o corpus que foi lido.
 
-O recorte é o Brasil, com uma exceção metodológica de Cuba (MACHIN SOSA et al., 2012) e uma obra de referência da ICRAF sobre a história da agrofloresta (NAIR, 1993). O corpus cobre de 1966 a 2025. São regiões, décadas e métodos diferentes. É justamente por isso que as convergências contam.
+O recorte é o Brasil, com uma exceção metodológica de Cuba (MACHIN SOSA et al., 2012) e uma obra de referência da ICRAF sobre a história da agrofloresta (NAIR, 1993). O corpus cobre de 1966 a 2025. São regiões, décadas e métodos diferentes. As convergências entre eles são o que sustenta a parte afirmativa do fecho.
 
 O quadro conceitual do período foi fixado antes de o corpus começar. Oliveira (2003, p. 5) recorda que Crítica à razão dualista nasceu em 1972, nos anos do governo Médici, e identificava o subdesenvolvimento como produto da evolução capitalista. A operação era criticar o dualismo (OLIVEIRA, 2003, p. 17) e mostrar, no que se chamava de atraso, o modo de compatibilizar a acumulação global (OLIVEIRA, 2003, p. 55). 
 
@@ -109,9 +109,9 @@ Ausência aqui é ausência no que foi lido, e não afirmação sobre a literatu
 
 ## Fronteira da evidência
 
-Autoriza afirmar que o assentamento não se estabiliza pelo título. Pessoa (1997), Zuniga Leite (2016) e Nascimento et al. (2018) medem condições de vida, acesso a direitos e tempo de acampamento, e mostram que a política distribui terra sem distribuir o que mantém a família no lote.
+Autoriza afirmar que, nas três obras lidas, a terra chega sem a estrutura que a mantém produtiva. Zuniga Leite (2016, p. 7) mede diferenças de acesso aos mecanismos de direitos e de estruturação produtiva; Pessoa (1997, p. 319) descreve os assentados como quem passou da utopia a um projeto; Nascimento et al. (2018, p. 1-2) registram nove anos de acampamento antes do lote.
 
-Autoriza afirmar que, nos casos lidos, a unidade que alimenta o lote é o quintal e o trabalho das mulheres. Cinco estudos sobre quintais (LOPES et al., 2018; FERREIRA, 2020; MOTA et al., 2024; SILVA; LOPES, 2024; LOBO et al., 2018) tratam o quintal como unidade de produção e consumo, e o trabalho invisível é o objeto central de Telles (2018) e Siliprandi (2009).
+Autoriza afirmar que, nos casos lidos, o quintal e o trabalho das mulheres sustentam a alimentação do lote. Cinco estudos sobre quintais (LOPES et al., 2018; FERREIRA, 2020; MOTA et al., 2024; SILVA; LOPES, 2024; LOBO et al., 2018) tratam o quintal como unidade de produção e consumo, e o trabalho invisível é o objeto central de Telles (2018) e Siliprandi (2009).
 
 Autoriza afirmar que há revisão bibliográfica acumulada sobre sistemas agroflorestais. Há 460 referências catalogadas até 2009 (BRIENZA JÚNIOR et al., 2009, p. 1), nove congressos mapeados (VENTURA et al., 2016, p. 1) e estoques de carbono e emissões de óxido nitroso medidos em campo (BRANCHER, 2010, p. 8; SOUZA, 2013, p. 44).
 
@@ -123,7 +123,7 @@ Não autoriza afirmar que a diferença de acesso é de desenho e não de vontade
 
 Não autoriza afirmar que o crédito e a assistência não funcionam. O corpus tem casos de financiamento coletivo (SILVA; SUÁREZ, 2016, p. 13) e uma avaliação nacional de acesso (ZUNIGA LEITE, 2016, p. 7); não tem taxa de retorno nem de cobertura.
 
-O acervo acrescenta ao que se publica uma leitura de conjunto que nenhum dos trabalhos faz. Ao cruzar os números de área, de família, de quintal, de trabalho e de carbono, o que aparece é um sistema em que o Estado mede o lote, e a família produz no quintal. Quem for escrever o artigo desta frente tem, ali, a tese.
+O que o acervo acrescenta é a reunião, em um só texto, do que os trabalhos tratam separadamente, a terra, o quintal, o cuidado e o carbono. Essa reunião é leitura de conjunto, e não resultado de uma das obras. Em uma frase, os dados disponíveis descrevem o lote, e o que alimenta a família está fora deles. Quem for escrever o artigo desta frente tem, ali, a tese.
 
 ## Bibliografia
 
