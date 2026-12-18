@@ -112,7 +112,8 @@ capítulo "Opacidade das contas apresentadas pelas ONGs" escrevem por extenso, p
 se o documento foi localizado ou ausente — por exemplo, "não divulga demonstrações financeiras" ao lado do
 nome. Nenhuma frase do capítulo lê-se como legenda que defina a cor; o código vermelho = documento não
 localizado, verde = documento localizado é aqui **reconstruído por correspondência** entre as frases e as
-células, e cada célula se confere contra uma frase do texto. Pelo lado do **vermelho** (documento não
+células. Essa correspondência é **parcial**: há frase para parte das linhas e parte das categorias, não para
+todas — e o que não tem frase própria decorre só da cor do quadro. Pelo lado do **vermelho** (documento não
 localizado): a TNC Brasil — "A TNC Brasil não divulga demonstrações financeiras, apesar de informar nos
 relatórios de 2021 e 2022 movimentar mais de 70 milhões" (p. 207) — tem as duas células de demonstrações em
 vermelho; o Instituto Arayara — "Não há no seu website demonstrações financeiras, relatórios de atividades e
@@ -158,9 +159,10 @@ a divergência é declarada.
 rotulada 2021 soma **R$ 67.941.230**. Mas o relatório imprime **R$ 67.941.229** na coluna de 2022 e
 **R$ 69.549.590** na de 2021 — ou seja, **os totais impressos estão trocados de coluna**, e o próprio relatório
 reconhece: "a primeira constatação a ser feita é a que os valores totais de receitas estão trocados" (p. 131).
-O total correto é 2022 = R$ 69.549.590 e 2021 = R$ 67.941.229. A diferença de R$ 1,00 entre a soma recalculada de 2021 (R$ 67.941.230) e o total impresso (R$ 67.941.229)
-foi observada e sua causa não está demonstrada na fonte — o conjunto dos cinco itens soma o que soma, e o
-documento não explica. **Mais de 80% das receitas são de origem estrangeira**, nos dois exercícios. A despesa de pessoal
+Depois de desfeita a troca, o que o relatório informa é 2022 = R$ 69.549.590 e 2021 = R$ 67.941.229 — este
+último é o total impresso, e a soma recalculada dos cinco itens de 2021 dá **R$ 67.941.230**, um real a mais. A
+diferença de R$ 1,00 entre a soma recalculada de 2021 (R$ 67.941.230) e o total impresso (R$ 67.941.229) foi
+observada e sua causa não está demonstrada na fonte — o documento não explica. **Mais de 80% das receitas são de origem estrangeira**, nos dois exercícios. A despesa de pessoal
 em 2022 foi de **R$ 27.405.316** — mais de 40% das receitas.
 
 **Instituto do Homem e Meio Ambiente da Amazônia (Imazon).** Receitas por financiador em 2021 totalizam, como
@@ -372,8 +374,9 @@ proponente.** O caso entra como **proposta apresentada, sem desfecho documentado
 água, saneamento, habitação, formação de 500 famílias em vulnerabilidade — apresentado a um fundo cuja
 finalidade legal é exatamente essa, num momento em que o fundo arrecadava e não executava. **O que não
 ilustra:** que a retirada de R$ 180 milhões em 2026 tenha causado a não execução deste projeto. O problema é
-anterior e estrutural — a série orçamentária em custódia (2019–2026) mostra a baixa execução já em 2019–2020
-(há 88,3% em 2019, mas 11,0% em 2020); a série de 2018 não está em disco e não se afirma aquele exercício.
+anterior e estrutural — a série orçamentária em custódia (2019–2026) mostra 88,3% de empenho em 2019 e uma
+queda para 11,0% em 2020, que se repete em 2021; a série de 2018 não está em disco e não se afirma aquele
+exercício.
 **Afirmar causalidade direta é o erro que derruba o dossiê.**
 
 ## O limite do conjunto, e o que a legislação 2027 pode fazer
@@ -541,6 +544,10 @@ afirmação precisa de ajuste), `LACUNA` (dado incompleto declarado).
 
 ## Referências
 
+AGÊNCIA SENADO. **Notícia de 12 de dezembro de 2023 sobre o relatório final da CPI das ONGs** — registra "seis
+projetos legislativos" e o número de diligências. Brasília: Agência Senado, 2023. [LACUNA · citada por indicação
+do inventário; título da página não declarado no inventário; página não está na custódia deste corpo]
+
 ALMEIDA, Rodrigo de. **Relação entre patrimônio, pobreza e política pública em direitos difusos**. v. 12, 2024.
 *Revista de Direito Difuso*. [EXTERNA · resumo lido]
 
@@ -561,12 +568,15 @@ BRASIL. **Portal da Transparência (CGU)**: API de dados de convênios, convenen
 BRASIL. **Portal da Transparência (CGU)**: execução orçamentária do FDD, unidade orçamentária 30905, série
 2019–2026. Consulta em 29 nov. 2026. [PASS · `FDD_execucao_orcamentaria_2019-2026.json`]
 
+CÂMARA DOS DEPUTADOS. **PL nº 1.398/2024**: consulta à tramitação. Brasília: Câmara dos Deputados, 2026.
+[PASS · snapshot `camara_PL-1398-2024.html`]
+
 CÂMARA DOS DEPUTADOS. **Requerimento de Informação nº 1772/2026**, de 10 de junho de 2026, Dep. Zé Vitor.
 Brasília: Câmara dos Deputados, 2026. Resposta oficial às Portarias STN/MF 1.260/2026 e 1.464/2026.
 [PASS · `RIC-1772-2026_Camara_ZéVitor.pdf`]
 
-CÂMARA DOS DEPUTADOS. **PL nº 1.398/2024**: consulta à tramitação. Brasília: Câmara dos Deputados, 2026.
-[PASS · snapshot `camara_PL-1398-2024.html`]
+FUNDAÇÃO UNIVERSIDADE DE BRASÍLIA. **Anexo II — Formulário 'Proposta de Trabalho 2019/2020'**, de 15 de outubro
+de 2018, da proposta PEAC 60224 ao FDD. Brasília, 2018. [PASS · arquivado com o autor; ver inventário do FDD]
 
 FUNDO AMAZÔNIA. **Carteira de projetos**: carteira oficial de 157 projetos, BNDES, captura em 29 nov. 2026.
 [PASS · `FUNDO_AMAZONIA_carteira_157_projetos_2026-11-29.json`]
@@ -578,9 +588,15 @@ FUNDO DE DEFESA DE DIREITOS DIFUSOS (BRASIL). **Relatório de Gestão do Fundo d
 exercício 2014**. Brasília: Ministério da Justiça, 2014. 53 p. [PASS · `MJSP-RelatorioGestao2014.pdf`, sha256
 `4819890d…`]
 
+LACERDA JUNIOR, D. **Análise da execução orçamentária do Fundo de Defesa de Direitos Difusos**. Belém:
+UFPA/NAEA, 2023. [LACUNA · citado por indicação do inventário; PDF não está na custódia deste corpo]
+
 MINISTÉRIO DA JUSTIÇA E SEGURANÇA PÚBLICA. **Ata da 10ª Reunião da Comissão Técnica do Comitê de Governança
 Estratégica (CT-CGE)**, realizada em 28 de outubro de 2025, item 5. Documento SEI 33636461. Brasília: MJSP,
 2025. [PASS · `MJSP_Ata-10-CT-CGE_2025-10-28_numeros-FDD.pdf`]
+
+MINISTÉRIO DA JUSTIÇA E SEGURANÇA PÚBLICA. **Ata da 26ª Reunião Extraordinária do Conselho Federal Gestor
+(CFDD)**, de 10 de maio de 2024. Brasília: MJSP, 2024. [PASS · `CFDD_Ata-26-Extraordinaria_2024-05-10.pdf`]
 
 MINISTÉRIO DA JUSTIÇA E SEGURANÇA PÚBLICA. **Ata da 286ª Reunião Ordinária do Conselho Federal Gestor (CFDD)**,
 de 26 de junho de 2025. Brasília: MJSP, 2025. [PASS · `CFDD_Ata-286_2025-06-26.pdf`]
@@ -590,9 +606,6 @@ de 26 de novembro de 2025. Brasília: MJSP, 2025. [PASS · `CFDD_Ata-291_2025-11
 
 MINISTÉRIO DA JUSTIÇA E SEGURANÇA PÚBLICA. **Ata da 293ª Reunião Ordinária do Conselho Federal Gestor (CFDD)**,
 de 29 de janeiro de 2026. Brasília: MJSP, 2026. [PASS · `CFDD_Ata-293_2026-01-29.pdf`]
-
-MINISTÉRIO DA JUSTIÇA E SEGURANÇA PÚBLICA. **Ata da 26ª Reunião Extraordinária do Conselho Federal Gestor
-(CFDD)**, de 10 de maio de 2024. Brasília: MJSP, 2024. [PASS · `CFDD_Ata-26-Extraordinaria_2024-05-10.pdf`]
 
 MINISTÉRIO DA JUSTIÇA E SEGURANÇA PÚBLICA. **Página 'Seleções em andamento' do FDD**: resposta 'Não há',
 atualizada em 08/07/2026; captura em 29 nov. 2026. [PASS · `CAPTURA_selecoes-em-andamento_2026-11-29.txt`]
@@ -604,28 +617,22 @@ PORTARIA STN/MF nº 1.464, de 21 de maio de 2026. Destina superávit a financiam
 **Diário Oficial da União**, 2026. [LACUNA · URL do DOU retorna 404; valor do FDD (R$ 118,5 mi) confirmado pelo
 RIC 1772/2026; fixa a base do percentual de 25%]
 
-SENADO FEDERAL. **Relatório final da CPI das ONGs**: Comissão Parlamentar de Inquérito destinada a investigar a
-atuação de organizações não governamentais. Relator: Sen. Marcio Bittar; Presidente: Sen. Plínio Valério.
-Brasília: Senado Federal, 5 dez. 2023. 274 p. Registro SF/23563.90220-77. [PASS · `cpi-ongs-relatorio-final-2023.pdf`,
-sha256 `d1cb7d8c…`]
-
-SENADO FEDERAL. **Relatório final da CPI das ONGs (2007–2010)**: Comissão Parlamentar de Inquérito sobre a
-atuação de ONGs. Requerimento 201/2007-SF; Presidente: Sen. Heráclito Fortes; Relator: Sen. Inácio Arruda.
-Brasília: Senado Federal, 28 out. 2010. 1.478 p. [PASS · `relatorio-final-cpi-ongs-2010-1478p.pdf`, sha256
-`442c9da9…`]
-
-SENADO FEDERAL. **PL nº 6.047/2023** — Transparência e governança das OSCs; quarentena de agentes públicos.
-Autoria: CPI das ONGs. Brasília: Senado Federal, 14 dez. 2023. 5 p. [PASS · `PL6047-2023_original-CPI-das-ONGs.pdf`,
-sha256 `ebe0b813…`]
-
-SENADO FEDERAL. **Parecer da CTFC ao PL nº 6.047/2023** (2024), rel. Sen. Styvenson Valentim — quatro emendas
-sem numeração. Brasília: Senado Federal, 2024. 8 p. [PASS · `PL6047-2023_parecer-CTFC-2024-quatro-emendas-sem-numeracao.pdf`]
+SENADO FEDERAL. **Comissão 2597 — CPI das ONGs**: página de comissão. Brasília: Senado Federal, 2026.
+[PASS · snapshot `senado_comissao_2597_CPI-ONGs.html`]
 
 SENADO FEDERAL. **Emendas da CTFC (1 a 5) ao PL nº 6.047/2023**. Brasília: Senado Federal, 2025. 11 p.
 [PASS · `PL6047-2023_emendas-CTFC-1a5.pdf`]
 
-SENADO FEDERAL. **Pauta da 2ª Reunião da CTFC (12/03/2025)**, contém PL 6.047 e PL 3.953. Brasília: Senado
-Federal, 2025. 69 p. [PASS · não é avulso do PL 6.047; o PL ocupa as pp. 33–45]
+SENADO FEDERAL. **Matéria do PL nº 6.047/2023**: consulta à tramitação. Brasília: Senado Federal, 2026.
+[PASS · snapshot `senado_materia_PL-6047-2023.html`]
+
+SENADO FEDERAL. **Notas taquigráficas da 32ª reunião da CPI das ONGs**, de 12 de dezembro de 2023. Brasília:
+Senado Federal, 2023. [LACUNA · citadas por indicação do inventário; arquivo de notas não está na custódia deste
+corpo — os números de reuniões, oitivas, ofícios e diligências vêm delas]
+
+SENADO FEDERAL. **PL nº 6.047/2023** — Transparência e governança das OSCs; quarentena de agentes públicos.
+Autoria: CPI das ONGs. Brasília: Senado Federal, 14 dez. 2023. 5 p. [PASS · `PL6047-2023_original-CPI-das-ONGs.pdf`,
+sha256 `ebe0b813…`]
 
 SENADO FEDERAL. **PL nº 6.048/2023** — Liminares em ações civis públicas e obras estruturantes. 5 p. [PASS]
 SENADO FEDERAL. **PL nº 6.049/2023** — Normas gerais do Fundo Amazônia. 6 p. [PASS]
@@ -636,27 +643,24 @@ SENADO FEDERAL. **PL nº 6.053/2023** — Laudos técnicos em demarcação de te
 SENADO FEDERAL. **PL nº 6.054/2023** — Conflito de interesses entre terceiro setor e Administração Pública.
 4 p. [PASS]
 
+SENADO FEDERAL. **Parecer da CTFC ao PL nº 6.047/2023** (2024), rel. Sen. Styvenson Valentim — quatro emendas
+sem numeração. Brasília: Senado Federal, 2024. 8 p. [PASS · `PL6047-2023_parecer-CTFC-2024-quatro-emendas-sem-numeracao.pdf`]
+
+SENADO FEDERAL. **Pauta da 2ª Reunião da CTFC (12/03/2025)**, contém PL 6.047 e PL 3.953. Brasília: Senado
+Federal, 2025. 69 p. [PASS · não é avulso do PL 6.047; o PL ocupa as pp. 33–45]
+
 SENADO FEDERAL. **RQS nº 292/2023**: consulta à tramitação. Brasília: Senado Federal, 2026.
 [PASS · snapshot `senado_materia_RQS-292-2023.html`]
 
-SENADO FEDERAL. **Comissão 2597 — CPI das ONGs**: página de comissão. Brasília: Senado Federal, 2026.
-[PASS · snapshot `senado_comissao_2597_CPI-ONGs.html`]
+SENADO FEDERAL. **Relatório final da CPI das ONGs (2007–2010)**: Comissão Parlamentar de Inquérito sobre a
+atuação de ONGs. Requerimento 201/2007-SF; Presidente: Sen. Heráclito Fortes; Relator: Sen. Inácio Arruda.
+Brasília: Senado Federal, 28 out. 2010. 1.478 p. [PASS · `relatorio-final-cpi-ongs-2010-1478p.pdf`, sha256
+`442c9da9…`]
 
-SENADO FEDERAL. **Matéria do PL nº 6.047/2023**: consulta à tramitação. Brasília: Senado Federal, 2026.
-[PASS · snapshot `senado_materia_PL-6047-2023.html`]
-
-SENADO FEDERAL. **Notas taquigráficas da 32ª reunião da CPI das ONGs**, de 12 de dezembro de 2023. Brasília:
-Senado Federal, 2023. [LACUNA · citadas por indicação do inventário; arquivo de notas não está na custódia deste
-corpo — os números de reuniões, oitivas, ofícios e diligências vêm delas]
-
-AGÊNCIA SENADO. **Matéria sobre o relatório final da CPI das ONGs**, de 12 de dezembro de 2023. Brasília:
-Agência Senado, 2023. [LACUNA · citada por indicação do inventário; página não está na custódia deste corpo]
-
-LACERDA JUNIOR, D. **Análise da execução orçamentária do Fundo de Defesa de Direitos Difusos**. Belém:
-UFPA/NAEA, 2023. [LACUNA · citado por indicação do inventário; PDF não está na custódia deste corpo]
-
-FUNDAÇÃO UNIVERSIDADE DE BRASÍLIA. **Anexo II — Formulário 'Proposta de Trabalho 2019/2020'**, de 15 de outubro
-de 2018, da proposta PEAC 60224 ao FDD. Brasília, 2018. [PASS · arquivado com o autor; ver inventário do FDD]
+SENADO FEDERAL. **Relatório final da CPI das ONGs**: Comissão Parlamentar de Inquérito destinada a investigar a
+atuação de organizações não governamentais. Relator: Sen. Marcio Bittar; Presidente: Sen. Plínio Valério.
+Brasília: Senado Federal, 5 dez. 2023. 274 p. Registro SF/23563.90220-77. [PASS · `cpi-ongs-relatorio-final-2023.pdf`,
+sha256 `d1cb7d8c…`]
 
 TAKWARA, F. F. **Anais da Pesquisa 2018–2024**, fluxo LaPeCFaS. Brasília, s.d. [PASS · registro do próprio
 autor — a única fonte da frase 'aprovado no mérito técnico pelo Conselho, porém sem alocação orçamentária ou
