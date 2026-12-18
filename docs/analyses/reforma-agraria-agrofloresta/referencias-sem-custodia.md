@@ -31,7 +31,7 @@ A busca local feita em 2026-12-17 (nomes e títulos em `~/Documents`, `~/pesquis
 
 - `cochrane-1998a-forest-fires-in-the-brazilian-amazon` e `cochrane-1998b-fire-as-a-recurrent-event-in-tropical-forests` — dois artigos de Cochrane e Schulze (1998); as páginas de editora consultadas em 2026-12-17 responderam com bloqueio ou não abriram resumo.
 - `kato-1998a-fire-free-land-preparation-as-an-alternative-` e `kato-1998b-fire-free-land-preparation-as-an-alternative-` — dois autores distintos (Kato, M. do S. A. e Kato, O. R.); a editora Cuvillier só expõe título e preço (obra paga, não adquirida).
-- `kaimowitz-1998-economic-models-of-tropical-deforestation-a-r` — CIFOR; as páginas do CIFOR e do CGPACE responderam com bloqueio.
+- `kaimowitz-1998-economic-models-of-tropical-deforestation-a-r` — CIFOR; as páginas do CIFOR e do Landscape Alliance responderam 403 e o CGSpace traz só metadados.
 - `sorrensen-2000-linking-smallholder-land-use-and-fire-activit` — Elsevier; editora bloqueada.
 - `dubois-1996-manual-agroflorestal-para-a-amazonia` e `manual-agroflorestal-amazonia` — a mesma obra (DUBOIS; VIANA; ANDERSON, Manual agroflorestal para a Amazônia, REBRAF, 1996), registrada em dois slugs; o acervo digital da REBRAF não está disponível.
 - `polanyi-1944-grande-transformacao` — obra comercial protegida por direitos autorais.
@@ -46,3 +46,20 @@ A busca local feita em 2026-12-17 (nomes e títulos em `~/Documents`, `~/pesquis
 ## 5. O que esta nota não prova
 
 A ausência de cópia local não prova que a obra não exista em lugar algum; prova apenas que não está nos caminhos varridos. As informações sobre disponibilidade nas editoras são as observadas na consulta de 2026-12-17 e podem mudar.
+
+## 6. Resolução (2026-12-17)
+
+Nenhuma das 17 passou pelo MTCC e nenhuma tem ficha R4. O que se decidiu para cada uma:
+
+- **7 não são obras**: 4 fichas de autor (Altieri, Gliessman, Götsch, Kageyama e Almeida), a organização REBRAF, a localidade de Ouro Preto do Oeste (RO) e a base PRODES Digital do INPE. Ficam como fichas de referência do Release 1, sem citação por página; não há documento a custodiar.
+- **9 obras distintas** (mais um slug duplicado, `manual-agroflorestal-amazonia`, que é o mesmo DUBOIS et al. 1996) foram procuradas em 2026-12-17 e **não foram adquiridas**:
+  - *Polanyi, A grande transformação* — obra comercial protegida por direitos autorais; não adquirida.
+  - *Kato (1998a; 1998b)* — duas teses de doutorado (Cuvillier; Universidade de Göttingen; 144 e 132 páginas conforme a referência do Release 1), à venda na editora Cuvillier; não achadas em `ediss.uni-goettingen.de`; o acervo da Embrapa só devolve dois resumos de uma página de outro artigo, que não as substituem.
+  - *Cochrane & Schulze (1998a; 1998b)* — Conservation Biology 12(5):948-950 e Biotropica 31(1):2-16; a editora Wiley responde com bloqueio.
+  - *Sorrensen (2000)* — Forest Ecology and Management 128:11-25; editora Elsevier bloqueada.
+  - *Kaimowitz & Angelsen (1998)* — relatório do CIFOR; os endereços do CIFOR e do Landscape Alliance respondem 403, o CGSpace traz só metadados e o archive.org não tem o título.
+  - *Dubois, Viana e Anderson (1996), Manual agroflorestal para a Amazônia* — não foi localizado acervo digital público da REBRAF; o Acervo ISA tem a catalogação do volume 1 sem PDF público.
+  - *UFRRJ, indicadores edáficos (Wanderson Henrique do Couto, 2010)* — o repositório RIMA/UFRRJ estava com certificado inválido e, depois, em manutenção na data; o espelho da UFV exige verificação anti-bot. Fica pendente até o repositório voltar.
+- O registro das tentativas (endereço e resultado) está em `TENTATIVAS_CUSTODIA.json`, no diretório privado `resolucao-17` da aquisição.
+
+Consequência: das 66 fichas antigas, 49 têm ficha R4 e 17 não têm (estas, sem documento). A gaveta tem ainda 5 fichas R4 de documentos que entraram depois por aquisição (ecovida-caderno-certificacao-participativa-2004, quintais-produtivos-seguranca-alimentar-ubs, estudo-politica-implementacao-assentamentos, quintais-produtivos-protagonismo-feminino, cpt-2024-conflitos-no-campo), totalizando **54 fichas R4** (49 antigas + 5 posteriores): **53 têm "Leitura (conferida por página)"** e 1 tem leitura bloqueada declarada (`vosti-2002`, cujo PDF tem camada de texto corrompida; requer OCR); duas delas, `ecovida-certificacao-participativa` e `ecovida-caderno-certificacao-participativa-2004`, são o mesmo PDF (sha256 af1111a8…), de modo que são 53 obras distintas. As 17 seguem como referências antigas, não custodiadas, e só voltam a ser trabalhadas se houver documento.
