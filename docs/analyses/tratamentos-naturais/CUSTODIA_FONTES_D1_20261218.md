@@ -18,7 +18,7 @@ Primeira custódia binária da frente `TRATAMENTOS-NATURAIS`: em 18/12/2026 as f
 listadas no [Aprofundamento D1](APROFUNDAMENTO_D1_20261216.md) foram buscadas uma a uma no
 endereço citado, e as que responderam documento foram guardadas no `_privado/` e enviadas ao Drive.
 Isto responde à linha "TRATAMENTOS-NATURAIS — sem custódia" da
-[Conferência das frentes](../../bambu-tratamento/CONFERENCIA_CUSTODIA_FRENTES_20261218.md) (18/12).
+[Conferência das frentes](../bambu-tratamento/CONFERENCIA_CUSTODIA_FRENTES_20261218.md) (18/12).
 
 **Custódia não é homologação.** O que está aqui é a cópia do que o endereço devolveu na data; o
 status (VERIFICADO, PISTA, INCONCLUSIVO) do D1 não muda, e nada aqui virou ficha.
