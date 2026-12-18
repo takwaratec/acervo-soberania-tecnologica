@@ -130,6 +130,7 @@ Capítulo de contexto (16/12/2026): a planta e o óleo que dão origem a este PU
 - [A mamona por inteiro: graxas, lubrificantes, combustível e o veneno](CAPITULO_MAMONA_GRAXAS_COMBUSTIVEL_RICINA_20261216.md) — 90% ácido ricinoléico; o 12-hidroxiestearato de lítio da graxa de lítio; o óleo nos motores rotativos (até 30% no combustível); o biodiesel de mamona e a barreira da viscosidade (ANP 7/2008); o mercado (Índia ~90% da produção, Brasil ~2% — 43,6 mil t em 2025, 94% na Bahia; importador líquido de óleo nos anos de 2024 e 2025 — leitura anual, não condição permanente); a lamparina no Egito antigo/Pérsia/Índia; a ricina (RIP-II; DL50 em modelo experimental, por rota) e a distinção com **antraz** (*Bacillus anthracis*, bactéria).
 - [Revisão em HTML do capítulo](REVISAO_capitulo-mamona.html) — a mesma matéria no molde editorial, para leitura; gerada por [`gerar_revisao_mamona.py`](gerar_revisao_mamona.py) a partir do `.md` (o `.md` é a fonte canônica).
 - [Custódia no Drive do que faltava — 18/12/2026](CUSTODIA_WEB_E_MARINHO_20261218.md): 10 recortes web da rodada mamona + o PDF do Marinho reobtido sem padding (hash da ficha); Drive `pu-vegetal-20261218` com 52 arquivos / 156.363.639 B.
+- [Busca externa das referências sem cópia local — 18/12/2026](CUSTODIA_REFS_EXTERNAS_20261218.md): 17 documentos obtidos e custodiados (11 PDF, 6 HTML), 11 não obtidos com causa.
 
 ---
 
