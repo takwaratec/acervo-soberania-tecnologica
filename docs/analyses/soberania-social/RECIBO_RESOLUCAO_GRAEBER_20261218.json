@@ -1,0 +1,48 @@
+{
+ "schema": "SOBERANIA-SOCIAL/RECIBO_RESOLUCAO_GRAEBER/1",
+ "frente": "SOBERANIA-SOCIAL",
+ "gaveta": "soberania-social",
+ "data": "2026-12-18",
+ "problema": "o arquivo pdf/graeber-e-wengrow-2021.pdf no canônico era a transcrição em texto (1.700.089 B, sha256 6d97bc84…), não o exemplar PDF; o MANIFESTO_FONTES_SOL.json e a ficha esperam o exemplar (38.647.248 B, sha256 62060f2c…)",
+ "decisao": "manter a transcrição como .txt na pasta da frente e colocar o exemplar PDF no caminho do pdf",
+ "acoes": [
+  {
+   "passo": 1,
+   "acao": "cópia da transcrição para nome próprio",
+   "origem": "pdf/graeber-e-wengrow-2021.pdf (1.700.089 B, sha256 6d97bc84…)",
+   "destino": "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/soberania-social-auditoria-20261205/graeber-e-wengrow-2021-transcricao.txt",
+   "sha256_verificado": "6d97bc843bd70bb8b52d76d1b17f306d3859d6edfd0eae6d66e8995b107399d2"
+  },
+  {
+   "passo": 2,
+   "acao": "cópia do exemplar PDF do remoto histórico para o caminho do pdf",
+   "origem": "<remoto-historico>:CustodiaAcervo/soberania-social-auditoria-20261206/pdf/graeber-e-wengrow-2021.pdf",
+   "destino": "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/soberania-social-auditoria-20261205/pdf/graeber-e-wengrow-2021.pdf",
+   "bytes": 38647248,
+   "sha256_verificado": "62060f2cda6b4576cbc75eb3478c8094187c099868ed3663eef1cc735847ea8f",
+   "igual_ao_ode_B": "sim"
+  },
+  {
+   "passo": 3,
+   "acao": "índice de custódia do Drive corrigido",
+   "arquivo": "00_CUSTODIA_R4/soberania-social-auditoria-20261205/INDICE_CUSTODIA.json",
+   "antes": {
+    "bytes": 1700089,
+    "sha256": "6d97bc843bd70bb8b52d76d1b17f306d3859d6edfd0eae6d66e8995b107399d2",
+    "total_bytes": 202767676
+   },
+   "depois": {
+    "bytes": 38647248,
+    "sha256": "62060f2cda6b4576cbc75eb3478c8094187c099868ed3663eef1cc735847ea8f",
+    "total_bytes": 239714835
+   },
+   "sha256_do_indice_corrigido": "0bc145e1d51a6a3fb031bfa5cfe8c47bb135dc0c2ba5ce3668cc60d16af888d6"
+  }
+ ],
+ "verificacao": "rclone hashsum SHA256 da pasta pdf/: 46 de 46 arquivos batem com as 46 obras do MANIFESTO_FONTES_SOL.json",
+ "o_que_esta_custodia_nao_prova": [
+  "que a transcrição seja integral ou fiel à edição impressa; ela é derivado de texto, não a fonte",
+  "que a página citada foi reconferida; não foi nesta rodada"
+ ],
+ "nao_tocado": "ode_B.pdf em lote-SOBERANIA-SOCIAL-graeber-wengrow-20261130/quarentena-obra-central/ (exemplar, sha256 62060f2c…)"
+}

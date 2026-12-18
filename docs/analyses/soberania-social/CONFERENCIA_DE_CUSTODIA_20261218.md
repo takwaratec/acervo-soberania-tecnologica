@@ -30,6 +30,15 @@ o exemplar dele já está no canônico em `lote-SOBERANIA-SOCIAL-graeber-wengrow
 Recibo: `RECIBO_CUSTODIA_5_FALTANTES_20261218.json`. O resultado acima é o estado anterior
 a essa cópia.
 
+## Atualização 2 (2026-12-18 — resolução Graeber)
+
+O exemplar PDF (38.647.248 B, sha256 `62060f2c…`) foi copiado do remoto histórico para
+`pdf/graeber-e-wengrow-2021.pdf`; a transcrição que ocupava esse nome (1.700.089 B, sha256
+`6d97bc84…`) passou a `graeber-e-wengrow-2021-transcricao.txt`, na pasta da frente. O
+`INDICE_CUSTODIA.json` do Drive foi corrigido (bytes, sha256 e total). A pasta `pdf/` tem agora
+46 de 46 arquivos com sha256 igual ao manifesto. Recibo:
+`RECIBO_RESOLUCAO_GRAEBER_20261218.json`.
+
 ## O que foi medido
 
 - método: `rclone hashsum SHA256` de cada pasta `soberania-social-*` e de cada lote
