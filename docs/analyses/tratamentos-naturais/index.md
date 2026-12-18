@@ -25,6 +25,9 @@ preservação **sem biocida de risco** e a agenda que dela sai. Complementar à 
 - [Estado da arte em prosa — edição de leitura](LEITURA_estado-da-arte-tratamentos-naturais.md): o que a pesquisa
   mede sobre preservar o bambu sem biocida de risco, com o HTML único em
   [LEITURA_estado-da-arte-tratamentos-naturais.html](LEITURA_estado-da-arte-tratamentos-naturais.html).
+- [Custódia das fontes do D1 — 18/12/2026](CUSTODIA_FONTES_D1_20261218.md): 19 documentos obtidos
+  (11 PDF, 7 HTML, 1 XML), 14 não obtidos com a causa registrada; no Drive, 21 arquivos /
+  93.709.966 B, com recibo.
 
 ## Estado
 
