@@ -21,6 +21,11 @@ Esta gaveta **absorve a gaveta `fundamentos`** (ato do soberano de 2026-12-17; a
 - [Estado da arte — Soberania Social, v12](ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V12.md) — a versão corrente, em prosa (53 obras, bibliografia conferida nas duas direções), com leitura direta em [HTML](ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V12.html).
 - Versões anteriores, com o HTML ao lado: [v11](ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V11.md), [v10](ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V10.md), [v9](ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V9.md) e [a primeira versão](ESTADO_DA_ARTE_SOBERANIA_SOCIAL.md).
 
+## Notas de revisão (18/12/2026)
+
+- [Os tupinambá levados à França, a cena de Rouen e o horror de Montaigne](os-tupinamba-em-rouen-e-o-horror-de-montaigne.md) — quem foi levado, o que disseram e de que horror Montaigne fala.
+- [Revisita das frentes citadas](REVISITA_FRENTES_20261218.md) — o que cada gaveta citada tem em `main` e até onde vai o seu estado da arte.
+
 ## Fichas de leitura integral
 
 - [Furtado 1959 — Formação Econômica do Brasil](furtado-1959-formacao-economica-do-brasil.md)
