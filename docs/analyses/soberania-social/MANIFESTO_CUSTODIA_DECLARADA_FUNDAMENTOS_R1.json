@@ -1,0 +1,195 @@
+{
+ "schema": "TAKWARATEC_CUSTODIA_DECLARADA_SOBERANIA_SOCIAL_FUNDAMENTOS_R1",
+ "frente": "SOBERANIA-SOCIAL",
+ "declarado_em": "2026-11-30",
+ "declarado_por": "assistencia_documental_ia_sujeita_a_revisao_humana",
+ "ato": "custodia declarada do conjunto A (fundamentos), que tinha binario em disco e nenhuma procedencia registrada",
+ "autorizacao": "decisao do soberano em 2026-11-30 — custodia do conjunto A antes de baixar qualquer obra nova",
+ "destino_canonico": "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/lote-SOBERANIA-SOCIAL-fundamentos-20261130",
+ "origem_custodia": "_privado/fontes-documentais/fundamentos-* (acervo-soberania-tecnologica, clone local)",
+ "totais": {
+  "arquivos": 16,
+  "bytes": 94506523
+ },
+ "nota_sobre_contagem": "Eu havia dito 13 arquivos; sao 16. Os 3 a mais sao .txt de extracao que eu tinha deixado fora por serem derivados. Derivado tambem e material de custodia: sem ele nao se reconstroi o que foi fichado.",
+ "nota_freire": "freire-extracted.txt tem 438 bytes para um PDF de 220 paginas e 49 MB. A extracao falhou. Qualquer ficha de Freire feita sobre esse texto fica declarada como construida sobre extracao corrompida, e precisa ser refeita.",
+ "nota_escopo": "Holmgren e Mollison estao custodiados mas NAO sao do eixo social — estao na gaveta fundamentos por heranca. Custodia-se o que existe; o eixo nao os reivindica.",
+ "itens": [
+  {
+   "arquivo": "fuller-1969-manual-nave-espacial-terra/original.pdf",
+   "lote": "fundamentos-2026-07-15",
+   "bytes": 384561,
+   "sha256": "8cf351733d7aef0d52b8ac2905aa6d6e523dae6739d08f83a7778fe595944177",
+   "paginas": 44,
+   "titulo": "Manual de Operação da Nave Espacial Terra",
+   "autor": "R. Buckminster Fuller",
+   "ano": "1969",
+   "categoria_no_eixo": "inspirador"
+  },
+  {
+   "arquivo": "holmgren-2002-principios-caminhos-permacultura/original.pdf",
+   "lote": "fundamentos-2026-07-15",
+   "bytes": 9167031,
+   "sha256": "2c46c472e5f7f513b4943e7b801029c6844ecf522f2ebde365f2621a5bc82c39",
+   "paginas": 324,
+   "titulo": "Permaculture: Principles & Pathways",
+   "autor": "David Holmgren",
+   "ano": "2002",
+   "categoria_no_eixo": "fora do eixo social"
+  },
+  {
+   "arquivo": "mollison-1981-curso-design-permacultura/original.pdf",
+   "lote": "fundamentos-2026-07-15",
+   "bytes": 2651620,
+   "sha256": "f8f1efe4d3b479b4ccd85c92d9e9b87f4ad73bdc7edc248db2ec2578267218cf",
+   "paginas": 155,
+   "titulo": "Permaculture Design Course Pamphlet Series",
+   "autor": "Bill Mollison",
+   "ano": "1981",
+   "categoria_no_eixo": "fora do eixo social"
+  },
+  {
+   "arquivo": "darcy-extracted.txt",
+   "lote": "fundamentos-2026-07-22",
+   "bytes": 214261,
+   "sha256": "2ec56dc5f4507ef92574070a519a7e2fffa728c8c9f06bbcb7407038f8a57a5d",
+   "paginas": null,
+   "titulo": "O Povo Brasileiro — extração",
+   "autor": "Darcy Ribeiro",
+   "ano": "1995",
+   "categoria_no_eixo": "derivado"
+  },
+  {
+   "arquivo": "darcy-povo-brasileiro/original.pdf",
+   "lote": "fundamentos-2026-07-22",
+   "bytes": 2085720,
+   "sha256": "18e38815105f350528dd1138967e72721e991d2abfc5de1ebe322bf117ed80cd",
+   "paginas": 477,
+   "titulo": "O Povo Brasileiro",
+   "autor": "Darcy Ribeiro",
+   "ano": "1995",
+   "categoria_no_eixo": "componente teórico"
+  },
+  {
+   "arquivo": "darcy-povo-extracted.txt",
+   "lote": "fundamentos-2026-07-22",
+   "bytes": 1231765,
+   "sha256": "f05daf306010b4edaaa799defb5516e68aba7ad87a58972a4ba4f0e478e47e10",
+   "paginas": null,
+   "titulo": "O Povo Brasileiro — extração",
+   "autor": "Darcy Ribeiro",
+   "ano": "1995",
+   "categoria_no_eixo": "derivado"
+  },
+  {
+   "arquivo": "darcy-teoria-brasil/original.pdf",
+   "lote": "fundamentos-2026-07-22",
+   "bytes": 1706448,
+   "sha256": "c34c88f5f2f4c0d9d037dda611a87cda72f2864d859a700cf9f1eb17ad614062",
+   "paginas": 116,
+   "titulo": "Teoria do Brasil",
+   "autor": "Darcy Ribeiro",
+   "ano": "2014",
+   "categoria_no_eixo": "componente teórico"
+  },
+  {
+   "arquivo": "florestan-extracted.txt",
+   "lote": "fundamentos-2026-07-22",
+   "bytes": 1129126,
+   "sha256": "6d3f1f59f472baa0a444c436b255f94605f414f743046d62069a1efb6837b9be",
+   "paginas": null,
+   "titulo": "A Revolução Burguesa — extração",
+   "autor": "Florestan Fernandes",
+   "ano": "1976",
+   "categoria_no_eixo": "derivado"
+  },
+  {
+   "arquivo": "florestan-revolucao-burguesa/original.pdf",
+   "lote": "fundamentos-2026-07-22",
+   "bytes": 13398858,
+   "sha256": "0aa1100042003928b92b14f2f60bb71b5836b9ab686a7be0ab3a83506e167273",
+   "paginas": 430,
+   "titulo": "A Revolução Burguesa no Brasil",
+   "autor": "Florestan Fernandes",
+   "ano": "1976",
+   "categoria_no_eixo": "componente teórico"
+  },
+  {
+   "arquivo": "freire-extracted.txt",
+   "lote": "fundamentos-2026-07-22",
+   "bytes": 438,
+   "sha256": "6ef407ee5bf6f3a845bd83086410a00ce1c6e5926231ce8471cab0190e80b850",
+   "paginas": null,
+   "titulo": "Pedagogia — extração CORROMPIDA (438 B para 220 pág.)",
+   "autor": "Paulo Freire",
+   "ano": "1968",
+   "categoria_no_eixo": "derivado defeituoso"
+  },
+  {
+   "arquivo": "freire-manuscritos-pedagogia-oprimido/original.pdf",
+   "lote": "fundamentos-2026-07-22",
+   "bytes": 49186618,
+   "sha256": "94d553b14cdbbf2e492b238789c831aa47949468be5b60ec1b1a24eea392e445",
+   "paginas": 220,
+   "titulo": "Manuscritos da Pedagogia do Oprimido",
+   "autor": "Paulo Freire",
+   "ano": "1968",
+   "categoria_no_eixo": "componente teórico"
+  },
+  {
+   "arquivo": "milton-extracted.txt",
+   "lote": "fundamentos-2026-07-22",
+   "bytes": 292828,
+   "sha256": "4a6f8741a2216d41002fb394bdda433dc8a6eb4a199c5d4d725222e0ad4cf5ce",
+   "paginas": null,
+   "titulo": "Por uma Outra Globalização — extração",
+   "autor": "Milton Santos",
+   "ano": "2001",
+   "categoria_no_eixo": "derivado"
+  },
+  {
+   "arquivo": "milton-outra-globalizacao/original.pdf",
+   "lote": "fundamentos-2026-07-22",
+   "bytes": 6466630,
+   "sha256": "928dbc50aaf6693eb155df1a528c13db353492a927ca09b4a5cf7059bbc2cb83",
+   "paginas": 88,
+   "titulo": "Por uma Outra Globalização",
+   "autor": "Milton Santos",
+   "ano": "2001",
+   "categoria_no_eixo": "componente teórico"
+  },
+  {
+   "arquivo": "montaigne-essays/original.txt",
+   "lote": "fundamentos-2026-07-22",
+   "bytes": 3105655,
+   "sha256": "1b4c87312f0890e04cecee48e3a5fa263de65743230b819e16cb1bd72f7aee59",
+   "paginas": null,
+   "titulo": "Ensaios (texto integral, domínio público)",
+   "autor": "Michel de Montaigne",
+   "ano": "1580",
+   "categoria_no_eixo": "inspirador"
+  },
+  {
+   "arquivo": "morin-extracted.txt",
+   "lote": "fundamentos-2026-07-22",
+   "bytes": 634574,
+   "sha256": "7486e20f14b45ff65f03554c78ec84484f663f1783101d99763894baa1ea8a1b",
+   "paginas": null,
+   "titulo": "Ciência com Consciência — extração",
+   "autor": "Edgar Morin",
+   "ano": "2005",
+   "categoria_no_eixo": "derivado"
+  },
+  {
+   "arquivo": "morin-sete-saberes/ciencia-com-consciencia-local.pdf",
+   "lote": "fundamentos-2026-07-22",
+   "bytes": 2850390,
+   "sha256": "d28e97ccd37aea0c970291806e4bf202dbb782e514c0d97a6a4def54a3425c26",
+   "paginas": 344,
+   "titulo": "Ciência com Consciência",
+   "autor": "Edgar Morin",
+   "ano": "2005",
+   "categoria_no_eixo": "inspirador"
+  }
+ ]
+}
