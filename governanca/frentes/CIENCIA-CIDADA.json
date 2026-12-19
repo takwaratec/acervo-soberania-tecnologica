@@ -19,5 +19,16 @@
  ],
  "motivo_da_emenda": "peça canônica na main (PR #268); frente sai de EM_SEMENTE para ABERTA por ordem do soberano em 2026-12-16; terminal = ingresso formal no Congresso (e-Cidadania ou CLP)",
  "promovida_em": "2026-12-16T01:02:59Z",
- "promovida_por": "FABIO_SOBERANO (ordem direta)"
+ "promovida_por": "FABIO_SOBERANO (ordem direta)",
+ "executor": "HERMES_OPENCODE (familia opencode; executa o que o contrato admitir, sob o write_scope desta frente)",
+ "agente_consultor": "SOL — projeto 'Ciencia Cidada' (ChatGPT, familia openai). Analisa e devolve especificacao: ficha de configuracao dos perfis ORCID, plano de unificacao 0009->0000-0001-8815-3885, modelo de metadados de deposito Zenodo e passo a passo da conexao. NAO escreve no repositorio, nao acessa conta, nao publica; nao decide estado da frente.",
+ "nomeacao_do_agente": {
+  "em": "2026-12-19",
+  "por": "FABIO_SOBERANO",
+  "ordem": "nomear o agente da Ciencia Cidada para cuidar desta frente",
+  "executor_de_escrita": "HERMES_OPENCODE",
+  "consultor_externo": "SOL, projeto 'Ciencia Cidada'",
+  "regra_de_familia": "executor (opencode) e auditor/consultor (openai) em familias diferentes",
+  "nota": "A nomeacao registra papeis; nao transfere escopo, nao admite contrato e nao autoriza escrita fora de ops/command-center/ciencia-cidada/**. A unificacao ORCID e a configuracao do Zenodo sao atos do soberano (escrita manual no perfil; publicacao irreversivel no Zenodo) — o agente propoe, o soberano executa."
+ }
 }
