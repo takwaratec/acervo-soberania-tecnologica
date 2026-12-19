@@ -1,0 +1,146 @@
+{
+ "schema": "TAKWARATEC_CUSTODIA_DECLARADA_SOBERANIA_SOCIAL_LACUNAS_R1",
+ "frente": "SOBERANIA-SOCIAL",
+ "declarado_em": "2026-11-30",
+ "declarado_por": "assistencia_documental_ia_sujeita_a_revisao_humana",
+ "ato": "aquisicao e custodia das lacunas Brasil e Morfologia da Politica Publica, aprovadas pelo soberano em 2026-11-30",
+ "autorizacao": "o soberano aprovou fechar as lacunas Brasil, Iluminismo e Morfologia; confirmou o Ipea como allowlist institucional e a frente como regente com liberdade de aquisicao, custodia, extracao e fichas pela regua R4",
+ "destino_canonico": "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/lote-SOBERANIA-SOCIAL-lacunas-20261130",
+ "totais": {
+  "arquivos": 6,
+  "bytes": 42264377
+ },
+ "o_que_foi_obtido": {
+  "Brasil": [
+   "Furtado, Formacao Economica do Brasil (1959), obra integral, 241 p.",
+   "Marini, Dialectica de la dependencia (1973), obra integral, 80 p., em espanhol"
+  ],
+  "Morfologia": [
+   "Ipea, Como construir politicas publicas (2. ed.), livro, 242 p.",
+   "Ipea/FBSP, Atlas da Violencia 2024, 132 p.",
+   "Ipea/FBSP, Atlas da Violencia 2026, 172 p."
+  ]
+ },
+ "o_que_NAO_foi_obtido_e_fica_declarado": [
+  {
+   "obra": "Jessé Souza, A tolice da inteligencia brasileira (2015)",
+   "motivo": "obra em copyright; o que existe aberto no Repositorio da UFPE devolveu HTML de bloqueio de bot (HTTP 200 com 11.698 B, nao PDF). A via riseup nao e institucional e nao foi usada.",
+   "o_que_entrou_em_lugar": "resenha critica da obra (Carvalho Matheus, 2017, Redalyc/UERJ, 12 p.), declarada como RECEPCAO e nao como fonte"
+  },
+  {
+   "obra": "Sueli Carneiro, Dispositivo de Racialidade (2023)",
+   "motivo": "Companhia das Letras, copyright; nao ha via aberta institucional localizada nesta rodada",
+   "o_que_entrou_em_lugar": "nada — declarado como lacuna aberta"
+  },
+  {
+   "obra": "Marini em portugues",
+   "motivo": "marxists.org devolveu 404; o mirror architexturez nao resolve DNS",
+   "o_que_entrou_em_lugar": "a edicao em espanhol (UNAM), declarada com idioma"
+  },
+  {
+   "obra": "Lilia Schwarcz / Wlamyra Albuquerque (raca)",
+   "motivo": "nao foram incluidos nesta rodada — a lacuna 1 do plano pedia, mas o soberano nomeou apenas Brasil, Iluminismo e Morfologia",
+   "o_que_entrou_em_lugar": "nada — fora do escopo aprovado"
+  }
+ ],
+ "nota_de_via": "Atlas 2024 pela URL direta do site do Ipea deu 404 (arquivo inexistente naquele caminho); obtido pelo bitstream do Repositorio Ipea via API DSpace. Registro porque fonte trocada em silencio e procedencia perdida.",
+ "alerta_de_dado": "O Atlas da Violencia e o Ipea NAO sao fichas: sao dado secundario. Cada numero citado vai precisar de orgao, serie, ano, recorte e limite declarado, e nao pode ser tratado como evidencia de tese filosofica.",
+ "itens": [
+  {
+   "arquivo": "furtado-1959-formacao-economica-brasil.pdf",
+   "subpasta": "brasil",
+   "titulo": "Formação Econômica do Brasil",
+   "autor": "Celso Furtado",
+   "ano": "1959",
+   "categoria_no_eixo": "componente teórico",
+   "papel_no_eixo": "lacuna Brasil — economia da formação nacional",
+   "fonte": "archive.org (item formacao-economica-do-brasil-celso-furtado-2)",
+   "observacao": "obra integral, 241 p.",
+   "bytes": 22235261,
+   "md5": "43a5b6d319660bcb14b4da487a6a6a0b",
+   "md5_remoto": "43a5b6d319660bcb14b4da487a6a6a0b",
+   "sha256": "56bbaf64a5b21382365b14b16c952939ef648d1cf21d35388218ec82c3696e4d",
+   "paginas": 241
+  },
+  {
+   "arquivo": "marini-1973-dialetica-dependencia.pdf",
+   "subpasta": "brasil",
+   "titulo": "Dialéctica de la dependencia",
+   "autor": "Ruy Mauro Marini",
+   "ano": "1973",
+   "categoria_no_eixo": "componente teórico",
+   "papel_no_eixo": "lacuna Brasil — teoria da dependência",
+   "fonte": "marini-escritos.unam.mx (projeto acadêmico UNAM)",
+   "observacao": "obra integral, 80 p., em espanhol",
+   "bytes": 1590780,
+   "md5": "59b4bce5b3a80641f625c3987da71584",
+   "md5_remoto": "59b4bce5b3a80641f625c3987da71584",
+   "sha256": "62801e03439a488e1424da48ebc3ed7b51b95331e51a51af690493b08cd4b28b",
+   "paginas": 80
+  },
+  {
+   "arquivo": "redalyc_resenha_jesse.pdf",
+   "subpasta": "brasil",
+   "titulo": "Resenha de 'A tolice da inteligência brasileira' (Jessé Souza)",
+   "autor": "André Luiz de Carvalho Matheus",
+   "ano": "2017",
+   "categoria_no_eixo": "recepção crítica",
+   "papel_no_eixo": "lacuna Brasil — NÃO é a obra: é resenha dela",
+   "fonte": "Redalyc / Revista Direito e Práxis (UERJ)",
+   "observacao": "recepção, 12 p.",
+   "bytes": 163580,
+   "md5": "a80c3a5b9f1471e28d74780799d1e258",
+   "md5_remoto": "a80c3a5b9f1471e28d74780799d1e258",
+   "sha256": "f8c67f97b3827ccd749790f37db53c7cbec01c228d4d655bd44ffd4819df6602",
+   "paginas": 12
+  },
+  {
+   "arquivo": "atlas-violencia-2024.pdf",
+   "subpasta": "ipea",
+   "titulo": "Atlas da Violência 2024",
+   "autor": "Ipea / FBSP",
+   "ano": "2024",
+   "categoria_no_eixo": "dado secundário",
+   "papel_no_eixo": "lacuna Morfologia — série de indicadores",
+   "fonte": "Repositório Ipea (allowlist institucional)",
+   "observacao": "relatório, 132 p.",
+   "bytes": 2741252,
+   "md5": "d4ff5746e78b43aeb91fd61873e3489c",
+   "md5_remoto": "d4ff5746e78b43aeb91fd61873e3489c",
+   "sha256": "fb858b4777eba3da49f213482001a16dedf496cb2e4c05af6cde0a168969c223",
+   "paginas": 132
+  },
+  {
+   "arquivo": "atlas-violencia-2026.pdf",
+   "subpasta": "ipea",
+   "titulo": "Atlas da Violência 2026",
+   "autor": "Ipea / FBSP",
+   "ano": "2026",
+   "categoria_no_eixo": "dado secundário",
+   "papel_no_eixo": "lacuna Morfologia — série de indicadores",
+   "fonte": "Repositório Ipea (allowlist institucional)",
+   "observacao": "relatório, 172 p.",
+   "bytes": 6028953,
+   "md5": "0539fe2283fe1007d40501dbae942311",
+   "md5_remoto": "0539fe2283fe1007d40501dbae942311",
+   "sha256": "172592e169add540560c80c646f7ae6aad84bd514f13d170fe0745e85c04d2b5",
+   "paginas": 172
+  },
+  {
+   "arquivo": "ipea-como-construir-politicas-publicas-2ed.pdf",
+   "subpasta": "ipea",
+   "titulo": "Como construir políticas públicas, programas e projetos",
+   "autor": "Ipea",
+   "ano": "2. ed.",
+   "categoria_no_eixo": "componente teórico",
+   "papel_no_eixo": "lacuna Morfologia — o método da intervenção",
+   "fonte": "Repositório Ipea (allowlist institucional)",
+   "observacao": "livro, 242 p.",
+   "bytes": 9504551,
+   "md5": "80720f8d09fcd1ae9f9450d59e389768",
+   "md5_remoto": "80720f8d09fcd1ae9f9450d59e389768",
+   "sha256": "35119875b20400ec9443bde45813c804d6bcab129d1bbf38e44e09335b1adc41",
+   "paginas": 242
+  }
+ ]
+}
