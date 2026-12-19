@@ -80,6 +80,11 @@ Busca externa de 16/12/2026: 18 documentos novos custodiados em `_privado/govern
 
 **Lacunas que permanecem:** o número de "20 homologadas" confere com a série do MPI (13 até 2024 + 7 em 2025 = 20); o eixo indígena urbano tem dado oficial e estudos de caso em Brasília (Pajés) e São Paulo (Jaraguá), mas não tem Ceilândia; o CNDH segue sem custódia (403).
 
+## Estado da arte
+
+- `estado-da-arte-em-prosa.md` — **A demarcação que não fecha e o indígena que a cidade não vê**: o fechamento da frente; reúne o que os dois lotes medem sobre demarcação, violência e indígena urbano, corrige as formulações que a fonte não sustenta e propõe a formulação de decisão.
+- `estado-da-arte-em-prosa.html` — a peça de leitura gerada do `.md` por `gerar_html_estado_da_arte.py` (CSS do molde `bambu-botanica`, zero requisição externa).
+
 ## Lacunas declaradas
 
 - **ISA, Terras Indígenas no Brasil (mapa 2024)**: incorporado ao lote nesta rodada (uma página; 2.312 blocos, 37 âncoras de corpo, 0 ACEITA).
