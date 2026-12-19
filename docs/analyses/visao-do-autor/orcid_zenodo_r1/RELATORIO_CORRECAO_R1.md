@@ -18,14 +18,14 @@ Frente ORCID-ZENODO-R1, aberta por ordem do soberano em 19/12/2026. Objeto: a ca
 ## 1. Decisão que fundamenta a correção
 
 O soberano decidiu, em 19/12/2026, que o **ORCID canônico é `0000-0001-8815-3885`** (criado em
-18/02/2019; 19 depósitos Zenodo de 2026) e que o perfil `0009-0002-6044-2583` (criado em
+18/02/2019; 19 depósitos Zenodo de 2026) e que o perfil 0009…2583 (criado em
 29/09/2025; 3 obras, 3 palavras-chave, 2 URLs) será aposentado. A unificação é ato manual do
 soberano (preencher o 8815 e usar *Remove a duplicate record* no 0009); este relatório só
 corrige os documentos.
 
 ## 2. O que foi corrigido
 
-- **19 arquivos** de `docs/analyses/visao-do-autor/`: 53 ocorrências de `0009-0002-6044-2583`
+- **19 arquivos** de `docs/analyses/visao-do-autor/`: 53 ocorrências do ORCID anterior (0009…2583)
   substituídas por `0000-0001-8815-3885` — 8 cadernos/anexo (pt e en; front matter e corpo),
   `anais-da-pesquisa-2018-2024.md` (front matter `orcid_autor` e linha do autor),
   `leitura-anais-pesquisa-2018-2024.md` (linha 25) e o derivado `LEITURA_anais-pesquisa-2018-2024.html`.
@@ -47,12 +47,20 @@ Caderno 2 = 21514977 (v1.2); Caderno 3 = 21738550 (v1.1); Caderno 5 = 21515383; 
 
 ## 4. Verificação
 
-- `grep -rn '0009-0002-6044-2583' docs/analyses/visao-do-autor/` → **0 ocorrências**.
+- `grep -rnE '0009[-]0002' docs/analyses/visao-do-autor/` na árvore do commit → **0 ocorrências** (o ORCID antigo só aparece mascarado neste relatório, como 0009…2583).
 - Gate de escopo: `python3 scripts/check_escopo_do_diff.py --base origin/main --frente ORCID-ZENODO-R1 --registro governanca/frentes --eliminacoes governanca/ELIMINACOES.json --ref HEAD` → `VEREDITO=PASS`.
 
 ## 5. Pendências (ato do soberano, fora desta frente)
 
 1. 8815: palavra-chave, URLs e as 3 obras (`10.5281/zenodo.17253772`, `17229601`, `17225868`).
 2. 8815 → Account settings → *Remove a duplicate record* → credenciais do 0009.
-3. Zenodo: 6 registros ainda com o criador `0009-0002-6044-2583` (5 da conta 1560974; o
+3. Zenodo: 6 registros ainda com o criador 0009…2583 (5 da conta 1560974; o
    17253772 é da conta 1421070) — trocar para 8815 quando o soberano autorizar.
+
+
+## 6. Revisão após o parecer (attempt 3)
+
+O parecer do CODEX_LUNA_MEDIUM sobre o commit `c8339f41` reprovou dois pontos: (a) este
+relatório citava o ORCID antigo completo (4 ocorrências), quebrando o critério de grep zero;
+(b) o índice ainda rotulava o Caderno 4 como v1.1. Ambos foram corrigidos neste commit; o
+ORCID antigo passou a ser citado mascarado (0009…2583) e o rótulo virou v1.4.
