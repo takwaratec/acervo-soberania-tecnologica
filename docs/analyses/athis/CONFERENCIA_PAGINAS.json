@@ -15,8 +15,10 @@
   "com_pagina_pdf": 147,
   "por_artigo_de_lei": 3,
   "obras_distintas": 26,
+  "rotulos_no_campo_obra": 28,
   "fontes_legais": 1
  },
+ "nota_dos_totais": "obras_distintas separa o rotulo composto 'Oliveira e Villa, 2024; Garrefa et al., 2021' em duas obras e não conta 'Brasil, 2008'; rotulos_no_campo_obra conta os valores distintos do campo obra como impressos",
  "metodos": {
   "derivacao": 1,
   "juizo": 1,
@@ -1016,9 +1018,9 @@
    "i": 122,
    "obra": "Sombrio, 2025",
    "metodo": "sintese",
-   "pagina_pdf": 197,
+   "pagina_pdf": 87,
    "frase": "O repertório é territorial e administrativo, com diagnóstico por região a partir da pesquisa domiciliar, tipologias de solução padronizadas, catálogo de kits com orçamento fechado,",
-   "nota": "sintese: eixo solucao-padrao (kit), catalogo colaborativo por regiao (p.197); orcamento detalhado p.87"
+   "nota": "p.87: kits com projetos e orcamentos detalhados em catalogo que diferencia valores por estados e regioes; eixo solucao-padrao p.197"
   },
   {
    "i": 123,
