@@ -1,0 +1,1242 @@
+{
+ "schema": "ACERVO_CONFERENCIA_PAGINAS/1",
+ "frente": "HIS-ATHIS",
+ "peca": {
+  "arquivo": "docs/analyses/athis/estado-da-arte.md",
+  "bytes": 76688,
+  "sha256": "a1bdef6a11a41dad5d47495b85dabb3621639d79858db735b4cc445bf85408db"
+ },
+ "gerado_em": "2026-12-19",
+ "mede": "para cada uma das 150 chamadas autor-ano entre parenteses do texto publicado, a pagina do PDF custodiado em que a afirmacao esta ancorada — ou o artigo da Lei 11.888/2008, quando a fonte e a lei",
+ "nao_mede": "se a obra sustenta a afirmacao para alem da pagina; nem a leitura integral da obra, que nao foi feita e o texto diz",
+ "convencao": "pagina do PDF (contagem do arquivo, primeira pagina = 1), nao a pagina impressa no rodape; a lei de 2008 e citada por artigo porque nao tem PDF custodiado",
+ "totais": {
+  "chamadas": 150,
+  "com_pagina_pdf": 147,
+  "por_artigo_de_lei": 3,
+  "obras_distintas": 26,
+  "rotulos_no_campo_obra": 28,
+  "fontes_legais": 1
+ },
+ "nota_dos_totais": "obras_distintas separa o rotulo composto 'Oliveira e Villa, 2024; Garrefa et al., 2021' em duas obras e não conta 'Brasil, 2008'; rotulos_no_campo_obra conta os valores distintos do campo obra como impressos",
+ "metodos": {
+  "derivacao": 1,
+  "juizo": 1,
+  "leitura": 90,
+  "norma": 3,
+  "sintese": 2,
+  "valor": 26,
+  "valor+manuscrito": 27
+ },
+ "metodos_explicacao": {
+  "valor": "o valor afirmado na oração foi procurado nas páginas do PDF custodiado (numeral_pt, normalizacao sem acento); a intercessao deu uma unica pagina",
+  "valor+manuscrito": "o valor deu mais de uma pagina candidata e a pagina do manuscrito de 10/12 (que trazia p. explicita) estava entre elas",
+  "leitura": "pagina localizada por leitura da oracao contra o PDF custodiado",
+  "sintese": "oracao de sintese, sem numero; ancorada na pagina que traz o conteudo",
+  "derivacao": "numero e conta derivada na oracao, conferida sobre a pagina que traz os valores",
+  "juizo": "juizo do autor do texto sobre a obra, ancorado na pagina das conclusoes",
+  "norma": "Lei 11.888/2008 citada por artigo (texto do Diario Oficial; sem PDF custodiado)"
+ },
+ "itens": [
+  {
+   "i": 0,
+   "obra": "Cardoso e Lopes, 2022",
+   "metodo": "valor",
+   "pagina_pdf": 9,
+   "frase": "Um estudo mede a execução federal e o resultado é de 978 propostas contratadas, 89,33 milhões de reais investidos e dezoito por cento concluídas",
+   "nota": "valor 978,89,33,18 na pagina"
+  },
+  {
+   "i": 1,
+   "obra": "Ipea, 2024",
+   "metodo": "valor",
+   "pagina_pdf": 15,
+   "frase": "Outro mede o que o conselho profissional conseguiu fazer com a fração de receita que destinou ao tema, e o total de oito anos de fomento chegou a vinte e três milhões de reais, dos",
+   "nota": "valor 8,23 milhoes,4 milhoes na pagina"
+  },
+  {
+   "i": 2,
+   "obra": "Oliveira e Villa, 2024",
+   "metodo": "leitura",
+   "pagina_pdf": 14,
+   "frase": "Em Uberlândia, a avaliação de dois residenciais do programa encontrou reformas feitas sem assistência técnica, no planejamento e na execução, em vinte de vinte casas de um conjunto",
+   "nota": "lida: frase e afirmacao na pagina"
+  },
+  {
+   "i": 3,
+   "obra": "Garrefa et al., 2021",
+   "metodo": "valor",
+   "pagina_pdf": 13,
+   "frase": "Em outro conjunto da mesma cidade, noventa e três por cento das casas passaram por reforma sem orientação técnica adequada",
+   "nota": "valor 93 na pagina"
+  },
+  {
+   "i": 4,
+   "obra": "Monteiro e Miron, 2018",
+   "metodo": "valor",
+   "pagina_pdf": 9,
+   "frase": "Em Porto Alegre, com outro instrumento e outra equipe, o que se mediu foi outra coisa, a proporção de imóveis modificados pelos moradores, que somou oitenta e quatro por cento no p",
+   "nota": "valor 84,98,95 na pagina"
+  },
+  {
+   "i": 5,
+   "obra": "Monteiro e Miron, 2018",
+   "metodo": "valor",
+   "pagina_pdf": 9,
+   "frase": "Na avaliação comparada entre três empreendimentos de Porto Alegre, a não permanência da família originalmente reassentada ficou entre onze e trinta por cento, e o motivo declarado ",
+   "nota": "valor 3,41,26,3 na pagina"
+  },
+  {
+   "i": 6,
+   "obra": "Monteiro e Miron, 2018",
+   "metodo": "valor+manuscrito",
+   "pagina_pdf": 9,
+   "frase": "Quando a pergunta deixa de ser a saída da família original e passa a ser a intenção de sair da família que hoje mora no imóvel, a inadequação da unidade aparece com sessenta por ce",
+   "nota": ""
+  },
+  {
+   "i": 7,
+   "obra": "Simões e Leder, 2024",
+   "metodo": "valor",
+   "pagina_pdf": 15,
+   "frase": "Em outro levantamento, as motivações declaradas se dividem entre aumentar o tamanho do domicílio, com vinte e seis vírgula nove por cento, reforçar esquadrias, com vinte e seis vír",
+   "nota": "valor 26,9,26,24 na pagina"
+  },
+  {
+   "i": 8,
+   "obra": "Simões e Leder, 2024",
+   "metodo": "valor+manuscrito",
+   "pagina_pdf": 14,
+   "frase": "Em um dos conjuntos, a proporção de imóveis que adicionou mais de quinze metros quadrados chegou a sessenta por cento numa das tipologias e a vinte e cinco por cento em outra, e o ",
+   "nota": ""
+  },
+  {
+   "i": 9,
+   "obra": "Garrefa et al., 2021",
+   "metodo": "leitura",
+   "pagina_pdf": 14,
+   "frase": "Intervenções sem assistência técnica geram outros problemas construtivos e põem em risco a estabilidade da edificação e a segurança de quem mora",
+   "nota": "lida: frase e afirmacao na pagina"
+  },
+  {
+   "i": 10,
+   "obra": "Otoni e Villa, 2024",
+   "metodo": "leitura",
+   "pagina_pdf": 13,
+   "frase": "A revisão sistemática da literatura confirma o padrão do lado da evidência que compila, associando a ampliação sem supervisão a patologia, desperdício de material e risco à seguran",
+   "nota": "lida: frase e afirmacao na pagina"
+  },
+  {
+   "i": 11,
+   "obra": "Garrefa et al., 2021",
+   "metodo": "leitura",
+   "pagina_pdf": 14,
+   "frase": "No conjunto de Uberlândia, a temperatura interna ficou entre zero vírgula sete e dois vírgula nove graus Celsius acima da externa",
+   "nota": "lida: frase e afirmacao na pagina"
+  },
+  {
+   "i": 12,
+   "obra": "Correia, 2010",
+   "metodo": "leitura",
+   "pagina_pdf": 104,
+   "frase": "No Varjão, a medição foi mais dura, com casas chegando a quase dez graus acima da externa e umidade interna até quarenta por cento acima, e com sessenta e três por cento das famíli",
+   "nota": "lida: frase e afirmacao na pagina"
+  },
+  {
+   "i": 13,
+   "obra": "Correia, 2010",
+   "metodo": "valor",
+   "pagina_pdf": 105,
+   "frase": "No período matutino de outubro, a variação térmica do mutirão ficou entre zero e quatro graus acima da estação de referência, enquanto a autoconstrução variou de zero vírgula trint",
+   "nota": "valor 4,0,38,5,47 na pagina"
+  },
+  {
+   "i": 14,
+   "obra": "Correia, 2010",
+   "metodo": "leitura",
+   "pagina_pdf": 131,
+   "frase": "A conclusão da autora é que mutirão e conjunto tiveram vantagem sobre a autoconstrução, e que o mutirão foi o mais estável ao longo do período medido",
+   "nota": "lida: frase e afirmacao na pagina"
+  },
+  {
+   "i": 15,
+   "obra": "Correia, 2010",
+   "metodo": "leitura",
+   "pagina_pdf": 71,
+   "frase": "Mutirão é a forma de produção em que a comunidade constrói com apoio técnico, e o mutirão que ela mediu foi elaborado e acompanhado por professores universitários",
+   "nota": "lida: frase e afirmacao na pagina"
+  },
+  {
+   "i": 16,
+   "obra": "Otoni e Villa, 2024",
+   "metodo": "valor",
+   "pagina_pdf": 15,
+   "frase": "A unidade padrão do programa tem entre trinta e dois e trinta e sete metros quadrados",
+   "nota": "valor 69 na pagina"
+  },
+  {
+   "i": 17,
+   "obra": "Oliveira e Villa, 2024",
+   "metodo": "leitura",
+   "pagina_pdf": 3,
+   "frase": "A unidade padrão do programa tem entre trinta e dois e trinta e sete metros quadrados (Otoni e Villa, 2024), e no estudo de Uberlândia aparece com trinta e cinco metros quadrados e",
+   "nota": "lida: frase e afirmacao na pagina"
+  },
+  {
+   "i": 18,
+   "obra": "Correia, 2010",
+   "metodo": "valor",
+   "pagina_pdf": 100,
+   "frase": "Casas de conjunto habitacional, que em princípio passaram por projeto, tinham média de duas vírgula cinquenta e quatro pessoas por dormitório, acima da média geral de duas vírgula ",
+   "nota": "valor 2,54,2,26,2,43 na pagina"
+  },
+  {
+   "i": 19,
+   "obra": "Correia, 2010",
+   "metodo": "valor+manuscrito",
+   "pagina_pdf": 71,
+   "frase": "Sessenta e cinco por cento dos moradores do conjunto ampliaram a casa para ganhar mais um quarto",
+   "nota": ""
+  },
+  {
+   "i": 20,
+   "obra": "Garrefa et al., 2021",
+   "metodo": "valor+manuscrito",
+   "pagina_pdf": 14,
+   "frase": "Oitenta e dois por cento dos moradores de Uberlândia apontaram a geminação como o principal problema, porque a parede compartilhada não alcança a cumeeira e isso produz falta de pr",
+   "nota": ""
+  },
+  {
+   "i": 21,
+   "obra": "Simões e Leder, 2024",
+   "metodo": "leitura",
+   "pagina_pdf": 18,
+   "frase": "Em outro conjunto, a falta de recuos entre moradias é descrita como o principal motivo de intriga entre vizinhos, e nos tipos dúplex os conflitos são ainda maiores, porque a área p",
+   "nota": "lida: frase e afirmacao na pagina"
+  },
+  {
+   "i": 22,
+   "obra": "Thielke, 2021",
+   "metodo": "leitura",
+   "pagina_pdf": 40,
+   "frase": "Na comparação entre a Vila Dique e o Porto Novo, todas as residências da primeira tinham pátio, e no segundo todas foram entregues com pátio frontal",
+   "nota": "lida: frase e afirmacao na pagina"
+  },
+  {
+   "i": 23,
+   "obra": "Thielke, 2021",
+   "metodo": "valor+manuscrito",
+   "pagina_pdf": 42,
+   "frase": "Cinquenta e três por cento dos moradores da Vila Dique consideraram o pátio ótimo e quarenta por cento bom, enquanto sessenta e sete por cento dos moradores do Porto Novo se declar",
+   "nota": ""
+  },
+  {
+   "i": 24,
+   "obra": "Thielke, 2021",
+   "metodo": "leitura",
+   "pagina_pdf": 42,
+   "frase": "No novo, cabia uma vaga de garagem e um corredor de acesso",
+   "nota": "lida: frase e afirmacao na pagina"
+  },
+  {
+   "i": 25,
+   "obra": "Thielke, 2021",
+   "metodo": "leitura",
+   "pagina_pdf": 42,
+   "frase": "Moradores deixaram de trabalhar com reciclagem, e a fonte registra relatos de que alguns seguiram para o tráfico de drogas",
+   "nota": "lida: frase e afirmacao na pagina"
+  },
+  {
+   "i": 26,
+   "obra": "Rangel et al., 2020",
+   "metodo": "leitura",
+   "pagina_pdf": 9,
+   "frase": "O método de avaliação de áreas de uso comum de Rangel e colaboradores foi aplicado a dez empreendimentos e noventa e seis blocos de um universo de cento e quatro, na região metropo",
+   "nota": "lida: frase e afirmacao na pagina"
+  },
+  {
+   "i": 27,
+   "obra": "Rangel et al., 2020",
+   "metodo": "leitura",
+   "pagina_pdf": 12,
+   "frase": "O instrumento tem vinte e quatro itens distribuídos em calçadas e estacionamento, fachadas e circulação interna dos prédios, e cada manifestação recebe dois índices, o de ocorrênci",
+   "nota": "Quadro 3 p.12 (5+14+5=24 itens); indices p.10"
+  },
+  {
+   "i": 28,
+   "obra": "Rangel et al., 2020",
+   "metodo": "valor+manuscrito",
+   "pagina_pdf": 13,
+   "frase": "Oitenta por cento das fachadas avaliadas não havia recebido manutenção até a inspeção, e oitenta por cento das calçadas tinham a interseção de acesso ao rebaixamento de guia sem a ",
+   "nota": ""
+  },
+  {
+   "i": 29,
+   "obra": "Rangel et al., 2020",
+   "metodo": "valor+manuscrito",
+   "pagina_pdf": 20,
+   "frase": "O instrumento construído pelos pesquisadores pode ser aplicado em três horas e trinta minutos por empreendimento",
+   "nota": ""
+  },
+  {
+   "i": 30,
+   "obra": "Abreu et al., 2025",
+   "metodo": "valor+manuscrito",
+   "pagina_pdf": 6,
+   "frase": "O sistema de benchmarking de construtibilidade de Abreu, Marchiori e Signor foi construído sobre trezentos e noventa e quatro projetos entregues por oitenta e três empresas, o que ",
+   "nota": ""
+  },
+  {
+   "i": 31,
+   "obra": "Abreu et al., 2025",
+   "metodo": "valor+manuscrito",
+   "pagina_pdf": 7,
+   "frase": "O índice global ficou em torno de zero vírgula sete numa escala de zero a um",
+   "nota": ""
+  },
+  {
+   "i": 32,
+   "obra": "Abreu et al., 2025",
+   "metodo": "valor",
+   "pagina_pdf": 15,
+   "frase": "O índice de projeto ficou em zero vírgula seis três seis com pilares e zero vírgula seis oito cinco sem pilares, enquanto o planejamento do canteiro ficou em zero vírgula oito dois",
+   "nota": "valor 0,636,0,685,0,823 na pagina"
+  },
+  {
+   "i": 33,
+   "obra": "Abreu et al., 2025",
+   "metodo": "valor",
+   "pagina_pdf": 15,
+   "frase": "O que ela localiza é onde existe margem de melhoria dentro do processo construtivo, e essa margem está concentrada no projeto, com zero vírgula seis três seis nos processos com pil",
+   "nota": "valor 0,636,0,685,0,823 na pagina"
+  },
+  {
+   "i": 34,
+   "obra": "Abreu et al., 2025",
+   "metodo": "valor",
+   "pagina_pdf": 15,
+   "frase": "O indicador de presença de coordenador de projeto, que a régua pondera como o mais importante do bloco de projeto, ficou em zero vírgula sete nove um, medido em sessenta e sete obs",
+   "nota": "valor 0,79,67,394 na pagina"
+  },
+  {
+   "i": 35,
+   "obra": "Brasil, 2008",
+   "metodo": "norma",
+   "artigo": "art. 2º, § 1º",
+   "frase": "tigar intervenções técnicas nessa etapa, sem demonstrar o efeito da assistência, cuja atuação a lei estende a projeto, acompanhamento, execução, reforma, ampliação e regularização fundiária",
+   "nota": "Lei 11.888/2008, texto do Diário Oficial; sem PDF custodiado"
+  },
+  {
+   "i": 36,
+   "obra": "Cardoso e Lopes, 2022",
+   "metodo": "valor+manuscrito",
+   "pagina_pdf": 5,
+   "frase": "A assistência técnica se constituiu com base em texto de lei e se difundiu pelo engajamento de arquitetos em práticas sem sedimentação crítica, enquanto a assessoria nasceu em São ",
+   "nota": ""
+  },
+  {
+   "i": 37,
+   "obra": "Cardoso e Lopes, 2022",
+   "metodo": "leitura",
+   "pagina_pdf": 13,
+   "frase": "A passagem que resume a diferença é de Silke Kapp, arquiteta e professora da Escola de Arquitetura da Universidade Federal de Minas Gerais, citada pelos autores, e diz que assistên",
+   "nota": "lida: frase e afirmacao na pagina"
+  },
+  {
+   "i": 38,
+   "obra": "Cardoso e Lopes, 2022",
+   "metodo": "leitura",
+   "pagina_pdf": 5,
+   "frase": "O Programa de Assistência Técnica para Moradia Econômica foi formulado no Sindicato dos Arquitetos do Rio Grande do Sul e apresentado em 1977",
+   "nota": "lida: frase e afirmacao na pagina"
+  },
+  {
+   "i": 39,
+   "obra": "Cardoso e Lopes, 2022",
+   "metodo": "leitura",
+   "pagina_pdf": 7,
+   "frase": "A primeira lei municipal é a Lei Complementar 428 de 1999, de Porto Alegre, que segundo os autores ficou no papel",
+   "nota": "lida: frase e afirmacao na pagina"
+  },
+  {
+   "i": 40,
+   "obra": "Cardoso e Lopes, 2022",
+   "metodo": "leitura",
+   "pagina_pdf": 7,
+   "frase": "A matéria entra em normativa federal no Estatuto da Cidade, em 2001, e a Lei 11.888 de 2008 foi construída em processo participativo, com seminários regionais e o encontro nacional",
+   "nota": "lida: frase e afirmacao na pagina"
+  },
+  {
+   "i": 41,
+   "obra": "Balbim et al., 2023",
+   "metodo": "valor+manuscrito",
+   "pagina_pdf": 5,
+   "frase": "Ela define o serviço como assistência pública e gratuita para projeto e construção de habitação de interesse social, abrangendo projeto, acompanhamento e execução da obra, para fam",
+   "nota": ""
+  },
+  {
+   "i": 42,
+   "obra": "Balbim et al., 2023",
+   "metodo": "valor+manuscrito",
+   "pagina_pdf": 5,
+   "frase": "A quarta é a que interessa a quem procura regime de contratação, porque é a única que nomeia prestador escolhido e contratado pelo ente público, e é a que a nota técnica do institu",
+   "nota": ""
+  },
+  {
+   "i": 43,
+   "obra": "Quesada Tavares et al., 2025",
+   "metodo": "leitura",
+   "pagina_pdf": 9,
+   "frase": "E ela define quem pode receber diretamente, que são famílias, cooperativas, associações de moradores ou outros grupos organizados que as representem",
+   "nota": "lida: frase e afirmacao na pagina"
+  },
+  {
+   "i": 44,
+   "obra": "Cardoso e Lopes, 2022",
+   "metodo": "valor",
+   "pagina_pdf": 9,
+   "frase": "Entre 2007 e 2011, o programa Habitação de Interesse Social do FNHIS teve uma ação de prestação de serviços de assistência técnica, e segundo dados do Ministério do Desenvolvimento",
+   "nota": "valor 978,89,33,18 na pagina"
+  },
+  {
+   "i": 45,
+   "obra": "Cardoso e Lopes, 2022",
+   "metodo": "leitura",
+   "pagina_pdf": 19,
+   "frase": "Os autores registram que a lei chega fraca, que passada mais de uma década da promulgação poucas são as experiências consolidadas, e que o texto é sucinto, não é autoaplicável, exi",
+   "nota": "lida: frase e afirmacao na pagina"
+  },
+  {
+   "i": 46,
+   "obra": "Cardoso e Lopes, 2022",
+   "metodo": "valor+manuscrito",
+   "pagina_pdf": 18,
+   "frase": "Segundo a pesquisa do CAU/BR com o Instituto Datafolha de 2015, apenas quinze por cento dos brasileiros que já construíram ou reformaram contrataram arquiteto ou engenheiro, e oite",
+   "nota": ""
+  },
+  {
+   "i": 47,
+   "obra": "Balbim et al., 2023",
+   "metodo": "leitura",
+   "pagina_pdf": 11,
+   "frase": "A razão é de origem, e a nota técnica do Ipea a enuncia sem rodeio, ao registrar que a lei foi proposta pelo Legislativo e não pelo Executivo, e que por isso não há vinculação orça",
+   "nota": "lida: frase e afirmacao na pagina"
+  },
+  {
+   "i": 48,
+   "obra": "Ipea, 2024",
+   "metodo": "valor+manuscrito",
+   "pagina_pdf": 9,
+   "frase": "O relatório de modelagem do mesmo instituto repete a formulação e acrescenta a consequência, que é a dependência de dotações específicas dos três níveis de governo",
+   "nota": ""
+  },
+  {
+   "i": 49,
+   "obra": "Ipea, 2024",
+   "metodo": "leitura",
+   "pagina_pdf": 13,
+   "frase": "A previsão que existe no fundo nacional é condicionada, porque a Lei 11.124 de 2005 assegura a assistência técnica gratuita nos programas do FNHIS respeitadas as disponibilidades o",
+   "nota": "lida: frase e afirmacao na pagina"
+  },
+  {
+   "i": 50,
+   "obra": "Balbim et al., 2023",
+   "metodo": "valor",
+   "pagina_pdf": 8,
+   "frase": "No FNHIS, o Orçamento Geral da União alocou um bilhão de reais no fundo em 2008, e na primeira de duas seleções da modalidade de produção social da moradia foram escolhidos sessent",
+   "nota": "valor 1 bilhao,2,61 na pagina"
+  },
+  {
+   "i": 51,
+   "obra": "Balbim et al., 2023",
+   "metodo": "leitura",
+   "pagina_pdf": 9,
+   "frase": "A assistência técnica, dentro desse desenho, teve baixa execução mesmo em relação aos parcos recursos destinados àquela modalidade",
+   "nota": "lida: frase e afirmacao na pagina"
+  },
+  {
+   "i": 52,
+   "obra": "Balbim et al., 2023",
+   "metodo": "leitura",
+   "pagina_pdf": 9,
+   "frase": "E o programa que substituiu as modalidades de produção social, o Casa Verde e Amarela, simplesmente as extinguiu como política nacional",
+   "nota": "lida: frase e afirmacao na pagina"
+  },
+  {
+   "i": 53,
+   "obra": "Balbim et al., 2023",
+   "metodo": "leitura",
+   "pagina_pdf": 9,
+   "frase": "O programa de regularização fundiária e melhoria habitacional criado em seguida, com recursos do fundo de desenvolvimento social e a novidade dos kits de valor predefinido, não hav",
+   "nota": "lida: frase e afirmacao na pagina"
+  },
+  {
+   "i": 54,
+   "obra": "Ipea, 2024",
+   "metodo": "leitura",
+   "pagina_pdf": 15,
+   "frase": "Em 2015 o CAU abriu chamada pública de apoio institucional, recebeu vinte e oito propostas, destinou cento e cinquenta mil reais e selecionou quatro projetos",
+   "nota": "lida: frase e afirmacao na pagina"
+  },
+  {
+   "i": 55,
+   "obra": "Ipea, 2024",
+   "metodo": "valor+manuscrito",
+   "pagina_pdf": 9,
+   "frase": "No planejamento orçamentário de 2016, para o exercício seguinte, o conselho determinou que no mínimo dois por cento do total dos recursos oriundos das receitas de arrecadação, dedu",
+   "nota": ""
+  },
+  {
+   "i": 56,
+   "obra": "Ipea, 2024",
+   "metodo": "valor",
+   "pagina_pdf": 15,
+   "frase": "Oito anos depois do início desse movimento, o sistema havia atingido vinte e três milhões de reais de investimento entre 2015 e 2022, distribuídos em todos os estados, dos quais ce",
+   "nota": "valor 8,23 milhoes,4 milhoes na pagina"
+  },
+  {
+   "i": 57,
+   "obra": "Quesada Tavares et al., 2025",
+   "metodo": "valor",
+   "pagina_pdf": 8,
+   "frase": "Em 2019 os dois por cento programados atingiriam dez milhões de reais, mas em algumas unidades federativas nenhum dos recursos destinados foi aplicado e em outras o valor aplicado ",
+   "nota": "valor 2,10 milhoes,70 na pagina"
+  },
+  {
+   "i": 58,
+   "obra": "Quesada Tavares et al., 2025",
+   "metodo": "leitura",
+   "pagina_pdf": 8,
+   "frase": "Até 2019, dez estados ainda não haviam apresentado editais",
+   "nota": "lida: frase e afirmacao na pagina"
+  },
+  {
+   "i": 59,
+   "obra": "Balbim et al., 2023",
+   "metodo": "valor",
+   "pagina_pdf": 6,
+   "frase": "Vinte e três milhões de reais em oito anos, para um país com mais de vinte e quatro milhões de domicílios urbanos com ao menos um componente de precariedade, o que corresponde a tr",
+   "nota": "valor 23 milhoes,8,24 milhoes na pagina"
+  },
+  {
+   "i": 60,
+   "obra": "Ipea, 2024",
+   "metodo": "leitura",
+   "pagina_pdf": 9,
+   "frase": "Não é uma crítica ao conselho, que financia fora do seu papel institucional declarado",
+   "nota": "lida: frase e afirmacao na pagina"
+  },
+  {
+   "i": 61,
+   "obra": "Andrade e Meyer, 2025",
+   "metodo": "leitura",
+   "pagina_pdf": 8,
+   "frase": "É a medida de quanto o arranjo atual é pequeno diante do problema que ele se propõe a enfrentar, e os próprios autores do artigo que examina a lei dizem que as ações do conselho nã",
+   "nota": "lida: frase e afirmacao na pagina"
+  },
+  {
+   "i": 62,
+   "obra": "Quesada Tavares et al., 2025",
+   "metodo": "leitura",
+   "pagina_pdf": 9,
+   "frase": "Podem prestar o serviço profissionais que atuem como funcionários públicos, membros de sindicatos e associações, organizações não governamentais, universidades, ou de forma autônom",
+   "nota": "lida: frase e afirmacao na pagina"
+  },
+  {
+   "i": 63,
+   "obra": "Quesada Tavares et al., 2025",
+   "metodo": "leitura",
+   "pagina_pdf": 17,
+   "frase": "O desenvolvimento da obra se dá por licitação, credenciamento, convênio, concurso ou contratação, ou por doações de empresas privadas em moeda, material ou mão de obra",
+   "nota": "lida: frase e afirmacao na pagina"
+  },
+  {
+   "i": 64,
+   "obra": "Quesada Tavares et al., 2025",
+   "metodo": "leitura",
+   "pagina_pdf": 17,
+   "frase": "O mesmo estudo registra que quem se dedica ao tema está vinculado a alguma instituição, e é ela que paga o salário",
+   "nota": "lida: frase e afirmacao na pagina"
+  },
+  {
+   "i": 65,
+   "obra": "Ipea, 2024",
+   "metodo": "leitura",
+   "pagina_pdf": 59,
+   "frase": "O instrumento que o poder público usa para repassar a entidades é o edital de fomento, sob o regime jurídico das organizações da sociedade civil, que é a Lei 13.019 de 2014 e o dec",
+   "nota": "lida: frase e afirmacao na pagina"
+  },
+  {
+   "i": 66,
+   "obra": "Ipea, 2024",
+   "metodo": "leitura",
+   "pagina_pdf": 59,
+   "frase": "E aqui aparece uma dificuldade que o relatório mede sem eufemismo, que é a dificuldade dos profissionais em acessar os recursos disponibilizados pelo conselho na modalidade de edit",
+   "nota": "lida: frase e afirmacao na pagina"
+  },
+  {
+   "i": 67,
+   "obra": "Ipea, 2024",
+   "metodo": "leitura",
+   "pagina_pdf": 61,
+   "frase": "O mesmo relatório trata como controversa a criação de banco de credenciamento de profissionais e empresas, e recomenda que, se feita, não configure nenhuma forma de qualificação ou",
+   "nota": "lida: frase e afirmacao na pagina"
+  },
+  {
+   "i": 68,
+   "obra": "Souza, 2020",
+   "metodo": "leitura",
+   "pagina_pdf": 5,
+   "frase": "Salvador aprovou em 2016 dispositivo que manda prestar assistência técnica e jurídica gratuita a pessoas e entidades comprovadamente pobres, diretamente ou mediante convênio com in",
+   "nota": "lida: frase e afirmacao na pagina"
+  },
+  {
+   "i": 69,
+   "obra": "Souza, 2020",
+   "metodo": "leitura",
+   "pagina_pdf": 6,
+   "frase": "Campinas prevê convênios com a companhia habitacional e com conselhos profissionais e entidades ligadas à arquitetura e à engenharia civil",
+   "nota": "lida: frase e afirmacao na pagina"
+  },
+  {
+   "i": 70,
+   "obra": "Souza, 2020",
+   "metodo": "leitura",
+   "pagina_pdf": 7,
+   "frase": "Em Uberlândia, o instrumento não foi lei nova, foi termo de ajustamento de conduta firmado entre o ministério público, a prefeitura e o conselho estadual de habitação e urbanismo",
+   "nota": "lida: frase e afirmacao na pagina"
+  },
+  {
+   "i": 71,
+   "obra": "Ipea, 2024",
+   "metodo": "valor+manuscrito",
+   "pagina_pdf": 11,
+   "frase": "O relatório do Ipea diz expressamente que o conselho não é ator executor de obras e que onze ações de execução são apoiadas apenas indiretamente",
+   "nota": ""
+  },
+  {
+   "i": 72,
+   "obra": "Ipea, 2024",
+   "metodo": "valor+manuscrito",
+   "pagina_pdf": 11,
+   "frase": "O relatório do Ipea diz expressamente que o conselho não é ator executor de obras e que onze ações de execução são apoiadas apenas indiretamente (Ipea, 2024), e classifica parte da",
+   "nota": ""
+  },
+  {
+   "i": 73,
+   "obra": "Ipea, 2024",
+   "metodo": "leitura",
+   "pagina_pdf": 62,
+   "frase": "O espaço que o conselho ocupa, diz o relatório, é o que os entes subnacionais dificilmente conseguem realizar, em especial a elaboração de projetos",
+   "nota": "lida: frase e afirmacao na pagina"
+  },
+  {
+   "i": 74,
+   "obra": "Ipea, 2024",
+   "metodo": "leitura",
+   "pagina_pdf": 72,
+   "frase": "É a descrição de um arranjo em que o órgão que financia não tem mandato para executar, e o ente que tem mandato depende de dotação anual para executar",
+   "nota": "lida: frase e afirmacao na pagina"
+  },
+  {
+   "i": 75,
+   "obra": "Bastos, 2023",
+   "metodo": "leitura",
+   "pagina_pdf": 107,
+   "frase": "O Edital 006/2020 do conselho de São Paulo abriu dois lotes, com valor máximo de duzentos e três mil reais por proposta, e exigiu que cada proponente contratasse trinta arquitetos ",
+   "nota": "lida: frase e afirmacao na pagina"
+  },
+  {
+   "i": 76,
+   "obra": "Bastos, 2023",
+   "metodo": "leitura",
+   "pagina_pdf": 166,
+   "frase": "O contrato que a autora analisou girou em torno de duzentos e dois mil reais, o prazo era de cinco meses e três quartos do valor foram pagos aos arquitetos",
+   "nota": "lida: frase e afirmacao na pagina"
+  },
+  {
+   "i": 77,
+   "obra": "Bastos, 2023",
+   "metodo": "leitura",
+   "pagina_pdf": 173,
+   "frase": "A equipe atendeu cinquenta e oito famílias de um núcleo em Campinas, o que corresponde a cinco vírgula oitenta e quatro por cento das famílias estimadas na comunidade",
+   "nota": "lida: frase e afirmacao na pagina"
+  },
+  {
+   "i": 78,
+   "obra": "Bastos, 2023",
+   "metodo": "derivacao",
+   "pagina_pdf": 173,
+   "frase": "Duzentos e dois mil reais divididos por cinquenta e oito famílias dão cerca de três mil quatrocentos e oitenta e três reais por família",
+   "nota": "conta do autor: 202.000/58=3.483; contrato 202 mil p.166, 58 familias p.173; nao impresso na fonte"
+  },
+  {
+   "i": 79,
+   "obra": "Bastos, 2023",
+   "metodo": "leitura",
+   "pagina_pdf": 166,
+   "frase": "O cronograma de cinco meses não deu margem a diagnóstico prévio amplo, a equipe era recém-formada e nenhum dos profissionais tinha prática anterior em assistência técnica, nove dos",
+   "nota": "lida: frase e afirmacao na pagina"
+  },
+  {
+   "i": 80,
+   "obra": "Scotton et al., 2021",
+   "metodo": "leitura",
+   "pagina_pdf": 3,
+   "frase": "Ao descrever as iniciativas de assessoria que estudou, um dos trabalhos registra que essas iniciativas são independentes e pontuais, que apesar de terem como base a Lei 11.888 na m",
+   "nota": "lida: frase e afirmacao na pagina"
+  },
+  {
+   "i": 81,
+   "obra": "Scotton et al., 2021",
+   "metodo": "leitura",
+   "pagina_pdf": 6,
+   "frase": "Houve cooperação técnica entre a prefeitura de São Leopoldo, a universidade por meio do seu escritório modelo e o instituto de arquitetos, com quatro arquitetos conduzindo o proces",
+   "nota": "lida: frase e afirmacao na pagina"
+  },
+  {
+   "i": 82,
+   "obra": "Scotton et al., 2021",
+   "metodo": "leitura",
+   "pagina_pdf": 6,
+   "frase": "Houve cooperação técnica entre a prefeitura de São Leopoldo, a universidade por meio do seu escritório modelo e o instituto de arquitetos, com quatro arquitetos conduzindo o proces",
+   "nota": "lida: frase e afirmacao na pagina"
+  },
+  {
+   "i": 83,
+   "obra": "Scotton et al., 2021",
+   "metodo": "leitura",
+   "pagina_pdf": 10,
+   "frase": "O que não houve foi financiamento para as casas, e o texto registra que não foi viabilizado nenhum tipo de financiamento para a construção dos projetos das habitações, de modo que ",
+   "nota": "lida: frase e afirmacao na pagina"
+  },
+  {
+   "i": 84,
+   "obra": "Azevedo et al., 2025",
+   "metodo": "leitura",
+   "pagina_pdf": 2,
+   "frase": "Um escritório modelo firmou convênio com a defensoria pública estadual para prestar serviço gratuito a núcleos familiares que recebem até três salários mínimos e que já são atendid",
+   "nota": "lida: frase e afirmacao na pagina"
+  },
+  {
+   "i": 85,
+   "obra": "Azevedo et al., 2025",
+   "metodo": "leitura",
+   "pagina_pdf": 6,
+   "frase": "A equipe era de duas professoras e dois alunos de graduação, o serviço durou quatro meses e atendeu uma família, com documentação técnica para instruir ação de usucapião",
+   "nota": "duas professoras+dois alunos p.5; quatro meses p.6; atendida 1 familia"
+  },
+  {
+   "i": 86,
+   "obra": "Azevedo et al., 2025",
+   "metodo": "leitura",
+   "pagina_pdf": 7,
+   "frase": "O limite está declarado pelos próprios autores, que registram a escassez de bolsas e a necessidade de equipe maior e contínua, além do transporte insuficiente que posterga atividad",
+   "nota": "lida: frase e afirmacao na pagina"
+  },
+  {
+   "i": 87,
+   "obra": "Viana et al., 2024",
+   "metodo": "leitura",
+   "pagina_pdf": 10,
+   "frase": "Em estudo sobre a região metropolitana de Aracaju, os entrevistados afirmaram desconhecer programas formais de assistência técnica para projeto ou execução de habitação de interess",
+   "nota": "lida: frase e afirmacao na pagina"
+  },
+  {
+   "i": 88,
+   "obra": "Viana et al., 2024",
+   "metodo": "leitura",
+   "pagina_pdf": 8,
+   "frase": "O que a administração faz de rotina em relação à autoconstrução é controle e fiscalização",
+   "nota": "lida: frase e afirmacao na pagina"
+  },
+  {
+   "i": 89,
+   "obra": "Viana et al., 2024",
+   "metodo": "leitura",
+   "pagina_pdf": 9,
+   "frase": "O programa federal que previa assistência técnica para melhorias, o Cartão Reforma, foi revogado",
+   "nota": "lida: frase e afirmacao na pagina"
+  },
+  {
+   "i": 90,
+   "obra": "Viana et al., 2024",
+   "metodo": "valor",
+   "pagina_pdf": 9,
+   "frase": "O programa federal que previa assistência técnica para melhorias, o Cartão Reforma, foi revogado (Viana et al., 2024), e o único arranjo municipal que o estudo encontra com número ",
+   "nota": "valor 10000,20,53 na pagina"
+  },
+  {
+   "i": 91,
+   "obra": "Quesada Tavares et al., 2025",
+   "metodo": "leitura",
+   "pagina_pdf": 18,
+   "frase": "O mutirão e a autoconstrução reduzem custo e já estão presentes na realidade da população de baixa renda, e o mesmo estudo que o registra aponta o risco, que é a qualificação da mã",
+   "nota": "lida: frase e afirmacao na pagina"
+  },
+  {
+   "i": 92,
+   "obra": "Quesada Tavares et al., 2025",
+   "metodo": "leitura",
+   "pagina_pdf": 13,
+   "frase": "A participação do morador na execução, e não apenas no ajuste de projeto, é tratada como problema de segurança física dos envolvidos",
+   "nota": "lida: frase e afirmacao na pagina"
+  },
+  {
+   "i": 93,
+   "obra": "Quesada Tavares et al., 2025",
+   "metodo": "leitura",
+   "pagina_pdf": 18,
+   "frase": "O que o estudo propõe em resposta não é retirar o mutirão, e sim capacitar a mão de obra dos moradores interessados e permitir contratação temporária dessa população pelos programa",
+   "nota": "lida: frase e afirmacao na pagina"
+  },
+  {
+   "i": 94,
+   "obra": "Quesada Tavares et al., 2025",
+   "metodo": "leitura",
+   "pagina_pdf": 18,
+   "frase": "É mão de obra disponível, e o risco que a fonte nomeia é justamente o de não haver quem responda tecnicamente por ela, o que é a razão declarada da proposta de capacitar e de contr",
+   "nota": "lida: frase e afirmacao na pagina"
+  },
+  {
+   "i": 95,
+   "obra": "Barros, 2012",
+   "metodo": "leitura",
+   "pagina_pdf": 37,
+   "frase": "A graduação em arquitetura da Faculdade de Arquitetura e Urbanismo da Universidade de São Paulo tem seis mil seiscentas e trinta horas",
+   "nota": "lida: frase e afirmacao na pagina"
+  },
+  {
+   "i": 96,
+   "obra": "Barros, 2012",
+   "metodo": "leitura",
+   "pagina_pdf": 282,
+   "frase": "Na disciplina de canteiro, trinta dos trinta e um egressos que responderam ao questionário relataram ter executado atividade com as próprias mãos durante o curso, noventa e seis ví",
+   "nota": "lida: frase e afirmacao na pagina"
+  },
+  {
+   "i": 97,
+   "obra": "Barros, 2012",
+   "metodo": "leitura",
+   "pagina_pdf": 333,
+   "frase": "Na atuação profissional a proporção se inverte, e o autor registra que as atividades de operação foram realizadas por quinze a vinte por cento dos egressos, com elevar alvenaria em",
+   "nota": "lida: frase e afirmacao na pagina"
+  },
+  {
+   "i": 98,
+   "obra": "Barros, 2012",
+   "metodo": "leitura",
+   "pagina_pdf": 52,
+   "frase": "O autor localizou onze cursos com espaço de experimentação construtiva entre cento e trinta cursos de arquitetura no país, dado de dois mil e um, e onze faculdades com canteiro exp",
+   "nota": "lida: frase e afirmacao na pagina"
+  },
+  {
+   "i": 99,
+   "obra": "Barros, 2012",
+   "metodo": "leitura",
+   "pagina_pdf": 682,
+   "frase": "Um egresso declarou, e o autor registrou sem contestar, que na Faculdade o canteiro é real apenas nas relações com os materiais e não nas relações humanas",
+   "nota": "lida: frase e afirmacao na pagina"
+  },
+  {
+   "i": 100,
+   "obra": "Balbim et al., 2023",
+   "metodo": "leitura",
+   "pagina_pdf": 12,
+   "frase": "A nota técnica do Ipea lista, entre as causas críticas do problema, que o processo de formação de arquitetos, engenheiros, assistentes sociais e outros profissionais não contempla ",
+   "nota": "lida: frase e afirmacao na pagina"
+  },
+  {
+   "i": 101,
+   "obra": "Quesada Tavares et al., 2025",
+   "metodo": "leitura",
+   "pagina_pdf": 20,
+   "frase": "O estudo que entrevistou agentes do campo registra que o foco da capacitação em projeto e gestão de obra está voltado ao contratante de média e alta renda, e que a formação não pre",
+   "nota": "lida: frase e afirmacao na pagina"
+  },
+  {
+   "i": 102,
+   "obra": "Quesada Tavares et al., 2025",
+   "metodo": "leitura",
+   "pagina_pdf": 21,
+   "frase": "A proposição desse mesmo estudo é curricular e nomeada, com gestão e captação de recursos, orçamento e gestão de obras de baixo custo, regularização de ocupações, aspectos contratu",
+   "nota": "lida: frase e afirmacao na pagina"
+  },
+  {
+   "i": 103,
+   "obra": "Ipea, 2024",
+   "metodo": "leitura",
+   "pagina_pdf": 72,
+   "frase": "O relatório do Ipea vai além do currículo e propõe o que chama de programa sustentável de residências em assistência técnica, aos moldes do modelo da medicina",
+   "nota": "lida: frase e afirmacao na pagina"
+  },
+  {
+   "i": 104,
+   "obra": "Azevedo et al., 2025",
+   "metodo": "leitura",
+   "pagina_pdf": 4,
+   "frase": "O escritório modelo firmou convênio com a defensoria pública estadual, recebeu a demanda por ofício e emitiu documentação técnica para instruir ação de usucapião de uma família, em",
+   "nota": "lida: frase e afirmacao na pagina"
+  },
+  {
+   "i": 105,
+   "obra": "Maricato, 2000",
+   "metodo": "valor",
+   "pagina_pdf": 4,
+   "frase": "Em 2000, dos quase cento e setenta milhões de habitantes do país, aproximadamente trinta por cento moravam em nove metrópoles",
+   "nota": "valor 170 milhoes,30,9 na pagina"
+  },
+  {
+   "i": 106,
+   "obra": "Maricato, 2011",
+   "metodo": "valor",
+   "pagina_pdf": 11,
+   "frase": "Em 2000, dos quase cento e setenta milhões de habitantes do país, aproximadamente trinta por cento moravam em nove metrópoles (Maricato, 2000), e as metrópoles concentravam cinquen",
+   "nota": "valor 170 milhoes,30,9 na pagina"
+  },
+  {
+   "i": 107,
+   "obra": "Santos, 2009",
+   "metodo": "valor",
+   "pagina_pdf": 43,
+   "frase": "Em Montes Claros, os domicílios em assentamentos passaram de trezentos e dezesseis em mil novecentos e setenta e sete para três mil e vinte e oito em dois mil e seis",
+   "nota": "valor 316,1977,3028 na pagina"
+  },
+  {
+   "i": 108,
+   "obra": "Santos, 2009",
+   "metodo": "valor",
+   "pagina_pdf": 43,
+   "frase": "Em Montes Claros, os domicílios em assentamentos passaram de trezentos e dezesseis em mil novecentos e setenta e sete para três mil e vinte e oito em dois mil e seis (Santos, 2009)",
+   "nota": "valor 316,1977,3028 na pagina"
+  },
+  {
+   "i": 109,
+   "obra": "Santos, 2009",
+   "metodo": "valor+manuscrito",
+   "pagina_pdf": 43,
+   "frase": "O adensamento excessivo, com três ou mais pessoas por dormitório, atingia outros cinquenta e cinco por cento das residências",
+   "nota": ""
+  },
+  {
+   "i": 110,
+   "obra": "Rolnik, 1999",
+   "metodo": "valor+manuscrito",
+   "pagina_pdf": 8,
+   "frase": "Rolnik mediu a exclusão no Estado de São Paulo e encontrou vinte e cinco dos vinte e oito municípios mais excluídos com os piores indicadores de violência, e quatorze dos vinte e u",
+   "nota": ""
+  },
+  {
+   "i": 111,
+   "obra": "Rolnik, 1999",
+   "metodo": "valor+manuscrito",
+   "pagina_pdf": 3,
+   "frase": "Encontrou também que seis das dez cidades com maior valor adicionado per capita no estado estão entre as de mais baixo percentual de domicílios em situação adequada",
+   "nota": ""
+  },
+  {
+   "i": 112,
+   "obra": "Rolnik, 1999",
+   "metodo": "valor+manuscrito",
+   "pagina_pdf": 3,
+   "frase": "Encontrou também que seis das dez cidades com maior valor adicionado per capita no estado estão entre as de mais baixo percentual de domicílios em situação adequada (Rolnik, 1999),",
+   "nota": ""
+  },
+  {
+   "i": 113,
+   "obra": "Rolnik, 1999",
+   "metodo": "valor+manuscrito",
+   "pagina_pdf": 3,
+   "frase": "Em Diadema, o Plano Diretor de 1973 destinou mais de dois terços das terras mais bem urbanizadas a uso industrial",
+   "nota": ""
+  },
+  {
+   "i": 114,
+   "obra": "Balbim et al., 2023",
+   "metodo": "leitura",
+   "pagina_pdf": 6,
+   "frase": "A superação das inadequações por meio de melhorias habitacionais corresponde, segundo a nota técnica do Ipea, à única solução factível em termos financeiros e socioambientais",
+   "nota": "lida: frase e afirmacao na pagina"
+  },
+  {
+   "i": 115,
+   "obra": "Balbim et al., 2023",
+   "metodo": "valor",
+   "pagina_pdf": 7,
+   "frase": "A superação das inadequações por meio de melhorias habitacionais corresponde, segundo a nota técnica do Ipea, à única solução factível em termos financeiros e socioambientais (Balb",
+   "nota": "valor 75,5,24,2 na pagina"
+  },
+  {
+   "i": 116,
+   "obra": "Balbim et al., 2023",
+   "metodo": "leitura",
+   "pagina_pdf": 19,
+   "frase": "Os municípios são os prioritários, com papéis que vão do diagnóstico e dimensionamento da demanda à seleção de beneficiários, instituição de zonas especiais de interesse social, re",
+   "nota": "lida: frase e afirmacao na pagina"
+  },
+  {
+   "i": 117,
+   "obra": "Balbim et al., 2023",
+   "metodo": "leitura",
+   "pagina_pdf": 19,
+   "frase": "Os estados aparecem como fomentadores e como fonte de ações subsidiárias, incluindo bancos de materiais, em modelos de parceria interfederativa",
+   "nota": "lida: frase e afirmacao na pagina"
+  },
+  {
+   "i": 118,
+   "obra": "Balbim et al., 2023",
+   "metodo": "leitura",
+   "pagina_pdf": 19,
+   "frase": "As assessorias técnicas organizadas como entidades sem fins lucrativos são estimuladas como formato, e em estados como São Paulo elas representam o principal instrumento organizaci",
+   "nota": "lida: frase e afirmacao na pagina"
+  },
+  {
+   "i": 119,
+   "obra": "Balbim et al., 2023",
+   "metodo": "leitura",
+   "pagina_pdf": 16,
+   "frase": "A nota técnica diagnostica a instituição de políticas de governo em vez de políticas de Estado, e associa isso diretamente à descontinuidade",
+   "nota": "lida p.16: descontinuidade e falta de institucionalizacao"
+  },
+  {
+   "i": 120,
+   "obra": "Balbim et al., 2023",
+   "metodo": "leitura",
+   "pagina_pdf": 21,
+   "frase": "Das recomendações que faz para o poder público, a que cabe registrar aqui é a adesão do Legislativo à pauta, na proposição e aprovação de legislações estaduais, e a adaptação do mo",
+   "nota": "lida: frase e afirmacao na pagina"
+  },
+  {
+   "i": 121,
+   "obra": "Balbim et al., 2023",
+   "metodo": "leitura",
+   "pagina_pdf": 22,
+   "frase": "A nota propõe tratar melhorias habitacionais como política guarda-chuva que abranja políticas sociais, econômicas, ambientais, educacionais e de saúde, com planejamento matricial e",
+   "nota": "lida: frase e afirmacao na pagina"
+  },
+  {
+   "i": 122,
+   "obra": "Sombrio, 2025",
+   "metodo": "sintese",
+   "pagina_pdf": 87,
+   "frase": "O repertório é territorial e administrativo, com diagnóstico por região a partir da pesquisa domiciliar, tipologias de solução padronizadas, catálogo de kits com orçamento fechado,",
+   "nota": "p.87: kits com projetos e orcamentos detalhados em catalogo que diferencia valores por estados e regioes; eixo solucao-padrao p.197"
+  },
+  {
+   "i": 123,
+   "obra": "Sombrio, 2025",
+   "metodo": "leitura",
+   "pagina_pdf": 23,
+   "frase": "A autora registra o limite do próprio objeto, que é o de uma experiência com cento e cinquenta e uma famílias em sete anos dentro de um universo de duzentos e cinco mil moradias co",
+   "nota": "lida: frase e afirmacao na pagina"
+  },
+  {
+   "i": 124,
+   "obra": "Andrade e Meyer, 2025",
+   "metodo": "valor+manuscrito",
+   "pagina_pdf": 8,
+   "frase": "Um artigo apresentado no Encontro Nacional da Associação Nacional de Pós-graduação e Pesquisa em Planejamento Urbano e Regional propõe a estruturação e institucionalização de um si",
+   "nota": ""
+  },
+  {
+   "i": 125,
+   "obra": "Viana et al., 2024",
+   "metodo": "valor",
+   "pagina_pdf": 9,
+   "frase": "O programa municipal de melhorias de Aracaju beneficiou cinquenta e três famílias com doação de materiais até dez mil reais por família",
+   "nota": "valor 53,10000 na pagina"
+  },
+  {
+   "i": 126,
+   "obra": "Bastos, 2023",
+   "metodo": "leitura",
+   "pagina_pdf": 173,
+   "frase": "O projeto da Vila Brandina atendeu cinquenta e oito famílias, cinco vírgula oitenta e quatro por cento da comunidade estimada",
+   "nota": "lida: frase e afirmacao na pagina"
+  },
+  {
+   "i": 127,
+   "obra": "Sombrio, 2025",
+   "metodo": "leitura",
+   "pagina_pdf": 23,
+   "frase": "O programa de melhorias da companhia do Distrito Federal atendeu cento e cinquenta e uma famílias entre 2015 e 2022",
+   "nota": "lida: frase e afirmacao na pagina"
+  },
+  {
+   "i": 128,
+   "obra": "Costa, 2026",
+   "metodo": "leitura",
+   "pagina_pdf": 63,
+   "frase": "O projeto ATHOS atendeu nove famílias em 2024, seis com projeto de nova habitação e três com projeto de melhoria",
+   "nota": "lida: frase e afirmacao na pagina"
+  },
+  {
+   "i": 129,
+   "obra": "Bastos, 2023",
+   "metodo": "leitura",
+   "pagina_pdf": 107,
+   "frase": "A contratação e a remuneração têm um caso documentado do começo ao fim, e ele é o da Vila Brandina, com valor de contrato, prazo, carga horária, remuneração por profissional e núme",
+   "nota": "lida: frase e afirmacao na pagina"
+  },
+  {
+   "i": 130,
+   "obra": "Sombrio, 2025",
+   "metodo": "leitura",
+   "pagina_pdf": 174,
+   "frase": "O cômodo isolado, na figura 65, fica em vinte e sete mil oitocentos e vinte e oito reais e quarenta e cinco centavos",
+   "nota": "lida: frase e afirmacao na pagina"
+  },
+  {
+   "i": 131,
+   "obra": "Costa, 2026",
+   "metodo": "leitura",
+   "pagina_pdf": 70,
+   "frase": "A dissertação sobre o projeto ATHOS acompanhou a operação em Sobradinho por observação participante, com classificação dos atendimentos por tipo de intervenção, caderno executivo, ",
+   "nota": "lida: frase e afirmacao na pagina"
+  },
+  {
+   "i": 132,
+   "obra": "Scotton et al., 2021",
+   "metodo": "leitura",
+   "pagina_pdf": 9,
+   "frase": "A equipe que trabalhou com catadores de resíduos considerou garrafas plásticas, madeira e telhas metálicas recolhidas pelos próprios moradores entre as alternativas de baixo custo ",
+   "nota": "lida: frase e afirmacao na pagina"
+  },
+  {
+   "i": 133,
+   "obra": "Garrefa et al., 2021",
+   "metodo": "leitura",
+   "pagina_pdf": 14,
+   "frase": "A pesquisa de Uberlândia relaciona superaquecimento, impermeabilização do solo e vulnerabilidade construtiva ao agravamento do clima",
+   "nota": "lida: frase e afirmacao na pagina"
+  },
+  {
+   "i": 134,
+   "obra": "Correia, 2010",
+   "metodo": "leitura",
+   "pagina_pdf": 131,
+   "frase": "A pesquisa de Uberlândia relaciona superaquecimento, impermeabilização do solo e vulnerabilidade construtiva ao agravamento do clima (Garrefa et al., 2021), a medição do Varjão med",
+   "nota": "lida: frase e afirmacao na pagina"
+  },
+  {
+   "i": 135,
+   "obra": "Costa, 2026",
+   "metodo": "sintese",
+   "pagina_pdf": 79,
+   "frase": "A pesquisa de Uberlândia relaciona superaquecimento, impermeabilização do solo e vulnerabilidade construtiva ao agravamento do clima (Garrefa et al., 2021), a medição do Varjão med",
+   "nota": "sintese sobre ATHOS: umidade/ventilacao p.79 e 81"
+  },
+  {
+   "i": 136,
+   "obra": "Oliveira e Villa, 2024; Garrefa et al., 2021",
+   "metodo": "leitura",
+   "pagina_pdf": 13,
+   "frase": "Em Uberlândia, vinte de vinte casas de um conjunto e dezenove de vinte do outro passaram por reforma sem assistência técnica, e em outro conjunto da mesma cidade noventa e três por",
+   "nota": "lida: frase e afirmacao na pagina"
+  },
+  {
+   "i": 137,
+   "obra": "Monteiro e Miron, 2018",
+   "metodo": "leitura",
+   "pagina_pdf": 9,
+   "frase": "Em Porto Alegre, oitenta e quatro, noventa e oito e noventa e cinco por cento dos imóveis haviam sido modificados pelos moradores",
+   "nota": "lida: frase e afirmacao na pagina"
+  },
+  {
+   "i": 138,
+   "obra": "Abreu et al., 2025",
+   "metodo": "valor",
+   "pagina_pdf": 15,
+   "frase": "O instrumento de construtibilidade, que mede facilidade de construir e não qualidade da moradia, põe o projeto em zero vírgula seis três seis nos processos com pilares e zero vírgu",
+   "nota": "valor 0,636,0,685,0,823 na pagina"
+  },
+  {
+   "i": 139,
+   "obra": "Correia, 2010",
+   "metodo": "leitura",
+   "pagina_pdf": 131,
+   "frase": "O mutirão que Correia mediu, acompanhado por professores universitários, teve desempenho térmico mais estável que a autoconstrução isolada",
+   "nota": "lida: frase e afirmacao na pagina"
+  },
+  {
+   "i": 140,
+   "obra": "Cardoso e Lopes, 2022",
+   "metodo": "valor",
+   "pagina_pdf": 9,
+   "frase": "A ação federal de assistência técnica de 2007 a 2011 contratou novecentas e setenta e oito propostas e concluiu dezoito por cento delas",
+   "nota": "valor 978,18 na pagina"
+  },
+  {
+   "i": 141,
+   "obra": "Balbim et al., 2023",
+   "metodo": "valor+manuscrito",
+   "pagina_pdf": 6,
+   "frase": "A ação federal de assistência técnica de 2007 a 2011 contratou novecentas e setenta e oito propostas e concluiu dezoito por cento delas (Cardoso e Lopes, 2022), e que parte da razã",
+   "nota": ""
+  },
+  {
+   "i": 142,
+   "obra": "Ipea, 2024",
+   "metodo": "valor+manuscrito",
+   "pagina_pdf": 11,
+   "frase": "A ação federal de assistência técnica de 2007 a 2011 contratou novecentas e setenta e oito propostas e concluiu dezoito por cento delas (Cardoso e Lopes, 2022), e que parte da razã",
+   "nota": ""
+  },
+  {
+   "i": 143,
+   "obra": "Scotton et al., 2021",
+   "metodo": "leitura",
+   "pagina_pdf": 3,
+   "frase": "As iniciativas que aquele estudo acompanhou são independentes e pontuais e, na maioria das vezes, não contam com recursos públicos",
+   "nota": "lida: frase e afirmacao na pagina"
+  },
+  {
+   "i": 144,
+   "obra": "Quesada Tavares et al., 2025",
+   "metodo": "leitura",
+   "pagina_pdf": 13,
+   "frase": "Autoriza afirmar que a fragilidade está no mutirão executado sem acompanhamento definido e sem responsabilidade técnica estabelecida, e não no mutirão como modalidade construtiva, ",
+   "nota": "lida: frase e afirmacao na pagina"
+  },
+  {
+   "i": 145,
+   "obra": "Correia, 2010",
+   "metodo": "juizo",
+   "pagina_pdf": 131,
+   "frase": "e o mutirão que Correia mediu, acompanhado por professores universitários, teve desempenho térmico mais estável que a autoconstrução isolada",
+   "nota": "conclusoes p.131: mutirao com desempenho mais constante que autoconstrucao"
+  },
+  {
+   "i": 146,
+   "obra": "Brasil, 2008",
+   "metodo": "norma",
+   "artigo": "art. 2º, caput, e art. 3º",
+   "frase": "rquiteto ao lado do pobre. É o nome de um serviço gratuito que a lei instituiu em 2008 para famílias de até três salários mínimos, que declarou permanente e previu apoio financeiro da União",
+   "nota": "Lei 11.888/2008, texto do Diário Oficial; sem PDF custodiado"
+  },
+  {
+   "i": 147,
+   "obra": "Cardoso e Lopes, 2022",
+   "metodo": "valor+manuscrito",
+   "pagina_pdf": 9,
+   "frase": "cuja ação federal de 2007 a 2011 concluiu dezoito por cento do que contratou",
+   "nota": "pag.9: programa 2007-2011, 978 propostas, 18% concluidas"
+  },
+  {
+   "i": 148,
+   "obra": "Brasil, 2008",
+   "metodo": "norma",
+   "artigo": "art. 2º, § 1º",
+   "frase": "dezoito por cento do que contratou (Cardoso e Lopes, 2022) e cuja atuação a lei estende a projeto, acompanhamento e execução de obras, além de reforma, ampliação ou regularização fundiária",
+   "nota": "Lei 11.888/2008, texto do Diário Oficial; sem PDF custodiado"
+  },
+  {
+   "i": 149,
+   "obra": "Cardoso e Lopes, 2022",
+   "metodo": "valor+manuscrito",
+   "pagina_pdf": 5,
+   "frase": "Uma lei federal, sancionada com discurso, declarada permanente, gratuita, e apoiada pela União, produziu em quatro anos novecentas e setenta e oito propostas contratadas e cento e ",
+   "nota": ""
+  }
+ ]
+}
