@@ -137,6 +137,7 @@ Capítulo de contexto (16/12/2026): a planta e o óleo que dão origem a este PU
 - [Custódia no Drive do que faltava — 18/12/2026](CUSTODIA_WEB_E_MARINHO_20261218.md): 10 recortes web da rodada mamona + o PDF do Marinho reobtido sem padding (hash da ficha); Drive `pu-vegetal-20261218` com 52 arquivos / 156.363.639 B.
 - [Busca externa das referências sem cópia local — 18/12/2026](CUSTODIA_REFS_EXTERNAS_20261218.md): 17 documentos obtidos e custodiados (11 PDF, 6 HTML), 11 não obtidos com causa.
 - [Busca externa, 2ª rodada — 18/12/2026](CUSTODIA_REFS_EXTERNAS_FASE2_20261218.md): 8 documentos novos (cartilha MDA, caderno ANA, Iranica, Miniaci 2018, Travancore 3 vols, resumo do SAE 810849); 5 seguem fechados.
+- [Bulk FAOSTAT ao Drive e recheque dos cinco fechados — 19/12/2026](CUSTODIA_FAOSTAT_BULK_20261219.md): zip de 33,9 MB com recibo na pasta `refs` (20 arquivos / 74.523.815 B); os cinco continuam fechados.
 
 ---
 
