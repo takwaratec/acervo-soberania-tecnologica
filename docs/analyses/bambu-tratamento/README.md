@@ -64,28 +64,56 @@ para serem atacados primeiro.
 
 ## O que existe hoje, medido
 
-Medição de 14 de dezembro de 2026, sobre esta gaveta. Números anteriores a esta data descrevem outra
+Medição de 19 de dezembro de 2026, sobre esta gaveta. Números anteriores a esta data descrevem outra
 gaveta, e não devem ser usados.
 
-- **149 arquivos** versionados nesta gaveta, este índice e o verificador incluídos: 72 fichas, a peça,
-  a prévia, o gerador, o pacote de auditoria, os apêndices (cadeia e risco; acabamentos) e o documento das
-  camadas 3 e 4 do IPBC, o plano, o parecer do Teco, o acatamento do Sol, a nota de creosoto e os manifestos.
-- **72 fichas** contadas por `tipo_documental`, que é o critério correto: 48 `ficha-academica`,
+- **175 arquivos** versionados nesta gaveta, este índice e o verificador incluídos: 79 fichas (a que o
+  critério de `tipo_documental` conta), 3 manuais técnicos, a peça, a prévia, o gerador, o pacote de
+  auditoria, os apêndices (cadeia e risco; acabamentos), o documento das camadas 3 e 4 do IPBC, o plano,
+  o parecer do Teco, o acatamento do Sol, a nota de creosoto, a custódia Boomes.eco e os manifestos.
+- **79 fichas** contadas por `tipo_documental`, que é o critério correto: 55 `ficha-academica`,
   18 `norma-ou-regulamento` e 6 `ficha-tecnica-de-produto` (as três de acabamento — Osmocolor, Cetol e
-  Sayermar — entraram em 14/12/2026). Das 21 que estão em `fichas-normas/`,
+  Sayermar — entraram em 14/12/2026; as dez de 19/12/2026, ver abaixo). Das 21 que estão em `fichas-normas/`,
   18 são fichas de norma e 2 são as fontes de cadeia mineral (o resumo do USGS e a inspeção de Qaidam).
   O critério é o campo, não o nome do arquivo: a ficha de Liese se chama
   `liese-1986-preservation-bamboo-service.md`, não começa com `ficha-`, e é ficha acadêmica.
-- Somando as gavetas `bambu-tratamento`, `boro` e `cobre`: **224 arquivos `.md`**, medidos por
-  `tipo_documental` em 15/12/2026 — 56 `ficha-academica`, 58 `instrumento-de-pesquisa`,
+- Somando as gavetas `bambu-tratamento`, `boro` e `cobre`: **250 arquivos `.md`**, medidos por
+  `tipo_documental` em 19/12/2026 — 63 `ficha-academica`, 69 `instrumento-de-pesquisa`,
   34 `norma-ou-regulamento`, 20 `fonte-primaria-privada`, 22 `sintese-critica`, 12 `ficha-tecnica-de-produto`,
-  6 `manual-tecnico`, 3 `indice`, e os demais distribuídos em sete tipos com uma ou duas ocorrências cada
-  (2 sem front matter). A medição de 09/12 declarava 204 arquivos e uma quebra por categoria que **não
-  conferia** com a contagem por campo: fica substituída por esta, que é a que o verificador mede.
+  9 `manual-tecnico`, 3 `indice`, 5 `estado-da-arte`, 3 `laudo-ou-certificado-de-ensaio`,
+  2 `material-didatico-institucional`, 2 `estado-da-arte-com-agenda-experimental`, 2 `ficha-cientifica`,
+  1 `indice-tematico`, 1 `ensaio-tecnico` e 2 sem front matter. A medição de 09/12 declarava 204 arquivos e
+  uma quebra por categoria que **não conferia** com a contagem por campo: fica substituída por esta, que é
+  a que o verificador mede.
 
 Contar ficha por pasta superestima, e por isso a contagem é por `tipo_documental`. Os números desta seção não são digitados à mão: [`conferir_numeros_readme.py`](conferir_numeros_readme.py) mede a árvore e compara com o texto, e sai vermelho quando divergem. Rode `python3 docs/analyses/bambu-tratamento/conferir_numeros_readme.py` antes de confiar em qualquer contagem deste índice. As contas da seção 7.2 da peça têm verificador próprio, [`conferir_contas_72.py`](conferir_contas_72.py), que recalcula as seis contas a partir das premissas impressas e recusa qualquer número que não saia delas. O diretório
 `boro/fichas` tem 22 arquivos `.md`, e apenas 7 são ficha acadêmica; o resto é norma, manual,
 instrumento ou fonte primária.
+
+## A custódia Boomes.eco — dez fichas novas (19/12/2026)
+
+O drive novo **Boomes.eco** (`gdrive-boomes`) tem duas pastas de bambu. A triagem rendeu 20 documentos
+custodiados em `00_CUSTODIA_R4/boomes-bambu-20261219/` — o registro da custódia, com hashes e causa dos
+que ficaram sem ficha, está em [`CUSTODIA_BOOMES_BAMBU_20261219.md`](CUSTODIA_BOOMES_BAMBU_20261219.md).
+Nesta gaveta entraram **dez fichas** (sete `ficha-academica` e três `manual-tecnico`), todas em
+`em-revisao-documental`, com a fonte em `_privado/fontes-documentais/boomes-bambu-20261219/` e o hash
+conferido contra o PDF:
+
+- [Contreras e Díaz 1994: o ensaio que mediu quanto preservante a guadua absorve, e não por quanto tempo ela dura](ficha-contreras-1994-inmunizacion-guadua.md) — 120 guaduas, três tratamentos, absorção, tempo e custo; 17 p.
+- [Contreras e Díaz 2004: a mesma inmunización de 1994, recomposta sem o quadro que dizia quanto custa](ficha-contreras-2004-inmunizacion-guadua.md) — 14 p.; o quadro de custos e a nota de preços desapareceram.
+- [Rojas García 2003: a preservação da guadua como decisão de projeto, do corte lunar ao banho de boro](ficha-garcia-2003-preservacion-guadua.md) — 10 p.
+- [Garland 2003: o manual do encharcamento vertical, que enche os colmos de boro e deixa o sal difundir por catorze dias](ficha-garland-2003-difusao-encharcamento-vertical.md) — adaptação brasileira da EBF, 15 p.
+- [Cano e Rojas 2004: a preservação do guadua em slides — o que se protege, com o que e como se fura o colmo](ficha-cano-2004-preservacao-bambu.md) — 59 slides.
+- [EBF: o manual do encharcamento vertical, escrito para quem produz bambu em pequena plantação e não tem autoclave](ficha-ebf-vertical-soak-diffusion-manual.md) — 3.ª ed., out. 2005, 15 p.
+- [UNIDO e KEFRI 2012: o manual que ensina quando colher e como conservar bambu com bórax, para o artesão e o pequeno produtor do Quênia](ficha-unido-2012-harvesting-preservation-manual.md) — Bamboo Training Manual 1, 46 p.
+- [UNIDO e KEFRI 2012: o manual que ensina a lixar, montar e envernizar bambu, para quem faz mobília e lembrança no Quênia](ficha-unido-2012-finishing-manual.md) — Bamboo Training Manual 4, 42 p.
+- [Sarlo (2000): fase de lua, mês de corte e espécie de bambu, medidos em furos e em adultos de Dinoderus minutus](ficha-sarlo-2000-dinoderus-minutus.md) — dissertação UFV, 63 p.
+- [Oliveira et al. (2002): o ácaro Acarophenax lacunatus parasitando ovos de Dinoderus minutus em mandioca seca armazenada](ficha-faroni-2002-parasitismo-dinoderus.md) — Neotropical Entomology 31(2), 4 p.
+
+Mais quatro documentos do lote (carvão vegetal e o manual de carvão da UNIDO), um `.doc` de tanino sem
+autoria e um PDF escaneado sem camada de texto foram custodiados e não têm ficha nesta rodada — os motivos
+estão no registro da custódia. Os três rótulos de PU-vegetal do mesmo lote foram fichados na gaveta
+[`pu-vegetal`](../pu-vegetal/index.md).
 
 ## As vinte e uma fontes normativas e oficiais fichadas
 
@@ -116,21 +144,21 @@ a Qaidam entram pela página oficial de serviço.
 Contagem de fichas desta gaveta em que o elemento aparece no texto. É medida de menção, não de
 profundidade, e serve para o leitor saber onde procurar.
 
-**Cobre.** 43 fichas. Entra como sulfato, como cobre-arsênio e como cobre-cromo. É onde está a maior
+**Cobre.** 47 fichas. Entra como sulfato, como cobre-arsênio e como cobre-cromo. É onde está a maior
 massa de pesquisa brasileira, inclusive a série S11 de custódia e leitura.
 
-**Boro.** 38 fichas. É o preservante mais usado em colmo sob cobertura, e o próprio Liese escreveu (texto sem data declarada) por quê: contato com água ou solo induz lixiviação. Tem a base mais densa da gaveta, e é o
+**Boro.** 40 fichas. É o preservante mais usado em colmo sob cobertura, e o próprio Liese escreveu (texto sem data declarada) por quê: contato com água ou solo induz lixiviação. Tem a base mais densa da gaveta, e é o
 elemento com a correção de enquadramento mais importante desta rodada: a produção mundial dominante é
 mineral, e quem apresenta total mundial de boro soma minério com óxido.
 
-**Cromo.** 19 fichas, quase sempre acompanhando o cobre no CCB. Não há ficha dedicada ao cromo como
+**Cromo.** 21 fichas, quase sempre acompanhando o cobre no CCB. Não há ficha dedicada ao cromo como
 objeto próprio, e isso continua verdade.
 
-**Arsênio.** 15 fichas. O CCA é o preservante mais regulado do mundo, e o resíduo de CCA é passivo
+**Arsênio.** 16 fichas. O CCA é o preservante mais regulado do mundo, e o resíduo de CCA é passivo
 ambiental. O acervo trata o elemento dentro do composto, sem separar o arseniato do arsênio de origem
 natural.
 
-**Creosoto.** 11 fichas citam o produto, e a resposta curta está em
+**Creosoto.** 12 fichas citam o produto, e a resposta curta está em
 [`NOTA_CREOSOTO_E_EUCALIPTO.md`](NOTA_CREOSOTO_E_EUCALIPTO.md): existe no corpus como recomendação de
 manual, não como achado de ensaio. A menção mais concreta é a do manual do NMBA (2006), com tabela de
 retenção por categoria de uso. Contar a palavra sem ler a frase transformaria quatro obras de pirólise
