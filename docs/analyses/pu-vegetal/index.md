@@ -95,6 +95,11 @@ Os estudos desta seção fundamentam a síntese crítica dos **Cadernos de Revis
 - [Certificado LCP10-000227 — classificação V-2 no ensaio UL 94 V (2010)](certificado-ul94-imperveg-2010.md)
 - [IMPERVEG UG 132 A — ficha documental de produto](ficha-tecnica-imperveg-ug132a.md)
 - [MAMONEX RD70 — ficha documental de produto](ficha-tecnica-mamonex-rd70.md)
+- [VEGETABLE IMPERVEG POLYURETHANE — folha técnica em inglês de resina de poliuretano vegetal](ficha-imperveg-vegetable-polyurethane.md) (19/12/2026)
+- [Resina de Mamona — rótulo de PU vegetal para impermeabilizar colmos de bambu (tecnologia TAKWARA RAPUY)](ficha-takwara-rapuy-rotulo-resina-mamona.md) (19/12/2026)
+- [Espuma de Mamona — rótulo de PU vegetal expansível para unir, conectar e preencher colmos de bambu (tecnologia TAKWARA RAPUY)](ficha-takwara-rapuy-rotulo-espuma-expansivel.md) (19/12/2026)
+
+Os três documentos entraram na custódia do drive Boomes.eco em 19/12/2026; o registro da custódia, com os hashes, está no repositório em `docs/analyses/bambu-tratamento/CUSTODIA_BOOMES_BAMBU_20261219.md`.
 
 ### 2.4. Referência metodológica correlata
 
