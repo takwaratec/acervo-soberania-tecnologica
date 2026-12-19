@@ -1,0 +1,260 @@
+{
+ "schema": "ACERVO_MANIFESTO_AUDITORIA_SOL_R1",
+ "manifest_id": "VISAO-DO-AUTOR-AUDITORIA-EXTERNA-20261219-R1",
+ "frente": "MTCC-MEMORIA-AUTORAL",
+ "gaveta": "visao-do-autor",
+ "data": "2026-12-19",
+ "commit_de_origem": "70a563dabd61a66ff69dfb6cfaaef0c1abd43016",
+ "objeto": "docs/analyses/visao-do-autor/** no commit 70a563da — a camada publica versionada da frente: as 9 fichas de memoria-autoral, estado-da-arte-anais-da-pesquisa.md, anais-da-pesquisa-2018-2024.md, cadernos 01-07 e anexo (pt/en), leitura-anais-pesquisa-2018-2024.md, LEITURA e PREVIA html, os dois geradores e o index.md.",
+ "metodo": "sha256 de `git show <commit>:<path>` (byte do commit, nao do disco)",
+ "custodia": {
+  "remoto": "gdrive-pessoal-rw",
+  "caminho": "TakwaraTec_Acervo/00_CUSTODIA_R4/memoria-autoral-20261205/visao-do-autor/",
+  "manifesto": "MANIFESTO_EMENDA_1_VISAO_DO_AUTOR_20261218.json",
+  "manifesto_sha256": "bc9918e01de15c43088fddbbe4c254f130fc3c53217dc5c982cca02be7fddea7",
+  "arquivos": 33,
+  "bytes": 867956
+ },
+ "totais": {
+  "arquivos": 33,
+  "bytes": 867956
+ },
+ "fontes": [
+  {
+   "path": "docs/analyses/visao-do-autor/LEITURA_anais-pesquisa-2018-2024.html",
+   "custodia_path": "memoria-autoral-20261205/visao-do-autor/LEITURA_anais-pesquisa-2018-2024.html",
+   "sha256": "aacaafafdc2407ed1b722961af5ced69baa0047eec95eb9c3904c3b7e44cd907",
+   "bytes": 32739,
+   "metodo": "git_show_no_commit"
+  },
+  {
+   "path": "docs/analyses/visao-do-autor/PREVIA_estado-da-arte-anais-da-pesquisa.html",
+   "custodia_path": "memoria-autoral-20261205/visao-do-autor/PREVIA_estado-da-arte-anais-da-pesquisa.html",
+   "sha256": "177edb5fe62b654a6957830d7ee9a0068a5f610b3643deedfa414dfdca99f660",
+   "bytes": 50505,
+   "metodo": "git_show_no_commit"
+  },
+  {
+   "path": "docs/analyses/visao-do-autor/anais-da-pesquisa-2018-2024.md",
+   "custodia_path": "memoria-autoral-20261205/visao-do-autor/anais-da-pesquisa-2018-2024.md",
+   "sha256": "7c953dca0c344a89127a6ceba9f89604d2fef647b64ed4d58d44ba7f75eaf02f",
+   "bytes": 13987,
+   "metodo": "git_show_no_commit"
+  },
+  {
+   "path": "docs/analyses/visao-do-autor/anexo-01-viabilidade-economica-territorial-en.md",
+   "custodia_path": "memoria-autoral-20261205/visao-do-autor/anexo-01-viabilidade-economica-territorial-en.md",
+   "sha256": "b7bf3e9bb9ecd7978a6641f3c1a9a357fd54b739d4d56bcef68000240285975a",
+   "bytes": 7462,
+   "metodo": "git_show_no_commit"
+  },
+  {
+   "path": "docs/analyses/visao-do-autor/anexo-01-viabilidade-economica-territorial.md",
+   "custodia_path": "memoria-autoral-20261205/visao-do-autor/anexo-01-viabilidade-economica-territorial.md",
+   "sha256": "5dfb74a1b607bc589d553ef2c006774fafb10a3ffbeca2b68844605d41c35f23",
+   "bytes": 17904,
+   "metodo": "git_show_no_commit"
+  },
+  {
+   "path": "docs/analyses/visao-do-autor/caderno-01-preservacao-socioecologica-bambu-en.md",
+   "custodia_path": "memoria-autoral-20261205/visao-do-autor/caderno-01-preservacao-socioecologica-bambu-en.md",
+   "sha256": "f0f91579f9a4d7e455119bb28ba3d7b9d19d3ca6c772d4c52b1eb0986c260fb9",
+   "bytes": 54453,
+   "metodo": "git_show_no_commit"
+  },
+  {
+   "path": "docs/analyses/visao-do-autor/caderno-01-preservacao-socioecologica-bambu.md",
+   "custodia_path": "memoria-autoral-20261205/visao-do-autor/caderno-01-preservacao-socioecologica-bambu.md",
+   "sha256": "8e9bc1b88910ad66e7b62418baf85f36885cee87ab4be59ff03cac7a14acdc9d",
+   "bytes": 56578,
+   "metodo": "git_show_no_commit"
+  },
+  {
+   "path": "docs/analyses/visao-do-autor/caderno-02-colmo-condicionado-componente-protegido-en.md",
+   "custodia_path": "memoria-autoral-20261205/visao-do-autor/caderno-02-colmo-condicionado-componente-protegido-en.md",
+   "sha256": "9f4c10f6ceb28ec6b024b3745c37d23cc028ab8d278412991f1b4237b54d8370",
+   "bytes": 12864,
+   "metodo": "git_show_no_commit"
+  },
+  {
+   "path": "docs/analyses/visao-do-autor/caderno-02-colmo-condicionado-componente-protegido.md",
+   "custodia_path": "memoria-autoral-20261205/visao-do-autor/caderno-02-colmo-condicionado-componente-protegido.md",
+   "sha256": "70df9833edfb09f92d0a95b2a502c1686a8232ccbb12f16a4a498b5c60d9d60b",
+   "bytes": 26775,
+   "metodo": "git_show_no_commit"
+  },
+  {
+   "path": "docs/analyses/visao-do-autor/caderno-03-capacidade-produtiva-territorial-en.md",
+   "custodia_path": "memoria-autoral-20261205/visao-do-autor/caderno-03-capacidade-produtiva-territorial-en.md",
+   "sha256": "9404b08a133f118de65ea4348bc65fb8f6a4d82e707815a2db3d79bef076efc0",
+   "bytes": 12195,
+   "metodo": "git_show_no_commit"
+  },
+  {
+   "path": "docs/analyses/visao-do-autor/caderno-03-capacidade-produtiva-territorial.md",
+   "custodia_path": "memoria-autoral-20261205/visao-do-autor/caderno-03-capacidade-produtiva-territorial.md",
+   "sha256": "9a7ca84df1bc82a4424018fe80a7abf1dd02c8204a556cdb728f6f11247f294d",
+   "bytes": 46103,
+   "metodo": "git_show_no_commit"
+  },
+  {
+   "path": "docs/analyses/visao-do-autor/caderno-04-prototipo-conformidade-normas-ensaios-en.md",
+   "custodia_path": "memoria-autoral-20261205/visao-do-autor/caderno-04-prototipo-conformidade-normas-ensaios-en.md",
+   "sha256": "66cf1ead28fb7421889db562d35b7d95fd952290d36e9c26510b0181470a9d6a",
+   "bytes": 44058,
+   "metodo": "git_show_no_commit"
+  },
+  {
+   "path": "docs/analyses/visao-do-autor/caderno-04-prototipo-conformidade-normas-ensaios.md",
+   "custodia_path": "memoria-autoral-20261205/visao-do-autor/caderno-04-prototipo-conformidade-normas-ensaios.md",
+   "sha256": "ed4360b0627273e25d45b1e2c9c487d67b429577cd9ccaad80a666ff49b89f28",
+   "bytes": 48108,
+   "metodo": "git_show_no_commit"
+  },
+  {
+   "path": "docs/analyses/visao-do-autor/caderno-05-do-componente-ao-habitar-en.md",
+   "custodia_path": "memoria-autoral-20261205/visao-do-autor/caderno-05-do-componente-ao-habitar-en.md",
+   "sha256": "07e19b420fbad44e82f235d1123a3f71b0b899e1ae47f5bc80106bd4575eb0f1",
+   "bytes": 9167,
+   "metodo": "git_show_no_commit"
+  },
+  {
+   "path": "docs/analyses/visao-do-autor/caderno-05-do-componente-ao-habitar.md",
+   "custodia_path": "memoria-autoral-20261205/visao-do-autor/caderno-05-do-componente-ao-habitar.md",
+   "sha256": "943b47a169cc9c27531e0724e539167681850b27b03ad33b0a721b01e6e5c7d2",
+   "bytes": 41364,
+   "metodo": "git_show_no_commit"
+  },
+  {
+   "path": "docs/analyses/visao-do-autor/caderno-06-biochar-pirolise-uso-cascata-en.md",
+   "custodia_path": "memoria-autoral-20261205/visao-do-autor/caderno-06-biochar-pirolise-uso-cascata-en.md",
+   "sha256": "d880a5e0a76e9fd89e7b683109619988a50d56b7b3bd158ca1bc958623e3465b",
+   "bytes": 8644,
+   "metodo": "git_show_no_commit"
+  },
+  {
+   "path": "docs/analyses/visao-do-autor/caderno-06-biochar-pirolise-uso-cascata.md",
+   "custodia_path": "memoria-autoral-20261205/visao-do-autor/caderno-06-biochar-pirolise-uso-cascata.md",
+   "sha256": "2d4528b14b6da945434f669995efba98aaf89b2b42688e341df8753ae8a6cf47",
+   "bytes": 32655,
+   "metodo": "git_show_no_commit"
+  },
+  {
+   "path": "docs/analyses/visao-do-autor/caderno-07-ciclo-fechado-crise-planetaria-en.md",
+   "custodia_path": "memoria-autoral-20261205/visao-do-autor/caderno-07-ciclo-fechado-crise-planetaria-en.md",
+   "sha256": "50a24f6c279350677ef2a9da0dac8d2977feb6b8c0ce79871dbeca77d6eeedd1",
+   "bytes": 11784,
+   "metodo": "git_show_no_commit"
+  },
+  {
+   "path": "docs/analyses/visao-do-autor/caderno-07-ciclo-fechado-crise-planetaria.md",
+   "custodia_path": "memoria-autoral-20261205/visao-do-autor/caderno-07-ciclo-fechado-crise-planetaria.md",
+   "sha256": "428b5751ba579cb66f51d47a13da6db9d580c1f6a4aecdbb9d2abf4be569af3d",
+   "bytes": 34718,
+   "metodo": "git_show_no_commit"
+  },
+  {
+   "path": "docs/analyses/visao-do-autor/estado-da-arte-anais-da-pesquisa.md",
+   "custodia_path": "memoria-autoral-20261205/visao-do-autor/estado-da-arte-anais-da-pesquisa.md",
+   "sha256": "11982568934c8eb235dad5a0908d5bb201c282f263b15cfdab8c442e46de20fc",
+   "bytes": 27430,
+   "metodo": "git_show_no_commit"
+  },
+  {
+   "path": "docs/analyses/visao-do-autor/gerar_leitura_anais.py",
+   "custodia_path": "memoria-autoral-20261205/visao-do-autor/gerar_leitura_anais.py",
+   "sha256": "e6ce6a7bc8e2ef3e0dd124f99c67fd7a5e4206699293328d6c4da494411b3b23",
+   "bytes": 16587,
+   "metodo": "git_show_no_commit"
+  },
+  {
+   "path": "docs/analyses/visao-do-autor/gerar_previa_anais.py",
+   "custodia_path": "memoria-autoral-20261205/visao-do-autor/gerar_previa_anais.py",
+   "sha256": "49ca57c17d186c8116f31349d623c0c918e4a942699d6191302bf9ead329c6bc",
+   "bytes": 16956,
+   "metodo": "git_show_no_commit"
+  },
+  {
+   "path": "docs/analyses/visao-do-autor/index.md",
+   "custodia_path": "memoria-autoral-20261205/visao-do-autor/index.md",
+   "sha256": "c1e994bfd0156a6c2cc1fa6e84304c28badd9c199f345744ed3eec94b17727f4",
+   "bytes": 4166,
+   "metodo": "git_show_no_commit"
+  },
+  {
+   "path": "docs/analyses/visao-do-autor/leitura-anais-pesquisa-2018-2024.md",
+   "custodia_path": "memoria-autoral-20261205/visao-do-autor/leitura-anais-pesquisa-2018-2024.md",
+   "sha256": "48f163ad7d4ef19694274dc4bfe2307ec13513e466cf17a89e24ffe292847c35",
+   "bytes": 22227,
+   "metodo": "git_show_no_commit"
+  },
+  {
+   "path": "docs/analyses/visao-do-autor/memoria-autoral/00-inventario-cefetmg-20261205.md",
+   "custodia_path": "memoria-autoral-20261205/visao-do-autor/memoria-autoral/00-inventario-cefetmg-20261205.md",
+   "sha256": "8eb7fc2e6bb99abf85057da6a7a080d7c36494541d13044d743e2295b4ff46e2",
+   "bytes": 12673,
+   "metodo": "git_show_no_commit"
+  },
+  {
+   "path": "docs/analyses/visao-do-autor/memoria-autoral/01-corpus-ensino-bambu-20261205.md",
+   "custodia_path": "memoria-autoral-20261205/visao-do-autor/memoria-autoral/01-corpus-ensino-bambu-20261205.md",
+   "sha256": "555d6d71496677d0a835b7180129d8e572219c6f611474ef7a7d0c6c021d8a97",
+   "bytes": 14762,
+   "metodo": "git_show_no_commit"
+  },
+  {
+   "path": "docs/analyses/visao-do-autor/memoria-autoral/02-corpus-video-conexoes-2012-2021.md",
+   "custodia_path": "memoria-autoral-20261205/visao-do-autor/memoria-autoral/02-corpus-video-conexoes-2012-2021.md",
+   "sha256": "36886ae0589e8130dfa8a5c37043612620a22b5e9e7a5315d4df5aba11e9697e",
+   "bytes": 13362,
+   "metodo": "git_show_no_commit"
+  },
+  {
+   "path": "docs/analyses/visao-do-autor/memoria-autoral/03-corpus-institucional-progrupos-unb-20261206.md",
+   "custodia_path": "memoria-autoral-20261205/visao-do-autor/memoria-autoral/03-corpus-institucional-progrupos-unb-20261206.md",
+   "sha256": "8f841350fda9ba23b5c9fd6860487e45b1dac2fefc29bb337cd7f4cbf6b1b5f0",
+   "bytes": 22174,
+   "metodo": "git_show_no_commit"
+  },
+  {
+   "path": "docs/analyses/visao-do-autor/memoria-autoral/04-estados-epistemicos-20261210.md",
+   "custodia_path": "memoria-autoral-20261205/visao-do-autor/memoria-autoral/04-estados-epistemicos-20261210.md",
+   "sha256": "f47c282568473372fd91805671073dd1d8fbef6d6de0cfa1b462ed00179edc6a",
+   "bytes": 68354,
+   "metodo": "git_show_no_commit"
+  },
+  {
+   "path": "docs/analyses/visao-do-autor/memoria-autoral/05-reaproveitamento-e-extracao-nova-20261210.md",
+   "custodia_path": "memoria-autoral-20261205/visao-do-autor/memoria-autoral/05-reaproveitamento-e-extracao-nova-20261210.md",
+   "sha256": "087107bd0d67fd1136c4326279787b6cfa357987c8eccf57cee501935659bc2b",
+   "bytes": 12887,
+   "metodo": "git_show_no_commit"
+  },
+  {
+   "path": "docs/analyses/visao-do-autor/memoria-autoral/06-fichamento-caderno-04-20261210.md",
+   "custodia_path": "memoria-autoral-20261205/visao-do-autor/memoria-autoral/06-fichamento-caderno-04-20261210.md",
+   "sha256": "112afa820ff464ce7c0774236fc3c987c4ae81308bd149e1c4d53fa96b3f71c7",
+   "bytes": 10615,
+   "metodo": "git_show_no_commit"
+  },
+  {
+   "path": "docs/analyses/visao-do-autor/memoria-autoral/ESTADOS_EPISTEMICOS.json",
+   "custodia_path": "memoria-autoral-20261205/visao-do-autor/memoria-autoral/ESTADOS_EPISTEMICOS.json",
+   "sha256": "86c43fd992dd5f1b2205fd92eff49a887c98d8ac635f579353ec88406f2d8f2b",
+   "bytes": 54867,
+   "metodo": "git_show_no_commit"
+  },
+  {
+   "path": "docs/analyses/visao-do-autor/memoria-autoral/REAPROVEITAMENTO.json",
+   "custodia_path": "memoria-autoral-20261205/visao-do-autor/memoria-autoral/REAPROVEITAMENTO.json",
+   "sha256": "0328d80f9e1d5ff9d864c6d224766e143433e55136f0ce6b882590ba5d2ddc13",
+   "bytes": 8833,
+   "metodo": "git_show_no_commit"
+  }
+ ],
+ "nao_medido_declarado": [
+  "A custodia privada da frente (_privado/governanca-operacional/memoria-autoral/**) nao viaja neste pacote e nao e coberta por este manifesto.",
+  "O pacote nao audita a fonte original dos Anais: ele audita os 33 arquivos versionados no commit.",
+  "Nao ha conferencia de unidade por pagina para este objeto: a regua de ancoragem de pagina das gavetas de revisao nao foi aplicada aqui."
+ ]
+}
