@@ -664,9 +664,9 @@
    "i": 78,
    "obra": "Bastos, 2023",
    "metodo": "derivacao",
-   "pagina_pdf": 166,
+   "pagina_pdf": 173,
    "frase": "Duzentos e dois mil reais divididos por cinquenta e oito famílias dão cerca de três mil quatrocentos e oitenta e três reais por família",
-   "nota": "conta do autor: 202.000/58=3.483, sobre a pagina 166 (contrato 202 mil, 58 familias p.173); nao impresso na fonte"
+   "nota": "conta do autor: 202.000/58=3.483; contrato 202 mil p.166, 58 familias p.173; nao impresso na fonte"
   },
   {
    "i": 79,
@@ -1016,9 +1016,9 @@
    "i": 122,
    "obra": "Sombrio, 2025",
    "metodo": "sintese",
-   "pagina_pdf": 210,
+   "pagina_pdf": 197,
    "frase": "O repertório é territorial e administrativo, com diagnóstico por região a partir da pesquisa domiciliar, tipologias de solução padronizadas, catálogo de kits com orçamento fechado,",
-   "nota": "juizo do texto sobre a tese; lista de proposicoes p.210 (catalogo de solucoes-padrao, redes de agentes locais)"
+   "nota": "sintese: eixo solucao-padrao (kit), catalogo colaborativo por regiao (p.197); orcamento detalhado p.87"
   },
   {
    "i": 123,
@@ -1201,8 +1201,8 @@
    "obra": "Correia, 2010",
    "metodo": "juizo",
    "pagina_pdf": 131,
-   "frase": "Autoriza afirmar que a fragilidade está no mutirão executado sem acompanhamento definido e sem responsabilidade técnica estabelecida, e não no mutirão como modalidade construtiva, ",
-   "nota": "juizo do autor sobre Correia; pag. das conclusoes (desempenho constante do mutirao)"
+   "frase": "e o mutirão que Correia mediu, acompanhado por professores universitários, teve desempenho térmico mais estável que a autoconstrução isolada",
+   "nota": "conclusoes p.131: mutirao com desempenho mais constante que autoconstrucao"
   },
   {
    "i": 146,
@@ -1216,9 +1216,9 @@
    "i": 147,
    "obra": "Cardoso e Lopes, 2022",
    "metodo": "valor+manuscrito",
-   "pagina_pdf": 3,
-   "frase": "É o nome de um serviço gratuito que a lei instituiu em 2008 para famílias de até três salários mínimos, que declarou permanente e previu apoio financeiro da União (Brasil, 2008), q",
-   "nota": ""
+   "pagina_pdf": 9,
+   "frase": "cuja ação federal de 2007 a 2011 concluiu dezoito por cento do que contratou",
+   "nota": "pag.9: programa 2007-2011, 978 propostas, 18% concluidas"
   },
   {
    "i": 148,
