@@ -1,0 +1,149 @@
+{
+ "schema": "TAKWARATEC_EXTRACAO_ANCORADA_SOBERANIA_SOCIAL_R1",
+ "frente": "SOBERANIA-SOCIAL",
+ "gerado_em": "2026-11-30",
+ "programa": "docs/analyses/soberania-social/extrair_ancorado.py",
+ "metodo": "re-extracao do original com PyMuPDF get_text('blocks') para PDF; linha por linha para texto plano. A extracao herdada (uma pagina por bloco) foi descartada, nao remendada.",
+ "o_que_significa_ancoragem": {
+  "pdf_bloco": "cada bloco tem pagina impressa, bbox e ordem de leitura. A ficha cita bloco_id.",
+  "texto_plano": "o arquivo nao tem pagina impressa: 'linha' e a ancora real e 'pagina' e sintetica. A ficha que citar este material cita a LINHA, nunca uma pagina inventada."
+ },
+ "totais": {
+  "obras": 7,
+  "blocos": 20468,
+  "blocos_corpo": 17166,
+  "bytes_json": 6836276
+ },
+ "defeitos_encontrados_e_corrigidos_nesta_rodada": [
+  {
+   "obra": "FURTADO-1959",
+   "defeito": "o primeiro PDF obtido (archive.org, item 'formacao-economica-do-brasil-celso-furtado-2') nao tem camada de texto: 240 de 241 paginas vazias, so uma pagina de aviso de copyright com 925 chars. Extrair dele daria 9 blocos para 241 paginas.",
+   "correcao": "trocado pelo texto OCR de outra edicao (32a ed., Companhia Editora Nacional) do mesmo repositorio: 584.858 B de texto com acentuacao correta. O OCR local (rapidocr, conf 0.933 media) foi testado e descartado por perder caracteres ('desenvolvimenlo', 'exploragjo')."
+  },
+  {
+   "obra": "ROUSSEAU-1762",
+   "defeito": "a primeira extracao quebrou o texto em pedacos de 1 caractere: 992 fragmentos de 1.917 blocos (52%), vindos da API do Wikisource que fatia por markup.",
+   "correcao": "re-extraido quebrando linha so em fim de bloco HTML: 794 linhas com prosa real. O arquivo no canonico foi substituido e o md5 no manifesto de custodia precisa ser atualizado."
+  }
+ ],
+ "pendencia_declarada": "O manifesto de custodia ROUSSEAU (PR #159) declara o md5 do texto ANTIGO do Contrato Social. O texto foi re-extraido; o md5 mudou; o manifesto sera corrigido em PR proprio. Declaro aqui para que a divergencia nao passe como sincronizacao.",
+ "obras": [
+  {
+   "obra_id": "FURTADO-1959",
+   "arquivo_fonte": "furtado-2003-djvu.txt",
+   "ancoragem": "texto_plano",
+   "paginas": null,
+   "linhas": 10526,
+   "blocos": 9172,
+   "por_classe": {
+    "fragmento": 287,
+    "numeracao": 7,
+    "corpo": 8878
+   },
+   "sha256_do_arquivo": "051d16d60a79b481321d12a86879b1ebfe4620329f95647a8ef9682b59aa10c2",
+   "bytes_json": 2036269,
+   "sha256_json": "07eb2f88f7a773308b89a8d583df3841ac2369b83e69f3d10469054e38786d36"
+  },
+  {
+   "obra_id": "IPEA-ATLAS-2024",
+   "arquivo_fonte": "atlas-violencia-2024.pdf",
+   "ancoragem": "pdf_bloco",
+   "paginas": 132,
+   "linhas": null,
+   "blocos": 3354,
+   "por_classe": {
+    "numeracao": 177,
+    "corpo": 2169,
+    "fragmento": 920,
+    "legenda": 87,
+    "referencia": 1
+   },
+   "sha256_do_arquivo": "fb858b4777eba3da49f213482001a16dedf496cb2e4c05af6cde0a168969c223",
+   "bytes_json": 1212547,
+   "sha256_json": "a444a294f5487c23fb9d60a2d65284279a1e8a358bbde8982de47453e98830ef"
+  },
+  {
+   "obra_id": "IPEA-ATLAS-2026",
+   "arquivo_fonte": "atlas-violencia-2026.pdf",
+   "ancoragem": "pdf_bloco",
+   "paginas": 172,
+   "linhas": null,
+   "blocos": 4260,
+   "por_classe": {
+    "numeracao": 183,
+    "corpo": 3040,
+    "fragmento": 917,
+    "nao_analizavel": 2,
+    "referencia": 5,
+    "legenda": 113
+   },
+   "sha256_do_arquivo": "172592e169add540560c80c646f7ae6aad84bd514f13d170fe0745e85c04d2b5",
+   "bytes_json": 1539609,
+   "sha256_json": "54cf430fcf6d89738594d5e6f2873052ef955da54cbd8134295802825ac27cd6"
+  },
+  {
+   "obra_id": "IPEA-POLITICAS",
+   "arquivo_fonte": "ipea-como-construir-politicas-publicas-2ed.pdf",
+   "ancoragem": "pdf_bloco",
+   "paginas": 242,
+   "linhas": null,
+   "blocos": 2393,
+   "por_classe": {
+    "corpo": 2077,
+    "fragmento": 252,
+    "referencia": 11,
+    "legenda": 23,
+    "nao_analizavel": 30
+   },
+   "sha256_do_arquivo": "35119875b20400ec9443bde45813c804d6bcab129d1bbf38e44e09335b1adc41",
+   "bytes_json": 1161005,
+   "sha256_json": "bf18dc2489a6997217472304b45a4e753ad53183665242698f637496ce736086"
+  },
+  {
+   "obra_id": "MARINI-1973",
+   "arquivo_fonte": "marini-1973-dialetica-dependencia.pdf",
+   "ancoragem": "pdf_bloco",
+   "paginas": 80,
+   "linhas": null,
+   "blocos": 248,
+   "por_classe": {
+    "fragmento": 6,
+    "corpo": 242
+   },
+   "sha256_do_arquivo": "62801e03439a488e1424da48ebc3ed7b51b95331e51a51af690493b08cd4b28b",
+   "bytes_json": 192752,
+   "sha256_json": "02a485ec37a0f855738483647f36ff42ebd4d3021617f072acc2108f21e372a6"
+  },
+  {
+   "obra_id": "ROUSSEAU-1755",
+   "arquivo_fonte": "rousseau-1755-discurso-desigualdade.txt",
+   "ancoragem": "texto_plano",
+   "paginas": null,
+   "linhas": 254,
+   "blocos": 247,
+   "por_classe": {
+    "fragmento": 34,
+    "corpo": 213
+   },
+   "sha256_do_arquivo": "405056a65635f01f1372d3bfc7cd14414698c0e41716094bfd6167df03128253",
+   "bytes_json": 291838,
+   "sha256_json": "912425540e80ad4d5005d5fdd07f754ec1c5ed8a5be27d868bd996294cf31aa7"
+  },
+  {
+   "obra_id": "ROUSSEAU-1762",
+   "arquivo_fonte": "rousseau-1762-contrato-social.txt",
+   "ancoragem": "texto_plano",
+   "paginas": null,
+   "linhas": 794,
+   "blocos": 794,
+   "por_classe": {
+    "fragmento": 206,
+    "corpo": 547,
+    "numeracao": 41
+   },
+   "sha256_do_arquivo": "1bedb4add8675e917beba421c0edabfad50ab7e2d93f25e88433d368291d1651",
+   "bytes_json": 402256,
+   "sha256_json": "2c4ca779e4a9d0ad9adc65d111bab2bd662936a1f923b6e377ae4d70da924c69"
+  }
+ ]
+}
