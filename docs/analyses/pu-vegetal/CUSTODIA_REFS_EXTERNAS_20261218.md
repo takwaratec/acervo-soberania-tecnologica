@@ -89,3 +89,5 @@ do Brasil e mundo).
   `9605cc5562a1f9b91469c84b9e34655d72409af18462c01065a130b2d32626b5`), no Drive e em
   `_privado/custodia-backup-001/`.
 - cópia local dos 17 em `_privado/` não foi duplicada: o staging é descartável; o recibo declara URL e sha256.
+
+**Nota posterior (19/12/2026).** O bulk do FAOSTAT foi enviado ao Drive e os cinco fechados foram rechecados: [CUSTODIA_FAOSTAT_BULK_20261219.md](CUSTODIA_FAOSTAT_BULK_20261219.md).
