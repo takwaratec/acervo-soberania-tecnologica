@@ -136,6 +136,7 @@ Capítulo de contexto (16/12/2026): a planta e o óleo que dão origem a este PU
 - [Revisão em HTML do capítulo](REVISAO_capitulo-mamona.html) — a mesma matéria no molde editorial, para leitura; gerada por [`gerar_revisao_mamona.py`](gerar_revisao_mamona.py) a partir do `.md` (o `.md` é a fonte canônica).
 - [Custódia no Drive do que faltava — 18/12/2026](CUSTODIA_WEB_E_MARINHO_20261218.md): 10 recortes web da rodada mamona + o PDF do Marinho reobtido sem padding (hash da ficha); Drive `pu-vegetal-20261218` com 52 arquivos / 156.363.639 B.
 - [Busca externa das referências sem cópia local — 18/12/2026](CUSTODIA_REFS_EXTERNAS_20261218.md): 17 documentos obtidos e custodiados (11 PDF, 6 HTML), 11 não obtidos com causa.
+- [Busca externa, 2ª rodada — 18/12/2026](CUSTODIA_REFS_EXTERNAS_FASE2_20261218.md): 8 documentos novos (cartilha MDA, caderno ANA, Iranica, Miniaci 2018, Travancore 3 vols, resumo do SAE 810849); 5 seguem fechados.
 
 ---
 
