@@ -4,7 +4,7 @@ serie: Cadernos de Revisão Ecológica e Soberania Tecnológica
 numero: 4
 titulo: Do protótipo à conformidade — normas, ensaios, responsabilidade técnica e liberação de componentes de bambu
 autor: Fabio Takwara
-orcid_autor: 0009-0002-6044-2583
+orcid_autor: 0000-0001-8815-3885
 ano: 2026
 versao: 1.4
 estado_documental: publicado-no-zenodo
@@ -22,7 +22,7 @@ nota_editorial: 'P-01 resolvida (decisão de Fabio, 2026-08-01): o docente do IF
 ## Normas, ensaios, responsabilidade técnica e liberação de componentes de bambu
 
 **Fabio Takwara**  
-[ORCID 0009-0002-6044-2583](https://orcid.org/0009-0002-6044-2583)  
+[ORCID 0000-0001-8815-3885](https://orcid.org/0000-0001-8815-3885)  
 *Cadernos de Revisão Ecológica e Soberania Tecnológica, n. 4 — versão 1.4, 3 ago. 2026*  
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21780878.svg)](https://doi.org/10.5281/zenodo.21780878)
