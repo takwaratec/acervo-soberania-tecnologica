@@ -102,7 +102,7 @@ def montar():
     doc = f"""<!DOCTYPE html>
 <html lang="pt-BR"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{H.escape(titulo_curto)} — revisão</title>
+<title>{H.escape(titulo_curto)}</title>
 <meta name="author" content="Fabio F. Resck">
 <meta name="description" content="{H.escape(SUBTITULO)}">
 <style>{css}
@@ -128,14 +128,13 @@ footer {{ font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; fo
 {chr(10).join(nav)}
 </nav>
 <main>
-<p class="kicker">Revisão · PU-VEGETAL · 16 de dezembro de 2026</p>
+<p class="kicker">PU vegetal · 16 de dezembro de 2026</p>
 <h1 id="abertura">{H.escape(titulo)}</h1>
-<div class="chips"><span>{n_sec} seções</span><span>{n_tabelas} tabelas</span><span>{n_palavras} palavras</span><span>texto em revisão documental</span></div>
+
 <div class="lead">{tabela_rolavel(P.md(pre, refs))}</div>
 {chr(10).join(html_corpo)}
 <footer>
-<p>Texto em revisão documental, não homologado. Fonte canônica: <code>docs/analyses/pu-vegetal/CAPITULO_MAMONA_GRAXAS_COMBUSTIVEL_RICINA_20261216.md</code>.
-Preparado por Fabio F. Resck com assistência documental de agente de IA, sujeito a revisão humana.</p>
+<p>Fabio F. Resck.</p>
 </footer>
 </main></div>
 <script>
