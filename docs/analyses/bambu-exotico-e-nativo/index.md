@@ -56,7 +56,7 @@ de arredondar por analogia.
 
 - [Manual Exóticas P2 (v2.1)](manual-exoticas-p2.md)
 - [Texto sobre espécies exóticas invasoras](exoticas-invasoras.md)
-- [Proposta de manejo de bambu na macrorregião de Campinas a partir do CEA Flor e do modelo cooperativo de Holambra-SP](holambra.md)
+- [Proposta de manejo de bambu na macrorregião de Campinas](holambra.md)
 - [CABI/ISC — *Phyllostachys aurea*](phyllostachys-aurea-bambu-dourado.md)
 - [Are bamboos invasive? (Friederich)](are-bamboos-invasive-hansfriederich.md)
 

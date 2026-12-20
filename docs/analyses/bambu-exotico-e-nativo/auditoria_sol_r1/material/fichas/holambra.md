@@ -2,7 +2,7 @@
 tipo_documental: ficha-cientifica
 estado_documental: em-revisao-documental
 fonte_primaria: "documento integral conferido (documento sem paginação (HTML/planilha); 1 âncoras verificadas por correspondência textual)"
-titulo: "Projeto de manejo de bambu na macrorregião de Campinas a partir do CEA Flor e do modelo cooperativo de Holambra-SP — proposta"
+titulo: "Projeto de manejo de bambu na macrorregião de Campinas — proposta"
 autores:
   - "Takwara, F."
 ano: null
@@ -28,15 +28,15 @@ frente: "BAMBU-POLITICA"
 eixo: "06-bambu-exotico-e-nativo"
 ---
 
-# Projeto de manejo de bambu em Holambra-SP — proposta
+# Projeto de manejo de bambu na macrorregião de Campinas — proposta
 
-> **Síntese:** A proposta do projeto usa **Holambra-SP não como lugar da infestação** (Holambra não tem bambu nem história com bambu), mas como **ponto de escoamento e de modelo**: o espaço ocioso do CEA Flor (Ceaflor), o "ceasa das flores" (flores, plantas ornamentais, jardinagem, paisagismo, decoração — quiosques que vendem bambu importado da Tailândia, Indonésia e China) e o modelo cooperativista dos produtores de flores, para fomentar, na **macrorregião de Campinas** (Mogi Mirim, Mogi Guaçu, Louveira, Tatuí e entorno), o manejo de bambu invasor (Phyllostachys aurea e P. edulis) como serviço florestal e frente de escoamento de matéria-prima tratada. Os relatos sobre os municípios vêm de fontes citadas no projeto e não declaradas, **a checar**. É documento de projeto, e não medição: não há, nele, dado de área infestada.
+> **Síntese:** A proposta desenha um programa de manejo de bambu invasor (*Phyllostachys aurea*, *P. edulis*) na **macrorregião de Campinas** — Mogi Mirim, Mogi Guaçu, Louveira, Tatuí e entorno — como **serviço florestal**: controle de uma planta que toma matas ciliares e compete com a Mata Atlântica, renda para quem maneja e frente de escoamento de matéria-prima tratada. O desenho se apoia no **modelo cooperativista e no centro de escoamento que a região já possui**: as cooperativas de produtores de flores e o CEA Flor (Ceaflor), o "ceasa das flores", em Holambra, com espaço ocioso e quiosques que vendem bambu importado da Tailândia, da Indonésia e da China. É documento de projeto, e não medição: não há, nele, dado de área infestada; os relatos sobre os municípios vêm de fontes de terceiros não declaradas, **a checar**.
 
 ## 1. Dados gerais
 
 | Campo | Dado |
 |---|---|
-| **Título** | Projeto de manejo de bambu em Holambra-SP — proposta |
+| **Título** | Projeto de manejo de bambu na macrorregião de Campinas — proposta |
 | **Autoria** | Takwara, F. |
 | **Ano** | não informado no documento |
 | **Referência** | acervo autoral, repositório UnB |
@@ -54,7 +54,7 @@ eixo: "06-bambu-exotico-e-nativo"
 
 > Phyllostachys aurea (Bambu-dourado ou Cana-da-Índia) e Phyllostachys edulis (Bambu-mossô ou Bambu japonês), que se alastram em propriedades rurais e áreas públicas, tornando-se um grave problema
 
-**O que isso sustenta:** A proposta do projeto afirma que o interior paulista enfrenta problema de espécies invasoras de bambu, nomeando Phyllostachys aurea e P. edulis, e anuncia o programa a partir de Holambra-SP (CEA Flor + modelo cooperativo) para a macrorregião de Campinas. É documento de projeto, e não medição: não há, nele, dado de área infestada.
+**O que isso sustenta:** A proposta do projeto afirma que o interior paulista enfrenta problema de espécies invasoras de bambu, nomeando Phyllostachys aurea e P. edulis, e situa o programa na macrorregião de Campinas, com o desenho cooperativo e o centro de escoamento (CEA Flor, Holambra). É documento de projeto, e não medição: não há, nele, dado de área infestada.
 
 | Conferência | |
 |---|---|
@@ -68,6 +68,6 @@ eixo: "06-bambu-exotico-e-nativo"
 - **Não há hectare medido** nesta fonte, salvo onde o texto acima disser explicitamente o contrário.
 - **Licença:** nao declarada (texto autoral privado). Por isso a ficha publica metadado e síntese, não a reprodução integral do texto.
 - Fontes citadas dentro do documento **não foram verificadas** nesta ficha; os relatos sobre Mogi Mirim, Mogi Guaçu, Louveira e Tatuí (parque e plano de macrodrenagem) são de terceiros e **precisam ser checados de novo**.
-- Holambra **não** é apresentada como lugar de bambu: no documento e nesta ficha, Holambra é o CEA Flor e o modelo cooperativo; a infestação relatada é da macrorregião de Campinas.
+- Na proposta, Holambra é o **CEA Flor e o modelo cooperativo**; o manejo relatado é da macrorregião de Campinas.
 - A técnica de tratamento (forno ecológico de vapor saturado com pirólise) é agenda de pesquisa à parte e não invalida o arranjo cooperativo para entrega de matéria-prima num centro de distribuição com infraestrutura e histórico documentado.
 
