@@ -60,8 +60,10 @@ de tratamento. Quando uma fonte servir a dois objetos, a ficha mora em uma só e
 ## Onde mora o carbono do acervo fora desta gaveta
 
 - **Caderno 6 autoral** — `docs/analyses/visao-do-autor/caderno-06-biochar-pirolise-uso-cascata.md` («Biochar de
-  biomassa e uso em cascata do bambu: solo, carbono, energia e coprodutos», Zenodo `10.5281/zenodo.21515443`). É o
-  caderno autoral do carbono; a bibliografia dele é a base da conferência de custódia desta gaveta.
+  biomassa e uso em cascata do bambu: solo, carbono, energia e coprodutos», Zenodo `10.5281/zenodo.21515443`).
+  **Não entra na bibliografia desta gaveta** nem nas suas fichas: caderno autoral produzido pela R2/R3, ainda sem
+  crivo da R4; quando o corpus da frente estiver finalizado, o Caderno 6 passa por revisão própria. Sua bibliografia
+  serve só como orientação de busca (ver `CONFERENCIA_BUSCA_EXTERNA_20261220.md`, nota de escopo).
 - Fichas de outras gavetas que tocam o tema (não migram por vizinhança; entram por link): `bambu-estrutural`
   (`mendonca-2018` cinzas), `bioeconomia-amazonica` (`martins-2004`), `reforma-agraria-agrofloresta`
   (`tome-acu-brancher-2010`).

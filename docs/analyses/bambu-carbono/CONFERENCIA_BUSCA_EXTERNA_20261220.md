@@ -16,6 +16,14 @@ declaracao_ia: "produção assistida por inteligência artificial; conferência 
 > *Advances in Bamboo Science* por sublinha; (3) a fila do que exige busca externa. Nada aqui é achado de
 > pesquisa nem homologação: é medida de existência de arquivo, título e DOI.
 
+
+> **Nota de escopo (20/12/2026, decisão do soberano).** O **Caderno 6 não entra na bibliografia desta gaveta**
+> nem nas fichas. Os cadernos autorais foram produzidos pela R2/R3 e ainda não passaram pelo crivo da R4: quando
+> o corpus desta frente estiver finalizado, o Caderno 6 também passa por uma **revisão própria** — como objeto
+> autoral, não como fonte de terceiro. O que a gaveta usa desta conferência é apenas o que serve de orientação de
+> busca: a lista de fontes que o caderno cita é a pista, e cada fonte só entra se for custodiada e fichada pela R4
+> com documento próprio.
+
 ## 1. A base autoral do carbono — Caderno 6
 
 O carbono do acervo está consolidado no **Caderno 6** dos *Cadernos de Revisão Ecológica e Soberania Tecnológica*:
