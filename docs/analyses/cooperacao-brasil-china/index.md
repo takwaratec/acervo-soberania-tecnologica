@@ -66,6 +66,13 @@ fichas R3 acima permanecem intactas** (release 1 não se edita).
 - [Sá (2016) — R4](ficha-sa-2016.md)
 - [SRI/Embrapa 1992 — R4](ficha-sri-embrapa-1992.md)
 
+## Estado da arte em prosa (v1, 2026-12-20)
+
+- [Cooperação Brasil–China: o que a evidência sustenta, o que não foi medido, o que o acesso não deixa ver](estado-da-arte-em-prosa.md)
+  ([página de leitura](estado-da-arte-em-prosa.html)) — estado da arte v1 em prosa, 11 seções,
+  12 obras citadas com página, 80 citações conferidas contra as fichas R4; substitui a versão
+  anterior (`estado-da-arte-bam-chn-ago27.md`, que fica como histórico) como documento de leitura.
+
 Lote: 12 documentos, 1.109 páginas com texto, 25.752 blocos, 16.514 unidades de
 evidência (101 ACEITA, 13.887 REVISAR, 2.526 EXCLUÍDA). O estado da arte ainda
 está na versão R3: a passagem pelo motor é etapa seguinte.
