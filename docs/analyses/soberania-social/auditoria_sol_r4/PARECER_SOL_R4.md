@@ -22,7 +22,7 @@ intelectual e adequação editorial, independentemente do merge.
 
 ## 1. O significado da V13
 
-A decisão de transformar a Soberania Social na porta de entrada do Almanakê Aquara e do
+A decisão de transformar a Soberania Social na porta de entrada do Almanakê Takwara e do
 debate sobre a regulamentação da Lei do Bambu representa uma mudança importante na finalidade
 da obra.
 
@@ -150,7 +150,7 @@ acatamento dirigido.
 
 **VEREDITO: APROVADO COM RESSALVAS**
 
-Aprovada a concepção intelectual da V13 e sua função de abertura do Almanakê Aquara. A
+Aprovada a concepção intelectual da V13 e sua função de abertura do Almanakê Takwara. A
 definição de soberania social permanece preservada. A inclusão de Darcy e Morin fortalece a
 identidade autoral, e a aproximação com a regulamentação da Lei do Bambu dá finalidade
 prática ao conjunto. O principal trabalho restante é fazer com que essa abertura entregue ao

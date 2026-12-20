@@ -48,7 +48,7 @@ liberdade para reformulação, revisões, adequação de texto, diagramação e 
   `59610a72…`; sem parecer registrado no repositório (na gaveta, fora deste pacote).
 - **R3** — 2026-12-18, consultoria editorial do corpus do Release 2; objeto v12 78.602 B
   `50c6d06d…`; 48 arquivos em `auditoria_sol_r3/material/` (na gaveta, fora deste pacote); auditoria interna Teco T1–T4, T4 OK.
-- **R4** — esta: apreciação editorial do conteúdo da v13 (a porta de entrada do Almanakê Aquara
+- **R4** — esta: apreciação editorial do conteúdo da v13 (a porta de entrada do Almanakê Takwara
   e da regulamentação da Lei do Bambu), com liberdade para reformulação, revisões, adequação de
   texto, diagramação e outros apontamentos.
 

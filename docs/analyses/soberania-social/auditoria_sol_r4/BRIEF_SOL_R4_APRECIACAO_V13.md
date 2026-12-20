@@ -3,7 +3,7 @@ tipo_documental: instrumento-de-pesquisa
 gaveta: soberania-social
 frente: SOBERANIA-SOCIAL
 estado_documental: em-revisao-documental
-titulo: "Soberania Social — brief da rodada Sol R4: apreciação editorial da v13 (porta de entrada do Almanakê Aquara)"
+titulo: "Soberania Social — brief da rodada Sol R4: apreciação editorial da v13 (porta de entrada do Almanakê Takwara)"
 responsavel: Fabio Takwara
 responsavel_curadoria: Fabio Takwara
 assistencia_documental: "agente de IA, sujeito a revisao humana"
@@ -44,7 +44,7 @@ Derivado HTML: `ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V13.html` — 93.371 B, sha256
 ## O que a v13 mudou sobre a v12 (que você já leu na R3)
 
 1. **Abertura (linhas 27–33)**: declara que o eixo SOBERANIA-SOCIAL passa a abrir o
-   informativo socioambiental **Almanakê Aquara** (declaração do autor) e responde à pergunta
+   informativo socioambiental **Almanakê Takwara** (declaração do autor) e responde à pergunta
    de quem decide a **regulamentação da Lei nº 12.484/2011** (Política Nacional de Incentivo
    ao Manejo Sustentado e ao Cultivo do Bambu), que a gaveta `regulamentacao-lei-bambu`
    registra sem o decreto que a regulamenta. A frase "o autor não é especialista em ciências
@@ -81,7 +81,7 @@ A bibliografia (53 obras) e o corpo anterior à linha 27 são os da v12 que voc�
 **A — Apreciação do texto da v13 como texto (prosa, argumento, leitura, diagramação).**
 Leia a v13 inteira e responda: (A1) o que mantém, (A2) o que reescreveria e por quê, linha ou
 seção, (A3) o que suprimiria ou moveria de lugar, (A4) se esta abertura serve ao propósito de
-"porta de entrada do Almanakê Aquara" declarado na linha 27, e o que falta para servir.
+"porta de entrada do Almanakê Takwara" declarado na linha 27, e o que falta para servir.
 Critério: cada apontamento com linha/seção e a razão editorial.
 
 **B — Os dois acréscimos de 20/12/2026 (Darcy e Morin).** Diga se a qualificação (o que é fato
@@ -95,7 +95,7 @@ de leitura. Critério: nomeie a seção e o efeito no leitor leigo.
 
 **D — O que fazer com o que a consultoria R3 já disse.** A R3 (18/12/2026) pediu P1–P5. Diga,
 entre os itens da R3, o que continua valendo para a v13, o que ficou superado pela mudança de
-destinação (Almanakê Aquara), e o que não deve ser incorporado agora.
+destinação (Almanakê Takwara), e o que não deve ser incorporado agora.
 
 **E — Fechamento.** Diga se a v13 está `APTO` para encaminhamento/uso como porta de entrada, ou
 `APTO_COM_RESSALVA` (com lista), ou `REORGANIZAR_ANTES` (com o que reorganizar).
