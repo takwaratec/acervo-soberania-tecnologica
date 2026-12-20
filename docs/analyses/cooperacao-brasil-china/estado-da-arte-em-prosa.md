@@ -12,6 +12,7 @@ publico_alvo: "leitor que precisa da fronteira entre o que a evidência sustenta
 escopo: "cooperação científica e tecnológica Brasil-China documentada no corpus AGO27 (12 documentos, 1974-2021), com foco em 2011-2013 (bambu)"
 fontes_no_eixo: 12
 obras_citadas: 12
+referencias: 12
 fichas_ancoradas: 12
 afirmacoes_ancoradas: 58
 declaracao_ia: "produção assistida por inteligência artificial; cada citação foi ancorada em ficha com página do PDF custodiada"
