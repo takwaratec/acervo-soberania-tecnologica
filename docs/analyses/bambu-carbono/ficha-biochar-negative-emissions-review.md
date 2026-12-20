@@ -8,6 +8,9 @@ estado_documental: em-revisao-documental
 fonte_primaria: PDF integral conferido
 data_revisao: 2026-07-13
 responsavel_curadoria: Fabio Takwara
+gaveta: bambu-carbono
+frente: BAMBU-CARBONO
+migrada_de: "bioeconomia-amazonica/ficha-biochar-negative-emissions-review.md"
 ---
 
 # Tecnologias de produção de biochar como estratégia de emissões negativas

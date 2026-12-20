@@ -18,10 +18,10 @@ Os estudos desta seção fundamentam a síntese crítica dos **Cadernos de Revis
 
 ## Ficha em revisão documental
 
-- [Biochar como estratégia de emissões negativas — Matarru e Shin (2025)](ficha-biochar-negative-emissions-review.md)
+- [Biochar como estratégia de emissões negativas — Matarru e Shin (2025)](../bambu-carbono/ficha-biochar-negative-emissions-review.md)
 - [Desmatamento e sustentabilidade da população mundial — Bologna e Aquino (2020)](bologna-aquino-2020-desmatamento-populacao.md)
 - [Qualidade química do solo em sistemas integrados na Amazônia oriental — Souza et al. (2024)](souza-et-al-2024-solo-sistemas-integrados.md)
-- [Fixação de carbono em matas ciliares — Martins (2004)](martins-2004-carbono-matas-ciliares.md)
+- [Fixação de carbono em matas ciliares — Martins (2004)](../bambu-carbono/martins-2004-carbono-matas-ciliares.md)
 - [Dinâmica dos incêndios florestais no Estado do Acre — Silva (2017)](silva-2017-dinamica-incendios-acre.md)
 - [Incêndios e dominância do bambu no leste do Acre — Silva et al. (2017)](silva-et-al-2017-incendios-dominancia-bambu.md)
 
@@ -36,7 +36,7 @@ Os documentos legados deste eixo foram preservados em quarentena até que fonte,
 - [Sociobioeconomia e tecnologia social na Amazônia — Rodrigues et al. (2024)](sociobioeconomia-tecnologia-social-amazonia-2024.md)
 - [Plataformas digitais e bioeconomia amazônica — Silva et al. (2025)](plataformas-digitais-bioeconomia-amazonica-2025.md)
 - [Crescimento de árvores com terra preta amazônica — de Freitas et al. (2026)](dark-earths-crescimento-arvores-2026.md)
-- [Biochar e o eucalipto — Maia et al. (2021, cap. 13)](maia-biochar-eucalipto-2021.md)
+- [Biochar e o eucalipto — Maia et al. (2021, cap. 13)](../bambu-carbono/maia-biochar-eucalipto-2021.md)
 
 ## Herdadas da coleção `bioeconomia/` (2026-12-12)
 
