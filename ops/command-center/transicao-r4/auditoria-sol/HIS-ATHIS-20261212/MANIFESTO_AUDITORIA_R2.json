@@ -15,11 +15,11 @@
   "branch": "main",
   "commit_do_conteudo": "504f3cef00228c30a6ef7c3e66c9b9bc27cbcff8",
   "caminho_do_objeto": "docs/analyses/athis/estado-da-arte.md",
-  "objeto_sha256": 76320,
-  "objeto_bytes": "4ff34ba3775bebf28d1ff39f0e3905a4292345edf2b68ccb51140d3b1c08ed3a",
+  "objeto_sha256": "29e7b5333b49b0df25ef0c26d7180fd7341743d2a5c23603405d96270bcc250c",
+  "objeto_bytes": 78070,
   "ancora": "O manifesto nao nomeia o proprio commit (campo que nomeia o proprio commit nao consegue ser verdadeiro): a ancora e o sha256 do manifesto, publicado no ponteiro; o auditor confere esse hash contra o arquivo que abriu e resolve cada fonte no commit_do_conteudo. Objetos se autenticam pelo sha256 de cada fonte e pela custodia.",
   "como_o_auditor_confere": "1) abre o manifesto no branch; 2) confere sha256 declarado de cada fonte; 3) para cada chamada, a pagina do PDF da custodia corresponde ao CONFERENCIA_PAGINAS.json",
-  "nota": "Edicao R2.1: acata os dois achados procedentes do Teco (T6a e T7); o conteudo em 'erro_anterior_declarado' vale para a edicao anterior (5c31a84f) e fica fechado nesta."
+  "nota": "Edicao R2.4 (20/12/2026): acata o parecer externo Sol R2 (REPROVADO, F01 a F06). R2.1 havia acatado T6a e T7 do Teco. Corrigidos nesta edicao: F01 (18 por cento sem o numero 176 nem a 'cada grupo de cinco'), F02 (causalidade e conta das tres reformas como leitura, nao resultado), F03 (denominadores de Bastos e nota 42 da exclusao de oito familias), F04 (normas ABNT de bambu existem; falta regulamentacao e especificacao de uso em habitacao), F05 (curriculo pela LDB e ausencia de levantamento exaustivo), F06 (declaracao_ia coerente com 'a leitura integral nao foi feita'); mais a inversao de campos sha256/bytes do proprio alvo neste manifesto. T2 do Teco R2.2 acatado: 'as tres ja estao medidas' qualificado. T3 do Teco R2.3 acatado: custodia_privada.pdf_da_peca atualizada."
  },
  "pergunta": "O texto publicado (23 secoes, 27 referencias, 26 obras custodiadas) sustenta, nas 150 chamadas de citacao, cada afirmacao que faz sobre o conteudo dessas obras, e as lacunas que declara sao da literatura e nao da leitura do autor?",
  "fora_de_escopo": [
@@ -31,26 +31,26 @@
  "fontes": [
   {
    "path": "docs/analyses/athis/estado-da-arte.md",
-   "bytes": 76320,
-   "sha256": "4ff34ba3775bebf28d1ff39f0e3905a4292345edf2b68ccb51140d3b1c08ed3a",
+   "bytes": 78070,
+   "sha256": "29e7b5333b49b0df25ef0c26d7180fd7341743d2a5c23603405d96270bcc250c",
    "papel": "OBJETO AUDITADO (texto-fonte, 23 secoes)"
   },
   {
    "path": "docs/analyses/athis/estado-da-arte.html",
-   "bytes": 93852,
-   "sha256": "cf6cdf8a8ccbac38053b20e25b1c7a8e35d28dd02b90a03291fd17a18154dea1",
+   "bytes": 95637,
+   "sha256": "0760562357c56ab2004c21754999bd4f3cfee3809b37eb232d0099c5f53697e0",
    "papel": "leitura derivada do md (HTML unico, 23 secoes, mesmo conteudo)"
   },
   {
    "path": "docs/analyses/athis/CONFERENCIA_PAGINAS.json",
    "bytes": 51767,
-   "sha256": "a6cda91b2c2f2e704ff3430449e9a84a47ab584965b24c76320315bae62a9e53",
+   "sha256": "decd855cc59ab2eba143864d2e5f54371603f45c101d9848b1e8fabd7bc3e845",
    "papel": "registro chamada-a-chamada: 150 chamadas (147 pagina_pdf + 3 artigo de lei), 26 obras, 28 rotulos, 1 fonte legal"
   },
   {
    "path": "docs/analyses/athis/MANIFESTO_CUSTODIA.json",
-   "bytes": 40128,
-   "sha256": "6fc880bcd0b1f99b57289a0d5efd7aff8781bc810917babfac3d8618ce2f82a4",
+   "bytes": 40493,
+   "sha256": "44e4fcab9fa2df65a979c7814907e9e2cc64785b10c4352913ce2fa6bf4f05fe",
    "papel": "custodia declarada: 116 objetos, 1.513.864.907 bytes, sha256+drive_id, e o peca.markdown = md de hoje"
   },
   {
@@ -71,10 +71,10 @@
   },
   "pdf_da_peca": {
    "caminho": "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/his-athis-gaveta-r4-20261210/peca/estado-da-arte.pdf",
-   "bytes": 119920,
-   "sha256": "746dab3a0375c836ff420a1e600677c3a1e68acf1b7bf342d6887b66d14f8dab",
+   "bytes": 118987,
+   "sha256": "b2147d282b922fb52260eab456e364d55662ba0c459d7d1ac7fce90c3858e7ce",
    "paginas": 22,
-   "nota": "edicao de 17/12/2026 com as 23 secoes. A de 119.924 bytes (58cff278) ficou registrada como anterior"
+   "nota": "edicao de 20/12/2026 (R2.3), a mesma que docs/analyses/athis/MANIFESTO_CUSTODIA.json declara; a de 20/12 anterior (118.989 b, 051a138e) e a de 17/12 (119.920 b, 746dab3a) ficaram registradas como anteriores"
   },
   "nao_esta_no_repositorio": "o PDF não entra no repositório por regra de governança que recusa binário rastreado; o texto-fonte versionado é o mesmo conteúdo",
   "nota_de_localizacao": "a custódia declarada acompanha a obra e mora em docs/analyses/athis/, não em governanca/athis/"
@@ -130,17 +130,17 @@
   "sha256_do_parecer": "3671c9b8d46f0dee9f7a7c4e08e8d0a9fbf2329e08cbe92a6ab9cbb8bd1c2c16 (preenchido na segunda passada)"
  },
  "erro_anterior_declarado": {
-  "nota": "Ambos os achados do Teco foram acatados: T6a e T7 corrigidos na edicao de 20/12 (commit do conteudo nomeado em alvo).",
+  "nota": "Os dois achados do Teco (T6a, T7) seguem corrigidos; os seis furos do Sol (F01 a F06) foram acatados nesta edicao.",
   "itens": [
    {
     "id": "T6a",
     "status": "CORRIGIDO",
-    "descricao": "estado-da-arte.md: a frase 'e a politica habitacional mais barata do pais por familia atendida' foi substituida por 'custa, no contrato que se deixou medir, tres mil quatrocentos e oitenta e tres reais por familia atendida' — o que a fonte mede (Bastos, 2023; 202.000/58)."
+    "descricao": "frase 'politica habitacional mais barata do pais' substituida pela medida do contrato (3.483/familia, Bastos 2023)."
    },
    {
     "id": "T7",
     "status": "CORRIGIDO",
-    "descricao": "a secao 'Nota sobre os enderecos dos documentos' (sha256, manifesto, CONFERENCIA_PAGINAS.json) saiu da peca publica; no lugar ficou 'O que este texto leu, e o que nao leu' (limite da leitura integral, sem bastidor)."
+    "descricao": "'Nota sobre os enderecos dos documentos' saiu da peca; ficou 'O que este texto leu, e o que nao leu', sem sha256, manifesto ou JSON."
    }
   ]
  },
@@ -166,5 +166,21 @@
   "a leitura integral das 116 obras nao foi feita; a conferencia de pagina e chamada-a-chamada",
   "o hash prova integridade do arquivo, nao que o arquivo e a obra citada"
  ],
- "entrada_em_vigor": "esta edicao da rodada R2 substitui a de 5c31a84f no mesmo manifest_id (HIS-ATHIS-AUDIT-20261220-R2); o commit do conteudo e o de 504f3cef"
+ "entrada_em_vigor": "edicao R2.4; o commit do conteudo e o que contem estado-da-arte.md com sha256 29e7b5333b49",
+ "resposta_ao_parecer_externo": {
+  "auditor": "Sol (externo)",
+  "rodada": "R2.1",
+  "data": "2026-12-20",
+  "veredito": "REPROVADO — devolução pontual de conteúdo",
+  "furos": [
+   "F01 propostas concluidas nao equivalem a obras entregues",
+   "F02 interpretacao contra lacuna declarada",
+   "F03 divergencia interna Bastos",
+   "F04 contradicao com bambu estrutural (NBR 16828/17043)",
+   "F05 contradicao com educacao e catedra (LDB art.53)",
+   "F06 declaracao metodologica em conflito"
+  ],
+  "acatamento": "ACATAMENTO_SOL_R2.md",
+  "resultado": "todos os seis acatados na edicao R2.2; commit do conteudo e o que contem os bytes de estado-da-arte.md com sha256 33b2bd832939ac42c0fdc3d9b1bce682c8669d9f5b94d120a3e817c6ea2a4f98"
+ }
 }
