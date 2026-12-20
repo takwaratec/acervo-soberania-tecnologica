@@ -157,3 +157,7 @@ Capítulo de contexto (16/12/2026): a planta e o óleo que dão origem a este PU
 - **Contraste em Grandes Animais:** modelos submetidos a solicitação mecânica ortopédica (cães em B08) exibem encapsulamento fibroso e ausência de osteointegração, delimitando o comportamento como espaçador biológico;
 - **Evidência Clínica Humana:** limitada a relatos de casos (C01, $n=2$) e série aberta sem controle (A05, $n=15$), insuficiente para estabelecer segurança de longo prazo ou eficácia clínica universal;
 - **Imutabilidade e Custódia:** PDFs soberanos integrais permanecem preservados sob cálculo estrito de SHA-256 no repositório privado do Acervo.
+
+## Nota de pesquisa (20/12/2026)
+
+- [Warka Water: o colapso da torre de bambu e a hipótese não testada da impermeabilização com PU vegetal](NOTA_PESQUISA_warka_water_pu_vegetal_20261220.md) — hipótese declarada; fonte custodiada (AGA 2019, 16 p.)
