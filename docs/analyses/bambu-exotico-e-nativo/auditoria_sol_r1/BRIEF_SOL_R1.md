@@ -34,7 +34,7 @@ recuperação de vocabulário ≥ 0,98; um `<h1>`, 11 `<h2>`, 119 `<strong>`, 57
 | `material/gerar_html_estado_da_arte.py` | gerador determinístico (md → html) |
 | `material/mapa-de-lacunas.md` | as lacunas declaradas, item por item |
 | `material/politica-de-alcance.md` | o que a frente é e o que não é |
-| `material/fichas/*.md` | as 19 fichas do eixo usadas no texto (uma por obra/documento) |
+| `material/fichas/*.md` | as 23 fichas do eixo: as 19 usadas no texto + as 4 da triagem de Advances in Bamboo Science (2026-12-18) |
 | `material/CONFERENCIA_PAGINA_CUSTODIADA_20261218.json` | conferência de página das 29 citações de web aberta contra os 17 arquivos custodiados |
 | `material/conferir_pagina_custodiada_20261218.py` | o script que faz a conferência (roda com os arquivos custodiados; os arquivos não viajam) |
 | `material/MANIFESTO_FONTES_WEB_20261216.json` | 8 fontes web da primeira rodada (URL + sha256) |

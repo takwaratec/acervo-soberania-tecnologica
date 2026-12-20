@@ -60,6 +60,17 @@ de arredondar por analogia.
 - [CABI/ISC — *Phyllostachys aurea*](phyllostachys-aurea-bambu-dourado.md)
 - [Are bamboos invasive? (Friederich)](are-bamboos-invasive-hansfriederich.md)
 
+## Fichas — Advances in Bamboo Science (triagem de 2026-12-18)
+
+Triagem dos 254 PDFs da coleção `_privado/fontes-documentais/advance-bamboo-science-collection`: 4 relacionadas
+(aqui), 5 em leitura para citação, 1 fora e 244 fora do escopo. Os 4 PDFs estão custodiados em
+`00_CUSTODIA_R4/bambu-exotico-e-nativo-20261218/bamboo-science-4/`.
+
+- [Getahun et al. (2023) — crescimento e biomassa de cinco bambus exóticos na Etiópia](getahun-2023-exotic-bamboo-biomass-ethiopia.md) — exótico medido em desempenho; D. asper e D. hamiltonii superiores
+- [Guiotoku et al. (2024) — propriedades físico-químicas de bambus nativos do Brasil](guiotoku-2024-brazilian-native-bamboo-physico-chemical.md) — lado nativo; duas nativas "invasoras dominantes"
+- [Gonçalves et al. (2023) — clonagem in vitro de *Bambusa vulgaris*](goncalves-2023-in-vitro-cloning-bambusa-vulgaris.md) — propagação do exótico; sobrevivência 86,6% com sacarose
+- [Mubiru et al. (2025) — carvão de *Bambusa vulgaris* e de dois *Dendrocalamus* em Uganda](mubiru-2025-bambusa-vulgaris-charcoal-uganda.md) — biomassa/energia do exótico; 85,5% carbono fixo, 28,4 MJ/kg
+
 ## Nota de custódia
 
 Os documentos integrais ficam em área privada, com SHA-256 e data de acesso declarados em cada ficha. **O corpus não é publicado
