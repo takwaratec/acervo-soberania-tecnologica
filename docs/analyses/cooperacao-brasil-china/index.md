@@ -43,6 +43,33 @@ Autor: Fabio Takwara · Versão: R2.6.1 · Licença: CC BY 4.0 · Bibliografia r
 - [Relatório SRI/Embrapa — 1992](sri-embrapa-relatorio-1992-ano-i.md)
 - [Avaliação do PPA 2012–2015 — bambu (2013)](ppa-2013-relatorio-anual-avaliacao-bambu.md)
 
+## Reprocessamento R4 (2026-12-20)
+
+As doze fichas documentais passaram pelo motor MTCC R38 no lote
+`LOTE-MTCC-COOPERACAO-BRASIL-CHINA-20261220-R1` (custódia no Drive em
+`00_CUSTODIA_R4/cooperacao-brasil-china-20261220`, sha256 conferido por leitura
+de volta; 12 selos + `SELO_LOTE`, `selo_r38.py --verificar` PASS). As fichas R4
+são novas, homônimas do documento, com `selo_documento`, `frente`,
+`pacote_privado`, `motores` e `substitui` apontando a ficha R3 com sha256; **as
+fichas R3 acima permanecem intactas** (release 1 não se edita).
+
+- [Abramovay (1985) — R4](ficha-abramovay-1985.md) — OCR candidato (PDF sem camada de texto)
+- [Becard (2008) — R4](ficha-becard-2008.md)
+- [Cabral (2021) — R4](ficha-cabral-2021.md)
+- [CBCIN (2020) — R4](ficha-cbcin-2020.md)
+- [Chamada CNPq/MCTI 66/2013 — R4](ficha-chamada-cnpq-66-2013.md)
+- [Embrapa, Relatório 1999 — R4](ficha-embrapa-relatorio-1999.md)
+- [Gaona (2025) — R4](ficha-gaona-2025.md)
+- [INPE, História — R4](ficha-inpe-historia.md)
+- [PPA 2012–2015, ano base 2013 — R4](ficha-ppa-2013.md)
+- [Ribeiro (2016) — R4](ficha-ribeiro-2016.md)
+- [Sá (2016) — R4](ficha-sa-2016.md)
+- [SRI/Embrapa 1992 — R4](ficha-sri-embrapa-1992.md)
+
+Lote: 12 documentos, 1.109 páginas com texto, 25.752 blocos, 16.514 unidades de
+evidência (101 ACEITA, 13.887 REVISAR, 2.526 EXCLUÍDA). O estado da arte ainda
+está na versão R3: a passagem pelo motor é etapa seguinte.
+
 ## Limites do corpus
 
 O recorte ainda não esgota o corpus privado da frente China–Brasil. As fichas
