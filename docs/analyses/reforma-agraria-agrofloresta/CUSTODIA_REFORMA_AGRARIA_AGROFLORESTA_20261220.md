@@ -41,9 +41,16 @@ Total: 2 arquivos / 11.439.364 B.
 
 ## No Drive
 
-Pendente: a réplica em pasta própria aguarda autorização de upload do soberano. Até lá, a custódia
-no Drive é `00_CUSTODIA_R4/pu-vegetal-20261218-refs2/` (9 arquivos: 8 fontes destas e da mamona +
-o recibo de 18/12).
+Copiado em 20/12/2026 (`rclone copy --checksum`, sem `sync`; nada apagado na pasta de origem).
+`lsjson --hash` do provedor = local em `sha256` + `sha1` + `md5` + tamanho: **2/2**.
+
+- `gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/reforma-agraria-agrofloresta-20261218-refs2/`
+  — 3 arquivos / 11.440.688 B: as 2 fontes + `RECIBO_CUSTODIA_REFORMA_AGRARIA_AGROFLORESTA_20261220.json`.
+- Recibo: `RECIBO_CUSTODIA_REFORMA_AGRARIA_AGROFLORESTA_20261220.json` (1.324 B, sha256
+  `128ec4476284a5604e9476282829b038b399fd0f22eaba60a835862250747382`), na pasta e em
+  `_privado/custodia-backup-001/`.
+
+A pasta de PU-VEGETAL (`00_CUSTODIA_R4/pu-vegetal-20261218-refs2/`, 9 arquivos) continua como estava.
 
 ## Limites
 
