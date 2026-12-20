@@ -13,7 +13,7 @@
  "alvo": {
   "repository": "takwaratec/acervo-soberania-tecnologica",
   "branch": "main",
-  "commit_do_conteudo": "504f3cef00228c30a6ef7c3e66c9b9bc27cbcff8",
+  "commit_do_conteudo": "f78836e5f860fb0677e61befa72a6bfce618dd06",
   "caminho_do_objeto": "docs/analyses/athis/estado-da-arte.md",
   "objeto_sha256": "29e7b5333b49b0df25ef0c26d7180fd7341743d2a5c23603405d96270bcc250c",
   "objeto_bytes": 78070,
