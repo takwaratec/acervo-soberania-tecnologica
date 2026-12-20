@@ -1,0 +1,24 @@
+{
+ "front": "BAMBU-CARBONO",
+ "repo": "takwaratec/acervo-soberania-tecnologica",
+ "write_scope": [
+  "docs/analyses/bambu-carbono/**"
+ ],
+ "nome_humano": "Bambu carbono — do estoque ao produto: estoque, sequestro, biochar, materiais de carbono, cinza, carvão e carvão ativado",
+ "aberta_por": "FABIO_SOBERANO",
+ "aberta_em": "2026-12-20T18:00:00Z",
+ "topico": "Carbono do bambu, do estoque ao produto: estoque e sequestro (biomassa, solo, MRV), produtos e materiais de carbono, biochar, cinza, carvao e carvao ativado. O que vira carbono e desta gaveta; o que queima para gerar calor (forno, fogao, microreator) e de bambu-alimentacao-e-outros-usos.",
+ "nota": "Aberta por ordem do soberano em 20/12/2026 (audio, DM): 'Merge da 440, abra frente carbono, verificando o material da R2, da R3, que e herdada do release 1. La nos temos um levantamento de carbono sim. Portanto, voce vai reprocessar o material herdado, novas fichas, fazer a inclusao do que o Corpus da Bamboo Science tem e se for necessaria uma busca externa de complementacao.' Gaveta da Onda 2 do plano de frentes/gavetas da colecao Bambu (ato de 26/11/2026, escopo decidido: estoque, sequestro, produtos de carbono, biochar, materiais de carbono, cinza, carvao e carvao ativado). O caminho docs/analyses/bambu-carbono/** estava no write_scope da BAMBU-SCIENCE (9 gavetas tematicas irmas) e passa a ser desta frente; a emenda que retira o caminho de BAMBU-SCIENCE e ato de quem declara o escopo e fica declarada como pendencia. Nao reivindica gaveta de outra frente. Escopo desejado (emenda pendente da REGENCIA/soberano): retirar docs/analyses/bambu-carbono/** do write_scope de BAMBU-SCIENCE, porque a abertura com o mesmo caminho reprova A9.2 — FAIL A9.2 — o escopo 'docs/analyses/bambu-carbono' de 'BAMBU-SCIENCE' é idêntico ao declarado por 'BAMBU-CARBONO' (medido em 20/12/2026 no worktree da abertura). O caminho é o que esta frente vai escrever; a emenda é de quem declara o escopo, não do executor. Segunda ordem do soberano (20/12, audio): 'Sim, nos temos que eliminar essa frente Bamboo Science, porque eu ja te disse que ela nao existe. Ela e uma fonte de material para as gavetas tematicas... A Bamboo Science tem que sumir do mapa.' O acervo Bamboo Science (254 PDFs, Advances in Bamboo Science) e fonte de material das gavetas tematicas; o carbono esta consolidado no Caderno 6 autoral ('Biochar de biomassa e uso em cascata do bambu: solo, carbono, energia e coprodutos', Zenodo 10.5281/zenodo.21515443); a bibliografia do caderno sera verificada contra a base local e o Drive antes de qualquer busca externa.",
+ "origem": "ATO_DO_SOBERANO_20261220_FRENTE_BAMBU-CARBONO",
+ "nao_e_map": true,
+ "aviso": "frente aberta no ledger; o MAPA_DE_FRENTES_R4 permanece o catalogo das herdadas",
+ "estado": "ABERTA",
+ "pendencia_declarada": "docs/analyses/bambu-carbono/ nasce na primeira PR da frente; o espelho em governanca/frentes/ do acervo se atualiza em seguida; a emenda do write_scope de BAMBU-SCIENCE (retirar docs/analyses/bambu-carbono/**) e ato da REGENCIA/soberano e nao desta frente; o levantamento de carbono da R2/R3 herdado do release 1 ainda nao foi localizado em disco ate o fechamento deste registro (medido: nenhum arquivo de bambu-carbono em main; a busca do corpus R2/R3 e do levantamento de carbono e tarefa da frente).",
+ "criterio_terminal": [
+  "fichas do carbono herdadas da R2/R3 reprocessadas (ficha R4 com selo_documento, frente BAMBU-CARBONO, pacote_privado, motores)",
+  "inclusao do que o corpus BAMBU-SCIENCE (254 PDFs + Advances in Bamboo Science) tem de carbono, biochar, carvao e carvao ativado",
+  "busca externa de complementacao somente para as lacunas que o corpus nao cobrir",
+  "index.md e agenda de pesquisa da gaveta com as quatro sublinhas (estoque/sequestro; produtos e materiais de carbono; biochar; cinza, carvao e carvao ativado)",
+  "PR com FRENTE=BAMBU-CARBONO passando o gate de escopo"
+ ]
+}
