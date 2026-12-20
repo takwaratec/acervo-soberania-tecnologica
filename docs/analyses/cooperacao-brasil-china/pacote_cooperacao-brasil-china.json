@@ -1,0 +1,339 @@
+{
+  "frente": "cooperacao-brasil-china",
+  "pasta": "docs/analyses/cooperacao-brasil-china",
+  "manifest_id": "COOPERACAO-BRASIL-CHINA-AUDITORIA-SOL-20261220-R1",
+  "autoridade": "FABIO (soberano) — DM de 2026-12-20: 'preparar um pacote para a Auditoria Externa Sol'",
+  "alvo_branch": "hermes/coop-brasil-china-r4-reprocessamento-20261220",
+  "aviso_de_leitura": "Este arquivo descreve o alvo_commit acima e vale apenas para ele; o nome do arquivo carrega o alvo por isso. NÃO leia o manifesto que aparece dentro do próprio alvo_commit: aquele é o da rodada anterior. NÃO há ponteiro em ops/command-center/auditoria-atual/: a entrada do pacote é este arquivo, AUDITORIA_SOL_COOPERACAO-BRASIL-CHINA_MANIFEST_R1_<alvo>.json, ao lado da resposta de hashes.",
+  "o_que_esta_auditoria_e": "CONTEÚDO e FIDELIDADE À FONTE do estado da arte em prosa. Não é auditoria de runtime, de código ou de autoridade. A frente não conferiu contra o artigo científico original; é isso que se pede a você.",
+  "pedido_do_soberano": "Preparar um pacote para a Auditoria Externa Sol sobre o estado da arte em prosa da gaveta.",
+  "objeto": {
+    "estado_da_arte_em_prosa": "docs/analyses/cooperacao-brasil-china/estado-da-arte-em-prosa.md",
+    "peca_de_leitura": "docs/analyses/cooperacao-brasil-china/estado-da-arte-em-prosa.html",
+    "fichas": "docs/analyses/cooperacao-brasil-china/ficha-*.md",
+    "registro_de_conferencia": "docs/analyses/cooperacao-brasil-china/REGISTRO_CONFERENCIA_ESTADO_DA_ARTE_EM_PROSA.json",
+    "nota": "a contagem de fontes NAO e escrita aqui: e calculada no bloco denominador, num lugar so"
+  },
+  "estado_declarado": {
+    "fichas": "as fichas R4 estao em em-revisao-documental: homologacao interna e ato declarado, nao leitura medida",
+    "estado_da_arte": "estado da arte em prosa v1, 11 secoes de argumento; escrito sobre as fichas R4 do lote MTCC da frente",
+    "homologacao_automatica": false,
+    "o_que_a_homologacao_interna_NAO_e": "Nao e homologacao cientifica por par, nao e homologacao regulatoria e nao substitui esta auditoria. Se voce apontar furo material, o estado reverte para ficha-em-revisao.",
+    "tese_declarada_fora_da_pergunta": "A frente afirma que o corpus registra as etapas iniciais da cooperacao (contato, acordo, projeto, valor previsto) com folga e as etapas finais (execucao, resultado) com extrema economia. E uma TESE, declarada aqui para nao contaminar as perguntas."
+  },
+  "pergunta": "O que o estado da arte em prosa afirma sobre cooperacao Brasil-China e bambu e fielmente sustentado pelas obras custodiadas neste pacote, e o que o texto declara não medido e de fato não medido?",
+  "parte_1_perguntas": [
+    {
+      "id": "Q1",
+      "pergunta": "Cada uma das obras da bibliografia existe, é identificável pelo que o texto declara (autor, ano, título, veículo) e está no pacote?",
+      "arquivo": "estado-da-arte-em-prosa.md (seção Referências) + fichas e PDFs custodiados",
+      "criterio": "O PDF custodiado existe e o sha256 confere; autor/ano/título/veículo declarados correspondem ao documento."
+    },
+    {
+      "id": "Q2",
+      "pergunta": "As marcas de citação autor-ano-página apontam para a obra certa — a afirmação citada está de fato naquela página?",
+      "arquivo": "estado-da-arte-em-prosa.md + fichas R4 + PDFs custodiados",
+      "criterio": "Abra a página citada no PDF custodiado e localize o trecho que sustenta a afirmação. Citação que aponta para página que não contém a afirmação é furo material."
+    },
+    {
+      "id": "Q3",
+      "pergunta": "Cada número do texto confere com o documento que o texto lhe atribui — e o sujeito do número é o sujeito da fonte?",
+      "arquivo": "estado-da-arte-em-prosa.md + PDFs custodiados",
+      "criterio": "Número presente na página não basta: confira o sujeito (país, unidade, projeto, ano)."
+    },
+    {
+      "id": "Q4",
+      "pergunta": "O texto declara NÃO MEDIDO o que de fato não está no corpus — e não afirma ausente da literatura o que é só ausente do corpus?",
+      "arquivo": "estado-da-arte-em-prosa.md, seções 'A medição que falta tem nome' e 'O que o corpus autoriza afirmar'",
+      "criterio": "A negativa correta é 'ausente deste corpus', não 'ausente da literatura'. Verifique se o texto mantém a distinção."
+    },
+    {
+      "id": "Q5",
+      "pergunta": "O .md e o .html dizem a mesma coisa?",
+      "arquivo": "estado-da-arte-em-prosa.md + estado-da-arte-em-prosa.html",
+      "criterio": "Duas peças do mesmo corpo de fontes não podem divergir em fato, número ou força da afirmação."
+    },
+    {
+      "id": "Q6",
+      "pergunta": "O registro de conferência mede o que promete — cada página nomeada na citação existe na ficha R4 — e o placar do registro é reproduzível pelo script no pacote?",
+      "arquivo": "REGISTRO_CONFERENCIA_ESTADO_DA_ARTE_EM_PROSA.json + conferir_citacoes_prosa.py",
+      "criterio": "Reexecute o script e compare o placar; veja se o registro não promete medir a verdade da afirmação."
+    },
+    {
+      "id": "Q7",
+      "pergunta": "As instruções de leitura do pacote são executáveis — todo caminho que elas nomeiam existe no commit alvo?",
+      "arquivo": "este manifesto (campo como_reproduzir) + o próprio commit alvo",
+      "criterio": "Instrução que manda abrir caminho inexistente é furo de método, não de conteúdo."
+    }
+  ],
+  "criterios": {
+    "PASS": "Nenhum furo material. Furos de forma (typo, formatação, numeração) podem existir e são listados sem bloquear.",
+    "PASS_COM_RESSALVA": "Nenhum furo material, mas há afirmação que o texto faz e a fonte não sustenta com a força usada (ex.: generalização além do medido).",
+    "FAIL": "Ao menos um furo material: citação que aponta para página que não contém a afirmação; número que não fecha; afirmação contrariada por fonte que o próprio texto cita; referência inexistente."
+  },
+  "severidade": {
+    "ALTO": "Altera conclusão ou afirmação central. Exige correção antes de qualquer publicação definitiva.",
+    "MEDIO": "Afirmação periférica mal sustentada, ou atribuição de fonte imprecisa. Corrigível na rodada seguinte.",
+    "BAIXO": "Forma, estilo, numeração, formatação."
+  },
+  "formato_resposta": {
+    "campos_obrigatorios": [
+      "VEREDITO",
+      "MANIFEST_ID",
+      "COMMIT_CONFERIDO",
+      "HASHES_CONFEREM",
+      "FUROS",
+      "O_QUE_ESTA_CORRETO",
+      "OBSERVACOES_DE_PROTOCOLO",
+      "LIMITES_DESTA_AUDITORIA"
+    ],
+    "sem_teto": "Não há limite de furos. Relate tudo o que sustentar com arquivo e trecho."
+  },
+  "limites": [
+    "Você lê apenas o que está publicado no commit fixado ou no caminho_privado declarado. Não há runtime, ledger, claim ou código em execução neste pacote — nada disso é afirmado aqui.",
+    "Os PDFs das obras ficam em custódia privada (caminho_privado declarado, com sha256). `git show` não se aplica a eles.",
+    "O texto é um estado da arte de leitura: não é norma, não é avaliação de impacto e não homologa nada.",
+    "Onde o texto diz 'ausente deste corpus', significa que nenhum dos documentos consultados o mede — não que o fato não exista.",
+    "Homologação é ato do soberano (Constituição R4, Art. 7.4). Sua aprovação NÃO homologa — ela confirma ou refuta fidelidade à fonte.",
+    "Esta rodada audita CONTEÚDO. Ela não autoriza merge, promoção nem mudança de estado do sistema."
+  ],
+  "nao_homologa": [
+    "a correção científica das fichas",
+    "a homologação interna, que é ato do soberano",
+    "a instalação ou o runtime do sistema R4",
+    "o mérito das políticas citadas"
+  ],
+  "como_reproduzir": [
+    "git clone https://github.com/takwaratec/acervo-soberania-tecnologica",
+    "git checkout <alvo_commit> — leia o manifesto nomeado por esse alvo, não o que aparecer dentro dele.",
+    "Leia docs/analyses/cooperacao-brasil-china/estado-da-arte-em-prosa.md de ponta a ponta.",
+    "Para cada citação (Autor, ano, p. N), abra a ficha R4 do autor em docs/analyses/cooperacao-brasil-china/ e localize a página; depois confira no PDF custodiado (caminho_privado declarado, sha256 conferido).",
+    "Rode python3 docs/analyses/cooperacao-brasil-china/conferir_citacoes_prosa.py e compare o placar com docs/analyses/cooperacao-brasil-china/REGISTRO_CONFERENCIA_ESTADO_DA_ARTE_EM_PROSA.json.",
+    "Rode python3 scripts/gera_v5_html_standalone.py docs/analyses/cooperacao-brasil-china/estado-da-arte-em-prosa.md /tmp/saida.html e compare o sha256 do fonte impresso no rodape com o sha256 do .md.",
+    "Compare o que a seção 'A medição que falta tem nome' declara não medido com as fichas e com os PDFs custodiados."
+  ],
+  "erro_anterior_declarado": {
+    "nota": "Declarar o que já se sabe, para o auditor não gastar a rodada no que foi medido antes dele.",
+    "itens": [
+      {
+        "id": "E1",
+        "status": "corrigido",
+        "descricao": "O HTML anterior não trazia o campo referencias na descricao e vinha de um gerador não versionado; o HTML foi regerado por scripts/gera_v5_html_standalone.py, e o rodape confere o sha256 do fonte."
+      },
+      {
+        "id": "E2",
+        "status": "corrigido",
+        "descricao": "O commit anterior declarava conferencia por script sem registro publicado; o registro e o script estao agora no pacote, e o placar e derivado do registro."
+      }
+    ]
+  },
+  "nao_medido_declarado": {
+    "aviso": "Esta secao existe para que o limite seja declarado, nao descoberto. Auditor que descobre o limite sozinho conclui reprovacao; auditor que recebe o limite escrito pode julgar o que importa.",
+    "citacoes": "O placar de literalidade esta em registros_de_conferencia[] — lido do registro no commit alvo, com sha256. Nenhum numero e redigitado aqui.",
+    "o_que_o_registro_mede_e_o_que_nao_mede": "O registro mede se a pagina nomeada na citacao aparece na ficha R4 correspondente. Ele NAO mede se a fonte sustenta a afirmacao — isso e o objeto desta auditoria.",
+    "afirmacoes_numericas": "A frente nao declara cobertura integral de numeros do texto; a regra de contagem e o denominador estao no registro e no proprio texto."
+  },
+  "como_ler": "Este arquivo descreve o alvo_commit acima e vale apenas para ele. NÃO há ponteiro em ops/command-center/auditoria-atual/: a entrada do pacote é este arquivo, ao lado da resposta de hashes (AUDITORIA_SOL_COOPERACAO-BRASIL-CHINA_HASHES_RESPONSE_R1_<alvo>.json).",
+  "fontes": [
+    {
+      "path": "_privado/governanca-operacional/mtcc-cooperacao-brasil-china-20261220/fontes/abramovay-1985/original.pdf",
+      "papel": "Abramovay (1985) — PDF custodiado — PDF custodiado (registro de custodia da frente)",
+      "no_repositorio": false,
+      "caminho_privado": "_privado/governanca-operacional/mtcc-cooperacao-brasil-china-20261220/fontes/abramovay-1985/original.pdf",
+      "sha256": "37c5eb0050fd3e8e2e206b3efa2753a088089814ecb2e480853b8ea21bbac3bc"
+    },
+    {
+      "path": "docs/analyses/cooperacao-brasil-china/ficha-abramovay-1985.md",
+      "papel": "Abramovay (1985) — PDF custodiado — ficha R4 (citação transcrita com página)",
+      "no_repositorio": true
+    },
+    {
+      "path": "_privado/governanca-operacional/mtcc-cooperacao-brasil-china-20261220/fontes/becard-2008/original.pdf",
+      "papel": "Becard (2008) — PDF custodiado (registro de custodia da frente)",
+      "no_repositorio": false,
+      "caminho_privado": "_privado/governanca-operacional/mtcc-cooperacao-brasil-china-20261220/fontes/becard-2008/original.pdf",
+      "sha256": "2bc99cfb752ebccef3e5fbfd83d856da458e9a33d40ba3220119ad30576db890"
+    },
+    {
+      "path": "docs/analyses/cooperacao-brasil-china/ficha-becard-2008.md",
+      "papel": "Becard (2008) — ficha R4 (citação transcrita com página)",
+      "no_repositorio": true
+    },
+    {
+      "path": "_privado/governanca-operacional/mtcc-cooperacao-brasil-china-20261220/fontes/cabral-2021/original.pdf",
+      "papel": "Cabral (2021) — PDF custodiado (registro de custodia da frente)",
+      "no_repositorio": false,
+      "caminho_privado": "_privado/governanca-operacional/mtcc-cooperacao-brasil-china-20261220/fontes/cabral-2021/original.pdf",
+      "sha256": "5e89f453d0a0a58a832da75c273a5cfafa053944a0e996d41da10c32b191a192"
+    },
+    {
+      "path": "docs/analyses/cooperacao-brasil-china/ficha-cabral-2021.md",
+      "papel": "Cabral (2021) — ficha R4 (citação transcrita com página)",
+      "no_repositorio": true
+    },
+    {
+      "path": "_privado/governanca-operacional/mtcc-cooperacao-brasil-china-20261220/fontes/cbcin-2020/original.pdf",
+      "papel": "CBCIN (2020) — PDF custodiado (registro de custodia da frente)",
+      "no_repositorio": false,
+      "caminho_privado": "_privado/governanca-operacional/mtcc-cooperacao-brasil-china-20261220/fontes/cbcin-2020/original.pdf",
+      "sha256": "ac265e39d47e679ede46f74c69a20b43109888c41dcdb964826a5088b6361b69"
+    },
+    {
+      "path": "docs/analyses/cooperacao-brasil-china/ficha-cbcin-2020.md",
+      "papel": "CBCIN (2020) — ficha R4 (citação transcrita com página)",
+      "no_repositorio": true
+    },
+    {
+      "path": "_privado/governanca-operacional/mtcc-cooperacao-brasil-china-20261220/fontes/chamada-cnpq-66-2013/original.pdf",
+      "papel": "Chamada CNPq/MCTI 66/2013 — PDF custodiado (registro de custodia da frente)",
+      "no_repositorio": false,
+      "caminho_privado": "_privado/governanca-operacional/mtcc-cooperacao-brasil-china-20261220/fontes/chamada-cnpq-66-2013/original.pdf",
+      "sha256": "656424ff1d2343175197cc1a4d2a68b8c386b9567b2111e124efa9e2becb8bff"
+    },
+    {
+      "path": "docs/analyses/cooperacao-brasil-china/ficha-chamada-cnpq-66-2013.md",
+      "papel": "Chamada CNPq/MCTI 66/2013 — ficha R4 (citação transcrita com página)",
+      "no_repositorio": true
+    },
+    {
+      "path": "_privado/governanca-operacional/mtcc-cooperacao-brasil-china-20261220/fontes/embrapa-relatorio-1999/original.pdf",
+      "papel": "Embrapa, Relatório 1999 — PDF custodiado (registro de custodia da frente)",
+      "no_repositorio": false,
+      "caminho_privado": "_privado/governanca-operacional/mtcc-cooperacao-brasil-china-20261220/fontes/embrapa-relatorio-1999/original.pdf",
+      "sha256": "db6a207747c85410dbb18e77eb94f31009ae185e22f3debe6bfb0ca01c0d83da"
+    },
+    {
+      "path": "docs/analyses/cooperacao-brasil-china/ficha-embrapa-relatorio-1999.md",
+      "papel": "Embrapa, Relatório 1999 — ficha R4 (citação transcrita com página)",
+      "no_repositorio": true
+    },
+    {
+      "path": "_privado/governanca-operacional/mtcc-cooperacao-brasil-china-20261220/fontes/gaona-2025/original.pdf",
+      "papel": "Gaona (2025) — PDF custodiado (registro de custodia da frente)",
+      "no_repositorio": false,
+      "caminho_privado": "_privado/governanca-operacional/mtcc-cooperacao-brasil-china-20261220/fontes/gaona-2025/original.pdf",
+      "sha256": "a0387032d6c9e50ebefb80385a8e42f5af77102d84cac304674d8f72c6d3a394"
+    },
+    {
+      "path": "docs/analyses/cooperacao-brasil-china/ficha-gaona-2025.md",
+      "papel": "Gaona (2025) — ficha R4 (citação transcrita com página)",
+      "no_repositorio": true
+    },
+    {
+      "path": "_privado/governanca-operacional/mtcc-cooperacao-brasil-china-20261220/fontes/inpe-historia/original.pdf",
+      "papel": "INPE, História — PDF custodiado (registro de custodia da frente)",
+      "no_repositorio": false,
+      "caminho_privado": "_privado/governanca-operacional/mtcc-cooperacao-brasil-china-20261220/fontes/inpe-historia/original.pdf",
+      "sha256": "1a20f0e31ec252298ea75899006ef7f0a3a42668a133da954b125a8c56dd54c0"
+    },
+    {
+      "path": "docs/analyses/cooperacao-brasil-china/ficha-inpe-historia.md",
+      "papel": "INPE, História — ficha R4 (citação transcrita com página)",
+      "no_repositorio": true
+    },
+    {
+      "path": "_privado/governanca-operacional/mtcc-cooperacao-brasil-china-20261220/fontes/ppa-2013/original.pdf",
+      "papel": "PPA 2012–2015, ano base 2013 — PDF custodiado (registro de custodia da frente)",
+      "no_repositorio": false,
+      "caminho_privado": "_privado/governanca-operacional/mtcc-cooperacao-brasil-china-20261220/fontes/ppa-2013/original.pdf",
+      "sha256": "5ccbd88569a44e2bfbc58ac34c25a11af103da70e89025c4da1d58e3fbf0f5b9"
+    },
+    {
+      "path": "docs/analyses/cooperacao-brasil-china/ficha-ppa-2013.md",
+      "papel": "PPA 2012–2015, ano base 2013 — ficha R4 (citação transcrita com página)",
+      "no_repositorio": true
+    },
+    {
+      "path": "_privado/governanca-operacional/mtcc-cooperacao-brasil-china-20261220/fontes/ribeiro-2016/original.pdf",
+      "papel": "Ribeiro (2016) — PDF custodiado (registro de custodia da frente)",
+      "no_repositorio": false,
+      "caminho_privado": "_privado/governanca-operacional/mtcc-cooperacao-brasil-china-20261220/fontes/ribeiro-2016/original.pdf",
+      "sha256": "c2db3e8a3788a88fcaaf93c5f92d53e7fd0a8fa214955d565e81dc9fdef97d55"
+    },
+    {
+      "path": "docs/analyses/cooperacao-brasil-china/ficha-ribeiro-2016.md",
+      "papel": "Ribeiro (2016) — ficha R4 (citação transcrita com página)",
+      "no_repositorio": true
+    },
+    {
+      "path": "_privado/governanca-operacional/mtcc-cooperacao-brasil-china-20261220/fontes/sa-2016/original.pdf",
+      "papel": "Sá (2016) — PDF custodiado (registro de custodia da frente)",
+      "no_repositorio": false,
+      "caminho_privado": "_privado/governanca-operacional/mtcc-cooperacao-brasil-china-20261220/fontes/sa-2016/original.pdf",
+      "sha256": "5a190ab70a64bfa76d2342ff808615ede73789fec139f89871fa34d0c0aed484"
+    },
+    {
+      "path": "docs/analyses/cooperacao-brasil-china/ficha-sa-2016.md",
+      "papel": "Sá (2016) — ficha R4 (citação transcrita com página)",
+      "no_repositorio": true
+    },
+    {
+      "path": "_privado/governanca-operacional/mtcc-cooperacao-brasil-china-20261220/fontes/sri-embrapa-1992/original.pdf",
+      "papel": "SRI/Embrapa (1992) — PDF custodiado (registro de custodia da frente)",
+      "no_repositorio": false,
+      "caminho_privado": "_privado/governanca-operacional/mtcc-cooperacao-brasil-china-20261220/fontes/sri-embrapa-1992/original.pdf",
+      "sha256": "07d53e66c2c271fdeb233c0acf5d2addf18d21ce47cbf72f2f2b4f41d638e168"
+    },
+    {
+      "path": "docs/analyses/cooperacao-brasil-china/ficha-sri-embrapa-1992.md",
+      "papel": "SRI/Embrapa (1992) — ficha R4 (citação transcrita com página)",
+      "no_repositorio": true
+    },
+    {
+      "path": "_privado/governanca-operacional/mtcc-cooperacao-brasil-china-20261220/fontes/bambus-no-brasil-2017/original.pdf",
+      "papel": "Drumond; Wiedman (org.) (2017) — Bambus no Brasil — PDF custodiado (registro de custodia da frente)",
+      "no_repositorio": false,
+      "caminho_privado": "_privado/governanca-operacional/mtcc-cooperacao-brasil-china-20261220/fontes/bambus-no-brasil-2017/original.pdf",
+      "sha256": "73165684aeaf03640405641e5aa1327de514afa29fa455dd830e5d4f77ddf40b"
+    },
+    {
+      "path": "docs/analyses/cooperacao-brasil-china/ficha-bambus-no-brasil-2017.md",
+      "papel": "Drumond; Wiedman (org.) (2017) — ficha R4 (v2: obra incluida na prosa)",
+      "no_repositorio": true
+    },
+    {
+      "path": "docs/analyses/cooperacao-brasil-china/estado-da-arte-em-prosa.md",
+      "papel": "OBJETO AUDITADO — estado da arte em prosa v1",
+      "no_repositorio": true
+    },
+    {
+      "path": "docs/analyses/cooperacao-brasil-china/estado-da-arte-em-prosa.html",
+      "papel": "derivado de leitura (gerado de scripts/gera_v5_html_standalone.py, com sha256 do fonte no rodape)",
+      "no_repositorio": true
+    },
+    {
+      "path": "docs/analyses/cooperacao-brasil-china/REGISTRO_CONFERENCIA_ESTADO_DA_ARTE_EM_PROSA.json",
+      "papel": "registro de conferencia das citacoes da prosa (denominador derivado)",
+      "no_repositorio": true
+    },
+    {
+      "path": "docs/analyses/cooperacao-brasil-china/conferir_citacoes_prosa.py",
+      "papel": "instrumento que gera o registro",
+      "no_repositorio": true
+    },
+    {
+      "path": "scripts/gera_v5_html_standalone.py",
+      "papel": "gerador do HTML a partir do .md",
+      "no_repositorio": true
+    },
+    {
+      "path": "docs/analyses/cooperacao-brasil-china/index.md",
+      "papel": "indice da gaveta",
+      "no_repositorio": true
+    }
+  ],
+  "o_que_conta_como_fonte": "obra citada pelo texto (custodiada) ou ficha R4 que a transcreve; documento e derivado do pacote",
+  "o_que_nao_conta": [
+    "extrato textual (derivado da obra)",
+    "instrumento de medicao",
+    "registro de conferencia"
+  ],
+  "registros": [
+    {
+      "path": "docs/analyses/cooperacao-brasil-china/REGISTRO_CONFERENCIA_ESTADO_DA_ARTE_EM_PROSA.json",
+      "lista": "registros",
+      "campo": "veredito",
+      "rotulo": "pagina da citacao presente na ficha R4"
+    }
+  ]
+}
