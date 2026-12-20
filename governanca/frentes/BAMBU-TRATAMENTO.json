@@ -29,8 +29,13 @@
  "herdado_de": {
   "BORO": {
    "estado": "ABSORVIDA",
-   "absorbida_em": "2026-11-28",
-   "gaveta_no_acervo": "docs/analyses/boro/**"
+   "absorvida_em": "2026-11-28",
+   "absorvida_por_primeiro": "BAMBU-SCIENCE",
+   "sucessora": "BAMBU-TRATAMENTO",
+   "sucessora_declarada_em": "2026-12-08",
+   "registro_vigente_em": "2026-12-20",
+   "gaveta_no_acervo": "docs/analyses/boro/**",
+   "nota": "BORO foi absorvida em 2026-11-28 por BAMBU-SCIENCE (f7785075) e passou a BAMBU-TRATAMENTO na cisao de 2026-12-08 (9a02c8718). Em 2026-12-20 o soberano extingue BAMBU-SCIENCE (d67e09f58): o ponteiro absorvida_por do BORO, que apontava para frente extinta, passa a apontar para a sucessora viva BAMBU-TRATAMENTO. BORO nao volta a ser frente autonoma; o registro dela permanece como historico."
   },
   "COBRE": {
    "estado": "ABSORVIDA",
@@ -116,6 +121,14 @@
     "nota": "52 PDFs, um por ficha que declara pacote_fonte_privado; sha conferido contra a ficha antes de subir e baixado de volta depois (52/52). Manifesto e MANIFESTO_SHA256.txt na propria pasta."
    },
    "motivo": "o lote anterior era parcial (7 objetos) e a divisao era por data de coleta, nao por assunto; o soberano determinou pasta unica da frente, e a custodia consolidada tem 52 objetos"
+  },
+  {
+   "em": "2026-12-20",
+   "campo": "herdado_de.BORO.sucessora",
+   "valor_novo": "BAMBU-TRATAMENTO (ponteiro absorvida_por da frente BORO passa a apontar para a sucessora viva, apos extincao de BAMBU-SCIENCE em d67e09f58)",
+   "autorizado_por": "FABIO_SOBERANO",
+   "ato": "reconhecimento do regente comum de BAMBU-ESTRUTURAL e BAMBU-TRATAMENTO; baixa definitiva de BORO como frente autonoma",
+   "limite": "Nenhuma ficha muda de estado_documental por esta correcao; custodia nao e tocada; nao homologa."
   }
  ],
  "particao_em_gavetas": {
