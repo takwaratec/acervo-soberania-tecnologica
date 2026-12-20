@@ -133,5 +133,57 @@
   "como_foi_medido": "git ls-tree -r origin/main docs/analyses/saneamento = 39 arquivos (README.md, MANIFESTO_FICHAS.json, 37 fichas); HEAD da main c785f04c e o merge da PR 366",
   "medido_em": "2026-12-20"
  },
- "pendencia_declarada": "docs/analyses/saneamento/ sem index.md e fora de docs/analyses/index.md e do mkdocs.yml (dono EDITORIAL; PR propria); a declaracao do portal (main_head) e snapshot e se vence quando a main anda; observacao de despacho da rodada 4 Sol: a gaveta do acervo tem as 37 fichas adaptadas e o bloco B do instrumento lê corpus/fichas/ do pacote, nao a gaveta."
+ "pendencia_declarada": "docs/analyses/saneamento/ sem index.md e fora de docs/analyses/index.md e do mkdocs.yml (dono EDITORIAL; PR propria); a declaracao do portal (main_head) e snapshot e se vence quando a main anda; observacao de despacho da rodada 4 Sol: a gaveta do acervo tem as 37 fichas adaptadas e o bloco B do instrumento lê corpus/fichas/ do pacote, nao a gaveta.",
+ "corpus_consolidado_20261220": {
+  "em": "2026-12-20",
+  "por": "SANEAMENTO (frente), emenda autorizada pelo soberano (audio: \"resolver a questao da PR vencida e atualizar o registro da nossa frente com esse corpus consolidado...\")",
+  "gaveta_acervo": {
+   "caminho": "docs/analyses/saneamento/",
+   "arquivos": 40,
+   "fichas": 37,
+   "manifesto": "MANIFESTO_FICHAS.json sha256 c2f17956889e511fba3328185fbce220ab08d4c823b9b03967553153a3040f1b",
+   "index": "index.md (PR 445, 15600823)",
+   "abertura": "ABERTURA_DE_GAVETA_20261202.md (README renomeado na PR 445)",
+   "main_medida": "fecd61c29c2f"
+  },
+  "corpus": {
+   "obras_no_manifesto_de_fichas": 99,
+   "obras_na_tabela": 98,
+   "custodiadas": 97,
+   "pendente_de_identidade": "10_1590_scielopreprints.17591",
+   "fichas_citadas_no_documento": 37,
+   "fichas_promovidas_a_gaveta": 37,
+   "documento_sha256": "776e28447299ef9f3ac3d8cbb28ceb5abcfbb3281d74930c7a2ea94dc1464092"
+  },
+  "processado_pela_R4": {
+   "resposta": "SIM para o corpus da frente — o protocolo R4 foi cumprido nos dois sentidos medidos: (a) registro e escopo: ledger r4-claims (aberta 2026-12-02 por FABIO_SOBERANO, write_scope de 3 caminhos), espelho byte-identico, contrato derivado com os 3 caminhos, portal 7/7 LIBERADO no HEAD fecd61c2; (b) pipeline do material: varredura (99 obras) -> custodia no Drive -> fichas -> estado da arte -> auditoria Teco (R16 APROVADO, 0 defeitos; 99 fichas, 756 transcricoes conferidas pagina a pagina; as 37 do pacote identicas byte a byte a copia da R46) -> gaveta (40 arquivos, validate_frontmatter 39 .md 0 erros) -> pacote Sol rodada 4 selado e AGUARDANDO parecer.",
+   "nao_e": "nao ha selo do motor MTCC (lote de fichas pelo motor R38): as fichas desta frente sao fichas de leitura humanas/agente, auditadas pelo Teco — o inventario de 2026-12-16 registra 21 frentes sem selo do motor, e SANEAMENTO e uma delas. Se \"processado pela R4\" significar selo do motor, a resposta e NAO.",
+   "medido_em": "2026-12-20"
+  },
+  "custodia_no_drive": {
+   "remote": "gdrive-custodia:CustodiaAcervo/saneamento-mtcc-20261118",
+   "pacote_sol": "auditoria-sol-20261214: 41 arquivos (37 corpus + 4 fontes externas) = 154.133.921 bytes; conferido hoje por rclone lsf: 41/41 presentes, 0 diferenca de bytes contra INDICE_CUSTODIA.json (154.133.921); 4 documentos do pacote (INDICE, MANIFEST, HASHES_RESPONSE, INSTRUMENTO) com sha256 igual ao git (aa24c744, d6362949, 2868cf13, 189c903d)",
+   "mae": "saneamento-mtcc-20261118 tem 9 pastas (pdf/ 50 arquivos, corpus-ampliado-20261203, mesa-externas-20261208, mesa-sinisa-20261208, mesa-bet-20261206, fontes-primarias-*, custodia-mulheres-tecem-20261204)",
+   "conferido_em": "2026-12-20"
+  },
+  "fichas_conformidade_R4": {
+   "gaveta": "docs/analyses/saneamento/fichas/ — 37 fichas; front matter: tipo_documental ficha-cientifica, estado_documental em-revisao-documental, responsavel_curadoria Fabio Takwara, frente SANEAMENTO, ficha_original_sha256; corpo byte a byte da ficha auditada",
+   "validate": "scripts/validate_frontmatter.py --strict: 39 .md, 0 erros; mkdocs build --strict: ok",
+   "auditoria": "Teco R16 APROVADO 0 defeitos (R46 identica 37/37)",
+   "portal": "7/7 declaracoes LIBERADO no HEAD fecd61c2 (PR 276)",
+   "medido_em": "2026-12-20"
+  },
+  "portal": {
+   "main_head": "fecd61c29c2f",
+   "declaracao": "lab main d749385d (PR 276)",
+   "verificado": "LIBERADO — 7 declaracoes verificadas",
+   "nota": "a declaracao e snapshot do HEAD; anda com a main"
+  },
+  "espelho": {
+   "origem_commit": "458514675",
+   "pr": 449,
+   "merge": "fecd61c29c2f",
+   "emenda_reaplicada": "a emenda 4e140b435 foi sobrescrita pela reescrita da r4-claims (d4b40dc8b/d67e09f58) e reaplicada em 458514675; espelho byte-identico (blob 8ea137f71); MANIFESTO origem_commit 458514675"
+  }
+ }
 }
