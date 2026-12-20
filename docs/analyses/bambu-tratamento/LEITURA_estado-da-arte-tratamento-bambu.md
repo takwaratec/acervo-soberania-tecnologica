@@ -7,7 +7,7 @@ natureza: "edicao-de-leitura"
 estado_documental: em-revisao-documental
 responsavel_curadoria: Fabio F. Resck
 versao: 1
-data_revisao: 2026-12-17
+data_revisao: 2026-12-20
 base_historica: "estado-da-arte-tratamento-bambu.md, versao 13"
 gaveta: bambu-tratamento
 ---
@@ -24,7 +24,7 @@ gaveta: bambu-tratamento
 
 ## Parte 1, Resumo executivo
 
-Este texto responde a uma pergunta que apareceu numa sala de aula, diante de quarenta pessoas: por que tão poucas investiriam suas economias numa casa de bambu? A resposta curta é desconfiança na durabilidade, e a resposta longa é o que ocupa as páginas seguintes, porque a desconfiança tem fundamento, e o fundamento está medido em parte e não medido em outra.
+Este texto responde a uma pergunta que apareceu numa sala de aula, diante de quarenta pessoas: por que tão poucas investiriam suas economias numa casa de bambu? A resposta curta é uma interpretação, e não uma medição da turma: desconfiança na durabilidade. A resposta longa é o que ocupa as páginas seguintes, porque a desconfiança tem fundamento, e o fundamento está medido em parte e não medido em outra.
 
 O tratamento químico é o que separa o bambu de uma vida curta. Fungo de podridão e de mancha, cupim de madeira seca e subterrâneo, besouro broca e a água que entra e sai do colmo atacam a peça em serviço, e o preservante existe para retardar esse processo. A promessa é durar. Este texto examina o que as obras disponíveis medem sobre essa promessa, e o que elas medem sobre o preço dela.
 
@@ -50,7 +50,7 @@ O registro é de experiência, não de ensaio. Vale a mesma regra que o restante
 
 Num curso de extensão sobre tratamento e uso do bambu, em 2019, a foto de um casebre de bambu foi projetada para a turma e a pergunta foi feita ao grupo: **quantos ali investiriam suas economias numa casa de bambu como aquela?** Dos quarenta presentes, três levantaram a mão, timidamente.
 
-A cena não é anedota de abertura. Ela é o problema. Não era falta de interesse pelo material, nem falta de técnica de construção: era falta de confiança na durabilidade, e a desconfiança tinha fundamento. Quem constrói com bambu no Brasil aprendeu, em geral, na própria obra que a peça sem tratamento apodrece rápido e que a peça tratada com o que havia à mão podia ser pior para quem aplicava do que para o cupim. O curso existia para responder a isso, e a resposta exigia três coisas que não estavam disponíveis juntas: um tratamento que funcionasse, um processo que a comunidade pudesse operar e um destino para o resíduo que não fosse o quintal do vizinho.
+A cena não é anedota de abertura. Ela é o problema. O que ela mede é o tamanho da recusa, três entre quarenta, e não a razão dela: a turma não foi perguntada por que não investiria. A leitura que faço do que vivi ali, e que este texto assume, é que não era falta de interesse pelo material nem falta de técnica de construção: era falta de confiança na durabilidade. E a desconfiança tem fundamento. Quem constrói com bambu no Brasil aprendeu, em geral, na própria obra que a peça sem tratamento apodrece rápido e que a peça tratada com o que havia à mão podia ser pior para quem aplicava do que para o cupim. O curso existia para responder a isso, e a resposta exigia três coisas que não estavam disponíveis juntas: um tratamento que funcionasse, um processo que a comunidade pudesse operar e um destino para o resíduo que não fosse o quintal do vizinho.
 
 ### 2.2 2012, Rio de Janeiro: a conexão que não era flexível
 
@@ -96,7 +96,7 @@ Esse último ponto é o mais importante desta parte para o argumento do texto. *
 
 ### 2.7 O que esta série é, e o que ela não é
 
-**A série não é uma sequência de êxito**: é uma sequência de tentativas em que a primeira rachou nas pontas e foi reparada, sem colapsar, a segunda custou caro em resina, a terceira resistiu três anos e meio com um reparo, e a inspeção que o texto registra na seção 2.4 ocorreu aos três anos de exposição, e a quarta foi vendida antes que o mecanismo pudesse ser aprofundado. O que se acumulou foi conhecimento de detalhamento, onde a ligação cede, onde a água entra, onde o sol racha , , e não conhecimento de preservação medida.
+**A série não é uma sequência de êxito**: é uma sequência de tentativas em que a primeira rachou nas pontas e foi reparada, sem colapsar, a segunda custou caro em resina, a terceira resistiu três anos e meio de exposição total, com um único reparo, e a inspeção que o texto registra na seção 2.4 ocorreu aos três anos, e a quarta foi vendida antes que o mecanismo pudesse ser aprofundado. O que se acumulou foi conhecimento de detalhamento, onde a ligação cede, onde a água entra, onde o sol racha, e não conhecimento de preservação medida.
 
 Isso delimita o que este texto pode fazer com a própria experiência, e a delimitação é o que permite usá-la sem inflá-la:
 
@@ -146,7 +146,7 @@ A segunda metade da conta está medida em três obras independentes, e a primeir
 
 O artigo de 2025 tratou *Dendrocalamus giganteus*, *Bambusa vulgaris* e *Gigantochloa nigrociliata* com CCA a 4% em ciclo full-cell (a peça fica submersa em solução preservante sob vácuo e depois sob pressão), com metade das amostras seca a 40 °C até cerca de 7% de umidade. A penetração média em colmo seco ficou em 92,9%, 91,0% e 93,9% (Khatun et al., 2025, pp. 2, 3), e a retenção ficou em 1,67, 1,53 e 1,77 kg/m³, ou 20,6%, 19,3% e 22,4% da meta de 8 kg/m³ que os próprios autores declaram (Khatun et al., 2025, p. 7). A parede foi atravessada quase inteira, e a retenção ficou em cerca de um quinto da meta de 8 kg/m³ que os próprios autores declaram. São duas grandezas diferentes, e o texto não as confunde: **penetração** mede até onde o produto chegou; **retenção** mede quanto ficou, comparado a uma meta, não comparado ao que entrou, porque o ensaio não mede a quantidade inicial introduzida. Dizer que "menos de um quarto do produto permaneceu" seria afirmar mais do que a fonte mede; o que ela mede é retenção abaixo de um quarto da meta. A conclusão da obra sobre tratabilidade, ainda assim, é favorável, e é nessa convivência que está o problema. O número que circula é o da penetração.
 
-A tese de Gauss mediu os dois lados do processo. Em tiras de *D. asper*, o vácuo-pressão entregou 14,79 e 21,79 kg/m³ (Gauss, 2020, p. 89). Em varas roliças de *Phyllostachys edulis*, o CCB em autoclave full-cell entregou 7,2 kg/m³ e a imersão com DOT entregou 2,2 kg/m³ (Gauss, 2020, p. 110). A diferença entre processo ativo e processo passivo é de uma ordem de grandeza, e aparece dentro da mesma espécie e do mesmo produto.
+A tese de Gauss mediu os dois lados do processo. Em tiras de *D. asper*, o vácuo-pressão entregou 14,79 e 21,79 kg/m³ (Gauss, 2020, p. 89). Em varas roliças de *Phyllostachys edulis*, o CCB a 3,5% em autoclave full-cell entregou 7,2 kg/m³ e a imersão com DOT a 8% entregou 2,2 kg/m³, com 0,5 kg de extrato de tanino por 1000 L na solução de DOT (Gauss, 2020, pp. 103, 110). Os dois valores diferem por cerca de 3,3 vezes, e não por uma ordem de grandeza, e a comparação não isola o método de aplicação: produto, concentração e processo mudam ao mesmo tempo, CCB a 3,5% em autoclave contra DOT a 8% em imersão de 7 a 10 dias. A tese atribui a retenção menor do DOT à imersão passiva (Gauss, 2020, p. 111); o que os dois números medem, isoladamente, é a diferença entre dois tratamentos completos, na mesma espécie e no mesmo tipo de peça.
 
 ### 3.5 A lixiviação leva o que entrou
 
