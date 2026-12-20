@@ -3,10 +3,10 @@
  "frente": "HIS-ATHIS",
  "peca": {
   "arquivo": "docs/analyses/athis/estado-da-arte.md",
-  "bytes": 76821,
-  "sha256": "f7f408699602711b46d1cdeedebd95b6c6f08f0bdaa725a953a1a102d61f4fcb"
+  "bytes": 76320,
+  "sha256": "4ff34ba3775bebf28d1ff39f0e3905a4292345edf2b68ccb51140d3b1c08ed3a"
  },
- "gerado_em": "2026-12-19",
+ "gerado_em": "2026-12-20",
  "mede": "para cada uma das 150 chamadas autor-ano entre parenteses do texto publicado, a pagina do PDF custodiado em que a afirmacao esta ancorada — ou o artigo da Lei 11.888/2008, quando a fonte e a lei",
  "convencao": "pagina do PDF (contagem do arquivo, primeira pagina = 1), nao a pagina impressa no rodape; a lei de 2008 e citada por artigo porque nao tem PDF custodiado",
  "totais": {
