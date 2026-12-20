@@ -5,7 +5,7 @@ titulo: "Soberania social: a desigualdade como problema de formação, de territ
 subtitulo: "estado da arte do eixo, com autores, bibliografia e o que o corpus mede"
 data_revisao: 2026-12-20
 responsavel_curadoria: Fabio Takwara
-parecer: "v13: acrescenta Darcy Ribeiro fundador da Universidade de Brasília, o pensamento complexo de Edgar Morin na abertura e a destinação do corpus à regulamentação da Lei do Bambu (decisão do soberano, 2026-12-20); auditoria anterior: Teco/Luna v12 (R4 APTO_PARA_LEITURA, 2026-12-16) e Sol R1/R3 (2026-12-16/18); pareceres em registros/auditoria_teco/ e auditoria_sol_r1/, auditoria_sol_r3/"
+parecer: "auditoria interna Teco/Luna da v13 em 18 rodadas (R1–R17 CORRIGIR_ANTES; R18 OK, 2026-12-20), pareceres em auditoria_v13_teco/; auditorias anteriores: Teco/Luna v12 (R4 APTO_PARA_LEITURA, 2026-12-16) e Sol R1/R3 (2026-12-16/18)"
 gaveta: soberania-social
 frente: SOBERANIA-SOCIAL
 recorte: "o corpus citável do eixo lido em prosa, das origens da crítica da desigualdade ao enfrentamento socioambiental contemporâneo"
