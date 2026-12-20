@@ -50,6 +50,7 @@ Esta gaveta **absorve a gaveta `fundamentos`** (ato do soberano de 2026-12-17; a
 
 - [Censo Demográfico 2022 — características dos domicílios (IBGE)](ibge-censo-2022-caracteristicas-domicilios.md)
 - [Relatório final da CPI das ONGs (Senado Federal, 2023)](cpi-ongs-relatorio-final-2023.md)
+- [Relatório em prosa — CPI das ONGs e o FDD: o dinheiro carimbado e a prestação de contas](RELATORIO_CPI_ONGs_FDD_20261218.md) — apanhados em prosa (Parte I), glossário (II), bibliografia ABNT (III); recibo de custódia em [RECIBO_CUSTODIA_DOSSIE_LEGISLATURA_20261218.json](RECIBO_CUSTODIA_DOSSIE_LEGISLATURA_20261218.json)
 - [Edital Jatuarana 2025 — concessão florestal](edital-jatuarana-2025-concessao-florestal.md)
 - [Instrução Normativa IBAMA nº 7/2003 — PMFS com mogno](in-ibama-07-2003-mogno.md)
 - [Instrução Normativa MMA nº 5/2006 — PMFS na Amazônia Legal](in-mma-05-2006-pmfs.md)
