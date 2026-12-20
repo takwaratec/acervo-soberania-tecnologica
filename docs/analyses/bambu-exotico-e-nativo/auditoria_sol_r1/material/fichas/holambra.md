@@ -30,7 +30,7 @@ eixo: "06-bambu-exotico-e-nativo"
 
 # Projeto de manejo de bambu na macrorregião de Campinas — proposta
 
-> **Síntese:** A proposta desenha um programa de manejo de bambu invasor (*Phyllostachys aurea*, *P. edulis*) na **macrorregião de Campinas** — Mogi Mirim, Mogi Guaçu, Louveira, Tatuí e entorno — como **serviço florestal**: controle de uma planta que toma matas ciliares e compete com a Mata Atlântica, renda para quem maneja e frente de escoamento de matéria-prima tratada. O desenho se apoia no **modelo cooperativista e no centro de escoamento que a região já possui**: as cooperativas de produtores de flores e o CEA Flor (Ceaflor), o "ceasa das flores", em Holambra, com espaço ocioso e quiosques que vendem bambu importado da Tailândia, da Indonésia e da China. É documento de projeto, e não medição: não há, nele, dado de área infestada; os relatos sobre os municípios vêm de fontes de terceiros não declaradas, **a checar**.
+> **Síntese:** A proposta desenha um programa de manejo de bambu invasor (*Phyllostachys aurea*, *P. edulis*) na **macrorregião de Campinas** — Jundiaí, Louveira, Vinhedo, Campinas, Mogi Mirim, Mogi Guaçu e Itapira — como **serviço florestal**: controle de uma planta que toma matas ciliares e compete com a Mata Atlântica, renda para quem maneja e frente de escoamento de matéria-prima tratada. O desenho se apoia no **modelo cooperativista e no centro de escoamento que a região já possui**: as cooperativas de produtores de flores e o CEA Flor (Ceaflor), o "ceasa das flores", em Holambra, com espaço ocioso e quiosques que vendem bambu importado da Tailândia, da Indonésia e da China. É documento de projeto, e não medição: não há, nele, dado de área infestada; os relatos sobre os municípios vêm de fontes de terceiros não declaradas, **a checar**.
 
 ## 1. Dados gerais
 
@@ -67,7 +67,7 @@ eixo: "06-bambu-exotico-e-nativo"
 - A ficha reproduz **o que o documento diz**, com âncora e página; não endossa a conclusão do autor.
 - **Não há hectare medido** nesta fonte, salvo onde o texto acima disser explicitamente o contrário.
 - **Licença:** nao declarada (texto autoral privado). Por isso a ficha publica metadado e síntese, não a reprodução integral do texto.
-- Fontes citadas dentro do documento **não foram verificadas** nesta ficha; os relatos sobre Mogi Mirim, Mogi Guaçu, Louveira e Tatuí (parque e plano de macrodrenagem) são de terceiros e **precisam ser checados de novo**.
+- Fontes citadas dentro do documento **não foram verificadas** nesta ficha; os relatos sobre Jundiaí, Louveira, Vinhedo, Campinas, Mogi Mirim, Mogi Guaçu e Itapira são de terceiros e **precisam ser checados de novo**.
 - Na proposta, Holambra é o **CEA Flor e o modelo cooperativo**; o manejo relatado é da macrorregião de Campinas.
 - A técnica de tratamento (forno ecológico de vapor saturado com pirólise) é agenda de pesquisa à parte e não invalida o arranjo cooperativo para entrega de matéria-prima num centro de distribuição com infraestrutura e histórico documentado.
 
