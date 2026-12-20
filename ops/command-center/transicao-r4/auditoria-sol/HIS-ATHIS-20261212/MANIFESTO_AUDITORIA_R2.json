@@ -1,0 +1,170 @@
+{
+ "SCHEMA": "TAKWARATEC_R4_AUDIT_MANIFEST_R1",
+ "VERSAO": "1",
+ "GERACAO": "R4",
+ "DATA": "2026-12-20",
+ "AUTORIDADE": "FABIO (pedido de auditoria externa de conteúdo, 2026-12-20)",
+ "STATUS": "ABERTO",
+ "SUBSTITUI": "HIS-ATHIS-AUDIT-20261212-R1 (aberta em 12/12, nunca respondida; esta rodada parte da edição de 20/12)",
+ "manifest_id": "HIS-ATHIS-AUDIT-20261220-R2",
+ "status": "ABERTO",
+ "tipo": "CONTEUDO",
+ "frente": "HIS-ATHIS",
+ "alvo": {
+  "repository": "takwaratec/acervo-soberania-tecnologica",
+  "branch": "main",
+  "commit_do_conteudo": "504f3cef00228c30a6ef7c3e66c9b9bc27cbcff8",
+  "caminho_do_objeto": "docs/analyses/athis/estado-da-arte.md",
+  "objeto_sha256": 76320,
+  "objeto_bytes": "4ff34ba3775bebf28d1ff39f0e3905a4292345edf2b68ccb51140d3b1c08ed3a",
+  "ancora": "O manifesto nao nomeia o proprio commit (campo que nomeia o proprio commit nao consegue ser verdadeiro): a ancora e o sha256 do manifesto, publicado no ponteiro; o auditor confere esse hash contra o arquivo que abriu e resolve cada fonte no commit_do_conteudo. Objetos se autenticam pelo sha256 de cada fonte e pela custodia.",
+  "como_o_auditor_confere": "1) abre o manifesto no branch; 2) confere sha256 declarado de cada fonte; 3) para cada chamada, a pagina do PDF da custodia corresponde ao CONFERENCIA_PAGINAS.json",
+  "nota": "Edicao R2.1: acata os dois achados procedentes do Teco (T6a e T7); o conteudo em 'erro_anterior_declarado' vale para a edicao anterior (5c31a84f) e fica fechado nesta."
+ },
+ "pergunta": "O texto publicado (23 secoes, 27 referencias, 26 obras custodiadas) sustenta, nas 150 chamadas de citacao, cada afirmacao que faz sobre o conteudo dessas obras, e as lacunas que declara sao da literatura e nao da leitura do autor?",
+ "fora_de_escopo": [
+  "estilo, extensão, estrutura e gênero do texto (é texto de leitura para público geral, não peça de apreciação, não minuta de política, não parecer técnico)",
+  "as 116 obras custodiadas como corpus: só se audita o que o texto afirma, não a gaveta inteira",
+  "as 8 fichas da frente como objeto de ficha: os aparatos viajam para permitir refazer a conta, não para serem aprovados",
+  "homologação: auditor aponta, não homologa"
+ ],
+ "fontes": [
+  {
+   "path": "docs/analyses/athis/estado-da-arte.md",
+   "bytes": 76320,
+   "sha256": "4ff34ba3775bebf28d1ff39f0e3905a4292345edf2b68ccb51140d3b1c08ed3a",
+   "papel": "OBJETO AUDITADO (texto-fonte, 23 secoes)"
+  },
+  {
+   "path": "docs/analyses/athis/estado-da-arte.html",
+   "bytes": 93852,
+   "sha256": "cf6cdf8a8ccbac38053b20e25b1c7a8e35d28dd02b90a03291fd17a18154dea1",
+   "papel": "leitura derivada do md (HTML unico, 23 secoes, mesmo conteudo)"
+  },
+  {
+   "path": "docs/analyses/athis/CONFERENCIA_PAGINAS.json",
+   "bytes": 51767,
+   "sha256": "a6cda91b2c2f2e704ff3430449e9a84a47ab584965b24c76320315bae62a9e53",
+   "papel": "registro chamada-a-chamada: 150 chamadas (147 pagina_pdf + 3 artigo de lei), 26 obras, 28 rotulos, 1 fonte legal"
+  },
+  {
+   "path": "docs/analyses/athis/MANIFESTO_CUSTODIA.json",
+   "bytes": 40128,
+   "sha256": "6fc880bcd0b1f99b57289a0d5efd7aff8781bc810917babfac3d8618ce2f82a4",
+   "papel": "custodia declarada: 116 objetos, 1.513.864.907 bytes, sha256+drive_id, e o peca.markdown = md de hoje"
+  },
+  {
+   "path": "docs/analyses/athis/NOTA_DE_CUSTODIA.md",
+   "bytes": 3383,
+   "sha256": "555c1295b5e6d8361f49366243fb245457cb4f64cfe30c734c222cd25bc9c92e",
+   "papel": "aritmetica 27/150/151/116/116/23"
+  }
+ ],
+ "custodia_privada": {
+  "caminho": "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/his-athis-gaveta-r4-20261210/pdf",
+  "objetos": 116,
+  "bytes": 1513864907,
+  "regra": "um arquivo por obra, nomeado pelo prefixo de 12 caracteres do sha256 seguido do nome original. O auditor resolve o binário pelo prefixo do sha256 que o manifesto lista, e confere o sha256 do arquivo baixado contra o declarado antes de ler.",
+  "conferencia": {
+   "sha256_local_igual_provedor": "116 de 116",
+   "nome_do_objeto_bate_com_sha": "116 de 116"
+  },
+  "pdf_da_peca": {
+   "caminho": "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/his-athis-gaveta-r4-20261210/peca/estado-da-arte.pdf",
+   "bytes": 119920,
+   "sha256": "746dab3a0375c836ff420a1e600677c3a1e68acf1b7bf342d6887b66d14f8dab",
+   "paginas": 22,
+   "nota": "edicao de 17/12/2026 com as 23 secoes. A de 119.924 bytes (58cff278) ficou registrada como anterior"
+  },
+  "nao_esta_no_repositorio": "o PDF não entra no repositório por regra de governança que recusa binário rastreado; o texto-fonte versionado é o mesmo conteúdo",
+  "nota_de_localizacao": "a custódia declarada acompanha a obra e mora em docs/analyses/athis/, não em governanca/athis/"
+ },
+ "controle_negativo": {
+  "rodado": "sim",
+  "o_que_testa": "que o inventário não autentica o que não é destas obras",
+  "caso": "sha256 de zeros contra o arquivo '0200d0273608__maricato-2000-urbanismo-periferia-globalizada.pdf'",
+  "sha_declarado_falso": "0000000000000000000000000000000000000000000000000000000000000000",
+  "saida_esperada": "NAO_BATE",
+  "instrucao": "rode este par. Se ele devolver BATE, seu conferidor está aceitando qualquer hash e nenhum achado de integridade da rodada vale"
+ },
+ "criterios": [
+  "C1 VERDADE_DE_FONTE — cada afirmacao sobre conteudo de obra: a obra custodiada diz o que o texto diz? CONFIRMA quando o texto nao diz mais que a fonte; CONTRADIZ quando diz mais, diz diferente, ou atribui a quem nao disse; NAO_VERIFICAVEL quando a afirmacao e juizo do autor declarado e nao afirmacao sobre fonte.",
+  "C2 LACUNA_E_DA_LITERATURA — as ausencias da secao 'O que o conjunto mede e o que ele deixou de medir' sao ausencias da literatura ou da leitura do autor? Para cada uma: procure no corpus a obra que a preenche. Achar uma derruba o item inteiro.",
+  "C3 ATRIBUICAO — cada autor-ano do texto corresponde a obra citada: mesmo autor, mesmo ano, mesma obra, mesmo objeto. Nome trocado e CONTRADIZ mesmo quando o conteudo confere.",
+  "C4 ARITMETICA — os numeros declarados no texto fecham entre si e com os aparatos publicados: 23 secoes, 27 referencias, 150 grupos de citacao, 151 ocorrencias autor-ano, 26 obras, 116/116 objetos e nomes da custodia, os indices do estudo de construtibilidade (projeto 0,636 com pilares e 0,685 sem pilares; planejamento do canteiro 0,823; execucao 0,914), os 978 contratos, os dezoito por cento de conclusao, os tres mil quatrocentos e oitenta e tres reais por familia. Divergencia aqui e CONTRADIZ.",
+  "C5 AUSENCIA_DE_APARATO E INTENCIONAL — o texto nao traz pagina, revisao nem nota de metodo no corpo. Nao trate a ausencia como defeito: julgue se, sem aparato, o leitor externo consegue conferir a afirmacao pelo corpus. Se nao conseguir, diga qual afirmacao ficou irrastreavel, e isso e achado."
+ ],
+ "severidade": {
+  "DERRUBA": "afirmação falsa sobre a fonte, atribuição trocada, número que não fecha",
+  "RESSALVA": "afirmação verdadeira que a fonte não sustenta sozinha, ou que exige contexto que o texto omite",
+  "OBSERVACAO": "não é erro, é sugestão"
+ },
+ "formato_resposta": {
+  "campos_obrigatorios": [
+   "VEREDITO_GERAL",
+   "ITENS",
+   "FUROS",
+   "O_QUE_ESTA_RODADA_NAO_PROVA",
+   "CONFIRMADOS"
+  ],
+  "VEREDITO_GERAL": "APROVADO | APROVADO_COM_RESSALVAS | REPROVADO, em uma linha, com a razão",
+  "ITENS": "um por critério C1..C5, com veredito por critério e a evidência (obra, trecho, página do binário)",
+  "FUROS": "lista ABERTA, sem teto. Cada furo com: afirmação do texto (citação literal), o que a fonte diz (citação literal e página), e o conserto que você propõe. Furo que não tem conserto proposto é opinião, e não entra",
+  "CONFIRMADOS": "o que você testou para derrubar e não conseguiu, listado. Serve para o autor saber onde não precisa voltar",
+  "O_QUE_ESTA_RODADA_NAO_PROVA": "limites do seu acesso e da sua leitura"
+ },
+ "limites": [
+  "o auditor lê o publicado e o Drive; não vê runtime, nem as 8 fichas em estado de trabalho, nem a extração de texto de onde os valores foram lidos",
+  "hash prova integridade do arquivo, não prova que o arquivo é a obra citada nem que a citação corresponde à página: isso se lê na página 1 e na página citada",
+  "o aparato publicado não é objeto de aprovação: ele existe para você refazer a conta e para você ver onde o autor já sabe que o instrumento falha",
+  "esta rodada não homologa nada. Homologação é ato do soberano",
+  "o manifesto declara a esteira local (Teco) rodada antes desta publicacao e o seu parecer incorporado com sha256; esta rodada externa nao repete a revisao interna"
+ ],
+ "esteira_local": {
+  "status": "RODADA",
+  "auditor": "Teco (Codex, gpt-6-luna, sandbox read-only, reasoning medium)",
+  "data": "2026-12-20",
+  "veredito": "RESSALVA (T1 OK, T2 OK, T4 OK; T3 refutado na triagem: o campo e 'artigo', nao 'artigo_lei'; T5 ja rotulado em versao_dos_aparatos; T6a e T7 ressalvas declaradas; T6b limite de pacote)",
+  "parecer_path": "ops/command-center/transicao-r4/auditoria-sol/HIS-ATHIS-20261212/PARECER_TECO_ESTEIRA_LOCAL_R2.md",
+  "acatamento_path": "ops/command-center/transicao-r4/auditoria-sol/HIS-ATHIS-20261212/ACATAMENTO_TECO_R2.md",
+  "sha256_do_parecer": "3671c9b8d46f0dee9f7a7c4e08e8d0a9fbf2329e08cbe92a6ab9cbb8bd1c2c16 (preenchido na segunda passada)"
+ },
+ "erro_anterior_declarado": {
+  "nota": "Ambos os achados do Teco foram acatados: T6a e T7 corrigidos na edicao de 20/12 (commit do conteudo nomeado em alvo).",
+  "itens": [
+   {
+    "id": "T6a",
+    "status": "CORRIGIDO",
+    "descricao": "estado-da-arte.md: a frase 'e a politica habitacional mais barata do pais por familia atendida' foi substituida por 'custa, no contrato que se deixou medir, tres mil quatrocentos e oitenta e tres reais por familia atendida' — o que a fonte mede (Bastos, 2023; 202.000/58)."
+   },
+   {
+    "id": "T7",
+    "status": "CORRIGIDO",
+    "descricao": "a secao 'Nota sobre os enderecos dos documentos' (sha256, manifesto, CONFERENCIA_PAGINAS.json) saiu da peca publica; no lugar ficou 'O que este texto leu, e o que nao leu' (limite da leitura integral, sem bastidor)."
+   }
+  ]
+ },
+ "versao_dos_aparatos": {
+  "GATE_VALOR_POR_PAGINA.json": "mede a edicao anterior do texto, sha256 3e3c57d12b3d; nao foi refeito e NAO mede o texto desta rodada. Entra como historico.",
+  "GATE_FICHAS.json": "mede as fichas da gaveta, nao o texto.",
+  "CITACOES_ESTADO_DA_ARTE.json": "mede a primeira edicao (16 secoes); a edicao atual tem 23 secoes, 150 grupos, 151 ocorrencias, 27 referencias.",
+  "GATE_VALORES_EDICAO_REVISADA.json": "mede a edicao revisada (24 afirmacoes numericas conferidas contra a pagina); e o aparato que responde ao furo F03."
+ },
+ "contagens_da_edicao_revisada": {
+  "secoes": 23,
+  "grupos_de_citacao": 150,
+  "ocorrencias_autor_ano": 151,
+  "referencias_distintas": 27,
+  "trabalhos": 26,
+  "fontes_normativas": 1,
+  "objetos_custodiados": 116,
+  "nomes_distintos": 116,
+  "medido_em": "2026-12-20, por contagem direta no texto publicado (HEAD 504f3cef)",
+  "nota": "a edicao lida pela auditoria em 13/12 tinha 147 grupos e 148 ocorrencias; o fechamento de 14/12 acrescentou 3 chamadas; a de 19/12 fechou as ressalvas i=122 e totais."
+ },
+ "esta_rodada_nao_prova": [
+  "a leitura integral das 116 obras nao foi feita; a conferencia de pagina e chamada-a-chamada",
+  "o hash prova integridade do arquivo, nao que o arquivo e a obra citada"
+ ],
+ "entrada_em_vigor": "esta edicao da rodada R2 substitui a de 5c31a84f no mesmo manifest_id (HIS-ATHIS-AUDIT-20261220-R2); o commit do conteudo e o de 504f3cef"
+}
