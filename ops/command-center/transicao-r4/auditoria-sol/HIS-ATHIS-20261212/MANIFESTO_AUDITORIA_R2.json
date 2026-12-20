@@ -159,12 +159,12 @@
   "fontes_normativas": 1,
   "objetos_custodiados": 116,
   "nomes_distintos": 116,
-  "medido_em": "2026-12-20, por contagem direta no texto publicado (HEAD 3af80d52)",
+  "medido_em": "2026-12-20, por contagem direta no texto publicado (HEAD 504f3cef)",
   "nota": "a edicao lida pela auditoria em 13/12 tinha 147 grupos e 148 ocorrencias; o fechamento de 14/12 acrescentou 3 chamadas; a de 19/12 fechou as ressalvas i=122 e totais."
  },
  "esta_rodada_nao_prova": [
   "a leitura integral das 116 obras nao foi feita; a conferencia de pagina e chamada-a-chamada",
   "o hash prova integridade do arquivo, nao que o arquivo e a obra citada"
  ],
- "entrada_em_vigor": "esta edicao da rodada R2 substitui a de 5c31a84f no mesmo manifest_id (HIS-ATHIS-AUDIT-20261220-R2); o commit do conteudo e o de 3af80d52"
+ "entrada_em_vigor": "esta edicao da rodada R2 substitui a de 5c31a84f no mesmo manifest_id (HIS-ATHIS-AUDIT-20261220-R2); o commit do conteudo e o de 504f3cef"
 }

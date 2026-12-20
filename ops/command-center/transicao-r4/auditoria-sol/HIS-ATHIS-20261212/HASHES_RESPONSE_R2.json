@@ -1,9 +1,9 @@
 {
  "schema": "TAKWARATEC_R4_HASHES_RESPONSE_R1",
  "manifest_id": "HIS-ATHIS-AUDIT-20261220-R2",
- "commit_do_conteudo": "3af80d52566352bdc11b293bef8b68ce7864f884",
+ "commit_do_conteudo": "504f3cef00228c30a6ef7c3e66c9b9bc27cbcff8",
  "manifest_path": "ops/command-center/transicao-r4/auditoria-sol/HIS-ATHIS-20261212/MANIFESTO_AUDITORIA_R2.json",
- "sha256_do_manifesto": "101f1f30847620d056ba5b4fc343e028873782f693de85d96240fb51fc7a6b8a",
+ "sha256_do_manifesto": "e13fa7a26e2d3b690f64dc9ff6ea5260aa5b78a331e0fcc519b9c72e9518b51f",
  "bytes_do_manifesto": 11553,
  "metodo": "sha256 calculado sobre os bytes do proprio manifesto; conferido depois com `git show <commit>:<path>` pelo mesmo algoritmo.",
  "total_fontes": 5,
