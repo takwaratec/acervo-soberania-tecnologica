@@ -66,3 +66,9 @@ liberdade para reformulação, revisões, adequação de texto, diagramação e 
 
 18 rodadas — `auditoria_v13_teco/` copiada para `material/auditoria_v13_teco/`: R1–R17
 `CORRIGIR_ANTES`, **R18 `OK`** (V1–V5 todos OK). O resumo está em `material/AUDITORIA_TECO_V13.md`.
+
+## Auditoria interna do pacote (Teco/Luna)
+
+Três rodadas — `auditoria_teco/` (T1 e T2 `CORRIGIR_ANTES`: pareceres/fonte da lei fora do
+material; histórico de rodadas anteriores citado sem marcar que está na gaveta; T3 **`OK`**,
+nenhum achado novo). O pacote está fechado para encaminhar ao Sol.
