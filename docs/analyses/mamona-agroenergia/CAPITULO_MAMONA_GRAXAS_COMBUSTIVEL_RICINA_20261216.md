@@ -1,7 +1,7 @@
 ---
 schema: ACERVO_CAPITULO
-gaveta: pu-vegetal
-frente: PU-VEGETAL
+gaveta: mamona-agroenergia
+frente: MAMONA-AGROENERGIA
 tipo_documental: sintese-critica
 estado_documental: em-revisao-documental
 homologacao_automatica: false
@@ -30,11 +30,11 @@ titulo: "A mamona por inteiro: o óleo que vira poliuretano, graxa e combustíve
 ## 1. O que este capítulo é, e o que não é
 
 **É** o capítulo de contexto que faltava à gaveta: a planta e o óleo que a frente trata
-([index](index.md)), os usos industriais que não são PU, o combustível e a toxina — com a fonte e o
+([index](../pu-vegetal/index.md)), os usos industriais que não são PU, o combustível e a toxina — com a fonte e o
 local de cada número.
 
 **Não é** ficha de fonte (não há ficha), não homologa, não substitui o
-[estado-da-arte](estado-da-arte.md) nem o [mapa de evidências](mapa-de-evidencias.md). Onde o número
+[estado-da-arte](../pu-vegetal/estado-da-arte.md) nem o [mapa de evidências](../pu-vegetal/mapa-de-evidencias.md). Onde o número
 vem de página de PDF custodiado, a página está citada; onde vem de página web, o **recorte local**
 está indicado e o arquivo está em `_privado/governanca-operacional/extracoes/pu-vegetal/mamona-20261216/`
 (manifesto com `sha256` em `MANIFESTO_FONTES_MAMONA_20261216.json`).
@@ -414,7 +414,7 @@ A pergunta do soberano foi: *veneno (antraz?)*. A resposta:
    tintas, nylon 11), lubrificante (óleo polar, filmes), combustível (biodiesel, a que a
    viscosidade barra). A hipótese é que o óleo de mamona seja uma commoditie pequena e cara, cujo
    comprador decisivo é a química, não o posto — falta a série de preço que sustente a frase.
-4. **A agenda da tese autoral** ([TESE_AUTORAL_ESPUMA_NO_COLMO_20261216](TESE_AUTORAL_ESPUMA_NO_COLMO_20261216.md))
+4. **A agenda da tese autoral** ([TESE_AUTORAL_ESPUMA_NO_COLMO_20261216](../pu-vegetal/TESE_AUTORAL_ESPUMA_NO_COLMO_20261216.md))
    usa o mesmo poliol para a espuma dentro do colmo: o que este capítulo acrescenta é o
    ramal da graxa e o ramal do combustível — dois usos industriais que, por hipótese, sustentam
    o preço do óleo (o preço não foi medido).

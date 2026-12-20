@@ -20,7 +20,7 @@ mandou ao Drive os 36 PDFs das fichas (36/36). Faltavam duas coisas, medidas ago
 
 1. **Os recortes web da rodada mamona** (extração `mamona-20261216`, 13 arquivos): só 3 PDFs
    tinham subido; os **10 arquivos restantes** (9 páginas HTML + `MANIFESTO_FONTES_MAMONA_20261216.json`)
-   sustentam o [capítulo da mamona](CAPITULO_MAMONA_GRAXAS_COMBUSTIVEL_RICINA_20261216.md) e só
+   sustentam o [capítulo da mamona](../mamona-agroenergia/CAPITULO_MAMONA_GRAXAS_COMBUSTIVEL_RICINA_20261216.md) e só
    existiam no disco.
 2. **O PDF do Marinho com padding**: a ficha declara `092addc3…`, o arquivo custodiado tinha
    `805b96eb…` (4.194.304 B com 1.534.469 B de zeros depois do `%%EOF`). Reobtido do SciELO.

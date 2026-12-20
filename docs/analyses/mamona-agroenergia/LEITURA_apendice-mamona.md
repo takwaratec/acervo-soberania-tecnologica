@@ -1,7 +1,7 @@
 ---
 schema: ACERVO_CAPITULO
-gaveta: pu-vegetal
-frente: PU-VEGETAL
+gaveta: mamona-agroenergia
+frente: MAMONA-AGROENERGIA
 tipo_documental: sintese-critica
 estado_documental: em-revisao-documental
 homologacao_automatica: false

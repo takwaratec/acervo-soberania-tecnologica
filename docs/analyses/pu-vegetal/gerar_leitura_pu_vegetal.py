@@ -27,7 +27,7 @@ SAIDA = os.path.join(GAVETA, "LEITURA_estado-da-arte-pu-vegetal.html")
 PECA = "LEITURA_estado-da-arte-pu-vegetal.md"
 APENDICES = [
     ("A", "ap-mamona", "Apêndice A. A mamona por inteiro: graxas, lubrificantes, combustível e o veneno",
-     "LEITURA_apendice-mamona.md"),
+     os.path.join("..", "mamona-agroenergia", "LEITURA_apendice-mamona.md")),
 ]
 
 PROIBIDOS = ["não homologado", "nao homologado", "homologação", "homologacao", "gaveta", "acervo",
