@@ -5,15 +5,15 @@ titulo: "Cooperação Brasil–China: o que a evidência sustenta, o que não fo
 gaveta: cooperacao-brasil-china
 frente: COOPERACAO-BRASIL-CHINA
 ano: 2026
-versao: 1
+versao: 2
 data_revisao: 2026-12-20
 responsavel_curadoria: Fabio Takwara
 publico_alvo: "leitor que precisa da fronteira entre o que a evidência sustenta e o que o desenho institucional apenas promete"
-escopo: "cooperação científica e tecnológica Brasil-China documentada no corpus AGO27 (12 documentos, 1974-2021), com foco em 2011-2013 (bambu)"
-fontes_no_eixo: 12
-obras_citadas: 12
-referencias: 12
-fichas_ancoradas: 12
+escopo: "cooperação científica e tecnológica Brasil-China documentada no corpus AGO27 mais a coletânea Bambus no Brasil (2017) (13 documentos, 1974-2021), com foco em 2011-2013 (bambu)"
+fontes_no_eixo: 13
+obras_citadas: 13
+referencias: 13
+fichas_ancoradas: 13
 afirmacoes_ancoradas: 58
 declaracao_ia: "produção assistida por inteligência artificial; cada citação foi ancorada em ficha com página do PDF custodiada"
 politica_de_unidades: "valores monetários como a fonte os declara, em reais correntes, com a distinção previsto/executado mantida"
@@ -25,7 +25,7 @@ politica_de_controversia: "somente o demonstrado; divergência de fonte não ent
 
 > **Nota de leitura.** Este texto trata da cooperação científica e tecnológica entre Brasil e China.
 > Não é um inventário da relação bilateral, que é antiga e tem outra literatura. É uma leitura sobre
-> o que o conjunto de doze documentos consultados permite afirmar, e sobre onde ele para. Toda
+> o que o conjunto de treze documentos consultados permite afirmar, e sobre onde ele para. Toda
 > referência `(Nome, ano, p. N)` aponta para a página de um desses documentos; a página é a do
 > arquivo, não a impressa, salvo onde o texto diz o contrário. Onde o documento não diz, o texto diz
 > que não diz.
@@ -37,7 +37,7 @@ politica_de_controversia: "somente o demonstrado; divergência de fonte não ent
 
 A relação Brasil–China tem cinquenta anos de documentos e uma pergunta que sempre volta. Em que
 medida a cooperação científica e tecnológica entre os dois países produziu algo que se possa chamar
-de capacidade? A pergunta é estreita de propósito, porque o corpus não fecha outra. Nenhum dos doze
+de capacidade? A pergunta é estreita de propósito, porque o corpus não fecha outra. Nenhum dos treze
 documentos mede comércio bilateral, investimento chinês no Brasil, balança tecnológica, número de
 patentes nem qualquer grandeza agregada da relação. O que eles medem é outra coisa, mais modesta e
 mais dura de sustentar. Um conta missões. Outro conta atos assinados. Um terceiro conta projetos e
@@ -194,26 +194,67 @@ Estado brasileiro desenhou para a cadeia do bambu, e é desse desenho que fala a
 ## O desenho é grande, o resultado é pequeno, e a distância é o achado
 
 Juntando as três peças, o que se pode dizer sobre a frente Brasil–China é uma frase desconfortável. A
-cadeia de documentos sobre o bambu termina, no corpus, no desenho. Não há, em nenhum dos doze
-documentos, implantação dos seis núcleos regionais previstos na Chamada, desembolso dos R$ 6
-milhões do FNDCT, desembolso do R$ 1 milhão previsto para a Embrapa Acre, relatório de operação do
-Comitê Gestor, nem avaliação de resultado do projeto de bambu. O que há é o instrumento, o valor
-previsto, o prazo e a linha temática. E há, do outro lado, o caso em que a mesma cadeia se completou
-(CBERS) e o caso em que ela se completou em parte (CBCIN, com artigos e TRL medido, mas sem
-desembolso e sem absorção industrial demonstrados).
+cadeia de documentos sobre o bambu termina, no corpus, no desenho, com uma exceção, que é o
+livro de 2017 tratado na seção seguinte. Não há, em nenhum dos treze documentos, implantação dos
+seis núcleos regionais previstos na Chamada, desembolso dos R$ 6 milhões do FNDCT, desembolso do
+R$ 1 milhão previsto para a Embrapa Acre, relatório de operação do Comitê Gestor, nem avaliação de
+resultado do projeto de bambu. O que há é o instrumento, o valor previsto, o prazo e a linha
+temática. E há, do outro lado, o caso em que a mesma cadeia se completou (CBERS) e o caso em que
+ela se completou em parte (CBCIN, com artigos e TRL medido, mas sem desembolso e sem absorção
+industrial demonstrados).
 
 A comparação entre os três casos é o instrumento analítico mais útil do texto, e exige cuidado de
 grandeza. CBERS é co-produção bilateral de satélite, com divisão formal de trabalho entre dois
 institutos, plano conjunto e resultado em órbita. CBCIN é centro binacional de nanotecnologia, com
 dez projetos, vinte e seis artigos conjuntos e maturidade medida por questionário. Bambu é um
-Memorando bilateral com uma Chamada nacional e nenhum documento de execução. As três coisas não são
+Memorando bilateral com uma Chamada nacional, uma coletânea que o próprio projeto declara como sua
+(Drumond; Wiedman, 2017) e nenhum documento de execução financeira ou de avaliação de resultado. As três coisas não são
 o mesmo tipo de objeto, e a comparação só vale como critério de escolha. A pergunta que ela abre é
 qual diferença de desenho distingue o caso com resultado do caso sem resultado. O corpus não responde a causa, mas
 responde ao desenho. Há um padrão estável no caso com resultado, que são autoridade bilateral definida, plano
 com prazo, orçamento com contrapartida e uma unidade de execução responsável. No caso do bambu, dos
 quatro elementos o corpus documenta três, que são a autoridade cooperante (CAF), a unidade de execução
 (Embrapa Acre, e depois a rede prevista), e um plano com prazo e linhas. O que não está documentado
-é o orçamento com contrapartida e, sobretudo, a execução.
+é o orçamento com contrapartida e, sobretudo, a execução financeira.
+
+## O único produto que o projeto declara como seu
+
+Há, no corpus agora, um documento que o próprio projeto de bambu declara como sua entrega. É a
+coletânea «Bambus no Brasil: da biologia à tecnologia», organizada por Patrícia Maria Drumond
+(Chefe Adjunta de Transferência de Tecnologia da Embrapa Acre) e Guilherme Wiedman (analista do
+MCTIC), primeira edição, Rio de Janeiro, 2017, pelo Instituto Ciência Hoje, com ISBN 978-85-89962-22-3
+(p. 5). São 41 capítulos em três partes, «Biologia e conservação», «Desenvolvimento e produção» e
+«Usos industriais» (p. 9), e o PDF custodiado tem 659 páginas.
+
+O vínculo com a cooperação não é inferência: está escrito na página de créditos e no prefácio. A
+página de créditos diz que o livro «é parte integrante das atividades previstas no Memorando de
+Entendimento assinado em 2011 entre o Ministério de Ciência, Tecnologia e Inovação do Brasil e o
+Ministério de Ciência e Tecnologia da República Popular da China para cooperação bilateral em
+ciência e tecnologia na área de desenvolvimento em bambu, que tem como instituições executoras a
+Embrapa e a CAF (Chinese Academy of Forestry), respectivamente» (Drumond; Wiedman, 2017, p. 4). O
+prefácio, assinado pelo chefe-geral da Embrapa Acre e pelo Secretário de Políticas e Programas de
+Pesquisa e Desenvolvimento do MCTIC, nomeia o projeto pelo número e pelo título, «Projeto
+04.15.00.008, intitulado 'Execução das atividades previstas no Memorando de Entendimento entre o
+MCTI e o MOST – Ministério de Ciência e Tecnologia da República Popular da China para cooperação
+bilateral em ciência e tecnologia na área de desenvolvimento em bambu', coordenado pela Embrapa
+Acre», e diz que «a publicação deste livro, Bambus no Brasil: da biologia à tecnologia, é parte
+integrante das atividades previstas no referido Projeto» (Drumond; Wiedman, 2017, p. 7). O
+agradecimento nomeia dois processos de financiamento, «CNPq (processo n.º 459218/2013-1)» e
+«Embrapa (Projeto SEG 04.15.00.008.00.00)» (Drumond; Wiedman, 2017, p. 5).
+
+O que o livro permite afirmar, e o que não permite, precisa ser separado. Permite afirmar que o
+projeto MCTI–MOST/Embrapa Acre, entre suas atividades, declara esta coletânea e a nomeia parte
+integrante delas, é o primeiro e único documento do corpus que dá ao projeto um produto
+bibliográfico datado, com editora, ISBN e financiamento nomeado. Não permite afirmar que os
+R$ 1 milhão previstos no PPA foram desembolsados, nem que o valor financiou a obra: o livro não
+traz orçamento, nem contrapartida, nem custo. Também não é evidência de cooperação bilateral em
+ação: a China aparece 52 vezes no texto, 32 em referência bibliográfica ou afiliação de autores
+citados e 20 como contexto (a China como produtora e mercado; a frase de passagem que registra o
+Memorando, p. 445; o capítulo da história da indústria, p. 584), e não há capítulo binacional nem
+autoria chinesa nos créditos de abertura. É
+obra de autores brasileiros, com coordenação editorial do Instituto Ciência Hoje, sem revisão por
+pares de periódico e sem método único, cada capítulo tem o seu. Como registro de produto, serve;
+como avaliação de resultado, não.
 
 ## O que um censo de unidade diz sobre a política nacional
 
@@ -349,11 +390,12 @@ os números que a instituição publica e os que ela mede é a razão de ser des
 
 ## A medição que falta tem nome
 
-A lista de ausências deste corpus é curta, e cada item é nominável. Não há, nos doze documentos,
+A lista de ausências deste corpus é curta, e cada item é nominável. Não há, nos treze documentos,
 relatório de implantação dos seis Núcleos Regionais previstos na Chamada 66/2013; não há desembolso
 dos R$ 6 milhões do FNDCT nem do R$ 1 milhão previsto para o projeto Embrapa Acre; não há relatório
 de operação do Comitê Gestor da Rede; não há avaliação de resultado do projeto de bambu da Embrapa
-Acre; não há, no caso do CBCIN, valor por projeto, contrapartida chinesa, repartição de propriedade
+Acre; o que há é a própria coletânea que o projeto declara como sua (Drumond; Wiedman, 2017, p. 7),
+registro de produto, sem orçamento nem medição de resultado; não há, no caso do CBCIN, valor por projeto, contrapartida chinesa, repartição de propriedade
 intelectual nem prova de absorção industrial no Brasil; não há, no caso do CBERS, custo,
 contrapartida, número de pesquisadores nem medição de transferência; não há, para a China, nenhum
 documento chinês no corpus, o que significa que toda a classificação do que a China fez é vista do
@@ -386,14 +428,15 @@ estabelecidas em agosto de 1974 (Becard, 2008, p. 63). Autoriza afirmar que o ac
 p. 10, p. 15, p. 13). Autoriza afirmar que o centro binacional de nanotecnologia, criado em 2012,
 apoiou dez projetos, publicou vinte e seis artigos conjuntos e mediu maturidade tecnológica entre
 TRL 2 e TRL 7 (CBCIN, 2020, p. 18, p. 19, p. 20). E autoriza afirmar que, na área do bambu, o
-Brasil assinou Memorando em 2011, nomeou a Embrapa Acre como executora com R$ 1 milhão previstos, e
+Brasil assinou Memorando em 2011, nomeou a Embrapa Acre como executora com R$ 1 milhão previstos,
 lançou uma Chamada de R$ 6 milhões para uma rede de seis núcleos regionais (PPA, 2013, p. 75;
-Chamada, 2013, p. 6).
+Chamada, 2013, p. 6) e o projeto declara a coletânea Bambus no Brasil como parte integrante de suas
+atividades (Drumond; Wiedman, 2017, p. 7), sem orçamento nem avaliação de resultado.
 
 Não autoriza afirmar que houve transferência de tecnologia concluída em qualquer das três áreas, porque o
 corpus não a mede e o CBCIN, com todo o seu balanço, não a demonstra. Não autoriza afirmar que a
 rede de bambu foi implantada, que os núcleos regionais existem, ou que os valores previstos foram
-desembolsados. Não autoriza afirmar que a ausência de cooperação em uma unidade da Embrapa
+desembolsados; o livro de 2017 é registro de produto, não de desembolso nem de resultado. Não autoriza afirmar que a ausência de cooperação em uma unidade da Embrapa
 significa ausência na empresa inteira (Ribeiro, 2016, p. 12, mede uma unidade). Não autoriza afirmar
 que a cooperação Brasil–China produziu capacidade industrial no Brasil, em bambu ou em qualquer
 outro setor; o máximo verificável é que ela produziu satélites e artigos de nanotecnologia. E não
@@ -406,7 +449,8 @@ artigo desta frente pode dizer, com página, que existe um padrão de desenho qu
 um padrão de protocolo que não o produz; pode dizer que a mesma empresa que tem vinte e dois
 memorandos em negociação registra, no mesmo ano, seis missões da China e nenhum projeto; pode dizer
 que a nanotecnologia, com centro binacional, chegou a artigos e a protótipo em laboratório, e que o
-bambu, com memorando e chamada, ainda não tem um documento de execução. A tese que o corpus entrega,
+bambu, com memorando, chamada e a coletânea que o próprio projeto declara como sua, ainda não tem
+um documento de execução financeira nem de avaliação de resultado. A tese que o corpus entrega,
 e não mais que isso, é esta, a diferença entre a cooperação que produz resultado e a que produz
 protocolo não está documentada na vontade, está documentada no desenho, e o desenho do bambu, até
 onde o acervo alcança, é o primeiro, sem a parte que faz o segundo.
@@ -426,3 +470,4 @@ onde o acervo alcança, é o primeiro, sem a parte que faz o segundo.
 10. INPE. Instituto Nacional de Pesquisas Espaciais. **História — A origem do INPE na corrida espacial**. 2021. Disponível em: gov.br/inpe. Acesso em: 27 ago. 2026.
 11. RIBEIRO, Clotilde de Oliveira. Brazilian science and technology policy and the case of Embrapa Semiarid. *Contexto Internacional*, Rio de Janeiro, v. 38, n. 2, p. 547–572, maio/ago. 2016. DOI 10.1590/S0102-8529.2016380200008.
 12. SÁ, Ivone Manzali de. Produtos naturais e antimaláricos: a cooperação científica entre Brasil e China na década de 1980. *Anais do Instituto de Higiene e Medicina Tropical*, Lisboa, v. 15, p. 141–146, 2016.
+13. DRUMOND, Patrícia Maria; WIEDMAN, Guilherme (org.). **Bambus no Brasil: da biologia à tecnologia**. Rio de Janeiro: Instituto Ciência Hoje, 2017. 655 p. ISBN 978-85-89962-22-3. *Limite da fonte:* a China aparece 52 vezes no texto, 32 em referência bibliográfica ou afiliação e 20 como contexto; nenhum capítulo binacional.

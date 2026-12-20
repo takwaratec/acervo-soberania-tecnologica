@@ -37,6 +37,8 @@ MAPA = {
     ("Ribeiro", "2016"): "ficha-ribeiro-2016.md",
     ("SRI/Embrapa", "1992"): "ficha-sri-embrapa-1992.md",
     ("Sá", "2016"): "ficha-sa-2016.md",
+    ("Drumond", "2017"): "ficha-bambus-no-brasil-2017.md",
+    ("Wiedman", "2017"): "ficha-bambus-no-brasil-2017.md",
 }
 
 CITACAO = re.compile(r"([A-ZÁÉÍÓÚ][A-Za-zÀ-ÿ/& ]+), (\d{4}), ((?:p\.\s*\d+(?:\s*[–-]\s*\d+)?(?:\s*,\s*)?)+)")

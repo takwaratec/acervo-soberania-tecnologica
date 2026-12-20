@@ -66,13 +66,15 @@ fichas R3 acima permanecem intactas** (release 1 não se edita).
 - [Sá (2016) — R4](ficha-sa-2016.md)
 - [SRI/Embrapa 1992 — R4](ficha-sri-embrapa-1992.md)
 
-## Estado da arte em prosa (v1, 2026-12-20)
+## Estado da arte em prosa (v2, 2026-12-20)
 
 - [Cooperação Brasil–China: o que a evidência sustenta, o que não foi medido, o que o acesso não deixa ver](estado-da-arte-em-prosa.md)
-  ([página de leitura](estado-da-arte-em-prosa.html)) — estado da arte v1 em prosa, 11 seções,
-  12 obras citadas com página; conferência das citações no
+  ([página de leitura](estado-da-arte-em-prosa.html)) — estado da arte v2 em prosa, 12 seções,
+  13 obras citadas com página; a v2 acrescenta a coletânea **Bambus no Brasil (2017)**, que o
+  próprio projeto 04.15.00.008 (MCTI–MOST) declara parte integrante de suas atividades
+  (`ficha-bambus-no-brasil-2017.md`); conferência das citações no
   [registro](REGISTRO_CONFERENCIA_ESTADO_DA_ARTE_EM_PROSA.json) (`conferir_citacoes_prosa.py`:
-  81 citações, 86 páginas testadas contra as fichas R4, 0 faltando); substitui a versão
+  86 citações, 91 páginas testadas contra as fichas R4, 0 faltando); substitui a versão
   anterior (`estado-da-arte-bam-chn-ago27.md`, que fica como histórico) como documento de leitura.
 
 ### Pacote de auditoria externa (Sol), rodada R1
