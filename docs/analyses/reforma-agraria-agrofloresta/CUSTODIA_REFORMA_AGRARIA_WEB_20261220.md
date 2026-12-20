@@ -25,10 +25,18 @@ As fontes web citadas no `ENCERRAMENTO_DEFICIT_HABITACIONAL_E_BAMBU_20261220.md`
 
 Perfil: todas `em-revisao-documental`, com `hash_sha256` conferido contra o arquivo custodiado. Tipos: 1 `ficha-cientifica` (Repórter Brasil acampados), 1 `norma-ou-regulamento` (página do MinVivienda com a Ley 2206/2022), 1 `laudo-ou-certificado-de-ensaio` (relatório de revisão em sítio da AGA), 13 `documento-institucional`.
 
-## O que não está custodiado, e fica declarado
+## Rodada 2 da custódia (20/12/2026): as lacunas fechadas
 
-- O **ofício/planilha do Incra** por trás das 145.100 famílias acampadas (a reportagem atribui o dado à LAI, mas não o traz);
-- o **PDF da Ley 2206/2022** (só a página do MinVivienda foi capturada; os artigos citados no estado da arte — crédito, seguro, cota de 30% — seguem sem leitura do texto da lei);
-- o **MNPO PNHR V018** (a URL da Caixa entra em laço de redirecionamento), e o **relatório FJP 2024 com o corte rural** (só a série 2016–2019 foi lida);
-- a norma **NEC-SE-Guadua** e a página do MIDUVI (não responderam do lado de fora em 20/12); a página `ekerbikes.com/about` (404) e a da Engineering for Change (403);
-- as páginas `unesco.org/most/centram1.htm` (captcha) — excluídas da conta.
+Quatro documentos que a rodada 1 declarou ausentes foram obtidos, incorporados ao mesmo pacote local e do Drive (26 arquivos + recibo = 27 objetos, `lsjson --hash` = local, **sha256 26/26**), com ficha própria:
+
+- **Ley 2206/2022, texto integral** (`ley-2206-2022-minvivienda.pdf`, 11 p., 6.489.883 B, sha256 `809e88ff…`) — MinVivienda; art. 10 (crédito/seguro), art. 17 parágrafo (**30%** das novas vivendas rurais de programas de governo no paisagem rural/urbano colombiano e no paisagem cultural cafetero, em guadua e/ou bambu), art. 21 (exclui resguardos indígenas e territórios coletivos). Ficha `ficha-colombia-ley-2206-2022-texto.md`.
+- **Relatório FJP — Déficit Habitacional no Brasil 2024** (`fjp-relatorio-deficit-2024.pdf`, 90 p., 4.391.011 B, sha256 `18f52564…`) — Tabela 3: total **5.773.983**; **rural 571.381 (9,9%)**; urbano 5.202.603; Maranhão 44,6% rural, Piauí 40,5%, Pará 28,7%. Ficha `ficha-fjp-deficit-habitacional-2024-relatorio.md`.
+- **MNPO MCMV-Rural 2023** (`mnpo-mcmv-rural-2023.pdf`, 49 p., 822.920 B, sha256 `f1b4416e…`) — §3.1.1 c (p. 7): diretriz de priorizar «soluções arquitetônicas que valorizem as características regionais (...) e uso tradicional de técnicas e tecnologias construtivas, desde que cumpridas as normas ABNT»; §3.1.6.3.1 (assentado: basta nome/CPF na relação do INCRA, dispensa CAF/DAP). Ficha `ficha-mnpo-mcmv-rural-2023.md`.
+- **NEC-SE-Guadúa (Equador)** (`nec-se-guadua.pdf`, 103 p., 4.967.420 B, sha256 `660d3171…`) — Acuerdo Ministerial 033-16 (26/08/2016), RO 842 (19/01/2017); estruturas de guadua de até dois níveis, carga viva 2,0 kN/m²; referências E 100 (Peru) e NSR-10 (Colômbia). Obtido pelo Wayback Machine (captura 20260321081938) porque `mit.gob.ec` e `habitatyvivienda.gob.ec` deram timeout em 20/12. Ficha `ficha-ecuador-nec-se-guadua.md`.
+- **Relatório de Gestão do INCRA 2025** (`incra-relatorio-gestao-2025.pdf`, 164 p., 4.291.372 B, sha256 `ba64f408…`) — foram 104,8 mil famílias no PNRA em 2025; R$ 1 bilhão em Crédito Instalação; Indicador 06 (acampamentos) com superávit de meta **sem o valor absoluto**. Ficha `ficha-incra-relatorio-gestao-2025.md`.
+
+## O que continua não custodiado, e fica declarado
+
+- O **ofício/planilha do Incra** por trás das 145.100 famílias acampadas: não é público — foi obtido pela Repórter Brasil por LAI e não há publicação do documento (outras veículos repetem o número sem publicá-lo). Fica a **notícia** (custodiada) como lastro do número, e a prosa atribui o dado à reportagem; nada além disso é afirmado.
+- O **MNPO PNHR V018** (pré-2023): a URL da Caixa segue em laço de redirecionamento; em seu lugar foi custodiado o **MNPO MCMV-Rural 2023**, que é o manual vigente do eixo rural e o que o programa usa hoje.
+- A página `ekerbikes.com/about` (404), a da Engineering for Change (403) e `unesco.org/most/centram1.htm` (captcha) — excluídas da conta.
