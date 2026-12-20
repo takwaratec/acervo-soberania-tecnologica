@@ -8,17 +8,17 @@ estado_documental: em-revisao-documental
 responsavel_curadoria: Fabio Takwara
 assistencia_documental: "agente de IA, sujeito a revisao humana"
 versao: 3
-data_revisao: 2026-12-17
+data_revisao: 2026-12-20
 gaveta: tratamentos-naturais
 ---
 
 # Bambu preservado sem biocida de risco: o que se sabe, o que não se sabe e o que a lei já regula
 
-## Parte 1. O que este texto pergunta
+## O que este texto pergunta
 
-Uma peça de bambu, em serviço, é atacada principalmente por fungos de apodrecimento e por besouros-broca, entre eles o *Dinoderus minutus*, e também, com menos frequência, por cupim. O tratamento preservativo existe para atrasar esse processo, e o que o mercado oferece hoje, no Brasil, em boa parte é um preservativo de risco: um produto registrado como agrotóxico, com princípio ativo nomeado, dose conhecida e resíduo que ninguém quer no quintal. Este texto pergunta a outra ponta: o que existe para preservar o bambu sem entrar nesse regime. A resposta curta é que existe pesquisa, ela é mais antiga e mais internacional do que se imagina, e ela ainda não entregou um agente natural que funcione sozinho.
+Uma peça de bambu, em serviço, é atacada principalmente por fungos de apodrecimento e por besouros-broca, entre eles o *Dinoderus minutus*, e também, com menos frequência, por cupim. O tratamento preservativo existe para atrasar esse processo, e o que o mercado oferece hoje, no Brasil, em boa parte é um preservativo de risco: um produto registrado como agrotóxico, com princípio ativo nomeado, dose conhecida e resíduo que ninguém quer no quintal. Este texto pergunta a outra ponta: o que existe para preservar o bambu sem entrar nesse regime. A resposta curta é que existe pesquisa, e ela ainda não entregou um agente natural que funcione sozinho.
 
-## Parte 2. A palavra natural não muda o regime da lei
+## A palavra natural não muda o regime da lei
 
 O tratamento preservativo de madeira é agrotóxico para a Lei 7.802 de 1989, que inclui na definição os produtos destinados à proteção de florestas e de outros ecossistemas, também em ambientes urbanos, hídricos e industriais, cuja finalidade seja alterar a composição da flora ou da fauna {{[1]}}. O IEMA do Espírito Santo o diz textualmente para os preservativos de madeira, na sua nota técnica de 2023 {{[2]}}, e a Instrução Normativa 103 da Anvisa, de 2021, lista o ácido bórico e o bórax entre os ingredientes ativos de agrotóxicos, saneantes desinfetantes e preservativos de madeira {{[3]}}.
 
@@ -28,11 +28,11 @@ Isso decide o custo de qualquer alternativa. O regime não depende da origem do 
 
 O boro não tem classificação carcinogênica: a EPA atribuiu ao ácido bórico e aos seus sais o Grupo E, evidência de não carcinogenicidade para humanos, no documento de reavaliação de 2006 {{[4]}}, e o perfil toxicológico do ATSDR registra que nem o Departamento de Saúde americano nem a IARC o classificaram {{[5]}}. O mesmo documento da EPA classifica o ácido bórico como fungicida, inseticida e herbicida {{[4]}}, o que mostra que o produto que preserva madeira é herbicida em outra dose.
 
-Sobre a conta de câncer que costuma acompanhar o argumento, a cifra de que mais de quarenta por cento dos casos de câncer no Brasil viriam de agrotóxico não foi encontrada nas fontes consultadas. O que existe é outra conta: perto de 40% de todos os casos de câncer podem ser evitados reduzindo fatores de risco, entre eles tabaco, álcool, obesidade, alimentação e contaminação, uma conta de prevenção e não de causa. Em agricultoras do Paraná, o risco de câncer de mama agressivo apareceu elevado no cálculo bruto e não significativo no ajustado, e a incidência local apareceu 41% acima da média brasileira. Em Mato Grosso, 22,8% dos pacientes com câncer relataram exposição a agrotóxico. Nenhum desses números é medida do risco do boro.
+Sobre a conta de câncer que costuma acompanhar o argumento: nas fontes consultadas, o que existe é outra conta, a de que perto de 40% de todos os casos de câncer podem ser evitados reduzindo fatores de risco, entre eles tabaco, álcool, obesidade, alimentação e contaminação, uma conta de prevenção e não de causa. Em agricultoras do Paraná, o risco de câncer de mama agressivo apareceu elevado no cálculo bruto e não significativo no ajustado, e a incidência local apareceu 41% acima da média brasileira. Em Mato Grosso, 22,8% dos pacientes com câncer relataram exposição a agrotóxico. Nenhum desses números é medida do risco do boro.
 
-## Parte 3. O que o campo eco-friendly mediu, e o que ele mesmo já mostrou que não funciona
+## O que o campo eco-friendly mediu, e o que ele mesmo já mostrou que não funciona
 
-O campo mede o ataque de fungos de apodrecimento e de insetos, sobretudo besouros-broca como o *Dinoderus minutus*, que é a praga mais comum do bambu em serviço; o cupim aparece em ensaios, mas é menos frequente no bambu do que no imaginário velho, que pensa o bambu como comida de cupim, e aparece menos nos estudos. O nome do campo é eco-friendly, às vezes green, bamboo preservation. A porta de entrada é uma revisão narrativa de Kaur, Satya, Pant e Naik, publicada em BioResources em 2016, que compila água, fumaça, extratos vegetais, neem, cânfora, taninos e formulações comerciais {{[6]}}. Ela diz, com todas as letras, que faltam ensaios de campo rigorosos, e compila estudos de vários países, não só da Índia.
+O campo mede o ataque de fungos de apodrecimento e de insetos, sobretudo besouros-broca como o *Dinoderus minutus*, que é a praga mais comum do bambu em serviço; o cupim aparece em ensaios, mas com menos frequência nos estudos. O nome do campo é eco-friendly, às vezes green, bamboo preservation. A porta de entrada é uma revisão narrativa de Kaur, Satya, Pant e Naik, publicada em BioResources em 2016, que compila água, fumaça, extratos vegetais, neem, cânfora, taninos e formulações comerciais {{[6]}}. Ela diz, com todas as letras, que faltam ensaios de campo rigorosos, e compila estudos de vários países, não só da Índia.
 
 O que essa revisão reúne, e que vem do programa do Indian Institute of Technology de Delhi, começa pela água e pela fumaça. Em *Dendrocalamus strictus*, a imersão em água por oito horas deixou a perda de massa por fungos em 9,76%, contra 7,3% do tratamento químico de referência, e a fumaça ficou em 12,2%, pior que a água; em campo, a água manteve a peça sã por seis meses e a fumaça por três {{[6]}}. A conclusão, dita assim, é menos sobre o que funciona e mais sobre o que não dura.
 
@@ -42,7 +42,7 @@ O neem é o caso mais estudado e o menos conclusivo. Hapsari e colegas testaram,
 
 O IIT Delhi e o Forest Research Institute de Dehradun têm resultado identificável. O INBAR, a rede internacional do bambu, aparece como instituição de referência e de rede, e não como grupo de bancada nos estudos achados {{[10]}}. E há o dado térmico que fecha a parte indiana: modificação térmica como alternativa dita chemical-free foi avaliada em publicação do Indian Forester de 2023, e acima de 200 graus por mais de oito horas a flexão piora {{[11]}}.
 
-## Parte 4. O tanino carrega o método, e o boro carrega a eficácia
+## O tanino carrega o método, e o boro carrega a eficácia
 
 O tanino é a aposta natural mais antiga em preservação de madeira, e a analogia com o curtume do couro é o argumento. A analogia tem limite: couro e bambu são materiais distintos. O tanino, quando funciona, funciona como parte de uma mistura, e o membro da mistura que carrega a eficácia é o boro.
 
@@ -52,29 +52,29 @@ A tese de Gauss, que é a obra-mãe desse artigo, traz o número que interessa. 
 
 Nenhum dos quatro trabalhos isola o tanino. Quando se separa o efeito, o boro ganha. E há um dado de método que vale para qualquer projeto de tratamento térmico: Xavier registra que o tratamento em duas etapas, com ácido bórico a 1,2% e tanino a 5%, e uma secagem em estufa de 50 a 60 graus entre elas, foi excluído porque os corpos de prova racharam na secagem {{[13]}}. O calor entre duas aplicações rachou o colmo. Quem quer introduzir o conservante como vapor precisa, antes de tudo, distinguir o vapor saturado dessa secagem que rachou.
 
-## Parte 5. O forno com vapor saturado e o aditivo que ainda não apareceu
+## O forno com vapor saturado e o aditivo que ainda não apareceu
 
-A ideia que motiva este texto é abrir os vasos do bambu e introduzir tanino, ou pirolenhoso, como vapor saturado, em vez de banho, imersão a frio ou imersão a quente. É um estudo que a literatura não tem, e a revisão das fontes devolve três coisas.
+A ideia é abrir os vasos do bambu e introduzir tanino, ou pirolenhoso, como vapor saturado, em vez de banho, imersão a frio ou imersão a quente. Esse estudo não foi localizado nas fontes consultadas, o que não autoriza afirmar que ele não existe; sobre ele, as fontes dizem três coisas.
 
 A primeira é que o vapor saturado, em bambu, é estudado como tratamento térmico. Zhang, Wu, Wu e Lou descrevem, para o moso, vapor saturado de 140 a 180 graus por 10 a 30 minutos, com resistência à flexão entre ganho de 10,8% e perda de 47% conforme a condição, por degradação de hemiceluloses e dano de interface {{[16]}}. Li e colegas mediram o teor de umidade de equilíbrio caindo com a degradação das hemiceluloses nessas mesmas condições {{[17]}}. O vapor é conhecido como agente de calor, e não como carreador de aditivo.
 
 A segunda é que o precedente mais próximo é outro arranjo. Sommerauer e colegas impregnaram madeira com preservativo de tanino em fase líquida e depois curaram em estufa de 100 a 160 graus; o vapor a 100 graus em autoclave aparece numa outra rota de densificação, depois da imersão no tanino {{[18]}}. É a sequência líquido e depois calor, e não aditivo junto com o vapor. Os dois arranjos não são a mesma coisa, e um ensaio do primeiro não responde ao segundo.
 
-A terceira é o resultado negativo. Não apareceu, nas fontes consultadas, bambu nem madeira com tanino, borato ou preservativo carregado pelo próprio vapor saturado. O que a revisão autoriza afirmar é que não o localizou. Não autoriza dizer que é inédito, porque a revisão não cobriu base paga, patentes nem a produção nacional registrada em plataformas de currículo.
+A terceira é o resultado negativo. Não apareceu, nas fontes consultadas, bambu nem madeira com tanino, borato ou preservativo carregado pelo próprio vapor saturado. Isso autoriza dizer que o estudo não foi localizado, e não que seja inédito: as fontes abertas consultadas não cobrem base paga, patentes nem a produção nacional registrada em plataformas de currículo.
 
-O que fecharia a pergunta é curto de nomear: uma revisão em base paga, em patentes do INPI e do Espacenet, e nos currículos de quem pesquisa vapor em bambu no Brasil. Até lá, o forno fica como pergunta de pesquisa viva, e não como achado. O cuidado da Parte 4, sobre o colmo que racha na secagem intermediária, entra como alerta de método: o vapor saturado muda a umidade do colmo de modo diferente do banho e da estufa.
+O que resta por verificar é uma busca em base paga, em patentes do INPI e do Espacenet, e nos currículos de quem pesquisa vapor em bambu no Brasil. Até lá, o forno fica como pergunta em aberto, e não como achado. O cuidado registrado sobre o colmo que racha na secagem intermediária vale como alerta de método: o vapor saturado muda a umidade do colmo de modo diferente do banho e da estufa.
 
-## Parte 6. Pirolenhoso e vinagre pirolisado: o que quatro estudos medem
+## Pirolenhoso e vinagre pirolisado: o que quatro estudos medem
 
-O pirolenhoso, o vinagre pirolisado e o bi-óleo são os agentes vizinhos desta linha, e os quatro estudos que os medem dizem coisas diferentes entre si. Matsuoka e Beraldo trataram taliscas de bambu-gigante com ácido pirolenhoso e mediram o apodrecimento acelerado em duas retiradas, de 6 e 16 semanas; o resultado que separa os grupos é o solo, com F igual a 42,54 e p igual a 0,0000, e não a concentração do produto, com F igual a 2,05 e p igual a 0,0894 {{[19], p. 17}}. A concentração do pirolenhoso não explicou a diferença. O que explica é o solo de onde vem a peça.
+O pirolenhoso, o vinagre pirolisado e o bi-óleo são agentes vizinhos, e os quatro estudos que os medem dizem coisas diferentes entre si. Matsuoka e Beraldo trataram taliscas de bambu-gigante com ácido pirolenhoso e mediram o apodrecimento acelerado em duas retiradas, de 6 e 16 semanas; o resultado que separa os grupos é o solo, com F igual a 42,54 e p igual a 0,0000, e não a concentração do produto, com F igual a 2,05 e p igual a 0,0894 {{[19], p. 17}}. A concentração do pirolenhoso não explicou a diferença. O que explica é o solo de onde vem a peça.
 
 Silva usou 105 corpos de prova de *Dendrocalamus giganteus* contra a broca *Dinoderus minutus*, e mediu broca, não fungo de podridão {{[20], p. 53}}. Pimentel, em texto de sete páginas sem data e sem veículo, propôs um método térmico com bi-óleo em dois banhos, e a própria conclusão registra o estudo como inacabado: ainda faltam muitas análises e pesquisas desse experimento {{[21], p. 6}}. Arsyad e colegas produziram vinagre de bambu a 300 e 400 graus e o testaram contra cupim subterrâneo em corpos de prova de seringueira, segundo norma indonésia, sem declarar concentração, porque o que varia entre tratamentos é a matéria-prima e a temperatura {{[22], p. 641}}.
 
 Os quatro trabalhos juntos dizem três coisas. Que o agente é uma mistura de composição variável, e nenhum dos quatro caracteriza o que aplica, com pH, densidade e composição. Que nenhum mede o efluente do banho, o que sobra no tanque depois da imersão. E que a pergunta de vapor de pirolenhoso em bambu não foi encontrada em estudo publicado.
 
-## Parte 7. O produto de prateleira e o nome que confunde
+## O produto de prateleira
 
-Há no mercado um produto de tratamento de bambu cujo nome lembra o de uma empresa alemã de vedação de rosca, sem relação com bambu. A descrição mais consistente é de um produto chamado Freemite, de Bali, criado por Thierry Cayot, da Asali Bali, e fabricado pela Alam Senang, em Gianyar, hoje Pesthama {{[23]}}.
+Há no mercado um produto de tratamento de bambu, o Freemite, de Bali, criado por Thierry Cayot, da Asali Bali, e fabricado pela Alam Senang, em Gianyar, hoje Pesthama {{[23]}}.
 
 A composição, como as fontes secundárias a relatam, é descrita de duas maneiras: "borax, neem, chilli, camphor and 12 other plant extracts", o que dá quatro itens mais doze extratos, e "neem oil, salt, chili, plant extracts" {{[24]}}. A bula ou o documento de segurança oficial não foi conferido. O histórico do fabricante conta que a empresa nasceu para tratar o bambu da Asali Bali, que os primeiros ensaios com borax e ácido bórico funcionavam, mas o aquecimento e o descarte preocupavam, e que a opção foi pelo óleo de neem como componente-chave {{[25]}}.
 
@@ -82,15 +82,15 @@ O uso relatado em 2014 e 2015 é mergulho em tanque de cerca de 24 horas por lot
 
 O que se pode afirmar, então, é o que se diz de um produto de prateleira em geral: existe uma descrição do que ele leva e uma prática de uso relatada, e não existe ainda a medição independente que diria se funciona e contra o quê.
 
-## Parte 8. Caule da banana e o que ainda é só curtume
+## Caule da banana e o que ainda é só curtume
 
-O caule da banana, ou pseudocaule, era a pergunta mais aberta desta linha, com a esperança de fonte de tanino abundante e barata. O que se achou foi a substância e não o uso. O tanino está no xarope do caule, em cerca de 2,6%, e foi avaliado como curtente de couro em trabalho publicado em 2024 {{[27]}}. Extração de polifenóis do pseudocaule foi tema de trabalho de 2020, que não testa preservação {{[28]}}. Curtir couro não demonstra proteger bambu, e a analogia é a mesma que já se registra para o tanino de acácia, com o mesmo limite: o material é outro.
+O caule da banana, ou pseudocaule, apareceu como fonte possível de tanino abundante e barato. O que as fontes mostram é a substância, e não o uso. O tanino está no xarope do caule, em cerca de 2,6%, e foi avaliado como curtente de couro em trabalho publicado em 2024 {{[27]}}. Extração de polifenóis do pseudocaule foi tema de trabalho de 2020, que não testa preservação {{[28]}}. Curtir couro não demonstra proteger bambu, e a analogia é a mesma que já se registra para o tanino de acácia, com o mesmo limite: o material é outro.
 
-Não se achou, portanto, tanino de caule ou pseudocaule de banana como preservante de bambu nem de madeira. A pergunta continua aberta.
+Não foi localizado tanino de caule ou pseudocaule de banana como preservante de bambu nem de madeira; a pergunta segue em aberto.
 
-## Parte 9. O que o PU vegetal já testou com bambu, fibras, cimento e eucalipto
+## O que o PU vegetal já testou com bambu, fibras, cimento e eucalipto
 
-A Parte 9 é a resposta direta à pergunta "onde está o PU vegetal": ele não está ausente, ele mora em outra classe. O poliuretano de óleo de mamona é adesivo, matriz, impermeabilizante e espuma. A pesquisa brasileira que o usa em bambu, em madeira e em cimento existe, é extensa e é anterior a esta linha.
+O PU vegetal não está ausente: ele mora em outra classe. O poliuretano de óleo de mamona é adesivo, matriz, impermeabilizante e espuma. A pesquisa brasileira que o usa em bambu, em madeira e em cimento existe, é extensa e é anterior à pesquisa sobre preservação natural.
 
 O bambu aparece em três funções nos trabalhos levantados. Em partículas, Marinho et al. (2013) fizeram compósitos de PU de mamona com partículas de *Dendrocalamus giganteus*, em 10, 15 e 20% de resina, prensados a 90 °C e 6,25 MPa: a absorção máxima de água caiu de 68,3% para 33,7% e depois para 22,9%, e o inchamento de 16,3% para 15,6% e 12,3%, conforme a resina subia {{[29]}}. Em laminado colado, Reghin Filho (2018) produziu placas artesanais de *D. giganteus* com adesivo poliuretano de mamona, com densidade aparente de 0,79 g/cm³ e resistência à compressão paralela de 74,67 MPa {{[30]}}; esse trabalho mede propriedades físicas e mecânicas, não absorção. Em recobrimento, Naccache, num relatório da PUC-Rio orientado por Ghavami, comparou 24 corpos de bambu sem recobrimento, com Sikadur, com Sikadur e areia e com resina de mamona, e os cobertos tiveram menor variação de massa na imersão e na secagem {{[31]}}. Onde a água foi medida, em Marinho e em Naccache, a resina reduziu a entrada. Nenhum dos três mediu aderência bambu-concreto: Naccache mediu massa, e aderência com PU de mamona segue sem número no conjunto {{[31]}}.
 
@@ -98,11 +98,11 @@ Em fibras vegetais, Dias (2024) mediu compósitos de PU com sete fibras brasilei
 
 O que a Imperveg acrescenta é a linha de produto. A resina impermeabilizante UG 132 A é declarada como bicomponente de PU de mamona, 100% sólidos, proporção 1:2, tensão de ruptura à tração de 2 MPa, módulo de deformação de 10 MPa e alongamento de cerca de 25% {{[36]}}. A resina expansível MAMONEX RD70 foi injetada com seringa descartável nas trincas de uma cúpula geodésica de bambu em 2014 e 2017, e o painel técnico de 2018 registra uma intervenção corretiva nos colmos rachados por sol, preenchidos com a mesma resina {{[37]}}. A série europeia, feita pelo Itecons de Coimbra, mede aderência por pull-off sobre concreto (1,4 MPa de referência, 1,3 MPa depois de sete dias a 70 °C, 1,1 MPa depois de choque térmico e cinquenta ciclos de gelo-degelo), permeabilidade ao vapor e ao gás carbônico e ciclos térmicos {{[38]}}. Nenhum desses ensaios é em bambu, e o painel de 2018 declara durabilidade de 20 anos que os ensaios não sustentam {{[37]}}.
 
-Sobre o catalisador para poliuretana de origem vegetal, o que se afirma é que não tem traço de isocianato e que foi desenvolvido com parceiros da UFSCar a partir de poliol de mamona. A revisão das fontes não encontrou publicação, patente nem laudo que sustente a frase. O site da empresa se descreve com produtos atóxicos e biodegradáveis, o que não é laudo e não contém a expressão sem isocianato {{[36]}}. A tese de Assis, na UFSCar, sobre filmes híbridos de quitosana e óleo de mamona, usa HDI modificado, um isocianato {{[39]}}. A rota NIPU (poliuretano sem isocianato), com lignina carbonatada, carbonato cíclico de óleo de mamona e aminas, medida por Sommerauer e colegas, é outro caminho, sem isocianato, e não o catalisador da Imperveg {{[39]}}.
+Sobre o catalisador para poliuretana de origem vegetal, o que se afirma é que não tem traço de isocianato e que foi desenvolvido com parceiros da UFSCar a partir de poliol de mamona. Não foi encontrada publicação, patente nem laudo que sustente a frase. O site da empresa se descreve com produtos atóxicos e biodegradáveis, o que não é laudo e não contém a expressão sem isocianato {{[36]}}. A tese de Assis, na UFSCar, sobre filmes híbridos de quitosana e óleo de mamona, usa HDI modificado, um isocianato {{[39]}}. A rota NIPU (poliuretano sem isocianato), com lignina carbonatada, carbonato cíclico de óleo de mamona e aminas, medida por Sommerauer e colegas, é outro caminho, sem isocianato, e não o catalisador da Imperveg {{[39]}}.
 
-Se o adesivo quer ser cem por cento vegetal, a pergunta não é sobre o catalisador, é sobre qual rota química substitui o isocianato. Um catalisador que apenas diminua o grupo NCO, o grupo reativo do isocianato, não retira o isocianato da formulação. O que fecharia a pergunta é um documento técnico da Imperveg que identifique a formulação e o lote do catalisador, e uma verificação no INPI, no Espacenet e no Lattes do engenheiro. Até lá, a frase é relato, e o relato entra como hipótese.
+Se o adesivo quer ser cem por cento vegetal, a pergunta não é sobre o catalisador, é sobre qual rota química substitui o isocianato. Um catalisador que apenas diminua o grupo NCO, o grupo reativo do isocianato, não retira o isocianato da formulação. O que falta confirmar é um documento técnico da Imperveg que identifique a formulação e o lote do catalisador, e uma verificação no INPI, no Espacenet e no Lattes do engenheiro. Até lá, a frase é relato, e o relato entra como hipótese.
 
-## Parte 10. O que ninguém mediu
+## O que ninguém mediu
 
 A durabilidade em campo de qualquer um destes tratamentos. O quadro é quase vazio: seis meses de água e três de fumaça no ensaio de Delhi, três anos de campo para a mistura com cobre, e o resto é bancada. O único registro de longa exposição é a observação de telhas de compósito cimento-bambu, expostas por mais de dezessete anos {{[35]}}, e ela é a lembrança de um ensaio de compósito, não um acompanhamento periódico. Nenhum trabalho acompanha uma peça em obra, com curva de degradação e taxa anual. Há uma exceção de campo ainda sem tabela: o projeto de extensão do Instituto Federal de Brasília, campus Planaltina, enterrou oitenta peças de bambu de 1,80 m a 1 m de profundidade, resinadas com duas camadas de PU de mamona com areia e seladas nas pontas com espuma, formando um canteiro suspenso; a coleta de resultados foi interrompida pela pandemia, e o relatório registra que não foi possível concluir. Numa vistoria feita anos depois pelo autor, duas das oitenta peças apresentavam fungo, ambos no furo por onde passava o cabo de aço, e as demais estavam inteiras. É observação de campo, filmada, e não ensaio publicado: não há tabela, nem lote, nem curva {{[40]}}.
 
@@ -120,7 +120,7 @@ O documento do produto de prateleira. Bula, documento de segurança e composiç�
 
 Os dados primários dos ensaios indianos. Dose, espécie, fungo e protocolo dos trabalhos de neem e de extratos estão no resumo, e não no texto integral, em boa parte das fontes achadas {{[9]}}.
 
-## Parte 11. O que se pode afirmar, e o que não
+## O que se pode afirmar, e o que não
 
 Autoriza afirmar que existe pesquisa internacional sobre preservação natural do bambu, e que ela é mais antiga e mais ampla do que se supõe, com os grupos indianos e indonésios identificáveis e resultados publicados {{[6]}}.
 
@@ -130,17 +130,17 @@ Autoriza afirmar que o tanino participou de misturas eficazes contra fungos, inc
 
 Autoriza afirmar que o tratamento preservativo de madeira é agrotóxico pela lei brasileira {{[1]}}, que o boro está listado entre os ativos pela Anvisa {{[3]}}, e que o boro não tem classificação carcinogênica pela EPA {{[4]}}.
 
-Autoriza afirmar que a tese do forno com vapor saturado carregando tanino ou pirolenhoso não foi localizada nas fontes consultadas, e que o vapor saturado, como calor, é conhecido e medido {{[16]}}.
+Autoriza afirmar que o forno com vapor saturado carregando tanino ou pirolenhoso não foi localizado nas fontes consultadas, e que o vapor saturado, como calor, é conhecido e medido {{[16]}}.
 
 Autoriza afirmar que o produto de Bali tem composição relatada por fonte secundária e que não há artigo revisado por pares localizado {{[23]}}.
 
 Não autoriza afirmar que o tratamento natural é inócuo. Pirolenhoso e vinagre pirolisado são produtos de pirólise com composição variável, e o efluente não é medido.
 
-Não autoriza afirmar que o forno é inédito. A revisão não cobriu base paga, patente nem currículo nacional, e a ausência de resultado nas fontes consultadas não é ausência de estudo.
+Não autoriza afirmar que o forno é inédito: as fontes abertas consultadas não cobrem base paga, patente nem currículo nacional, e a ausência de resultado nas fontes abertas não é ausência de estudo.
 
-Não autoriza afirmar que o catalisador da Imperveg é livre de isocianato. A frase é relato, e a tese que apareceu na revisão usa outro reagente, com HDI (um isocianato) {{[39]}}.
+Não autoriza afirmar que o catalisador da Imperveg é livre de isocianato. A frase é relato, e a tese de Assis, na UFSCar, usa outro reagente, com HDI (um isocianato) {{[39]}}.
 
-Não autoriza afirmar que o tanino falha em bambu por causa do método de banho, nem que a cifra de quarenta por cento dos cânceres no Brasil é por agrotóxico, nem que o boro cause câncer.
+Não autoriza afirmar que o tanino falha em bambu por causa do método de banho, nem que o boro cause câncer.
 
 A frase que fica é esta: o campo mediu o bastante para saber que a palavra natural não basta, e ainda não mediu o bastante para dizer qual combinação de agente, dose e processo substitui o preservativo industrial.
 

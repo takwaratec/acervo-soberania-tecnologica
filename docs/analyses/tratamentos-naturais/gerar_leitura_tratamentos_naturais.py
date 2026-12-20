@@ -55,10 +55,120 @@ def com_tabela_rolavel(html):
     return G.com_tabela_rolavel(html)
 
 
+def _refmap(corpo):
+    """Mapa [n] -> (autor, ano) da lista numerada do .md.
+
+    Local desde a v13 do gerador de bambu-tratamento, que deixou de expor P.refmap
+    (lá a citação passou a Autor-ano-página). Esta gaveta ainda numera {{[n]}}.
+    """
+    refs = {}
+    for ln in corpo.split("\n"):
+        m = re.match(r"^\[(\d+)\]\s+(.*)$", ln.strip())
+        if not m:
+            continue
+        num, resto = int(m.group(1)), m.group(2)
+        anos = re.findall(r"\b(1[89]\d\d|20\d\d)\b", resto)
+        if not anos:
+            continue
+        refs[num] = (P.autores(resto.split("*")[0]), anos[0])
+    return refs
+
+
+
+# --- conversor legado {{[n]}} ------------------------------------------------
+# A v13 de gerar_previa_tratamento (bambu-tratamento) passou a citar em Autor-ano-página
+# e removeu a conversao de {{[n]}} de P.md e P.refmap. Esta gaveta ainda numera {{[n]}},
+# entao o conversor vem da versao anterior do gerador (commit 2e32d4fb^).
+_CIT_LEGADO = re.compile(r"\{\{\[(\d+)\](\s*,\s*([^{}]+?))?\s*\}\}")
+
+
+def md_local(md_txt, refs):
+    linhas = P.junta(md_txt.strip().split("\n"))
+    out, i, n = [], 0, len(linhas)
+
+    def render(t):
+        t = P.inline(t)
+
+        def rep(m):
+            num = int(m.group(1))
+            pag = re.sub(r"\s+", " ", (m.group(3) or "").strip())
+            autor, ano = refs.get(num, ("?", "?"))
+            pag = re.sub(r"^\s*,\s*", "", pag)
+            if re.search(r"pp?\.\s*\d", pag):
+                return f' <span class="cit">({autor}, {ano}, {pag})</span>'
+            if pag:
+                return f' <span class="cit">({autor}, {ano}, ao que se refere {pag})</span>'
+            return f' <span class="cit">({autor}, {ano})</span>'
+
+        return _CIT_LEGADO.sub(rep, t).replace('<span class="cit"> ', '<span class="cit">')
+
+    while i < n:
+        s = linhas[i].strip()
+        if not s or s in ("---", "***"):
+            i += 1
+            continue
+        m = re.match(r"^(#{1,6})\s+(.*)$", s)
+        if m:
+            nivel = min(max(len(m.group(1)), 2), 4)
+            out.append(f"<h{nivel}>{render(m.group(2))}</h{nivel}>")
+            i += 1
+            continue
+        if s.startswith("|") and i + 1 < n and re.match(r"^\|[\s:\-|]+\|?$", linhas[i + 1].strip()):
+            def cels(lin):
+                lin = lin.strip().strip("|")
+                r, cur, dentro = [], "", False
+                for ch in lin:
+                    if ch == "`":
+                        dentro = not dentro
+                        cur += ch
+                    elif ch == "|" and not dentro:
+                        r.append(cur.strip())
+                        cur = ""
+                    else:
+                        cur += ch
+                r.append(cur.strip())
+                return r
+            cab = cels(s)
+            i += 2
+            rows = []
+            while i < n and linhas[i].strip().startswith("|"):
+                c = cels(linhas[i])
+                if len(c) == len(cab):
+                    rows.append(c)
+                i += 1
+            th = "".join(f"<th>{render(c)}</th>" for c in cab)
+            tr = "".join("<tr>" + "".join(f"<td>{render(x)}</td>" for x in r) + "</tr>" for r in rows)
+            out.append(f"<table><thead><tr>{th}</tr></thead><tbody>{tr}</tbody></table>")
+            continue
+        if s.startswith(">"):
+            buf = []
+            while i < n and linhas[i].strip().startswith(">"):
+                buf.append(re.sub(r"^\s*>\s?", "", linhas[i]))
+                i += 1
+            out.append("<blockquote>" + md_local("\n".join(buf), refs) + "</blockquote>")
+            continue
+        if re.match(r"^([-*]|\d+\.)\s+", s):
+            tag = "ol" if re.match(r"^\d+\.", s) else "ul"
+            itens = []
+            while i < n and linhas[i].strip() and re.match(r"^([-*]|\d+\.)\s+", linhas[i].strip()):
+                itens.append(re.sub(r"^([-*]|\d+\.)\s+", "", linhas[i].strip()))
+                i += 1
+            out.append(f"<{tag}>" + "".join(f"<li>{render(x)}</li>" for x in itens) + f"</{tag}>")
+            continue
+        buf = []
+        while i < n and linhas[i].strip() and not re.match(
+                r"^(#{1,6}\s|>|\||```|[-*]\s+|\d+\.\s+)", linhas[i].strip()):
+            buf.append(linhas[i].strip())
+            i += 1
+        if buf:
+            out.append(f"<p>{render(' '.join(buf))}</p>")
+    return "\n".join(out)
+
+
 def montar():
     bruto = open(os.path.join(GAVETA, PECA), encoding="utf-8").read()
     fm, corpo_peca = P.frontmatter(bruto)
-    refs = P.refmap(corpo_peca)
+    refs = _refmap(corpo_peca)
     for _ln in corpo_peca.split('\n'):
         _m = re.match(r'^\[(\d+)\]\s+(.*)$', _ln.strip())
         if not _m:
@@ -84,7 +194,7 @@ def montar():
     for nivel, titulo, texto in secoes(corpo_peca):
         sid = P.slug(titulo)
         tag = "h1" if nivel == 2 else "h2"
-        html_corpo.append(f'<{tag} id="{sid}">{H.escape(titulo)}</{tag}>\n{com_tabela_rolavel(P.md(texto, refs))}')
+        html_corpo.append(f'<{tag} id="{sid}">{H.escape(titulo)}</{tag}>\n{com_tabela_rolavel(md_local(texto, refs))}')
         nav.append(f'<a class="lvl{1 if nivel == 2 else 2}" href="#{sid}">{H.escape(titulo)}</a>')
 
     for letra, prefixo, rotulo, arquivo in APENDICES:
@@ -95,11 +205,11 @@ def montar():
         html_corpo.append('<div class="fronteira"></div>')
         html_corpo.append(f'<p class="parte">{H.escape(rotulo)}</p>')
         if pre:
-            html_corpo.append(com_tabela_rolavel(P.md(pre, refs)))
+            html_corpo.append(com_tabela_rolavel(md_local(pre, refs)))
         for nivel, titulo, texto in blocos:
             sid = prefixo + "--" + P.slug(titulo)
             tag = "h1" if nivel == 2 else "h2"
-            html_corpo.append(f'<{tag} id="{sid}">{H.escape(titulo)}</{tag}>\n{com_tabela_rolavel(P.md(texto, refs))}')
+            html_corpo.append(f'<{tag} id="{sid}">{H.escape(titulo)}</{tag}>\n{com_tabela_rolavel(md_local(texto, refs))}')
         achou = False
         for nivel, titulo, _ in blocos:
             if nivel != 2:
