@@ -78,9 +78,9 @@ fichas R3 acima permanecem intactas** (release 1 não se edita).
 ### Pacote de auditoria externa (Sol), rodada R1
 
 - [BRIEF_SOL_R1.md](BRIEF_SOL_R1.md) — o pedido ao auditor
-- [Manifesto](AUDITORIA_SOL_COOPERACAO-BRASIL-CHINA_MANIFEST_R1_c002d621.json) e
-  [resposta de hashes](AUDITORIA_SOL_COOPERACAO-BRASIL-CHINA_HASHES_RESPONSE_R1_c002d621.json) — selados
-  sobre o commit c002d621 (30 fontes: 18 no repositório, 12 PDFs em custódia privada)
+- Manifesto e resposta de hashes selados nesta pasta — **o nome de cada arquivo carrega o commit
+  alvo** (`AUDITORIA_SOL_COOPERACAO-BRASIL-CHINA_MANIFEST_R1_<alvo>.json` e o par
+  `..._HASHES_RESPONSE_R1_<alvo>.json`); leia o par mais recente, nomeado pelo último commit de conteúdo
 - [Configuração do pacote](pacote_cooperacao-brasil-china.json) — a cfg versionada da frente
 
 Lote: 12 documentos, 1.109 páginas com texto, 25.752 blocos, 16.514 unidades de
