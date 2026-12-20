@@ -24,9 +24,9 @@ consome — brief, manifesto, fichas e manifestos das fontes web.
 |---|---|
 | arquivo | `docs/analyses/bambu-exotico-e-nativo/estado-da-arte.md` |
 | cópia no pacote | `auditoria_sol_r1/material/PUBLICADO_prosa.md` |
-| sha256 | `1cfe83004319a8da…` |
-| bytes | 42.970 |
-| escopo | 11 seções, 36 entradas de bibliografia, 7.049 palavras |
+| sha256 | `cf9b2102cd049c6a…` |
+| bytes | 43.070 |
+| escopo | 11 seções, 36 entradas de bibliografia, 7.065 palavras |
 
 ## O que o Sol tem de testar
 
@@ -41,7 +41,7 @@ As cinco frases da tese, no `BRIEF_SOL_R1.md`:
 
 ## O que esta rodada não prova — declarado no manifesto
 
-- as ~20 fontes de web aberta entram como leitura declarada, com URL e sha256; os PDFs de terceiros não viajam;
+- as ~20 fontes de web aberta: 17 arquivos custodiados no Drive (17/17 sha256); conferência de página contra o arquivo custodiado em `material/CONFERENCIA_PAGINA_CUSTODIADA_20261218.json` (29 checagens, 0 divergências); os PDFs não viajam;
 - as fichas do eixo têm âncora, trecho e página, não o PDF;
 - "cerca de 3 ha" e "cerca de 1 ha" da ESECAE vêm de projeto de extensão, sem método declarado;
 - a divergência da planilha federal sobre *P. reticulata* segue declarada e não resolvida.
@@ -49,6 +49,7 @@ As cinco frases da tese, no `BRIEF_SOL_R1.md`:
 ## Verificação desta PR
 
 - `python3 scripts/validate_frontmatter.py --docs docs/analyses/bambu-exotico-e-nativo` → `Erros: 0`;
-- hashes do manifesto reconferidos contra os arquivos do pacote: 28 de 28;
+- hashes do manifesto reconferidos contra os arquivos do pacote: 30 de 30;
+- conferência de página contra os 17 arquivos custodiados: 29 checagens, 28 achadas, 0 divergências (1 ausência esperada) — `material/CONFERENCIA_PAGINA_CUSTODIADA_20261218.json`;
 - `objeto_sha256` dentro do manifesto igual ao sha de `PUBLICADO_prosa.md`;
-- scope check: DENTRO=0 FORA=0 (branch nova a partir de `origin/main`, um commit).
+- scope check: medido no commit (ver CI).

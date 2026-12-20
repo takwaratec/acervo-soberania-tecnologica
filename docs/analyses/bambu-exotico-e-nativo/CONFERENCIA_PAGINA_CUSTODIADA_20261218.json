@@ -1,0 +1,602 @@
+{
+ "schema": "CONFERENCIA_PAGINA_CUSTODIADA/1",
+ "data": "2026-12-18",
+ "frente": "BAMBU-EXOTICO-NATIVO",
+ "objeto": {
+  "arquivo": "docs/analyses/bambu-exotico-e-nativo/estado-da-arte.md",
+  "sha256": "cf9b2102cd049c6a4df87e5a2060552bae5c0395e0e48723b0a0df0ed6f786bd",
+  "linhas": 189
+ },
+ "custodia": {
+  "drive": "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/bambu-exotico-e-nativo-20261218",
+  "local": "_privado/custodia-bxe-fontes-web-20261216",
+  "manifesto_sha256": "0a2220a392b66cd4d79a9bc5df5b76ea99cc2404862950765ddc96f0d0e0bf5e"
+ },
+ "totais": {
+  "checagens": 29,
+  "encontradas": 28,
+  "nao_encontradas": 1,
+  "pagina_confere": 12,
+  "pagina_diverge": 0
+ },
+ "itens": [
+  {
+   "fonte": "AL-MA",
+   "arquivo_custodiado": "rodada2/al_ma_noticias_38.html",
+   "linha_da_prosa": 36,
+   "afirmacao_na_prosa": "fabrica produzia 5.400 t de papel por mes em novembro",
+   "termo_buscado": "5.400",
+   "encontrado": true,
+   "modo": null,
+   "pagina_pdf": null,
+   "pagina_impressa": null,
+   "pagina_declarada_na_prosa": null,
+   "pagina_confere": null,
+   "vizinho": "zado”. so de fgts a divida alcanca cerca de r$ 7 milhoes. ate novembro a fabrica produzia 5.400 toneladas de papel por mes. soliney silva acha que os argumentos da empresa, de que estav"
+  },
+  {
+   "fonte": "AL-MA",
+   "arquivo_custodiado": "rodada2/al_ma_noticias_38.html",
+   "linha_da_prosa": 36,
+   "afirmacao_na_prosa": "governo ofereceu reducao de 75% do ICMS; oferta recusada",
+   "termo_buscado": "75%",
+   "encontrado": true,
+   "modo": null,
+   "pagina_pdf": null,
+   "pagina_impressa": null,
+   "pagina_declarada_na_prosa": null,
+   "pagina_confere": null,
+   "vizinho": "ontrar uma solucao para o impasse. na oportunidade o governo fez a proposta de reduzir em 75% a carga de icms cobrada a empresa, com a condicao de nao ser demitido nenhum funcionario."
+  },
+  {
+   "fonte": "BambuSC",
+   "arquivo_custodiado": "rodada2/bambusc_historia.html",
+   "linha_da_prosa": 36,
+   "afirmacao_na_prosa": "plantio chegou a 50 mil hectares em tres decadas",
+   "termo_buscado": "50 mil hectares em tres decadas",
+   "encontrado": true,
+   "modo": null,
+   "pagina_pdf": null,
+   "pagina_impressa": null,
+   "pagina_declarada_na_prosa": null,
+   "pagina_confere": null,
+   "vizinho": "esultou no plantio de areas em larga escala, a partir dos anos 80, chegando a um total de 50 mil hectares em tres decadas. a fabrica do maranhao, no entanto, foi desativada em 2006 e a de pernambuco agora usa pa"
+  },
+  {
+   "fonte": "BambuSC",
+   "arquivo_custodiado": "rodada2/bambusc_historia.html",
+   "linha_da_prosa": 36,
+   "afirmacao_na_prosa": "fabrica do Maranhao desativada em 2006",
+   "termo_buscado": "desativada",
+   "encontrado": true,
+   "modo": null,
+   "pagina_pdf": null,
+   "pagina_impressa": null,
+   "pagina_declarada_na_prosa": null,
+   "pagina_confere": null,
+   "vizinho": "ndo a um total de 50 mil hectares em tres decadas. a fabrica do maranhao, no entanto, foi desativada em 2006 e a de pernambuco agora usa papel reciclado no lugar do bambu, por motivos econom"
+  },
+  {
+   "fonte": "BambuSC",
+   "arquivo_custodiado": "rodada2/bambusc_historia.html",
+   "linha_da_prosa": 36,
+   "afirmacao_na_prosa": "PE passou a papel reciclado por motivos economicos e nao de qualidade",
+   "termo_buscado": "papel reciclado",
+   "encontrado": true,
+   "modo": null,
+   "pagina_pdf": null,
+   "pagina_impressa": null,
+   "pagina_declarada_na_prosa": null,
+   "pagina_confere": null,
+   "vizinho": "as. a fabrica do maranhao, no entanto, foi desativada em 2006 e a de pernambuco agora usa papel reciclado no lugar do bambu, por motivos economicos e nao de qualidade. os grandes plantios existen"
+  },
+  {
+   "fonte": "BambuSC",
+   "arquivo_custodiado": "rodada2/bambusc_historia.html",
+   "linha_da_prosa": 42,
+   "afirmacao_na_prosa": "grandes plantios do NE hoje usados como biomassa na geracao de energia",
+   "termo_buscado": "biomassa na geracao de energia",
+   "encontrado": true,
+   "modo": null,
+   "pagina_pdf": null,
+   "pagina_impressa": null,
+   "pagina_declarada_na_prosa": null,
+   "pagina_confere": null,
+   "vizinho": "grandes plantios existentes na regiao nordeste hoje sao usados por varias industrias como biomassa na geracao de energia. um novo interesse no uso do bambu surgiu no mundo todo na virada para o seculo xxi, em f"
+  },
+  {
+   "fonte": "Globo Rural",
+   "arquivo_custodiado": "rodada2/globorural_2025_bambu.html",
+   "linha_da_prosa": 38,
+   "afirmacao_na_prosa": "5,26 milhoes de hectares de bambuzais no Brasil",
+   "termo_buscado": "5,26",
+   "encontrado": true,
+   "modo": null,
+   "pagina_pdf": null,
+   "pagina_impressa": null,
+   "pagina_declarada_na_prosa": null,
+   "pagina_confere": null,
+   "vizinho": "24 e 2034 o brasil tem potencial de crescimento de 8,6% ao ano. hoje, o pais tem cerca de 5,26 milhoes de hectares de bambuzais, entre nativos e plantados. o acre lidera a producao nac"
+  },
+  {
+   "fonte": "Globo Rural",
+   "arquivo_custodiado": "rodada2/globorural_2025_bambu.html",
+   "linha_da_prosa": 42,
+   "afirmacao_na_prosa": "plantio experimental de 5 mil ha em Sorriso passou a 15 mil ha",
+   "termo_buscado": "15 mil",
+   "encontrado": true,
+   "modo": null,
+   "pagina_pdf": null,
+   "pagina_impressa": null,
+   "pagina_declarada_na_prosa": null,
+   "pagina_confere": null,
+   "vizinho": "ra colheita, em 2023, e os resultados positivos, a empresa expandiu a area cultivada para 15 mil hectares. segundo a empresa, a decisao de adotar o bambu como biomassa se deu pela perfor"
+  },
+  {
+   "fonte": "Zwirn, 2025",
+   "arquivo_custodiado": "rodada1/4f71caeffa9351ffd46a12c1279ef29c.html",
+   "linha_da_prosa": 62,
+   "afirmacao_na_prosa": "serie de 2016-2025 com Sentinel-2 e Random Forest",
+   "termo_buscado": "sentinel",
+   "encontrado": true,
+   "modo": null,
+   "pagina_pdf": null,
+   "pagina_impressa": null,
+   "pagina_declarada_na_prosa": null,
+   "pagina_confere": null,
+   "vizinho": "para treinar o algoritmo. utilizando uma serie temporal de 10 anos (2016-2025) de imagens sentinel-2 aprimoradas com dados gerados por inventario florestal para treinar um algoritmo classi"
+  },
+  {
+   "fonte": "Zwirn, 2025",
+   "arquivo_custodiado": "rodada1/4f71caeffa9351ffd46a12c1279ef29c.html",
+   "linha_da_prosa": 62,
+   "afirmacao_na_prosa": "taxa media de expansao de 0,25 ha/ano",
+   "termo_buscado": "0,25",
+   "encontrado": true,
+   "modo": null,
+   "pagina_pdf": null,
+   "pagina_impressa": null,
+   "pagina_declarada_na_prosa": null,
+   "pagina_confere": null,
+   "vizinho": "a. a serie classificada apresentou alta acuracia, revelando uma taxa media de expansao de 0,25 ha/ano. por ultimo, a metodologia apresentou excelente desempenho na identificacao da ocu"
+  },
+  {
+   "fonte": "Felker et al., 2018",
+   "arquivo_custodiado": "rodada1/7b2bc5716e4658491769ee6922751bbb.bin",
+   "linha_da_prosa": 72,
+   "afirmacao_na_prosa": "bambu tuldoides, 0,432 ha, 30 parcelas",
+   "termo_buscado": "0,432",
+   "encontrado": true,
+   "modo": null,
+   "pagina_pdf": null,
+   "pagina_impressa": null,
+   "pagina_declarada_na_prosa": null,
+   "pagina_confere": null,
+   "vizinho": "o do sul, rio grande do sul, brasil. foram demarcadas 30 parcelas de 12x12 m, totalizando 0,432 ha de amostragem. foram medidos e identificados todos os individuos presentes na classe i"
+  },
+  {
+   "fonte": "Rios & Farias, 2021",
+   "arquivo_custodiado": "rodada1/799ec49b8b6eaab35d96253a3a2b5e55.html",
+   "linha_da_prosa": 72,
+   "afirmacao_na_prosa": "bambu dourado tem mais de 20 anos em Curitiba",
+   "termo_buscado": "20 anos",
+   "encontrado": true,
+   "modo": null,
+   "pagina_pdf": [
+    8
+   ],
+   "pagina_impressa": [
+    319
+   ],
+   "pagina_declarada_na_prosa": 319,
+   "pagina_confere": true,
+   "vizinho": " os autores (2021) discussao o bambu dourado se estabeleceu na area de estudo faz mais de 20 anos logo apos finalizada a tarefa de retificacao do rio que faz parte do limite sul do capao "
+  },
+  {
+   "fonte": "Silva et al., 2021",
+   "arquivo_custodiado": "rodada1/da1d71febc1f1ae9d303b0793fa6a53a.bin",
+   "linha_da_prosa": 26,
+   "afirmacao_na_prosa": "9.675 individuos por hectare de Bambusa vulgaris",
+   "termo_buscado": "9.675",
+   "encontrado": true,
+   "modo": null,
+   "pagina_pdf": [
+    1,
+    10
+   ],
+   "pagina_impressa": [
+    2,
+    11
+   ],
+   "pagina_declarada_na_prosa": 2,
+   "pagina_confere": true,
+   "vizinho": "vasor: bambusa vulgaris schrad. ex j.c. wendl e elaeis guineensis jacq., com densidade de 9.675 e 750 ind.ha-1, respectivamente, distribuidas em 36,22 ha (6,17% da area total). esta inv"
+  },
+  {
+   "fonte": "Silva et al., 2021",
+   "arquivo_custodiado": "rodada1/da1d71febc1f1ae9d303b0793fa6a53a.bin",
+   "linha_da_prosa": 18,
+   "afirmacao_na_prosa": "34,72 ha de Bambusa vulgaris na Mata do Junco",
+   "termo_buscado": "34,72",
+   "encontrado": true,
+   "modo": null,
+   "pagina_pdf": [
+    10
+   ],
+   "pagina_impressa": [
+    11
+   ],
+   "pagina_declarada_na_prosa": 11,
+   "pagina_confere": true,
+   "vizinho": "ertas e nas bordas em direcao ao interior (b. vulgaris ii), ocupando no total uma area de 34,72 ha em que, juntamente com a especie e. guineensis (1,5 ha), foram as que apresentaram mai"
+  },
+  {
+   "fonte": "Silva et al., 2021",
+   "arquivo_custodiado": "rodada1/da1d71febc1f1ae9d303b0793fa6a53a.bin",
+   "linha_da_prosa": 82,
+   "afirmacao_na_prosa": "36,22 ha de todas as exoticas no fragmento",
+   "termo_buscado": "36,22",
+   "encontrado": true,
+   "modo": null,
+   "pagina_pdf": [
+    1,
+    11
+   ],
+   "pagina_impressa": [
+    2,
+    12
+   ],
+   "pagina_declarada_na_prosa": 2,
+   "pagina_confere": true,
+   "vizinho": "guineensis jacq., com densidade de 9.675 e 750 ind.ha-1, respectivamente, distribuidas em 36,22 ha (6,17% da area total). esta investigacao foi pioneira na referida unidade de conservac"
+  },
+  {
+   "fonte": "Antar et al., 2024",
+   "arquivo_custodiado": "rodada1/e9f026d2bd68ceed77f84bca140e040e.bin",
+   "linha_da_prosa": 74,
+   "afirmacao_na_prosa": "gramineas exoticas predominam em campestres e savanicos; arvores em florestas",
+   "termo_buscado": "gramíneas exóticas invasoras",
+   "encontrado": true,
+   "modo": null,
+   "pagina_pdf": [
+    2
+   ],
+   "pagina_impressa": [
+    50
+   ],
+   "pagina_declarada_na_prosa": 50,
+   "pagina_confere": true,
+   "vizinho": "s exoticas invasoras ao passo que para ecossistemas campestres e savani cos predominam as gramineas exoticas invasoras {2.3.3}. 4. habitat sob intensa interferencia antropica sao mais invadidos por especies e"
+  },
+  {
+   "fonte": "Antar et al., 2024",
+   "arquivo_custodiado": "rodada1/e9f026d2bd68ceed77f84bca140e040e.bin",
+   "linha_da_prosa": 74,
+   "afirmacao_na_prosa": "1.702 especies exoticas em 365 UCs; Poaceae = 180",
+   "termo_buscado": "1702",
+   "encontrado": true,
+   "modo": null,
+   "pagina_pdf": [
+    25
+   ],
+   "pagina_impressa": [
+    73
+   ],
+   "pagina_declarada_na_prosa": 73,
+   "pagina_confere": true,
+   "vizinho": "o instituto chico mendes (jun/2021) (fi gueiredo et al. 2024) identificou a ocorrencia de 1702 especies distribuidas em 96 familias taxonomicas, sendo que para 111 registros a informac"
+  },
+  {
+   "fonte": "Antar et al., 2024",
+   "arquivo_custodiado": "rodada1/e9f026d2bd68ceed77f84bca140e040e.bin",
+   "linha_da_prosa": 74,
+   "afirmacao_na_prosa": "Poaceae e a familia mais representada (180)",
+   "termo_buscado": "Poaceae (180)",
+   "encontrado": true,
+   "modo": null,
+   "pagina_pdf": [
+    25
+   ],
+   "pagina_impressa": [
+    73
+   ],
+   "pagina_declarada_na_prosa": 73,
+   "pagina_confere": true,
+   "vizinho": " para 111 registros a informacao de familia inexis te. as familias mais representadas sao poaceae (180), myrtaceae (91) e pinaceae (80). as 1702 especies ocorrem em 365 ucs, sendo as ucs das re"
+  },
+  {
+   "fonte": "Adelino et al., 2021",
+   "arquivo_custodiado": "rodada1/econ.bin",
+   "linha_da_prosa": 86,
+   "afirmacao_na_prosa": "custo de invasoras do Brasil nao atribui ao bambu",
+   "termo_buscado": "bambu",
+   "encontrado": false,
+   "modo": "ausencia_esperada",
+   "pagina_pdf": null,
+   "pagina_impressa": null,
+   "pagina_declarada_na_prosa": null,
+   "pagina_confere": true,
+   "vizinho": null
+  },
+  {
+   "fonte": "IPAM, 2021",
+   "arquivo_custodiado": "rodada2/ipam_2021_potencial_bambu.pdf",
+   "linha_da_prosa": 38,
+   "afirmacao_na_prosa": "Aprobambu: 15.000 ha MA, 22.000 ha PB+PE, 3.500 ha BA",
+   "termo_buscado": "15.000",
+   "encontrado": true,
+   "modo": null,
+   "pagina_pdf": [
+    8
+   ],
+   "pagina_impressa": [
+    8
+   ],
+   "pagina_declarada_na_prosa": 8,
+   "pagina_confere": true,
+   "vizinho": "cao brasileira de produtores de bambu (aprobambu), existem cultivos de bambu no maranhao (15.000 hectares) que foram destinados a producao de biomassa para geracao de energia para o seto"
+  },
+  {
+   "fonte": "Lima Neto et al., 2010",
+   "arquivo_custodiado": "rodada2/scielo_rarv_paraiba_bambu.pdf",
+   "linha_da_prosa": 40,
+   "afirmacao_na_prosa": "Engenho Mamoaba 47 ha; Garapu 34,7 e 34 ha",
+   "termo_buscado": "47,0 ha",
+   "encontrado": true,
+   "modo": null,
+   "pagina_pdf": [
+    3
+   ],
+   "pagina_impressa": [
+    253
+   ],
+   "pagina_declarada_na_prosa": 253,
+   "pagina_confere": true,
+   "vizinho": "ormados de colmos e galhos. sao eles: mamoaba – talhao com topografia bastante plana, com 47,0 ha de area; garapu 1 – talhao com relevo plano, com 34,7 ha de area; e garapu 2 – talhao com"
+  },
+  {
+   "fonte": "Lima Neto et al., 2010",
+   "arquivo_custodiado": "rodada2/scielo_rarv_paraiba_bambu.pdf",
+   "linha_da_prosa": 40,
+   "afirmacao_na_prosa": "11 meses de rebrota",
+   "termo_buscado": "11 meses",
+   "encontrado": true,
+   "modo": null,
+   "pagina_pdf": [
+    1,
+    2,
+    3
+   ],
+   "pagina_impressa": [
+    251,
+    252,
+    253
+   ],
+   "pagina_declarada_na_prosa": null,
+   "pagina_confere": null,
+   "vizinho": "io aleixo da silva4 resumo – amostras de solo e de cavaco de bambu (bambusa vulgaris) com 11 meses de idade (rebrota) foram coletadas em sitios comerciais localizados no estado da paraiba,"
+  },
+  {
+   "fonte": "Oliveira et al., 2026",
+   "arquivo_custodiado": "rodada2/tcc_ifma_coelho_neto_2026.pdf",
+   "linha_da_prosa": 42,
+   "afirmacao_na_prosa": "continuidade das vendas de bambu (p. 15)",
+   "termo_buscado": "continuidade das vendas",
+   "encontrado": true,
+   "modo": null,
+   "pagina_pdf": [
+    15
+   ],
+   "pagina_impressa": [
+    15
+   ],
+   "pagina_declarada_na_prosa": 15,
+   "pagina_confere": true,
+   "vizinho": " grupo, a manutencao da iluminacao, a vigilancia para garantir a seguranca das terras e a continuidade das vendas de bambu. os colaboradores destacaram que todas as empresas do grupo permanecem registrad"
+  },
+  {
+   "fonte": "Couto e Bruneta, 2021",
+   "arquivo_custodiado": "rodada2/couto_bruneta_2021_evolution.pdf",
+   "linha_da_prosa": 38,
+   "afirmacao_na_prosa": "cerca de 30.000 ha plantados pelo grupo",
+   "termo_buscado": "30,000",
+   "encontrado": true,
+   "modo": null,
+   "pagina_pdf": [
+    7
+   ],
+   "pagina_impressa": null,
+   "pagina_declarada_na_prosa": null,
+   "pagina_confere": null,
+   "vizinho": "containers by using the bamboo pulp • joao santos group is esemated to have planted about 30,000 ha of bambusa vulgaris in the northeastern region of brazil "
+  },
+  {
+   "fonte": "Couto e Bruneta, 2021",
+   "arquivo_custodiado": "rodada2/couto_bruneta_2021_evolution.pdf",
+   "linha_da_prosa": 42,
+   "afirmacao_na_prosa": "FS Bioenergia planta bambu em Mato Grosso desde 2019",
+   "termo_buscado": "fs bioenergia",
+   "encontrado": true,
+   "modo": null,
+   "pagina_pdf": [
+    9,
+    13,
+    15,
+    16,
+    25
+   ],
+   "pagina_impressa": null,
+   "pagina_declarada_na_prosa": null,
+   "pagina_confere": null,
+   "vizinho": "refore there is no use of bambusa vulgaris biomass in that region of minas gerais • today fs bioenergia is the most important player in brazil in the use of bambusa vulgaris biomass for energy "
+  },
+  {
+   "fonte": "Relatorio Administracao Judicial",
+   "arquivo_custodiado": "rodada2/relatorio_adm_gjs_2025.pdf",
+   "linha_da_prosa": 42,
+   "afirmacao_na_prosa": "plano homologado em 7 de fevereiro de 2025 (p. 5 do arquivo)",
+   "termo_buscado": "homologa",
+   "encontrado": true,
+   "modo": null,
+   "pagina_pdf": [
+    5
+   ],
+   "pagina_impressa": null,
+   "pagina_declarada_na_prosa": 5,
+   "pagina_confere": true,
+   "vizinho": "entes. posteriormente, em 7 de fevereiro de 2025, o juizo recuperacional proferiu decisao homologatoria do referido plano e concedeu a recuperacao judicial ao grupo joao santos. em 10 de f"
+  },
+  {
+   "fonte": "Itapage DF",
+   "arquivo_custodiado": "rodada2/itapage_dem_financeiras_2023.pdf",
+   "linha_da_prosa": 42,
+   "afirmacao_na_prosa": "recuperacao judicial em dezembro de 2022",
+   "termo_buscado": "recuperacao judicial",
+   "encontrado": true,
+   "modo": null,
+   "pagina_pdf": [
+    1,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23
+   ],
+   "pagina_impressa": null,
+   "pagina_declarada_na_prosa": null,
+   "pagina_confere": null,
+   "vizinho": " itapage s/a celulose, papeis e artefatos em recuperacao judicial demonstracoes financeiras exercicios findos em 31 de dezembro de 2023 e 2022 "
+  },
+  {
+   "fonte": "Monteiro et al., 2017",
+   "arquivo_custodiado": "rodada1/71d915deff4fa20b24d2d5cdb03da5b1.bin",
+   "linha_da_prosa": 26,
+   "afirmacao_na_prosa": "resumo citado na busca (uso para o Estado da Arte)",
+   "termo_buscado": "bambu",
+   "encontrado": true,
+   "modo": null,
+   "pagina_pdf": [
+    1
+   ],
+   "pagina_impressa": null,
+   "pagina_declarada_na_prosa": null,
+   "pagina_confere": null,
+   "vizinho": "oferreira@gmail.com tema/meio de apresentacao: ecologia de populacoes/poster a especie de bambu phyllostachys aurea e invasora e do tipo alastrante e, por ser muito agressiva invade are"
+  },
+  {
+   "fonte": "Paula, 2019",
+   "arquivo_custodiado": "rodada1/89c0e3d076609ac0d4b0a772ea3dc437.bin",
+   "linha_da_prosa": null,
+   "afirmacao_na_prosa": "Merostachys nativo (nao bambu exotico)",
+   "termo_buscado": "merostachys",
+   "encontrado": true,
+   "modo": null,
+   "pagina_pdf": [
+    7,
+    8,
+    11,
+    12,
+    13,
+    24,
+    27,
+    28
+   ],
+   "pagina_impressa": null,
+   "pagina_declarada_na_prosa": null,
+   "pagina_confere": null,
+   "vizinho": "sity, total basal area, richness, as well as taxonomic and functional diversity of trees. merostachys sp. is a common native bamboo genus in the atlantic forest and in certain disturbed condi"
+  }
+ ],
+ "fontes": {
+  "rodada2/al_ma_noticias_38.html": {
+   "sha256": "fd7fce7c88e6cec0fcd53275e8fd88fe567a32acc6b586b354fe3f3bbc247c40",
+   "bytes": 37582
+  },
+  "rodada2/bambusc_historia.html": {
+   "sha256": "e9cec88b9a941a56700680dd5acfc5eaac237899d617250f90ec8e1fd90aacd0",
+   "bytes": 73774
+  },
+  "rodada2/globorural_2025_bambu.html": {
+   "sha256": "11b4d47e1920b19755d6023702420d625de01930d36a047f78f8d26bc8cc8012",
+   "bytes": 731977
+  },
+  "rodada2/scielo_rarv_paraiba_bambu.pdf": {
+   "sha256": "4c11fd9dc88dbbe2991636a8c4ef3839277f59c5bdd86bc2bc3c39f4754ea913",
+   "bytes": 183343
+  },
+  "rodada2/tcc_ifma_coelho_neto_2026.pdf": {
+   "sha256": "c966e1eed326d2754caf4b9703a4b881f2fed5748ecd34527552044b93e08cb3",
+   "bytes": 813278
+  },
+  "rodada2/ipam_2021_potencial_bambu.pdf": {
+   "sha256": "99d9d7c1052b30291193dbbc79c8b81d384e224ca4c5e4b964d6a4b14469d046",
+   "bytes": 1530998
+  },
+  "rodada2/couto_bruneta_2021_evolution.pdf": {
+   "sha256": "ab880b4283751bd69769564e693971920060fda85bf118fa0e57ba162ab14b39",
+   "bytes": 11881362
+  },
+  "rodada2/itapage_dem_financeiras_2023.pdf": {
+   "sha256": "c15e0c36c739fa3f1f3f6cfcc9905dee389690064d8e9910850227bb124a6e4b",
+   "bytes": 1527441
+  },
+  "rodada2/relatorio_adm_gjs_2025.pdf": {
+   "sha256": "e54ed11ec07d6a523da3e611aefa93fdde252d54d79e4b123f400827855c4358",
+   "bytes": 1369702
+  },
+  "rodada1/4f71caeffa9351ffd46a12c1279ef29c.html": {
+   "sha256": "c0844e2160d2da00c56901e7210f96422c63a1f7fe18aac023e58a330092ff53",
+   "bytes": 714980
+  },
+  "rodada1/71d915deff4fa20b24d2d5cdb03da5b1.bin": {
+   "sha256": "e8b8f4f0985d275c278b2097d250c3f372efd00ce46eb27bc7af80ec99d93ba2",
+   "bytes": 760783
+  },
+  "rodada1/799ec49b8b6eaab35d96253a3a2b5e55.html": {
+   "sha256": "b446fabf1fc4552fc0801e3ca778da4d78c8b4adeb43f9169f57e372bad02ef1",
+   "bytes": 382459
+  },
+  "rodada1/7b2bc5716e4658491769ee6922751bbb.bin": {
+   "sha256": "271ad7323837d9a76e218ff9012b33e9349cdccc0388e7f7dfa935f71d9b21fa",
+   "bytes": 75788
+  },
+  "rodada1/89c0e3d076609ac0d4b0a772ea3dc437.bin": {
+   "sha256": "0c4c07fe18c6a33fddec9d5be9a7a5fae7ef641429780bd2e2fcdca3e0e74fee",
+   "bytes": 1759058
+  },
+  "rodada1/da1d71febc1f1ae9d303b0793fa6a53a.bin": {
+   "sha256": "5116a3b0ace17517ddfdac449de807aa631b99eacabe04d936291269c40093ec",
+   "bytes": 1628944
+  },
+  "rodada1/e9f026d2bd68ceed77f84bca140e040e.bin": {
+   "sha256": "3cfe46c017b4db7ba21fdb6a1633f80b03fe154c4f68fb688dd18ee498e48d34",
+   "bytes": 726845
+  },
+  "rodada1/econ.bin": {
+   "sha256": "e6101d95c46eaf6de9a85a55bce6f67942f773897f9dc58203010d1631339d42",
+   "bytes": 1283931
+  }
+ },
+ "correcoes_aplicadas_na_prosa_em_2026-12-18": [
+  "Silva et al., 2021: p. 10 -> p. 11 (34,72 ha; linhas 18, 80, 98) e p. 10 -> p. 11 no bloco \"p. 2 e p. 10\" da linha 26, e p. 1 -> p. 2 (9.675 ind./ha, 36,22 ha; linhas 26 e 82), porque a prosa citava a pagina do arquivo e nao a impressa (offset +1)",
+  "Rios & Farias, 2021: p. 1 e p. 8 -> p. 312 e p. 319 (pagina impressa = pagina do arquivo + 311)",
+  "Antar et al., 2024: p. 53 -> p. 73 (as 1.702 especies em 365 UCs, Poaceae 180 estao na pagina 73, nao na 53)",
+  "Relatorio da Administracao Judicial, 2025: p. 4 -> p. 5 do arquivo (PDF sem numeracao impressa)"
+ ],
+ "o_que_isto_prova": "cada trecho citado existe no arquivo custodiado, na pagina indicada quando a fonte tem paginacao",
+ "o_que_isto_nao_prova": "nao prova licenca de uso; nao prova que a pagina continua igual hoje; nao prova que a leitura da fonte e a unica possivel"
+}

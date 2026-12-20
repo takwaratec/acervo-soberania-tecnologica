@@ -7,18 +7,23 @@
  "objeto": {
   "arquivo": "docs/analyses/bambu-exotico-e-nativo/estado-da-arte.md",
   "copia_no_pacote": "material/PUBLICADO_prosa.md",
-  "sha256": "1cfe83004319a8da7ea0d914f8ab729c54d7da9b767d6e015c637b634bb5aa8f",
-  "bytes": 42970,
+  "sha256": "cf9b2102cd049c6a4df87e5a2060552bae5c0395e0e48723b0a0df0ed6f786bd",
+  "bytes": 43070,
   "e_o_objeto": true
  },
  "derivado": {
   "arquivo": "docs/analyses/bambu-exotico-e-nativo/estado-da-arte.html",
   "copia_no_pacote": "material/PUBLICADO_leitura.html",
-  "sha256": "916a2ea18b5bde749a94e41a190a4fd193d6a44b7620d510db81dba75b726f71",
-  "bytes": 51595,
+  "sha256": "e0d41e32aa26419a9fdcd3fabe78680183008399b6c89f22afc7cbb24600a455",
+  "bytes": 51695,
   "e_o_objeto": false
  },
  "material_de_consulta": [
+  {
+   "arquivo": "material/CONFERENCIA_PAGINA_CUSTODIADA_20261218.json",
+   "bytes": 22046,
+   "sha256": "614eece7d94b9ef896b19dbea79de3ac09b59cee784b0db91cf923b21adee55e"
+  },
   {
    "arquivo": "material/LEIA.md",
    "bytes": 731,
@@ -36,13 +41,18 @@
   },
   {
    "arquivo": "material/PUBLICADO_leitura.html",
-   "bytes": 51595,
-   "sha256": "916a2ea18b5bde749a94e41a190a4fd193d6a44b7620d510db81dba75b726f71"
+   "bytes": 51695,
+   "sha256": "e0d41e32aa26419a9fdcd3fabe78680183008399b6c89f22afc7cbb24600a455"
   },
   {
    "arquivo": "material/PUBLICADO_prosa.md",
-   "bytes": 42970,
-   "sha256": "1cfe83004319a8da7ea0d914f8ab729c54d7da9b767d6e015c637b634bb5aa8f"
+   "bytes": 43070,
+   "sha256": "cf9b2102cd049c6a4df87e5a2060552bae5c0395e0e48723b0a0df0ed6f786bd"
+  },
+  {
+   "arquivo": "material/conferir_pagina_custodiada_20261218.py",
+   "bytes": 12504,
+   "sha256": "489913de159db5323559d8280f6c15275f44826e91c024296a18acf77707f29d"
   },
   {
    "arquivo": "material/fichas/PARECER_TECO_OCR_20261215.md",
@@ -160,6 +170,12 @@
    "sha256": "3b71dd5085618c4d5511fd9938c0acc0780a3dda024ccbf0009c016de4152e33"
   }
  ],
- "total_material": 28,
- "o_que_nao_viaja": "PDFs de terceiros (custodia privada com sha256); a fonte web aberta vai por URL+sha nos manifestos"
+ "total_material": 30,
+ "o_que_nao_viaja": "PDFs de terceiros (custodia privada com sha256); a fonte web aberta vai por URL+sha nos manifestos",
+ "custodia": {
+  "drive": "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/bambu-exotico-e-nativo-20261218",
+  "arquivos": 17,
+  "manifesto": "MANIFESTO_CUSTODIA_DRIVE.json",
+  "conferencia_de_pagina": "material/CONFERENCIA_PAGINA_CUSTODIADA_20261218.json"
+ }
 }
