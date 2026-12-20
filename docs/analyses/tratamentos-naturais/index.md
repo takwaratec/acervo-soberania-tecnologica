@@ -33,7 +33,7 @@ preservação **sem biocida de risco** e a agenda que dela sai. Complementar à 
 
 `em-revisao-documental`. Nada homologado; nada é achado até a busca.
 
-## Fichas — 18 (20/12/2026)
+## Fichas — 19 (20/12/2026)
 
 Produzidas a partir das 19 capturas de 18/12/2026 (uma não virou ficha na leva: a IN 103/2021, cuja captura é
 página de portal, sem texto — recapturada depois e fichada abaixo; estado atual **19 fichas**). **Nada homologado.**

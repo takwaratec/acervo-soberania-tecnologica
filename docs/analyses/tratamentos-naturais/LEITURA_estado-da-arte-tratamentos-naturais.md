@@ -54,7 +54,7 @@ Nenhum dos quatro trabalhos isola o tanino. Quando se separa o efeito, o boro ga
 
 ## Parte 5. O forno com vapor saturado e o aditivo que ainda não apareceu
 
-A ideia que motiva este texto é abrir os vasos do bambu e introduzir tanino, ou pirolenhoso, como vapor saturado, em vez de banho, imersão a frio ou imersão a quente. É um estudo que a literatura não tem, e a revisão das fontes devolve três coisas.
+A ideia que motiva este texto é abrir os vasos do bambu e introduzir tanino, ou pirolenhoso, como vapor saturado, em vez de banho, imersão a frio ou imersão a quente. Nas fontes consultadas até aqui não apareceu esse estudo (a busca não o localizou; isso não autoriza afirmar que ele não existe), e a revisão das fontes devolve três coisas.
 
 A primeira é que o vapor saturado, em bambu, é estudado como tratamento térmico. Zhang, Wu, Wu e Lou descrevem, para o moso, vapor saturado de 140 a 180 graus por 10 a 30 minutos, com resistência à flexão entre ganho de 10,8% e perda de 47% conforme a condição, por degradação de hemiceluloses e dano de interface {{[16]}}. Li e colegas mediram o teor de umidade de equilíbrio caindo com a degradação das hemiceluloses nessas mesmas condições {{[17]}}. O vapor é conhecido como agente de calor, e não como carreador de aditivo.
 

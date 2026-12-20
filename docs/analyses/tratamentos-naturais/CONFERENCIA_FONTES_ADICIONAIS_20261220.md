@@ -110,13 +110,15 @@ para não duplicar trabalho e para apontar o que ler:
 Também em `docs/analyses/bambu-tratamento/` (frente BAMBU-TRATAMENTO): 74 fichas (55 `ficha-academica`, 6
 `ficha-tecnica-de-produto`) — o corpus do tratamento mercadológico e de risco; não é desta frente.
 
-**Nenhuma duplicata com as 18 fichas de hoje** (comparação por título/DOI; os dois blobs não se repetem).
+**Nenhuma duplicata com as 18 fichas desta leva** (comparação por título/DOI; os dois blobs não se repetem; a ficha
+posterior da IN 103 também não tem duplicata).
 
 ## 6. Limites desta conferência
 
 - O Drive foi conferido por hash dos 19 + leitura das listagens; **não** se baixou de volta cada arquivo
   (o round-trip de um PDF foi feito na custódia de 18/12).
 - Nos 15 fichas da BAMBU-SCIENCE leu-se só o front matter (tipo, estado, ano, DOI), não o corpo.
-- A IN 103/2021 continua não custodiada; a verificação do que existe (Imprensa Nacional) não foi tentada de
-  novo nesta rodada — só se confirmou que o arquivo guardado não tem o texto.
-- Nada homologado: as 18 fichas estão em `em-revisao-documental`.
+- Na foto desta conferência, a IN 103/2021 seguia não custodiada (o arquivo guardado era página de portal); a
+  verificação na Imprensa Nacional não foi tentada nesta rodada. **Mais tarde em 20/12/2026** ela foi recapturada
+  em reprodução de terceiro e fichada — ver `CUSTODIA_IN103_20261220.md` e a atualização do item 3.
+- Nada homologado: as 18 fichas desta leva (e a da IN 103/2021, anexada depois) estão em `em-revisao-documental`.
