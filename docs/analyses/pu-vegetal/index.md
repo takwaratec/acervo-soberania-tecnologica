@@ -139,6 +139,17 @@ Capítulo de contexto (16/12/2026): a planta e o óleo que dão origem a este PU
 - [Busca externa, 2ª rodada — 18/12/2026](CUSTODIA_REFS_EXTERNAS_FASE2_20261218.md): 8 documentos novos (cartilha MDA, caderno ANA, Iranica, Miniaci 2018, Travancore 3 vols, resumo do SAE 810849); 5 seguem fechados.
 - [Bulk FAOSTAT ao Drive e recheque dos cinco fechados — 19/12/2026](CUSTODIA_FAOSTAT_BULK_20261219.md): zip de 33,9 MB com recibo na pasta `refs` (20 arquivos / 74.523.815 B); os cinco continuam fechados.
 
+**Fichas das oito fontes da 2ª rodada (19/12/2026, todas `em-revisao-documental`, fonte em `_privado/fontes-documentais/pu-vegetal-refs2-20261218/`):**
+
+- [A cartilha oficial do PNPB: o programa contado pelo MDA em números de compra, sem medir o biodiesel que a mamona vira](ficha-mda-cartilha-pnpb.md)
+- [O Caderno da ANA (setembro de 2011): três experiências da agricultura familiar e a frase que diz que o biodiesel de mamona não existe](ficha-ana-caderno-comissao-agroenergia-2011.md)
+- [LIGHTING EQUIPMENT AND HEATING FUEL — o verbete da Encyclopaedia Iranica sobre iluminantes e combustíveis de aquecimento na Pérsia](ficha-iranica-lighting-equipment-and-heating-fuel.md)
+- [Miniaci, Moreno García, Quirke e Stauder 2018: o óleo de mamona entre a lamparina do templo de Amon e o curtume do deserto](ficha-miniaci-2018-arts-of-making-ancient-egypt.md)
+- [Velu Pillai 1940: o primeiro volume do Travancore State Manual e o óleo de rícino que não é descrito como óleo de lamparina](ficha-travancore-state-manual-vol1.md)
+- [Travancore State Manual, vol. 2: a história oficial de Travancore e um imposto em óleo de rícino para tochas](ficha-travancore-state-manual-vol2.md)
+- [Travancore State Manual, vol. 3: os óleos vegetais de Travancore como iluminantes](ficha-travancore-state-manual-vol3.md)
+- [A History of Aircraft Piston Engine Lubricants (SAE 810849) — página do editor com o resumo](ficha-sae-810849-pagina-do-editor-resumo.md)
+
 ---
 
 ## 6. Estado da arte em prosa (edição de leitura)
