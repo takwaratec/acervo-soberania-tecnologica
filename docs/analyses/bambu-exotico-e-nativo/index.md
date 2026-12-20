@@ -71,6 +71,21 @@ Triagem dos 254 PDFs da coleção `_privado/fontes-documentais/advance-bamboo-sc
 - [Gonçalves et al. (2023) — clonagem in vitro de *Bambusa vulgaris*](goncalves-2023-in-vitro-cloning-bambusa-vulgaris.md) — propagação do exótico; sobrevivência 86,6% com sacarose
 - [Mubiru et al. (2025) — carvão de *Bambusa vulgaris* e de dois *Dendrocalamus* em Uganda](mubiru-2025-bambusa-vulgaris-charcoal-uganda.md) — biomassa/energia do exótico; 85,5% carbono fixo, 28,4 MJ/kg
 
+## Fichas — custódia de 2026-12-20 (fontes de terceiros da região de Campinas e parques paulistas)
+
+Custódia de 12 arquivos em `_privado/fontes-documentais/bambu-exotico-e-nativo-web-rmc-20261220/` e no Drive
+`00_CUSTODIA_R4/bambu-exotico-e-nativo-rmc-20261220/` (12 objetos + recibo; sha256 12/12). Manifesto e sha256 nesta pasta
+(`MANIFESTO_FONTES_WEB_RMC_20261220.json`, `MANIFESTO_FONTES_WEB_RMC_20261220_SHA256.txt`).
+
+- [Instituto de Botânica (2013) — plantas exóticas invasoras na RB do Alto da Serra de Paranapiacaba](ficha-institutobotanica-2013-rbasp-plantas-exoticas.md) — *P. aurea* em Santo André, não em Campinas
+- [UFMG (2016) — estrutura populacional e expansão clonal de *P. aurea*](ficha-ufmg-2016-ferreira-phyllostachys-aurea.md) — Belo Horizonte, não Mogi Mirim
+- [UFPR (2017) — manejo e controle de *P. aurea* em Vila Velha](ficha-ufpr-2017-dolci-vila-velha.md) — PR; URL do IAP dá 404, cópia pelo Wayback 2023
+- [Enciclopédia Biosfera (2021) — *P. aurea* em fragmento urbano de Curitiba](ficha-enciclopedia-biosfera-2021-curitiba.md) — Curitiba, PR
+- [Campinas (2023) — PNMCG, Volume IV, Meio Biótico](ficha-campinas-2023-pnmcg-meio-biotico.md) — 0,37% do parque em bambuzal, *Merostachys* sp. (nativa), sem *Phyllostachys*
+- [Fatec Itapetininga (2020) — Parque Ecológico Municipal Manoel Silvério](ficha-itapetininga-2020-parque-manoel-silverio.md) — *P. aurea* invasora em parque municipal paulista; 97,6% de adsorção
+- [Even3 (2024) — Parque Natural Municipal Trabiju, Pindamonhangaba](ficha-trabiju-2024-pindamonhangaba.md) — *P. aurea* em parque municipal paulista
+- [Ceaflor (2026) e Jornal Mais Expressão (2019) — centro de flores de Holambra](ficha-ceaflor-2026-site-e-mais-expressao-2019.md) — 946 boxes, 228.000 m², R$ 650 mi/ano esperados
+
 ## Nota de custódia
 
 Os documentos integrais ficam em área privada, com SHA-256 e data de acesso declarados em cada ficha. **O corpus não é publicado
