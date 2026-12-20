@@ -34,6 +34,6 @@ Idade: 104 anos. Dia da morte: sexta-feira 29 de maio de 2026 (a notícia é de 
 ## Limite
 
 Notícia de imprensa institucional (jornal da Unicamp), não ficha de obra nem certidão; a data
-de morte entra no acervo como notícia pública, com esta captura custodiada. Não há ficha de
-obra de Morin no acervo: a única ficha de obra do eixo para Morin é a de *Ciência com
-consciência* (2005).
+de morte entra no acervo como notícia pública, com esta captura custodiada. A única ficha de obra de Morin no eixo é a de *Ciência com
+consciência* (2005); *Os sete saberes necessários à educação do futuro* (2000) é citado no
+texto sem ficha de obra própria, e esta notícia não é ficha de obra.
