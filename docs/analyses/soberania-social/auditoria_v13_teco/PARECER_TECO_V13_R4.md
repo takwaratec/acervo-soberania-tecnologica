@@ -13,7 +13,7 @@ data_revisao: 2026-12-20
 
 VEREDITO: CORRIGIR_ANTES
 
-V1 = PROBLEMA — A abertura declara a destinação ao Almanakê Aquara e à regulamentação da Lei nº 12.484/2011, e identifica Darcy como fundador (v13.md:27, 43, 249). Porém, Morin aparece como “n. 1921”, sem a morte em 29/05/2026 pedida no brief (v13.md:53). A data e a idade foram confirmadas fora da cópia por fontes institucionais [PUCRS](https://portal.pucrs.br/noticias/pesquisa/morre-aos-104-anos-edgar-morin-pensador-da-complexidade-e-doutor-honoris-causa-da-pucrs/) e [Grande Chancellerie de la Légion d’honneur](https://archives.legiondhonneur.fr/decouvrir-apprendre/les-dossiers-de-la-grande-chancellerie/portraits-historiques-de-decores/edgar-morin).
+V1 = PROBLEMA — A abertura declara a destinação ao Almanakê Aquara e à regulamentação da Lei nº 12.484/2011, e identifica Darcy como fundador (v13.md:27, 43, 249). Porém, Morin aparece como “n. 1921”, sem a morte em 29/05/2026 pedida no brief (v13.md:53). A data e a idade foram confirmadas fora da cópia por fontes institucionais PUCRS e Grande Chancellerie de la Légion d’honneur.
 
 V2 = PROBLEMA — As passagens novas citam o Almanakê como declaração do autor, enumeram os sete saberes e atribuem Morin como inspirador (v13.md:27, 53). Mas a atribuição “pelo presidente Juscelino Kubitschek” (v13.md:43) não está sustentada pela linha da cronologia custodiada, que registra apenas “1959: encarregado de planejar a Universidade de Brasília” e “1961: primeiro reitor” (biografias-dos-autores-fontes.md:28). A bibliografia permanece numerada até 53, sem entrada nova para Morin (v13.md:336–429).
 

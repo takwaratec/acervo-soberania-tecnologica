@@ -25,8 +25,8 @@ V5 = OK — Nas passagens novas não há travessão. Os nomes incluídos vêm ac
 
 **ACHADOS NOVOS**
 
-- [ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V13.md](/tmp/teco-v13/repo-cong2/docs/analyses/soberania-social/ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V13.md:53): a passagem atribui a Morin *Os sete saberes necessários à educação do futuro* (2000), enumera os sete saberes e informa que morreu em 29 de maio de 2026. As fontes locais indicadas no brief não sustentam essas afirmações biográficas ou bibliográficas; a ficha local de Morin cobre outra obra, de 2005.
-- [ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V13.md](/tmp/teco-v13/repo-cong2/docs/analyses/soberania-social/ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V13.md:251): a frase restringe o alcance a “seis gavetas medidas deste eixo”. Isso não demonstra, por si só, a oferta de **todas as gavetas** do corpus pedida como função de porta de entrada.
+- ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V13.md: a passagem atribui a Morin *Os sete saberes necessários à educação do futuro* (2000), enumera os sete saberes e informa que morreu em 29 de maio de 2026. As fontes locais indicadas no brief não sustentam essas afirmações biográficas ou bibliográficas; a ficha local de Morin cobre outra obra, de 2005.
+- ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V13.md: a frase restringe o alcance a “seis gavetas medidas deste eixo”. Isso não demonstra, por si só, a oferta de **todas as gavetas** do corpus pedida como função de porta de entrada.
 
 **NAO_CONSEGUI_CONFERIR**
 

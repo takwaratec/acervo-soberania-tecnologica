@@ -13,7 +13,7 @@ data_revisao: 2026-12-20
 
 VEREDITO: CORRIGIR_ANTES
 
-V1 = OK — A abertura identifica o Almanakê Aquara e a Lei nº 12.484/2011; Darcy e Morin aparecem nas linhas 43 e 53. As fontes custodiadas sustentam os dados citados: [ficha da UnB](docs/analyses/soberania-social/ficha-unb-darcy-ribeiro-noticia.md), [cronologia biográfica](docs/analyses/soberania-social/biografias-dos-autores-fontes.md:28) e [notícia da Unicamp](docs/analyses/soberania-social/ficha-morin-unicamp-obito.md). A seção 9 do caderno 07 enumera os sete saberes como leitura autoral.
+V1 = OK — A abertura identifica o Almanakê Aquara e a Lei nº 12.484/2011; Darcy e Morin aparecem nas linhas 43 e 53. As fontes custodiadas sustentam os dados citados: ficha da UnB, cronologia biográfica e notícia da Unicamp. A seção 9 do caderno 07 enumera os sete saberes como leitura autoral.
 
 V2 = PROBLEMA — A linha 253 termina dizendo que o caminho indicado permite “conferir cada afirmação deste texto”. Isso promete rastreabilidade integral que a própria nota metodológica da linha 321 não estabelece: o corpus não é exaustivo, e as fontes variam. A correção anterior limitou a frase sobre fichas, mas essa garantia final ainda excede o que a lista de fichas prova.
 
@@ -25,7 +25,7 @@ V5 = OK — Nas passagens novas examinadas (linhas 27, 29, 43, 53 e 247–253), 
 
 ## ACHADOS NOVOS
 
-- **Bloqueia homologação:** [ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V13.md](docs/analyses/soberania-social/ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V13.md:253), linha 253: “É o caminho que o leitor tem para conferir cada afirmação deste texto” promete que as pastas e as fichas listadas cobrem todas as afirmações. A linha 321 declara limites de seleção e exaustividade; a lista de fichas não demonstra cobertura integral. Remover a garantia de “cada afirmação” ou restringi-la ao que está documentado em cada ficha.
+- **Bloqueia homologação:** ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V13.md, linha 253: “É o caminho que o leitor tem para conferir cada afirmação deste texto” promete que as pastas e as fichas listadas cobrem todas as afirmações. A linha 321 declara limites de seleção e exaustividade; a lista de fichas não demonstra cobertura integral. Remover a garantia de “cada afirmação” ou restringi-la ao que está documentado em cada ficha.
 
 ## NAO_CONSEGUI_CONFERIR
 

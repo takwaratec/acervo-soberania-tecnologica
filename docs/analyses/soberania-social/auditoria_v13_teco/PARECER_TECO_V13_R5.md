@@ -13,7 +13,7 @@ data_revisao: 2026-12-20
 
 VEREDITO: CORRIGIR_ANTES
 
-V1 = OK — A abertura declara o destino Almanakê Aquara, identifica a Lei nº 12.484/2011 e situa o corpus como apoio à tomada de decisão (V13.md:27, 247–251); Darcy e Morin aparecem com as qualificações pedidas (V13.md:43, 53). A data e a idade da morte de Morin são corroboradas por [Jornal da Unicamp](https://jornal.unicamp.br/noticias/2026/06/01/morre-o-filosofo-edgar-morin-formulador-da-teoria-da-complexidade/).
+V1 = OK — A abertura declara o destino Almanakê Aquara, identifica a Lei nº 12.484/2011 e situa o corpus como apoio à tomada de decisão (V13.md:27, 247–251); Darcy e Morin aparecem com as qualificações pedidas (V13.md:43, 53). A data e a idade da morte de Morin são corroboradas por Jornal da Unicamp.
 
 V2 = PROBLEMA — A passagem nova sobre Morin diz “Morreu em 29 de maio de 2026, aos 104 anos (nota pública, 30/05/2026)”, mas não identifica essa nota nem registra referência verificável na cópia (V13.md:53). O fato se confirma em fonte pública; o lastro documental não está na cópia.
 
@@ -25,7 +25,7 @@ V5 = OK — Nas passagens novas não há travessão (`—`) nem meia-risca (`–
 
 ## ACHADOS NOVOS
 
-- `docs/analyses/soberania-social/ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V13.md:53` — a afirmação de morte informa apenas “nota pública, 30/05/2026”, sem título, veículo ou endereço que permita identificar a fonte na cópia. A data e a idade foram corroboradas fora da cópia, mas isso não supre o lastro exigido por V2. A [Unicamp](https://jornal.unicamp.br/noticias/2026/06/01/morre-o-filosofo-edgar-morin-formulador-da-teoria-da-complexidade/) confirma a morte em 29/05/2026, aos 104 anos.
+- `docs/analyses/soberania-social/ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V13.md:53` — a afirmação de morte informa apenas “nota pública, 30/05/2026”, sem título, veículo ou endereço que permita identificar a fonte na cópia. A data e a idade foram corroboradas fora da cópia, mas isso não supre o lastro exigido por V2. A Unicamp confirma a morte em 29/05/2026, aos 104 anos.
 - `docs/analyses/soberania-social/ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V13.md:43` — a cronologia custodiada da Fundação Darcy Ribeiro sustenta o encargo de planejar a UnB em 1959 e o primeiro reitorado em 1961 (`biografias-dos-autores-fontes.md:28`). “Fundador” está formulado como designação do autor do texto, não como citação do verbete.
 
 ## NAO_CONSEGUI_CONFERIR
