@@ -10,8 +10,8 @@ instituicao: "Ministério do Desenvolvimento Agrário (MDA) — Secretaria da Ag
 veiculo: "Cartilha do Programa Nacional de Produção e Uso de Biodiesel (PNPB), nova edição sem número declarado"
 identificador: "sem-doi-registrado"
 paginas: "48 no PDF"
-gaveta: pu-vegetal
-frente: PU-VEGETAL
+gaveta: reforma-agraria-agrofloresta
+frente: REFORMA-AGRARIA
 data_revisao: 2026-12-19
 responsavel_curadoria: Fabio F. Resck
 assistencia_documental: "agente de IA, sujeito a revisao humana"

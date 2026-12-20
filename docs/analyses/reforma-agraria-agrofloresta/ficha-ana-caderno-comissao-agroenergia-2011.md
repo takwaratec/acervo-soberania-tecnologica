@@ -15,8 +15,8 @@ instituicao: "Articulação Nacional de Agroecologia (ANA) — Comissão de Agro
 veiculo: "Caderno da Comissão de Agroenergia da ANA, 1ª edição"
 identificador: "sem-doi-registrado"
 paginas: "98 no PDF; 96 impressas"
-gaveta: pu-vegetal
-frente: PU-VEGETAL
+gaveta: reforma-agraria-agrofloresta
+frente: REFORMA-AGRARIA
 data_revisao: 2026-12-19
 responsavel_curadoria: Fabio F. Resck
 assistencia_documental: "agente de IA, sujeito a revisao humana"
