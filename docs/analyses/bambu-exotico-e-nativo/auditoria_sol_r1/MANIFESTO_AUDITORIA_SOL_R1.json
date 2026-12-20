@@ -7,15 +7,15 @@
  "objeto": {
   "arquivo": "docs/analyses/bambu-exotico-e-nativo/estado-da-arte.md",
   "copia_no_pacote": "material/PUBLICADO_prosa.md",
-  "sha256": "9096d6a2072489153589e0d1698e5187d8bcad9957b91a20ad59e87c1cf1f3ef",
-  "bytes": 47113,
+  "sha256": "d009d3b76f7d5622e2e2cd8b598c291e0253558f5b6cb9837be81b4240677b9e",
+  "bytes": 44035,
   "e_o_objeto": true
  },
  "derivado": {
   "arquivo": "docs/analyses/bambu-exotico-e-nativo/estado-da-arte.html",
   "copia_no_pacote": "material/PUBLICADO_leitura.html",
-  "sha256": "c677ba65adf6f0b66a773559b214a7fd8b842f6a4ad617565de8bce8fc215d70",
-  "bytes": 56144,
+  "sha256": "9c8fe95333b348042d1fbd614f70d1164e462e8989fb1d107e65e87a7a782636",
+  "bytes": 52930,
   "e_o_objeto": false
  },
  "material_de_consulta": [
@@ -41,13 +41,13 @@
   },
   {
    "arquivo": "material/PUBLICADO_leitura.html",
-   "bytes": 56144,
-   "sha256": "c677ba65adf6f0b66a773559b214a7fd8b842f6a4ad617565de8bce8fc215d70"
+   "bytes": 52930,
+   "sha256": "9c8fe95333b348042d1fbd614f70d1164e462e8989fb1d107e65e87a7a782636"
   },
   {
    "arquivo": "material/PUBLICADO_prosa.md",
-   "bytes": 47113,
-   "sha256": "9096d6a2072489153589e0d1698e5187d8bcad9957b91a20ad59e87c1cf1f3ef"
+   "bytes": 44035,
+   "sha256": "d009d3b76f7d5622e2e2cd8b598c291e0253558f5b6cb9837be81b4240677b9e"
   },
   {
    "arquivo": "material/conferir_pagina_custodiada_20261218.py",

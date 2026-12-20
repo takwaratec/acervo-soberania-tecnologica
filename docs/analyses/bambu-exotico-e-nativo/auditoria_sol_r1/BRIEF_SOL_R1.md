@@ -20,8 +20,8 @@ antes de qualquer outra coisa. O que se pede é que esteja certo o que se public
 
 ## Objeto
 
-`material/PUBLICADO_prosa.md` — **47.113 bytes**, sha256 `9096d6a207248915…`. Só ele é objeto.
-A versão de leitura é derivada: `material/PUBLICADO_leitura.html`, sha256 `c677ba65adf6f0b6…`,
+`material/PUBLICADO_prosa.md` — **44.035 bytes**, sha256 `d009d3b76f7d5622…`. Só ele é objeto.
+A versão de leitura é derivada: `material/PUBLICADO_leitura.html`, sha256 `9c8fe95333b34804…`,
 gerada de `material/gerar_html_estado_da_arte.py` (rodar dentro do diretório: regera o mesmo html e
 confere o sha do fonte). Conferência de fidelidade entre `.md` e `.html`: 77 de 77 blocos com
 recuperação de vocabulário ≥ 0,98; um `<h1>`, 11 `<h2>`, 119 `<strong>`, 57 `<em>`, 12 âncoras de
@@ -75,7 +75,7 @@ recuperação de vocabulário ≥ 0,98; um `<h1>`, 11 `<h2>`, 119 `<strong>`, 57
    24 UCs; quatro deles são *Arundo donax*, outra Poaceae (cana-de-sete-metros), agrupada no grupo pela planilha.
    A prosa agora declara isso: são 24 registros de bambu e 4 de uma parente que só se parece com ele. A ficha da
    lista tem a mesma advertência.
-1. **Cerca de 20 das 36 entradas da bibliografia são fontes da web aberta lidas em 16/12/2026.** Os 17
+1. **Cerca de 20 das 33 entradas da bibliografia são fontes da web aberta lidas em 16/12/2026.** Os 17
    arquivos estão custodiados (Drive `00_CUSTODIA_R4/bambu-exotico-e-nativo-20261218`, `MANIFESTO_CUSTODIA_DRIVE.json`,
    17/17 sha256 conferidos) e cada citação de página foi conferida contra o arquivo custodiado
    (`material/CONFERENCIA_PAGINA_CUSTODIADA_20261218.json`: 29 checagens, 28 achadas, 1 ausência esperada,
