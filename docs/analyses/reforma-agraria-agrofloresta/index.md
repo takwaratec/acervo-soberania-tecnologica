@@ -256,3 +256,24 @@ Sete obras que estavam só como registro bibliográfico ganharam PDF custodiado 
 - [Caderno da Comissão de Agroenergia da ANA — setembro de 2011](ficha-ana-caderno-comissao-agroenergia-2011.md): a Articulação Nacional de Agroecologia sobre agrocombustíveis e agricultura familiar; a frase «não há até hoje biodiesel feito de mamona» (p. 59 impressa / PDF p. 60).
 
 Custódia das duas fontes: `_privado/fontes-documentais/reforma-agraria-agrofloresta-refs2-20261218/` (local) — ver [custódia](CUSTODIA_REFORMA_AGRARIA_AGROFLORESTA_20261220.md).
+
+## Habitação, acampados e o bambu internacional (20/12/2026)
+
+- [Repórter Brasil 24/02/2025 — 145.100 famílias acampadas em 2.045 acampamentos](ficha-reporterbrasil-20250224-acampados.md): primeiro número oficial da demanda (Incra via LAI)
+- [Repórter Brasil 23/01/2025 — 71 mil assentados em 2024, MST contesta](ficha-reporterbrasil-20250123-assentados-71mil.md): o que conta como assentado
+- [Incra 15/05/2026 — R$ 1 bilhão do Crédito Instalação Habitacional](ficha-incra-20260515-credito-instalacao-1bilhao.md): 11.783 famílias (2023–05/2026); R$ 107 mil / R$ 97,5 mil
+- [Agência Gov 17/05/2026 — valores do Crédito Instalação Habitacional](ficha-agenciagov-202605-habitacao-assentamentos.md): R$ 107 mil, R$ 97,5 mil, R$ 55 mil, R$ 50 mil; carência 3 anos; 96%
+- [FJP 10/06/2026 — déficit habitacional total 2024](ficha-fjp-202606-deficit-habitacional-5773983.md): 5.773.983 domicílios (7,4%)
+- [Colômbia — Ley 2206 de 2022 (MinVivienda)](ficha-colombia-ley-2206-2022-guadua.md): incentivo ao uso produtivo da guadua e do bambu (página do MinVivienda; PDF da lei não baixado)
+- [Costa Rica — Proyecto Nacional de Bambú (bp617)](ficha-pnb-costa-rica-habitat-bp617.md): >2.600 casas, 350 ha, ~20% mais baratas, FUNBAMBU
+- [Costa Rica — PNB na Cúpula da Terra +5 (ONU)](ficha-un-earthsummit5-pnb-costa-rica.md): case de sucesso
+- [Warka Water — página do criador](ficha-warkawater-2026-warkatower.md): estrutura passiva de bambu
+- [Warka Water — relatório de revisão em sítio (AGA, 2019)](ficha-aga-khan-2019-warka-water.md): colapso em ≈11 meses, bambu por intemperismo, negligência/ausência de apropriação
+- [Boogaali Bikes (Uganda)](ficha-boogaali-bikes-uganda.md): quadros de bicicleta em bambu
+- [CooP-Africa — abordagem de acesso e mobilidade](ficha-coop-africa-2026-access-mobility.md): bicicletas como meio de acesso (Quênia/Uganda)
+- [CooP-Uganda](ficha-coop-uganda.md): braço ugandense
+- [Swissinfo 11/03/2022 — Equador: 260 casas de caña guadua em Manabí](ficha-swissinfo-2022-ecuador-viviendas-bambu.md): 56 m², US$ 18.700/casa
+- [Incra 20/07/2021 — Bahia: mais de 800 moradias em 39 assentamentos](ficha-incra-bahia-2021-800-moradias.md)
+- [Incra 07/04/2026 — Mato Grosso: R$ 76 milhões em Crédito Instalação](ficha-incra-mt-2026-76milhoes.md): 4,6 mil créditos, >4 mil famílias
+
+**Custódia:** capturas integrais em 20/12/2026 (binário + texto extraído) em `_privado/fontes-documentais/reforma-agraria-web-20261220/` (16 arquivos); hashes conferidos arquivo a arquivo contra as fichas. Fontes web não custodiadas que as notícias citam (ofício do Incra via LAI, planilhas, PDF da Ley 2206/2022, MNPO PNHR V018) **não** estão aqui.
