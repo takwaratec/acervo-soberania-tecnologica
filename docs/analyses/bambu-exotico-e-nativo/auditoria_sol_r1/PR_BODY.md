@@ -24,7 +24,7 @@ consome — brief, manifesto, fichas e manifestos das fontes web.
 |---|---|
 | arquivo | `docs/analyses/bambu-exotico-e-nativo/estado-da-arte.md` |
 | cópia no pacote | `auditoria_sol_r1/material/PUBLICADO_prosa.md` |
-| sha256 | `cf2aaeffdca7063c…` |
+| sha256 | `cf9b2102cd049c6a…` |
 | bytes | 43.070 |
 | escopo | 11 seções, 36 entradas de bibliografia, 7.065 palavras |
 

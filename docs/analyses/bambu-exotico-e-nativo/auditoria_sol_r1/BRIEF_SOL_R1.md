@@ -20,8 +20,8 @@ antes de qualquer outra coisa. O que se pede é que esteja certo o que se public
 
 ## Objeto
 
-`material/PUBLICADO_prosa.md` — **43.070 bytes**, sha256 `cf2aaeffdca7063c…`. Só ele é objeto.
-A versão de leitura é derivada: `material/PUBLICADO_leitura.html`, sha256 `6ab433600164f131…`,
+`material/PUBLICADO_prosa.md` — **43.070 bytes**, sha256 `cf9b2102cd049c6a…`. Só ele é objeto.
+A versão de leitura é derivada: `material/PUBLICADO_leitura.html`, sha256 `e0d41e32aa26419a…`,
 gerada de `material/gerar_html_estado_da_arte.py` (rodar dentro do diretório: regera o mesmo html e
 confere o sha do fonte). Conferência de fidelidade entre `.md` e `.html`: 77 de 77 blocos com
 recuperação de vocabulário ≥ 0,98; um `<h1>`, 11 `<h2>`, 119 `<strong>`, 57 `<em>`, 12 âncoras de

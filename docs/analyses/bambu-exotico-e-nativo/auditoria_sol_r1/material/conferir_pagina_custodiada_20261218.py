@@ -212,7 +212,7 @@ def main():
         "itens": itens,
         "fontes": objetos,
         "correcoes_aplicadas_na_prosa_em_2026-12-18": [
-            "Silva et al., 2021: p. 10 -> p. 11 (34,72 ha) e p. 1 -> p. 2 (9.675 ind./ha; 36,22 ha), porque a prosa citava a pagina do arquivo e nao a pagina impressa (offset +1)",
+            'Silva et al., 2021: p. 10 -> p. 11 (34,72 ha; linhas 18, 80, 98) e p. 10 -> p. 11 no bloco "p. 2 e p. 10" da linha 26, e p. 1 -> p. 2 (9.675 ind./ha, 36,22 ha; linhas 26 e 82), porque a prosa citava a pagina do arquivo e nao a impressa (offset +1)',
             "Rios & Farias, 2021: p. 1 e p. 8 -> p. 312 e p. 319 (pagina impressa = pagina do arquivo + 311)",
             "Antar et al., 2024: p. 53 -> p. 73 (as 1.702 especies em 365 UCs, Poaceae 180 estao na pagina 73, nao na 53)",
             "Relatorio da Administracao Judicial, 2025: p. 4 -> p. 5 do arquivo (PDF sem numeracao impressa)",
