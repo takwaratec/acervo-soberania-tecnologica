@@ -250,7 +250,7 @@ Este eixo abre o informativo socioambiental Almanakê Aquara, e a pergunta de qu
 
 Lido como complexidade, e não como confusão de assuntos, o corpus mostra que o bambu entra num território já organizado por quem chegou antes: a formação histórica de Darcy Ribeiro, a política que chega depois dos agentes de Florestan Fernandes e o geógrafo Milton Santos dizendo que território não é suporte neutro. A regulamentação que tratar o bambu como técnica isolada tende, na leitura do autor, a repetir a falha que as seis gavetas de medição do presente registram neste texto. Por isso a resposta do corpus é uma pergunta aos reguladores, e não uma receita: em que medida o decreto devolve capacidade de decisão a quem mantém o território?
 
-Para o leitor que quiser aprofundar, cada frente do acervo tem a sua pasta em `docs/analyses/`, com o estado da arte da frente, e as fichas de leitura integral disponíveis estão listadas no índice da gaveta. É o caminho que o leitor tem para conferir cada afirmação deste texto.
+Para o leitor que quiser aprofundar, cada frente do acervo tem a sua pasta em `docs/analyses/`, com o estado da arte da frente, e as fichas de leitura integral disponíveis estão listadas no índice da gaveta. Quem quiser conferir o que este texto afirma começa por essas duas portas.
 
 ## O que é soberania social
 
