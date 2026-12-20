@@ -24,7 +24,7 @@ gaveta: tratamentos-naturais
 
 # Pesticide exposome reveals oxidative stress and immune response disruptions in occupationally exposed women with breast cancer
 
-> **Síntese:** Estudo de expossoma de pesticidas em mulheres com câncer de mama no Paraná: 215 mulheres, 128 expostas ocupacionalmente e 87 não expostas, com proteômica de plasma. Em expostas, citocinas IL-1β, IL-12, IL-17A e TNF-α suprimidas no plasma e no tumor; TILs diminuídos e CTLA-4 superexpresso. Interpreta o quadro como imunossupressão associada à exposição.
+> **Síntese:** Estudo de expossoma de pesticidas em mulheres com câncer de mama no Paraná: 215 mulheres, 128 expostas ocupacionalmente e 87 não expostas, com proteômica de plasma. Em expostas, citocinas IL-1β, IL-12, IL-17A e TNF-α suprimidas no plasma e no tumor; TILs diminuídos e CTLA-4 superexpresso. Os autores interpretam o quadro como imunossupressão associada à exposição (estudo observacional).
 
 ## Dados gerais
 
@@ -39,7 +39,7 @@ gaveta: tratamentos-naturais
 - 215 mulheres com câncer de mama: 128 expostas ocupacionalmente a pesticidas, 87 não expostas.
 - Proteômica de plasma: perfis distintos em inflamação, estresse oxidativo e desregulação imune.
 - Citocinas IL-1β, IL-12, IL-17A e TNF-α significativamente reduzidas no plasma e no tumor das expostas; TILs reduzidos; CTLA-4 superexpresso.
-- Interpretação: comprometimento imune induzido pela exposição.
+- Interpretação dos autores — associação com comprometimento imune relacionado à exposição (estudo observacional; não é prova de causalidade).
 
 ## Números (como o documento os traz)
 

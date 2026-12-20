@@ -35,8 +35,8 @@ preservação **sem biocida de risco** e a agenda que dela sai. Complementar à 
 
 ## Fichas — 18 (20/12/2026)
 
-Produzidas a partir das 19 capturas de 18/12/2026 (uma não virou ficha: a IN 103/2021, cuja captura é página
-de portal, sem texto — ver a conferência). **Nada homologado.**
+Produzidas a partir das 19 capturas de 18/12/2026 (uma não virou ficha na leva: a IN 103/2021, cuja captura é
+página de portal, sem texto — recapturada depois e fichada abaixo; estado atual **19 fichas**). **Nada homologado.**
 
 - **Eco-friendly / extratos vegetais (índia e Indonésia):** [Kaur 2016 — revisão BioResources](kaur-2016-eco-friendly-preservacao-bambu-revisao.md) · [Kaur 2016 — tese IIT Delhi (sinopse)](kaur-2016-tese-iitd-formulacoes-preservantes.md) · [Nurkertamanda 2012 — extrato de neem em bambu laminado](nurkertamanda-2012-parametros-pre-tratamento-bambu-laminado.md) · [Priadi 2010 — extrato de neem (IPB)](priadi-2010-ekstrak-daun-mimba-bambu.md) · [ICFRE 2017 — status report](icfre-2017-bamboo-conservation-management-utilisation.md)
 - **Tanino e boro:** [Gauss 2021 — tanino-boro em Dendrocalamus asper](gauss-2021-tanino-boro-dendrocalamus-asper.md) · [Colli 2007 — boro e tanino em Bambusa tuldoides](colli-2007-boro-tanino-bambusa-tuldoides.md) · [Khandoker 2024 — tanino de caule de banana (couro)](khandoker-2024-tanino-caule-banana-couro.md)

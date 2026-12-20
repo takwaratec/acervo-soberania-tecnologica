@@ -46,8 +46,10 @@ permanece (`hapsari2012-undip.html`), declarado no limite da ficha. O registro d
 (`https://in.gov.br/en/web/dou/-/instrucao-normativa-in-n-103-de-19-de-outubro-de-2021-353322900`) terminou em
 `https://www.gov.br/imprensanacional/pt-br` — a página inicial do portal da Imprensa Nacional. A conferência de
 conteúdo: 0 ocorrências de «bórico», «103», «preservativo», «A16» e «Instrução»; 2.052 caracteres de texto de
-navegação. É **casca, não a norma**. Portanto **não foi ficha** (não há fonte para citar): a IN 103/2021 segue
-**não custodiada**; a afirmação do D1 sobre ácido bórico (A16) e bórax (A16.1) não tem, hoje, arquivo que a sustente.
+navegação. É **casca, não a norma**. Portanto **não foi ficha** (não há fonte para citar): na foto desta conferência, a IN
+103/2021 seguia **não custodiada**. (**Mais tarde em 20/12/2026** ela foi recapturada — ver a atualização ao fim
+do item 3 e `CUSTODIA_IN103_20261220.md`; a afirmação do D1 sobre ácido bórico (A16) e bórax (A16.1) passou a ter
+arquivo, na ficha da IN.)
 
 ## 3. O que ficou fichado e o que não
 
@@ -59,6 +61,11 @@ navegação. É **casca, não a norma**. Portanto **não foi ficha** (não há f
 | **total fichado** | **18 de 19** | falta **1**: IN 103/2021 (captura sem texto — item 2b) |
 
 Os tipos do quadro são os declarados no front matter de cada ficha; a soma fecha em 18.
+
+**Atualização (mais tarde em 20/12/2026):** a IN 103/2021 foi recapturada em reprodução de terceiro e ganhou
+ficha própria — `anvisa-2021-in103-relacao-ingredientes-ativos-preservativos-madeira.md` (`documento-institucional`)
+e `CUSTODIA_IN103_20261220.md`. O estado atual da gaveta é **19 fichas** (18 desta leva + a da IN 103): os
+números acima são a foto da conferência e valem para as 18 fichas da leva original.
 
 ## 4. Fontes adicionais no Drive (outras frentes) — inventário do que existe
 
