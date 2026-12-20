@@ -23,6 +23,54 @@
    "destino": "docs/analyses/athis/MANIFESTO_CUSTODIA.json",
    "sha256_destino": "77bf21cb6a1d7044",
    "nota": "sha256_destino abreviado; o manifesto da gaveta carrega o valor integral no commit da frente"
+  },
+  {
+   "slug": "CAPITULO_MAMONA_GRAXAS_COMBUSTIVEL_RICINA_20261216",
+   "caminho": "docs/analyses/pu-vegetal/CAPITULO_MAMONA_GRAXAS_COMBUSTIVEL_RICINA_20261216.md",
+   "sha256": "c6cc63acee203f417e1b31333d564852bf0772f572559c5e2c01a1489ecc27a4",
+   "bytes": 31154,
+   "data": "2026-12-20",
+   "motivo": "o capítulo da mamona sai de pu-vegetal e vai para a gaveta própria da mamona (docs/analyses/mamona-agroenergia/), aberta por ato do soberano de 19/12/2026. A operação é mudança de gaveta (rename), não perda: o mesmo conteúdo vai ao destino no commit da frente MAMONA-AGROENERGIA e o antigo fica recuperável no histórico. Mante-lo em pu-vegetal deixaria dois originais para o auditor.",
+   "autorizacao": "ato do soberano de 20/12/2026: 'Prossiga' à proposta de mover o capítulo da mamona, o apêndice, a revisão HTML e o gerador para docs/analyses/mamona-agroenergia/ (DM Telegram, após o merge da #419 que abriu a gaveta)",
+   "por": "FABIO_SOBERANO",
+   "destino": "docs/analyses/mamona-agroenergia/CAPITULO_MAMONA_GRAXAS_COMBUSTIVEL_RICINA_20261216.md",
+   "frente": "MAMONA-AGROENERGIA"
+  },
+  {
+   "slug": "LEITURA_apendice-mamona",
+   "caminho": "docs/analyses/pu-vegetal/LEITURA_apendice-mamona.md",
+   "sha256": "e4fb9daaa1fe667cc8981807c28f15b6cd9eb087d99811d028f6abced440f948",
+   "bytes": 29017,
+   "data": "2026-12-20",
+   "motivo": "o apêndice de leitura da mamona sai de pu-vegetal e vai para a gaveta própria da mamona (docs/analyses/mamona-agroenergia/), aberta por ato do soberano de 19/12/2026. A operação é mudança de gaveta (rename), não perda: o mesmo conteúdo vai ao destino no commit da frente MAMONA-AGROENERGIA e o antigo fica recuperável no histórico. Mante-lo em pu-vegetal deixaria dois originais para o auditor.",
+   "autorizacao": "ato do soberano de 20/12/2026: 'Prossiga' à proposta de mover o capítulo da mamona, o apêndice, a revisão HTML e o gerador para docs/analyses/mamona-agroenergia/ (DM Telegram, após o merge da #419 que abriu a gaveta)",
+   "por": "FABIO_SOBERANO",
+   "destino": "docs/analyses/mamona-agroenergia/LEITURA_apendice-mamona.md",
+   "frente": "MAMONA-AGROENERGIA"
+  },
+  {
+   "slug": "REVISAO_capitulo-mamona",
+   "caminho": "docs/analyses/pu-vegetal/REVISAO_capitulo-mamona.html",
+   "sha256": "fb90c8b372cda183061c7e2b8a517181f0f60e84196782194ef2de7c9c0c7253",
+   "bytes": 43827,
+   "data": "2026-12-20",
+   "motivo": "o revisão em HTML do capítulo da mamona sai de pu-vegetal e vai para a gaveta própria da mamona (docs/analyses/mamona-agroenergia/), aberta por ato do soberano de 19/12/2026. A operação é mudança de gaveta (rename), não perda: o mesmo conteúdo vai ao destino no commit da frente MAMONA-AGROENERGIA e o antigo fica recuperável no histórico. Mante-lo em pu-vegetal deixaria dois originais para o auditor.",
+   "autorizacao": "ato do soberano de 20/12/2026: 'Prossiga' à proposta de mover o capítulo da mamona, o apêndice, a revisão HTML e o gerador para docs/analyses/mamona-agroenergia/ (DM Telegram, após o merge da #419 que abriu a gaveta)",
+   "por": "FABIO_SOBERANO",
+   "destino": "docs/analyses/mamona-agroenergia/REVISAO_capitulo-mamona.html",
+   "frente": "MAMONA-AGROENERGIA"
+  },
+  {
+   "slug": "gerar_revisao_mamona",
+   "caminho": "docs/analyses/pu-vegetal/gerar_revisao_mamona.py",
+   "sha256": "d02b029fb483aa032ba1cf594e712aef7928fc53a2c337d07204c7eca2ac7556",
+   "bytes": 8487,
+   "data": "2026-12-20",
+   "motivo": "o gerador da revisão em HTML do capítulo da mamona sai de pu-vegetal e vai para a gaveta própria da mamona (docs/analyses/mamona-agroenergia/), aberta por ato do soberano de 19/12/2026. A operação é mudança de gaveta (rename), não perda: o mesmo conteúdo vai ao destino no commit da frente MAMONA-AGROENERGIA e o antigo fica recuperável no histórico. Mante-lo em pu-vegetal deixaria dois originais para o auditor.",
+   "autorizacao": "ato do soberano de 20/12/2026: 'Prossiga' à proposta de mover o capítulo da mamona, o apêndice, a revisão HTML e o gerador para docs/analyses/mamona-agroenergia/ (DM Telegram, após o merge da #419 que abriu a gaveta)",
+   "por": "FABIO_SOBERANO",
+   "destino": "docs/analyses/mamona-agroenergia/gerar_revisao_mamona.py",
+   "frente": "MAMONA-AGROENERGIA"
   }
  ]
 }
