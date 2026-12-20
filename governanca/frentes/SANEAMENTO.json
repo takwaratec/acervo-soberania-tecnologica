@@ -50,5 +50,88 @@
   "base_medida": "e2a89b41 (hermes/mtcc-saneamento-varredura-20261202)",
   "o_que_a_base_prova": "95 obras, 39 custodiadas, 56 fora, 0 PDF versionado no Git",
   "auditoria_da_base": "Teco r1/r2/r3 (REPLANEJAR nas tres); acatamentos versionados no pacote"
- }
+ },
+ "medicao_20261220": {
+  "em": "2026-12-20",
+  "por": "SANEAMENTO (frente), emenda autorizada pelo soberano (\"Prossiga de A a E\")",
+  "doc_medido": "origin/main do acervo 9249f089; r4-claims 6a452cdc0",
+  "corpus": {
+   "obras_no_manifesto_de_fichas": 99,
+   "obras_na_tabela": 98,
+   "custodiadas": 97,
+   "pendente_de_identidade": "10_1590_scielopreprints.17591"
+  },
+  "fichas_citadas_no_documento": 37,
+  "fichas_na_gaveta": 37,
+  "estado_documental": "em-revisao-documental",
+  "auditoria_interna": "Teco R16 APROVADO, 0 defeitos; copia da R46 identica byte a byte (37/37)",
+  "documento": "ops/command-center/entrega-externa/saneamento-20261208/ESTADO_DA_ARTE_SANEAMENTO_20261205.md sha256 776e28447299ef9f3ac3d8cbb28ceb5abcfbb3281d74930c7a2ea94dc1464092",
+  "nota": "a foto da abertura (nota e criterio_terminal de 2026-12-02: 95 obras, 39 custodiadas) fica onde esta; esta medicao e nova e datada."
+ },
+ "correcoes": [
+  {
+   "em": "2026-12-20",
+   "por": "REGENCIA sobre o ledger, a pedido da frente SANEAMENTO (autorizacao do soberano: \"Prossiga de A a E\")",
+   "campo": "criterio_terminal",
+   "valor_anterior": [
+    {
+     "id": "C1.a",
+     "descricao": "as 95 obras do corpus com binário custodiado e sha256 conferido contra o índice",
+     "satisfeito_por": "R4"
+    },
+    {
+     "id": "C1.b",
+     "descricao": "índice de custódia publicado no repositório sem PDF versionado (artigo 10.2 da Constituição)",
+     "satisfeito_por": "EXECUTOR"
+    },
+    {
+     "id": "C2",
+     "descricao": "fichas por município produzidas sobre binário custodiado, com página e documento em cada afirmação material",
+     "satisfeito_por": "EXECUTOR"
+    },
+    {
+     "id": "C3",
+     "descricao": "gaveta docs/analyses/saneamento/ publicada na main",
+     "satisfeito_por": "SOBERANO"
+    }
+   ],
+   "valor_novo": [
+    {
+     "id": "C1.a",
+     "descricao": "97 de 98 obras da tabela com binario custodiado e sha256 conferido; pendencia de identidade declarada: 10_1590_scielopreprints.17591 (o binario custodiado era de outro DOI)",
+     "satisfeito_por": "R4"
+    },
+    {
+     "id": "C1.b",
+     "descricao": "indice de custodia publicado no repositorio sem PDF versionado (artigo 10.2 da Constituicao)",
+     "satisfeito_por": "EXECUTOR"
+    },
+    {
+     "id": "C2",
+     "descricao": "fichas das obras citadas no documento produzidas sobre binario custodiado, com pagina e documento em cada afirmacao material; 37 de 37 na gaveta (PR 366, c785f04c), em-revisao-documental",
+     "satisfeito_por": "EXECUTOR"
+    },
+    {
+     "id": "C3",
+     "descricao": "gaveta docs/analyses/saneamento/ publicada na main — cumprida em c785f04c (PR 366, 2026-12-17)",
+     "satisfeito_por": "SOBERANO"
+    }
+   ],
+   "motivo": "foto de abertura vencida: descrevia 95 obras e 39 custodiadas; o estado medido em 2026-12-20 e 97 custodiadas de 98, 99 obras no manifesto e 37 fichas das obras citadas promovidas a gaveta (PR 366). O valor anterior fica inteiro aqui."
+  }
+ ],
+ "entregue": {
+  "o_que": "37 fichas de leitura das obras citadas no documento na gaveta docs/analyses/saneamento/fichas/ (front matter adaptado a taxonomia do acervo por autorizacao do soberano de 2026-12-17; corpo preservado byte a byte da ficha auditada)",
+  "pr": 366,
+  "branch": "hermes/saneamento-gaveta-fichas37-20261217",
+  "merge_commit": "c785f04cefc2561b3f235f0a1d61c30af6a1a302",
+  "fundido_em": "2026-12-17",
+  "arquivos": 39,
+  "manifesto": "docs/analyses/saneamento/MANIFESTO_FICHAS.json sha256 c2f17956889e511fba3328185fbce220ab08d4c823b9b03967553153a3040f1b",
+  "gate": "validate_frontmatter.py rc 0; check_escopo_do_diff --frente SANEAMENTO TOTAL_NO_DIFF=39 DENTRO=39 FORA=0 VEREDITO=PASS; CI validate SUCCESS",
+  "nav": "PENDENTE — index.md da gaveta, linha em docs/analyses/index.md e bloco no mkdocs.yml sao do dono EDITORIAL (PR propria)",
+  "como_foi_medido": "git ls-tree -r origin/main docs/analyses/saneamento = 39 arquivos (README.md, MANIFESTO_FICHAS.json, 37 fichas); HEAD da main c785f04c e o merge da PR 366",
+  "medido_em": "2026-12-20"
+ },
+ "pendencia_declarada": "docs/analyses/saneamento/ sem index.md e fora de docs/analyses/index.md e do mkdocs.yml (dono EDITORIAL; PR propria); a declaracao do portal (main_head) e snapshot e se vence quando a main anda; observacao de despacho da rodada 4 Sol: a gaveta do acervo tem as 37 fichas adaptadas e o bloco B do instrumento lê corpus/fichas/ do pacote, nao a gaveta."
 }
