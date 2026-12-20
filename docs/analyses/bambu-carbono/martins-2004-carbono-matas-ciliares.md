@@ -6,6 +6,9 @@ identificador: ausente-na-fonte
 proveniencia: dados catalograficos conferidos no original integral
 data_revisao: 2026-07-14
 responsavel_curadoria: Fabio Takwara
+gaveta: bambu-carbono
+frente: BAMBU-CARBONO
+migrada_de: "bioeconomia-amazonica/martins-2004-carbono-matas-ciliares.md"
 ---
 
 # Fixação de carbono em matas ciliares na bacia do rio Mogi-Guaçu
