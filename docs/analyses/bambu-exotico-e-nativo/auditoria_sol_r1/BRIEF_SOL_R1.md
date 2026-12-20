@@ -20,8 +20,8 @@ antes de qualquer outra coisa. O que se pede é que esteja certo o que se public
 
 ## Objeto
 
-`material/PUBLICADO_prosa.md` — **43.070 bytes**, sha256 `cf9b2102cd049c6a…`. Só ele é objeto.
-A versão de leitura é derivada: `material/PUBLICADO_leitura.html`, sha256 `e0d41e32aa26419a…`,
+`material/PUBLICADO_prosa.md` — **43.630 bytes**, sha256 `b71a8fb30c4b89a0…`. Só ele é objeto.
+A versão de leitura é derivada: `material/PUBLICADO_leitura.html`, sha256 `98aeee999b4490ad…`,
 gerada de `material/gerar_html_estado_da_arte.py` (rodar dentro do diretório: regera o mesmo html e
 confere o sha do fonte). Conferência de fidelidade entre `.md` e `.html`: 77 de 77 blocos com
 recuperação de vocabulário ≥ 0,98; um `<h1>`, 11 `<h2>`, 119 `<strong>`, 57 `<em>`, 12 âncoras de
@@ -71,6 +71,10 @@ recuperação de vocabulário ≥ 0,98; um `<h1>`, 11 `<h2>`, 119 `<strong>`, 57
 
 ## Defeitos conhecidos, escritos aqui para que você não os descubra sozinho
 
+0. **Arundo donax não é bambu.** A lista do ICMBio (ICMBio/Dibio, 2025) traz 28 registros no grupo "Bambu" em
+   24 UCs; quatro deles são *Arundo donax*, outra Poaceae (cana-de-sete-metros), agrupada no grupo pela planilha.
+   A prosa agora declara isso: são 24 registros de bambu e 4 de uma parente que só se parece com ele. A ficha da
+   lista tem a mesma advertência.
 1. **Cerca de 20 das 36 entradas da bibliografia são fontes da web aberta lidas em 16/12/2026.** Os 17
    arquivos estão custodiados (Drive `00_CUSTODIA_R4/bambu-exotico-e-nativo-20261218`, `MANIFESTO_CUSTODIA_DRIVE.json`,
    17/17 sha256 conferidos) e cada citação de página foi conferida contra o arquivo custodiado

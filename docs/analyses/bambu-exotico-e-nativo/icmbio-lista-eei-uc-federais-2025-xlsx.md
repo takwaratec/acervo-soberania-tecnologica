@@ -30,7 +30,7 @@ eixo: "06-bambu-exotico-e-nativo"
 
 # Lista de Espécies Exóticas Invasoras em Unidades de Conservação Federais — planilha 2025 (atualizada em 13/07/2026)
 
-> **Síntese:** A lista federal vigente traz 28 registros no grupo 'Bambu' em 24 unidades de conservação federais: Bambusa vulgaris em 14, Phyllostachys aurea em 5, P. reticulata em 5 e Arundo donax em 4. É ocorrência por unidade — não é hectare, e não é grau de impacto. A aba 'Ajustes entre ciclos' registra Phyllostachys reticulata como 'removida da lista' para 15 unidades em 2025 — entre elas Parna Brasília, Parna Serra dos Órgãos, Parna Caparaó, Parna Iguaçu e Parna Cabo Orange — MAS a mesma planilha de 2025 ainda lista P. reticulata em cinco unidades, incluindo Parna Brasília e Parna Itatiaia. A coluna 'Observação', preenchida para outras espécies, está em branco nesta linha. Consequência: há […]
+> **Síntese:** A lista federal vigente traz 28 registros no grupo 'Bambu' em 24 unidades de conservação federais: Bambusa vulgaris em 14, Phyllostachys aurea em 5, P. reticulata em 5 e Arundo donax em 4. Atenção: *Arundo donax* **não é bambu** — é outra Poaceae (cana-de-sete-metros), e está na planilha porque o ICMBio a agrupou no grupo 'Bambu'; os bambus propriamente são 24 dos 28. É ocorrência por unidade — não é hectare, e não é grau de impacto. A aba 'Ajustes entre ciclos' registra Phyllostachys reticulata como 'removida da lista' para 15 unidades em 2025 — entre elas Parna Brasília, Parna Serra dos Órgãos, Parna Caparaó, Parna Iguaçu e Parna Cabo Orange — MAS a mesma planilha de 2025 ainda lista P. reticulata em cinco unidades, incluindo Parna Brasília e Parna Itatiaia. A coluna 'Observação', preenchida para outras espécies, está em branco nesta linha. Consequência: há […]
 
 ## 1. Dados gerais
 
@@ -54,7 +54,7 @@ eixo: "06-bambu-exotico-e-nativo"
 
 > [["0000.00.0015", "ÁREA DE PROTEÇÃO AMBIENTAL DE FERNANDO DE NORONHA - ROCAS - SÃO PEDRO E SÃO PAULO", "Planta", "Bambu", "Arundo donax", "cana-brava, cana-do-reino, taquara-do-reino", "L.", "terrestre"], ["0000.00.0016", "ÁREA DE PROTEÇÃO AMBIENTAL DE GUAPI-MIRIM", "Planta", "Bambu", "Phyllostachys reticulata", "bambu-gigante", "Siebold &amp; Zucc.", "terrestre"], ["0000.00.0027", "ÁREA DE PROTEÇÃO AMBIENTAL MORRO DA PEDREIRA", "Planta", "Bambu", "Bambusa vulgaris", "bambu, bambu-açu, bambu-comum, bambu-gigante, bambu-imperial, bambu-verde, bambu-vulgar", "Schrad. ex J.C. Wendl.", "terrestre"], ["0000.00.0035", "ÁREA DE RELEVANTE INTERESSE ECOLÓGICO FLORESTA DA CICUTA", "Planta", "Bambu", "
 
-**O que isso sustenta:** A lista federal vigente traz 28 registros no grupo 'Bambu' em 24 unidades de conservação federais: Bambusa vulgaris em 14, Phyllostachys aurea em 5, P. reticulata em 5 e Arundo donax em 4. É ocorrência por unidade — não é hectare, e não é grau de impacto.
+**O que isso sustenta:** A lista federal vigente traz 28 registros no grupo 'Bambu' em 24 unidades de conservação federais: Bambusa vulgaris em 14, Phyllostachys aurea em 5, P. reticulata em 5 e Arundo donax em 4. Atenção: *Arundo donax* **não é bambu** — é outra Poaceae (cana-de-sete-metros), e está na planilha porque o ICMBio a agrupou no grupo 'Bambu'; os bambus propriamente são 24 dos 28. É ocorrência por unidade — não é hectare, e não é grau de impacto.
 
 | Conferência | |
 |---|---|
