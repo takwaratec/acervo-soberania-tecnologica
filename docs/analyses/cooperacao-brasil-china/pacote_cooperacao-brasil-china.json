@@ -280,6 +280,18 @@
       "no_repositorio": true
     },
     {
+      "path": "_privado/governanca-operacional/mtcc-cooperacao-brasil-china-20261220/fontes/bambus-no-brasil-2017/original.pdf",
+      "papel": "Drumond; Wiedman (org.) (2017) — Bambus no Brasil — PDF custodiado (registro de custodia da frente)",
+      "no_repositorio": false,
+      "caminho_privado": "_privado/governanca-operacional/mtcc-cooperacao-brasil-china-20261220/fontes/bambus-no-brasil-2017/original.pdf",
+      "sha256": "73165684aeaf03640405641e5aa1327de514afa29fa455dd830e5d4f77ddf40b"
+    },
+    {
+      "path": "docs/analyses/cooperacao-brasil-china/ficha-bambus-no-brasil-2017.md",
+      "papel": "Drumond; Wiedman (org.) (2017) — ficha R4 (v2: obra incluida na prosa)",
+      "no_repositorio": true
+    },
+    {
       "path": "docs/analyses/cooperacao-brasil-china/estado-da-arte-em-prosa.md",
       "papel": "OBJETO AUDITADO — estado da arte em prosa v1",
       "no_repositorio": true

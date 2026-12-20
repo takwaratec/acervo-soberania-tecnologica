@@ -37,7 +37,11 @@ imprime o sha256 do fonte no rodapé).
    para seis Núcleos Regionais (Chamada, 2013).
 3. Nenhum dos documentos do corpus mede implantação dos núcleos, desembolso dos valores previstos,
    relatório de operação do Comitê Gestor nem resultado científico do projeto de bambu — e a
-   negativa correta é «ausente deste corpus», não «ausente da literatura».
+   negativa correta é «ausente deste corpus», não «ausente da literatura». O único produto que o
+   projeto declara como seu é a coletânea *Bambus no Brasil* (2017), que diz de si mesma ser «parte
+   integrante das atividades previstas no referido Projeto» (Drumond; Wiedman, 2017, p. 7), com
+   Embrapa e CAF (Chinese Academy of Forestry) como instituições executoras (p. 4) — registro de
+   produto, sem orçamento, sem contrapartida e sem cooperação bilateral em ação.
 4. Onde a cooperação produziu resultado verificável (satélites, artigos de nanotecnologia,
    antimaláricos), o corpus o registra; o bambu não está nessa lista.
 
@@ -48,6 +52,7 @@ imprime o sha256 do fonte no rodapé).
 | visitas e missões (1992, 1999) | `ficha-sri-embrapa-1992.md`; `ficha-embrapa-relatorio-1999.md` |
 | Memorando 2011, R$ 1 milhão previsto, Chamada 66/2013 | `ficha-ppa-2013.md`; `ficha-chamada-cnpq-66-2013.md` |
 | valores, prazos e linhas temáticas da Chamada | `ficha-chamada-cnpq-66-2013.md`; PDF custodiado `chamada-cnpq-66-2013` |
+| a coletânea *Bambus no Brasil* (2017) e o vínculo com o Projeto 04.15.00.008 | `ficha-bambus-no-brasil-2017.md`; PDF custodiado `bambus-no-brasil-2017` |
 | casos com resultado (CBCIN, INPE, Sá) | `ficha-cbcin-2020.md`; `ficha-inpe-historia.md`; `ficha-sa-2016.md` |
 | o que o texto diz que não sabe | seções «A medição que falta tem nome» e «O que o corpus autoriza afirmar» |
 | conferência de página das citações | `REGISTRO_CONFERENCIA_ESTADO_DA_ARTE_EM_PROSA.json` + `conferir_citacoes_prosa.py` |
