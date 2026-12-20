@@ -161,9 +161,19 @@
    "medido_em": "2026-12-20"
   },
   "custodia_no_drive": {
-   "remote": "gdrive-custodia:CustodiaAcervo/saneamento-mtcc-20261118",
-   "pacote_sol": "auditoria-sol-20261214: 41 arquivos (37 corpus + 4 fontes externas) = 154.133.921 bytes; conferido hoje por rclone lsf: 41/41 presentes, 0 diferenca de bytes contra INDICE_CUSTODIA.json (154.133.921); 4 documentos do pacote (INDICE, MANIFEST, HASHES_RESPONSE, INSTRUMENTO) com sha256 igual ao git (aa24c744, d6362949, 2868cf13, 189c903d)",
-   "mae": "saneamento-mtcc-20261118 tem 9 pastas (pdf/ 50 arquivos, corpus-ampliado-20261203, mesa-externas-20261208, mesa-sinisa-20261208, mesa-bet-20261206, fontes-primarias-*, custodia-mulheres-tecem-20261204)",
+   "remote": "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/saneamento-mtcc-20261118",
+   "pacote_sol": "auditoria-sol-20261214: 41 arquivos (37 corpus + 4 fontes externas) = 154.133.921 bytes; 41/41 presentes, 0 diferenca de bytes contra INDICE_CUSTODIA.json (154.133.921); 4 documentos do pacote com sha256 igual ao git (aa24c744, d6362949, 2868cf13, 189c903d)",
+   "pacote_sol_sha256": "aa24c744295a (INDICE_CUSTODIA.json)",
+   "canonico_20261220": {
+    "count": 204,
+    "bytes": 903875445,
+    "subpastas": 10
+   },
+   "migracao": "2026-12-20: lote inteiro copiado da origem historica gdrive-custodia (remoto aposentado, fora do destino canonico — A11.1) para o destino canonico por rclone copy --checksum (sem sync); rclone check --checksum nos dois sentidos: 0 differences, 204 matching files; recibo: RECIBO_CUSTODIA_SANEAMENTO_20261220.json na pasta canonica",
+   "canonico_antes": {
+    "count": 50,
+    "bytes": 97848797
+   },
    "conferido_em": "2026-12-20"
   },
   "fichas_conformidade_R4": {
