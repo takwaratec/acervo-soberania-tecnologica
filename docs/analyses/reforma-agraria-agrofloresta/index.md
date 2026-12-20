@@ -248,3 +248,9 @@ Sete obras que estavam só como registro bibliográfico ganharam PDF custodiado 
 - [Sá (1989) — Meteorology applied to agroforestry systems in the Brazilian Amazon region (1989)](ficha-sa-1989-meteorology-applied-to-agroforestry-systems-i.md)
 - [Smith et al. (1998) — Experiências agroflorestais na Amazônia brasileira (1998)](ficha-smith-1998-experiencias-agroflorestais-na-amazonia-brasi.md)
 - [Trecenti et al. (2008) — Integração lavoura-pecuária-silvicultura (2008)](ficha-trecenti-2008-integracao-lavoura-pecuaria-silvicultura.md)
+
+
+## Agroenergia e política do biodiesel (19/12/2026)
+
+- [Cartilha do PNPB (MDA) — Inclusão social e desenvolvimento territorial](ficha-mda-cartilha-pnpb.md): a cartilha oficial do Programa Nacional de Produção e Uso de Biodiesel; compras de mamona de 2008 e 2009 (13 mil ha / 5,8 mil t e 46 mil ha / 24 mil t), sem ano impresso.
+- [Caderno da Comissão de Agroenergia da ANA — setembro de 2011](ficha-ana-caderno-comissao-agroenergia-2011.md): a Articulação Nacional de Agroecologia sobre agrocombustíveis e agricultura familiar; a frase «não há até hoje biodiesel feito de mamona» (p. 59 impressa / PDF p. 60).

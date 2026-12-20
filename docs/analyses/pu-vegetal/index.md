@@ -139,6 +139,8 @@ Capítulo de contexto (16/12/2026): a planta e o óleo que dão origem a este PU
 - [Busca externa, 2ª rodada — 18/12/2026](CUSTODIA_REFS_EXTERNAS_FASE2_20261218.md): 8 documentos novos (cartilha MDA, caderno ANA, Iranica, Miniaci 2018, Travancore 3 vols, resumo do SAE 810849); 5 seguem fechados.
 - [Bulk FAOSTAT ao Drive e recheque dos cinco fechados — 19/12/2026](CUSTODIA_FAOSTAT_BULK_20261219.md): zip de 33,9 MB com recibo na pasta `refs` (20 arquivos / 74.523.815 B); os cinco continuam fechados.
 
+**Fichas das oito fontes da 2ª rodada (19/12/2026):** as oito fichas saíram desta gaveta por ato do soberano de 19/12/2026 — a cartilha do PNPB/MDA e o Caderno da ANA (Agroenergia) estão em [Reforma Agrária e Agrofloresta](../reforma-agraria-agrofloresta/index.md); as seis de lamparina/lubrificante (Iranica, Miniaci 2018, Travancore vols. 1–3, página-resumo do SAE 810849) estão na gaveta [Mamona e Agroenergia](../mamona-agroenergia/index.md). A custódia (Drive `pu-vegetal-20261218-refs2` e cópia local em `_privado/fontes-documentais/pu-vegetal-refs2-20261218/`) permanece registrada abaixo.
+
 ---
 
 ## 6. Estado da arte em prosa (edição de leitura)
