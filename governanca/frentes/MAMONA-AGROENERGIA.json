@@ -1,0 +1,18 @@
+{
+ "front": "MAMONA-AGROENERGIA",
+ "repo": "takwaratec/acervo-soberania-tecnologica",
+ "write_scope": [
+  "docs/analyses/mamona-agroenergia/**",
+  "_privado/governanca-operacional/extracoes/mamona-agroenergia/**"
+ ],
+ "nome_humano": "Mamona e agroenergia — o capítulo da mamona (graxas, lubrificantes, combustível, ricina), sua bibliografia e a lamparina antiga/Pérsia/Índia",
+ "aberta_por": "FABIO_SOBERANO",
+ "aberta_em": "2026-12-19T22:30:00Z",
+ "topico": "Mamona por inteiro: óleo de mamona/rícino (ácido ricinoléico), graxas e lubrificantes, combustível e biodiesel de mamona, a lamparina no Egito antigo/Pérsia/Índia e a ricina. Reúne o capítulo da mamona (CAPITULO_MAMONA_GRAXAS_COMBUSTIVEL_RICINA), o apêndice da leitura, a bibliografia da lamparina e dos lubrificantes que estava em pu-vegetal como lastro do capítulo (Miniaci 2018, Travancore State Manual vols. 1-3, verbete da Encyclopaedia Iranica, página-resumo SAE 810849) e a agenda de pesquisa da gaveta.",
+ "nota": "Ato do soberano de 19/12/2026 (áudio, DM): 'Acho que a mamona vai precisar de uma gaveta própria. Nós temos um corpus bem sólido e favorece. ... As demais continuam em pu vegetal, enriqueceu a cedo [o acervo]. E criamos então a gaveta Mamona Agroenergia, como você sugeriu.' Contexto: as oito fichas da 2ª rodada da busca externa estavam em pu-vegetal; o soberano decidiu que a cartilha PNPB/MDA e o caderno ANA (agroecologia/biodiesel) vão para reforma-agraria-agrofloresta, as demais ficam em pu-vegetal, e a mamona ganha gaveta própria. A gaveta docs/analyses/mamona-agroenergia nasce na primeira PR da frente. Nada homologado; o estado documental das fichas não muda por esta abertura.",
+ "origem": "ATO_DO_SOBERANO_20261219_GAVETA_MAMONA_AGROENERGIA",
+ "nao_e_map": true,
+ "aviso": "frente aberta no ledger; o MAPA_DE_FRENTES_R4 permanece o catalogo das herdadas",
+ "estado": "ABERTA",
+ "pendencia_declarada": "docs/analyses/mamona-agroenergia/ nasce na primeira PR; o espelho governanca/frentes/ do acervo se atualiza em seguida; o corte exato dos arquivos que saem de pu-vegetal (capitulo, apendice, bibliografia de lastro) se declara na PR."
+}
