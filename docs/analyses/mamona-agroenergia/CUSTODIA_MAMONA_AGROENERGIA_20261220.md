@@ -55,15 +55,24 @@ no Drive.
 
 ## No Drive
 
-Pendente: a réplica em pasta própria (as duas pastas acima no `00_CUSTODIA_R4/`) aguarda
-autorização de upload do soberano. Até lá, a custódia no Drive é a das pastas de PU-VEGETAL
-(`pu-vegetal-20261218/` — 52 arquivos, com os 13 da extração sob o prefixo `mamona-20261216__`;
-`pu-vegetal-20261218-refs2/` — 9 arquivos, com 6 destas fontes + o recibo de 18/12).
+Copiado em 20/12/2026 (`rclone copy --checksum`, sem `sync`; nada apagado nas pastas de
+origem). `lsjson --hash` do provedor = local em `sha256` + `sha1` + `md5` + tamanho: **6/6** e
+**13/13**.
+
+- `gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/mamona-agroenergia-20261218-refs2/` —
+  7 arquivos / 124.420.516 B: as 6 fontes + `RECIBO_CUSTODIA_MAMONA_AGROENERGIA_20261220.json`.
+- `gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/mamona-agroenergia-20261216-extracoes/` —
+  14 arquivos / 7.314.582 B: os 13 da extração + o recibo.
+- Recibo: `RECIBO_CUSTODIA_MAMONA_AGROENERGIA_20261220.json` (7.324 B, sha256
+  `5435cd3d57160f2082f6f8a95e5a06a1083d575aca473e34195ae03a96cbf377`), nas duas pastas e em
+  `_privado/custodia-backup-001/`.
+
+As pastas de PU-VEGETAL continuam no Drive como estavam (`pu-vegetal-20261218/`, 52 arquivos;
+`pu-vegetal-20261218-refs2/`, 9) — a retirada de lá, se houver, é ato separado.
 
 ## Limites
 
 - Nada aqui é homologação.
 - O recibo de 18/12 (`RECIBO_CUSTODIA_PU_VEGETAL_REFS2_20261218.json`) e os documentos
   `CUSTODIA_*` de PU-VEGETAL são registro histórico do ato daquela frente e não são reescritos.
-- A contagem do Drive acima é a medida em 18/12; a remediação de nomes no Drive é ato posterior
-  e terá recibo próprio.
+- As pastas de PU-VEGETAL seguem como registro do ato daquela frente; o recibo de 20/12 é o desta custódia.
