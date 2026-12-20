@@ -32,3 +32,9 @@ preservação **sem biocida de risco** e a agenda que dela sai. Complementar à 
 ## Estado
 
 `em-revisao-documental`. Nada homologado; nada é achado até a busca.
+
+## Lacuna fechada — IN 103/2021 (20/12/2026)
+
+- [Anvisa IN n° 103/2021 — relação de ingredientes ativos (agrotóxicos, saneantes desinfestantes e preservativos de madeira)](anvisa-2021-in103-relacao-ingredientes-ativos-preservativos-madeira.md):
+  captura nova em reprodução de terceiro (19 p.; sha256 `78915008…`); confirma **A16 — Ácido bórico**, **A16.1 — Bórax**, **A16.2 — Octaborato dissódio tetrahidratado**, **A58 — Azadirachta Indica**, **T59 — Taninos**.
+  [Custódia](CUSTODIA_IN103_20261220.md).
