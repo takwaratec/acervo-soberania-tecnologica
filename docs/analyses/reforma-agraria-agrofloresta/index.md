@@ -35,7 +35,7 @@ O Acervo já possui documentos que dialogam com esta gaveta e permanecem em seus
 - [Economia solidária e tecnologia social — Tânia Cristina da Silva Cruz](../respaldo-academico/tania-cruz-2006-economia-solidaria-tecnologia-social.md)
 - [Solo em sistemas integrados na Amazônia oriental](../bioeconomia-amazonica/souza-et-al-2024-solo-sistemas-integrados.md)
 - [Incêndios florestais no Acre](../bioeconomia-amazonica/silva-2017-dinamica-incendios-acre.md)
-- [Carbono em matas ciliares](../bioeconomia-amazonica/martins-2004-carbono-matas-ciliares.md)
+- [Carbono em matas ciliares](../bambu-carbono/martins-2004-carbono-matas-ciliares.md)
 
 Esses vínculos são temáticos. Não significam que as fontes analisaram o Assentamento Mário Lago, o Coletivo Terra Viva ou qualquer iniciativa específica da ECOSALA.
 
@@ -231,7 +231,7 @@ Fichas R4 do lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` (30 PDFs reba
 - [Siliprandi (2011) — Resumo da tese na Revista Brasileira de Agroecologia (2011)](ficha-siliprandi-2011-mulheres-agroecologia-resumo-rbagroecologia.md)
 - [Telles (2018) — Desvelando a economia invisível das agricultoras agroecológicas (2018)](ficha-telles-2018-economia-invisivel-agricultoras-agroecologicas.md)
 - [Barros & Homma (2009) — Percepção dos agricultores nipo-brasileiros de Tomé-Açu sobre SAFs (2009)](ficha-tome-acu-barros-homma-2009-percepcao.md)
-- [Brancher (2010) — Estoque e ciclagem de carbono de sistemas agroflorestais em Tomé-Açu (2010)](ficha-tome-acu-brancher-2010-carbono.md)
+- [Brancher (2010) — Estoque e ciclagem de carbono de sistemas agroflorestais em Tomé-Açu (2010)](../bambu-carbono/ficha-tome-acu-brancher-2010-carbono.md)
 - [Oliveira Neto et al. (2022) — Sistemas agroflorestais associados à regeneração natural em Tomé-Açu (2022)](ficha-tome-acu-oliveira-neto-et-al-2022-regeneracao-natural.md)
 - [Souza (2013) — Fluxo de óxido nitroso (N2O) do solo em sistema agroflorestal em Tomé Açu (2013)](ficha-tome-acu-souza-2013-n2o.md)
 - [Veiga & Tourrand (2004) — Potencial e adoção de sistemas silvipastoris na Amazônia Oriental (2004)](ficha-veiga-2004-potencial-e-adocao-de-sistemas-silvipastoris-.md)

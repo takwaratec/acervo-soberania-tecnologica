@@ -1,0 +1,33 @@
+{
+  "data": "2026-12-20",
+  "frente": "BAMBU-CARBONO",
+  "gaveta_destino": "bambu-carbono",
+  "motivo": "ato do soberano de 20/12/2026 (áudio, DM): «Sim, eu sugiro migrar primeiro e depois fazer o merge» — migrar as fichas de carbono de outras gavetas para a gaveta bambu-carbono antes de a leitura integral e a busca externa continuarem.",
+  "criterio": "obra cujo objeto medido é carbono (biochar, estoque/sequestro de carbono, crédito); fichas de tratamento (pirolenhoso, vinagre, bi-óleo) ficam nas gavetas de tratamento e entram por link",
+  "movidos": [
+    {"de": "docs/analyses/bioeconomia-amazonica/ficha-biochar-negative-emissions-review.md",
+     "para": "docs/analyses/bambu-carbono/ficha-biochar-negative-emissions-review.md",
+     "obra": "Matarru & Shin (2025), Biochar Production Technology as a Negative Emission Strategy: A Review, 10.3390/en18184898"},
+    {"de": "docs/analyses/bioeconomia-amazonica/maia-biochar-eucalipto-2021.md",
+     "para": "docs/analyses/bambu-carbono/maia-biochar-eucalipto-2021.md",
+     "obra": "Maia et al. (2021), Biochar e o eucalipto, cap. 13 do livro O eucalipto e a Embrapa"},
+    {"de": "docs/analyses/bioeconomia-amazonica/martins-2004-carbono-matas-ciliares.md",
+     "para": "docs/analyses/bambu-carbono/martins-2004-carbono-matas-ciliares.md",
+     "obra": "Martins (2004), Determinação do potencial de sequestro de carbono na recuperação de matas ciliares, tese UFSCar"},
+    {"de": "docs/analyses/reforma-agraria-agrofloresta/ficha-tome-acu-brancher-2010-carbono.md",
+     "para": "docs/analyses/bambu-carbono/ficha-tome-acu-brancher-2010-carbono.md",
+     "obra": "Brancher (2010), Estoque e ciclagem de carbono de sistemas agroflorestais em Tomé-Açu"}
+  ],
+  "links_reescritos": [
+    "docs/analyses/bioeconomia-amazonica/index.md",
+    "docs/analyses/bioeconomia-amazonica/estado-da-arte.md",
+    "docs/analyses/bioeconomia-amazonica/estado-da-arte-en.md",
+    "docs/analyses/bioeconomia-amazonica/estado-da-arte-es.md",
+    "docs/analyses/bioeconomia-amazonica/agenda-de-pesquisa.md",
+    "docs/analyses/bioeconomia-amazonica/mapa-de-evidencias.md",
+    "docs/analyses/bioeconomia-amazonica/mapa-de-lacunas.md",
+    "docs/analyses/reforma-agraria-agrofloresta/index.md"
+  ],
+  "front_matter": "as 4 fichas ganharam gaveta: bambu-carbono, frente: BAMBU-CARBONO e migrada_de: <caminho de origem>",
+  "nota_da_outra_ficha": "a ficha-academica antiga tome-acu-brancher-2010-carbono.md (reforma-agraria-agrofloresta, edicao-publica-conformada) continua na origem; so a ficha R4 (ficha-tome-acu-brancher-2010-carbono.md) migrou"
+}
