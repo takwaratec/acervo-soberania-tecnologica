@@ -4,7 +4,7 @@ gaveta: saneamento
 frente: SANEAMENTO
 tipo_documental: indice-tematico
 aberta_em: 2026-12-02T00:00:00Z
-ledger_commit: PENDENTE_ADMISSAO_R4
+ledger_commit: 3f079fcfc4582a7ed5dd325f97b21e91464604b1
 titulo: "Saneamento — esgoto, água e resíduos sob pressão turística municipal"
 estado_documental: em-revisao-documental
 homologacao_automatica: false

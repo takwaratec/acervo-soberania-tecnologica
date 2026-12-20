@@ -1,0 +1,97 @@
+{
+ "front": "BAMBU-CARBONO",
+ "repo": "takwaratec/acervo-soberania-tecnologica",
+ "write_scope": [
+  "docs/analyses/bambu-carbono/**",
+  "docs/analyses/bioeconomia-amazonica/ficha-biochar-negative-emissions-review.md",
+  "docs/analyses/bioeconomia-amazonica/maia-biochar-eucalipto-2021.md",
+  "docs/analyses/bioeconomia-amazonica/martins-2004-carbono-matas-ciliares.md",
+  "docs/analyses/reforma-agraria-agrofloresta/ficha-tome-acu-brancher-2010-carbono.md",
+  "docs/analyses/bioeconomia-amazonica/index.md",
+  "docs/analyses/bioeconomia-amazonica/estado-da-arte.md",
+  "docs/analyses/bioeconomia-amazonica/estado-da-arte-en.md",
+  "docs/analyses/bioeconomia-amazonica/estado-da-arte-es.md",
+  "docs/analyses/bioeconomia-amazonica/agenda-de-pesquisa.md",
+  "docs/analyses/bioeconomia-amazonica/mapa-de-evidencias.md",
+  "docs/analyses/bioeconomia-amazonica/mapa-de-lacunas.md",
+  "docs/analyses/reforma-agraria-agrofloresta/index.md"
+ ],
+ "nome_humano": "Bambu carbono — do estoque ao produto: estoque, sequestro, biochar, materiais de carbono, cinza, carvão e carvão ativado",
+ "aberta_por": "FABIO_SOBERANO",
+ "aberta_em": "2026-12-20T18:00:00Z",
+ "topico": "Carbono do bambu, do estoque ao produto: estoque e sequestro (biomassa, solo, MRV), produtos e materiais de carbono, biochar, cinza, carvao e carvao ativado. O que vira carbono e desta gaveta; o que queima para gerar calor (forno, fogao, microreator) e de bambu-alimentacao-e-outros-usos.",
+ "nota": "Aberta por ordem do soberano em 20/12/2026 (audio, DM): 'Merge da 440, abra frente carbono, verificando o material da R2, da R3, que e herdada do release 1. La nos temos um levantamento de carbono sim. Portanto, voce vai reprocessar o material herdado, novas fichas, fazer a inclusao do que o Corpus da Bamboo Science tem e se for necessaria uma busca externa de complementacao.' Gaveta da Onda 2 do plano de frentes/gavetas da colecao Bambu (ato de 26/11/2026, escopo decidido: estoque, sequestro, produtos de carbono, biochar, materiais de carbono, cinza, carvao e carvao ativado). O caminho docs/analyses/bambu-carbono/** estava no write_scope da BAMBU-SCIENCE (9 gavetas tematicas irmas) e passa a ser desta frente; a emenda que retira o caminho de BAMBU-SCIENCE e ato de quem declara o escopo e fica declarada como pendencia. Nao reivindica gaveta de outra frente. Escopo desejado (emenda pendente da REGENCIA/soberano): retirar docs/analyses/bambu-carbono/** do write_scope de BAMBU-SCIENCE, porque a abertura com o mesmo caminho reprova A9.2 — FAIL A9.2 — o escopo 'docs/analyses/bambu-carbono' de 'BAMBU-SCIENCE' é idêntico ao declarado por 'BAMBU-CARBONO' (medido em 20/12/2026 no worktree da abertura). O caminho é o que esta frente vai escrever; a emenda é de quem declara o escopo, não do executor. Segunda ordem do soberano (20/12, audio): 'Sim, nos temos que eliminar essa frente Bamboo Science, porque eu ja te disse que ela nao existe. Ela e uma fonte de material para as gavetas tematicas... A Bamboo Science tem que sumir do mapa.' O acervo Bamboo Science (254 PDFs, Advances in Bamboo Science) e fonte de material das gavetas tematicas; o carbono esta consolidado no Caderno 6 autoral ('Biochar de biomassa e uso em cascata do bambu: solo, carbono, energia e coprodutos', Zenodo 10.5281/zenodo.21515443); a bibliografia do caderno sera verificada contra a base local e o Drive antes de qualquer busca externa.",
+ "origem": "ATO_DO_SOBERANO_20261220_FRENTE_BAMBU-CARBONO",
+ "nao_e_map": true,
+ "aviso": "frente aberta no ledger; o MAPA_DE_FRENTES_R4 permanece o catalogo das herdadas",
+ "estado": "ABERTA",
+ "pendencia_declarada": "docs/analyses/bambu-carbono/ nasce na primeira PR da frente; o espelho em governanca/frentes/ do acervo se atualiza em seguida; a emenda do write_scope de BAMBU-SCIENCE (retirar docs/analyses/bambu-carbono/**) e ato da REGENCIA/soberano e nao desta frente; o levantamento de carbono da R2/R3 herdado do release 1 ainda nao foi localizado em disco ate o fechamento deste registro (medido: nenhum arquivo de bambu-carbono em main; a busca do corpus R2/R3 e do levantamento de carbono e tarefa da frente).",
+ "criterio_terminal": [
+  "fichas do carbono herdadas da R2/R3 reprocessadas (ficha R4 com selo_documento, frente BAMBU-CARBONO, pacote_privado, motores)",
+  "inclusao do que o corpus BAMBU-SCIENCE (254 PDFs + Advances in Bamboo Science) tem de carbono, biochar, carvao e carvao ativado",
+  "busca externa de complementacao somente para as lacunas que o corpus nao cobrir",
+  "index.md e agenda de pesquisa da gaveta com as quatro sublinhas (estoque/sequestro; produtos e materiais de carbono; biochar; cinza, carvao e carvao ativado)",
+  "PR com FRENTE=BAMBU-CARBONO passando o gate de escopo"
+ ],
+ "registro_20261220": {
+  "gaveta": "docs/analyses/bambu-carbono/",
+  "entrega": "PR 448 (registro da gaveta) + PR 452 (nota de escopo: Caderno 6 fora da bibliografia; lote R4 inicial — 25 fichas)",
+  "medido": {
+   "pdfs_advances_bamboo_science_medidos": 254,
+   "obras_carbono": 25,
+   "por_sublinha": {
+    "estoque": 14,
+    "produto": 12,
+    "biochar": 3,
+    "credito": 1,
+    "cinza": 0
+   },
+   "refs_caderno_06_terceiro": 10,
+   "custodiadas_local_e_drive": 5,
+   "local_a_confirmar": 1,
+   "sem_custodia_busca_externa": 4
+  },
+  "fila_busca_externa": [
+   "Chambers et al. 2025 (10.1039/D4SU00800F)",
+   "Matarru & Shin 2025 (10.3390/en18184898)",
+   "Rodrigues et al. 2023 (10.1111/ejss.13396)",
+   "European Biochar Certificate v10.4"
+  ],
+  "pendente": "leitura integral/valores de cada obra nas fichas; busca externa e custodia das 4 fontes sem custodia; Drive das 2 custodiadas so no local; decisao sobre migrar fichas herdadas",
+  "lote_r4": {
+   "fichas": 25,
+   "pasta": "docs/analyses/bambu-carbono/fichas/",
+   "manifesto": "LOTE_R4_20261220_MANIFESTO.json",
+   "estado": "em-revisao-documental",
+   "citacao_resumo_conferida": "25/25 na p.1 da extracao",
+   "ressalva": "fichas iniciais de cobertura; nao declaram leitura integral"
+  }
+ },
+ "historico_write_scope": [
+  {
+   "em": "2026-12-20T19:30:00Z",
+   "por": "FABIO_SOBERANO",
+   "escopo_anterior": [
+    "docs/analyses/bambu-carbono/**"
+   ],
+   "escopo_novo": [
+    "docs/analyses/bambu-carbono/**",
+    "docs/analyses/bioeconomia-amazonica/ficha-biochar-negative-emissions-review.md",
+    "docs/analyses/bioeconomia-amazonica/maia-biochar-eucalipto-2021.md",
+    "docs/analyses/bioeconomia-amazonica/martins-2004-carbono-matas-ciliares.md",
+    "docs/analyses/reforma-agraria-agrofloresta/ficha-tome-acu-brancher-2010-carbono.md",
+    "docs/analyses/bioeconomia-amazonica/index.md",
+    "docs/analyses/bioeconomia-amazonica/estado-da-arte.md",
+    "docs/analyses/bioeconomia-amazonica/estado-da-arte-en.md",
+    "docs/analyses/bioeconomia-amazonica/estado-da-arte-es.md",
+    "docs/analyses/bioeconomia-amazonica/agenda-de-pesquisa.md",
+    "docs/analyses/bioeconomia-amazonica/mapa-de-evidencias.md",
+    "docs/analyses/bioeconomia-amazonica/mapa-de-lacunas.md",
+    "docs/analyses/reforma-agraria-agrofloresta/index.md"
+   ],
+   "motivo": "ato do soberano de 20/12/2026 (audio, DM): 'Sim, eu sugiro migrar primeiro e depois fazer o merge' — migrar 4 fichas de carbono de bioeconomia-amazonica e reforma-agraria-agrofloresta para docs/analyses/bambu-carbono/. Os quatro caminhos antigos entram nominais para que o git mv seja mudanca dentro do escopo (o gate mede rename fora do escopo como delecao sem ato, A9.3). Os oito arquivos de indice/mapa/agenda das duas gavetas entram nominais porque citam as fichas e tem de ser re-apontados no mesmo commit. Sobreposicao estreita com os escopos de BIOECONOMIA-AMAZONICA e REFORMA-AGRARIA, registrada como emenda.",
+   "autorizado_por": "FABIO_SOBERANO"
+  }
+ ],
+ "nota_emenda": "2026-12-20: emenda de escopo da migracao das 4 fichas de carbono (bioeconomia-amazonica, reforma-agraria-agrofloresta) para docs/analyses/bambu-carbono/ — caminhos nominais, com os 8 arquivos que citam as fichas; ver historico_write_scope."
+}

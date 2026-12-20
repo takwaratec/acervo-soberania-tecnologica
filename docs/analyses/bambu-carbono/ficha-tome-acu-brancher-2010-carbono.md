@@ -4,8 +4,9 @@ estado_documental: em-revisao-documental
 titulo: "Brancher (2010) — Estoque e ciclagem de carbono de sistemas agroflorestais em Tomé-Açu"
 data_revisao: 2026-12-17
 responsavel_curadoria: Fabio Takwara
-gaveta: reforma-agraria-agrofloresta
-frente: REFORMA-AGRARIA
+gaveta: bambu-carbono
+frente: BAMBU-CARBONO
+migrada_de: "reforma-agraria-agrofloresta/ficha-tome-acu-brancher-2010-carbono.md"
 publico_alvo: "quem pesquisa reforma agrária, acampamentos e a parcela sem crédito no Brasil"
 escopo: "reprocessamento R4 (rastreio) de obra da gaveta reforma-agraria-agrofloresta; lote MTCC R38 de 2026-12-17"
 licenca: "nao-declarada-na-fonte"
