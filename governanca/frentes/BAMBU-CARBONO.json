@@ -2,7 +2,19 @@
  "front": "BAMBU-CARBONO",
  "repo": "takwaratec/acervo-soberania-tecnologica",
  "write_scope": [
-  "docs/analyses/bambu-carbono/**"
+  "docs/analyses/bambu-carbono/**",
+  "docs/analyses/bioeconomia-amazonica/ficha-biochar-negative-emissions-review.md",
+  "docs/analyses/bioeconomia-amazonica/maia-biochar-eucalipto-2021.md",
+  "docs/analyses/bioeconomia-amazonica/martins-2004-carbono-matas-ciliares.md",
+  "docs/analyses/reforma-agraria-agrofloresta/ficha-tome-acu-brancher-2010-carbono.md",
+  "docs/analyses/bioeconomia-amazonica/index.md",
+  "docs/analyses/bioeconomia-amazonica/estado-da-arte.md",
+  "docs/analyses/bioeconomia-amazonica/estado-da-arte-en.md",
+  "docs/analyses/bioeconomia-amazonica/estado-da-arte-es.md",
+  "docs/analyses/bioeconomia-amazonica/agenda-de-pesquisa.md",
+  "docs/analyses/bioeconomia-amazonica/mapa-de-evidencias.md",
+  "docs/analyses/bioeconomia-amazonica/mapa-de-lacunas.md",
+  "docs/analyses/reforma-agraria-agrofloresta/index.md"
  ],
  "nome_humano": "Bambu carbono — do estoque ao produto: estoque, sequestro, biochar, materiais de carbono, cinza, carvão e carvão ativado",
  "aberta_por": "FABIO_SOBERANO",
@@ -20,5 +32,66 @@
   "busca externa de complementacao somente para as lacunas que o corpus nao cobrir",
   "index.md e agenda de pesquisa da gaveta com as quatro sublinhas (estoque/sequestro; produtos e materiais de carbono; biochar; cinza, carvao e carvao ativado)",
   "PR com FRENTE=BAMBU-CARBONO passando o gate de escopo"
- ]
+ ],
+ "registro_20261220": {
+  "gaveta": "docs/analyses/bambu-carbono/",
+  "entrega": "PR 448 (registro da gaveta) + PR 452 (nota de escopo: Caderno 6 fora da bibliografia; lote R4 inicial — 25 fichas)",
+  "medido": {
+   "pdfs_advances_bamboo_science_medidos": 254,
+   "obras_carbono": 25,
+   "por_sublinha": {
+    "estoque": 14,
+    "produto": 12,
+    "biochar": 3,
+    "credito": 1,
+    "cinza": 0
+   },
+   "refs_caderno_06_terceiro": 10,
+   "custodiadas_local_e_drive": 5,
+   "local_a_confirmar": 1,
+   "sem_custodia_busca_externa": 4
+  },
+  "fila_busca_externa": [
+   "Chambers et al. 2025 (10.1039/D4SU00800F)",
+   "Matarru & Shin 2025 (10.3390/en18184898)",
+   "Rodrigues et al. 2023 (10.1111/ejss.13396)",
+   "European Biochar Certificate v10.4"
+  ],
+  "pendente": "leitura integral/valores de cada obra nas fichas; busca externa e custodia das 4 fontes sem custodia; Drive das 2 custodiadas so no local; decisao sobre migrar fichas herdadas",
+  "lote_r4": {
+   "fichas": 25,
+   "pasta": "docs/analyses/bambu-carbono/fichas/",
+   "manifesto": "LOTE_R4_20261220_MANIFESTO.json",
+   "estado": "em-revisao-documental",
+   "citacao_resumo_conferida": "25/25 na p.1 da extracao",
+   "ressalva": "fichas iniciais de cobertura; nao declaram leitura integral"
+  }
+ },
+ "historico_write_scope": [
+  {
+   "em": "2026-12-20T19:30:00Z",
+   "por": "FABIO_SOBERANO",
+   "escopo_anterior": [
+    "docs/analyses/bambu-carbono/**"
+   ],
+   "escopo_novo": [
+    "docs/analyses/bambu-carbono/**",
+    "docs/analyses/bioeconomia-amazonica/ficha-biochar-negative-emissions-review.md",
+    "docs/analyses/bioeconomia-amazonica/maia-biochar-eucalipto-2021.md",
+    "docs/analyses/bioeconomia-amazonica/martins-2004-carbono-matas-ciliares.md",
+    "docs/analyses/reforma-agraria-agrofloresta/ficha-tome-acu-brancher-2010-carbono.md",
+    "docs/analyses/bioeconomia-amazonica/index.md",
+    "docs/analyses/bioeconomia-amazonica/estado-da-arte.md",
+    "docs/analyses/bioeconomia-amazonica/estado-da-arte-en.md",
+    "docs/analyses/bioeconomia-amazonica/estado-da-arte-es.md",
+    "docs/analyses/bioeconomia-amazonica/agenda-de-pesquisa.md",
+    "docs/analyses/bioeconomia-amazonica/mapa-de-evidencias.md",
+    "docs/analyses/bioeconomia-amazonica/mapa-de-lacunas.md",
+    "docs/analyses/reforma-agraria-agrofloresta/index.md"
+   ],
+   "motivo": "ato do soberano de 20/12/2026 (audio, DM): 'Sim, eu sugiro migrar primeiro e depois fazer o merge' — migrar 4 fichas de carbono de bioeconomia-amazonica e reforma-agraria-agrofloresta para docs/analyses/bambu-carbono/. Os quatro caminhos antigos entram nominais para que o git mv seja mudanca dentro do escopo (o gate mede rename fora do escopo como delecao sem ato, A9.3). Os oito arquivos de indice/mapa/agenda das duas gavetas entram nominais porque citam as fichas e tem de ser re-apontados no mesmo commit. Sobreposicao estreita com os escopos de BIOECONOMIA-AMAZONICA e REFORMA-AGRARIA, registrada como emenda.",
+   "autorizado_por": "FABIO_SOBERANO"
+  }
+ ],
+ "nota_emenda": "2026-12-20: emenda de escopo da migracao das 4 fichas de carbono (bioeconomia-amazonica, reforma-agraria-agrofloresta) para docs/analyses/bambu-carbono/ — caminhos nominais, com os 8 arquivos que citam as fichas; ver historico_write_scope."
 }
