@@ -43,11 +43,11 @@ liberdade para reformulação, revisões, adequação de texto, diagramação e 
 ## Linha do tempo das rodadas
 
 - **R1** — 2026-12-16, objeto v12 72.085 B `97eb4c04…`, `CORRIGIR_ANTES` (F01–F10);
-  correções registradas em `auditoria_sol_r1/`.
+  correções registradas em `auditoria_sol_r1/` (na gaveta, fora deste pacote).
 - **R2** — 2026-12-16, brief e índice sobre o objeto corrigido (`auditoria_sol_r2/`), 76.050 B
-  `59610a72…`; sem parecer registrado no repositório.
+  `59610a72…`; sem parecer registrado no repositório (na gaveta, fora deste pacote).
 - **R3** — 2026-12-18, consultoria editorial do corpus do Release 2; objeto v12 78.602 B
-  `50c6d06d…`; 48 arquivos em `auditoria_sol_r3/material/`; auditoria interna Teco T1–T4, T4 OK.
+  `50c6d06d…`; 48 arquivos em `auditoria_sol_r3/material/` (na gaveta, fora deste pacote); auditoria interna Teco T1–T4, T4 OK.
 - **R4** — esta: apreciação editorial do conteúdo da v13 (a porta de entrada do Almanakê Aquara
   e da regulamentação da Lei do Bambu), com liberdade para reformulação, revisões, adequação de
   texto, diagramação e outros apontamentos.
