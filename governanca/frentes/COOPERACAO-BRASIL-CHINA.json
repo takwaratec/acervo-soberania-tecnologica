@@ -1,0 +1,25 @@
+{
+ "front": "COOPERACAO-BRASIL-CHINA",
+ "repo": "takwaratec/acervo-soberania-tecnologica",
+ "write_scope": [
+  "docs/analyses/cooperacao-brasil-china/**",
+  "docs/frentes-documentais/bam-chn-r1/**"
+ ],
+ "nome_humano": "Cooperação Brasil–China — corpora, acordos e a cadeia do bambu",
+ "aberta_por": "FABIO_SOBERANO",
+ "aberta_em": "2026-12-20T14:00:00Z",
+ "topico": "Topico cooperacao-brasil-china. A gaveta existe desde o Release 1 (13 fichas homologadas na R3, artigo BAM-CHN-R1 R2.6.1 publicado) e nunca teve entrada no ledger. Objeto: reprocessar o corpus AGO27 no motor R4 (custodia no Drive, extracao ancorada, fichamento com selo_documento), a partir do registro proprio da frente.",
+ "nota": "Frente aberta por ordem do soberano em 2026-12-20 (DM: 'Aprovado o registro e o espelho com o upload'). O soberano declarou que a homologacao das 13 fichas se deu nos moldes da R3 e determinou o reprocessamento pelo motor de curadoria da R4, com custodia feita no Drive. Escopo: docs/analyses/cooperacao-brasil-china/** e docs/frentes-documentais/bam-chn-r1/**. NAO escreve em docs/analyses/regulamentacao-lei-bambu/** nem em docs/analyses/mercado-e-atores/** (escopo de BAMBU-POLITICA); leitura cruzada e citacao com pagina sao permitidas e desejadas. NAO fecha as PRs 176 e 86; elas sao re-medidas depois do registro.",
+ "origem": "ATO_DO_SOBERANO_20261220_REGISTRO_E_REPROCESSAMENTO",
+ "estado": "ABERTA",
+ "nao_e_map": true,
+ "aviso": "frente aberta em runtime; o MAPA_DE_FRENTES_R4 permanece o catalogo das herdadas",
+ "pendencia_declarada": "A frente nao tinha entrada no ledger (o gate A9 reprovava a PR 176 com NAO_MEDIDO). Medido em 2026-12-20: r4-claims com 37 frentes, nenhuma COOPERACAO-BRASIL-CHINA; gaveta com 13 fichas e 0 selo_documento; 12 PDFs em _privado com sha256 conferido contra o ledger V2 e sem upload ao Drive.",
+ "criterio_terminal": [
+  "12 fichas documentais da gaveta com selo_documento e delivery_id do lote MTCC da frente",
+  "estado-da-arte-bam-chn-ago27.md reproduzido depois das 12 fichas (formato motor)",
+  "CUSTODIA.json do lote com sha256 conferido por leitura de volta no Drive",
+  "PR com FRENTE=COOPERACAO-BRASIL-CHINA passando o gate de escopo (A9 deixa de ser NAO_MEDIDO)",
+  "as 13 fichas da R3 preservadas como historico (nota de supersessao), nunca apagadas"
+ ]
+}
