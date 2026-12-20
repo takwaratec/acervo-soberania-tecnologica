@@ -24,6 +24,9 @@ Notícia do Jornal da Unicamp de 01/06/2026 sobre a morte de Edgar Morin.
 > «O filósofo e sociólogo francês Edgar Morin, um dos mais influentes intelectuais do século 20
 > e formulador da teoria da complexidade, morreu aos 104 anos, na sexta-feira (29), em Paris.»
 
+> «Nascido em Paris, em 8 de julho de 1921, como Edgar Nahoum, Morin participou da Resistência
+> Francesa durante a ocupação»
+
 ## Números (como a fonte os traz)
 
 Idade: 104 anos. Dia da morte: sexta-feira 29 de maio de 2026 (a notícia é de 01/06/2026).
