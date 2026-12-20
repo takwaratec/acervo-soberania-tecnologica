@@ -254,3 +254,5 @@ Sete obras que estavam só como registro bibliográfico ganharam PDF custodiado 
 
 - [Cartilha do PNPB (MDA) — Inclusão social e desenvolvimento territorial](ficha-mda-cartilha-pnpb.md): a cartilha oficial do Programa Nacional de Produção e Uso de Biodiesel; compras de mamona de 2008 e 2009 (13 mil ha / 5,8 mil t e 46 mil ha / 24 mil t), sem ano impresso.
 - [Caderno da Comissão de Agroenergia da ANA — setembro de 2011](ficha-ana-caderno-comissao-agroenergia-2011.md): a Articulação Nacional de Agroecologia sobre agrocombustíveis e agricultura familiar; a frase «não há até hoje biodiesel feito de mamona» (p. 59 impressa / PDF p. 60).
+
+Custódia das duas fontes: `_privado/fontes-documentais/reforma-agraria-agrofloresta-refs2-20261218/` (local) — ver [custódia](CUSTODIA_REFORMA_AGRARIA_AGROFLORESTA_20261220.md).

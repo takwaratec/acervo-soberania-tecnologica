@@ -20,8 +20,8 @@ frente: REFORMA-AGRARIA
 data_revisao: 2026-12-19
 responsavel_curadoria: Fabio F. Resck
 assistencia_documental: "agente de IA, sujeito a revisao humana"
-fonte_primaria: "PDF integral conferido (biblioteca de custodia pu-vegetal-refs2-20261218)"
-pacote_fonte_privado: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/pu-vegetal-refs2-20261218/ana-caderno-comissao-agroenergia-2011.pdf"
+fonte_primaria: "PDF integral conferido (biblioteca de custodia reforma-agraria-agrofloresta-refs2-20261218)"
+pacote_fonte_privado: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/reforma-agraria-agrofloresta-refs2-20261218/ana-caderno-comissao-agroenergia-2011.pdf"
 hash_sha256: "9b7c405014fc2f8cadae6e00ff92bf065da101f1120b7e9184317c330e19ec48"
 hash_verificado_em: 2026-12-19
 declaracao_ia: "ficha produzida com assistencia de IA a partir da leitura integral do texto extraido da obra custodiada; conferencia humana pendente"
