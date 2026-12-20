@@ -1,0 +1,21 @@
+{
+  "front": "BAMBU-ESTRUTURAL",
+  "repo": "takwaratec/acervo-soberania-tecnologica",
+  "write_scope": [
+    "docs/analyses/bambu-estrutural/**"
+  ],
+  "nome_humano": "Bambu Estrutural",
+  "aberta_por": "FABIO_SOBERANO",
+  "aberta_em": "2026-12-20",
+  "topico": "Bambu estrutural — propriedades mecanicas, corpos de prova, geometria, umidade, metodos e limites; estado da arte da gaveta bambu-estrutural",
+  "nota": "Frente aberta em 2026-12-20 por FABIO_SOBERANO: o mesmo regente assume Bambu Estrutural e Bambu — Tratamento Quimico. A gaveta docs/analyses/bambu-estrutural/** (330 arquivos em origin/main nesta data) existe desde 2026-11-26 e NAO tinha JSON em frentes_abertas/: o escopo ficava solto (varredura de write_scope em 39 frentes, 0 acertos). O escopo declarado e o caminho da gaveta; nenhum caminho de outra frente e reivindicado.",
+  "origem": "ATO_DO_SOBERANO_20261220_FRENTE_BAMBU-ESTRUTURAL",
+  "nao_e_map": true,
+  "aviso": "frente aberta no ledger; o MAPA_DE_FRENTES_R4 permanece o catalogo das herdadas",
+  "estado": "ABERTA",
+  "nao_validada": {
+    "o_que": "a peca ESTADO_DA_ARTE_ESTRUTURAL_V7.md (estado_documental: em-revisao-documental, data_revisao 2026-12-17) permanece NAO VALIDADA e nao pode ser adotada como modelo validado ate validacao expressa",
+    "exigido": "régua vigente do MTCC, conferencia de corpus e de cada afirmacao determinante contra ficha, ocorrencia e fonte, e revisao independente prevista na governanca"
+  },
+  "pendencia_declarada": "Sem contrato de execucao, sem custodia na Drive deste ato e sem busca externa: frente aberta nao e frente em execucao. Validacao (T2) e ato separado e ainda nao foi feita."
+}
