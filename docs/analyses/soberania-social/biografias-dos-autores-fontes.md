@@ -49,8 +49,8 @@ Cada uma tem ficha própria: `ficha-unb-historia.md`, `ficha-unb-darcy-ribeiro-n
 - **Florestan:** o verbete diz «const. 1987-1988; dep. fed. SP 1987-1994»; o texto adota 1987-1991 para o
   mandato constituinte, que é o da Câmara (posse em 1º/2/1987).
 - **Darcy:** a cronologia diz «1983/1986» como vice-governador e «1990 – Elege-se Senador»; o mandato de
-  senador é 1991-1997. O texto usa 1983-1987 para o cargo de vice-governador (posse em 1983, fim do
-  governo Brizola em 1987); divergência de um ano com a cronologia, registrada.
+  senador é 1991-1997. O texto usa 1983-1986, como a cronologia (1983/1986); o governo Brizola
+  terminou em 1987, e a divergência de um ano com o fim do mandato fica registrada.
 - **Maricato:** a linha do tempo diz «1989–1992 — Secretária de Habitação e Desenvolvimento Urbano do
   Município de São Paulo» e «2003–2005 — Secretária-Executiva (Ministra Adjunta) do Ministério das
   Cidades».
