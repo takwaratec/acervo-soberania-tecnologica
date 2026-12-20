@@ -1,0 +1,82 @@
+---
+tipo_documental: instrumento-de-pesquisa
+gaveta: cooperacao-brasil-china
+frente: COOPERACAO-BRASIL-CHINA
+estado_documental: em-revisao-documental
+titulo: "BRIEF — auditoria externa (Sol), rodada R1 — Cooperação Brasil–China: estado da arte em prosa"
+responsavel: Fabio Takwara
+responsavel_curadoria: Fabio Takwara
+assistencia_documental: "agente de IA, sujeito a revisao humana"
+versao: 1
+data_revisao: 2026-12-20
+---
+
+# BRIEF — auditoria externa (Sol), rodada R1 — Cooperação Brasil–China: estado da arte em prosa
+
+Você audita **um documento**: um estado da arte em prosa sobre cooperação científica e tecnológica
+Brasil–China, com foco no bambu. O resto do pacote é material de consulta, não objeto.
+
+**Você tem permissão escrita para me contradizer.** Se concluir que estou errado, escreva isso em
+maiúsculas antes de qualquer outra coisa. O que se pede é que esteja certo o que se publica, não que
+a minha tese passe.
+
+## Objeto
+
+`docs/analyses/cooperacao-brasil-china/estado-da-arte-em-prosa.md` — estado da arte em prosa v1,
+11 seções de argumento, bibliografia com as obras citadas; sha256 no manifesto. Só ele é objeto.
+A versão de leitura é derivada: `docs/analyses/cooperacao-brasil-china/estado-da-arte-em-prosa.html`,
+gerada por `scripts/gera_v5_html_standalone.py` (rodar dentro do diretório regera o mesmo HTML e
+imprime o sha256 do fonte no rodapé).
+
+## A tese em quatro frases (é isto que você testa)
+
+1. A cooperação Brasil–China em C&T, entre 1992 e 1999, ficou na etapa de visitas e missões
+   (SRI/Embrapa, 1992; Embrapa, 1999), sem projeto de cooperação.
+2. A área do bambu, de 2011 a 2013, produziu desenho institucional: Memorando MCTI–MOST (2011),
+   R$ 1 milhão previsto para a Embrapa Acre (PPA, 2013, p. 75) e a Chamada 66/2013, de R$ 6 milhões
+   para seis Núcleos Regionais (Chamada, 2013).
+3. Nenhum dos documentos do corpus mede implantação dos núcleos, desembolso dos valores previstos,
+   relatório de operação do Comitê Gestor nem resultado científico do projeto de bambu — e a
+   negativa correta é «ausente deste corpus», não «ausente da literatura».
+4. Onde a cooperação produziu resultado verificável (satélites, artigos de nanotecnologia,
+   antimaláricos), o corpus o registra; o bambu não está nessa lista.
+
+## O que conferir, e onde está
+
+| Afirmação a conferir | Onde está |
+|---|---|
+| visitas e missões (1992, 1999) | `ficha-sri-embrapa-1992.md`; `ficha-embrapa-relatorio-1999.md` |
+| Memorando 2011, R$ 1 milhão previsto, Chamada 66/2013 | `ficha-ppa-2013.md`; `ficha-chamada-cnpq-66-2013.md` |
+| valores, prazos e linhas temáticas da Chamada | `ficha-chamada-cnpq-66-2013.md`; PDF custodiado `chamada-cnpq-66-2013` |
+| casos com resultado (CBCIN, INPE, Sá) | `ficha-cbcin-2020.md`; `ficha-inpe-historia.md`; `ficha-sa-2016.md` |
+| o que o texto diz que não sabe | seções «A medição que falta tem nome» e «O que o corpus autoriza afirmar» |
+| conferência de página das citações | `REGISTRO_CONFERENCIA_ESTADO_DA_ARTE_EM_PROSA.json` + `conferir_citacoes_prosa.py` |
+
+## Defeitos conhecidos, escritos aqui para que você não os descubra sozinho
+
+1. As fichas R4 transcrevem passagem com página, mas não são o PDF; o PDF custodiado está em
+   custódia privada (caminho_privado no manifesto, com sha256) e não viaja no repositório.
+2. O registro de conferência mede se a página nomeada na citação existe na ficha R4 — não mede se
+   a fonte sustenta a afirmação; isso é o que se pede da auditoria.
+3. O texto é de leitura e argumento: não é norma, não é avaliação de impacto e não homologa nada.
+4. O campo `afirmacoes_ancoradas` do front matter é declaração do autor sobre o próprio texto.
+
+## Perguntas fechadas
+
+**Q1.** Cada obra da bibliografia existe, é identificável pelo que o texto declara e está no pacote?
+**Q2.** Cada marca (Autor, ano, p. N) aponta para a obra certa — a afirmação citada está de fato
+naquela página?
+**Q3.** Cada número do texto confere com o documento que o texto lhe atribui — e o sujeito do número
+é o sujeito da fonte?
+**Q4.** O texto declara NÃO MEDIDO o que de fato não está no corpus, e mantém a distinção entre
+«ausente deste corpus» e «ausente da literatura»?
+**Q5.** O .md e o .html dizem a mesma coisa?
+**Q6.** O registro de conferência mede o que promete, e o placar é reproduzível pelo script?
+**Q7.** As instruções de leitura do manifesto são executáveis — todo caminho que elas nomeiam existe
+no commit alvo?
+
+## Formato da resposta
+
+Primeira linha: `VEREDITO: PASS | PASS_COM_RESSALVA | FAIL`; depois `MANIFEST_ID`, `COMMIT_CONFERIDO`,
+`HASHES_CONFEREM`, `FUROS` (lista aberta — um item por achado, com arquivo, trecho e gravidade) e
+`O_QUE_ESTA_CORRETO`. Não há teto de furos.
