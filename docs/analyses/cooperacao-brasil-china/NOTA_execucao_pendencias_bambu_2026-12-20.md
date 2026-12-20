@@ -130,11 +130,28 @@ complexas de bambu Guadua» também está **«Não realizada»** (relatório de 
 Essa é a base do nexo **cronológico e contratual**: a meta da China existe no plano de trabalho do
 convênio, e ela não foi executada.
 
+**O que o Plano Estadual de Desenvolvimento do Bambu (Acre, Decreto estadual 5.809/2017; PDF 53 pp.)
+mede — e que aperta a pergunta:** o plano registra que o Acre tem **bambu Guadua nativo**, com as
+«florestas abertas com bambu do gênero Guadua — “Pacales” no Peru e “Tabocais” no Acre» (p. 10 do PDF),
+e que o bambu ocorre em «cinco» das «onze tipologias florestais identificadas no Acre» (p. 10 do PDF);
+e estima «10,8 milhões de hectares de bambus» no estado (p. 16 do PDF). O plano prevê, entre suas
+diretrizes, «Apoiar ou promover estudos para a introdução de espécies exóticas de bambu» (p. 30 do
+PDF).
+
+**O que cada fonte diz, separado:** o relatório do convênio (p. 2) nomeia a etapa «Contratação de
+especialista colombiano em estruturas complexas de bambu Guadua» — ele trata de **estruturas em Guadua**,
+a espécie nativa; o plano estadual (p. 30) prevê «apoiar ou promover estudos para a introdução de
+espécies exóticas de bambu» em geral, **sem dizer que seriam chinesas nem vincular essa diretriz à meta
+do convênio**. As duas coisas estão no mesmo convênio (metas 5 e 6, respectivamente), mas as fontes não
+dizem que uma explica a outra. A pergunta do soberano, então, não tem resposta nas fontes: o
+especialista era de Guadua (nativo) e a meta de espécies chinesas é outra — o nexo entre as duas não
+está escrito em lugar nenhum.
+
 **Hipótese do soberano (não medida pela fonte):** que a introdução de espécies chinesas no Acre, com
 especialista colombiano (a Colômbia é país com bambu Guadua e indústria de laminado colado), tenha como
-nexo a rota do acordo bilateral — não uma necessidade agronômica demonstrada do Acre. A fonte do convênio
-nomeia a meta, não o porquê. **Nenhuma fonte aberta acessada afirma esse nexo.** A hipótese fica
-registrada como tal.
+nexo a rota do acordo bilateral — não uma necessidade agronômica demonstrada do Acre, que já tem Guadua
+nativa. A fonte do convênio nomeia a meta, não o porquê. **Nenhuma fonte aberta acessada afirma esse
+nexo.** A hipótese fica registrada como tal.
 
 ## 5. Síntese de uma linha
 
