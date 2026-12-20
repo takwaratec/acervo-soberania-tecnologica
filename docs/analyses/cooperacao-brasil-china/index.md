@@ -70,8 +70,18 @@ fichas R3 acima permanecem intactas** (release 1 não se edita).
 
 - [Cooperação Brasil–China: o que a evidência sustenta, o que não foi medido, o que o acesso não deixa ver](estado-da-arte-em-prosa.md)
   ([página de leitura](estado-da-arte-em-prosa.html)) — estado da arte v1 em prosa, 11 seções,
-  12 obras citadas com página, 80 citações conferidas contra as fichas R4; substitui a versão
+  12 obras citadas com página; conferência das citações no
+  [registro](REGISTRO_CONFERENCIA_ESTADO_DA_ARTE_EM_PROSA.json) (`conferir_citacoes_prosa.py`:
+  81 citações, 86 páginas testadas contra as fichas R4, 0 faltando); substitui a versão
   anterior (`estado-da-arte-bam-chn-ago27.md`, que fica como histórico) como documento de leitura.
+
+### Pacote de auditoria externa (Sol), rodada R1
+
+- [BRIEF_SOL_R1.md](BRIEF_SOL_R1.md) — o pedido ao auditor
+- [Manifesto](AUDITORIA_SOL_COOPERACAO-BRASIL-CHINA_MANIFEST_R1_c002d621.json) e
+  [resposta de hashes](AUDITORIA_SOL_COOPERACAO-BRASIL-CHINA_HASHES_RESPONSE_R1_c002d621.json) — selados
+  sobre o commit c002d621 (30 fontes: 18 no repositório, 12 PDFs em custódia privada)
+- [Configuração do pacote](pacote_cooperacao-brasil-china.json) — a cfg versionada da frente
 
 Lote: 12 documentos, 1.109 páginas com texto, 25.752 blocos, 16.514 unidades de
 evidência (101 ACEITA, 13.887 REVISAR, 2.526 EXCLUÍDA). O estado da arte ainda
