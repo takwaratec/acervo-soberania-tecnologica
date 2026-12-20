@@ -25,9 +25,22 @@ nos parágrafos «Quem são os autores deste texto». Antes desta custódia, o t
 |---|---|---|---|
 | furtado.html | CPDOC/FGV, verbete CELSO MONTEIRO FURTADO | aff25384e116b323 | «superint. Sudene 1959-1964; min. Planej. 1962-1963; min. Cultura 1986-1988» |
 | florestan.html | CPDOC/FGV, verbete FERNANDES, FLORESTAN | 2a0a3cd212839b48 | «const. 1987-1988; dep. fed. SP 1987-1994» |
-| darcy.html | Fundação Darcy Ribeiro, cronologia | 58d2478551d53ba4 | ministro da Educação 1962-1963; vice-governador RJ 1983/1986; senador 1990, mandato 1991-1997 |
+| darcy.html | Fundação Darcy Ribeiro, cronologia | 58d2478551d53ba4 | «1959: encarregado pelo presidente Juscelino Kubitschek de planejar a Universidade de Brasília; 1961: primeiro reitor; ministro da Educação 1962-1963; vice-governador RJ 1983/1986; senador 1990, mandato 1991-1997» |
 | maricato.html | erminiamaricato.wordpress.com, linha do tempo | 7538ee4fbf6c3dd1 | Secretária de Habitação e Desenvolvimento Urbano de São Paulo 1989-1992; Secretária-Executiva do Ministério das Cidades 2003-2005 |
 | milton.html | miltontosantos.com.br, biografia | 3aad11dec4df3bcb | sai do Brasil em 1964; retorna em 1977; Prêmio Vautrin Lud em 1994 |
+
+## Segunda leva (20/12/2026) — UnB e a morte de Morin
+
+Baixadas em 20/12/2026 e guardadas em `_privado/fontes-documentais/soberania-social-web-20261220/`
+(HTML) e em `fontes-web-20261220/` (texto), para sustentar as afirmações acrescentadas na v13.
+Cada uma tem ficha própria: `ficha-unb-historia.md`, `ficha-unb-darcy-ribeiro-noticia.md` e
+`ficha-morin-unicamp-obito.md`:
+
+| Página | URL | sha256 (primeiros 16) | Dado sustentado |
+|---|---|---|---|
+| unb-historia.html | UnB, História (unb.br/a-unb/historia) | 42c2eade5f4537cf | «O inquieto antropólogo Darcy Ribeiro definiu as bases da instituição» |
+| unb-darcy-entrevista.html | UnB Notícias, «Nos 20 anos da morte» (16/02/2017) | 01a86f444a56a75e | «o visionário fundador da Universidade de Brasília»; «meu envolvimento com a UnB»; primeiro reitor a partir de 5 de janeiro de 1962 |
+| morin-unicamp.html | Jornal da Unicamp, 01/06/2026 | b54ade7236bece93 | Morin «morreu aos 104 anos, na sexta-feira (29), em Paris» |
 
 ## Notas de atribuição
 

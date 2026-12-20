@@ -18,8 +18,16 @@ Esta gaveta **absorve a gaveta `fundamentos`** (ato do soberano de 2026-12-17; a
 
 ## Estado da arte
 
-- [Estado da arte — Soberania Social, v12](ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V12.md) — a versão corrente, em prosa (53 obras, bibliografia conferida nas duas direções), com leitura direta em [HTML](ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V12.html).
+- [Estado da arte — Soberania Social, v13](ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V13.md) — a versão corrente, em prosa (53 obras), abre o informativo Almanakê Aquara e responde à regulamentação da Lei do Bambu; Darcy Ribeiro fundador da UnB e Edgar Morin na abertura, com leitura direta em [HTML](ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V13.html).
+- [Estado da arte — Soberania Social, v12](ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V12.md) — versão de 16/12/2026 (53 obras, bibliografia conferida nas duas direções), com leitura direta em [HTML](ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V12.html).
 - Versões anteriores, com o HTML ao lado: [v11](ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V11.md), [v10](ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V10.md), [v9](ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V9.md) e [a primeira versão](ESTADO_DA_ARTE_SOBERANIA_SOCIAL.md).
+
+## Custódia de fonte web (20/12/2026) — v13
+
+- [ficha-unb-historia.md](ficha-unb-historia.md) — página História da UnB: Darcy Ribeiro definiu as bases da instituição.
+- [ficha-unb-darcy-ribeiro-noticia.md](ficha-unb-darcy-ribeiro-noticia.md) — UnB Notícias, 16/02/2017: «fundador da Universidade de Brasília».
+- [ficha-morin-unicamp-obito.md](ficha-morin-unicamp-obito.md) — Jornal da Unicamp, 01/06/2026: Morin morreu aos 104 anos em 29/05/2026.
+- Texto das capturas em `fontes-web-20261220/`; HTML em `_privado/fontes-documentais/soberania-social-web-20261220/` (3 arquivos, sha256 declarado em cada ficha).
 
 ## Notas de revisão (18/12/2026)
 

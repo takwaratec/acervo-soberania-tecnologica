@@ -1,0 +1,440 @@
+{
+ "schema": "ACERVO_PANORAMA_FRENTES_R4",
+ "data": "2026-12-19",
+ "main": "7d0c79bb",
+ "ledger": "r4-claims 4bd8ad509",
+ "frentes": [
+  {
+   "frente": "ALMANAKE",
+   "estado": "ABERTA",
+   "gavetas": [],
+   "fichas": 0,
+   "estado_da_arte": 0,
+   "homologadas_doc": 0,
+   "auditoria_externa_arquivos": 0,
+   "auditoria_externa_exemplos": []
+  },
+  {
+   "frente": "BAMBU-BAMBUSC",
+   "estado": "ABSORVIDA",
+   "gavetas": [],
+   "fichas": 0,
+   "estado_da_arte": 0,
+   "homologadas_doc": 0,
+   "auditoria_externa_arquivos": 0,
+   "auditoria_externa_exemplos": []
+  },
+  {
+   "frente": "BAMBU-BOTANICA",
+   "estado": "ABERTA",
+   "gavetas": [
+    "bambu-botanica"
+   ],
+   "fichas": 6,
+   "estado_da_arte": 2,
+   "homologadas_doc": 0,
+   "auditoria_externa_arquivos": 0,
+   "auditoria_externa_exemplos": []
+  },
+  {
+   "frente": "BAMBU-EXOTICO-NATIVO",
+   "estado": "ABERTA",
+   "gavetas": [
+    "bambu-exotico-e-nativo"
+   ],
+   "fichas": 38,
+   "estado_da_arte": 2,
+   "homologadas_doc": 0,
+   "auditoria_externa_arquivos": 2,
+   "auditoria_externa_exemplos": [
+    "docs/analyses/bambu-exotico-e-nativo/auditoria_sol_r1/BRIEF_SOL_R1.md",
+    "docs/analyses/bambu-exotico-e-nativo/auditoria_sol_r1/MANIFESTO_AUDITORIA_SOL_R1.json"
+   ]
+  },
+  {
+   "frente": "BAMBU-MOLDE-CURADORIA",
+   "estado": "ABSORVIDA_INSTRUMENTO",
+   "gavetas": [],
+   "fichas": 0,
+   "estado_da_arte": 0,
+   "homologadas_doc": 0,
+   "auditoria_externa_arquivos": 0,
+   "auditoria_externa_exemplos": []
+  },
+  {
+   "frente": "BAMBU-POLITICA",
+   "estado": "(sem campo)",
+   "gavetas": [
+    "regulamentacao-lei-bambu"
+   ],
+   "fichas": 0,
+   "estado_da_arte": 1,
+   "homologadas_doc": 0,
+   "auditoria_externa_arquivos": 0,
+   "auditoria_externa_exemplos": []
+  },
+  {
+   "frente": "BAMBU-SCIENCE",
+   "estado": "ABERTA",
+   "gavetas": [
+    "bambu-estrutural",
+    "bambusc-catalogo-20261119"
+   ],
+   "fichas": 134,
+   "estado_da_arte": 10,
+   "homologadas_doc": 1,
+   "auditoria_externa_arquivos": 17,
+   "auditoria_externa_exemplos": [
+    "docs/analyses/bambu-estrutural/AUDITORIA_SOL_BAMBU-ESTRUTURAL_HASHES_RESPONSE_R1_a3fc6a2c.json",
+    "docs/analyses/bambu-estrutural/AUDITORIA_SOL_BAMBU-ESTRUTURAL_HASHES_RESPONSE_R5_SUPERADO_02eea51f.json",
+    "docs/analyses/bambu-estrutural/AUDITORIA_SOL_BAMBU-ESTRUTURAL_HASHES_RESPONSE_R5_SUPERADO_a2fe5bf8.json"
+   ]
+  },
+  {
+   "frente": "BAMBU-TRATAMENTO",
+   "estado": "ABERTA",
+   "gavetas": [
+    "bambu-tratamento-sustentavel",
+    "bambu-tratamento",
+    "boro",
+    "cobre"
+   ],
+   "fichas": 74,
+   "estado_da_arte": 9,
+   "homologadas_doc": 0,
+   "auditoria_externa_arquivos": 29,
+   "auditoria_externa_exemplos": [
+    "docs/analyses/bambu-tratamento/ACATAMENTO_SOL_R1.md",
+    "docs/analyses/bambu-tratamento/ACATAMENTO_SOL_R2.md",
+    "docs/analyses/bambu-tratamento/ACATAMENTO_SOL_V10_V11.md"
+   ]
+  },
+  {
+   "frente": "BEM-VIVER",
+   "estado": "ABERTA",
+   "gavetas": [],
+   "fichas": 0,
+   "estado_da_arte": 0,
+   "homologadas_doc": 0,
+   "auditoria_externa_arquivos": 0,
+   "auditoria_externa_exemplos": []
+  },
+  {
+   "frente": "BIOECONOMIA-AMAZONICA",
+   "estado": "ABERTA",
+   "gavetas": [
+    "bioeconomia-amazonica"
+   ],
+   "fichas": 12,
+   "estado_da_arte": 6,
+   "homologadas_doc": 0,
+   "auditoria_externa_arquivos": 0,
+   "auditoria_externa_exemplos": []
+  },
+  {
+   "frente": "BORO",
+   "estado": "ABSORVIDA",
+   "gavetas": [],
+   "fichas": 0,
+   "estado_da_arte": 0,
+   "homologadas_doc": 0,
+   "auditoria_externa_arquivos": 0,
+   "auditoria_externa_exemplos": []
+  },
+  {
+   "frente": "CALCULADORA",
+   "estado": "ABERTA",
+   "gavetas": [],
+   "fichas": 0,
+   "estado_da_arte": 0,
+   "homologadas_doc": 0,
+   "auditoria_externa_arquivos": 0,
+   "auditoria_externa_exemplos": []
+  },
+  {
+   "frente": "CIENCIA-CIDADA",
+   "estado": "ABERTA",
+   "gavetas": [],
+   "fichas": 0,
+   "estado_da_arte": 0,
+   "homologadas_doc": 0,
+   "auditoria_externa_arquivos": 0,
+   "auditoria_externa_exemplos": []
+  },
+  {
+   "frente": "COBRE",
+   "estado": "ABSORVIDA",
+   "gavetas": [],
+   "fichas": 0,
+   "estado_da_arte": 0,
+   "homologadas_doc": 0,
+   "auditoria_externa_arquivos": 0,
+   "auditoria_externa_exemplos": []
+  },
+  {
+   "frente": "COCKPIT",
+   "estado": "ABERTA",
+   "gavetas": [],
+   "fichas": 0,
+   "estado_da_arte": 0,
+   "homologadas_doc": 0,
+   "auditoria_externa_arquivos": 0,
+   "auditoria_externa_exemplos": []
+  },
+  {
+   "frente": "CUPULAS-GEODESICAS",
+   "estado": "ABERTA",
+   "gavetas": [
+    "cupulas-geodesicas"
+   ],
+   "fichas": 14,
+   "estado_da_arte": 5,
+   "homologadas_doc": 12,
+   "auditoria_externa_arquivos": 6,
+   "auditoria_externa_exemplos": [
+    "docs/analyses/cupulas-geodesicas/ACATAMENTO_SOL_R2_20261207.md",
+    "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_bb8c3eca.json",
+    "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_bb8c3eca.json"
+   ]
+  },
+  {
+   "frente": "EDITORIAL",
+   "estado": "ABERTA",
+   "gavetas": [],
+   "fichas": 0,
+   "estado_da_arte": 0,
+   "homologadas_doc": 0,
+   "auditoria_externa_arquivos": 0,
+   "auditoria_externa_exemplos": []
+  },
+  {
+   "frente": "EDUCACAO-CATEDRA",
+   "estado": "ABERTA",
+   "gavetas": [
+    "educacao-catedra"
+   ],
+   "fichas": 7,
+   "estado_da_arte": 1,
+   "homologadas_doc": 0,
+   "auditoria_externa_arquivos": 0,
+   "auditoria_externa_exemplos": []
+  },
+  {
+   "frente": "GAVETA-GRAEBER-WENGROW",
+   "estado": "ABSORVIDA",
+   "gavetas": [],
+   "fichas": 0,
+   "estado_da_arte": 0,
+   "homologadas_doc": 0,
+   "auditoria_externa_arquivos": 0,
+   "auditoria_externa_exemplos": []
+  },
+  {
+   "frente": "HIS-ATHIS",
+   "estado": "ABERTA",
+   "gavetas": [
+    "athis"
+   ],
+   "fichas": 0,
+   "estado_da_arte": 1,
+   "homologadas_doc": 0,
+   "auditoria_externa_arquivos": 0,
+   "auditoria_externa_exemplos": []
+  },
+  {
+   "frente": "INTEGRACAO_MIDIAS_SOCIAIS",
+   "estado": "ABERTA",
+   "gavetas": [],
+   "fichas": 0,
+   "estado_da_arte": 0,
+   "homologadas_doc": 0,
+   "auditoria_externa_arquivos": 0,
+   "auditoria_externa_exemplos": []
+  },
+  {
+   "frente": "MAMONA-AGROENERGIA",
+   "estado": "ABERTA",
+   "gavetas": [],
+   "fichas": 0,
+   "estado_da_arte": 0,
+   "homologadas_doc": 0,
+   "auditoria_externa_arquivos": 0,
+   "auditoria_externa_exemplos": []
+  },
+  {
+   "frente": "MTCC-MEMORIA-AUTORAL",
+   "estado": "ABERTA",
+   "gavetas": [
+    "visao-do-autor"
+   ],
+   "fichas": 0,
+   "estado_da_arte": 13,
+   "homologadas_doc": 0,
+   "auditoria_externa_arquivos": 1,
+   "auditoria_externa_exemplos": [
+    "docs/analyses/visao-do-autor/auditoria_sol_r1/MANIFESTO_AUDITORIA_SOL_VISAO_DO_AUTOR_R1.json"
+   ]
+  },
+  {
+   "frente": "MTCC-MOBILE",
+   "estado": "ABERTA",
+   "gavetas": [],
+   "fichas": 0,
+   "estado_da_arte": 0,
+   "homologadas_doc": 0,
+   "auditoria_externa_arquivos": 0,
+   "auditoria_externa_exemplos": []
+  },
+  {
+   "frente": "MTCC",
+   "estado": "EM_SEMENTE",
+   "gavetas": [],
+   "fichas": 0,
+   "estado_da_arte": 0,
+   "homologadas_doc": 0,
+   "auditoria_externa_arquivos": 0,
+   "auditoria_externa_exemplos": []
+  },
+  {
+   "frente": "ORCID-ZENODO-R1",
+   "estado": "ABERTA",
+   "gavetas": [
+    "visao-do-autor"
+   ],
+   "fichas": 0,
+   "estado_da_arte": 13,
+   "homologadas_doc": 0,
+   "auditoria_externa_arquivos": 1,
+   "auditoria_externa_exemplos": [
+    "docs/analyses/visao-do-autor/auditoria_sol_r1/MANIFESTO_AUDITORIA_SOL_VISAO_DO_AUTOR_R1.json"
+   ]
+  },
+  {
+   "frente": "POVOS-INDIGENAS",
+   "estado": "ABERTA",
+   "gavetas": [
+    "povos-indigenas"
+   ],
+   "fichas": 43,
+   "estado_da_arte": 0,
+   "homologadas_doc": 0,
+   "auditoria_externa_arquivos": 0,
+   "auditoria_externa_exemplos": []
+  },
+  {
+   "frente": "PU-CHIERICE",
+   "estado": "ABSORVIDA",
+   "gavetas": [],
+   "fichas": 0,
+   "estado_da_arte": 0,
+   "homologadas_doc": 0,
+   "auditoria_externa_arquivos": 0,
+   "auditoria_externa_exemplos": []
+  },
+  {
+   "frente": "PU-ESPUMA-COLMO",
+   "estado": "ABSORVIDA",
+   "gavetas": [],
+   "fichas": 0,
+   "estado_da_arte": 0,
+   "homologadas_doc": 0,
+   "auditoria_externa_arquivos": 0,
+   "auditoria_externa_exemplos": []
+  },
+  {
+   "frente": "PU-VEGETAL",
+   "estado": "ABERTA",
+   "gavetas": [
+    "pu-vegetal"
+   ],
+   "fichas": 33,
+   "estado_da_arte": 5,
+   "homologadas_doc": 2,
+   "auditoria_externa_arquivos": 0,
+   "auditoria_externa_exemplos": []
+  },
+  {
+   "frente": "REFORMA-AGRARIA",
+   "estado": "ABERTA",
+   "gavetas": [
+    "reforma-agraria-agrofloresta"
+   ],
+   "fichas": 118,
+   "estado_da_arte": 4,
+   "homologadas_doc": 0,
+   "auditoria_externa_arquivos": 0,
+   "auditoria_externa_exemplos": []
+  },
+  {
+   "frente": "REGENCIA",
+   "estado": "ABERTA",
+   "gavetas": [],
+   "fichas": 0,
+   "estado_da_arte": 0,
+   "homologadas_doc": 0,
+   "auditoria_externa_arquivos": 0,
+   "auditoria_externa_exemplos": []
+  },
+  {
+   "frente": "SANEAMENTO",
+   "estado": "ABERTA",
+   "gavetas": [
+    "saneamento"
+   ],
+   "fichas": 37,
+   "estado_da_arte": 0,
+   "homologadas_doc": 0,
+   "auditoria_externa_arquivos": 0,
+   "auditoria_externa_exemplos": []
+  },
+  {
+   "frente": "SENTINELA-EDITAIS",
+   "estado": "(sem campo)",
+   "gavetas": [],
+   "fichas": 0,
+   "estado_da_arte": 0,
+   "homologadas_doc": 0,
+   "auditoria_externa_arquivos": 0,
+   "auditoria_externa_exemplos": []
+  },
+  {
+   "frente": "SOBERANIA-SOCIAL",
+   "estado": "EM_SEMENTE",
+   "gavetas": [
+    "soberania-social",
+    "fundamentos"
+   ],
+   "fichas": 71,
+   "estado_da_arte": 6,
+   "homologadas_doc": 6,
+   "auditoria_externa_arquivos": 4,
+   "auditoria_externa_exemplos": [
+    "docs/analyses/soberania-social/auditoria_sol_r1/BRIEF_SOL_R1.md",
+    "docs/analyses/soberania-social/auditoria_sol_r1/MANIFESTO_AUDITORIA_SOL_R1.json",
+    "docs/analyses/soberania-social/auditoria_sol_r1/RESPOSTA_SOL_R1.md"
+   ]
+  },
+  {
+   "frente": "TESTE-GAVETA-BOA",
+   "estado": "CANCELADA",
+   "gavetas": [],
+   "fichas": 0,
+   "estado_da_arte": 0,
+   "homologadas_doc": 0,
+   "auditoria_externa_arquivos": 0,
+   "auditoria_externa_exemplos": []
+  },
+  {
+   "frente": "TRATAMENTOS-NATURAIS",
+   "estado": "ABERTA",
+   "gavetas": [
+    "tratamentos-naturais"
+   ],
+   "fichas": 0,
+   "estado_da_arte": 1,
+   "homologadas_doc": 0,
+   "auditoria_externa_arquivos": 0,
+   "auditoria_externa_exemplos": []
+  }
+ ]
+}
