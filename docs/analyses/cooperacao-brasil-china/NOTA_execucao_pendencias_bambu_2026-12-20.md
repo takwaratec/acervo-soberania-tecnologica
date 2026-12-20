@@ -23,7 +23,9 @@ precisa ser melhor esclarecido.»
 
 ## 1. Convênio MCTI–Acre 813086/2014 (CVT Bambu)
 
-**Fato, no Transferegov (consulta pública, instrumento 813086, acesso livre):**
+**Fato, no Transferegov (consulta pública, instrumento 813086, acesso livre; texto da página
+capturado em `evidencia_web/texto_transferegov_dadosproposta.txt` e print em
+`evidencia_web/transferegov_813086_resgate_screenshot_2026-12-20.png`, 20/12/2026):**
 
 - Objeto: «Implantar um CVT para apoio ao desenvolvimento tecnológico da cadeia produtiva de bambu no
   Estado do Acre». Proponente: Secretaria de Estado de Indústria, Ciência e Tecnologia (SEICT/AC), CNPJ
@@ -54,7 +56,8 @@ upload 25/09/2026, anexo à prestação de contas):**
   etapas que não foram executadas foram devidamente restituídos, sendo os respectivos valores
   contemplados na devolução dos saldos remanescentes da execução do instrumento.»
 
-**Fato, na aba «Resgate Total Aplic.» da prestação de contas:**
+**Fato, na aba «Resgate Total Aplic.» da prestação de contas (texto capturado em
+`evidencia_web/texto_resgate_total_aplic.txt`, 20/12/2026):**
 
 - Resgate de saldo da aplicação: data da solicitação 31/08/2026; situação **«Resgatado»**; data do resgate
   05/09/2026; **valor resgatado R$ 2.016.580,41**.
@@ -87,8 +90,8 @@ conclusão.**
 Gestão, no valor de 3 milhões de reais, para promover a inovação na cadeia produtiva do bambu».
 
 **Fato, na lista oficial de projetos Embrapii (Relação de Projetos Embrapii, jan/2026, 693 pp.):** os
-projetos com «bambu» no título são de empresas e Unidades Embrapii, em dez/seis páginas distintas, entre
-elas: «Sistema Construtivo em Bambu Laminado Colado (BLC) para Edificações de Alta Eficiência
+projetos com «bambu» aparecem em 11 páginas (365, 593, 648, 651, 653, 654, 658, 660, 661, 662, 665), todas
+com título, empresa e Unidade EMBRAPII na mesma linha de tabela, entre elas: «Sistema Construtivo em Bambu Laminado Colado (BLC) para Edificações de Alta Eficiência
 Energética» (TETRIS Construção Inteligente LTDA, IF-FLU), «BAMBUCRETO: elementos estruturais sustentáveis
 para construções residenciais» (WF Gestão de Projetos e Obras LTDA, SENAI-ISI Engenharia de Estruturas),
 «Bambu UFV» (Westrock, Celulose, Papel e Embalagens LTDA, UFV-Fibras Florestais), «Bambu na indústria
