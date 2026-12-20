@@ -2,7 +2,7 @@
 tipo_documental: ficha-cientifica
 estado_documental: em-revisao-documental
 fonte_primaria: "documento integral conferido (documento sem paginação (HTML/planilha); 1 âncoras verificadas por correspondência textual)"
-titulo: "Projeto de manejo de bambu em Holambra-SP — proposta"
+titulo: "Projeto de manejo de bambu na macrorregião de Campinas a partir do CEA Flor e do modelo cooperativo de Holambra-SP — proposta"
 autores:
   - "Takwara, F."
 ano: null
@@ -30,7 +30,7 @@ eixo: "06-bambu-exotico-e-nativo"
 
 # Projeto de manejo de bambu em Holambra-SP — proposta
 
-> **Síntese:** A proposta do projeto de Holambra-SP afirma que o interior paulista enfrenta problema de espécies invasoras de bambu, nomeando Phyllostachys aurea e P. edulis. É documento de projeto, e não medição: não há, nele, dado de área infestada.
+> **Síntese:** A proposta do projeto usa **Holambra-SP não como lugar da infestação** (Holambra não tem bambu nem história com bambu), mas como **ponto de escoamento e de modelo**: o espaço ocioso do CEA Flor (Ceaflor), o "ceasa das flores" (flores, plantas ornamentais, jardinagem, paisagismo, decoração — quiosques que vendem bambu importado da Tailândia, Indonésia e China) e o modelo cooperativista dos produtores de flores, para fomentar, na **macrorregião de Campinas** (Mogi Mirim, Mogi Guaçu, Louveira, Tatuí e entorno), o manejo de bambu invasor (Phyllostachys aurea e P. edulis) como serviço florestal e frente de escoamento de matéria-prima tratada. Os relatos sobre os municípios vêm de fontes citadas no projeto e não declaradas, **a checar**. É documento de projeto, e não medição: não há, nele, dado de área infestada.
 
 ## 1. Dados gerais
 
@@ -54,7 +54,7 @@ eixo: "06-bambu-exotico-e-nativo"
 
 > Phyllostachys aurea (Bambu-dourado ou Cana-da-Índia) e Phyllostachys edulis (Bambu-mossô ou Bambu japonês), que se alastram em propriedades rurais e áreas públicas, tornando-se um grave problema
 
-**O que isso sustenta:** A proposta do projeto de Holambra-SP afirma que o interior paulista enfrenta problema de espécies invasoras de bambu, nomeando Phyllostachys aurea e P. edulis. É documento de projeto, e não medição: não há, nele, dado de área infestada.
+**O que isso sustenta:** A proposta do projeto afirma que o interior paulista enfrenta problema de espécies invasoras de bambu, nomeando Phyllostachys aurea e P. edulis, e anuncia o programa a partir de Holambra-SP (CEA Flor + modelo cooperativo) para a macrorregião de Campinas. É documento de projeto, e não medição: não há, nele, dado de área infestada.
 
 | Conferência | |
 |---|---|
@@ -67,5 +67,7 @@ eixo: "06-bambu-exotico-e-nativo"
 - A ficha reproduz **o que o documento diz**, com âncora e página; não endossa a conclusão do autor.
 - **Não há hectare medido** nesta fonte, salvo onde o texto acima disser explicitamente o contrário.
 - **Licença:** nao declarada (texto autoral privado). Por isso a ficha publica metadado e síntese, não a reprodução integral do texto.
-- Fontes citadas dentro do documento **não foram verificadas** nesta ficha.
+- Fontes citadas dentro do documento **não foram verificadas** nesta ficha; os relatos sobre Mogi Mirim, Mogi Guaçu, Louveira e Tatuí (parque e plano de macrodrenagem) são de terceiros e **precisam ser checados de novo**.
+- Holambra **não** é apresentada como lugar de bambu: no documento e nesta ficha, Holambra é o CEA Flor e o modelo cooperativo; a infestação relatada é da macrorregião de Campinas.
+- A técnica de tratamento (forno ecológico de vapor saturado com pirólise) é agenda de pesquisa à parte e não invalida o arranjo cooperativo para entrega de matéria-prima num centro de distribuição com infraestrutura e histórico documentado.
 

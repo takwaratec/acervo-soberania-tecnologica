@@ -7,15 +7,15 @@
  "objeto": {
   "arquivo": "docs/analyses/bambu-exotico-e-nativo/estado-da-arte.md",
   "copia_no_pacote": "material/PUBLICADO_prosa.md",
-  "sha256": "b71a8fb30c4b89a0a165e598bf8b9e06154039ad14a625e2a0547e2d7e29aff5",
-  "bytes": 43630,
+  "sha256": "c26cfdca5e2295f1968b8f1395ce9c8d7d436e1939aa320c9d28a16ddef5c43f",
+  "bytes": 45612,
   "e_o_objeto": true
  },
  "derivado": {
   "arquivo": "docs/analyses/bambu-exotico-e-nativo/estado-da-arte.html",
   "copia_no_pacote": "material/PUBLICADO_leitura.html",
-  "sha256": "98aeee999b4490ad7f7929fd17010d1cdd0bb69791127091de2e634bcf74747a",
-  "bytes": 52316,
+  "sha256": "b0dec7ba01a34c189a889718156541ee4833baf22ee1831906a64d791ff7ef0f",
+  "bytes": 54422,
   "e_o_objeto": false
  },
  "material_de_consulta": [
@@ -41,13 +41,13 @@
   },
   {
    "arquivo": "material/PUBLICADO_leitura.html",
-   "bytes": 52316,
-   "sha256": "98aeee999b4490ad7f7929fd17010d1cdd0bb69791127091de2e634bcf74747a"
+   "bytes": 54422,
+   "sha256": "b0dec7ba01a34c189a889718156541ee4833baf22ee1831906a64d791ff7ef0f"
   },
   {
    "arquivo": "material/PUBLICADO_prosa.md",
-   "bytes": 43630,
-   "sha256": "b71a8fb30c4b89a0a165e598bf8b9e06154039ad14a625e2a0547e2d7e29aff5"
+   "bytes": 45612,
+   "sha256": "c26cfdca5e2295f1968b8f1395ce9c8d7d436e1939aa320c9d28a16ddef5c43f"
   },
   {
    "arquivo": "material/conferir_pagina_custodiada_20261218.py",
@@ -101,8 +101,8 @@
   },
   {
    "arquivo": "material/fichas/holambra.md",
-   "bytes": 3159,
-   "sha256": "b65eacf955a51bfe4f3188e767bb17e2ea6cc603e73e2cea5fa3495ee0284d26"
+   "bytes": 4519,
+   "sha256": "f4e7275984685de3d57a7decde6224b33e81d6a5c39973d35ecef91964e33530"
   },
   {
    "arquivo": "material/fichas/iap-pr-portaria-59-2015-execucao.md",
