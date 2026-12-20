@@ -68,7 +68,7 @@ trazidas para a Etiópia por projeto de governo e por projeto de energia/INBAR. 
 | Conferência | |
 |---|---|
 | âncora inicial | `introduced twenty-three bamboo species to Ethiopia` |
-| âncora final | `This study assessed the growth` |
+| âncora final | `introduced twenty-three bamboo species to Ethiopia` |
 | método | correspondencia_textual |
 
 ### 2.2 o desempenho varia entre as cinco exóticas — e é medido
@@ -99,7 +99,7 @@ para o distrito estudado e áreas similares. Não generaliza para a Etiópia nem
 | Conferência | |
 |---|---|
 | âncora inicial | `D. asper and D. hamiltonii had superior growth and biomass production` |
-| âncora final | `enhance the livelihoods of the communities` |
+| âncora final | `other similar areas` |
 | método | correspondencia_textual |
 
 ## 3. Limites desta ficha
