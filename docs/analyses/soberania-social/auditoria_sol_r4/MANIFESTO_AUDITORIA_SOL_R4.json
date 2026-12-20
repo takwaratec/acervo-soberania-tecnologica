@@ -57,6 +57,11 @@
    "sha256": "6634a7a19db4db1ec5fdde87383d74fabeff1b57b3ce00fdd5fdebea89816e7e"
   },
   {
+   "arq": "estado-da-arte-regulamentacao-lei-bambu.md",
+   "bytes": 42869,
+   "sha256": "5dc11ac065509d5113c77b185a5133108c0efc57ac65230f8b61e87b4c01b82a"
+  },
+  {
    "arq": "gerar_html_estado_da_arte_soberania.py",
    "bytes": 10703,
    "sha256": "a2542685551d2143d7c82e3ac219f86dfe5199bec46fe6201af925aed3e9023d"
@@ -80,6 +85,96 @@
    "arq": "fontes-web-20261220/unb-historia-20261220.md",
    "bytes": 8006,
    "sha256": "00d728e4fdbe19f53aba9880c00e32d03b400251a4dfac4443146c9d20be08ef"
+  },
+  {
+   "arq": "auditoria_v13_teco/PARECER_TECO_V13_R1.md",
+   "bytes": 3813,
+   "sha256": "df6ad48f513967907c4aadae4ecee46f67fc5c3c7d2433e5c76e5a22faa7d938"
+  },
+  {
+   "arq": "auditoria_v13_teco/PARECER_TECO_V13_R10.md",
+   "bytes": 4691,
+   "sha256": "78ffcb25b955bd60af05e7ccde7c9cf5046c101eba70bcf2cd7c9d2342eeea6a"
+  },
+  {
+   "arq": "auditoria_v13_teco/PARECER_TECO_V13_R11.md",
+   "bytes": 3626,
+   "sha256": "f7771340f4e5dd9d708cfc5d9a5e965d9a4cfe8dda9bb2f1ce020b542807b7bb"
+  },
+  {
+   "arq": "auditoria_v13_teco/PARECER_TECO_V13_R12.md",
+   "bytes": 3646,
+   "sha256": "21f3eba1ca98c7def0a958b372f4b92c85414ab522994f0511c08f7167c61f7d"
+  },
+  {
+   "arq": "auditoria_v13_teco/PARECER_TECO_V13_R13.md",
+   "bytes": 3052,
+   "sha256": "01caf641b1a2e9104480e7a3201ce6a1ceec01f543a2da1b57b2c04528fc6cf6"
+  },
+  {
+   "arq": "auditoria_v13_teco/PARECER_TECO_V13_R14.md",
+   "bytes": 2940,
+   "sha256": "926b787c53716e64e5e6397ff162eb24c12115fbe02cbfc78ccd491660de49f7"
+  },
+  {
+   "arq": "auditoria_v13_teco/PARECER_TECO_V13_R15.md",
+   "bytes": 3688,
+   "sha256": "10fa348f12365e97d16526299ab1f076be1ce2db5edebe33497e062b70760ea4"
+  },
+  {
+   "arq": "auditoria_v13_teco/PARECER_TECO_V13_R16.md",
+   "bytes": 2759,
+   "sha256": "920a1d17206206f1689675985118788419e012ef925db6b4894e2b7d1a57729e"
+  },
+  {
+   "arq": "auditoria_v13_teco/PARECER_TECO_V13_R17.md",
+   "bytes": 3303,
+   "sha256": "bb57f2167e2697f034d7b5c642a9a937d0496418f281548e26521bce43761d0f"
+  },
+  {
+   "arq": "auditoria_v13_teco/PARECER_TECO_V13_R18.md",
+   "bytes": 2699,
+   "sha256": "031d372e83425b1b8c736997b2b9e33603091f3d41f0660e10ddf4272e91769b"
+  },
+  {
+   "arq": "auditoria_v13_teco/PARECER_TECO_V13_R2.md",
+   "bytes": 4444,
+   "sha256": "8371a41ea33dec4173419f912b2e36175b7a60bb9c136e436cb2738fba7c2cec"
+  },
+  {
+   "arq": "auditoria_v13_teco/PARECER_TECO_V13_R3.md",
+   "bytes": 3706,
+   "sha256": "803122cd85d1ce22663bce49bda57e9b1908260e02c49564ccc42da8f8c97269"
+  },
+  {
+   "arq": "auditoria_v13_teco/PARECER_TECO_V13_R4.md",
+   "bytes": 3663,
+   "sha256": "7d6bdf9560f0c79606bb31b4aea146a79ad13d0ee0c4d365ef139aaf69f20ea6"
+  },
+  {
+   "arq": "auditoria_v13_teco/PARECER_TECO_V13_R5.md",
+   "bytes": 3492,
+   "sha256": "9c85a423a8341a85deeb880c41cd073c6b0b4559c865dc274897f59e53e2120f"
+  },
+  {
+   "arq": "auditoria_v13_teco/PARECER_TECO_V13_R6.md",
+   "bytes": 4468,
+   "sha256": "60f39c0939bdfc18624041292ae8058eab057a1e1a11102e23c3a6c7f53cd065"
+  },
+  {
+   "arq": "auditoria_v13_teco/PARECER_TECO_V13_R7.md",
+   "bytes": 3795,
+   "sha256": "68323b8c6983378b1fe382068d0a8bd210340f289bf609649185b2b565244534"
+  },
+  {
+   "arq": "auditoria_v13_teco/PARECER_TECO_V13_R8.md",
+   "bytes": 3479,
+   "sha256": "2d7cd51f00112de2e358f0b5cbaa8f56e8e9c7714280f32c8bc11f55c9a2213f"
+  },
+  {
+   "arq": "auditoria_v13_teco/PARECER_TECO_V13_R9.md",
+   "bytes": 3029,
+   "sha256": "b0e7033cfe2e97cb93f10a8603ef5ff5a7fa509cf0419dfd6207a888687f8aaa"
   },
   {
    "arq": "fichas/abreu-2025-benchmarking-construtibilidade-his.md",
@@ -302,7 +397,7 @@
    "sha256": "7d4d698a98327dfe9349a7a74d51a60cefa2bd330c487a81512a6bbc73cd42a4"
   }
  ],
- "total_material": 56,
+ "total_material": 75,
  "rodadas_anteriores": {
   "R1": "2026-12-16, 72.085 B 97eb4c04, CORRIGIR_ANTES (F01-F10 corrigidos)",
   "R2": "2026-12-16, 76.050 B 59610a72, reauditoria sem parecer registrado no repo",

@@ -27,13 +27,14 @@ liberdade para reformulação, revisões, adequação de texto, diagramação e 
   no material; contém o mesmo HTML.
 - Gerador determinístico copiado em `material/gerar_html_estado_da_arte_soberania.py`.
 
-## Material de consulta (no pacote, 56 arquivos, 1.644.105 B)
+## Material de consulta (no pacote, 75 arquivos, 1.751.267 B)
 
 - `material/fichas/*.md` — 44 fichas: as 41 da R3 mais as três novas de 20/12/2026
   (UnB História, UnB Notícias 2017, Jornal da Unicamp 2026);
 - `material/fontes-web-20261220/*.md` — texto das três capturas web novas;
 - `material/biografias-dos-autores-fontes.md` — fontes e hashes das capturas;
-- `material/AUDITORIA_TECO_V13.md` — auditoria interna Teco/Luna da v13 (18 rodadas, R18 OK);
+- `material/AUDITORIA_TECO_V13.md` e `material/auditoria_v13_teco/` (18 pareceres) — auditoria interna Teco/Luna da v13 (18 rodadas, R18 OK);
+- `material/estado-da-arte-regulamentacao-lei-bambu.md` — fonte da situação "sem decreto";
 - `material/MANIFESTO_FONTES_SOL.json` — 46 PDFs em custódia privada (sha256, ficha, gaveta);
 - `material/CONFERENCIA_DE_CUSTODIA_20261218.md` — conferência de custódia (46 de 46);
 - `material/REVISITA_FRENTES_20261218.md` — estado medido das gavetas citadas;
@@ -63,5 +64,5 @@ liberdade para reformulação, revisões, adequação de texto, diagramação e 
 
 ## Auditoria interna da v13 (Teco/Luna)
 
-18 rodadas — `auditoria_v13_teco/` na gaveta: R1–R17 `CORRIGIR_ANTES`, **R18 `OK`** (V1–V5
-todos OK). O resumo está em `material/AUDITORIA_TECO_V13.md`.
+18 rodadas — `auditoria_v13_teco/` copiada para `material/auditoria_v13_teco/`: R1–R17
+`CORRIGIR_ANTES`, **R18 `OK`** (V1–V5 todos OK). O resumo está em `material/AUDITORIA_TECO_V13.md`.

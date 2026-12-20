@@ -69,7 +69,7 @@ Derivado HTML: `ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V13.html` — 93.371 B, sha256
    `material/fichas/ficha-unb-historia.md`, `ficha-unb-darcy-ribeiro-noticia.md`,
    `ficha-morin-unicamp-obito.md`.
 6. **Auditoria interna Teco da v13**: 18 rodadas, R18 `OK`, registro em
-   `material/AUDITORIA_TECO_V13.md`; os 18 pareceres estão na gaveta (`auditoria_v13_teco/`).
+   `material/AUDITORIA_TECO_V13.md`; os 18 pareceres estão em `material/auditoria_v13_teco/`.
 7. **Mapa de licenças e dados**: `material/biografias-dos-autores-fontes.md` registra as
    fontes e os hashes das capturas.
 
@@ -109,7 +109,7 @@ destinação (Almanakê Aquara), e o que não deve ser incorporado agora.
 | custódia e o que é de outras gavetas | `material/CONFERENCIA_DE_CUSTODIA_20261218.md`, `material/REVISITA_FRENTES_20261218.md`, `material/MANIFESTO_FONTES_SOL.json` (46 PDFs com sha256) |
 | fontes web novas | `material/fontes-web-20261220/` e as 3 fichas novas |
 | auditoria interna Teco | `material/AUDITORIA_TECO_V13.md` |
-| fonte da situação da lei | `docs/analyses/regulamentacao-lei-bambu/estado-da-arte-regulamentacao-lei-bambu.md` |
+| fonte da situação da lei | `material/estado-da-arte-regulamentacao-lei-bambu.md` |
 
 ## O que este pacote é e o que não é (limites que NÃO devem ser lidos como falha)
 
