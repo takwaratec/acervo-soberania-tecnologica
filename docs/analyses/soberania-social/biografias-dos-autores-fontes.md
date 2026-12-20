@@ -25,7 +25,7 @@ nos parágrafos «Quem são os autores deste texto». Antes desta custódia, o t
 |---|---|---|---|
 | furtado.html | CPDOC/FGV, verbete CELSO MONTEIRO FURTADO | aff25384e116b323 | «superint. Sudene 1959-1964; min. Planej. 1962-1963; min. Cultura 1986-1988» |
 | florestan.html | CPDOC/FGV, verbete FERNANDES, FLORESTAN | 2a0a3cd212839b48 | «const. 1987-1988; dep. fed. SP 1987-1994» |
-| darcy.html | Fundação Darcy Ribeiro, cronologia | 58d2478551d53ba4 | ministro da Educação 1962-1963; vice-governador RJ 1983/1986; senador 1990, mandato 1991-1997 |
+| darcy.html | Fundação Darcy Ribeiro, cronologia | 58d2478551d53ba4 | «1959: encarregado de planejar a Universidade de Brasília; 1961: primeiro reitor; ministro da Educação 1962-1963; vice-governador RJ 1983/1986; senador 1990, mandato 1991-1997» |
 | maricato.html | erminiamaricato.wordpress.com, linha do tempo | 7538ee4fbf6c3dd1 | Secretária de Habitação e Desenvolvimento Urbano de São Paulo 1989-1992; Secretária-Executiva do Ministério das Cidades 2003-2005 |
 | milton.html | miltontosantos.com.br, biografia | 3aad11dec4df3bcb | sai do Brasil em 1964; retorna em 1977; Prêmio Vautrin Lud em 1994 |
 
