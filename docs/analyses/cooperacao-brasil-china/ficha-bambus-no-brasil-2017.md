@@ -59,14 +59,22 @@ instância; os números de capítulos são medições individuais dos autores.
 ## 6. Principais achados (com página)
 
 - A obra declara-se «parte integrante das atividades previstas no referido Projeto» (p. 7), o projeto
-  MCTI–MOST coordenado pela Embrapa Acre.
+  MCTI–MOST coordenado pela Embrapa Acre. A página de créditos (p. 4) nomeia as instituições
+  executoras: «que tem como instituições executoras a Embrapa e a CAF (Chinese Academy of Forestry),
+  respectivamente» — duas instituições, uma de cada país, sem descrição de tarefa.
 - O agradecimento financeiro nomeia dois processos: CNPq 459218/2013-1 e Embrapa 04.15.00.008 (p. 5).
 - Os 41 capítulos estão distribuídos em três partes (p. 9): biologia e conservação, desenvolvimento e
   produção, usos industriais.
-- **A China aparece 52 vezes no texto e nenhuma delas como cooperação bilateral**: as menções são
-  referência bibliográfica (Academia Sinica, Zhejiang Agriculture and Forestry University, Zhou 2003,
-  China National Bamboo Research Center) e comparação de literatura. Não há capítulo binacional nem
-  autoria chinesa nos créditos de abertura.
+- **A China aparece 52 vezes no texto**: 32 em referência bibliográfica ou afiliação de autor citado
+  (Academia Sinica, Zhejiang Agriculture and Forestry University, China National Bamboo Research
+  Center, 4 fóruns) e 20 em texto corrido de contexto (a China como produtora, mercado ou origem de
+  material: «Hoje, no mundo, a China é o grande produtor de bambu industrializado», p. 299; «o
+  primeiro painel de bambu foi produzido na China em 1940», p. 584; «a China teve, em 2007, uma
+  participação de US$ 5,5 bilhões no mercado mundial», p. 584). As menções ao Memorando estão
+  nos créditos (p. 4) e no prefácio (p. 7), declarando o vínculo e as instituições executoras, e numa
+  frase de passagem no capítulo de usos industriais, «em 2011, houve a assinatura de um memorando de
+  entendimento entre os governos de Brasil e China sobre a planta» (p. 445). **Nenhuma delas descreve cooperação bilateral
+  em ação, e não há capítulo binacional nem autoria chinesa nos créditos de abertura.**
 - Um capítulo da coletânea (Almeida, fólio 439) já foi fichado pela frente de bambu estrutural: mede
   aproveitamento de colmo de 31,34% em volume e 72% em peças, e cita o adesivo estrutural importado da
   Alemanha — dado novo, mas não de origem bilateral.
@@ -84,25 +92,34 @@ instância; os números de capítulos são medições individuais dos autores.
 
 ## 8. O que a ficha permite e o que não permite
 
-**Permite:** afirmar que a entrega documentada do projeto MCTI–MOST/Embrapa Acre é uma coletânea de 41
-capítulos de autores brasileiros, sem capítulo binacional, com o projeto nomeado e com dois processos de
-financiamento indicados; e que, na varredura, a China aparece só como literatura.
+**Permite:** afirmar que o projeto MCTI–MOST/Embrapa Acre declara esta coletânea de 41 capítulos como
+parte integrante de suas atividades (p. 7), com dois processos de financiamento nomeados (p. 5), sem
+capítulo binacional nem co-autoria chinesa; e que, na varredura, a China aparece 52 vezes, em
+bibliografia e em texto corrido de contexto, nunca como relato de cooperação bilateral.
 
-**Não permite:** afirmar que houve cooperação científica bilateral no livro, que houve capítulo chinês ou
-co-autoria chinesa, nem que os R$ 1 milhão foram desembolsados. Também não permite avaliar o mérito
-científico dos capítulos — a ficha não os revisou.
+**Não permite:** afirmar que os R$ 1 milhão previstos foram desembolsados, que o valor financiou esta
+publicação, nem qual foi o custo da obra. O livro declara vínculo com o projeto, não valor. Também não
+permite avaliar o mérito científico dos capítulos — a ficha não os revisou.
 
 ## 9. Inserção e relações
 
-É a **entrega de saída** do projeto de bambu do Memorando: o que o dinheiro previsto comprou, ao menos o
-que o próprio projeto declara como seu. Responde à pergunta sobre o destino dos R$ 1 milhão previstos:
-a publicação. A pergunta que fica é a do valor — desembolso e volume de produção.
+É a **entrega declarada como integrante** do projeto de bambu do Memorando (p. 7): a coletânea que o
+próprio projeto nomeia como sua. Responde à pergunta sobre o que o projeto declarou produzir no
+período; **não** responde à pergunta sobre o destino dos R$ 1 milhão previstos, porque a fonte não
+liga o valor à obra. O PPA 2013 (p. 75) registra «recursos previstos da ordem de R$ 1 milhão»; o livro
+registra, no agradecimento (p. 5), CNPq 459218/2013-1 e Embrapa SEG 04.15.00.008.00.00 — dois
+processos, sem valores. A ligação entre valor previsto e publicação permanece **aberta e explícita**,
+não demonstrada.
 
 ## Nota de régua
 
 - Citações literais em «» com página do PDF.
 - `doi: sem-doi-registrado`; ISBN lido na p. 5.
-- As menções a China foram contadas por script (52 ocorrências), não a olho.
+- As menções a China foram contadas por script (52 ocorrências) e classificadas em duas classes por
+  script, conferidas por leitura: (1) referência bibliográfica ou afiliação de autor citado — a janela
+  de ±120 caracteres em torno da ocorrência contém `et al`, ano entre parênteses, `v. N` ou `p. N` —
+  são 32; (2) texto corrido de contexto — as demais — são 20 (p. 4, 7, 231, 299, 370, 374, 396, 397,
+  444, 445, 530, 544, 584).
 
 ## Registro do motor (MTCC R38)
 
