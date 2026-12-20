@@ -16,7 +16,7 @@ declaracao_ia: "registro da busca, dos downloads e da conferencia de hash do pro
 
 Pedido do titular em 18/12/2026. Depois das [custódias das 36 fichas](CUSTODIA_FICHAS_20261218.md)
 e dos [recortes web + Marinho](CUSTODIA_WEB_E_MARINHO_20261218.md), o que restava **sem cópia local**
-era a lista de fontes citadas no [capítulo da mamona](CAPITULO_MAMONA_GRAXAS_COMBUSTIVEL_RICINA_20261216.md)
+era a lista de fontes citadas no [capítulo da mamona](../mamona-agroenergia/CAPITULO_MAMONA_GRAXAS_COMBUSTIVEL_RICINA_20261216.md)
 §8 e nas §3–§5 (graxa, combustível, mercado, lamparina). Foram procuradas uma a uma.
 
 **Não é homologação.** Custódia é a cópia do que o endereço devolveu em 18/12/2026; o status das

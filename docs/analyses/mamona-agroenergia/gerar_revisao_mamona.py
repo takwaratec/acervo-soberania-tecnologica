@@ -1,15 +1,15 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-REVISÃO EM HTML do capítulo da mamona (gaveta pu-vegetal), no molde editorial da casa.
+REVISÃO EM HTML do capítulo da mamona (gaveta mamona-agroenergia), no molde editorial da casa.
 
-Fonte única: docs/analyses/pu-vegetal/CAPITULO_MAMONA_GRAXAS_COMBUSTIVEL_RICINA_20261216.md
+Fonte única: docs/analyses/mamona-agroenergia/CAPITULO_MAMONA_GRAXAS_COMBUSTIVEL_RICINA_20261216.md
 Molde (CSS): docs/analyses/cupulas-geodesicas/estado-da-arte.html
 Conversor:   docs/analyses/bambu-tratamento/gerar_previa_tratamento.py (P.md, P.frontmatter, P.slug)
-Saída:       docs/analyses/pu-vegetal/REVISAO_capitulo-mamona.html
+Saída:       docs/analyses/mamona-agroenergia/REVISAO_capitulo-mamona.html
 
 Uso:
-  python3 docs/analyses/pu-vegetal/gerar_revisao_mamona.py
+  python3 docs/analyses/mamona-agroenergia/gerar_revisao_mamona.py
 """
 import html as H
 import os
@@ -21,7 +21,7 @@ sys.path.insert(0, os.path.join(HERE, "..", "bambu-tratamento"))
 import gerar_previa_tratamento as P  # noqa: E402
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.dirname(HERE)))
-GAVETA = os.path.join(RAIZ, "docs", "analyses", "pu-vegetal")
+GAVETA = os.path.join(RAIZ, "docs", "analyses", "mamona-agroenergia")
 FONTE = os.path.join(GAVETA, "CAPITULO_MAMONA_GRAXAS_COMBUSTIVEL_RICINA_20261216.md")
 MOLDE = os.path.join(RAIZ, "docs", "analyses", "cupulas-geodesicas", "estado-da-arte.html")
 SAIDA = os.path.join(GAVETA, "REVISAO_capitulo-mamona.html")
@@ -71,7 +71,9 @@ def tabela_rolavel(html):
 def montar():
     bruto = open(FONTE, encoding="utf-8").read()
     fm, corpo = P.frontmatter(bruto)
-    refs = P.refmap(corpo)
+    # 17/12/2026: o conversor da casa (gerar_previa_tratamento) passou a citaçao ABNT autor-data;
+    # refmap() saiu da API e entrou bibliografia(). O capítulo já está em autor-data.
+    refs = P.bibliografia(corpo) if hasattr(P, "bibliografia") else None
 
     molde = open(MOLDE, encoding="utf-8").read()
     m = re.search(r"<style>(.*?)</style>", molde, re.S)
@@ -128,13 +130,13 @@ footer {{ font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; fo
 {chr(10).join(nav)}
 </nav>
 <main>
-<p class="kicker">Revisão · PU-VEGETAL · 16 de dezembro de 2026</p>
+<p class="kicker">Revisão · MAMONA-AGROENERGIA · 16 de dezembro de 2026</p>
 <h1 id="abertura">{H.escape(titulo)}</h1>
 <div class="chips"><span>{n_sec} seções</span><span>{n_tabelas} tabelas</span><span>{n_palavras} palavras</span><span>texto em revisão documental</span></div>
 <div class="lead">{tabela_rolavel(P.md(pre, refs))}</div>
 {chr(10).join(html_corpo)}
 <footer>
-<p>Texto em revisão documental, não homologado. Fonte canônica: <code>docs/analyses/pu-vegetal/CAPITULO_MAMONA_GRAXAS_COMBUSTIVEL_RICINA_20261216.md</code>.
+<p>Texto em revisão documental, não homologado. Fonte canônica: <code>docs/analyses/mamona-agroenergia/CAPITULO_MAMONA_GRAXAS_COMBUSTIVEL_RICINA_20261216.md</code>.
 Preparado por Fabio F. Resck com assistência documental de agente de IA, sujeito a revisão humana.</p>
 </footer>
 </main></div>
