@@ -64,3 +64,10 @@ integrais. Foi o que se fez: nenhuma roda de sete rodadas, uma só verificação
   curatorial e interpretação autoral. Nenhuma obra nova entrou na bibliografia.
 - O parecer aponta que o procedimento de 18 rodadas Teco foi desproporcional para 816 palavras
   acrescentadas; a recomendação aceita é: um acatamento dirigido, sem nova sequência.
+
+## Verificação dirigida (Teco/Luna)
+
+Uma verificação, duas leituras da mesma cópia (sem `.git`), em `auditoria_teco/PARECER_ACATAMENTO_SOL_R4_T1.md`
+e `_T2.md`: A1–A4 `OK` nas duas; a T1 marcou A5 `PROBLEMA` só porque o brief pedia comparar com
+uma «v13 merged» ausente da cópia; o item foi reescrito para o que a cópia prova e a T2 deu
+**`VEREDITO: OK`, nenhum achado novo**. Sem nova sequência de auditoria, como o Sol recomendou.
