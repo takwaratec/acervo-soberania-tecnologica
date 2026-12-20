@@ -15,9 +15,9 @@ temos um levantamento de carbono sim.»** No mesmo dia, o soberano decidiu que a
 existir no mapa: o acervo *Advances in Bamboo Science* (254 PDFs) é **fonte** de material das gavetas temáticas,
 não frente própria.
 
-> **Estado.** Gaveta aberta e vazia de fichas próprias. O que ela contém nesta data são os instrumentos de
-> abertura: o recorte medido do corpus candidato, a conferência de custódia e a fila de busca externa. Nada aqui
-> foi homologado; a gaveta continua `em-revisao-documental`.
+> **Estado.** Gaveta aberta em 20/12/2026; o **lote R4 inicial** (25 fichas das obras de carbono do acervo
+> *Advances in Bamboo Science*) está em `fichas/`, todas `em-revisao-documental` — nada homologado. A conferência
+> de custódia e a fila de busca externa seguem em `CONFERENCIA_BUSCA_EXTERNA_20261220.md`.
 
 ## Objeto
 
@@ -50,12 +50,19 @@ de tratamento. Quando uma fonte servir a dois objetos, a ficha mora em uma só e
   script de triagem, uma linha por obra (título, DOI, sublinha).
 - [Gerador do recorte](registro/triagem_carbono_20261220.py): script versionado que produziu o JSON.
 
+## Lote R4 inicial — 25 fichas (20/12/2026)
+
+- `fichas/` — 25 fichas `ficha-<ano>-<nº>.md`, uma por obra de carbono do recorte; manifesto em
+  `LOTE_R4_20261220_MANIFESTO.json`; gerador em `registro/gerar_fichas_carbono_20261220.py`.
+- Todas `em-revisao-documental`: ficha inicial de cobertura, com a citação literal do resumo conferida na p. 1 da
+  extração custodiada (25/25) e os valores e páginas de resultados apontados no PDF. Não são leitura integral
+  para citação textual extensa.
+
 ## O que a gaveta NÃO contém ainda
 
-- **Nenhuma ficha científica própria** de fonte externa.
-- **Nenhuma ficha reprocessada pela R4** a partir do material herdado: o que existe de carbono fora desta gaveta
-  é disperso em outras gavetas e não foi fichado aqui.
-- **Nenhuma custódia** de fonte nova no Drive.
+- **Fichas de fontes externas** (as 4 da fila de busca não custodiadas).
+- **Reprocessamento das fichas herdadas** de outras gavetas (por ora, link).
+- **Custódia de fonte nova no Drive**.
 
 ## Onde mora o carbono do acervo fora desta gaveta
 

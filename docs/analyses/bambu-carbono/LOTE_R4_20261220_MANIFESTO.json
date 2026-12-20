@@ -1,0 +1,135 @@
+{
+ "schema": "ACERVO_LOTE_R4_BAMBU_CARBONO",
+ "gaveta": "bambu-carbono",
+ "frente": "BAMBU-CARBONO",
+ "data": "2026-12-20",
+ "origem": "Advances in Bamboo Science — 254 PDFs (acervo bambu-science); recorte RECORTE_BAMBU-CARBONO_R1.json",
+ "total_obras": 25,
+ "fichas": [
+  {
+   "arquivo": "ficha-2024-100106.md",
+   "sha256": "6baea117fc05cb4af3416bea9dd7d6cab08d96a23aff2200879f57135ffb9ec9",
+   "bytes": 4693
+  },
+  {
+   "arquivo": "ficha-2024-100107.md",
+   "sha256": "a18b3758d71a509ee0350f759c335b8b97d6753b3b4241fdb93937f3c93903a4",
+   "bytes": 4736
+  },
+  {
+   "arquivo": "ficha-2025-100139.md",
+   "sha256": "ac3e0407296f4e01a9c1970783ea8b23210a4fdb101cefeba6f524333bcfb98c",
+   "bytes": 4656
+  },
+  {
+   "arquivo": "ficha-2025-100144.md",
+   "sha256": "51786b0716513210f4bf2ff6675dea321a328edc2c1c29c5e768cc745a7c85ea",
+   "bytes": 4601
+  },
+  {
+   "arquivo": "ficha-2025-100148.md",
+   "sha256": "5c54acfb745c23fa9beb403dd481297b0b1ee77a61bd5a6690ab96f60b4d5607",
+   "bytes": 4764
+  },
+  {
+   "arquivo": "ficha-2025-100153.md",
+   "sha256": "75ee4101e5580385b672973ab3bb048ba96698dd50e8982b672843c8b11df77b",
+   "bytes": 4709
+  },
+  {
+   "arquivo": "ficha-2025-100161.md",
+   "sha256": "0b798677b5df61567f2e11b8e604c06e0644b88d863038595369e89639ea356a",
+   "bytes": 4759
+  },
+  {
+   "arquivo": "ficha-2025-100179.md",
+   "sha256": "5652b7bf4836199a9d998017dd126008953f3ac88de5a0b198a39cd477813636",
+   "bytes": 4526
+  },
+  {
+   "arquivo": "ficha-2025-100184.md",
+   "sha256": "03b6d653267da86fdc4e86a63e26c31e54d4d929a714060ad68d7d330f716bc0",
+   "bytes": 4687
+  },
+  {
+   "arquivo": "ficha-2025-100186.md",
+   "sha256": "e9e9050efc3dbe095b851fb026b5104482c1db93f654e6329fd236cb8509197a",
+   "bytes": 4687
+  },
+  {
+   "arquivo": "ficha-2025-100190.md",
+   "sha256": "cf8d1e7d254c70f2c4de882964ad55d71b1ff229c3585dfead6212497bdd4d5f",
+   "bytes": 4641
+  },
+  {
+   "arquivo": "ficha-2025-100193.md",
+   "sha256": "55ab1302ba6af93a205cbce342bc37fe40eb37acdb5405c8790f8e0fbad5edfa",
+   "bytes": 4771
+  },
+  {
+   "arquivo": "ficha-2025-100207.md",
+   "sha256": "4f3f92a2ba8bf663ad8c5e1936e5d9d218b2b180c134c2ec7df721d367b25951",
+   "bytes": 4801
+  },
+  {
+   "arquivo": "ficha-2025-100208.md",
+   "sha256": "ac918b39bb7ce0abac9d3be71d67d22f45aa118a4a97ea55671b12585b757a8b",
+   "bytes": 4643
+  },
+  {
+   "arquivo": "ficha-2025-100216.md",
+   "sha256": "315dde9728b881d4271445d3fd4ec26943093586cd720d1120c7dd2354f5497e",
+   "bytes": 4640
+  },
+  {
+   "arquivo": "ficha-2025-100217.md",
+   "sha256": "3aad2b08f8dca3cf9944c0995c53d3e135d91d06fc1d5616c52bd5ea952020ac",
+   "bytes": 4546
+  },
+  {
+   "arquivo": "ficha-2026-100226.md",
+   "sha256": "2bbf5abcbcd86430b610fb178236de1238ee86572feee8f9b3fd2055bf359fd6",
+   "bytes": 4652
+  },
+  {
+   "arquivo": "ficha-2026-100227.md",
+   "sha256": "3d8d17a8f1565bbe3d28b4fe3c6cb5c10b9277867115ec6ffce9b9355c0b29d2",
+   "bytes": 4758
+  },
+  {
+   "arquivo": "ficha-2026-100229.md",
+   "sha256": "1425f6aa7de4bb398833db7b7c8d307330108bceca17ae5ea889c31da4db7502",
+   "bytes": 4694
+  },
+  {
+   "arquivo": "ficha-2026-100230.md",
+   "sha256": "f620481f8ea049f69112e782c84cd0c10c169b3aad70d9f92aa74a0792f36a4d",
+   "bytes": 4695
+  },
+  {
+   "arquivo": "ficha-2026-100233.md",
+   "sha256": "c4e8a8daf9cfa58f773fd9d8d28433db28ac305567199ec844cc836c760fd4a0",
+   "bytes": 4694
+  },
+  {
+   "arquivo": "ficha-2026-100242.md",
+   "sha256": "dbc89a68e1cbc92254a70de6ab047b33e017f0ed8c6bcf3f3d6609fa6cf2f0bf",
+   "bytes": 4739
+  },
+  {
+   "arquivo": "ficha-2026-100245.md",
+   "sha256": "dd1dcf05f96025ec722d31385610ea9e56c54e56f39cd229991d48b4c015b317",
+   "bytes": 4646
+  },
+  {
+   "arquivo": "ficha-2026-100249.md",
+   "sha256": "5bcc4ff1a5cf50840df9936884aba400427c2dd448dc529bb44260eaeb83333c",
+   "bytes": 4662
+  },
+  {
+   "arquivo": "ficha-2026-100254.md",
+   "sha256": "0f341a6881a88396dfba60f681b04251307f13ce8a41058aba8f68e113634881",
+   "bytes": 4761
+  }
+ ]
+}
