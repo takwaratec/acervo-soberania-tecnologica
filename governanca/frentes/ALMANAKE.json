@@ -8,7 +8,8 @@
  "origem": "MIGRADA_DO_REGISTRO_ANTIGO",
  "estado": "ABERTA",
  "write_scope": [
-  "almanake/**"
+  "almanake/**",
+  "public/previa-jornal/**"
  ],
  "gavetas_tematicas": [
   "almanake"
@@ -48,5 +49,25 @@
   "presente": false,
   "o_que_falta": "contrato admitido no ledger R4 — o corpus está publicado na main do repo da frente, mas sem contrato não tem estado documental",
   "quem_assina": "dono do ledger (MTCC); a regência leva a declaração, não a assinatura"
- }
+ },
+ "repos_auxiliares": [
+  "takwaratec/TakwaraTec-Acervo-Web"
+ ],
+ "emendas": [
+  {
+   "emenda": "ALMANAKE recebe public/previa-jornal/** em TakwaraTec-Acervo-Web (previa do jornal) e o repo em repos_auxiliares",
+   "antes": [
+    "almanake/**"
+   ],
+   "depois": [
+    "almanake/**",
+    "public/previa-jornal/**"
+   ],
+   "autorizada_por": "FABIO_SOBERANO",
+   "data": "2026-12-20",
+   "motivo": "ordem do soberano: a previa do jornal em Takwaratec-Acervo-Web/public/previa-jornal/** plota somente o estado da arte reprocessado pela R4; o caminho precisa estar no write_scope para contrato e claim CAS da frente (o runner usa o MAPA; a emenda gemea entra la tambem).",
+   "ato": "Preciso de uma ajuda sua para fazer a plotagem do almanac... Ele precisa plotar na pagina, ainda que em estado documental, apenas aquilo que ja foi reprocessado pela R4.",
+   "nao_autoriza": "nada alem dos caminhos declarados; almanake/** e midia/** seguem no repo TakwaraTec-Midia-Editorial; nao altera Release 1/R2/R3."
+  }
+ ]
 }
