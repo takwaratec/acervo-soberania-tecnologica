@@ -23,6 +23,36 @@
    "destino": "docs/analyses/athis/MANIFESTO_CUSTODIA.json",
    "sha256_destino": "77bf21cb6a1d7044",
    "nota": "sha256_destino abreviado; o manifesto da gaveta carrega o valor integral no commit da frente"
+  },
+  {
+   "slug": "espelho-legado-mercado-e-atores",
+   "caminho": "governanca/frentes/MERCADO-E-ATORES.json",
+   "sha256": "9e9f49c70db4e5573eed11eb7c3fc4dc56f8e8e058694bd940e41a48844cdf7b",
+   "bytes": 3578,
+   "data": "2026-12-23",
+   "motivo": "arquivo de frente que existe so no espelho derivado do acervo; o registro vivo r4-claims (41 frentes em 8df25948) nao o contem nem em commit anterior. O espelho e copia derivada exata do registro; entrada que so existe na copia nao e frente registrada. Conteudo fica no historico do acervo.",
+   "autorizacao": "sincronizacao do espelho derivado ao registro vivo r4-claims 8df25948, determinada pelo bloco encaminhado pelo soberano em 2026-12-23 (BAMBU-PASSIVO-AMBIENTAL; PROXIMA_ACAO=REGENCIA sincronizar o espelho); remocao declarada no corpo da PR; conteudo preservado no historico do acervo. Caminho inexistente em qualquer commit de r4-claims (registro vivo): e legado de sincronizacoes anteriores a migracao.",
+   "por": "FABIO_SOBERANO (bloco de 2026-12-23) — execucao REGENCIA"
+  },
+  {
+   "slug": "espelho-legado-revisao-cadernos-v1",
+   "caminho": "governanca/frentes/REVISAO-CADERNOS-V1.json",
+   "sha256": "c8b243c8685f5d93dd8ae80b2a7c35227f159416fbe12c60d4e67ce7317d083a",
+   "bytes": 3759,
+   "data": "2026-12-23",
+   "motivo": "arquivo de frente que existe so no espelho derivado do acervo; o registro vivo r4-claims (41 frentes em 8df25948) nao o contem nem em commit anterior. O espelho e copia derivada exata do registro; entrada que so existe na copia nao e frente registrada. Conteudo fica no historico do acervo.",
+   "autorizacao": "sincronizacao do espelho derivado ao registro vivo r4-claims 8df25948, determinada pelo bloco encaminhado pelo soberano em 2026-12-23 (BAMBU-PASSIVO-AMBIENTAL; PROXIMA_ACAO=REGENCIA sincronizar o espelho); remocao declarada no corpo da PR; conteudo preservado no historico do acervo. Caminho inexistente em qualquer commit de r4-claims (registro vivo): e legado de sincronizacoes anteriores a migracao.",
+   "por": "FABIO_SOBERANO (bloco de 2026-12-23) — execucao REGENCIA"
+  },
+  {
+   "slug": "espelho-legado-varredura-atores",
+   "caminho": "governanca/frentes/VARREDURA-ATORES.json",
+   "sha256": "71942bffaa408b1a55021ab7adb2e4f3e3364436ffecf789b337d987597f887d",
+   "bytes": 3443,
+   "data": "2026-12-23",
+   "motivo": "arquivo de frente que existe so no espelho derivado do acervo; o registro vivo r4-claims (41 frentes em 8df25948) nao o contem nem em commit anterior. O espelho e copia derivada exata do registro; entrada que so existe na copia nao e frente registrada. Conteudo fica no historico do acervo.",
+   "autorizacao": "sincronizacao do espelho derivado ao registro vivo r4-claims 8df25948, determinada pelo bloco encaminhado pelo soberano em 2026-12-23 (BAMBU-PASSIVO-AMBIENTAL; PROXIMA_ACAO=REGENCIA sincronizar o espelho); remocao declarada no corpo da PR; conteudo preservado no historico do acervo. Caminho inexistente em qualquer commit de r4-claims (registro vivo): e legado de sincronizacoes anteriores a migracao.",
+   "por": "FABIO_SOBERANO (bloco de 2026-12-23) — execucao REGENCIA"
   }
  ]
 }
