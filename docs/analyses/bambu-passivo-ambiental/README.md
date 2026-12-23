@@ -1,0 +1,71 @@
+---
+schema: ACERVO_GAVETA_R1
+tipo_documental: indice
+titulo: "Passivo químico e responsabilidade ambiental do bambu"
+gaveta: bambu-passivo-ambiental
+frente: BAMBU-PASSIVO-AMBIENTAL
+estado_documental: em-revisao-documental
+versao: 1
+data_revisao: 2026-12-23
+responsavel_curadoria: Fabio F. Resck
+assistencia_documental: "agente de IA, sujeito a revisao humana"
+objeto: "transmissão do conhecimento sobre os passivos químicos da preservação do bambu — resíduos, toxicidade e exposição, perdas, efluentes, beneficiamento, lixiviação, pós-uso, ciclo de vida, recuperação e destinação, infraestrutura, responsabilização, custos, currículos e certificações — de Walter Liese ao presente, com prioridade às obras que influenciam pequenos produtores e comunidades rurais"
+frente_relacionada: BAMBU-TRATAMENTO
+declaracao_ia: "indice escrito com assistencia de IA a partir da medicacao do proprio acervo; conferencia humana pendente"
+---
+
+# Passivo químico e responsabilidade ambiental do bambu
+
+Esta gaveta reúne o que se sabe sobre o passivo químico da preservação do bambu: o que se perde no
+preparo, no tratamento, na limpeza e no armazenamento; o que sobra no beneficiamento, no uso e no
+pós-uso; quem responde por limpar, transportar, receber e pagar; e o que a formação técnica, os
+manuais e as certificações ensinam — ou deixam de ensinar — a respeito. O recorte não é o produto
+comercial nem o elemento químico isolado. É a trajetória do agente e a responsabilidade por seus
+resíduos ao longo da cadeia do bambu.
+
+A frente foi aberta no ledger `r4-claims` em 2026-12-23 (commit `382e69bf6`, 41 frentes_abertas,
+por ato do soberano sobre o handoff R2 `BAMBU_PASSIVO_AMBIENTAL_LIESE_WBO_CUSTODIA_FICHAMENTO_R2`).
+A separação da frente BAMBU-TRATAMENTO foi aprovada em princípio; a gaveta começa vazia e começa
+pelo registro do que já existe custodiado.
+
+## Fronteira com BAMBU-TRATAMENTO
+
+- Preservação, fitossanidade, agente e processo, penetração, retenção, eficácia, durabilidade,
+  ensaios e adequação técnica ficam em [BAMBU-TRATAMENTO](../bambu-tratamento/README.md).
+- Passivo, resíduo, toxicidade e exposição, perdas, efluentes, beneficiamento, lixiviação, pós-uso,
+  ciclo de vida, recuperação e destinação, infraestrutura, responsabilização, custos, currículos e
+  certificações (inclusive WBO) ficam nesta gaveta.
+- Obras de escopo misto (Liese 1981/1994/2003, Kumar/Compendium, manuais EBF/UNIDO/INBAR, Kaminski,
+  Kouyoumji) preservam a ficha canônica onde ela existe e recebem aqui vínculo secundário e análise
+  temática; a mesma edição e o mesmo hash não geram dois registros primários.
+- BORO segue como subtema de BAMBU-TRATAMENTO e, quanto a seus passivos, desta frente. Nada é
+  apagado nem reclassificado por conta própria.
+
+## Estado do lote 0 (2026-12-23)
+
+Aberto o registro, o primeiro lote é o que já estava levantado no handoff R2 e foi custodiado em
+área privada (`_privado/fontes-documentais/bambu-passivo-ambiental-20261223/`, gitignored):
+
+- 14 PDFs novos custodiados (sha256 no inventário), 6 originais idênticos a arquivos já custodiados
+  em `_privado` (D02, D03, D04, D12, D22, D24 — reaproveitados pelo mesmo hash, sem duplicar
+  binário) — ver [`CUSTODIA_LOTE0_20261223.json`](CUSTODIA_LOTE0_20261223.json).
+- 17 linhas de primeira passagem na [`MATRIZ_CONTINUIDADE_LOTE0_20261223.csv`](MATRIZ_CONTINUIDADE_LOTE0_20261223.csv),
+  com página, hash e classificação de continuidade (T/P/A/O/E/I); é leitura de texto extraído, com
+  conferência visual das páginas ainda pendente.
+- Pendências de aquisição e tentativas registradas em
+  [`PENDENCIAS_AQUISICAO_20261223.json`](PENDENCIAS_AQUISICAO_20261223.json) — entre elas INBAR 2022,
+  UNIDO/KEFRI BamCraft 2012, Bamboo U (módulo 3, lição 2 e roadmap), Kaminski 2022, van der Lugt e
+  King 2019, Arup 2018, INBAR TR22 (Compendium), EBF 2003/2005, INBAR TR20 e o bloco Liese
+  1959–1987/2004–2015.
+
+## O que ainda não existe
+
+Fichas próprias, linha do tempo probatória, dossiê WBO e síntese da frente ainda não foram
+escritos. O lote 0 é inventário e recepção, não homologação: nenhum estado documental foi alterado
+e nenhuma aquisição foi feita por via não pública.
+
+## Regra de leitura
+
+A matriz desta gaveta distingue formulação, agente, concentração, massa, condições de uso e país;
+trata evidência de ausência em uma página como ausência na página examinada, nunca no curso ou na
+obra inteira; e não converte recomendação histórica de destinação em procedimento contemporâneo.
