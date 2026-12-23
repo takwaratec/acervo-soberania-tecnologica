@@ -46,9 +46,14 @@
  "chancelado_por": "FABIO",
  "chancelado_em": "2026-11-08",
  "contrato": {
-  "presente": false,
-  "o_que_falta": "contrato admitido no ledger R4 — o corpus está publicado na main do repo da frente, mas sem contrato não tem estado documental",
-  "quem_assina": "dono do ledger (MTCC); a regência leva a declaração, não a assinatura"
+  "presente": true,
+  "task_id": "ALMANAKE-PREVIA-MENU-R4-20261223-R1",
+  "contract_path": "queue/ALMANAKE-PREVIA-MENU-R4-20261223-R1.json",
+  "contract_commit": "2164b0bb288dc67ac7430ed201dce48c0cd0f2af",
+  "executor": "HERMES_OPENCODE",
+  "auditor": "CODEX_LUNA_MEDIUM",
+  "o_que_falta": "claim CAS do executor (HERMES_OPENCODE) na fila; depois o retorno e a auditoria do CODEX_LUNA_MEDIUM",
+  "nao_autoriza": "o contrato vale para Takwaratec-Acervo-Web/public/previa-jornal/** apenas; deploy e gate separado"
  },
  "repos_auxiliares": [
   "takwaratec/TakwaraTec-Acervo-Web"
