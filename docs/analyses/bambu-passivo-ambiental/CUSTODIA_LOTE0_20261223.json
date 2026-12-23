@@ -1,0 +1,253 @@
+{
+ "lote": "bambu-passivo-ambiental-20261223",
+ "frente": "BAMBU-PASSIVO-AMBIENTAL (registro pendente)",
+ "data": "2026-12-23T16:30:00-03:00",
+ "total_registros": 20,
+ "novos_custodiados": 14,
+ "reaproveitados": 6,
+ "itens": [
+  {
+   "id_lote": "D01",
+   "arquivo": "D01_liese-1981-gate-bamboo-methods-treatment-preservation.pdf",
+   "sha256": "8a67444bbc1657788f2c6c48fc7f51000fd5bdab1738599824f29eb3bc180ce1",
+   "bytes": 10027353,
+   "paginas_pdf": 165,
+   "url_origem": "https://iffybooks.net/wp-content/uploads/Appropriate_Technology_Library/MF25-658%20A%20Series%20of%20Articles%20on%20the%20Use%20of%20Bamboo%20in%20Building%20Construction.pdf",
+   "rota": "download_direto",
+   "data_coleta_utc": "2026-12-23T16:30:00-03:00",
+   "estado": "novo_custodiado_20261223"
+  },
+  {
+   "id_lote": "D02",
+   "arquivo": "D02_liese-protection-of-bamboo-in-service.pdf",
+   "sha256": "46bc421878d69ab468224c01335cf431446e292b040d2a5b2d9f375d4709841c",
+   "bytes": 85659,
+   "paginas_pdf": 5,
+   "url_origem": "https://www.greenb.it/wp-content/uploads/2021/06/W._Liese_-_Protection_of_Bamboo_in_Service.pdf",
+   "rota": "download_direto",
+   "data_coleta_utc": "2026-12-23T16:30:00-03:00",
+   "estado": "reaproveitado_existente",
+   "caminhos_existentes_nomes_diferentes": [
+    "_privado/fontes-documentais/tratamentos-liese-20261207/01_LIESE_1986_preservation_of_bamboo_in_service_IUFRO_Ljubljana.pdf",
+    "_privado/governanca-operacional/extracoes/boro/fontes_novas/r5_residuos/asia/Liese_Preservation_of_Bamboo_in_Service.pdf"
+   ]
+  },
+  {
+   "id_lote": "D03",
+   "arquivo": "D03_kumar-et-al-1994-inbar-tr3-preservation-techniques.pdf",
+   "sha256": "f7d073e77a746f19c0ee970154777409277129aadae9fb6a49ce806d30e05ad5",
+   "bytes": 801960,
+   "paginas_pdf": 64,
+   "url_origem": "https://bamboo-cane.kfri.res.in/ebooks/Ebook-04.pdf",
+   "rota": "download_direto",
+   "data_coleta_utc": "2026-12-23T16:30:00-03:00",
+   "estado": "reaproveitado_existente",
+   "caminhos_existentes_nomes_diferentes": [
+    "_privado/fontes-documentais/tratamentos-liese-20261207/02_KUMAR_SHUKLA_DEV_DOBRIYAL_1994_INBAR_ICFRE_TR3.pdf"
+   ]
+  },
+  {
+   "id_lote": "D04",
+   "arquivo": "D04_jayanetti-follett-1998-bamboo-in-construction-tr15.pdf",
+   "sha256": "86adc39a06516a7e77ee3c02685437e046f01def12e56db484e5760a2056423f",
+   "bytes": 1872909,
+   "paginas_pdf": 117,
+   "url_origem": "https://naturalhomes.org/img/bamboo-in-construction.pdf",
+   "rota": "download_direto",
+   "data_coleta_utc": "2026-12-23T16:30:00-03:00",
+   "estado": "reaproveitado_existente",
+   "caminhos_existentes_nomes_diferentes": [
+    "_privado/fontes-documentais/tratamentos-liese-20261207/03_BAMBOO_AS_A_BUILDING_MATERIAL_INBAR_sem_pagina_de_rosto.pdf"
+   ]
+  },
+  {
+   "id_lote": "D06",
+   "arquivo": "D06_ebf-2021-public-copy-vertical-soak-diffusion-booklet.pdf",
+   "sha256": "4f3a5339a02fe2a3187dd7fa994b655e4abbc698304ccf4aea3ccac8d690835b",
+   "bytes": 6489157,
+   "paginas_pdf": 16,
+   "url_origem": "https://www.bambuvillage.org/wp-content/uploads/2021/10/2021_EBF_Vertical_Soak_Diffusion_Booklet.pdf",
+   "rota": "wayback_snapshot: https://web.archive.org/web/20240626233322id_/https://www.bambuvillage.org/wp-content/uploads/2021/10/2021_EBF_Vertical_Soak_Diffusion_Booklet.pdf",
+   "data_coleta_utc": "2026-12-23T16:30:00-03:00",
+   "estado": "novo_custodiado_20261223"
+  },
+  {
+   "id_lote": "D07",
+   "arquivo": "D07_inbambu-difusao-por-encharcamento-vertical.pdf",
+   "sha256": "8de32abd55be3b0a49e1fb8d7c35bed08ff9c5569a4593a86593bad72b40a6e9",
+   "bytes": 1621293,
+   "paginas_pdf": 15,
+   "url_origem": "https://bambusc.org.br/wp-content/uploads/2024/05/Manual-pratico-do-bambu-Difusao-Vertical.pdf",
+   "rota": "download_direto",
+   "data_coleta_utc": "2026-12-23T16:30:00-03:00",
+   "estado": "novo_custodiado_20261223"
+  },
+  {
+   "id_lote": "D08",
+   "arquivo": "D08_singer-echo-asia-notes-4-preserving-bamboo-borates.pdf",
+   "sha256": "2bb8e1c350aae1492e88e646f7530321a9329f89205fc13319529a7553bf4d2d",
+   "bytes": 153847,
+   "paginas_pdf": 6,
+   "url_origem": "https://bamboo-cane.kfri.res.in/ebooks/Ebook-07.pdf",
+   "rota": "download_direto",
+   "data_coleta_utc": "2026-12-23T16:30:00-03:00",
+   "estado": "novo_custodiado_20261223"
+  },
+  {
+   "id_lote": "D10",
+   "arquivo": "D10_unido-vanuatu-2018-bamboo-treatment-user-guide.pdf",
+   "sha256": "2742d1b72255f572c82caf6efcd88ad6d62ddadf5be12036352f51271f2f13b4",
+   "bytes": 2283647,
+   "paginas_pdf": 32,
+   "url_origem": "https://downloads.unido.org/ot/29/05/29050209/Annex%20II%20-%20Bamboo%20Treatment%20User%20guide.PDF",
+   "rota": "download_direto",
+   "data_coleta_utc": "2026-12-23T16:30:00-03:00",
+   "estado": "novo_custodiado_20261223"
+  },
+  {
+   "id_lote": "D11",
+   "arquivo": "D11_foder-2019-cameroon-bamboo-primary-processing-training-manual.pdf",
+   "sha256": "a0e328775154edee2f422fdecb41f916f1c283f08ab1cfa8ac1d953748f9e257",
+   "bytes": 7096387,
+   "paginas_pdf": 20,
+   "url_origem": "https://forest4dev.org/wp-content/uploads/2024/05/A-Training-Manual-on-primary-processing-treatment-and-componentization-of-bamboo-BAT.pdf",
+   "rota": "download_direto",
+   "data_coleta_utc": "2026-12-23T16:30:00-03:00",
+   "estado": "novo_custodiado_20261223"
+  },
+  {
+   "id_lote": "D12",
+   "arquivo": "D12_kaminski-2016-structural-use-bamboo-part-2-durability.pdf",
+   "sha256": "bebddb3c37705a43783c52584cd3342ad7b01a36e4b159120a55246c1e8df76d",
+   "bytes": 1350245,
+   "paginas_pdf": 13,
+   "url_origem": "https://pure.coventry.ac.uk/ws/portalfiles/portal/3993811/Bamboo%20Paper%202%20-%20Durability%20V13.4%20Final.pdf",
+   "rota": "download_direto",
+   "data_coleta_utc": "2026-12-23T16:30:00-03:00",
+   "estado": "reaproveitado_existente",
+   "caminhos_existentes_nomes_diferentes": [
+    "_privado/fontes-documentais/bambu-estrutural-lote2-20261201/original/kaminski-2016-structural-use-of-bamboo-part2-durability.pdf",
+    "_privado/governanca-operacional/extracoes/boro/fontes_novas/r5_residuos/Kaminski_2016_Structural_use_of_bamboo_Part2_durability.pdf"
+   ]
+  },
+  {
+   "id_lote": "D19",
+   "arquivo": "D19_bharat-skills-bamboo-works-cts-3.0.pdf",
+   "sha256": "c04d2e7676f15685d675da867ac4e734a4883ce9503a95f542e8dd13d641d4d7",
+   "bytes": 582840,
+   "paginas_pdf": 35,
+   "url_origem": "https://www.bharatskills.gov.in/pdf/Curriculum/CTS/English/Bamboo%20Works_CTS3.0_NSQF.pdf",
+   "rota": "download_direto",
+   "data_coleta_utc": "2026-12-23T16:30:00-03:00",
+   "estado": "novo_custodiado_20261223"
+  },
+  {
+   "id_lote": "D22",
+   "arquivo": "D22_araujo-2025-acv-vara-bambu-amazonia-bjs.pdf",
+   "sha256": "0c0037760870a02e465492b2a9ba142b58adf61aaef80b99662735a2cf28c68d",
+   "bytes": 427717,
+   "paginas_pdf": 16,
+   "url_origem": "https://periodicos.cerradopub.com.br/bjs/article/download/719/574/4412",
+   "rota": "download_direto",
+   "data_coleta_utc": "2026-12-23T16:30:00-03:00",
+   "estado": "reaproveitado_existente",
+   "caminhos_existentes_nomes_diferentes": [
+    "_privado/fontes-academicas/2025-araujo-acv-bambu-artesanal-amazonia/original.pdf",
+    "_privado/fontes-academicas/revisao-89/2025-araujo-et-al-acv-bambu-amazonia/original.pdf",
+    "_privado/governanca-operacional/extracoes/boro/fontes_novas/r5_residuos/Araujo_2025_ACV_colmo_bambu_Amazonia.pdf"
+   ]
+  },
+  {
+   "id_lote": "D23",
+   "arquivo": "D23_kouyoumji-heisel-lopez-2022-biosourced-material-wbworkshop.pdf",
+   "sha256": "3892e1eb98c53e90bbf0451ffcc1c4fa2bc765f72e707a12cfbdc41a9cdb966a",
+   "bytes": 224509,
+   "paginas_pdf": 5,
+   "url_origem": "https://base-builds.com/wp-content/uploads/2025/02/Building-with-biosourced-material-WBWorkshop2022.pdf",
+   "rota": "download_direto",
+   "data_coleta_utc": "2026-12-23T16:30:00-03:00",
+   "estado": "novo_custodiado_20261223"
+  },
+  {
+   "id_lote": "D24",
+   "arquivo": "D24_kfri-ebook-05-training-manual-tm05-preservation.pdf",
+   "sha256": "1015b54bd0053f365efa4281d9f8c8fde35f80d12e6a9e05d3327892a486fd41",
+   "bytes": 744646,
+   "paginas_pdf": 60,
+   "url_origem": "https://bamboo-cane.kfri.res.in/ebooks/Ebook-05.pdf",
+   "rota": "download_direto",
+   "data_coleta_utc": "2026-12-23T16:30:00-03:00",
+   "estado": "reaproveitado_existente",
+   "caminhos_existentes_nomes_diferentes": [
+    "_privado/fontes-documentais/ago_28_Sulfato_S11/pdf/nmba-2006-preservation-bamboo-manual.pdf"
+   ]
+  },
+  {
+   "id_lote": "D27",
+   "arquivo": "D27_fao-unasylva-2003-resenha-bamboo-preservation-compendium.pdf",
+   "sha256": "dbb3954e203c1a490b2cb497901b257f93cff5c2ad7e7ca7ac9b9efd0d6327ba",
+   "bytes": 144574,
+   "paginas_pdf": 4,
+   "url_origem": "https://www.fao.org/4/y5189e/y5189e14.pdf",
+   "rota": "download_direto",
+   "data_coleta_utc": "2026-12-23T16:30:00-03:00",
+   "estado": "novo_custodiado_20261223"
+  },
+  {
+   "id_lote": "D28",
+   "arquivo": "D28_epa-boron-health-advisory-ccl2.pdf",
+   "sha256": "2bb9d7d6d07918b7007b615beefa20cd7fb1fc98f98fd8292a6b2929e7929723",
+   "bytes": 35262,
+   "paginas_pdf": 3,
+   "url_origem": "https://archive.epa.gov/region3/ebytes/web/pdf/healthadvisory_ccl2-reg2_boron_summary.pdf",
+   "rota": "download_direto",
+   "data_coleta_utc": "2026-12-23T16:30:00-03:00",
+   "estado": "novo_custodiado_20261223"
+  },
+  {
+   "id_lote": "D29",
+   "arquivo": "D29_who-boron-chemical-fact-sheet.pdf",
+   "sha256": "edff699e55696b39e90c4f7715e904b8253013c421d6ba97a74b00246d6d061b",
+   "bytes": 68945,
+   "paginas_pdf": 2,
+   "url_origem": "https://www.who.int/docs/default-source/wash-documents/wash-chemicals/boron-chemical-fact-sheet.pdf",
+   "rota": "download_direto",
+   "data_coleta_utc": "2026-12-23T16:30:00-03:00",
+   "estado": "novo_custodiado_20261223"
+  },
+  {
+   "id_lote": "W03",
+   "arquivo": "W03_wbo-requirements-2026.pdf",
+   "sha256": "8d6499933b6ab3a4cb608f600b9f8c8d1ac1c940c1ac1fe94cff2585879da853",
+   "bytes": 436635,
+   "paginas_pdf": 10,
+   "url_origem": "https://www.worldbamboo.net/_files/ugd/9191d7_6dfed0c32496412d8768a0810d6c9a05.pdf",
+   "rota": "download_direto",
+   "data_coleta_utc": "2026-12-23T16:30:00-03:00",
+   "estado": "novo_custodiado_20261223"
+  },
+  {
+   "id_lote": "W04",
+   "arquivo": "W04_wbo-prospecto-2026-13p.pdf",
+   "sha256": "bcd6730a94e488f35bbb943d62854e79cd70ea539e77c6d885406e5d3d62414e",
+   "bytes": 5213326,
+   "paginas_pdf": 13,
+   "url_origem": "https://www.worldbamboo.net/_files/ugd/9191d7_245b046b3be345849e638bbe23ad0f9e.pdf",
+   "rota": "download_direto",
+   "data_coleta_utc": "2026-12-23T16:30:00-03:00",
+   "estado": "novo_custodiado_20261223"
+  },
+  {
+   "id_lote": "W05",
+   "arquivo": "W05_wbo-prospecto-breve-2026-12p.pdf",
+   "sha256": "15b348481e1a4fc9b0517fd86003d873cea863859931ebba1bca5b9733ce1ba4",
+   "bytes": 7384519,
+   "paginas_pdf": 12,
+   "url_origem": "https://www.worldbamboo.net/_files/ugd/9191d7_19e4f4249815474b97e46171643a0c51.pdf",
+   "rota": "download_direto",
+   "data_coleta_utc": "2026-12-23T16:30:00-03:00",
+   "estado": "novo_custodiado_20261223"
+  }
+ ],
+ "nota_de_custodia": "originais em _privado/fontes-documentais/bambu-passivo-ambiental-20261223/ (area privada, gitignored); hashes dos bytes preservados; nao ha binario neste diretorio versionado"
+}
