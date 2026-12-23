@@ -184,14 +184,16 @@
   },
   {
    "id_lote": "D27",
-   "arquivo": "D27_fao-unasylva-2003-resenha-bamboo-preservation-compendium.pdf",
+   "arquivo": "D27_fao-unasylva-214-215-2003-resenha-paragons-central-africa.pdf",
    "sha256": "dbb3954e203c1a490b2cb497901b257f93cff5c2ad7e7ca7ac9b9efd0d6327ba",
    "bytes": 144574,
    "paginas_pdf": 4,
    "url_origem": "https://www.fao.org/4/y5189e/y5189e14.pdf",
    "rota": "download_direto",
    "data_coleta_utc": "2026-12-23T16:30:00-03:00",
-   "estado": "novo_custodiado_20261223"
+   "estado": "novo_custodiado_20261223",
+   "obra_identificada": "FAO, Unasylva 214/215, vol. 54, 2003 — resenha de 'Paragons of forest management in Central Africa' (FAO Forestry Paper 143, 2003; ISBN 92-5-104870-8)",
+   "nota_de_identificacao": "O arquivo nao e a resenha do 'Bamboo Preservation Compendium' (Liese e Kumar, 2003): a URL y5189e14.pdf devolve outra ressena da mesma revista. Identificado por OCR da p. 1 em 2026-12-23; o nome anterior estava errado. A busca da resenha do Compendium fica em PENDENCIAS_AQUISICAO."
   },
   {
    "id_lote": "D28",

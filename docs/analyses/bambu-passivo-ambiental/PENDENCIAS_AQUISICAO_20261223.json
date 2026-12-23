@@ -78,6 +78,13 @@
    "tentativa": "nenhuma (P1)",
    "motivo": "não iniciado nesta rodada",
    "proximo": "FAO Library, Thünen-Institut, Sprinterlink/DOI; solicitações na fila (não enviadas)"
+  },
+  {
+   "id": "FAO-RES",
+   "obra": "Resenha do 'Bamboo Preservation Compendium' (Liese e Kumar, 2003) na FAO Unasylva",
+   "tentativa": "baixado https://www.fao.org/4/y5189e/y5189e14.pdf; OCR da p.1 mostra resenha de outro livro (FAO Forestry Paper 143, Africa)",
+   "motivo": "URL errada; a resenha do Compendium nao foi localizada",
+   "proximo": "localizar o artigo/resenha correto no Unasylva 214/215 (2003) ou em fonte FAO"
   }
  ]
 }
