@@ -140,5 +140,14 @@
    "bambu-tratamento-sustentavel": 4
   },
   "registro": "docs/analyses/bambu-tratamento-sustentavel/RENOMEACAO_2026-12-12.json"
+ },
+ "transferencia_de_executor": {
+  "em": "2026-12-23",
+  "por": "FABIO_SOBERANO",
+  "ordem": "delegar a frente bambu tratamento para um outro executor; transferir essa frente para um outro executor",
+  "executor_anterior": "HERMES_OPENCODE",
+  "executor_novo": "aguardando indicacao do soberano",
+  "status": "PENDENTE_DE_NOMEACAO",
+  "nota": "A transferencia registra a intencao e a pendencia; nao admite contrato, nao altera write_scope e nao autoriza escrita fora do escopo. O ato de nomeacao do novo executor e do soberano."
  }
 }

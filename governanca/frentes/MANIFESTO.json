@@ -3,8 +3,8 @@
  "origem_repo": "takwaratec/TakwaraTec-Laboratorio-Editorial",
  "por_que_uma_copia": "o repositorio de governanca e privado e o acervo e publico",
  "mantido_por": "REGENCIA",
- "origem_commit": "e9235ddeb477585b9b6eaf1061ec1d57b444d81a",
- "sincronizado_em": "2026-12-20",
+ "origem_commit": "8850ad4f27076ad8fad138d08ed5c5668237a2eb",
+ "sincronizado_em": "2026-12-23",
  "arquivos": {
   "ALMANAKE.json": {
    "sha256": "27c4a98d29eb8abbc906dc65f5e52b045b67646029e15db7fd405c6e05e3a828",
@@ -35,8 +35,8 @@
    "bytes": 15378
   },
   "BAMBU-TRATAMENTO.json": {
-   "sha256": "cc2fc4aa1c8a1bcd2fec82445b0e9ff958685f3425c1108489e38665e3a555b7",
-   "bytes": 6347
+   "sha256": "22673c05621e338aaecb01071391e3a24a03084a1f47c4975a7a87dc01d99e24",
+   "bytes": 6880
   },
   "BEM-VIVER.json": {
    "sha256": "cd6364f35b9e6be74aba9b0e8e405c1cf422a06c0bb279d6c39ad80d684b0da2",
