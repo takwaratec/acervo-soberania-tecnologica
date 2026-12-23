@@ -84,8 +84,10 @@ perigo no inicio do curso (p. 14), e o critério de OSHE (p. 7) é genérico.
 ## 5. Limites declarados e limites da ficha
 
 - **Limites declarados:** não há (documento curricular).
-- **O que o documento não trata:** descarte de solução, lodo, efluente, toxicidade de preservantes;
-  busca por esses termos fora das passagens citadas não retornou ocorrência.
+- **O que o documento não trata, nos termos em que foi buscado:** a busca textual registrada no §1
+  ("solution", "residu", "effluent", "lixivia", "toxic" = 0; "dispos"/"waste" apenas em resíduo de
+  madeira, pp. 7 e 16) não localizou conteúdo sobre lodo, efluente ou toxicidade de preservantes;
+  a ficha não reivindica ausência de conteúdo relevante além do que essa busca permite.
 - **Limites desta ficha:** a edição custodiada é a revisada de agosto de 2025 (p. 1); o ano de publicação original não é impresso; a
   leitura foi feita sobre a extração integral, com conferência visual pendente.
 
@@ -105,7 +107,7 @@ Entrada **D19** da matriz do lote 0; continuidade E/P. É o exemplo mais claro, 
 
 - **Permite:** que o currículo CTS de Bamboo Works tem unidade HCS/N9401 que ensina "Use of Borax &
   Boric Acid" (pp. 15, 21); que tem critério geral de OSHE e de disposição de resíduos de madeira
-  (p. 7); que as buscas por solução, efluente, lixiviação e toxicidade não localizaram conteúdo sobre destino da solução (busca registrada no §1).
+  (p. 7); que a busca registrada no §1 ("solution", "residu", "effluent", "lixivia", "toxic" = 0; "dispos"/"waste" em resíduo de madeira) não localizou conteúdo sobre destino da solução.
 - **Não permite:** afirmar que o curso ensina o manejo seguro de química (não afirma); tomar o critério
   de OSHE como conteúdo químico; nem citar data de publicação original (o documento imprime apenas a revisão de agosto de 2025).
 
