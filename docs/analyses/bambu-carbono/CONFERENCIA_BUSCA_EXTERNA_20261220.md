@@ -42,32 +42,39 @@ autor (pares do corpus autoral, já na `main` e no Zenodo); as 10 restantes são
 |---|---|---|---|
 | ARAUJO, Letícia Medeiros de et al. (2025), *Life cycle assessment of the artisanal bamboo pole (Guadua angustifolia) production in the Brazilian Amazon* | `10.14295/bjs.v4i4.719` | local: `_privado/fontes-academicas/2025-araujo-acv-bambu-artesanal-amazonia/original.pdf` e `…/revisao-89/2025-araujo-et-al-acv-bambu-amazonia/original.pdf`; Drive: `corpus-bambu-20261130/fontes/araujo-2025.pdf` e `tratamentos-bambu/ficha-araujo-2025-acv-acre__original.pdf` | custodiada (local e Drive) |
 | CAMPOS, Ângela Diniz (2007), *Técnicas para produção de extrato pirolenhoso para uso agrícola* (Embrapa Clima Temperado, Circular Técnica 65) | sem DOI | local: `_privado/fontes-documentais/chatbot-takwara-2026-07-14/2007-embrapa-extrato-pirolenhoso/original.pdf`; Drive: `corpus-bambu-20261130/fontes/campos-2007.pdf` | custodiada (local e Drive) |
-| CHAMBERS, Elish et al. (2025), *From bamboo to biochar: a critical review…* (RSC Sustainability 3: 2712–2732) | `10.1039/D4SU00800F` | não localizada no acervo nem no índice do Drive (2.733 objetos de `00_CUSTODIA_R4`) | **FALTA** |
-| EUROPEAN BIOCHAR CERTIFICATE (2024), *Guidelines for a Sustainable Production of Biochar*, v10.4 | documento web (URL) | não localizada | **FALTA** |
+| CHAMBERS, Elish et al. (2025), *From bamboo to biochar: a critical review…* (RSC Sustainability 3: 2712–2732) | `10.1039/D4SU00800F` | local: `_privado/fontes-documentais/bambu-carbono-fontes-externas-20261220/chambers-2025-bamboo-to-biochar-rsc.pdf` (22 p., 1 475 632 B); Drive: `00_CUSTODIA_R4/bambu-carbono-fontes-externas-20261220/` | custodiada (local e Drive, 20/12/2026) |
+| EUROPEAN BIOCHAR CERTIFICATE (2024), *Guidelines for a Sustainable Production of Biochar*, v10.4 | documento web (URL) | local: `_privado/fontes-documentais/bambu-carbono-fontes-externas-20261220/ebc-2024-guidelines-v10-4.pdf` (71 p., 1 980 034 B); Drive: `00_CUSTODIA_R4/bambu-carbono-fontes-externas-20261220/` | custodiada (local e Drive, 20/12/2026) |
 | HERNÁNDEZ-MENA, Laidy E. et al. (2024), *Neotropical woody bamboo for sustainable biobased products and bioenergy: a review* | `10.1080/19397038.2024.2427020` | local: `_privado/fontes-academicas/revisao-89/2024-hernandez-mena-et-al-bambu-neotropical/original.pdf` (e `mtcc-release1/…`) | custodiada (local; ausente do índice atual do Drive) |
 | MARTINS, Vinicius Cantazini (2017), *Potencial da ação antifúngica do licor pirolenhoso de Hovenia dulcis…* (TCC, UTFPR) | sem DOI | local: pasta de ficha do acervo (`_privado/pareceres/fichas-leitura-20261121/martins-2017-licor-pirolenhoso-antifungico.html`); PDF original a confirmar | local a confirmar |
-| MATARRU, Andre Amba; SHIN, Donghoon (2025), *Biochar Production Technology as a Negative Emission Strategy: A Review* (Energies 18: 4898) | `10.3390/en18184898` | não localizada | **FALTA** |
+| MATARRU, Andre Amba; SHIN, Donghoon (2025), *Biochar Production Technology as a Negative Emission Strategy: A Review* (Energies 18: 4898) | `10.3390/en18184898` | local: `_privado/fontes-documentais/bambu-carbono-fontes-externas-20261220/matarru-shin-2025-biochar-negative-emission-energies.pdf` (35 p., 819 786 B); Drive: `00_CUSTODIA_R4/bambu-carbono-fontes-externas-20261220/` | custodiada (local e Drive, 20/12/2026) |
 | MATSUOKA, Jéssica Harue; BERALDO, Antonio Ludovico (2014), *Avaliação do tratamento preservativo de taliscas de bambu com ácido pirolenhoso* (FLORESTA 44: 11–20) | `10.5380/rf.v44i1.30220` | local: `_privado/fontes-academicas/revisao-89/2014-beraldo-matsuoka-pirolenhoso/original.pdf`; Drive: `tratamentos-liese-20261207/matsuoka-beraldo-2014-original.pdf` | custodiada (local e Drive) |
-| RODRIGUES, Leonor et al. (2023), *The importance of biochar quality and pyrolysis yield for soil carbon sequestration in practice* (EJSS 74: e13396) | `10.1111/ejss.13396` | não localizada (a pasta `rodrigues-2004-cinza-casca-arroz-polpa-bambu` é outra obra) | **FALTA** |
+| RODRIGUES, Leonor et al. (2023), *The importance of biochar quality and pyrolysis yield for soil carbon sequestration in practice* (EJSS 74: e13396) | `10.1111/ejss.13396` | local: `_privado/fontes-documentais/bambu-carbono-fontes-externas-20261220/rodrigues-2023-biochar-quality-pyrolysis-yield-ejss.pdf` (11 p., 2 186 017 B); Drive: `00_CUSTODIA_R4/bambu-carbono-fontes-externas-20261220/` (a pasta `rodrigues-2004-cinza-casca-arroz-polpa-bambu` é outra obra) | custodiada (local e Drive, 20/12/2026) |
 | STEFANDITYA, Yotam et al. (2022), *Design of Rocket Stove with CFD Simulation* (Proc. Borobudur, Atlantis Press) | `10.2991/978-94-6463-284-2_3` | local: `_privado/fontes-academicas/2023-stefanditya-rocket-stove-cfd/original.pdf` | custodiada (local; ausente do índice atual do Drive) |
 
-**Resultado (medido):** das 10 fontes de terceiro do Caderno 6 — **5 custodiadas** (Araujo, Campos, Matsuoka,
-Hernández-Mena, Stefanditya), **1 local a confirmar** (Martins 2017), **4 sem custódia** (Chambers 2025, Matarru &
-Shin 2025, Rodrigues 2023, European Biochar Certificate v10.4). Nenhuma delas está entre as 254 obras do acervo
-*Advances in Bamboo Science* (conferido por DOI: interseção vazia).
+**Resultado (medido):** das 10 fontes de terceiro do Caderno 6 — **9 custodiadas** (Araujo, Campos, Matsuoka,
+Hernández-Mena, Stefanditya, e, em 20/12/2026 à noite, Chambers 2025, Matarru & Shin 2025, Rodrigues 2023 e
+European Biochar Certificate v10.4 — achadas na busca externa e custodiadas em local e Drive), **1 local a
+confirmar** (Martins 2017). Nenhuma delas está entre as 254 obras do acervo *Advances in Bamboo Science* (conferido
+por DOI: interseção vazia).
 
-### 1.2. O que falta de custódia externa (fila de busca)
+### 1.2. Fila de busca externa — executada em 20/12/2026
 
-Estes quatro itens vão à busca externa — via gratuita, editora/repositório autorizado, certificadora —, e cada
-um entra no Drive em `00_CUSTODIA_R4/bambu-carbono-…/` com manifesto e sha256 antes de virar ficha:
+Os quatro itens que estavam **FALTA** foram achados e custodiados na mesma data, cada um sob rota aberta e
+conferido por magic bytes (`%PDF`), páginas e identidade (título/autores/DOI lidos na p. 1):
 
-1. **Chambers et al. 2025** — RSC Sustainability, `10.1039/D4SU00800F` (revisão crítica de pirólise de bambu:
-   é a revisão mais próxima do objeto da gaveta).
-2. **Matarru & Shin 2025** — Energies 18: 4898, `10.3390/en18184898` (biochar como emissão negativa; MDPI aberto).
-3. **Rodrigues et al. 2023** — EJSS 74: e13396, `10.1111/ejss.13396` (qualidade do biochar e rendimento da pirólise
-   para sequestro de carbono no solo; Wiley — verificar acesso).
-4. **European Biochar Certificate v10.4 (2024)** — documento web público (`european-biochar.org`), custodiado como
-   página/dossiê.
+| Obra | Rota que serviu | Págs. | Bytes | sha256 (12) |
+|---|---|---|---|---|
+| Chambers et al. 2025 (`10.1039/D4SU00800F`) | Wayback `if_` do PDF do RSC (snapshot 2025-10-01T14:18:26Z) — RSC direto devolveu 403 | 22 | 1 475 632 | `d28bfa76377e` |
+| Matarru & Shin 2025 (`10.3390/en18184898`) | MDPI direto (OpenAlex `oa_url`), 200 `%PDF` | 35 | 819 786 | `92488e945cbb` |
+| Rodrigues et al. 2023 (`10.1111/ejss.13396`) | Zenodo registro 10143846 — Wiley direto devolveu 403 | 11 | 2 186 017 | `eb736d1bd5f5` |
+| EBC v10.4 (2024) | `european-biochar.org/media/doc/2/version_en_10_4.pdf` (Version 10.4E, 20th December 2024) | 71 | 1 980 034 | `3575bc37847d` |
+
+- **Local:** `_privado/fontes-documentais/bambu-carbono-fontes-externas-20261220/` (4 PDFs + recibo).
+- **Drive:** `gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/bambu-carbono-fontes-externas-20261220/`
+  (recibo `RECIBO_CUSTODIA_BAMBU_CARBONO_FONTES_EXTERNAS_20261220.json`; `rclone copy --checksum`; `rclone check`
+  → 0 diferenças, 5 arquivos conferidos).
+- **Extração integral EN:** feita página a página em 20/12/2026 (marcador `<!-- PAGE: n -->`); as quatro podem
+  agora entrar como fichas R4 próprias da gaveta.
 
 ## 2. O acervo *Advances in Bamboo Science* — triagem por sublinha
 
@@ -114,18 +121,18 @@ Onda 5; o carvão dele, se houver, é desta.
 
 1. **O corpo de dados da gaveta existe e é suficiente para abrir com substância:** 25 obras do Bamboo Science
    (14 de estoque/sequestro, 12 de produto, 3 de biochar, 1 de crédito) + o Caderno 6 autoral + a bibliografia dele
-   (5 custodiadas de terceiro).
-2. **O que exige busca externa são 4 fontes do Caderno 6** (Chambers 2025, Matarru & Shin 2025, Rodrigues 2023,
-   EBC v10.4) — nenhuma das 254.
+   (9 custodiadas de terceiro; 1 local a confirmar, Martins 2017).
+2. **A busca externa das 4 fontes do Caderno 6 está feita** (Chambers 2025, Matarru & Shin 2025, Rodrigues 2023,
+   EBC v10.4) — custodiadas em local e Drive em 20/12/2026 (§1.2); nenhuma delas estava entre as 254.
 3. **Lacuna de corpus declarada por sublinha:** *cinza* (0 nas 254) e *crédito/MRV* (1 nas 254; o tema é de política
    pública, entra como leitura de contexto). A busca externa da gaveta nasce por essas duas linhas, depois de
    esgotado o corpus.
 
 ## 4. Próximo passo
 
-- Pedir/recolher as 4 fontes da fila (busca externa gratuita) e custodiá-las no Drive com manifesto.
-- Reprocessar as 25 obras do Bamboo Science em fichas R4 a partir das extrações já existentes em
-  `_privado/governanca-operacional/extracoes/advance-bamboo-science/lote_producao_final_2026-08-27/` (quarentena,
-  não publicadas).
-- Reprocessar as fichas herdadas de carbono dispersas em outras gavetas — decisão de migração é do soberano; por
-  ora entram por link.
+- Fichar pela R4 as 4 fontes recém-custodiadas (Chambers 2025; Matarru & Shin 2025; Rodrigues 2023; EBC v10.4).
+- Reprocessar as 25 obras do Bamboo Science em fichas R4 de leitura integral a partir das extrações já existentes
+  em `_privado/governanca-operacional/extracoes/advance-bamboo-science/lote_producao_final_2026-08-27/`
+  (quarentena, não publicadas).
+- As 4 fichas herdadas de carbono já foram migradas para esta gaveta (PR 455): `ficha-biochar-negative-emissions-review.md`,
+  `maia-biochar-eucalipto-2021.md`, `martins-2004-carbono-matas-ciliares.md`, `ficha-tome-acu-brancher-2010-carbono.md`.
