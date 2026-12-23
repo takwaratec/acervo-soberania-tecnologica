@@ -3,7 +3,7 @@
  "origem_repo": "takwaratec/TakwaraTec-Laboratorio-Editorial",
  "por_que_uma_copia": "o repositorio de governanca e privado e o acervo e publico",
  "mantido_por": "REGENCIA",
- "origem_commit": "660d8c4d30182591bb1a92cc11e785dc32341c62",
+ "origem_commit": "8df259480f7efbe18ecb9f4b8ca714542a52c056",
  "sincronizado_em": "2026-12-23",
  "arquivos": {
   "ALMANAKE.json": {
@@ -18,6 +18,14 @@
    "sha256": "6e8e2d51e8f5df5e0bb3cd778d301d1fd65dde908505993b5550e14b51350a4a",
    "bytes": 1331
   },
+  "BAMBU-CARBONO.json": {
+   "sha256": "58487820dfa64d93879fd2792d15f5ec29e7a872404baeb693af4912e894a4cc",
+   "bytes": 7983
+  },
+  "BAMBU-ESTRUTURAL.json": {
+   "sha256": "da2956d738fb9f6ef1a578e5853282f1641e39a6385321c2f1852c2c36f2c6ba",
+   "bytes": 1667
+  },
   "BAMBU-EXOTICO-NATIVO.json": {
    "sha256": "2579e7682193ae14893ac5b31300492f9e393190b752db045e38f1cb77abd655",
    "bytes": 1804
@@ -25,6 +33,10 @@
   "BAMBU-MOLDE-CURADORIA.json": {
    "sha256": "30d936308d820d63b2ca748da7f5ca747525f9b61f5cde1d2d491d8808fd4d3f",
    "bytes": 869
+  },
+  "BAMBU-PASSIVO-AMBIENTAL.json": {
+   "sha256": "7296720fdf536f1fa1eb9019bbf2c2b5db89273f359fbcd95ec8a48a36daa375",
+   "bytes": 3567
   },
   "BAMBU-POLITICA.json": {
    "sha256": "93a91b8008de28e50e90cd24c58def25f715e8b933530d6a5d8fae8ce1db4f70",
@@ -66,6 +78,10 @@
    "sha256": "d102c464b80c57d269696362fa17553042d7015f07803959c35b25c990306c5f",
    "bytes": 1770
   },
+  "COOPERACAO-BRASIL-CHINA.json": {
+   "sha256": "95c073b3f917b91320cfd2aa7064647dc141418e6f23ef9b23b8f97d9a7ef64d",
+   "bytes": 2318
+  },
   "CUPULAS-GEODESICAS.json": {
    "sha256": "686a7e3c1a5cb1fd7487b99e9618aeb6759a48face81aa3e60a0d2c4b3c175c3",
    "bytes": 10511
@@ -94,10 +110,6 @@
    "sha256": "c312a6290e7d924a52a69ed5905943ac05643288f4410628084398541d8a72b6",
    "bytes": 5784
   },
-  "MERCADO-E-ATORES.json": {
-   "sha256": "9e9f49c70db4e5573eed11eb7c3fc4dc56f8e8e058694bd940e41a48844cdf7b",
-   "bytes": 3578
-  },
   "MTCC-MEMORIA-AUTORAL.json": {
    "sha256": "dd002db0073b72a0e68f3507a82a42a2a637753fd23829fd9a4cc3786a675fd6",
    "bytes": 4787
@@ -107,8 +119,12 @@
    "bytes": 2415
   },
   "MTCC.json": {
-   "sha256": "274620d9b06677e891f5c2b0d82c37981b0fcbd27f614e5f721f9001603209a0",
-   "bytes": 1812
+   "sha256": "ad48248b9ea1dda46e726369c600c9415058d7821ac82d4be7ced9f84a7364c1",
+   "bytes": 2899
+  },
+  "ORCID-ZENODO-R1.json": {
+   "sha256": "9eabd23cfd9cc00c484217af1e630b1141d65f387df8de48a87adb2183faf28c",
+   "bytes": 2292
   },
   "POVOS-INDIGENAS.json": {
    "sha256": "e0c6fc848fa36559414c113505ba6a1d3b7a3500b4a5d30dbf9df4d49c427179",
@@ -134,10 +150,6 @@
    "sha256": "661ee3f3bd43344c0d29e7730170c7ddfd36655fa3ef68af6592c2f210a71bed",
    "bytes": 6205
   },
-  "REVISAO-CADERNOS-V1.json": {
-   "sha256": "c8b243c8685f5d93dd8ae80b2a7c35227f159416fbe12c60d4e67ce7317d083a",
-   "bytes": 3759
-  },
   "SANEAMENTO.json": {
    "sha256": "cc01eed1f5142a558a4e228cb4892b5668d713bdbb05eea15422251b5d3a77c2",
    "bytes": 11815
@@ -157,25 +169,13 @@
   "TRATAMENTOS-NATURAIS.json": {
    "sha256": "a935d86f9d1fd64e4af7563c0bf241c6d4aa94b36c0f366312445d2fffd299c7",
    "bytes": 1304
-  },
-  "VARREDURA-ATORES.json": {
-   "sha256": "71942bffaa408b1a55021ab7adb2e4f3e3364436ffecf789b337d987597f887d",
-   "bytes": 3443
-  },
-  "COOPERACAO-BRASIL-CHINA.json": {
-   "sha256": "95c073b3f917b91320cfd2aa7064647dc141418e6f23ef9b23b8f97d9a7ef64d",
-   "bytes": 2318
-  },
-  "BAMBU-CARBONO.json": {
-   "sha256": "58487820dfa64d93879fd2792d15f5ec29e7a872404baeb693af4912e894a4cc",
-   "bytes": 7983
-  },
-  "BAMBU-ESTRUTURAL.json": {
-   "sha256": "da2956d738fb9f6ef1a578e5853282f1641e39a6385321c2f1852c2c36f2c6ba",
-   "bytes": 1667
   }
  },
- "emendas": "ALMANAKE migra do registro antigo para o vivo (1d91d0de) · BAMBU-SCIENCE recupera 27 caminhos e 4 chaves que só existiam no espelho (bc601118) · REGENCIA declara 12 caminhos por nome no lugar de scripts/** e tests/** (5d869243) · saneamento das duas frentes sem estado · sincronizacao 2026-12-02: CUPULAS-GEODESICAS (estado medido de 0 para 49 arquivos + 2 scripts no escopo) e SANEAMENTO (frente aberta pelo soberano) · BAMBU-SCIENCE declara 2 scripts do HTML/guarda no write_scope (r4-claims 15073b1b, autorizado pelo soberano 2026-12-03) · 2026-12-08: BAMBU-TRATAMENTO entra no espelho (frente nova por cisao, autorizada pelo soberano em 2026-12-08) e BAMBU-SCIENCE perde 13 caminhos que migram para ela (r4-claims 9a02c871) · 2026-12-08: BAMBU-TRATAMENTO entra no espelho (cisao autorizada pelo soberano em 2026-12-08) e BAMBU-SCIENCE perde 13 caminhos que migram para ela; CUPULAS-GEODESICAS recebe o contrato admitido que so existia na ref; REGENCIA incorpora a emenda local de 2026-12-04 (r4-claims f9ecc65a) · 2026-12-08: BAMBU-POLITICA entra no espelho por derivacao exata (A9.5) — a frente esta admitida e homologada no ledger do Editorial (contrato BAMBU-POLITICA-PUBLICA-20261201-R1, commit 1cf29e6b) e ainda nao foi declarada em frentes_abertas/r4-claims, que nesta data carrega 22 frentes contra 19 neste espelho · 2026-12-12: HIS-ATHIS ganha ops/command-center/transicao-r4/auditoria-sol/HIS-ATHIS-20261212 e larga governanca/athis e governanca/frentes (A9.2: sobreposicao com REGENCIA e recusa; r4-claims 77d2f1c45, emenda autorizada pelo soberano) · 2026-12-12: tres frentes abertas por ato da regencia sob a grade de destinos (6 gavetas): EDUCACAO-CATEDRA, BIOECONOMIA-AMAZONICA, BAMBU-EXOTICO-NATIVO (r4-claims 0ff01b75) · 2026-12-12: mkdocs.yml sai de HIS-ATHIS e passa a EDITORIAL, que larga ops/command-center/** (ledger estava atras do contrato de 512726e9) (r4-claims f813824a) · 2026-12-13: BAMBU-EXOTICO-NATIVO declara a entrega da gaveta — PR 261 fundida em 836f21b3, 23 arquivos na main e gate DENTRO=23 FORA=0; a pendencia_declarada que prometia a PR venceu e virou campo `entregue` (r4-claims 1265d487) · 2026-12-13: BAMBU-TRATAMENTO registra 6 objetos custodiados de fonte aberta no Drive (52→53 PDFs; 55 objetos declarados; sha 5bd01657→307fd6ef), com round-trip 6/6. · 2026-12-14: BAMBU-TRATAMENTO registra a emenda de acabamentos no Drive (62→72 objetos; 59 PDFs; 164.894.930 bytes; sha 307fd6ef→bc71a011), com a composicao 52+6+4+10 reconciliada conforme o parecer do Sol. · 2026-12-14: VARREDURA-ATORES absorvida por MERCADO-E-ATORES (escopo zerado, A9.2 — as duas declaravam docs/analyses/mercado-e-atores; ato do soberano em resposta ao FAIL da PR #290). · 2026-12-14 (2): BAMBU-TRATAMENTO fecha as camadas 3 e 4 do IPBC (Troy Chemical Company BV, Newark/NJ; patente US 3.923.870 expirada em 1992) e sobe 5 objetos (72→77; 165.385.478 bytes; sha 40b58275). · 2026-12-14 (3): BAMBU-TRATAMENTO acata o parecer SOL (R2-01 a R2-08; peca v12 com F08 propagado; custodia 77/61/16 aceita) — sha d373a205. · 2026-12-14 (4): BAMBU-POLITICA recebe docs/analyses/mercado-e-atores/** no write_scope — o soberano declarou que a frente e de bambu politica e a gaveta orienta a regulamentacao da Lei do Bambu; MERCADO-E-ATORES permanece declarada ate ato do soberano. · 2026-12-15: MERCADO-E-ATORES absorvida por BAMBU-POLITICA (escopo zerado, A9.2 — as duas frentes declaravam docs/analyses/mercado-e-atores; ato do soberano de 2026-12-14: 'a nossa frente e de bambu politica'; FAIL do CI da PR #301). · 2026-12-14: REVISAO-CADERNOS abre em AGUARDANDO_PRE_CONDICAO. · 2026-12-16: BAMBU-BOTANICA aberta absorvendo docs/analyses/bambu-biologia/** (retirado de BAMBU-SCIENCE) — ato do soberano, thread 31542 (r4-claims 79751beb). · 2026-12-16 (2): TRATAMENTOS-NATURAIS aberta no ledger (ato do soberano, audio 16/12: 'abrir frente e rodar'); write_scope docs/analyses/tratamentos-naturais/** (r4-claims 82485cdc). · 2026-12-16 (4): PU-VEGETAL aberta no ledger (r4-claims fb80513d) e dona de docs/analyses/pu-vegetal/**; PU-ESPUMA-COLMO e PU-CHIERICE absorvidas por PU-VEGETAL (escopo zerado) — espelho derivado do commit do ledger. · 2026-12-16 (4): PU-VEGETAL aberta no ledger (r4-claims fb80513d) e dona de docs/analyses/pu-vegetal/** — espelho derivado do commit do ledger. · 2026-12-17: docs/analyses/index.md (indice da colecao) passa a EDITORIAL — nao tinha dono (r4-claims 7d3a936b). · 2026-12-16: CUPULAS-GEODESICAS ganha medicao_20261216 (20 fichas/167 unidades/25 objetos de custodia) — o espelho lia o numero de 02/12 (r4-claims 067802127). · 2026-12-16: REVISAO-CADERNOS restringe write_scope (A9.2) — docs/governanca e _privado/revisao-cadernos. · 2026-12-16: REVISAO-CADERNOS troca _revisao-cadernos (contido em visao-do-autor) por docs/analyses/revisao-cadernos (irmao). · 2026-12-19: CIENCIA-CIDADA ganha agente nomeado (executor HERMES_OPENCODE; consultor SOL, projeto Ciencia Cidada) — r4-claims e4133013. · 2026-12-19: MAMONA-AGROENERGIA aberta no ledger (ato do soberano 19/12, audio: 'criamos entao a gaveta Mamona Agroenergia'); write_scope docs/analyses/mamona-agroenergia/** e _privado/governanca-operacional/extracoes/mamona-agroenergia/**. r4-claims 315df3b3 · 2026-12-20: MAMONA-AGROENERGIA recebe nominais de pu-vegetal (os 4 caminhos do capítulo da mamona que vão para docs/analyses/mamona-agroenergia/ e 5 arquivos que citam o capítulo para re-apontar os links no mesmo commit) — ato do soberano de 20/12/2026, r4-claims a4f79bbd7 · 2026-12-20: a emenda MAMONA-AGROENERGIA sai — os 9 nomes de pu-vegetal são retirados do write_scope após o move (#423) e a higiene (#425); com eles, A9.2 reprovava toda PR de PU-VEGETAL (r4-claims 4bd8ad509) · 2026-12-20: SANEAMENTO recebe medicao_20261220, criterio_terminal corrigido (97 de 98 custodiadas; 37 fichas na gaveta), entregue da PR 366 e pendencia declarada — ato do soberano (\"Prossiga de A a E\"), r4-claims 4e140b435. A sincronizacao leva origem_commit ao HEAD e corrige o atraso de 1 commit anterior. · 2026-12-20: BAMBU-CARBONO aberta no ledger (ato do soberano, audio: \"Merge da 440, abra frente carbono\") — 38 -> 39 frentes (r4-claims d4b40dc8b) · 2026-12-20: BAMBU-SCIENCE extinta (ABSORVIDA) por ato do soberano (audio: \"a Bamboo Science tem que sumir do mapa\"); o caminho docs/analyses/bambu-carbono/** sai do escopo e fica com BAMBU-CARBONO (r4-claims d67e09f58) · 2026-12-20: SANEAMENTO — a emenda 4e140b435 foi sobrescrita pela reescrita da r4-claims em d4b40dc8b/d67e09f58 e reaplicada em 458514675 (mesmo conteúdo, blob 8ea137f71); origem_commit passa a 458514675. · 2026-12-20: SANEAMENTO recebe corpus_consolidado_20261220 (gaveta 40 arquivos/37 fichas, 97/98 custodiadas, confirmacao R4, custodia no Drive 41/41 conferida, fichas validate 0 erros, portal 7/7) — ato do soberano (audio: resolver a PR vencida e atualizar o registro com o corpus consolidado), r4-claims 8b25f834d/e42a3ace2; custodia informada no destino canonico (A11.1), lote migrado 50->204 arquivos. · 2026-12-20: emenda de escopo de BAMBU-CARBONO (r4-claims faf8e74b0) — 4 fichas de carbono de bioeconomia-amazonica/reforma-agraria + 8 arquivos que as citam, nominais, para a migracao (ato do soberano, audio: \"Sim, eu sugiro migrar primeiro e depois fazer o merge\") · 2026-12-20: BAMBU-ESTRUTURAL entra no espelho (frente aberta pelo soberano em 20/12, r4-claims e9235dde, 39 -> 40 frentes) com escopo docs/analyses/bambu-estrutural/**; BORO e BAMBU-TRATAMENTO re-sincronizados pelo mesmo ato (ponteiro absorvida_por de BORO passa a BAMBU-TRATAMENTO depois da extincao de BAMBU-SCIENCE em d67e09f58) · 2026-12-23: BAMBU-TRATAMENTO — nomeacao do novo executor declarada pelo soberano (audio: mesmo protocolo Open Code + DeepSeek; handoff de abertura; ligacao gestao de residuos com BAMBU-PASSIVO-AMBIENTAL) — r4-claims 660d8c4d · 2026-12-23: ALMANAKE recebe public/previa-jornal/** em TakwaraTec-Acervo-Web (repos_auxiliares) e tem o contrato ALMANAKE-PREVIA-MENU-R4-20261223-R1 admitido (PRONTA) — emenda do soberano de 20/12 (r4-claims f61912ea, 2164b0bb, 119e04d1). · 2026-12-23 (correcao): a PR 462 gravou ALMANAKE.json antigo (2243 B, 27c4a98d) por leitura de ref desatualizada; corrigido para o registro vivo de r4-claims 660d8c4d (3529 B, c975f18a: write_scope com public/previa-jornal/**, repos_auxiliares Acervo-Web, contrato presente true).",
+ "emendas": "ALMANAKE migra do registro antigo para o vivo (1d91d0de) · BAMBU-SCIENCE recupera 27 caminhos e 4 chaves que só existiam no espelho (bc601118) · REGENCIA declara 12 caminhos por nome no lugar de scripts/** e tests/** (5d869243) · saneamento das duas frentes sem estado · sincronizacao 2026-12-02: CUPULAS-GEODESICAS (estado medido de 0 para 49 arquivos + 2 scripts no escopo) e SANEAMENTO (frente aberta pelo soberano) · BAMBU-SCIENCE declara 2 scripts do HTML/guarda no write_scope (r4-claims 15073b1b, autorizado pelo soberano 2026-12-03) · 2026-12-08: BAMBU-TRATAMENTO entra no espelho (frente nova por cisao, autorizada pelo soberano em 2026-12-08) e BAMBU-SCIENCE perde 13 caminhos que migram para ela (r4-claims 9a02c871) · 2026-12-08: BAMBU-TRATAMENTO entra no espelho (cisao autorizada pelo soberano em 2026-12-08) e BAMBU-SCIENCE perde 13 caminhos que migram para ela; CUPULAS-GEODESICAS recebe o contrato admitido que so existia na ref; REGENCIA incorpora a emenda local de 2026-12-04 (r4-claims f9ecc65a) · 2026-12-08: BAMBU-POLITICA entra no espelho por derivacao exata (A9.5) — a frente esta admitida e homologada no ledger do Editorial (contrato BAMBU-POLITICA-PUBLICA-20261201-R1, commit 1cf29e6b) e ainda nao foi declarada em frentes_abertas/r4-claims, que nesta data carrega 22 frentes contra 19 neste espelho · 2026-12-12: HIS-ATHIS ganha ops/command-center/transicao-r4/auditoria-sol/HIS-ATHIS-20261212 e larga governanca/athis e governanca/frentes (A9.2: sobreposicao com REGENCIA e recusa; r4-claims 77d2f1c45, emenda autorizada pelo soberano) · 2026-12-12: tres frentes abertas por ato da regencia sob a grade de destinos (6 gavetas): EDUCACAO-CATEDRA, BIOECONOMIA-AMAZONICA, BAMBU-EXOTICO-NATIVO (r4-claims 0ff01b75) · 2026-12-12: mkdocs.yml sai de HIS-ATHIS e passa a EDITORIAL, que larga ops/command-center/** (ledger estava atras do contrato de 512726e9) (r4-claims f813824a) · 2026-12-13: BAMBU-EXOTICO-NATIVO declara a entrega da gaveta — PR 261 fundida em 836f21b3, 23 arquivos na main e gate DENTRO=23 FORA=0; a pendencia_declarada que prometia a PR venceu e virou campo `entregue` (r4-claims 1265d487) · 2026-12-13: BAMBU-TRATAMENTO registra 6 objetos custodiados de fonte aberta no Drive (52→53 PDFs; 55 objetos declarados; sha 5bd01657→307fd6ef), com round-trip 6/6. · 2026-12-14: BAMBU-TRATAMENTO registra a emenda de acabamentos no Drive (62→72 objetos; 59 PDFs; 164.894.930 bytes; sha 307fd6ef→bc71a011), com a composicao 52+6+4+10 reconciliada conforme o parecer do Sol. · 2026-12-14: VARREDURA-ATORES absorvida por MERCADO-E-ATORES (escopo zerado, A9.2 — as duas declaravam docs/analyses/mercado-e-atores; ato do soberano em resposta ao FAIL da PR #290). · 2026-12-14 (2): BAMBU-TRATAMENTO fecha as camadas 3 e 4 do IPBC (Troy Chemical Company BV, Newark/NJ; patente US 3.923.870 expirada em 1992) e sobe 5 objetos (72→77; 165.385.478 bytes; sha 40b58275). · 2026-12-14 (3): BAMBU-TRATAMENTO acata o parecer SOL (R2-01 a R2-08; peca v12 com F08 propagado; custodia 77/61/16 aceita) — sha d373a205. · 2026-12-14 (4): BAMBU-POLITICA recebe docs/analyses/mercado-e-atores/** no write_scope — o soberano declarou que a frente e de bambu politica e a gaveta orienta a regulamentacao da Lei do Bambu; MERCADO-E-ATORES permanece declarada ate ato do soberano. · 2026-12-15: MERCADO-E-ATORES absorvida por BAMBU-POLITICA (escopo zerado, A9.2 — as duas frentes declaravam docs/analyses/mercado-e-atores; ato do soberano de 2026-12-14: 'a nossa frente e de bambu politica'; FAIL do CI da PR #301). · 2026-12-14: REVISAO-CADERNOS abre em AGUARDANDO_PRE_CONDICAO. · 2026-12-16: BAMBU-BOTANICA aberta absorvendo docs/analyses/bambu-biologia/** (retirado de BAMBU-SCIENCE) — ato do soberano, thread 31542 (r4-claims 79751beb). · 2026-12-16 (2): TRATAMENTOS-NATURAIS aberta no ledger (ato do soberano, audio 16/12: 'abrir frente e rodar'); write_scope docs/analyses/tratamentos-naturais/** (r4-claims 82485cdc). · 2026-12-16 (4): PU-VEGETAL aberta no ledger (r4-claims fb80513d) e dona de docs/analyses/pu-vegetal/**; PU-ESPUMA-COLMO e PU-CHIERICE absorvidas por PU-VEGETAL (escopo zerado) — espelho derivado do commit do ledger. · 2026-12-16 (4): PU-VEGETAL aberta no ledger (r4-claims fb80513d) e dona de docs/analyses/pu-vegetal/** — espelho derivado do commit do ledger. · 2026-12-17: docs/analyses/index.md (indice da colecao) passa a EDITORIAL — nao tinha dono (r4-claims 7d3a936b). · 2026-12-16: CUPULAS-GEODESICAS ganha medicao_20261216 (20 fichas/167 unidades/25 objetos de custodia) — o espelho lia o numero de 02/12 (r4-claims 067802127). · 2026-12-16: REVISAO-CADERNOS restringe write_scope (A9.2) — docs/governanca e _privado/revisao-cadernos. · 2026-12-16: REVISAO-CADERNOS troca _revisao-cadernos (contido em visao-do-autor) por docs/analyses/revisao-cadernos (irmao). · 2026-12-19: CIENCIA-CIDADA ganha agente nomeado (executor HERMES_OPENCODE; consultor SOL, projeto Ciencia Cidada) — r4-claims e4133013. · 2026-12-19: MAMONA-AGROENERGIA aberta no ledger (ato do soberano 19/12, audio: 'criamos entao a gaveta Mamona Agroenergia'); write_scope docs/analyses/mamona-agroenergia/** e _privado/governanca-operacional/extracoes/mamona-agroenergia/**. r4-claims 315df3b3 · 2026-12-20: MAMONA-AGROENERGIA recebe nominais de pu-vegetal (os 4 caminhos do capítulo da mamona que vão para docs/analyses/mamona-agroenergia/ e 5 arquivos que citam o capítulo para re-apontar os links no mesmo commit) — ato do soberano de 20/12/2026, r4-claims a4f79bbd7 · 2026-12-20: a emenda MAMONA-AGROENERGIA sai — os 9 nomes de pu-vegetal são retirados do write_scope após o move (#423) e a higiene (#425); com eles, A9.2 reprovava toda PR de PU-VEGETAL (r4-claims 4bd8ad509) · 2026-12-20: SANEAMENTO recebe medicao_20261220, criterio_terminal corrigido (97 de 98 custodiadas; 37 fichas na gaveta), entregue da PR 366 e pendencia declarada — ato do soberano (\"Prossiga de A a E\"), r4-claims 4e140b435. A sincronizacao leva origem_commit ao HEAD e corrige o atraso de 1 commit anterior. · 2026-12-20: BAMBU-CARBONO aberta no ledger (ato do soberano, audio: \"Merge da 440, abra frente carbono\") — 38 -> 39 frentes (r4-claims d4b40dc8b) · 2026-12-20: BAMBU-SCIENCE extinta (ABSORVIDA) por ato do soberano (audio: \"a Bamboo Science tem que sumir do mapa\"); o caminho docs/analyses/bambu-carbono/** sai do escopo e fica com BAMBU-CARBONO (r4-claims d67e09f58) · 2026-12-20: SANEAMENTO — a emenda 4e140b435 foi sobrescrita pela reescrita da r4-claims em d4b40dc8b/d67e09f58 e reaplicada em 458514675 (mesmo conteúdo, blob 8ea137f71); origem_commit passa a 458514675. · 2026-12-20: SANEAMENTO recebe corpus_consolidado_20261220 (gaveta 40 arquivos/37 fichas, 97/98 custodiadas, confirmacao R4, custodia no Drive 41/41 conferida, fichas validate 0 erros, portal 7/7) — ato do soberano (audio: resolver a PR vencida e atualizar o registro com o corpus consolidado), r4-claims 8b25f834d/e42a3ace2; custodia informada no destino canonico (A11.1), lote migrado 50->204 arquivos. · 2026-12-20: emenda de escopo de BAMBU-CARBONO (r4-claims faf8e74b0) — 4 fichas de carbono de bioeconomia-amazonica/reforma-agraria + 8 arquivos que as citam, nominais, para a migracao (ato do soberano, audio: \"Sim, eu sugiro migrar primeiro e depois fazer o merge\") · 2026-12-20: BAMBU-ESTRUTURAL entra no espelho (frente aberta pelo soberano em 20/12, r4-claims e9235dde, 39 -> 40 frentes) com escopo docs/analyses/bambu-estrutural/**; BORO e BAMBU-TRATAMENTO re-sincronizados pelo mesmo ato (ponteiro absorvida_por de BORO passa a BAMBU-TRATAMENTO depois da extincao de BAMBU-SCIENCE em d67e09f58) · 2026-12-23: BAMBU-TRATAMENTO — nomeacao do novo executor declarada pelo soberano (audio: mesmo protocolo Open Code + DeepSeek; handoff de abertura; ligacao gestao de residuos com BAMBU-PASSIVO-AMBIENTAL) — r4-claims 660d8c4d · 2026-12-23: ALMANAKE recebe public/previa-jornal/** em TakwaraTec-Acervo-Web (repos_auxiliares) e tem o contrato ALMANAKE-PREVIA-MENU-R4-20261223-R1 admitido (PRONTA) — emenda do soberano de 20/12 (r4-claims f61912ea, 2164b0bb, 119e04d1). · 2026-12-23 (correcao): a PR 462 gravou ALMANAKE.json antigo (2243 B, 27c4a98d) por leitura de ref desatualizada; corrigido para o registro vivo de r4-claims 660d8c4d (3529 B, c975f18a: write_scope com public/previa-jornal/**, repos_auxiliares Acervo-Web, contrato presente true). · 2026-12-23 (2): sincronizacao completa de r4-claims 8df25948 — entram BAMBU-PASSIVO-AMBIENTAL (frente admitida por ato do soberano 23/12; 41 frentes) e ORCID-ZENODO-R1; MTCC.json atualizado (contrato presente true; task MTCC-PADRAO-ENTREGA-HTML-ESTADO-DA-ARTE-20261223-R2 FECHADA em 8df25948); saem do espelho os 3 arquivos que ja nao existem no registro vivo (MERCADO-E-ATORES, REVISAO-CADERNOS-V1, VARREDURA-ATORES).",
  "nota_emenda_manifesto": "2026-12-06: MTCC-MEMORIA-AUTORAL.json entrou no MANIFESTO — 18 arquivos no diretorio, 17 no manifesto desde 05/12, o teste do espelho reprovava e a main ficava com Governance Check vermelho em toda PR. Hash resincronizado apos #224 (campo autorreferencia_NAO_IMPOSTA acrescentado pela frente).",
- "removidos_nesta_sincronizacao": []
+ "removidos_nesta_sincronizacao": [
+  "MERCADO-E-ATORES.json",
+  "REVISAO-CADERNOS-V1.json",
+  "VARREDURA-ATORES.json"
+ ]
 }
