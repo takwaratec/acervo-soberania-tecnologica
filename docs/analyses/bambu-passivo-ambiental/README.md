@@ -58,11 +58,25 @@ Aberto o registro, o primeiro lote é o que já estava levantado no handoff R2 e
   King 2019, Arup 2018, INBAR TR22 (Compendium), EBF 2003/2005, INBAR TR20 e o bloco Liese
   1959–1987/2004–2015.
 
+## Estado do lote 1 (2026-12-23)
+
+Entraram na gaveta, ainda em revisão documental:
+
+- Dez fichas novas, com fontes conferidas contra as extrações: D04 (TR15), D08 (ECHO), D10 (Unido/
+  Vanuatu), D11 (FODER/Camarões), D19 (Bharat Skills), D23 (Kouyoumji 2022), D28 (EPA), D29 (OMS),
+  W03 (WBO Requirements) e W04/W05 (WBO Prospecto, duas edições numa ficha, declarado).
+- [`estado-da-arte-passivo-bambu.md`](estado-da-arte-passivo-bambu.md), em prosa.
+- Correção de registro: o arquivo então nomeado D27 não é a resenha do *Bamboo Preservation Compendium*
+  — é a resenha da FAO de *Paragons of forest management in Central Africa* (Unasylva 214/215, 2003);
+  foi renomeado e a pendência da resenha do Compendium ficou registrada.
+
 ## O que ainda não existe
 
-Fichas próprias, linha do tempo probatória, dossiê WBO e síntese da frente ainda não foram
-escritos. O lote 0 é inventário e recepção, não homologação: nenhum estado documental foi alterado
-e nenhuma aquisição foi feita por via não pública.
+Linha do tempo probatória e dossiê WBO (portal e listas de acreditados) ainda não foram escritos. As
+aquisições pendentes (INBAR 2022, UNIDO/KEFRI BamCraft, Bamboo U, Kaminski 2022, van der Lugt e King,
+Arup 2018, INBAR TR22, EBF 2003/2005, INBAR TR20, bloco Liese 1959–2015, resenha FAO do Compendium)
+estão em [`PENDENCIAS_AQUISICAO_20261223.json`](PENDENCIAS_AQUISICAO_20261223.json). Nada é homologado:
+o estado documental de todos os arquivos é em-revisão-documental.
 
 ## Regra de leitura
 
