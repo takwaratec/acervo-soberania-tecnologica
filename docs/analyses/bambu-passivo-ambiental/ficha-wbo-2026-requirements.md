@@ -98,8 +98,9 @@ revogação, divulgação pública de conduta irregular (p. 9).
 - **Limites declarados:** o documento não menciona assessoria técnica, revisão por pares ou padronização
   de conteúdo de tratamento químico; declara apenas que os requisitos gerais valem "for all categories"
   (p. 2). Não há seção de limitações.
-- **O que a obra não trata:** nenhuma menção a boro, borato, preservante, tar, creosoto, arseniato,
-  lixiviação, efluente ou destinação de resíduo na extração (busca por esses termos = 0).
+- **O que a obra não trata:** nos termos buscados no texto integral — boro, borato, preservante, tar,
+  creosoto, arseniato, lixiviação, efluente, resíduo — a busca deu 0 ocorrências; a ficha não afirma
+  ausência de qualquer conteúdo relevante além do que essa busca permite.
 - **Limites desta ficha:** leitura integral da extração (10 páginas); a existência de documentos WBO
   correlatos (portal, listas de acreditados) não foi verificada — é pendência do dossiê WBO.
 

@@ -38,7 +38,7 @@ o campo **nomeia** o problema desde 1981 e **não o mede** em 2022.
 A matriz registra 17 entradas: 7 de continuidade T/P (alerta e responsabilidade) e 1 T/O (Liese 1981);
 2 de ausência declarada de orientação (O/P: Vanuatu, Camarões); 2 de afirmação de aceitabilidade do
 borato (A: EBF 2021, INBAMBU); e 5 de trilha educacional ou empírica (E: currículo indiano, ACV de
-Araújo e os três WBO). A distribuição não é cronológica nem geográfica: o vazio aparece tanto em
+Araújo e os três WBO; a categoria E agrega os rótulos E/P e E/I da matriz). A distribuição não é cronológica nem geográfica: o vazio aparece tanto em
 manuais de campo (Vanuatu, Camarões) quanto em currículo nacional (Índia) e em certificação (WBO).
 Resumo por linha de evidência:
 

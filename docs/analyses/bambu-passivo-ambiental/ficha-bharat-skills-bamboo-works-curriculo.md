@@ -5,8 +5,8 @@ titulo: "Bharat Skills (Índia): o currículo de Bamboo Works ensina bórax e n�
 titulo_original: "Competency Based Curriculum — Bamboo Works (Duration: One Year) — Craftsmen Training Scheme (CTS), NSQF Level 2.5"
 autores:
   - Directorate General of Training (DGT) / Central Staff Training and Research Institute, Kolkata — Government of India
-ano: 2019
-nota_de_data: "O PDF nao declara ano na pagina de titulo; a versao consultada traz NSQF Level 2.5 e codigos NOS HCS/N9401 etc.; a data de 2019 e a do calendario de publicacao do CTS no periodo (nao impressa no documento) — declarada como provavel."
+ano: 2025
+nota_de_data: "A p. 1 do documento imprime 'Revised in August 2025' e 'Version: 3.0'. E a versao custodiada e a revisada de agosto de 2025; a pagina de titulo nao declara o ano de publicacao original do curriculo."
 veiculo: "Directorate General of Training — Craftsmen Training Scheme (CTS), Setor Handicrafts & Carpets, Kolkata"
 instituicao: "Ministry of Skill Development & Entrepreneurship — DGT, Government of India"
 identificador: "sem-doi-registrado"
@@ -34,12 +34,12 @@ declaracao_ia: "ficha produzida com assistencia de IA a partir da leitura das se
 Currículo de formação profissional de 35 páginas do Government of India, Ministry of Skill Development &
 Entrepreneurship, Directorate General of Training (DGT) — Craftsmen Training Scheme (CTS), *Bamboo
 Works*, duração de um ano, NSQF nível 2.5, setor Handicrafts & Carpets, do Central Staff Training and
-Research Institute, Kolkata (p. 1). Contém estrutura do curso, avaliação, qualificação de instrutores,
+Research Institute, Kolkata (p. 1; "Revised in August 2025", "Version: 3.0"). Contém estrutura do curso, avaliação, qualificação de instrutores,
 ferramentas, módulos de empregabilidade, unidades de competência com códigos NOS (HCS/N94xx) e a
 pareceria de horas por conteúdo (pp. 4–35).
 
 Para esta gaveta é o documento de currículo que ensina a usar boráx e ácido bórico no módulo de
-preservação, sem qualquer conteúdo sobre destino da solução.
+preservação; busca textual no PDF integral por "solution", "residu", "effluent", "lixivia" e "toxic" deu 0 ocorrências, e "dispos"/"waste" só aparecem em contexto de resíduo de madeira (pp. 7 e 16).
 
 ## 2. O que a fonte afirma (com página)
 
@@ -86,7 +86,7 @@ perigo no inicio do curso (p. 14), e o critério de OSHE (p. 7) é genérico.
 - **Limites declarados:** não há (documento curricular).
 - **O que o documento não trata:** descarte de solução, lodo, efluente, toxicidade de preservantes;
   busca por esses termos fora das passagens citadas não retornou ocorrência.
-- **Limites desta ficha:** a data não é impressa (o ano 2019 é provavel, declarado no front matter); a
+- **Limites desta ficha:** a edição custodiada é a revisada de agosto de 2025 (p. 1); o ano de publicação original não é impresso; a
   leitura foi feita sobre a extração integral, com conferência visual pendente.
 
 ## 6. Verificação de página
@@ -105,9 +105,9 @@ Entrada **D19** da matriz do lote 0; continuidade E/P. É o exemplo mais claro, 
 
 - **Permite:** que o currículo CTS de Bamboo Works tem unidade HCS/N9401 que ensina "Use of Borax &
   Boric Acid" (pp. 15, 21); que tem critério geral de OSHE e de disposição de resíduos de madeira
-  (p. 7); que não tem conteúdo sobre destino de solução química.
+  (p. 7); que as buscas por solução, efluente, lixiviação e toxicidade não localizaram conteúdo sobre destino da solução (busca registrada no §1).
 - **Não permite:** afirmar que o curso ensina o manejo seguro de química (não afirma); tomar o critério
-  de OSHE como conteúdo químico; nem citar a data 2019 como impressa no documento.
+  de OSHE como conteúdo químico; nem citar data de publicação original (o documento imprime apenas a revisão de agosto de 2025).
 
 ## 9. Controle de revisão
 
