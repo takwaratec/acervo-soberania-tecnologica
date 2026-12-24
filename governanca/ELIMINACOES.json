@@ -59,9 +59,9 @@
    "caminho": "docs/analyses/cooperacao-brasil-china/AUDITORIA_SOL_COOPERACAO-BRASIL-CHINA_MANIFEST_R1_c002d621.json",
    "sha256": "313d5f169534c42cd39862e26d0e639642de4e6bbe4be262889fff1c70364b73",
    "bytes": 26140,
-   "data": "2026-12-20",
+   "data": "2026-12-24",
    "motivo": "manifesto do par de selos do alvo c002d621. par de selos SUPERADO do pacote Sol da gaveta COOPERACAO-BRASIL-CHINA: o alvo c002d621 foi substituido por 958807e9 e este por c9277983. Tres pares no mesmo diretorio deixam o auditor sem saber qual ler; a regra e um so par vigente, o que o nome do arquivo declara pelo alvo. O conteudo auditado (prosa v2) nao muda: o par vigente e AUDITORIA_SOL_COOPERACAO-BRASIL-CHINA_MANIFEST_R1_c9277983.json. Eliminar selo nao e eliminar fonte nem o alvo: os commits c002d621 e 958807e9 continuam no historico.",
-   "autorizacao": "autorizacao do soberano em 2026-12-20, DM: 'Resolver os tres pares de selo com o PR e remover a branch remota'",
+   "autorizacao": "autorizacao do soberano em 2026-12-24, DM: 'Resolver os tres pares de selo com o PR e remover a branch remota'",
    "por": "FABIO_SOBERANO",
    "substituto": "docs/analyses/cooperacao-brasil-china/AUDITORIA_SOL_COOPERACAO-BRASIL-CHINA_MANIFEST_R1_c9277983.json"
   },
@@ -70,9 +70,9 @@
    "caminho": "docs/analyses/cooperacao-brasil-china/AUDITORIA_SOL_COOPERACAO-BRASIL-CHINA_HASHES_RESPONSE_R1_c002d621.json",
    "sha256": "8e808d2bacba15666cd53eff3bdd4e7d249bbaa61f4881fcef47f0e085c98cff",
    "bytes": 8755,
-   "data": "2026-12-20",
+   "data": "2026-12-24",
    "motivo": "resposta de hashes do par de selos do alvo c002d621. par de selos SUPERADO do pacote Sol da gaveta COOPERACAO-BRASIL-CHINA: o alvo c002d621 foi substituido por 958807e9 e este por c9277983. Tres pares no mesmo diretorio deixam o auditor sem saber qual ler; a regra e um so par vigente, o que o nome do arquivo declara pelo alvo. O conteudo auditado (prosa v2) nao muda: o par vigente e AUDITORIA_SOL_COOPERACAO-BRASIL-CHINA_MANIFEST_R1_c9277983.json. Eliminar selo nao e eliminar fonte nem o alvo: os commits c002d621 e 958807e9 continuam no historico.",
-   "autorizacao": "autorizacao do soberano em 2026-12-20, DM: 'Resolver os tres pares de selo com o PR e remover a branch remota'",
+   "autorizacao": "autorizacao do soberano em 2026-12-24, DM: 'Resolver os tres pares de selo com o PR e remover a branch remota'",
    "por": "FABIO_SOBERANO",
    "substituto": "docs/analyses/cooperacao-brasil-china/AUDITORIA_SOL_COOPERACAO-BRASIL-CHINA_MANIFEST_R1_c9277983.json"
   },
@@ -81,9 +81,9 @@
    "caminho": "docs/analyses/cooperacao-brasil-china/AUDITORIA_SOL_COOPERACAO-BRASIL-CHINA_MANIFEST_R1_958807e9.json",
    "sha256": "bc50af8ca7039ddc25b118e8543ba7c7fbab12d1a78f0e35cd7fe706f9fc7920",
    "bytes": 26140,
-   "data": "2026-12-20",
+   "data": "2026-12-24",
    "motivo": "manifesto do par de selos do alvo 958807e9. par de selos SUPERADO do pacote Sol da gaveta COOPERACAO-BRASIL-CHINA: o alvo c002d621 foi substituido por 958807e9 e este por c9277983. Tres pares no mesmo diretorio deixam o auditor sem saber qual ler; a regra e um so par vigente, o que o nome do arquivo declara pelo alvo. O conteudo auditado (prosa v2) nao muda: o par vigente e AUDITORIA_SOL_COOPERACAO-BRASIL-CHINA_MANIFEST_R1_c9277983.json. Eliminar selo nao e eliminar fonte nem o alvo: os commits c002d621 e 958807e9 continuam no historico.",
-   "autorizacao": "autorizacao do soberano em 2026-12-20, DM: 'Resolver os tres pares de selo com o PR e remover a branch remota'",
+   "autorizacao": "autorizacao do soberano em 2026-12-24, DM: 'Resolver os tres pares de selo com o PR e remover a branch remota'",
    "por": "FABIO_SOBERANO",
    "substituto": "docs/analyses/cooperacao-brasil-china/AUDITORIA_SOL_COOPERACAO-BRASIL-CHINA_MANIFEST_R1_c9277983.json"
   },
@@ -92,9 +92,9 @@
    "caminho": "docs/analyses/cooperacao-brasil-china/AUDITORIA_SOL_COOPERACAO-BRASIL-CHINA_HASHES_RESPONSE_R1_958807e9.json",
    "sha256": "6d7c6e78b57d5a776f4c25188635aae4ed3539e229dbac3f91636174e06bc3e6",
    "bytes": 8755,
-   "data": "2026-12-20",
+   "data": "2026-12-24",
    "motivo": "resposta de hashes do par de selos do alvo 958807e9. par de selos SUPERADO do pacote Sol da gaveta COOPERACAO-BRASIL-CHINA: o alvo c002d621 foi substituido por 958807e9 e este por c9277983. Tres pares no mesmo diretorio deixam o auditor sem saber qual ler; a regra e um so par vigente, o que o nome do arquivo declara pelo alvo. O conteudo auditado (prosa v2) nao muda: o par vigente e AUDITORIA_SOL_COOPERACAO-BRASIL-CHINA_MANIFEST_R1_c9277983.json. Eliminar selo nao e eliminar fonte nem o alvo: os commits c002d621 e 958807e9 continuam no historico.",
-   "autorizacao": "autorizacao do soberano em 2026-12-20, DM: 'Resolver os tres pares de selo com o PR e remover a branch remota'",
+   "autorizacao": "autorizacao do soberano em 2026-12-24, DM: 'Resolver os tres pares de selo com o PR e remover a branch remota'",
    "por": "FABIO_SOBERANO",
    "substituto": "docs/analyses/cooperacao-brasil-china/AUDITORIA_SOL_COOPERACAO-BRASIL-CHINA_MANIFEST_R1_c9277983.json"
   }
