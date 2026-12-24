@@ -126,10 +126,10 @@
    "sha256": "17990b81e15f05253dc2c715a64171d844cbcd1ed4da9cedd47590122ee0dd35",
    "bytes": 27999,
    "data": "2026-12-24",
-   "motivo": "par de selos SUPERADO: o parecer externo Sol R1 (FAIL) foi acatado e a prosa v3 (14 obras) tem selo novo sobre af0a2223; um so par vigente — o nome do arquivo carrega o alvo.",
+   "motivo": "par de selos SUPERADO: o parecer externo Sol R1 (FAIL) foi acatado e a prosa v3 (14 obras) tem selo novo sobre dbb3bd7f; um so par vigente — o nome do arquivo carrega o alvo.",
    "autorizacao": "Acatamento do parecer Sol R1 (F01–F09) e re-selagem da frente, 2026-12-24",
    "por": "FABIO_SOBERANO",
-   "substituto": "docs/analyses/cooperacao-brasil-china/AUDITORIA_SOL_COOPERACAO-BRASIL-CHINA_MANIFEST_R1_af0a2223.json"
+   "substituto": "docs/analyses/cooperacao-brasil-china/AUDITORIA_SOL_COOPERACAO-BRASIL-CHINA_MANIFEST_R1_dbb3bd7f.json"
   },
   {
    "slug": "auditoria-sol-coop-10419004-hashes",
@@ -137,10 +137,10 @@
    "sha256": "5c316c7f70eb4e78fefe3ac9186f7da412c61709b53771d7cb61361d92de1f0e",
    "bytes": 9810,
    "data": "2026-12-24",
-   "motivo": "resposta de hashes do par de selos SUPERADO: a prosa v3 (14 obras), que acata o parecer Sol R1, tem par novo sobre af0a2223; o par vigente e o do alvo af0a2223.",
+   "motivo": "resposta de hashes do par de selos SUPERADO: a prosa v3 (14 obras), que acata o parecer Sol R1, tem par novo sobre dbb3bd7f; o par vigente e o do alvo dbb3bd7f.",
    "autorizacao": "Acatamento do parecer Sol R1 (F01–F09) e re-selagem da frente, 2026-12-24",
    "por": "FABIO_SOBERANO",
-   "substituto": "docs/analyses/cooperacao-brasil-china/AUDITORIA_SOL_COOPERACAO-BRASIL-CHINA_MANIFEST_R1_af0a2223.json"
+   "substituto": "docs/analyses/cooperacao-brasil-china/AUDITORIA_SOL_COOPERACAO-BRASIL-CHINA_MANIFEST_R1_dbb3bd7f.json"
   }
  ]
 }
