@@ -17,8 +17,11 @@ data_revisao: 2026-12-23
 
 **Para:** auditor externo (Sol), com acesso ao repositório público no GitHub.
 
-O pacote está selado no commit de conteúdo `c573d6032d7ae771e97e60ef03f0a69f54f8d6c2` da branch `hermes/bambu-plastico-20261223`. O
-manifesto e a resposta de hashes foram publicados depois, no commit de empacotamento.
+O pacote está selado no **merge commit `1fddd4ddbefc84302e141d4e7daf9cf91d358d2f`** (squash do PR #474) na
+`main`. O manifesto R2 (`AUDITORIA_SOL_BAMBU-PLASTICO_MANIFEST_R2_1fddd4dd.json`) e a resposta de hashes R2
+foram publicados depois, no commit de empacotamento. Ele traz `caminho_privado`, `sha256` e `bytes` para cada uma das 26 fontes custodiadas (`fontes`) e das 21
+extrações de texto (`textos_extraidos`); o diretório de custódia privada é
+`_privado/fontes-documentais/bambu-plastico-20261223` (relativo à raiz do acervo; fora do GitHub).
 
 ## O que se pede
 
@@ -42,12 +45,14 @@ manifesto e a resposta de hashes foram publicados depois, no commit de empacotam
 | As 12 fichas | `docs/analyses/bambu-plastico/ficha-*.md` |
 | Auditoria interna Teco (brief, parecer, transcript) | `docs/analyses/bambu-plastico/auditoria_interna_teco/` |
 | Acatamento | `docs/analyses/bambu-plastico/NOTA_TECO_R1_ACATAMENTO.md` |
-| Manifesto | `docs/analyses/bambu-plastico/AUDITORIA_SOL_BAMBU-PLASTICO_MANIFEST_R1_c573d603.json` |
-| Resposta de hashes | `docs/analyses/bambu-plastico/AUDITORIA_SOL_BAMBU-PLASTICO_HASHES_RESPONSE_R1_c573d603.json` |
+| Manifesto (R2, corrente) | `docs/analyses/bambu-plastico/AUDITORIA_SOL_BAMBU-PLASTICO_MANIFEST_R2_1fddd4dd.json` |
+| Resposta de hashes (R2) | `docs/analyses/bambu-plastico/AUDITORIA_SOL_BAMBU-PLASTICO_HASHES_RESPONSE_R2_1fddd4dd.json` |
 | Índice de selos | `docs/analyses/bambu-plastico/SELOS.md` |
 
-As fontes primárias (PDFs, páginas e JSON) são de terceiros e ficam em custódia privada, com sha256
-declarado no manifesto privado; não estão no repositório público.
+As fontes primárias (11 PDFs, 12 HTML e 3 JSON) e 21 extrações de texto são de terceiros e ficam em custódia
+privada, cada uma com `caminho_privado`, `sha256` e `bytes` no manifesto R2; o `MANIFESTO_SHA256.txt`
+privado tem 27 linhas (26 capturas + o registro). O auditor que só lê o GitHub confere os hashes declarados e
+as citações na extração; para abrir o binário, pede o diretório privado a Fabio.
 
 ## O que esta auditoria não é
 

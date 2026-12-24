@@ -1,0 +1,638 @@
+{
+ "schema": "TAKWARATEC_R4_AUDIT_MANIFEST_R1",
+ "versao": "2.0.0",
+ "manifest_id": "BAMBU-PLASTICO-AUDITORIA-SOL-20261223-R2",
+ "status": "ABERTO",
+ "gerado_utc": "2026-12-24T12:55:00+00:00",
+ "tipo": "CONTEUDO",
+ "frente": "bambu-plastico",
+ "autoridade": "FABIO (soberano) — 23/12/2026: auditoria Sol, aprofundamento, pacote; 24/12/2026: merge #474 autorizado e custódia com caminho da custódia da leitura do Sol",
+ "alvo_branch": "main",
+ "alvo_commit": "1fddd4ddbefc84302e141d4e7daf9cf91d358d2f",
+ "alvo_nota": "alvo_commit é o merge commit (squash) do PR #474 na main; os bytes auditados da gaveta são os deste commit. O manifesto não nomeia o próprio commit; foi publicado no commit de empacotamento.",
+ "aviso_de_leitura": "Este arquivo descreve o alvo_commit e vale para ele. Não há ponteiro em ops/command-center/auditoria-atual/. Leia o conteúdo com `git checkout 1fddd4ddbefc84302e141d4e7daf9cf91d358d2f` (ou a main).",
+ "o_que_esta_auditoria_e": "CONTEÚDO e FIDELIDADE À FONTE das 12 fichas, do índice e da custódia do tópico plástico de bambu. Não é auditoria de runtime, de código, de governança ou de autoridade.",
+ "o_que_nao_e": "Não se pede minuta normativa, parecer jurídico nem avaliação de política.",
+ "pergunta": "Cada afirmação numérica e cada citação literal das 12 fichas são fielmente sustentadas pelas fontes custodiadas, e o que não foi medido está declarado?",
+ "parte_1_perguntas": [
+  {
+   "id": "Q1",
+   "pergunta": "Cada citação literal entre aspas nas 12 fichas existe na fonte custodiada e na página declarada?",
+   "criterio": "PDFs paginados: localizar passagem e página. HTML: INCONCLUSIVO para página."
+  },
+  {
+   "id": "Q2",
+   "pergunta": "Cada número e o seu sujeito são os da fonte?",
+   "criterio": "15 e 2,5 mg/kg; 748/644/104/580/21; 1/3 vs 15% e 60×; 3/20 e 333/266/191 mg/kg; 35,90% vs 2,33% vs 0,00% e 0,17/0,07/<0,01 mg/dm²; 0,2 mg/dm²; 30/05/2025 e 01/06/2026; US$ 18.243.698 / 156.833 / 317.752 e ~5,3×."
+  },
+  {
+   "id": "Q3",
+   "pergunta": "As ausências declaradas (0 ocorrências de 'bambu' em RDC 56/2012, RDC 589/2021 e Q&A 2020; nenhuma menção a sacola) se sustentam e estão limitadas ao termo buscado?",
+   "criterio": "Conferir a busca textual; ausência de termo não pode ser escrita como proibição expressa."
+  },
+  {
+   "id": "Q4",
+   "pergunta": "Custódia e contagem fecham: 12 fichas, 26 arquivos capturados, 27 linhas no manifesto privado, sha256 declarados?",
+   "criterio": "Comparar com REGISTRO_CUSTODIA_P2_20261223.json e MANIFESTO_SHA256.txt (privados; caminho_privado em `fontes`)."
+  }
+ ],
+ "fontes": [
+  {
+   "path": "_privado/fontes-documentais/bambu-plastico-20261223/bfr-faq-en-20260717.pdf",
+   "sha256": "79ba1c8f9aa0bf65e7f51458d2583cd00af8c493dddb90c728b35bcf4a46894a",
+   "bytes": 373733,
+   "papel": "BfR — FAQ sobre louça e utensílios de resina melamina-formaldeído (versão corrente)",
+   "fontes_id": "P2-01",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/bambu-plastico-20261223/bfr-faq-en-20260717.pdf",
+   "metodo": "registro_custodia_privada"
+  },
+  {
+   "path": "_privado/fontes-documentais/bambu-plastico-20261223/bfr-faq-de-20260717.pdf",
+   "sha256": "1c87f9a5423dc44a2b7f85f1ba98401d1bd7d765ffb4280111dcdad80056c5fa",
+   "bytes": 359688,
+   "papel": "BfR — FAQ sobre louça e utensílios de resina melamina-formaldeído (versão corrente)",
+   "fontes_id": "P2-01",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/bambu-plastico-20261223/bfr-faq-de-20260717.pdf",
+   "metodo": "registro_custodia_privada"
+  },
+  {
+   "path": "_privado/fontes-documentais/bambu-plastico-20261223/bfr-faq-de-pagina.html",
+   "sha256": "53239fa22c34e91d0d2252d64d22411f8d4abb5c5344a9f5266ee10272be9549",
+   "bytes": 379822,
+   "papel": "BfR — FAQ sobre louça e utensílios de resina melamina-formaldeído (versão corrente)",
+   "fontes_id": "P2-01",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/bambu-plastico-20261223/bfr-faq-de-pagina.html",
+   "metodo": "registro_custodia_privada"
+  },
+  {
+   "path": "_privado/fontes-documentais/bambu-plastico-20261223/bfr-faq-en-20191125.pdf",
+   "sha256": "7708e5462fd9651facb8b861a96d4a75134e8743d0be945a8ea8a41f7a024da1",
+   "bytes": 50290,
+   "papel": "BfR — FAQ versão anterior (25 de novembro de 2019)",
+   "fontes_id": "P2-02",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/bambu-plastico-20261223/bfr-faq-en-20191125.pdf",
+   "metodo": "registro_custodia_privada"
+  },
+  {
+   "path": "_privado/fontes-documentais/bambu-plastico-20261223/ce-bamboozling-pagina.html",
+   "sha256": "648fd85fc3a3eb9cd26df35ff8ab580973a5795ccdc73367cc7ed5f9bc970cb6",
+   "bytes": 160523,
+   "papel": "Comissão Europeia — página da ação coordenada «Bamboo-zling» (fraude alimentar, FCM)",
+   "fontes_id": "P2-03",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/bambu-plastico-20261223/ce-bamboozling-pagina.html",
+   "metodo": "registro_custodia_privada"
+  },
+  {
+   "path": "_privado/fontes-documentais/bambu-plastico-20261223/ce-bamboozling-qandas-2022.pdf",
+   "sha256": "7a5cca857322854676a27d3de1f36475951615c1f78e4f6d3d39ffc7e4dfe808",
+   "bytes": 397509,
+   "papel": "Comissão Europeia — perguntas e respostas da ação «Bamboo-zling» (PDF)",
+   "fontes_id": "P2-04",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/bambu-plastico-20261223/ce-bamboozling-qandas-2022.pdf",
+   "metodo": "registro_custodia_privada"
+  },
+  {
+   "path": "_privado/fontes-documentais/bambu-plastico-20261223/fcm-wg-note-20200623.pdf",
+   "sha256": "0f6e09fc4b9d7da02995b2a287bd21187780101bf22fb9264010b99be5fc841c",
+   "bytes": 205654,
+   "papel": "Nota do Grupo de Peritos em Materiais em Contato com Alimentos (FCM) da Comissão Europeia sobre bambu moído em plásticos — 23/06/2020, substitui a nota de junho de 2019",
+   "fontes_id": "P2-05",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/bambu-plastico-20261223/fcm-wg-note-20200623.pdf",
+   "metodo": "registro_custodia_privada"
+  },
+  {
+   "path": "_privado/fontes-documentais/bambu-plastico-20261223/liu-2024-toxics-12-143.pdf",
+   "sha256": "90a7090605c861414fe46f874c5ece71277ec51c322c12a1afbf12dd2830cd4a",
+   "bytes": 1062074,
+   "papel": "Liu et al. (2024) — Toxics 12(2):143, migração de melamina e derivados de louça de melamina/bambu/palha de trigo comprada na China",
+   "fontes_id": "P2-06",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/bambu-plastico-20261223/liu-2024-toxics-12-143.pdf",
+   "metodo": "registro_custodia_privada"
+  },
+  {
+   "path": "_privado/fontes-documentais/bambu-plastico-20261223/anvisa-rdc-589-2021.html",
+   "sha256": "860da93249b15e977f41853bed0b112b9840ff8b97cb43c4415bd36e89a468e4",
+   "bytes": 109611,
+   "papel": "ANVISA — RDC nº 589, de 20/12/2021 (DOU 22/12/2021, ed. 240, seção 1, p. 298)",
+   "fontes_id": "P2-07",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/bambu-plastico-20261223/anvisa-rdc-589-2021.html",
+   "metodo": "registro_custodia_privada"
+  },
+  {
+   "path": "_privado/fontes-documentais/bambu-plastico-20261223/anvisa-rdc-56-2012.pdf",
+   "sha256": "ddf9a0b35268eecc4c8ba65b1f97703d1a7cb5c506ba1a693820e4752229e283",
+   "bytes": 678003,
+   "papel": "ANVISA — RDC nº 56, de 16/11/2012 (lista positiva de monômeros e polímeros)",
+   "fontes_id": "P2-08",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/bambu-plastico-20261223/anvisa-rdc-56-2012.pdf",
+   "metodo": "registro_custodia_privada"
+  },
+  {
+   "path": "_privado/fontes-documentais/bambu-plastico-20261223/anvisa-qa-materiais-contato-alimentos-2020.pdf",
+   "sha256": "e84075186f8ed1059dec96c8e376c8a7c9e673ff4852b5333b783773c72747ba",
+   "bytes": 582676,
+   "papel": "ANVISA — Perguntas e respostas: materiais em contato com alimentos (versão 2020)",
+   "fontes_id": "P2-09",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/bambu-plastico-20261223/anvisa-qa-materiais-contato-alimentos-2020.pdf",
+   "metodo": "registro_custodia_privada"
+  },
+  {
+   "path": "_privado/fontes-documentais/bambu-plastico-20261223/gb-18580-2025-ficha-oficial.html",
+   "sha256": "8b754861e9485453e2dd68c998e9533a0ad013da60847ef61a1224f029206b59",
+   "bytes": 24868,
+   "papel": "GB 18580-2025 — ficha oficial da norma chinesa (limite de emissão de formaldeído em painéis à base de madeira)",
+   "fontes_id": "P2-10",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/bambu-plastico-20261223/gb-18580-2025-ficha-oficial.html",
+   "metodo": "registro_custodia_privada"
+  },
+  {
+   "path": "_privado/fontes-documentais/bambu-plastico-20261223/lgl-bayern-2018-bambusartikel.html",
+   "sha256": "c340657b332e926043137a4be868bde7a421e46e9bebcf710940c0b2f11cb412",
+   "bytes": 134610,
+   "papel": "LGL Bayern (2018) — resultados de 2018 sobre artigos de «bambu» (migração de formaldeído e melamina)",
+   "fontes_id": "P2-11",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/bambu-plastico-20261223/lgl-bayern-2018-bambusartikel.html",
+   "metodo": "registro_custodia_privada"
+  },
+  {
+   "path": "_privado/fontes-documentais/bambu-plastico-20261223/comex-4ncm-import-2020-2025.json",
+   "sha256": "87268e75c14d0ea2aca32392d648feceba9541c3d6165d5b3c979f62df368e56",
+   "bytes": 4091,
+   "papel": "Comex Stat (MDIC) — recorte de 2020-2025 dos quatro códigos de mesa/cozinha e louça descartável (44191900, 44191100, 44191200, 48236100)",
+   "fontes_id": "P2-12",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/bambu-plastico-20261223/comex-4ncm-import-2020-2025.json",
+   "metodo": "registro_custodia_privada"
+  },
+  {
+   "path": "_privado/fontes-documentais/bambu-plastico-20261223/comex-4ncm-export-2020-2025.json",
+   "sha256": "da88b61ff99416335bf4cea87c77136df1f2cdb97ff230b2b270c569ee38f262",
+   "bytes": 4034,
+   "papel": "Comex Stat (MDIC) — recorte de 2020-2025 dos quatro códigos de mesa/cozinha e louça descartável (44191900, 44191100, 44191200, 48236100)",
+   "fontes_id": "P2-12",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/bambu-plastico-20261223/comex-4ncm-export-2020-2025.json",
+   "metodo": "registro_custodia_privada"
+  },
+  {
+   "path": "_privado/fontes-documentais/bambu-plastico-20261223/comex-request.json",
+   "sha256": "83a75eada3e634c6dc7dd4a122b7a844ef30f859116670ae6824c5ad7ea3af52",
+   "bytes": 287,
+   "papel": "Comex Stat (MDIC) — recorte de 2020-2025 dos quatro códigos de mesa/cozinha e louça descartável (44191900, 44191100, 44191200, 48236100)",
+   "fontes_id": "P2-12",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/bambu-plastico-20261223/comex-request.json",
+   "metodo": "registro_custodia_privada"
+  },
+  {
+   "path": "_privado/fontes-documentais/bambu-plastico-20261223/anvisa-in-160-2022.pdf",
+   "sha256": "033d3ec6ae903c5ffb8070ba1d6e732a942da70c9db3da29ab57ff0741c8f33a",
+   "bytes": 730313,
+   "papel": "ANVISA — IN nº 160, de 01/07/2022 (limites maximum de contaminantes) — capturada apenas como referência de fronteira (o broto é do tópico P5, nao desta frente)",
+   "fontes_id": "P2-13",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/bambu-plastico-20261223/anvisa-in-160-2022.pdf",
+   "metodo": "registro_custodia_privada"
+  },
+  {
+   "path": "_privado/fontes-documentais/bambu-plastico-20261223/22_aesan_2021_plasticos_bambu.pdf",
+   "sha256": "f81289e52b95f87316201700eaf729753185bd7baf5485b001498222cd1418b2",
+   "bytes": 538184,
+   "papel": "AESAN (Espanha) — nota de 29/01/2021 sobre objetos plásticos em contato com alimento com bambu ou fibra vegetal não autorizada",
+   "fontes_id": "P2-14",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/bambu-plastico-20261223/22_aesan_2021_plasticos_bambu.pdf",
+   "metodo": "registro_custodia_privada"
+  },
+  {
+   "path": "_privado/fontes-documentais/bambu-plastico-20261223/25_fsa_uk_blog_2024_bamboo.html",
+   "sha256": "8bc9ac11bcf660d2b95cffbddfaf5c9fe04f2fc437a14f5c299486bdf6123c51",
+   "bytes": 58788,
+   "papel": "Food Standards Agency (Reino Unido) — blog de 30/07/2024: o que são compósitos plásticos de bambu e por que não devem ser usados para comida ou bebida",
+   "fontes_id": "P2-15",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/bambu-plastico-20261223/25_fsa_uk_blog_2024_bamboo.html",
+   "metodo": "registro_custodia_privada"
+  },
+  {
+   "path": "_privado/fontes-documentais/bambu-plastico-20261223/14_sif_projeto_plastico_bambu.html",
+   "sha256": "4e396a8b5e1618f73ec753a5d5dabba76bfd063d3008b394ea967faa706084a8",
+   "bytes": 8149,
+   "papel": "SIF — página do 'Projeto Plástico Bambu' (compósito de plástico reciclado com fibra vegetal)",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/bambu-plastico-20261223/14_sif_projeto_plastico_bambu.html",
+   "metodo": "registro_custodia_privada"
+  },
+  {
+   "path": "_privado/fontes-documentais/bambu-plastico-20261223/15_fapesp_falso_biodegradavel.html",
+   "sha256": "684c067c3a748e5e6b94681d51cb855f55e4384dfcc55e0798bcd34a084b5204",
+   "bytes": 80196,
+   "papel": "Agência FAPESP, 27/09/2023 — produtos de 'falso plástico biodegradável' em 40 estabelecimentos (Unifesp)",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/bambu-plastico-20261223/15_fapesp_falso_biodegradavel.html",
+   "metodo": "registro_custodia_privada"
+  },
+  {
+   "path": "_privado/fontes-documentais/bambu-plastico-20261223/16_inbar_bamboo_solution_2024.pdf",
+   "sha256": "6185a00e041babe4a5388db444a5543e14706cf6b55d4c0b3c956dfb5f8abe6b",
+   "bytes": 15901,
+   "papel": "INBAR — 'Bamboo's Solution to Plastic Pollution' (PDF, 2024); capturado como página HTML",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/bambu-plastico-20261223/16_inbar_bamboo_solution_2024.pdf",
+   "metodo": "registro_custodia_privada"
+  },
+  {
+   "path": "_privado/fontes-documentais/bambu-plastico-20261223/17_ceaflor_cea_2026_projects.html",
+   "sha256": "7bc1552230bfe6304ec1756897628407a1c5c3b418e4a73d85ac6e97b6628846",
+   "bytes": 145792,
+   "papel": "Embrapa/CEAFLOR, 28/11/2025 — 'Bambu nativo busca escala com lições da Ásia' (seminário Substituir Plástico por Bambu; bioplástico de bambu)",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/bambu-plastico-20261223/17_ceaflor_cea_2026_projects.html",
+   "metodo": "registro_custodia_privada"
+  },
+  {
+   "path": "_privado/fontes-documentais/bambu-plastico-20261223/18_bambusc_lei_incentivo_bambu.html",
+   "sha256": "ee37e0695813a3d3a9461de0feaa2211c448ecbc2fcb0c2c78100c78d19a9b5c",
+   "bytes": 64686,
+   "papel": "BambuSC — página sobre a Lei de Incentivo ao Bambu",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/bambu-plastico-20261223/18_bambusc_lei_incentivo_bambu.html",
+   "metodo": "registro_custodia_privada"
+  },
+  {
+   "path": "_privado/fontes-documentais/bambu-plastico-20261223/19_camara_agricultura_2025_regulamentacao.html",
+   "sha256": "3306ad4be913f62e6f96a4005cba39bceb272198bb6202f005b84b2bca3e7dac",
+   "bytes": 65943,
+   "papel": "Câmara dos Deputados — Comissão de Agricultura cobra regulamentação da lei do bambu",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/bambu-plastico-20261223/19_camara_agricultura_2025_regulamentacao.html",
+   "metodo": "registro_custodia_privada"
+  },
+  {
+   "path": "_privado/fontes-documentais/bambu-plastico-20261223/20_bambu_br_institucional.html",
+   "sha256": "222e9b50e8958a143ecc88cc4f259172100286f0cc7bc21601eda9090bcb2f38",
+   "bytes": 881441,
+   "papel": "BambuBR — página institucional (associação)",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/bambu-plastico-20261223/20_bambu_br_institucional.html",
+   "metodo": "registro_custodia_privada"
+  }
+ ],
+ "total_fontes": 26,
+ "total_textos": 21,
+ "contagem": {
+  "fontes_p2": 15,
+  "capturas_aprofundamento": 7,
+  "textos": 21,
+  "um_caminho_privado_por_fonte": true,
+  "sum_bytes_fontes": 7116866,
+  "sum_bytes_textos": 819403
+ },
+ "caminho_da_custodia": {
+  "diretorio_privado": "_privado/fontes-documentais/bambu-plastico-20261223",
+  "caminho_absoluto": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/bambu-plastico-20261223",
+  "nota": "Diretório de custódia privada FORA do repositório público. `caminho_privado` de cada item de `fontes` e `textos` é relativo à raiz do acervo (que contém `_privado/`). O auditor que só tem o GitHub não lê os PDFs; confere sha256/bytes declarados e as citações contra a extração; para ler o binário, pede o diretório privado a Fabio.",
+  "manifesto_privado_sha256": "58472f017c4f497258cf00c881f1c4799b068d85ae91a648c4d9a31e7104783f",
+  "registro_custodia_privado_sha256": "2051342302cd762d5701997792edb3fc2501053f4f2301c4daa506dc9d8b9b6f",
+  "linhas_manifesto_privado": 27,
+  "registro_custodia_sha256_no_repo": null
+ },
+ "fontes_por_metodo": {
+  "registro_custodia_privada": 26,
+  "texto_extraido_privado": 21
+ },
+ "nao_custodiado_declarado": [
+  {
+   "item": "corpo da norma GB 18580-2025",
+   "motivo": "norma chinesa paga; so a ficha oficial foi capturada"
+  },
+  {
+   "item": "parecer da EFSA sobre FCM 96 (EFSA Journal 2019;5902)",
+   "motivo": "citado nas Q&A da Comissao; endpoint nao tentado nesta rodada"
+  },
+  {
+   "item": "nota do grupo FCM de junho de 2019",
+   "motivo": "substituida pela de 23/06/2020 (a nota de 2020 se declara substituta)"
+  },
+  {
+   "item": "REGISTRO_CUSTODIA_P2.json da frente BAMBU-POLITICA",
+   "motivo": "citado como existente no acervo privado; nao localizado em disco; a custodia do tópico foi refeita da fonte primaria nesta frente"
+  },
+  {
+   "item": "parecer da EFSA (EFSA Journal 2019;5902) sobre FCM 96 — tentado em 23/12/2026, devolveu 403 (Wiley)",
+   "motivo": "bloqueio de acesso; citado pela nota do grupo FCM e pela Q&A da Comissão"
+  }
+ ],
+ "criterios": {
+  "PASS": "Nenhum furo material.",
+  "PASS_COM_RESSALVA": "Sem furo material, mas afirmação mais forte do que a fonte sustenta.",
+  "FAIL": "Citação em página errada, número que não fecha, afirmação contrariada pela fonte citada, referência inexistente."
+ },
+ "formato_resposta": {
+  "veredito": "PASS / PASS_COM_RESSALVA / FAIL / INCONCLUSIVO",
+  "achados": "por id Q1..Q4 com ficha:linha e prova",
+  "como_conferir": "git show 1fddd4ddbefc84302e141d4e7daf9cf91d358d2f:<path> e sha256 do arquivo em `objetos`; fontes privadas por `caminho_privado`"
+ },
+ "limites": [
+  "Fontes de terceiros em custódia privada (não viajam no repositório público)",
+  "O corpo pago da GB 18580-2025 não foi adquirido",
+  "EFSA FCM 96 bloqueada (403) em 23/12/2026",
+  "Embambu/frente parlamentar: alegação sem fonte localizada; a nota da frente BAMBU-POLITICA é lida como evidência herdada"
+ ],
+ "nao_homologa": [
+  "Nenhuma homologação dada; homologação é ato do soberano."
+ ],
+ "objetos": {
+  "docs/analyses/bambu-plastico/CUSTODIA_P2_20261223.md": {
+   "sha256": "b9640b7dd26a274e4cec79cefc03d68a369ae566a0e5767e4dbdd66c8dc3509b",
+   "bytes": 6059
+  },
+  "docs/analyses/bambu-plastico/NOTA_TECO_R1_ACATAMENTO.md": {
+   "sha256": "74f047142f7d696e16d871e4caa6f5b126ad77a855da7c686a55d18d336b8d54",
+   "bytes": 2090
+  },
+  "docs/analyses/bambu-plastico/auditoria_interna_teco/BRIEF_R1.md": {
+   "sha256": "5eca4cd91a164a013029d897e1070f29180d37544f288fed5d1900818546fe10",
+   "bytes": 3049
+  },
+  "docs/analyses/bambu-plastico/auditoria_interna_teco/PARECER_TECO_R1.md": {
+   "sha256": "2c2f58feb20f86f9be663e6bdc85393e7cf2aa1efbed65fc92a04ac63c07f713",
+   "bytes": 4753
+  },
+  "docs/analyses/bambu-plastico/auditoria_interna_teco/TRANSCRIPT_R1.log": {
+   "sha256": "6cf2daa6e00a368ba5fca8ac081aec46d22494f5868f89228d46f99a3e4d5dfa",
+   "bytes": 222427
+  },
+  "docs/analyses/bambu-plastico/ficha-aesan-2021-plasticos-bambu.md": {
+   "sha256": "15b145d678b08db55b2325a96039914634b62be4d390128e528e872cc8292e24",
+   "bytes": 5812
+  },
+  "docs/analyses/bambu-plastico/ficha-anvisa-qa-materiais-contato-2020.md": {
+   "sha256": "4c5d98978d25cd60b3d1590ffeb9331fbfcf9ba23e53d3b4a4c8920782640ef2",
+   "bytes": 4731
+  },
+  "docs/analyses/bambu-plastico/ficha-anvisa-rdc-56-2012.md": {
+   "sha256": "7d7e65bec45ad02e9fe45b3ad270310a5bc969fdbfc5a261c0c18d3c7f47e214",
+   "bytes": 3879
+  },
+  "docs/analyses/bambu-plastico/ficha-anvisa-rdc-589-2021.md": {
+   "sha256": "86bd355b7a39c3174b84f724735465b349c965b44230b34c9bed5c6b55d1092e",
+   "bytes": 5175
+  },
+  "docs/analyses/bambu-plastico/ficha-bfr-2026-faq-melamina-bambu.md": {
+   "sha256": "fc1e5e217d457bf1007edcb8912d53ed79626c9ea34145535feb322b4dfaec77",
+   "bytes": 7139
+  },
+  "docs/analyses/bambu-plastico/ficha-ce-bamboozling-2022.md": {
+   "sha256": "2a003e04abe628c71231b0c1ba5942400d564b6c07d0d221d47785d6a95461bf",
+   "bytes": 4972
+  },
+  "docs/analyses/bambu-plastico/ficha-comex-4ncm-2020-2025.md": {
+   "sha256": "58d775c3c9fe613615411acf23ecf85cb48ec5babde0100d967126e0e14dcb8c",
+   "bytes": 4530
+  },
+  "docs/analyses/bambu-plastico/ficha-fcm-wg-note-2020-bambu.md": {
+   "sha256": "454e9f6c5b94c8618db5654b4f394657192205174dc268fd2d3a28e9d685c5c6",
+   "bytes": 4983
+  },
+  "docs/analyses/bambu-plastico/ficha-fsa-uk-2024-bambu-plastico.md": {
+   "sha256": "a316831ef9e25e71fd0e1da1721b1b60c79f0a2ac7843de0473ab8ab9bb3cd43",
+   "bytes": 5025
+  },
+  "docs/analyses/bambu-plastico/ficha-gb-18580-2025.md": {
+   "sha256": "c2a2f2de23b4954b8e3de618b7aabda47c55482461ae2bad218cad084644f564",
+   "bytes": 4261
+  },
+  "docs/analyses/bambu-plastico/ficha-lgl-bayern-2018-bambu.md": {
+   "sha256": "c8968c87531c392948f2c86a2c1fa336032b3c029eaad937edb16b86b760523c",
+   "bytes": 4493
+  },
+  "docs/analyses/bambu-plastico/ficha-liu-2024-toxics-melamina.md": {
+   "sha256": "8548b5bfb4b62e8eb5ccb4e2bbab4eee2c043bcbddb2e24b006fdbd3d55a6ba6",
+   "bytes": 5286
+  },
+  "docs/analyses/bambu-plastico/index.md": {
+   "sha256": "5c1c2e5371591f87500169073a604b1ec8161aea77c3a16856589d4db89d114d",
+   "bytes": 7786
+  }
+ },
+ "auditoria_interna": {
+  "rodada": "Teco R1 — APROVADO COM RESSALVAS; acatamento em NOTA_TECO_R1_ACATAMENTO.md"
+ },
+ "como_reproduzir": [
+  "1. git clone https://github.com/takwaratec/acervo-soberania-tecnologica",
+  "2. git checkout 1fddd4ddbefc84302e141d4e7daf9cf91d358d2f — leia index.md, CUSTODIA_P2_20261223.md e as 12 fichas",
+  "3. Este manifesto não existe dentro do commit de conteúdo: localize-o por `git log --all --format=%h -- docs/analyses/bambu-plastico/AUDITORIA_SOL_BAMBU-PLASTICO_MANIFEST_R2_1fddd4dd.json`",
+  "4. Leia as fontes por `caminho_privado` (acervo privado); `git show` não se aplica a `_privado/`.",
+  "5. Compare `objetos` com `git show 1fddd4ddbefc84302e141d4e7daf9cf91d358d2f:<path> | shasum -a 256`."
+ ],
+ "metodos_de_hash": {
+  "git_show_no_commit": "bytes servidos por `git show <alvo>:<path>`",
+  "registro_custodia_privada": "bytes do arquivo em disco no caminho_privado declarado; hash conferido contra o registro de custódia."
+ },
+ "como_ler": "Este arquivo descreve o alvo_commit acima e vale apenas para ele. A resposta de hashes é o arquivo irmão AUDITORIA_SOL_BAMBU-PLASTICO_HASHES_RESPONSE_R2_1fddd4dd.json. Fontes primárias em custódia privada: `caminho_privado` em cada item de `fontes`.",
+ "textos_extraidos": [
+  {
+   "path": "_privado/fontes-documentais/bambu-plastico-20261223/_texto/14_sif_projeto_plastico_bambu.txt",
+   "sha256": "27f34ab5869a4766b9ac3459826792c92e7ec7262c10f7e314f78a5c58a0dc54",
+   "bytes": 1449,
+   "papel": "extracao de texto para conferencia",
+   "caminho_privado": "_privado/fontes-documentais/bambu-plastico-20261223/_texto/14_sif_projeto_plastico_bambu.txt",
+   "no_repositorio": false,
+   "metodo": "registro_custodia_privada"
+  },
+  {
+   "path": "_privado/fontes-documentais/bambu-plastico-20261223/_texto/15_fapesp_falso_biodegradavel.txt",
+   "sha256": "6cca28b58651f29338e74350570c38aed302eb3bbc3f75543d6eacd85db5ac21",
+   "bytes": 27485,
+   "papel": "extracao de texto para conferencia",
+   "caminho_privado": "_privado/fontes-documentais/bambu-plastico-20261223/_texto/15_fapesp_falso_biodegradavel.txt",
+   "no_repositorio": false,
+   "metodo": "registro_custodia_privada"
+  },
+  {
+   "path": "_privado/fontes-documentais/bambu-plastico-20261223/_texto/17_ceaflor_cea_2026_projects.txt",
+   "sha256": "2e3c8d5c864473c893c715b957f7ea3ec6406dae75a06aad73a2d465b0520d83",
+   "bytes": 8297,
+   "papel": "extracao de texto para conferencia",
+   "caminho_privado": "_privado/fontes-documentais/bambu-plastico-20261223/_texto/17_ceaflor_cea_2026_projects.txt",
+   "no_repositorio": false,
+   "metodo": "registro_custodia_privada"
+  },
+  {
+   "path": "_privado/fontes-documentais/bambu-plastico-20261223/_texto/18_bambusc_lei_incentivo_bambu.txt",
+   "sha256": "7f74c97692d7d6ece05d38ef099439631b258276b598a4c4f3fd8cd79f54b028",
+   "bytes": 6191,
+   "papel": "extracao de texto para conferencia",
+   "caminho_privado": "_privado/fontes-documentais/bambu-plastico-20261223/_texto/18_bambusc_lei_incentivo_bambu.txt",
+   "no_repositorio": false,
+   "metodo": "registro_custodia_privada"
+  },
+  {
+   "path": "_privado/fontes-documentais/bambu-plastico-20261223/_texto/19_camara_agricultura_2025_regulamentacao.txt",
+   "sha256": "49f3c33c4040b922c2258b566b45caf9a6bf07e81c0cef095aff213ab98819b2",
+   "bytes": 6411,
+   "papel": "extracao de texto para conferencia",
+   "caminho_privado": "_privado/fontes-documentais/bambu-plastico-20261223/_texto/19_camara_agricultura_2025_regulamentacao.txt",
+   "no_repositorio": false,
+   "metodo": "registro_custodia_privada"
+  },
+  {
+   "path": "_privado/fontes-documentais/bambu-plastico-20261223/_texto/22_aesan_2021_plasticos_bambu.txt",
+   "sha256": "611c7813bdd8667ae84149b334b74554faa7948197d87d713dc1042292e13a56",
+   "bytes": 8861,
+   "papel": "extracao de texto para conferencia",
+   "caminho_privado": "_privado/fontes-documentais/bambu-plastico-20261223/_texto/22_aesan_2021_plasticos_bambu.txt",
+   "no_repositorio": false,
+   "metodo": "registro_custodia_privada"
+  },
+  {
+   "path": "_privado/fontes-documentais/bambu-plastico-20261223/_texto/25_fsa_uk_blog_2024_bamboo.txt",
+   "sha256": "3b7ec66aef31e9dbc6610bfa2e14e4c0b912dbed2deb8827a70bfe723d15808f",
+   "bytes": 10668,
+   "papel": "extracao de texto para conferencia",
+   "caminho_privado": "_privado/fontes-documentais/bambu-plastico-20261223/_texto/25_fsa_uk_blog_2024_bamboo.txt",
+   "no_repositorio": false,
+   "metodo": "registro_custodia_privada"
+  },
+  {
+   "path": "_privado/fontes-documentais/bambu-plastico-20261223/_texto/anvisa-in-160-2022.txt",
+   "sha256": "7a87ac3b5f9b02a1591f0f686f1a78e73d7d84b280a0591324016780be179c7a",
+   "bytes": 51456,
+   "papel": "extracao de texto para conferencia",
+   "caminho_privado": "_privado/fontes-documentais/bambu-plastico-20261223/_texto/anvisa-in-160-2022.txt",
+   "no_repositorio": false,
+   "metodo": "registro_custodia_privada"
+  },
+  {
+   "path": "_privado/fontes-documentais/bambu-plastico-20261223/_texto/anvisa-qa-materiais-contato-alimentos-2020.txt",
+   "sha256": "0495edd8c8efcb70c01a5b628e49e4bea5c40c022ecf68c1460a42b23433ac7a",
+   "bytes": 122260,
+   "papel": "extracao de texto para conferencia",
+   "caminho_privado": "_privado/fontes-documentais/bambu-plastico-20261223/_texto/anvisa-qa-materiais-contato-alimentos-2020.txt",
+   "no_repositorio": false,
+   "metodo": "registro_custodia_privada"
+  },
+  {
+   "path": "_privado/fontes-documentais/bambu-plastico-20261223/_texto/anvisa-rdc-56-2012.txt",
+   "sha256": "1f30a43c93d6621d8edc100c4e024bc70226307fe0b4bd3a1f4f1285734383ef",
+   "bytes": 99170,
+   "papel": "extracao de texto para conferencia",
+   "caminho_privado": "_privado/fontes-documentais/bambu-plastico-20261223/_texto/anvisa-rdc-56-2012.txt",
+   "no_repositorio": false,
+   "metodo": "registro_custodia_privada"
+  },
+  {
+   "path": "_privado/fontes-documentais/bambu-plastico-20261223/_texto/anvisa-rdc-589-2021.txt",
+   "sha256": "38ad7c24772a5672bc06e74ea56fa660a4052738457ff409c03338f5d3ea7386",
+   "bytes": 31233,
+   "papel": "extracao de texto para conferencia",
+   "caminho_privado": "_privado/fontes-documentais/bambu-plastico-20261223/_texto/anvisa-rdc-589-2021.txt",
+   "no_repositorio": false,
+   "metodo": "registro_custodia_privada"
+  },
+  {
+   "path": "_privado/fontes-documentais/bambu-plastico-20261223/_texto/bfr-faq-de-20260717.txt",
+   "sha256": "27d116ed5079e3ed4ef07af16985e68b28adbb6ab4f9b25389e23943c143b73d",
+   "bytes": 17492,
+   "papel": "extracao de texto para conferencia",
+   "caminho_privado": "_privado/fontes-documentais/bambu-plastico-20261223/_texto/bfr-faq-de-20260717.txt",
+   "no_repositorio": false,
+   "metodo": "registro_custodia_privada"
+  },
+  {
+   "path": "_privado/fontes-documentais/bambu-plastico-20261223/_texto/bfr-faq-de-pagina.txt",
+   "sha256": "462bfb9de62049d0d719864d9ecf5a8a575c6a9ebb60ad6b05b54d5d9156dc33",
+   "bytes": 196091,
+   "papel": "extracao de texto para conferencia",
+   "caminho_privado": "_privado/fontes-documentais/bambu-plastico-20261223/_texto/bfr-faq-de-pagina.txt",
+   "no_repositorio": false,
+   "metodo": "registro_custodia_privada"
+  },
+  {
+   "path": "_privado/fontes-documentais/bambu-plastico-20261223/_texto/bfr-faq-en-20191125.txt",
+   "sha256": "a93a967caa5b18ee18cb74c5781e26916f4fbb932aa2686522ebc30f7c3f8489",
+   "bytes": 8431,
+   "papel": "extracao de texto para conferencia",
+   "caminho_privado": "_privado/fontes-documentais/bambu-plastico-20261223/_texto/bfr-faq-en-20191125.txt",
+   "no_repositorio": false,
+   "metodo": "registro_custodia_privada"
+  },
+  {
+   "path": "_privado/fontes-documentais/bambu-plastico-20261223/_texto/bfr-faq-en-20260717.txt",
+   "sha256": "d36b5c374086acabbd403dfd41ae6a3e8d3966daa0b7cb4cc8d363c57f9996a7",
+   "bytes": 16913,
+   "papel": "extracao de texto para conferencia",
+   "caminho_privado": "_privado/fontes-documentais/bambu-plastico-20261223/_texto/bfr-faq-en-20260717.txt",
+   "no_repositorio": false,
+   "metodo": "registro_custodia_privada"
+  },
+  {
+   "path": "_privado/fontes-documentais/bambu-plastico-20261223/_texto/ce-bamboozling-pagina.txt",
+   "sha256": "f94372436c3a8c9343fbd828614db73607cbaae218ba22cf72a711939bd57106",
+   "bytes": 61953,
+   "papel": "extracao de texto para conferencia",
+   "caminho_privado": "_privado/fontes-documentais/bambu-plastico-20261223/_texto/ce-bamboozling-pagina.txt",
+   "no_repositorio": false,
+   "metodo": "registro_custodia_privada"
+  },
+  {
+   "path": "_privado/fontes-documentais/bambu-plastico-20261223/_texto/ce-bamboozling-qandas-2022.txt",
+   "sha256": "d85ed0dcff4a7088dc33175f8fd65db721e3e544c8129dfa0e7b36ea1fb98b76",
+   "bytes": 8515,
+   "papel": "extracao de texto para conferencia",
+   "caminho_privado": "_privado/fontes-documentais/bambu-plastico-20261223/_texto/ce-bamboozling-qandas-2022.txt",
+   "no_repositorio": false,
+   "metodo": "registro_custodia_privada"
+  },
+  {
+   "path": "_privado/fontes-documentais/bambu-plastico-20261223/_texto/fcm-wg-note-20200623.txt",
+   "sha256": "d2ee5abc532e23d2a715adfa2b36082760fd932233989c6b084de854e520a930",
+   "bytes": 13937,
+   "papel": "extracao de texto para conferencia",
+   "caminho_privado": "_privado/fontes-documentais/bambu-plastico-20261223/_texto/fcm-wg-note-20200623.txt",
+   "no_repositorio": false,
+   "metodo": "registro_custodia_privada"
+  },
+  {
+   "path": "_privado/fontes-documentais/bambu-plastico-20261223/_texto/gb-18580-2025-ficha-oficial.txt",
+   "sha256": "43f33140626eb3a1dafc47fd78a2593bcef83d5f3752aaa5cc91cca0ad6ba266",
+   "bytes": 16370,
+   "papel": "extracao de texto para conferencia",
+   "caminho_privado": "_privado/fontes-documentais/bambu-plastico-20261223/_texto/gb-18580-2025-ficha-oficial.txt",
+   "no_repositorio": false,
+   "metodo": "registro_custodia_privada"
+  },
+  {
+   "path": "_privado/fontes-documentais/bambu-plastico-20261223/_texto/lgl-bayern-2018-bambusartikel.txt",
+   "sha256": "414c580561d6f66f1207c65c81989c7fe8764aeec4ccfb5dd6da52d25bb49d26",
+   "bytes": 42243,
+   "papel": "extracao de texto para conferencia",
+   "caminho_privado": "_privado/fontes-documentais/bambu-plastico-20261223/_texto/lgl-bayern-2018-bambusartikel.txt",
+   "no_repositorio": false,
+   "metodo": "registro_custodia_privada"
+  },
+  {
+   "path": "_privado/fontes-documentais/bambu-plastico-20261223/_texto/liu-2024-toxics-12-143.txt",
+   "sha256": "662f2e9c7386cdd0a5b50a9d345d6d3f23d2b7dc489a82311973940d13c0747f",
+   "bytes": 63977,
+   "papel": "extracao de texto para conferencia",
+   "caminho_privado": "_privado/fontes-documentais/bambu-plastico-20261223/_texto/liu-2024-toxics-12-143.txt",
+   "no_repositorio": false,
+   "metodo": "registro_custodia_privada"
+  }
+ ]
+}
