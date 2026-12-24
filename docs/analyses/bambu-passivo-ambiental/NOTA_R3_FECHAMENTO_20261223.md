@@ -100,3 +100,28 @@ depois de 1994. Alguns de seus autores são os mesmos do caso filipino (Lopez) e
 manual IStructE 2025) e dois reconferidos com hash igual ao lote 0 (Kouyoumji 2022; WBO Requirements
 2026). Originais em
 `_privado/fontes-documentais/bambu-passivo-ambiental-20261223/R3_20261223/`.
+
+## 7. Instituto do Bambu (INBAMBU): quem fez a edição brasileira do manual
+
+A edição em português do manual da EBF foi iniciativa do **Instituto do Bambu (INBAMBU)**, ONG sem
+fins lucrativos de Maceió (AL), sediada no campus A. C. Simões da UFAL (Av. Lourival Melo Mota, s/n,
+Sala 02, Tabuleiro dos Martins, 57072-900). No expediente (p. 28) ela se declara com sócios
+fundadores e mantenedores SEBRAE-AL, SEBRAE Nacional e UFAL.
+
+- Datas: CNPJ 05.478.561/0001-14 aberto em **13/01/2003**; a **1ª edição eletrônica é de maio de
+  2004** (tradução de Cíntya Vituri Fernandes e Raphael Moras de Vasconcellos; adaptação técnica e
+  editoração de Raphael Moras de Vasconcellos). **O rótulo "2003" do arquivo é da edição original da
+  EBF, não da brasileira** — a ficha de custódia e a redação devem dizer 2004 para a tradução.
+- Situação: **encerrada** — situação cadastral "Baixada" em **20/06/2025**, motivo "extinção por
+  encerramento — liquidação voluntária" (CNPJ 05.478.561/0001-14). O site institutodobambu.org.br
+  está fora do ar (último registro Wayback: 2006); `bambubrasileiro.com` responde erro 522.
+  Sócio-presidente no registro: Alejandro Luiz Pereira da Silva (desde 12/09/2005), o mesmo
+  diretor-presidente citado na p. 28 do manual (2004).
+- Homônimos a não confundir: **Instituto do Bambu da Bahia** (CNPJ 50.429.417/0001-42, São Sebastião
+  do Passé/BA, ativo) e **INBA Instituto Bambu** (Santo Estêvão/BA, ativo); o "Institutu do Bambu"
+  de Timor-Leste é instituto público.
+
+Fontes desta conferência (registro público, 23/12/2026): páginas de consulta de CNPJ
+`consultarcnpjonline.com/05478561000114` e `brasilcnpjs.com.br/.../instituto-do-bambu` (situação,
+motivo, endereço, presidente); o manual custodiado em
+`_privado/fontes-documentais/boomes-bambu-20261219/2003 - Difusão por Encharcamento Vertical preservação Bambu - L Garland - 15pg.pdf`.
