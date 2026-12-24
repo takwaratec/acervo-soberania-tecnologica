@@ -35,7 +35,13 @@ declaracao_ia: "conferência de custódia e contagem medida por script em 24/12/
   `em-revisao-documental`.
 - **4 fichas de certificação** (Verra VM0044 v1.2 e VM0047 v1.1; Gold Standard PARC v1.0; Puro.earth
   Biochar Edition 2025 v2), custodiadas no lote `bambu-carbono-certificacoes-20261224`, todas
-  `em-revisao-documental`; lidas na busca externa de 24/12/2026.
+  `em-revisao-documental`; lidas na busca externa de 24/12/2026. Onde cada uma foi obtida (campo
+  `url_fonte` da ficha): VM0044 `https://verra.org/wp-content/uploads/2025/06/VM44_v1.2_clean-1.pdf`;
+  VM0047 `https://www.silvicarbon.nl/documents/verra-vm0047-v1.1.pdf`; Gold Standard PARC
+  `https://globalgoals.goldstandard.org/standards/471_V1.0_PAA-M400-16_Production-and-Application-for-the-Removal-Carbon-via-Biochar-PARC.pdf`;
+  Puro.earth `https://7518557.fs1.hubspotusercontent-na1.net/hubfs/7518557/Puro%20Biochar%20Methodology%20-%20Edition%202025%20(version%202)%20-%20For%20Publication.pdf`;
+  EBC v10.4E `https://european-biochar.org/media/doc/2/version_en_10_4.pdf`. As normas estão em
+  `_privado/fontes-documentais/bambu-carbono-certificacoes-20261224/` com `MANIFESTO_SHA256.txt`.
 - **4 fichas herdadas** de outras gavetas (migradas em 20/12/2026): Matarru e Shin (2025), Maia e outros (2021),
   Martins (2004) e Brancher (2010).
 - **Edição de leitura** [`LEITURA_estado-da-arte-carbono.md`](LEITURA_estado-da-arte-carbono.md) e o HTML derivado

@@ -44,15 +44,19 @@ declaracao_ia: "triagem assistida por inteligencia artificial sobre as extracoes
 | Sem extração custodiada | 5 |
 | **Total** | **254** |
 
-Das 19 novas, **10** tinham o carbono como objeto ou parte central (buscadas pelo corpo, não pelo título) e
-**9** são fichadas por serem a medição do corpo que a triagem por título não alcançava (revisões e
-artigos de estoque, adsorção e CARVÃO). O critério de entrada foi: o corpo da obra tem, no mínimo,
-25 menções somadas aos termos de produto (biochar, carvão, carbonização, pirólise) **ou** 10 de alometria
-**ou** 10 de crédito com 10 de estoque. As quatro triadas e não fichadas ficaram pelo limite da
-evidência: 100024 (carvão *ativado* em meio de cultura in vitro — é o insumo laboratorial, não o
-carbono), 100032 (revisão de potencial ecológico, carbono em segundo plano), 100047 (governança e
-mercado, carbono marginal), 100063 (composição de bambu de savana, pirólise 16×). Elas ficam registradas
-para a próxima rodada, sem ficha.
+A triagem automática classifica em **forte** (`novo-A`: ≥25 menções somadas de produto — biochar, carvão,
+carbonização, pirólise — **ou** ≥10 de alometria **ou** ≥10 de crédito com ≥10 de estoque) e **média**
+(`novo-B`: ≥8 de produto, ou ≥15 de estoque+alometria, ou ≥4 de crédito). As classes que o script grava são só
+essas duas, mais `fichada-25`, `fora` e `sem-extracao-custodiada`: "triada sem ficha" **não** é uma classe do
+script, é decisão editorial tomada depois, na leitura do corpo.
+
+Contagem do script: **10 forte + 13 média = 23 candidatas novas**. Delas, **19 foram fichadas** (todas as 10
+fortes e 9 das médias) e **4 ficaram triadas sem ficha** (médias, uma delas contada como forte pelo script e
+descartada na leitura). Ou seja: a entrada em ficha **não** é o limiar do script — o limiar só ordena a fila;
+o que decide é a leitura do corpo. As 4 sem ficha ficaram pelo limite da evidência: 100024 (carvão *ativado*
+em meio de cultura in vitro — é o insumo laboratorial, não o carbono), 100032 (revisão de potencial
+ecológico, carbono em segundo plano), 100047 (governança e mercado, carbono marginal) e 100063 (composição de
+bambu de savana, pirólise 16×). Ficam registradas para a próxima rodada, sem ficha.
 
 ## 3. As 19 fichas novas (leitura integral, R4)
 
