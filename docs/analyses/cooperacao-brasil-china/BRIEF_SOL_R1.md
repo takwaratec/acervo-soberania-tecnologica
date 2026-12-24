@@ -7,8 +7,8 @@ titulo: "BRIEF — auditoria externa (Sol), rodada R1 — Cooperação Brasil–
 responsavel: Fabio Takwara
 responsavel_curadoria: Fabio Takwara
 assistencia_documental: "agente de IA, sujeito a revisao humana"
-versao: 1
-data_revisao: 2026-12-20
+versao: 2
+data_revisao: 2026-12-24
 ---
 
 # BRIEF — auditoria externa (Sol), rodada R1 — Cooperação Brasil–China: estado da arte em prosa
@@ -22,11 +22,21 @@ a minha tese passe.
 
 ## Objeto
 
-`docs/analyses/cooperacao-brasil-china/estado-da-arte-em-prosa.md` — estado da arte em prosa v1,
-11 seções de argumento, bibliografia com as obras citadas; sha256 no manifesto. Só ele é objeto.
+`docs/analyses/cooperacao-brasil-china/estado-da-arte-em-prosa.md` — estado da arte em prosa v2,
+12 seções de argumento, 13 obras citadas; sha256 no manifesto. Só ele é objeto.
 A versão de leitura é derivada: `docs/analyses/cooperacao-brasil-china/estado-da-arte-em-prosa.html`,
 gerada por `scripts/gera_v5_html_standalone.py` (rodar dentro do diretório regera o mesmo HTML e
 imprime o sha256 do fonte no rodapé).
+
+## O par vigente (leia este, e só este)
+
+- `AUDITORIA_SOL_COOPERACAO-BRASIL-CHINA_MANIFEST_R1_c9277983.json` (alvo `c9277983`)
+- `AUDITORIA_SOL_COOPERACAO-BRASIL-CHINA_HASHES_RESPONSE_R1_c9277983.json`
+
+Os pares dos alvos `c002d621` e `958807e9` foram eliminados em 2026-12-24, com ato registrado em
+`governanca/ELIMINACOES.json` (sha256 e bytes de cada arquivo eliminado). Eram rodadas superadas da
+mesma frente; o conteúdo auditado é o mesmo, prosa v2. Os commits `c002d621` e `958807e9` continuam no
+histórico. Se algum desses dois arquivos aparecer num pacote que você recebeu, ele veio de cópia antiga.
 
 ## A tese em quatro frases (é isto que você testa)
 
