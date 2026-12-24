@@ -27,8 +27,8 @@ data_revisao: 2026-12-24
 
 ## Pasta de custódia (Drive, leitura por link)
 
-- **Remote e pasta:** `gdrive-custodia:CustodiaAcervo/bambu-carbono-sol-20261224/`
-- **Link público (leitura):** https://drive.google.com/open?id=1UCnp_gT0MtLV_H5NJiHm8Rl86QoBraIB
+- **Remote e pasta:** `gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/bambu-carbono-sol-20261224/`
+- **Link público (leitura):** https://drive.google.com/open?id=14chSxQ2awpmIZlTjba53NXRx2jnlKoSb
 - **Conteúdo:** `pdf/` (os PDFs das obras referenciadas nas fichas), `MANIFESTO_SHA256.txt` (sha256 por arquivo) e
   `AUDITORIA_SOL_BAMBU-CARBONO_MANIFEST_R1_5b9dad40.json` (cópia do manifesto).
 
@@ -92,8 +92,8 @@ data_revisao: 2026-12-24
 ## Dois comandos, com a saída esperada
 
 ```bash
-rclone lsf -R gdrive-custodia:CustodiaAcervo/bambu-carbono-sol-20261224
-rclone hashsum sha256 gdrive-custodia:CustodiaAcervo/bambu-carbono-sol-20261224/pdf/<arquivo>.pdf
+rclone lsf -R gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/bambu-carbono-sol-20261224
+rclone hashsum sha256 gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/bambu-carbono-sol-20261224/pdf/<arquivo>.pdf
 ```
 
 Saída esperada: 52 PDFs em `pdf/`, `MANIFESTO_SHA256.txt` e o manifesto; e o sha256 de cada PDF igual ao da tabela.
