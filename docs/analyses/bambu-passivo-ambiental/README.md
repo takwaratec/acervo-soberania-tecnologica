@@ -119,3 +119,10 @@ preservante) e Lopes et al. (2021, fibra residual de bambu/OSB). Quadro comparat
 `QUADRO_COMPARATIVO_VALORIZACAO_PU_VEGETAL_20261224.csv`; pendências complementares em
 `PENDENCIAS_VALORIZACAO_20261224.json`. A hipótese de valorização (PU vegetal) entra no estado da
 arte e na LEITURA (seção 11) como hipótese autoral em investigação, não como solução.
+
+### Indicação a PU-VEGETAL (2026-12-24)
+
+A sobreposição com a gaveta `pu-vegetal` (Lopes 2021 × `lopes-2020-osb-residuos-bambu.md`;
+Zaia et al. 2015 só citado no Barbirato; Bertolini 2011/2014 ausentes) está registrada no
+`HANDOFF_PU-VEGETAL_20261224.md`, endereçado ao regente da frente PU-VEGETAL. Nada foi escrito
+em `docs/analyses/pu-vegetal/` por esta frente.
