@@ -1,0 +1,13 @@
+{
+ "schema": "ACERVO_REGISTRO_CONFERENCIA_PARECER_EXTERNO_R1",
+ "documento": "docs/analyses/soberania-social/auditoria_sol_cpi_fdd_20261224/parecer-sol-r1/PARECER_SOL_R1_TRANSCRICAO.md",
+ "documento_sha256": "fbbf0ae21a4c0452f8751540ad4c5c2f67f1c1da5dd84d6993373de6c0aaf9cc",
+ "documento_bytes": 16046,
+ "natureza": "transcrição do parecer recebido por mensagem — não há .md de origem",
+ "recebido_em": "2026-12-24",
+ "commit_examinado": "981d0454e0a7ba89b0ed00dc213ad4ac086886dd",
+ "head_auditado": "b2340b342eef29bedf797f8c0992d29644966b18",
+ "por_que_o_gate_A2_aponta": "a linha do F10 diz 'nao puderam ser conferidos integralmente no pacote' — e declaracao de LIMITE do auditor externo, reproduzida literalmente; nao e declaracao de conferencia da frente.",
+ "o_que_foi_conferido": "identidade do arquivo transcrito: sha256 e numero de bytes medidos no ato deste registro; a transcricao e copia sem edicao da mensagem recebida em 2026-12-24.",
+ "o_que_nao_foi": "nao se afirma aqui a conferencia de cada achado do auditor — isso e o ACATAMENTO_SOL_R1.md."
+}

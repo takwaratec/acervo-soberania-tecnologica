@@ -1,0 +1,56 @@
+{
+ "fonte": "API Portal da Transparência — /api-de-dados/orcamento-despesa, unidade orçamentária 30905 (FDD)",
+ "capturado_em": "2026-11-29",
+ "campos": "valLoa = dotação inicial; valAtualizado = dotação atualizada; valEmpenhado = empenhado; valExecutado = executado",
+ "por_ano": {
+  "2019": {
+   "loa": 715234529.0,
+   "atu": 693220695.0,
+   "emp": 631398479.21,
+   "exec": 14251180.13
+  },
+  "2020": {
+   "loa": 701898438.0,
+   "atu": 569652097.0,
+   "emp": 77072898.51,
+   "exec": 22911925.37
+  },
+  "2021": {
+   "loa": 312008457.0,
+   "atu": 308992602.0,
+   "emp": 31554980.45,
+   "exec": 6641815.05
+  },
+  "2022": {
+   "loa": 383652083.0,
+   "atu": 379239686.0,
+   "emp": 59168533.65,
+   "exec": 16005580.42
+  },
+  "2023": {
+   "loa": 498893793.0,
+   "atu": 498112595.0,
+   "emp": 62999556.57,
+   "exec": 28700024.61
+  },
+  "2024": {
+   "loa": 610867332.0,
+   "atu": 654622332.0,
+   "emp": 109747974.35,
+   "exec": 27362607.85
+  },
+  "2025": {
+   "loa": 616878261.0,
+   "atu": 323579783.0,
+   "emp": 159024347.3,
+   "exec": 49525074.55
+  },
+  "2026": {
+   "loa": 646464948.0,
+   "atu": 701487616.0,
+   "emp": 72749091.98,
+   "exec": 40949480.91
+  }
+ },
+ "registros_brutos": 219
+}

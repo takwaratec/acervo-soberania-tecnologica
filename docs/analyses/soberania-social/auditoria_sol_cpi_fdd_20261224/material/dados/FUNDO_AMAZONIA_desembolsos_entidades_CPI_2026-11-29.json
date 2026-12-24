@@ -1,0 +1,309 @@
+{
+ "fonte": "Fundo Amazônia (BNDES) — busca de projetos e páginas individuais de cada projeto",
+ "capturado_em": "2026-11-29",
+ "metodo": "157 projetos da carteira listados; 26 projetos das entidades citadas na CPI abertos individualmente para leitura do campo 'Valor total desembolsado'",
+ "ressalva": "Valores de APOIO são o que o Fundo Amazônia se comprometeu a repassar. DESEMBOLSADO é o que já saiu. Projeto contratado recente tem desembolso baixo por cronograma, não por irregularidade.",
+ "por_entidade": {
+  "Instituto Socioambiental (ISA)": {
+   "n_projetos": 3,
+   "apoio": 58544443.78,
+   "desembolsado": 39632089.65,
+   "pct_desembolsado": 67.7,
+   "itens": [
+    {
+     "projeto": "Amazônia Socioambiental Instituto Socioambiental (ISA)",
+     "url": "https://www.amazonfund.gov.br/pt/projeto/Amazonia-Socioambiental/",
+     "apoio": "38.834.744,64",
+     "desembolsado": "19.922.390,51",
+     "pct": "51",
+     "situacao": "Contratado"
+    },
+    {
+     "projeto": "Sociobiodiversidade Produtiva no Xingu Instituto Socioambiental (ISA)",
+     "url": "https://www.amazonfund.gov.br/pt/projeto/Sociobiodiversidade-Produtiva-no-Xingu/",
+     "apoio": "8.023.856,00",
+     "desembolsado": "8.023.856,00",
+     "pct": "100",
+     "situacao": "Concluído"
+    },
+    {
+     "projeto": "Gestão das Terras Indígenas das Bacias do Rio Negro e Xingu Instituto Socioambiental (ISA)",
+     "url": "https://www.amazonfund.gov.br/pt/projeto/Gestao-das-Terras-Indigenas-das-Bacias-do-Rio-Negro-e-Xingu/",
+     "apoio": "11.685.843,14",
+     "desembolsado": "11.685.843,14",
+     "pct": "100",
+     "situacao": "Concluído"
+    }
+   ]
+  },
+  "CI-Brasil": {
+   "n_projetos": 3,
+   "apoio": 197469045.87,
+   "desembolsado": 94416350.8,
+   "pct_desembolsado": 47.8,
+   "itens": [
+    {
+     "projeto": "Floresta para o Bem-estar Conservation International do Brasil (CI-Brasil)",
+     "url": "https://www.amazonfund.gov.br/pt/projeto/Floresta-para-o-Bem-estar/",
+     "apoio": "29.452.432,00",
+     "desembolsado": "21.509.164,64",
+     "pct": "73",
+     "situacao": "Contratado"
+    },
+    {
+     "projeto": "Tapajós Sustentável Conservation International do Brasil (CI-Brasil)",
+     "url": "https://www.amazonfund.gov.br/pt/projeto/Tapajos-Sustentavel/",
+     "apoio": "18.016.613,87",
+     "desembolsado": "18.016.613,87",
+     "pct": "100",
+     "situacao": "Concluído"
+    },
+    {
+     "projeto": "Restaura Amazônia MR3 Conservation International do Brasil (CI-Brasil)",
+     "url": "https://www.amazonfund.gov.br/pt/projeto/Restaura-Amazonia-MR3/",
+     "apoio": "150.000.000,00",
+     "desembolsado": "54.890.572,29",
+     "pct": "37",
+     "situacao": "Contratado"
+    }
+   ]
+  },
+  "TNC Brasil": {
+   "n_projetos": 3,
+   "apoio": 91451746.61,
+   "desembolsado": 59971170.14,
+   "pct_desembolsado": 65.6,
+   "itens": [
+    {
+     "projeto": "Redes Indígenas da Amazônia The Nature Conservancy do Brasil (TNC Brasil)",
+     "url": "https://www.amazonfund.gov.br/pt/projeto/Redes-Indigenas-da-Amazonia/",
+     "apoio": "59.964.064,00",
+     "desembolsado": "28.483.487,53",
+     "pct": "48",
+     "situacao": "Contratado"
+    },
+    {
+     "projeto": "Virada Verde The Nature Conservancy do Brasil (TNC Brasil)",
+     "url": "https://www.amazonfund.gov.br/pt/projeto/Virada-Verde/",
+     "apoio": "16.000.000,00",
+     "desembolsado": "16.000.000,00",
+     "pct": "100",
+     "situacao": "Concluído"
+    },
+    {
+     "projeto": "Fortalecimento da Gestão Territorial e Ambiental de Terras Indígenas na Amazônia The Nature Conservancy do Brasil (TNC Brasil)",
+     "url": "https://www.amazonfund.gov.br/pt/projeto/Fortalecimento-da-Gestao-Territorial-e-Ambiental-de-Terras-Indigenas-na-Amazonia/",
+     "apoio": "15.487.682,61",
+     "desembolsado": "15.487.682,61",
+     "pct": "100",
+     "situacao": "Concluído"
+    }
+   ]
+  },
+  "IEB": {
+   "n_projetos": 2,
+   "apoio": 33389127.4,
+   "desembolsado": 11829916.11,
+   "pct_desembolsado": 35.4,
+   "itens": [
+    {
+     "projeto": "Caminhos de Sabores e Saberes Instituto Internacional de Educação do Brasil (IEB)",
+     "url": "https://www.amazonfund.gov.br/pt/projeto/Caminhos-de-Sabores-e-Saberes/",
+     "apoio": "22.346.331,29",
+     "desembolsado": "787.120,00",
+     "pct": "4",
+     "situacao": "Contratado"
+    },
+    {
+     "projeto": "Gestão Territorial Indígena no Sul do Amazonas Instituto Internacional de Educação do Brasil (IEB)",
+     "url": "https://www.amazonfund.gov.br/pt/projeto/Gestao-Territorial-Indigena-no-Sul-do-Amazonas/",
+     "apoio": "11.042.796,11",
+     "desembolsado": "11.042.796,11",
+     "pct": "100",
+     "situacao": "Concluído"
+    }
+   ]
+  },
+  "IPAM": {
+   "n_projetos": 2,
+   "apoio": 62396825.98,
+   "desembolsado": 23408189.46,
+   "pct_desembolsado": 37.5,
+   "itens": [
+    {
+     "projeto": "Frutificar Instituto de Pesquisa Ambiental da Amazônia (IPAM)",
+     "url": "https://www.amazonfund.gov.br/pt/projeto/Frutificar/",
+     "apoio": "38.988.636,52",
+     "desembolsado": "0,00",
+     "pct": "0",
+     "situacao": "Contratado"
+    },
+    {
+     "projeto": "Assentamentos Sustentáveis na Amazônia Instituto de Pesquisa Ambiental da Amazônia (IPAM)",
+     "url": "https://www.amazonfund.gov.br/pt/projeto/Assentamentos-Sustentaveis-na-Amazonia/",
+     "apoio": "23.408.189,46",
+     "desembolsado": "23.408.189,46",
+     "pct": "100",
+     "situacao": "Concluído"
+    }
+   ]
+  },
+  "Imaflora": {
+   "n_projetos": 2,
+   "apoio": 20679652.83,
+   "desembolsado": 20679652.83,
+   "pct_desembolsado": 100.0,
+   "itens": [
+    {
+     "projeto": "Florestas de Valor - Novos modelos de Negócio para a Amazônia Instituto de Manejo e Certificação Florestal e Agrícola (Imaflora)",
+     "url": "https://www.amazonfund.gov.br/pt/projeto/Florestas-de-Valor-Novos-modelos-de-Negocio-para-a-Amazonia/",
+     "apoio": "17.369.442,36",
+     "desembolsado": "17.369.442,36",
+     "pct": "100",
+     "situacao": "Contratado"
+    },
+    {
+     "projeto": "Calha Norte Sustentável Instituto de Manejo e Certificação Florestal e Agrícola (Imaflora)",
+     "url": "https://www.amazonfund.gov.br/pt/projeto/Calha-Norte-Sustentavel/",
+     "apoio": "3.310.210,47",
+     "desembolsado": "3.310.210,47",
+     "pct": "100",
+     "situacao": "Concluído"
+    }
+   ]
+  },
+  "Imazon": {
+   "n_projetos": 3,
+   "apoio": 29845825.8,
+   "desembolsado": 29845825.8,
+   "pct_desembolsado": 100.0,
+   "itens": [
+    {
+     "projeto": "Fortalecimento da Gestão Ambiental na Amazônia Instituto do Homem e Meio Ambiente da Amazônia (Imazon)",
+     "url": "https://www.amazonfund.gov.br/pt/projeto/Fortalecimento-da-Gestao-Ambiental-na-Amazonia/",
+     "apoio": "12.104.865,00",
+     "desembolsado": "12.104.865,00",
+     "pct": "100",
+     "situacao": "Concluído"
+    },
+    {
+     "projeto": "Gestão Socioambiental de Municípios do Pará Instituto do Homem e Meio Ambiente da Amazônia (Imazon)",
+     "url": "https://www.amazonfund.gov.br/pt/projeto/Gestao-Socioambiental-de-Municipios-do-Para/",
+     "apoio": "9.736.473,00",
+     "desembolsado": "9.736.473,00",
+     "pct": "100",
+     "situacao": "Concluído"
+    },
+    {
+     "projeto": "Floresta para Sempre Instituto do Homem e Meio Ambiente da Amazônia (Imazon)",
+     "url": "https://www.amazonfund.gov.br/pt/projeto/Floresta-para-Sempre/",
+     "apoio": "8.004.487,80",
+     "desembolsado": "8.004.487,80",
+     "pct": "100",
+     "situacao": "Concluído"
+    }
+   ]
+  },
+  "Iepé": {
+   "n_projetos": 1,
+   "apoio": 11858793.87,
+   "desembolsado": 11858793.87,
+   "pct_desembolsado": 100.0,
+   "itens": [
+    {
+     "projeto": "Bem Viver Sustentável Instituto de Pesquisa e Formação Indígena (Iepé)",
+     "url": "https://www.amazonfund.gov.br/pt/projeto/Bem-Viver-Sustentavel/",
+     "apoio": "11.858.793,87",
+     "desembolsado": "11.858.793,87",
+     "pct": "100",
+     "situacao": "Concluído"
+    }
+   ]
+  },
+  "Instituto Arapyaú": {
+   "n_projetos": 1,
+   "apoio": 11220000.0,
+   "desembolsado": 11220000.0,
+   "pct_desembolsado": 100.0,
+   "itens": [
+    {
+     "projeto": "MapBiomas Instituto Arapyaú de Educação e Desenvolvimento Sustentável",
+     "url": "https://www.amazonfund.gov.br/pt/projeto/MapBiomas/",
+     "apoio": "11.220.000,00",
+     "desembolsado": "11.220.000,00",
+     "pct": "100",
+     "situacao": "Contratado"
+    }
+   ]
+  },
+  "IPÊ": {
+   "n_projetos": 2,
+   "apoio": 65162650.0,
+   "desembolsado": 50974338.94,
+   "pct_desembolsado": 78.2,
+   "itens": [
+    {
+     "projeto": "Legado Integrado da Região Amazônica (Lira) Instituto de Pesquisas Ecológicas (IPÊ)",
+     "url": "https://www.amazonfund.gov.br/pt/projeto/Legado-Integrado-da-Regiao-Amazonica-Lira/",
+     "apoio": "45.000.000,00",
+     "desembolsado": "41.309.161,74",
+     "pct": "92",
+     "situacao": "Contratado"
+    },
+    {
+     "projeto": "Agroecologia em Rede Instituto de Pesquisas Ecológicas (IPÊ)",
+     "url": "https://www.amazonfund.gov.br/pt/projeto/Agroecologia-em-Rede/",
+     "apoio": "20.162.650,00",
+     "desembolsado": "9.665.177,20",
+     "pct": "48",
+     "situacao": "Contratado"
+    }
+   ]
+  },
+  "FAS": {
+   "n_projetos": 4,
+   "apoio": 158761934.37,
+   "desembolsado": 74041927.07,
+   "pct_desembolsado": 46.6,
+   "itens": [
+    {
+     "projeto": "Bolsa Floresta Fundação Amazonas Sustentável (FAS)",
+     "url": "https://www.amazonfund.gov.br/pt/projeto/Bolsa-Floresta-00001/",
+     "apoio": "19.107.547,89",
+     "desembolsado": "19.107.547,89",
+     "pct": "100",
+     "situacao": "Concluído"
+    },
+    {
+     "projeto": "Bolsa Floresta+ Fundação Amazonas Sustentável (FAS)",
+     "url": "https://www.amazonfund.gov.br/pt/projeto/Bolsa-Floresta/",
+     "apoio": "31.298.300,48",
+     "desembolsado": "31.298.300,48",
+     "pct": "100",
+     "situacao": "Concluído"
+    },
+    {
+     "projeto": "Prospera na Floresta Fundação Amazônia Sustentável (FAS)",
+     "url": "https://www.amazonfund.gov.br/pt/projeto/Prospera-na-Floresta/",
+     "apoio": "60.597.107,00",
+     "desembolsado": "18.764.029,70",
+     "pct": "31",
+     "situacao": "Contratado"
+    },
+    {
+     "projeto": "Pirão no Prato Fundação Amazônia Sustentável (FAS)",
+     "url": "https://www.amazonfund.gov.br/pt/projeto/Pirao-no-Prato/",
+     "apoio": "47.758.979,00",
+     "desembolsado": "4.872.049,00",
+     "pct": "10",
+     "situacao": "Contratado"
+    }
+   ]
+  }
+ },
+ "total": {
+  "n_projetos": 26,
+  "apoio": 740780046.51,
+  "desembolsado": 427878254.67
+ }
+}

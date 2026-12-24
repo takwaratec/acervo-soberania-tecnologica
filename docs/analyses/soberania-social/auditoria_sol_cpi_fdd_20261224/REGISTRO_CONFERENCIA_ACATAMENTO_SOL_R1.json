@@ -1,0 +1,18 @@
+{
+ "schema": "ACERVO_REGISTRO_CONFERENCIA_ACATAMENTO_SOL_R1",
+ "documento": "docs/analyses/soberania-social/auditoria_sol_cpi_fdd_20261224/ACATAMENTO_SOL_R1.md",
+ "documento_sha256": "792a59a662f7369c8a8d16c133a634270af23d1f976ad829e5e02bd63ab09d3f",
+ "objeto_corrigido": "docs/analyses/soberania-social/RELATORIO_CPI_ONGs_FDD_20261218.md",
+ "objeto_sha256_v2": "da88bf88abd1e30d9b8063f9adc816ae5211f6af074220f30fbc1ba308543bed",
+ "o_que_foi_medido": {
+  "F01": "2025: empenhado 159.024.347,30 / LOA 616.878.261 = 25,8%; / atualizada 323.579.783 = 49,1%; 2026: 11,3% e 10,4%; executado/LOA entre 2% e 8% (8,0% em 2025)",
+  "F02": "estoque R$ 7,3 bi (ata 28/10/2025, 2008-2025) x destinos R$ 180.334.932,06 (1.260/2026 + 1.464/2026); RIC 1772/2026 = requerimento parlamentar",
+  "F03": "corpus tem Edital FDD 1/2023 (PRONASCI, projetos culturais, termo de fomento) e Edital FDD 2/2023 (NAS, entes publicos); captura 29/11/2026: 'Nao ha'",
+  "F04": "convênios: ISA 18.479.997,40 pactuado / 9.431.933,22 liberado; IPAM 7.471.715,06 / 4.638.522,62. Desembolso 100%: 16 projetos, 14 concluído, 2 contratado (Florestas de Valor/Imaflora; MapBiomas/Arapyaú)",
+  "F05": "27.405.316 / 69.549.590 = 39,40%; sobre 67.941.229 = 40,34%",
+  "F08": "23.877.235,40 - 19.275.000 = 4.602.235,40",
+  "F09": "p. 129: TNC verde em relatorio 2021 e 2022, vermelha em demonstracoes 2021 e 2022; Imazon: verde 2021, vermelho 2022 (ambas as categorias)"
+ },
+ "fonte_das_medicoes": "extratos em material/extratos/ e dados em material/dados/ (mesma pasta do pacote)",
+ "o_que_nao_foi": "F10 — acórdão do TCU, TRF-3 e doutrina seguem evidência indireta (sem binário em custódia)."
+}
