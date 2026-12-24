@@ -126,3 +126,10 @@ A sobreposição com a gaveta `pu-vegetal` (Lopes 2021 × `lopes-2020-osb-residu
 Zaia et al. 2015 só citado no Barbirato; Bertolini 2011/2014 ausentes) está registrada no
 `HANDOFF_PU-VEGETAL_20261224.md`, endereçado ao regente da frente PU-VEGETAL. Nada foi escrito
 em `docs/analyses/pu-vegetal/` por esta frente.
+
+### Nota de contagem (F05, parecer Sol R5)
+
+O manifesto do pacote Sol contabiliza 35 objetos documentais: 16 fichas (documentos derivados) e 19
+PDFs (obras custodiadas). Não são 35 obras distintas — as fichas não contam como fonte primária no
+critério do próprio manifesto. Contagem de obras = 19 custodiadas neste pacote; o acervo da gaveta
+tem mais obras do que as fichadas aqui.
