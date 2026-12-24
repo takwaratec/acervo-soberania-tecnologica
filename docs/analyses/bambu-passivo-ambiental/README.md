@@ -86,6 +86,18 @@ Substituição da prosa do estado da arte e da edição de leitura pelas redaç�
   p. 82 localizada e custodiada.
 - Nota de conferência: [`NOTA_R2_CONFERENCIA_20261223.md`](NOTA_R2_CONFERENCIA_20261223.md).
 
+## Estado da R3 e da R4 (2026-12-23)
+
+- R3 (PR #473): custódia de Liese 1980 (pp. 165–172), Liese 2019, manual IStructE 2025 (188 p.) e
+  reconferência de Kouyoumji 2022 — [`CUSTODIA_R3_20261223.json`](CUSTODIA_R3_20261223.json),
+  [`NOTA_R3_FECHAMENTO_20261223.md`](NOTA_R3_FECHAMENTO_20261223.md),
+  [`PENDENCIAS_AQUISICAO_R3_20261223.json`](PENDENCIAS_AQUISICAO_R3_20261223.json).
+- R4 (esta rodada): alinhamento da prosa à evidência nova — a advertência sanitária e a provisão
+  pública estão em Liese 1980, p. 172 (não nascem em 1981); edição brasileira do manual é de maio de
+  2004, do Instituto do Bambu (Maceió; CNPJ baixado em 20/06/2025); manual IStructE 2025, §A5.7.3,
+  p. 63, entra no corpo da leitura; matriz e referências ajustadas —
+  [`NOTA_R4_ALINHAMENTO_20261223.md`](NOTA_R4_ALINHAMENTO_20261223.md).
+
 ## O que ainda não existe
 
 O dossiê WBO (portal e listas de acreditados) e a conferência página por página dos novos
