@@ -86,8 +86,8 @@ fichas R3 acima permanecem intactas** (release 1 não se edita).
 
 - [Estado da arte em prosa — leitura no protocolo do Almanakê (HTML)](estado-da-arte-em-prosa-ALMANAKE.html),
   gerado por [`gerar_html_almanake.py`](gerar_html_almanake.py) a partir do mesmo `.md` (E1–E8: índice
-  lateral, uma coluna, nota, referências, chips de estado). Serve para revisão antes da auditoria
-  auditada (v3); o `.md` continua sendo a fonte. Rodape traz o sha256 do fonte (`f89eadea…`).
+  lateral, uma coluna, nota, referências, chips de estado). Leitura em revisão sobre a v3
+  (acatamento Sol R1); o `.md` continua sendo a fonte. Rodape traz o sha256 do fonte (`f89eadea…`).
   `em-revisao-documental` · não homologado.
 
 ### Pacote de auditoria externa (Sol), rodada R1
