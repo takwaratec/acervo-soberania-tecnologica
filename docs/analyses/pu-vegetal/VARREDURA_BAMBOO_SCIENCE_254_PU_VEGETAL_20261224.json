@@ -103,5 +103,6 @@
   }
  ],
  "nao_achado_e_limite": "Nenhum dos 254 PDFs cita PU de mamona em colmo natural, em espuma expansiva no colmo, ou em composito estrutura de bambu com PU vegetal alem do painel de aluminio do Napolitano et al. 2024 (que e o unico com PU de mamona, extraido de fornecedor brasileiro, Imperveg).",
- "rota_para_ficha": "candidato a ficha nova em docs/analyses/pu-vegetal — independe de custodia (PDF em _privado do lote de 254, sha256 no manifesto)"
+ "rota_para_ficha": "candidato a ficha nova em docs/analyses/pu-vegetal — independe de custodia (PDF em _privado do lote de 254, sha256 no manifesto)",
+ "nota_de_contagem": "os totais contam PDFs (arquivos); os campos por achado contam ocorrencias do termo no texto nativo do PDF"
 }
