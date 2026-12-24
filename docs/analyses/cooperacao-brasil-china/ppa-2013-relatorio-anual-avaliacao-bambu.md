@@ -11,7 +11,7 @@ source_type: relatorio-oficial
 documentary_status: homologada-com-restricoes
 bamboo_relevance: "direta — trecho p.75 registra Política Nacional do Bambu, Memorando MCTI–MOST e edital para seis centros"
 public_provenance: "Diário do Senado Federal, Suplemento, 05/06/2014. Relatório Anual de Avaliação do PPA 2012-2015, ano-base 2013, v.II, tomo III. Fonte oficial a confirmar."
-last_reviewed: 2026-09-11
+last_reviewed: 2026-12-02
 ---
 
 > **Restrição:** Registro administrativo de ação em 2013; não comprova resultado socioeconômico nem transferência tecnológica concluída; valores são dotação prevista.
@@ -154,7 +154,26 @@ Classificação: MoU = MEMORANDUM/AGREEMENT (não prova execução); edital = CA
 ## 15. RESULTADOS DOCUMENTADOS
 
 - **Resultado administrativo:** registro oficial de que ações foram realizadas/lançadas/firmadas em 2013 (p. 75).
-- **Resultado ausente:** não há indicadores de resultado para o bambu neste trecho (ex.: número de centros efetivamente implantados, tecnologias transferidas, área plantada, capacitação realizada, orçamento executado). Os resultados apresentados em outras páginas do relatório (bolsas, CVTs etc.) são de outros objetivos do mesmo programa, não do bambu.
+- **Resultado ausente:** não há indicadores de resultado para o bambu neste trecho (ex.: número de centros efetivamente implantados, tecnologias transferidas, área plantada, capacitação realizada, orçamento executado).
+- **Um resultado verificável existe fora deste trecho, e é o único localizado: o livro.** O produto bibliográfico
+  do projeto MCTI–MOST executado pela Embrapa Acre é **DRUMOND, Patrícia Maria; WIEDMAN, Guilherme (org.). *Bambus
+  no Brasil: da biologia à tecnologia*. Brasília: Embrapa; Instituto Ciência Hoje; MCTIC, 2017. 659 p.** O próprio
+  livro declara a vinculação em duas páginas: nos créditos (*"Este livro é parte integrante das atividades previstas
+  no Memorando de Entendimento assinado em 2011 entre o Ministério de Ciência, Tecnologia e Inovação do Brasil e o
+  Ministério de Ciência e Tecnologia da República Popular da China (...) instituições executoras a Embrapa e a CAF
+  (Chinese Academy of Forestry)"*, PDF p. 4) e na apresentação assinada pelo chefe-geral da Embrapa Acre e pelo
+  SEPED/MCTIC, que nomeia o **Projeto 04.15.00.008** e o **MOST** (PDF p. 7).
+  - **O que isso prova:** que o projeto produziu **uma publicação** — resultado bibliográfico verificável, com data,
+    editora, ISBN e depósito na Infoteca-e.
+  - **O que isso NÃO prova:** desembolso, valor executado, transferência tecnológica, continuidade, nem qualquer
+    resultado socioeconômico. O R$ 1 milhão desta ficha continua sendo **dotação prevista**; o livro documenta
+    **produto**, não **execução orçamentária**.
+  - **Natureza da obra, para não inflar o achado:** é **coletânea de capítulos de autores de instituições
+    brasileiras**, sem protocolo de revisão — não é avaliação de resultado nem estado da arte. Como resultado do
+    projeto, é o **registro de um produto**; como evidência de impacto, não serve.
+  - **Custódia:** `_privado/fontes-academicas/2017-drumond-wiedman-bambus-brasil-livro/original.pdf`,
+    sha256 `73165684aeaf0364…`, 22.523.164 b, conferido em 2026-12-02. O arquivo **já existia em sete caminhos do
+    acervo local** antes desse download, e não tinha sido promovido. Os resultados apresentados em outras páginas do relatório (bolsas, CVTs etc.) são de outros objetivos do mesmo programa, não do bambu.
 - **Resultado projetado:** "cumpridas até o ano de 2015" (p. 75, l. 1) — horizonte de cumprimento, não resultado observado em 2013.
 
 ## 16. LIMITAÇÕES
