@@ -51,8 +51,11 @@ de tratamento. Quando uma fonte servir a dois objetos, a ficha mora em uma só e
 - [Gerador do recorte](registro/triagem_carbono_20261220.py): script versionado que produziu o JSON.
 - [Edição de leitura — estado da arte em prosa](LEITURA_estado-da-arte-carbono.md) e o HTML derivado
   [`LEITURA_estado-da-arte-carbono.html`](LEITURA_estado-da-arte-carbono.html), gerados por
-  [`gerar_leitura_carbono.py`](gerar_leitura_carbono.py): 29 obras fichadas, 10 partes, referências com DOI.
-  Todas as fichas em `em-revisao-documental`; nada homologado.
+  [`gerar_leitura_carbono.py`](gerar_leitura_carbono.py): 33 fichas (29 obras científicas + 4 normas de
+  certificação), 11 partes, referências com DOI. Todas as fichas em `em-revisao-documental`; nada homologado.
+- [Texto para leitor leigo](LEITURA_carbono_para_leitor-leigo.md) e o HTML derivado
+  [`LEITURA_carbono_para_leitor-leigo.html`](LEITURA_carbono_para_leitor-leigo.html): a mesma matéria sem as
+  passagens de edição e de governança; gerado pelo mesmo script com o mesmo casco.
 
 ## Lote R4 — 25 fichas em leitura integral (20/12/2026)
 
@@ -69,6 +72,18 @@ de tratamento. Quando uma fonte servir a dois objetos, a ficha mora em uma só e
   [Matarru & Shin 2025](fichas/ficha-matarru-shin-2025-biochar-emissoes-negativas.md),
   [Rodrigues 2023](fichas/ficha-rodrigues-2023-qualidade-biochar-rendimento-pirolise.md),
   [EBC v10.4E (2024)](fichas/ficha-ebc-2024-guidelines-biochar-v10-4e.md); todas `em-revisao-documental`.
+
+## Certificações — 4 fichas (24/12/2026)
+
+- [Verra VM0044 v1.2 (2025) — biochar](fichas/ficha-verra-2025-vm0044-biochar-v1-2.md)
+- [Verra VM0047 v1.1 (2025) — ARR, com bambu nomeado](fichas/ficha-verra-2025-vm0047-arr-v1-1.md)
+- [Gold Standard PARC M400-16 v1.0 (2026) — biochar](fichas/ficha-goldstandard-2026-parc-m400-16-v1-0.md)
+- [Puro.earth Biochar Edition 2025 v2 (2025)](fichas/ficha-puro-2025-biochar-edition-2025-v2.md)
+
+Custódia em `_privado/fontes-documentais/bambu-carbono-certificacoes-20261224/` e extração em
+`_privado/governanca-operacional/extracoes/bambu-carbono-certificacoes-20261224/` (`MANIFESTO_SHA256.txt`).
+A consulta ao acervo histórico e à cartilha autoral (`manual-bioeconomia-comunitaria-bambu`) apontou a rota
+VERRA VM0044 e o Gold Standard; as fichas leem os documentos direto.
 
 ## O que a gaveta NÃO contém ainda
 

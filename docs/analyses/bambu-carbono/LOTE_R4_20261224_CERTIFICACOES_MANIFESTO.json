@@ -1,0 +1,31 @@
+{
+ "schema": "ACERVO_LOTE_R4_MANIFESTO",
+ "gaveta": "bambu-carbono",
+ "frente": "BAMBU-CARBONO",
+ "data": "2026-12-24",
+ "origem": "consulta ao acervo historico e a cartilha autoral (manual de bioeconomia comunitaria do bambu) apos revisao do texto final; busca externa e custodia em 24/12/2026",
+ "estado_documental": "em-revisao-documental",
+ "homologacao": false,
+ "fichas": [
+  {
+   "arquivo": "docs/analyses/bambu-carbono/fichas/ficha-verra-2025-vm0044-biochar-v1-2.md",
+   "sha256": "05a3326b2204abfe258e19802ddc9cb2aeea8193a0bd543286109f391716aca4",
+   "bytes": 9456
+  },
+  {
+   "arquivo": "docs/analyses/bambu-carbono/fichas/ficha-verra-2025-vm0047-arr-v1-1.md",
+   "sha256": "deea3a2a5bdf7cbb49dca3e0111e8cfdbea7d67165022b3aba91e43f743d8a15",
+   "bytes": 7936
+  },
+  {
+   "arquivo": "docs/analyses/bambu-carbono/fichas/ficha-goldstandard-2026-parc-m400-16-v1-0.md",
+   "sha256": "7ec4514fc5c48c1d98fc84ab8bb11afba498d0f4431a0d52ded7a5b721c4bd5a",
+   "bytes": 8636
+  },
+  {
+   "arquivo": "docs/analyses/bambu-carbono/fichas/ficha-puro-2025-biochar-edition-2025-v2.md",
+   "sha256": "d4af41a08526294d8419d154922a2379561bb7f6e433a876845636b399eb1cf7",
+   "bytes": 6588
+  }
+ ]
+}
