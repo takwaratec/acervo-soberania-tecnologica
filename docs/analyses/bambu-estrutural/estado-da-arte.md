@@ -1,555 +1,949 @@
 ---
 tipo_documental: estado-da-arte
+titulo: "Construir com bambu: o que este corpus mede, e o que ainda não mede"
 estado_documental: em-revisao-documental
-fonte_primaria: fichas do eixo com fonte integral conferida (54 fichas — 53 contabilizadas + Pereira 2012)
-titulo: "Estado da Arte — Bambu Estrutural"
-data_revisao: 2026-08-21
-responsavel_curadoria: Fabio Takwara
 gaveta: bambu-estrutural
+frente: BAMBU-ESTRUTURAL
+versao: 7
+ano: 2026
+data_revisao: 2026-12-17
+responsavel_curadoria: Fabio Takwara
+escopo: "100 fichas custodiadas citadas na bibliografia mais 2 obras externas não custodiadas"
+fichas_no_eixo: 128
+fontes_ancoradas: 100
+referencias: 102
+publico: "estudantes de engenharia e arquitetura iniciando em estruturas; leitor técnico não especialista"
+estrutura: "Parte I em prosa (sem tabelas) · Parte II glossário técnico · Parte III bibliografia ABNT NBR 6023"
+declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
 ---
 
-# Estado da Arte: Bambu Estrutural
 
-*Síntese Curatorial Baseada em Evidências*
+# Construir com bambu: o que este corpus mede, e o que ainda não mede
 
-🌐 Idiomas: **PT** · [EN](estado-da-arte-en.md) · [ES](estado-da-arte-es.md)
+> **Nota de leitura.** Este documento tem três partes. A **Parte I** é um texto corrido, escrito para quem
+> está começando: explica cada medida antes de usar o número. A **Parte II** é um glossário técnico, para
+> consulta. A **Parte III** é a bibliografia em ABNT, em ordem alfabética, com uma marca que diz o que foi
+> conferido em cada obra — a marca de conferência, explicação no início da Parte III.
+>
+> Números aparecem em **negrito** e sempre com a página de origem. Quando a fonte discorda de si mesma, as
+> duas versões aparecem lado a lado, porque esconder a divergência seria mentir sobre a qualidade da prova.
 
-### Parte 1 — Resumo executivo
+## PARTE I. O que estas obras dizem sobre construir com bambu
 
-O eixo **bambu-estrutural** reúne a evidência documental disponível sobre o uso
-estrutural do bambu, organizada em sete eixos temáticos que cobrem o recorte
-1990–2025 (com um documento histórico de 1990 digitalizado em 2026). A questão
-central é dupla: (a) até que ponto as propriedades e o desempenho do bambu
-sustentam o uso como material estrutural; e (b) quais lacunas de evidência,
-normalização e validação precisam ser resolvidas antes que o material possa
-reivindicar conformidade ou segurança de engenharia plena.
+### O número não é do bambu: é do bambu mais a regra com que se mediu
 
-**Corpus científico.** O eixo reúne fichas e documentos com fonte integral conferida
-sobre propriedades do bambu, tratamentos, transformação industrial, compósitos,
-estruturas e durabilidade. Normas, documentos de mercado, materiais autorais,
-instrumentos de pesquisa, patentes, periódicos, circulares e materiais didáticos são
-tratados separadamente, conforme sua natureza e função documental.
+Antes de qualquer número, o que ele mede. Quase tudo o que se lê aqui aparece em **MPa** (*mega pascal*) ou em **kN** (*quilonewton*), e as duas unidades respondem a perguntas diferentes. **1 pascal é a pressão de 1 newton espalhado em 1 metro quadrado** — um newton é mais ou menos o peso de um pacote de manteiga de 100 g. Um **MPa** é um milhão de pascals, e como a área de uma seção de bambu se mede em milímetros quadrados, o MPa cabe exatamente nela: **1 MPa = 1 newton por milímetro quadrado** — um pacote de manteiga apoiado num quadradinho de 1 mm de lado. Um **kN** é mil newtons, cerca de 100 kg, o peso de um saco de cimento. A regra prática: **MPa mede a força por área** (a *tensão*); **kN mede a força inteira** (a *carga* — quanto a peça suporta no total, o que depende da seção e do comprimento). E duas palavras que se confundem não são a mesma coisa: **tensão** é o esforço calculado para uma peça sob carga — a força dividida pela área que a recebe; **resistência** é um limite medido do material — a tensão máxima que um corpo de prova suportou antes de romper, nas condições do ensaio. O MPa mede as duas; o texto diz sempre qual está em jogo. **70 MPa** diz "cada milímetro quadrado aguenta 70 newtons"; **10 kN** diz "a peça suporta 10 mil newtons". O primeiro número diz do material; o segundo, da peça. Um MPa é aproximadamente 10 kgf/cm² — o peso de 10 kg sobre um centímetro quadrado; um quilo de força por centímetro quadrado é o que uma boa tabela antiga de madeira associa a "50 kg/cm² num CP 5×5". 
 
-Em síntese, a **síntese curatorial do conjunto** converge — nas condições
-estudadas pelas fontes — para: (i) **tratamento térmico** melhora estabilidade
-dimensional e retarda o ataque biológico dentro de uma janela operacional, além da
-qual as propriedades mecânicas caem (o conjunto converge nos ensaios registrados;
-ver §9 para divergências de severidade-limite); (ii) **densificação e laminados**
-atingem desempenho mecânico expressivo em bancada (o conjunto documental sustenta;
-aguardando escala); (iii) **CLB e bambu engenheirado** são promissores, mas carecem
-de padronização e normas (as fontes apontam essas lacunas); (iv) **estruturas e
-conexões** mostram prática acumulada, porém validação em escala real ainda
-insuficiente; (v) **pirolenhoso como preservante** tem evidência insuficiente para
-conformidade (Silva 2011 inconclusivo; Laroque 2022 reprovou; Matsuoka & Beraldo
-2014 inconclusivo).
+De onde vem o corpus. Este texto lê o acervo da coleção *Advances in Bamboo Science* (Elsevier) em **fascículos** — os volumes da revista (Vol. 1 a Vol. 16), e não uma edição única: cada obra entra no acervo pelo fascículo de onde saiu, e a citação traz o volume e a página da fonte como o exemplar custodiado os numera. Por isso o leitor encontra duas convenções de página convivendo, todas declaradas:
 
-Dois achados negativos são centrais: **não há evidência de sustentabilidade
-automática** do bambu (a ACV de Araujo et al. 2025 mostra os efluentes borados
-dominando o impacto do processamento) e **não há evidência de eficácia de campo de
-longo prazo** de nenhum tratamento (o eixo contém apenas ensaios de laboratório ou
-de curta duração).
+- **p. N** — a página impressa pela fonte (a da revista, do livro ou, nas teses, a folha numerada no corpo da tese — a "tese N");
+- **PDF p. M** ou **PDF M** — a página do arquivo integral custodiado, e depois **tese N; PDF M** nas teses, porque a folha da tese e a folha do arquivo não têm o mesmo número;
+- **fólio N** — quando o exemplar é digitalizado de um original sem numeração impressa e a página vem do registro de fólios do instrumento de leitura.
 
-### Parte 2 — Por que o tema importa
+A cita sem a marca "PDF" é a página da fonte. O que importa para conferir é saber em qual das duas convenções o número está: ao abrir o PDF custodiado, é o "PDF p." que permite achar a página a que a citação se refere; ao buscar o exemplar impresso, é o "p.".
 
-O bambu aparece, em boa parte dos debates, como material "sustentável" e como
-candidato estrutural para habitação e infraestrutura. Este eixo parte de uma
-pergunta mais exigente: **o que a evidência documental realmente permite afirmar
-sobre o uso estrutural do bambu?** A relevância é prática — materiais naturais
-renováveis estão na agenda de habitação popular e de bioeconomia —, mas a decisão
-de engenharia exige dados, contexto e limites, não apenas o atributo "verde".
+Quem pede a um engenheiro "a resistência do bambu" recebe um número, e o número parece uma resposta. Aqui, convenção de escrita: uma tensão aparece em MPa e a tensão equivalente em kg de força por cm² entre parênteses só quando ajuda — a conversão é aproximada, 1 MPa ≈ 10,2 kgf/cm². Só que o número é o resultado de três escolhas feitas antes de qualquer cálculo: **de que espécie se fala**, **em que umidade a peça estava** e **por qual norma foi ensaiada**. Trocar qualquer uma das três troca o número, e às vezes troca por um fator de três.
 
-O eixo conversa, no Acervo, com a agenda autoral (cadernos de revisão ecológica,
-matriz de viabilidade) e com as frentes de normalização e ensaio. Toda a síntese
-segue a regra do Acervo: **não fabricar dados** — todo número, autor e ano citado
-provém de uma ficha; interpretações curatoriais são marcadas como tais. Onde as
-fichas registram resultados divergentes, o texto os declara, em vez de ocultá-los.
+A demonstração mais crua está numa comparação internacional de normas. A mesma *Guadua angustifolia*, no mesmo teor de 12% de umidade, é dimensionada com **15 MPa** de resistência à flexão na Colômbia e no Equador e com **5 MPa** no Peru (Marçal, 2018, p. 122). Em linguagem de obra: 15 MPa equivalem a cerca de 150 kg de força por centímetro quadrado, e 5 MPa a 50 kg — a mesma planta recebe um número três vezes menor só porque a norma que a dimensiona mudou. Mesmo bambu, mesmo clima, mesma engenharia; muda a régua. A diferença decorre dos critérios de cálculo de cada norma, não da planta.
 
-### Parte 3 — O que o acervo reúne
+A segunda escolha é a umidade. Um ensaio com *Guadua angustifolia* de três departamentos colombianos chegou a **478 pontos válidos** após descarte (Gutiérrez-González et al., 2014, p. 247; PDF p. 4) e mostrou que, entre 11% e 20% de umidade — o intervalo em que o material está normalmente exposto, nas palavras do artigo —, a resistência à tração paralela às fibras não apresenta variação importante; a variação aparece fora desse intervalo, abaixo do teor de equilíbrio e acima do ponto de saturação das fibras (Gutiérrez-González et al., 2014, p. 249; PDF p. 6). O resultado contraria o título G.12 da norma colombiana NSR-10, que, para variação de umidade entre 12% e 19%, prevê queda de até 20% na resistência à tração paralela (Gutiérrez-González et al., 2014, p. 249; PDF p. 6); o ensaio não reproduziu essa queda. A armadilha vale para as duas pontas: a queda aparece abaixo do teor de equilíbrio e acima do ponto de saturação das fibras — o artigo frisa que, abaixo de 10% de umidade, a diminuição de resistência aparece mesmo (Gutiérrez-González et al., 2014, p. 249; PDF p. 6) —, e a umidade de equilíbrio não é uma constante: o artigo, citando a NSR-10, dá 12% a 18,5% para as principais cidades colombianas (Gutiérrez-González et al., 2014, p. 249; PDF p. 6). Peça que sai de um galpão seco e vai para obra em outro clima muda de teor sem ninguém molhar nada.
 
-**Corpus e exemplos complementares.** O eixo reúne **54 fichas e documentos com
-fonte integral conferida** (53 contabilizadas + Pereira 2012, promovida em
-2026-08-19; 49 em-revisao + 5 homologado). Além do corpus, existem 3 documentos de
-`visao-autoral`, instrumentos de pesquisa (5) e complementos documentais (patentes,
-normas, revistas, circulares, palestras) — referenciados separadamente e excluídos
-da contagem científica. Todas as fichas do corpus tiveram fonte integral conferida.
+A terceira escolha é a norma de ensaio: onde se apoia o corpo de prova, com que velocidade se carrega, se o corpo de prova tem nó. A ISO 22156, norma internacional de projeto em bambu, reconhece que ainda não há dados suficientes para adotar o método de estados limites e usa, por decisão consciente, tensões admissíveis, com dois coeficientes de segurança: **FS = 2** no comportamento longitudinal e **FS = 4** onde há fendilhamento (Trujillo, 2025, p. 31–32). O FS = 4 não é excesso de zelo: é o que obriga a peça a romper por flexão antes de romper por corte, um modo de ruptura que avisa antes de acontecer.
 
-**Escopo e recorte.** O recorte cobre 1990–2025, em sete eixos: propriedades do
-material e tratamento; transformação industrial (densificação, laminados, CLB e
-painéis); compósitos e materiais derivados (bioconcreto, cinzas, polpa, resíduos);
-estruturas e sistemas construtivos; pragas, durabilidade e proteção;
-fitorremediação; e a frente normativa, patentária e de mercado no Brasil.
+Por isso a pergunta útil deixa de ser "quanto resiste o bambu" e passa a ser "sob que condições este bambu foi medido, e o que eu posso honestamente transferir dessa medição para a minha obra". Todo o resto deste texto é uma resposta a essa segunda pergunta.
 
-**Limites de contagem (separação explícita).**
-- **54** = corpus científico (fichas com fonte integral conferida, inclusive Pereira 2012).
-- **51** = contagem do **Mapa de Evidências por tema**, distinta do corpus literal.
-- **27** = composição da contabilidade documental do §1 de recorte (número de
-  `ficha-cientifica` da tipologia), com ressalva pré-existente de que a sinópse
-  também declara "29".
-- As inconsistências **53 vs 51** e **29 vs 27** permanecem como **pendência
-  curatorial dedicada** (ver fim do documento), não resolvidas incidentalmente.
+### O colmo: um tubo que já chega pronto
 
-**Distinção analítica (preservada).** Uma ficha soma ao estado da arte enquanto
-argumento quando sustenta a citação com trecho do texto integral — condição
-atendida por todas as fichas do corpus. A natureza da fonte condiciona o peso da
-afirmação: ensaios normatizados com replicação sustentam mais do que relatos
-exploratórios; documentos institucionais e patentes sustentam existência de
-processo ou proteção, não desempenho validado. Patentes, normas, revistas,
-circulares e palestras não entram na contagem científica.
+Há uma intuição que qualquer pessoa tem ao pegar um pedaço de bambu: ele já é um tubo. Um **colmo** é um cilindro oco, com paredes de fibra alinhadas no comprimento e **diafragmas transversais nos nós**. A natureza entregou aquilo que a engenharia passou o século XX tentando fabricar: um perfil tubular leve, de seção vazada, com material contínuo na direção do esforço.
 
-### Parte 4 — Principais convergências e diferenças
+Essa intuição está certa, e as medições a confirmam. Em ripas de *Dendrocalamus giganteus* a 12% de umidade, sob a norma brasileira de madeira, a **compressão paralela às fibras** — o esforço que aperta a peça no sentido do comprimento das fibras — chega a **70,3 MPa** sem nó e **63,4 MPa** com nó; a **tração paralela** chega a **245,4 MPa** sem nó (Pereira, 2012, p. 104). São valores de aço estrutural macio, num material que cresce em três anos.
 
-**Síntese curatorial do conjunto** (não validação estatística), nas condições
-documentadas pelas fontes:
+O colmo também não é uniforme ao longo da sua altura, e isso tem consequência prática. O comprimento entre nós é mínimo na base, máximo na região central e decrescente no topo; o diâmetro externo cai da base para o topo de forma quase linear; a espessura da parede é a variável mais errática, e parte da dispersão vem do próprio instrumento de medida (Ghavami, 2003, p. 5–8). Quem corta o colmo no meio e no topo compra diâmetros diferentes e paredes diferentes, e portanto peças que não são intercambiáveis.
 
-- **Janela térmica.** As fontes convergem em que o tratamento térmico melhora
-  estabilidade dimensional e retarda o ataque biológico numa janela operacional,
-  e em que há um limite de severidade além do qual o material degrada (ex.: 180 °C/
-  4 h em estufa em Costa 2015; 180 °C/30 min em vapor em Wang et al. 2020; >170 °C
-  no *bamboo scrimber* em Shangguan et al. 2016 — divergências de severidade
-  declaradas na seção 9).
-- **Desempenho mecânico do bambu transformado.** Em bancada, densificação e
-  laminados atingem resistências à flexão muito superiores às do colmo natural
-  (D. asper densificado com casca: MOR ~312 MPa, MOE 31,44 GPa, Sá 2022; painel
-  achatado-densificado P IN-IN: MOR 239,24 MPa, MOE 25.032 MPa, Tarverdi 2024),
-  com orientação das lâminas e manutenção da casca como condicionantes (Rusch et
-  al. 2019; Reghin Filho 2018).
-- **Durabilidade como sistema.** Em obra, a durabilidade depende do projeto —
-  controle de umidade, redundância estrutural, inspeção e manutenção — tanto
-  quanto do tratamento (Bussinger 2024; Afonso 2025; Gutiérrez-González e Takeuchi-
-  Tam 2014).
-- **Norma brasileira como barreira.** A falta de normas específicas para materiais
-  engenheirados e a regulamentação pendente do PNMCB aparecem como entraves em
-  fichas independentes (Marçal 2018; Martins 2021; Alves 2025; CONTECC 2025 nativas).
-- **Impacto ambiental do processamento químico.** A "sustentabilidade" não é
-  automática: o tratamento químico gera passivos (efluentes borados, lixiviação)
-  que podem dominar o impacto do ciclo de vida (Araujo et al. 2025; Gauss 2020).
-- **Pirolenhoso sem conformidade.** Nenhuma ficha demonstra eficácia normativa do
-  pirolenhoso: inconclusivo em bambu (Silva 2011), inconclusivo em solo (Matsuoka &
-  Beraldo 2014), reprovado pelo critério normativo aplicado em pinus (Laroque 2022)
-  — a Circular Embrapa 65 (2007) registra que não demonstra segurança ou eficácia.
+A terceira característica do colmo é a que mais interessa a quem projeta: ele **flamba**, isto é, perde estabilidade antes de esgotar a resistência do material. Medido em colmo inteiro de *Phyllostachys aurea*, um corpo de prova de 1800 mm suportou **20,097 kN**, muito próximo dos **19,19 kN** previstos pela **fórmula de Euler** — a fórmula clássica que dá a carga em que uma coluna esbelta deixa de ser estável — para colunas esbeltas (Sánchez Cruz, 2002, p. 98–102). A proximidade é tranquilizadora e enganosa ao mesmo tempo: em outro corpo de prova, do mesmo comprimento, a carga medida foi **16,022 kN** contra os **10,75 kN** previstos (Sánchez Cruz, 2002, p. 104). A fórmula errou de lado e por muito. O que explica a diferença são as imperfeições reais do colmo. O mesmo trabalho mediu um desvio inicial de retidão de **3,5 mm** em quatro eixos (Sánchez Cruz, 2002, p. 92). Num tubo de 36 mm de diâmetro, 3,5 mm de curva inicial não é detalhe: é a diferença entre duas respostas.
 
-As **diferenças/controvérsias** são declaradas, não ocultadas (detalhadas na seção
-9, preservada): severidade-limite da janela térmica; pirolenhoso demonstrado vs
-inconclusivo; "bambu sustentável" vs passivos do processamento; evidência de
-bancada vs escala industrial.
+Cortar o colmo também tem um efeito que quase ninguém antecipa. O bambu é um material **fissurável**: qualquer furo ou entalhe gera uma **trinca** que corre ao longo das fibras, não através delas. O estudo que mediu essa propriedade em laboratório encontrou algo que desmonta a leitura simples: a trinca **não** segue o caminho previsto pela teoria clássica de fratura, porque desvia para a **camada de lignina** — a cola natural entre as fibras — e passa a correr **paralela** a elas (Rusinque Guatibonza, 2009, p. 45, 55 e 62). A resistência que governa esse desvio é a da lignina, da ordem de **4 MPa** (Rusinque Guatibonza, 2009, p. 54), uma ordem de grandeza abaixo da resistência da fibra. É por isso que um furo mal posicionado derruba uma peça muito mais do que a conta de tensão sugere.
 
-### Parte 5 — Evidências técnicas (transição)
+#### A geometria do colmo, medida em campo
 
-As seções que seguem apresentam os dados, métodos e desempenho de cada eixo —
-propriedades do material, tratamento térmico e preservação (**§2**), transformação
-industrial — densificação, laminados, CLB e painéis (**§3**), compósitos e
-materiais derivados (**§4**), estruturas e sistemas construtivos (**§5**), pragas,
-durabilidade e proteção (**§6**), fitorremediação (**§7**), e a frente normativa,
-patentária, de mercado e industrialização (**§8**). Cada número é atribuído à
-ficha de origem e o nível de confiança de cada eixo é explicitado como **síntese
-curatorial do conjunto** (escala GRADE inspirada, sem adoção formal — decisão do
-curador), não como validação estatística. Estas seções técnicas mantêm o rigor
-integral do documento e não são alteradas por esta reescrita.
+O colmo não é um tubo de seção uniforme, e agora há medição de campo e de anatomia para isso. Em 90 colmos italianos de *Phyllostachys edulis*, os diâmetros caíram de **5,88–9,50 cm** na base para **3,92–6,43 cm** no topo, a 7,6 %/m no eixo y e 7,35 %/m no eixo z; a espessura de parede cai de forma não linear, de 41 %/m na base a 8 %/m no topo (Fritz, 2024, p. 6 e 12). A **ovalidade** média — o quanto a seção foge de ser um círculo perfeito — caiu de 3,884 % (externa, base) para 3,509 % (externa, topo), e 66 dos 90 colmos têm pré-deflexão de uma onda (Fritz, 2024, p. 8–9). O trabalho não mede propriedade mecânica nenhuma; é a geometria que faltava para as normas de classificação e projeto que trabalham com o colmo afunilado.
 
-### Parte 6 — Lacunas, riscos e próximos passos
+A anatomia responde uma pergunta prática que a idade de corte dos manuais não resolve: como saber se o colmo que chegou à fábrica é maduro. Em 10 **lamelas** — tiras retangulares cortadas do colmo no sentido das fibras, matéria-prima dos painéis e do laminado — de *Dendrocalamus asper* de dois lotes, **60 %** eram de colmos imaturos pelo critério histológico — células junto aos feixes vasculares ainda com espaço vazio visível (Cerrón-Oyague, 2025, p. 5). O trabalho não mede resistência nem densidade; o critério é anatômico e o resultado é sobre o lote examinado.
 
-O conjunto documental (ver §9 e §10 preservados) registra lacunas prioritárias:
-1. Ensaios de campo de longa duração (intemperismo, fungos, insetos) para
-   tratamentos térmicos e pirolenhoso — o eixo só contém ensaios de laboratório ou
-   de curta duração.
-2. Normas brasileiras específicas para BaLC, bambu densificado e CLB;
-   regulamentação do PNMCB (Martins 2021; Alves 2025).
-3. Dados de durabilidade e padronização do CLB (lacuna declarada em Alves 2025).
-4. Caracterização mecânica própria de espécies nativas amazônicas — hoje por
-   analogia com G. angustifolia e D. giganteus (CONTECC 2025).
-5. ACV de rotas alternativas de tratamento (Boucherie, pirolenhoso, térmico) — a
-   própria ACV de Araujo et al. (2025) declara não tê-las avaliado.
-6. Validação estrutural em escala real — sísmica (Puma Alvarez 2014, escala 1:20),
-   protensão (patente UFMG), reticuladas (Ruggiero 2021, simulação).
-7. Auditoria independente das estimativas de mercado (Louredo 2025).
+A parede do colmo também tem gradiente de fibra medido em quatro seções radiais: a densidade de *Bambusa tulda* cai de **1,47 g/cm³** (seção externa, sem nó) para **0,652 g/cm³** (seção interna, sem nó), e a resistência à tração de **fibrila** — a fibra elementar isolada — vai de **11,3 MPa** (externa, com nó) a **3,89 MPa** (interna, sem nó; Sarmah, 2025, p. 4–5). A mesma obra mostra o que o nó faz na fibra isolada: as seções com nó superaram as sem nó em tração nas quatro posições (Sarmah, 2025, p. 4–5) — o inverso do que o nó faz na ripa de colmo inteiro, e a diferença é de elemento, não de material.
 
-**Riscos e gates.** Nenhum número sustenta alegação universal; nada aqui valida
-segurança de engenharia plena, conformidade normativa do pirolenhoso, eficácia de
-campo de longo prazo ou certificação de patentes. Estados documentais permanecem
-`em-revisao-documental` ou `homologado-documentalmente` (conforme o arquivo). A
-atualização dos estados da arte e a promoção de fichas exigem portão dedicado,
-revisão humana e, quando aplicável, PR isolado com CI/build strict e autorização
-de merge.
+#### O colmo como elemento: flambagem, frequência e comparação de espécies
 
----
+**Flambagem de colunas de laminado colado.** Dezoito colunas de bambu laminado de *Bambusa spinosa* (seções de 25 × 25 e 50 × 50 mm, alturas de 300 a 600 mm, esbeltez λ de 20,78 a 83,14) sob **compressão excêntrica** — carga que não passa pelo centro da seção — caem de **35,04 kN** (50 × 50 × 300) a **4,06 kN** (25 × 25 × 600); a equação empírica de dois expoentes proposta pelo trabalho tem R² = 0,95 e erro médio absoluto de 1,35 kN (Manggapis, 2026, p. 10–13). O material foi caracterizado nas três direções (ρ = 743,33 kg/m³; σ11 = 63,70 MPa; σ22 = 24,74 MPa; σ33 = 21,93 MPa nas tabelas, 21,92 MPa no texto — divergência da própria fonte, p. 7; E1 = 4.793,87 MPa, p. 6–7), o que é raro: o mesmo trabalho dá a tensão, o módulo e a capacidade da coluna. Não há fadiga, fluência, fogo nem ligação; os corpos têm no máximo 600 mm e 50 mm de seção.
 
-### Nota editorial — instrumentos preservados
+**Colunas curtas de scrimber (o painel de feixes de fibra prensados com resina): o modo de falha é o cisalhamento.** A revisão analítica de 20 estudos (35 séries) encontra compressão de 58,3 a 129,3 MPa, **cisalhamento** como modo dominante, **efeito de tamanho** — a resistência cai de 91,7 MPa em corpo de 20 × 20 mm para 67,4 MPa em 140 × 140 mm, −26 % — e calibra três métodos de previsão (Goonewardena, 2024, p. 3, 9–11). A revisão não mede nada: todos os valores são de terceiros, com densidades de 783 a 1.260 kg/m³.
 
-> As duas seções seguintes — **Mapa de evidências (resumo)** e **Linha do tempo
-> (1990–2025)** — são instrumentos do EDA **preservados integralmente**. Eles
-> fornecem rastreabilidade histórica e uma contagem temática independente (total
-> **51** no Mapa de Evidências). **Não são o corpus científico** (54 fichas com
-> fonte integral conferida); constituem instrumentos que dialogam com a Parte 4 e
-> com a transição às evidências técnicas (§2–§8). Ficam posicionados entre a
-> Abertura editorial e o §2 técnico, mantidos intactos.
+**Frequências modais: a geometria afunilada mexe no resultado da norma.** O colmo afunilado substituído pelo colmo uniforme equivalente da ISO 22156:2021 erra 55,30 % no 1º **modo de vibração** — a primeira forma natural de oscilação — de uma haste engastada na base e livre no topo, e fica abaixo de 10 % nas vigas e de 5,45 % em viga engastada nas duas pontas; o modelo equivalente serve para vigas, e para pórticos só quando o afunilamento interno acompanha o externo (Fabiani, 2026, Tabela 4, p. 6; p. 10). Estudo analítico e numérico sem ensaio: não mede nada, e o não medir é declarado.
 
-### Nota curatorial de registro (2026-08-01)
+**O nó decide a flexão perpendicular.** Seiscentos e quarenta anéis de *Bambusa spinosa* (Tre Gai) ensaiados à **flexão perpendicular à fibra** — flexão que atravessa as fibras, como no apoio de uma viga sobre outra — mostram o nó cerca de **2,6 vezes mais resistente** que o entrenó (razão média 2,64:1; Hindman, 2024, p. 6): tração média de 32,7 MPa no nó contra 12,1 MPa no entrenó, compressão de −25,2 MPa contra −9,24 MPa (Hindman, 2024, p. 6). A resistência transversal varia pouco com a posição no colmo (R² ≤ 0,3645, p. 6). O trabalho não mede módulo nem propriedade paralela à fibra (Hindman, 2024, p. 2).
 
-> **Nota curatorial de registro (2026-08-01):** as divergências de registro apontadas em versões anteriores deste documento foram resolvidas — fichas fabricadas foram removidas da gaveta (Silva 2011 "conservação"; Wang 2020 com DOI inexistente) e a duplicata de ACV foi reconciliada (Araujo 2025), com o material preservado em backup privado. A gaveta opera, desde então, com uma única ficha por obra; ver log de correção (arquivo privado).
+**Compressão verde de quatro espécies.** Cem corpos de prova de quatro espécies de Arunachal Pradesh dão resistência à compressão de 48,80 N/mm² (*Thyrsostachys oliveri*), 46,06 (*Bambusa cacharensis*), 34,45 (*Bambusa vulgaris*) e 31,41 (*Melocanna baccifera*), com umidade média de 26,45 % a 85,55 % (Thakur, 2024, p. 5, 8–10). O trabalho não mede módulo nem separa nó de entrenó; os dados por corpo de prova estão nas tabelas 5–8. É resistência de colmo verde: útil para comparar espécies, não para dimensionar.
 
-## Mapa de evidências (resumo)
+**Comparação de espécies no mesmo sítio.** Nove colmos de *Dendrocalamus asper* e de duas variedades de *Guadua angustifolia* na mesma plantação de 718 ha da Costa Rica dão, na base, MOE e MOR de **10.023,0 MPa e 71,10 MPa** para *D. asper*, contra 4.024,8 e 41,16 MPa da variedade Caribe e 5.488,2 e 40,96 MPa da South; o máximo de todo o quadro é o MOE de **31.173,3 MPa** da variedade South ao topo (Rivera-Segura, 2024, p. 6). No mesmo sítio, as duas variedades de guadua não diferem estatisticamente (Rivera-Segura, 2024, p. 8) — o que enfraquece a leitura de que a variedade manda mais que o ambiente. O trabalho não mede compressão nem cisalhamento e não informa valor característico.
 
-Contagem por tema sobre as 51 fichas da gaveta; fichas que dialogam com mais de um eixo foram alocadas no eixo principal de leitura deste documento.
+**O que a fibra isolada e as fibras recostadas dizem.** Em duas frentes a fibra elementar foi medida sozinha, não no colmo: a fibra de *Guadua angustifolia* bombardeada com íons de argônio ganha cerca de **10 %** de módulo — o máximo — e o módulo cai com exposição mais longa, sem valor absoluto publicado (Mosquera G., 2025, p. 4); a de *Yushania alpina* tratada com óleo de girassol sobe a tração da fibra única de 497,5 para 726 MPa e o módulo de 28 para 41 GPa (Mebratie, 2023, p. 8–10). A fibra elementar também foi medida na parede do colmo, com o gradiente da seção interna para a externa: a tração de fibra vai de **3,89 MPa** (interna, sem nó) a **11,3 MPa** (externa, com nó; Sarmah, 2025, p. 4–5). Esses números são da fibra, não do elemento: entram para o leitor saber que a fibra existe, não para o cálculo de coluna ou viga.
 
-| Tema | Evidência | Nº de estudos |
+**O módulo do colmo inteiro medido com nós modelados.** Doze colmos de *Phyllostachys aurea* ensaiados à flexão de quatro pontos dão módulo axial de **16,6 GPa** (sem tratamento) e **18,0 GPa** (tratamento a fogo) pelo modelo de viga de Euler-Bernoulli — e **26,9 GPa** e **28,3 GPa** quando os nós entram como **molas rotacionais**, isto é, como pontos de flexibilidade finita (Seixas, 2024, p. 10). O nó faz a diferença entre dois números que descrevem o mesmo colmo; a resistência aparente foi de 91,4 MPa (sem tratamento) e 116,6 MPa (com tratamento; Seixas, 2024, p. 10). O módulo de cisalhamento local tem coeficiente de variação de 57,9 % e 108,4 % (Seixas, 2024, p. 10): não há valor de projeto nesta obra.
+
+**Curva tensão–deformação de espécie nativa quase maciça.** Em *Otatea fimbriata* (México, seção Øe/t ≈ 3,5 — seção quase cheia, pouca parede e muito miolo), 108 corpos de prova sob a ISO 22157:2019 dão compressão última de **53,5 MPa** (CV 6 %) e flexão última de **115,9 MPa** (CV 6,4 %); o módulo de compressão pela equação da norma é 1.474,4 MPa contra 1.162,7 MPa pela inclinação da curva, e o de flexão 25,82 GPa contra 20,56 GPa (Inzunza-Aragón, 2026, p. 6–7). As fórmulas da norma superestimam a rigidez em 27 % e 26 % nesta espécie de seção compacta — o que não decide o caso do colmo oco, mas é o primeiro ponto em que a fórmula de norma é confrontada com a curva medida na mesma obra.
+
+### O nó: o anel que decide dois resultados opostos
+
+O nó, aquele anel duro que interrompe o tubo, não é defeito a tolerar nem reforço a celebrar: é uma **descontinuidade**, e o que ele faz depende do elemento em que está.
+
+Em **lâminas** de painel, o nó **aumentou** as três propriedades estáticas medidas (Scharfenberg et al., 2024, p. 13). Em **ripas** de colmo, o mesmo pesquisador mede o inverso: todos os valores com nó ficaram **abaixo** dos sem nó (Pereira, 2012, p. 104). Não há contradição: são dois elementos estruturais diferentes. Numa lâmina de painel, o nó é uma região de fibra entrelaçada no meio de um campo contínuo. Numa ripa, é o ponto onde a seção muda de rigidez e concentra tensão. O mesmo anel, dois efeitos opostos, dependendo do que se cola em volta dele.
+
+E há um dado que desmonta a leitura romântica do material: o nó **melhora o estático e piora o impacto**. A tabela de resistência ao choque da mesma obra atribui a *D. asper* o maior valor, **0,150 J/mm²**, enquanto a conclusão em prosa atribui a melhor condição à *P. aurea*. A fonte discorda de si mesma (Scharfenberg et al., 2024, p. 7). A divergência é da obra, não do texto, e está aqui porque um projetista que escolha espécie pelo resumo escolherá uma, e pela tabela escolherá outra.
+
+### O que o calor faz, e o número que quase ninguém cita
+
+Tratamento térmico é apresentado com frequência como melhoria: seca, esteriliza e estabiliza. O que a medição mostra é mais estreito. Um programa completo, com seis temperaturas de 25 °C a 225 °C em dois tempos, 3 h e 24 h, mediu cada propriedade mecânica depois da exposição (Azadeh, 2018, p. 181–189, 196).
+
+A tração longitudinal a 25 °C é **247,6 MPa**. A 150 °C por 24 h, cai para **190,6 MPa** — **23%** abaixo da referência de 25 °C (Azadeh, 2018, p. 181–183, Tabela 5.7). A 175 °C a fronteira se declara: em 3 h o valor é **198,0 MPa**, **20%** abaixo da de 25 °C, mas em 24 h cai a **106,5 MPa**, **57%** abaixo. A 200 °C por 24 h, a tração vai a **46,8 MPa**, o que é **81%** abaixo dos 247,6 MPa de partida — em linguagem de obra, de 2,5 toneladas de força por centímetro quadrado para 0,5. (A ficha registra que a tese também compara cada condição ao controle de 100 °C de mesma duração, onde as quedas são 26% e 17%.) A 225 °C por 24 h o material deixa de ser bambu e passa a ser carvão, e a tese o exclui dos ensaios mecânicos.
+
+O achado mais útil da obra, porém, não é a curva: é a **assimetria**. O que depende da matriz, ou seja, da lignina que liga as fibras, colapsa com o calor. O que depende do empilhamento das fibras resiste. Por isso a compressão chega a **aumentar** em certas combinações de tempo e temperatura, e a tração sempre cai. Num material compósito, aquecer não degrada tudo por igual: degrada a cola.
+
+Isso tem uma consequência direta para a prática construtiva. A prescrição tradicional de tratar o bambu entre **120 °C e 150 °C por cerca de 20 minutos** não é refutada por esse trabalho, que não ensaiou exposições tão curtas, nem autorizada por ele, porque na menor exposição medida a 150 °C a tração já perdeu um quarto. Tratar ao calor é uma decisão de projeto, não uma etapa neutra.
+
+### O colmo sob torção: o que a fissura tira
+
+Um colmo inteiro resiste razoavelmente à **torção** — o esforço que gira uma seção em relação à outra —, e isso importa em treliças e pórticos onde a peça é carregada fora do plano. Medido em colmos de *Phyllostachys pubescens*, o torque máximo ficou entre **445 e 800 kN·mm**, com giro de 5,6° a 7,0° (Kravtsova, 2011, p. 83–89).
+
+O dado que muda o projeto é o seguinte: quando se introduz uma **fissura longitudinal**, exatamente o que um furo de parafuso produz, o torque cai para 158 ou 198 kN·mm, uma perda de **70% a 75%**, e o giro quase dobra. O mesmo trabalho mede o módulo de cisalhamento transversal G₁₃ em **1148 MPa** (Kravtsova, 2011, p. 90), e registra, com honestidade rara, que a dispersão foi grande demais para publicar os resultados por ponto de medição. Traduzindo em linguagem de projeto: existe um valor médio, não existe um valor característico.
+
+### O dinamismo: o que o bambu faz que o aço não faz
+
+Toda estrutura vibra, e a velocidade com que a vibração morre é o **amortecimento**. Ele se mede em percentual, e é o parâmetro que decide se um piso incomoda ao caminhar e quanto uma estrutura amplifica um terremoto.
+
+O bambu amortece muito. Em segmentos de colmo em balanço, mediu-se **1,518%** para *Dendrocalamus giganteus*, **1,322%** para *Phyllostachys aurea* e **0,989%** para *Guadua angustifolia*, contra **0,332% do aço** e 0,899% do alumínio, na mesma geometria de corpo de prova (Rosa, 2005, p. 70). É de três a quatro vezes e meia o amortecimento do aço.
+
+A consequência prática é favorável e limitada ao mesmo tempo. Favorável porque estruturas com mais amortecimento respondem menos a excitações dinâmicas. Limitada porque esse número é de **material**, medido em um segmento de 0,33 a 1 m, sem ligação nenhuma. Numa estrutura real, o amortecimento vem sobretudo das ligações e do atrito entre componentes. Há um único ensaio em mesa vibratória, de **modelo reduzido a 1:20** (PUMA, 2014), e nenhuma estrutura de bambu em escala real dentro do corpus.
+
+### Aderência: onde a ligação bambu-concreto realmente rompe
+
+Quando se usa bambu como armadura de concreto, técnica antiga e ainda atraente porque substitui aço por material renovável, o que interessa não é a resistência do bambu: é a **aderência** entre os dois materiais. Se o bambu escorrega dentro do concreto antes de o concreto romper, a armadura não trabalha.
+
+A tensão de aderência medida varia de **3,12 a 7,19 MPa** conforme o tratamento da superfície, com **deslizamento** — o quanto o bambu escorrega antes de a ligação ceder — no pico de 0,37 a 2,71 mm (Navarro, 2011, p. 51 e seguintes). O melhor tratamento é granilha de 2 mm com epóxi sobre superfície limpa, e ele multiplica por **4,5 a aderência natural** (Navarro, 2011, p. 119).
+
+O achado que vale mais que o número: **a ruptura nunca se dá no concreto**. Ela acontece sempre entre o revestimento inteiro e a superfície do bambu (Navarro, 2011, p. 51). Ou seja, o concreto não é o elo fraco; a interface é. E há um detalhe de execução que muda o desempenho: onde há nó, o nó funciona como cunha, reengaja o intertravamento e acrescenta cerca de **8%** de aderência: o nó, que atrapalha em outros contextos, aqui ajuda.
+
+Antes do revestimento, porém, a pergunta prática é outra: o que fazer para que o bambu não inche dentro do concreto antes de a peça endurecer. Há um trabalho da PUC-Rio, orientado por Ghavami, que testou exatamente isso: quatro grupos de corpos de prova, um sem recobrimento, um com epóxi, um com epóxi e areia, e um com **resina de poliuretano vegetal de óleo de mamona** (IMPERVEG UG 132 A). Mediu-se a variação de massa em imersão e secagem: os corpos nus variaram 13,3% e 15,8% (sem e com nó), os recobertos "pouca ou nenhuma variação", e a conclusão é categórica: *"o bambu não deve ser usado como reforço estrutural do concreto sem antes passar por um tratamento impermeabilizante"* (NACCACHE, s.d., pp. 11–13).
+
+Vale a precisão, porque é aqui que a leitura fácil erra: **esse trabalho mediu absorção de água, não aderência.** Resina de mamona impermeabiliza muito bem; se ela *melhora* a aderência é o que nenhuma das 100 obras custodiadas mediu, e há motivo para desconfiar, porque revestimentos espessos tendem a reduzir a aderência justamente por isolarem o bambu do concreto. Fica a lacuna nomeada: **o tratamento que impermeabiliza e o tratamento que adere nunca foram testados juntos.**
+
+Há também medição com a mesma resina em **partículas**, não em couro de bambu: compósitos de PU de mamona com 10, 15 e 20% de resina sobre partículas de *Dendrocalamus giganteus* derrubaram a absorção máxima de água de **68,3% para 33,7% e depois 22,9%** conforme a resina subia, e os autores atribuem o efeito à hidrofobicidade do poliuretano **e à adesão entre partículas com encapsulamento pela resina** (Marinho et al., 2013, Tabela 1, p. 202). O trabalho **não mede aderência**: mede absorção. E declara que a resistência mecânica ficou para outro estudo.
+
+E há uma medição de aderência genuinamente brasileira, feita em Manaus e defendida em 2025: taliscas de bambu tratadas por **bórax em banho quente e frio**, o tratamento preservativo usual, deram **1,72 ± 0,35 MPa** na talisca inteira e **1,83 ± 0,28 MPa** na talisca bipartida, contra 1,41 ± 0,29 MPa de referência anterior (Sasahara, 2025, pp. 53–54). O número vale por duas coisas: mostra que o tratamento preservativo **não destrói a aderência**, e dá a primeira referência nacional com desvio declarado. O limite é o de sempre: talisca pequena, uma espécie, um lote, sem ensaio de elemento estrutural.
+
+#### Concreto armado com bambu: vigas, colunas e fundações
+
+Três trabalhos ensaiam o bambu como armadura de concreto, e os três concordam numa coisa: o bambu rompe de forma frágil e a **ductilidade** — a capacidade de deformar muito antes de romper — é o ponto fraco.
+
+**Vigas de concreto com tiras de bambu.** Dez vigas de 200 × 200 × 800 mm, duas por série (aço, bambu sem tratamento, bambu com fita de fibra de vidro, bambu em salmoura, bambu em salmoura com melaço): as com bambu suportaram **12 a 14,5 t** e as com aço **14 a 15 t**; o fator de ductilidade das com bambu ficou em 1,29 a 1,92, contra 1,84 a 2,42 do aço, todos abaixo do piso de 3 que o trabalho cita (Widayanto, 2025, p. 1, 14–15). O modelo em ABAQUS subestimou a carga em média 30 % (bambu) e 20 % (aço; Widayanto, 2025, p. 15). O trabalho não mede aderência bambu–concreto, não reporta módulo do bambu e não mede o colmo inteiro.
+
+**Colunas de concreto reforçado com bambu sob carga cíclica lateral.** Seis colunas de concreto armado com bambu (*D. asper*, ρb = 6 %) mais dois controles, sob carga axial de 54,85 kN: a carga lateral máxima foi de **13,85 kN a 15,16 kN**, contra 9,00 kN do controle de concreto e 10,36 kN do controle com aço; a **deriva** média — o deslocamento lateral relativo à altura do andar — das seis reforçadas foi de **5,09 %** e a máxima de 6,24 % (Muhtar, 2025, p. 6–9). O coeficiente de dissipação de 1,012 (barras de 6 mm) e 1,013 (barras de 8 mm) fica perto do controle de 0,96 (Muhtar, 2025, p. 11). O trabalho não mede aderência, densidade nem umidade do bambu, não ensaia a ligação viga–coluna, e os controles vêm de trabalho anterior do mesmo grupo.
+
+**Placas de fundação de concreto com bambu.** Quatro placas de 700 × 700 × 150 mm: a reforçada com malha de bambu a 100 mm teve colapso de **96,30 kN**, contra **93,35 kN** da placa com aço a 130 mm — 3,16 % acima; as outras duas configurações de bambu ficaram em 71,25 e 70,25 kN (Muhtar, 2024, p. 3, 5). A ductilidade foi 1,89 com bambu contra 1,82 com aço (Muhtar, 2024, p. 4). O trabalho não informa umidade nem densidade do bambu e não mede aderência.
+
+**O que o corpus ainda não mede em concreto armado com bambu:** aderência medida junto com a viga, comportamento de ligação, escala real, e o efeito do tratamento preservativo sobre a adesão — que é o que a obra de Manaus (Sasahara (2025)) começa a medir em talisca.
+
+### O que acontece quando a árvore vira tábua
+
+O bambu tem um problema que a madeira não tem: é redondo, oco e de parede fina. Para virar painel, piso ou viga de seção retangular, precisa ser desmontado e remontado. Há caminhos diferentes para isso, e todos custam alguma coisa.
+
+O primeiro é **laminar**: cortar o colmo em lâminas retangulares e colar sob pressão. A colagem regulariza a peça: elimina variação de seção, permite controle de qualidade, dá seção retangular previsível. E **custa resistência**: o laminado da mesma tese cai para 65,5 MPa de compressão, 98,9 MPa de flexão e 143,7 MPa de tração, contra os 70,3 / 167,0 / 245,4 MPa da ripa original (Pereira, 2012, p. 104). Regularizar, portanto, custa resistência, e o projetista paga esse preço em troca de previsibilidade.
+
+O segundo é **densificar**: aquecer, comprimir e reduzir a espessura da parede até o material virar quase sólido. É aqui que os ganhos são maiores. Prensando *D. asper* de 3 a 5 anos a 140 °C e 5 MPa por 15 minutos, a densidade sobe de 0,79 para 0,92 g/cm³ sem casca e 0,99 com casca; o **módulo de ruptura (MOR)** — a tensão máxima de flexão antes da ruptura — vai de **170,10 para 241,30 e 311,80 MPa**, e o módulo de elasticidade de 23,11 para 31,44 GPa (Sá, 2022, p. 59). Quase o dobro da resistência, num material que já era comparável ao aço.
+
+O processo começa antes da prensa, e a secagem é a etapa que decide a umidade final da peça: o colmo de guadua precisa chegar à faixa de 12% de umidade de equilíbrio antes de virar produto, e a curva de secagem da guadua é mais lenta que a da madeira de mesma espessura (Montoya Arango, 2006, p. 20, 31).
+
+E o preço aparece na água: o **inchamento** radial chega a aproximadamente **45%** sem casca e 17,5% com casca, e são necessários **quatro ciclos** de molhagem e secagem para o densificado se estabilizar, contra um do laminado (Sá, 2022, p. 48–49 e 66–67). Ganhou-se resistência e perdeu-se estabilidade dimensional. Na prática: um painel densificado ganha capacidade de carga e passa a exigir mais cuidado com junta, vedação e exposição à chuva.
+
+O terceiro caminho promete baratear o segundo e **entrega o contrário**. Deslignificar o bambu com hidróxido de sódio e sulfito antes de prensar reduz a tensão necessária para densificar de 17 MPa para algo entre 7 e 13,4 MPa: um terço a dois terços menos força de prensa, o que na fábrica é economia real de equipamento e energia (Godoy Júnior, 2024, p. 74–75). Só que o produto piora em todos os indicadores: módulo de ruptura de 266,7 para 144,6–190,9 MPa (**−29% a −46%**), tensão de proporcionalidade de 174,2 para 90,9–118,7 MPa, e módulo de elasticidade de 19,2 para 12,9–15,8 GPa (Godoy Júnior, 2024, p. 73–74).
+
+Este é, provavelmente, o achado mais útil do corpus para quem pensa em produzir, e não apenas em pesquisar: **ganho de processo não é ganho de material.** Um número menor na conta de luz da fábrica pode significar uma peça que não passa no ensaio.
+
+E há um quarto dado que desmonta a intuição mais comum sobre laminar, a de que colar mais camadas dá peça mais forte. Colando ripas de *Phyllostachys edulis* com PVA a 250 g/m² e 1,6 MPa por 72 h, a peça de **duas ripas** rompeu a **87,39 ± 3,97 MPa** e a de **três ripas** a **53,17 ± 4,49 MPa** (Siqueira, 2025, tese 136; PDF 163). Três ripas é **39% mais fraca** que duas, e **44% mais fraca** que a ripa isolada, que rompe a 95,53 MPa.
+
+O módulo, porém, não acompanha a queda: 9,69 GPa com duas ripas e 9,57 com três, uma diferença de **1,2%**. A leitura que os números sustentam é precisa: **colar aumenta a seção, não a qualidade.** A rigidez vem das fibras contínuas; a resistência depende da aderência entre lâminas, e cada linha de cola nova é uma descontinuidade onde a ruptura pode começar.
+
+E há um número que explica por que o laminado custa o que custa. Medido sobre colmo de bambu gigante, o rendimento em ripas é de **31,34%**: para cada 1,68 m³ de ripa saem **3,68 m³ de aparas e serragem** (Drumond & Wiedman, 2017, fólio 445). Dois terços do colmo viram resíduo antes de virar peça. E o insumo que faz a cola, o adesivo estrutural, é, segundo o mesmo levantamento, **importado da Alemanha** (Drumond & Wiedman, 2017, fólio 447). Um produto que depende de insumo importado e aproveita um terço da matéria-prima tem o custo determinado por esses dois fatores. As quatro vigas mistas dessa mesma tese romperam **todas por delaminação do laminado**, e foi a posição da delaminação que decidiu se a viga chegava a 19,23 kN ou parava em 15,03 kN (Siqueira, 2025, tese 167; PDF 194). O elo fraco do produto engenheirado não é a ligação com o concreto: é a cola entre ripas de bambu.
+
+#### Laminado colado, scrimber e compósitos: o que cada ensaio mede
+
+Seis trabalhos medem produtos engenheirados; três deles medem o **laminado colado** (GLB) e um mede o painel reconstituído.
+
+**Vigas de GLB de *Bambusa spinosa*.** Dois tamanhos de seção (50 × 100 mm e 50 × 125 mm), três corpos por seção, flexão em quatro pontos: **146,78 MPa** de resistência à flexão na seção menor e **130,66 MPa** na maior, densidade média de 695,27 kg/m³ e adesão ao cisalhamento de 15,45 MPa; o modelo em ABAQUS reproduz carga máxima e flecha com erro de −0,027 % e −0,056 % (Kumar, 2025, p. 5–8). O trabalho não informa o vão entre apoios nem o módulo de elasticidade, e usa a resistência à flexão como resistência de cálculo à compressão e à tração (Kumar, 2025, p. 6) — o que diminui o valor do número para quem vai dimensionar com ele.
+
+**A variabilidade da linha de cola é o ponto cego do produto.** Harries (2023) reanalisa três produtos de Moso: densidade de 644 a 686 kg/m³, MOR de viga de 66,7 a 83 MPa e E de flexão de 10,3 a 11,8 GPa; a compressão em corpo pequeno (55 a 77 MPa, produtos A e B) não é comparável à do corpo grande (39,5 MPa, produto C; Harries, 2023, p. 2). O achado central é negativo: em **30 de 38 vigas** do produto C e nas **20 de 20** do produto B a orientação das tiras **não é aleatória** (Harries, 2023, p. 3), e o autor recomenda randomização em cada etapa da montagem (Harries, 2023, p. 5). O trabalho é "revisão curta baseada na experiência do autor", não revisão sistemática nem ensaio próprio (Harries, 2023, p. 1).
+
+**A resistência da tração é a mais alta do corpus e a mais dispersa.** Uma síntese de 52 resultados de propriedades mecânicas de bambu dá tração média de **159 MPa** — cerca de 1,6 tonelada de força por centímetro quadrado (Sánchez Vivas, 2019, p. 4) — a propriedade de maior valor absoluto e de maior dispersão entre as medidas. É contra esse número que os valores de tração de ripa e de laminado acima devem ser lidos.
+
+**O custo da resina decide a classe do produto.** Khajouei-Nezhad (2023) estima **área específica** — superfície de colagem por volume de material — dos feixes fissurados de scrimber em **1.708 m²/m³**, 4 a 5 vezes a das ripas sem trinca (421 m²/m³), e **6 a 10 vezes** mais resina que o LBL (Khajouei-Nezhad, 2023, p. 1, 5). No LBL, o MOE sobe com a densidade e o MOR fica plano por falha prematura na cola (Khajouei-Nezhad, 2023, p. 11); os produtos densificados revisados alcançam MOR de 119 a 398 MPa e MOE de 13 a 32,3 GPa (Khajouei-Nezhad, 2023, p. 12). Revisão narrativa sem busca sistemática nem dados primários.
+
+**O scrimber de *Bambusa nutans*.** Quatro pressões de prensagem (21,0 a 31,5 kg/cm²) com adesivo fenol-formaldeído levam a densidade de **0,78 para 1,00 g/cm³** e o MOR de **49,19 para 113,15 N/mm²** entre as pressões extremas; o painel de 31,5 kg/cm² é classificado como superior na escala que o trabalho usa (Dhyani, 2025, p. 4–5). O trabalho não informa dimensões do corpo de prova, teor de resina nem espessura do painel, e não mede durabilidade, fogo ou elemento estrutural.
+
+**Colagem depois do tratamento térmico em óleo.** Quatro adesivos comerciais (PVAc, PUR, UF, PF) sobre lamelas de *Dendrocalamus asper* tratadas a 175 °C e 200 °C em óleo usado de cozinha: todos passam a seco no critério de 1 MPa da PNS 2099:2015; a úmido, só o PVAc falha, com falha coesiva no bambu abaixo de 10 % (Jimenez Jr., 2025, p. 7). O PUR tem a maior resistência nos dois estados; o PF é recomendado para uso úmido (Jimenez Jr., 2025, p. 12). O trabalho não publica nenhum valor numérico de resistência da linha de cola — só diagramas de caixa — e não mede densidade, MOE nem MOR do laminado.
+
+**A revisão de compósitos estruturais.** Kelkar (2023) percorre sete etapas de fabricação e consolida densidade, MOR, MOE, compressão, tração e cisalhamento de LBL e SBL em duas tabelas (Kelkar, 2023, p. 6), com densidade de 700 a 1.200 kg/m³ para os compósitos contra 0,4 a 0,8 g/cm³ do bambu in natura (Kelkar, 2023, p. 2, 8). Não é revisão sistemática e não informa bases, string, período nem critérios (Kelkar, 2023, p. 12).
+
+**O efeito da pele externa na densificação.** Três condições de *D. asper* (não densificado, densificado sem pele, densificado com pele na face comprimida): a melhor combinação dá **MOR de 348,9 MPa** e **MOE de 28,4 GPa**, cerca de 40 % e 86 % acima do densificado sem pele em MOR, e 17 % e 30 % em MOE de (Sá, 2023, p. 1, 5). A pele aumenta a condutividade térmica para 0,229 W/m·K (Sá, 2023, p. 1). O trabalho não mede retração, absorção de água nem durabilidade; a umidade dos ensaios é de 8 a 11 % (Sá, 2023, p. 3).
+
+**Vigas de lamelas de três espécies.** Quinze vigas de lamelas de três espécies dão carga máxima de **9,40 kN** a **17,40 kN** e tração com nó de 149,28 MPa (*Phyllostachys edulis*), 129,29 MPa (*Dendrocalamus asper*) e 113,79 MPa (*Phyllostachys reticulata*); o resumo do trabalho informa 14,4 kN para *D. asper* contra 15,20 kN calculado da tabela, e o texto declara a diferença (Vasconcelos, 2026, p. 7, 11–12). O trabalho não mede módulo de elasticidade nem MOR em MPa, não informa o teor de umidade e compara espécies com tratamentos diferentes.
+
+**Aço formado a frio reforçado com tiras de bambu.** Nove vigas C-enrijecidas, três de cada configuração (sem reforço, com tira de 5 mm e com tira de 10 mm): o momento máximo vai de 0,216–0,462 kN·m sem reforço a 0,76–1,50 kN·m com a tira de 10 mm (Jacinto, 2025, p. 1, 7). O trabalho não mede propriedade do bambu nem informa dimensão do perfil ou vão; o número vale como demonstração de conceito, não como dado de projeto.
+
+**Envelhecimento acelerado por ciclos.** O colmo de *Dendrocalamus asper* submetido a até 15 ciclos de molhagem (96 h em água a 22 °C) e secagem (72 h a 50 °C) melhora a estabilidade dimensional — a variação da seção após 264 h de imersão cai de **17,8 %** no controle para **5,8 %** a 15 ciclos — sem reduzir a absorção de água; a tração cai cerca de 20 %, de 258,6 MPa para 207,5 MPa, e o módulo fica estatisticamente inalterado (23,0 → 25,2 GPa; Amaral, 2023, p. 5, 7). O trabalho não mede compressão, flexão, cisalhamento nem aderência, e não normaliza os ensaios a 12 % de umidade (testados com 3,7–4,8 %).
+
+**Painéis-sanduíche envelhecidos em câmara úmida.** Painéis de anéis de *Bambusa tuldoides* com chapas de alumínio e poliuretano de mamona foram expostos a 100 % de umidade relativa. Nos **anéis** sob compressão, a referência do ensaio é 12,6 GPa / 132,7 MPa, e depois de 30 dias os anéis não tratados caem para **2,8 GPa / 29,1 MPa** — redução de até 78 % (Napolitano, 2024, Tabela 5, p. 6; a mesma tabela traz uma referência em temperatura ambiente, 5,7 GPa / 76,0 MPa); nos **painéis**, a carga máxima do núcleo compactado caiu de **2.228 N** (8 dias) para **1.112 N** (30 dias) e o módulo de flexão de 3,5 para 2,7 GPa (Napolitano, 2024, Tabela 7, p. 8), e o próprio trabalho adverte que a queda dos anéis não equivale à queda do painel (Napolitano, 2024, p. 4–8, 10). O trabalho não mede tração nem cisalhamento do bambu e não informa a umidade dos anéis.
+
+**Placas de forro e painéis de partículas.** Placas de forro de *Bambusa vulgaris* com lã de rocha e ureia-formaldeído têm MOR de 0,933 a 78,9 N/mm² e MOE de 15,4 a 1.052 N/mm²; a absorção de água vai de 41,9 % a 97,564 % (Atoyebi, 2023, p. 4–6) — produto de forro, sem resistência ao fogo medida. Painéis de partículas cimento-bambu com traços de 2,0:1,0 a 3,0:1,0 atingem MOR a seco de 5,40 a 9,17 N/mm² e MOE de 3.204 a 4.884 N/mm², e só os dois traços mais ricos cumprem a IS 14276 (Ranjan, 2024, p. 4–6).
+
+### A lâmina decide mais que a espécie
+
+Se há um resultado que reordena as prioridades de quem vai especificar um painel, é este. Colando bambu achatado-densificado de *D. asper* com poliuretano de rícino a 170 °C e 200 bar, compararam-se orientações de lâmina. Com as lâminas paralelas e as faces internas coladas, o módulo de ruptura chega a **239,24 MPa** e o módulo de elasticidade a **25.032 MPa**. Girado para perpendicular, os mesmos painéis dão 107,31 a 131,97 MPa de ruptura e **2,2 a 3,4 GPa** de módulo (Tarverdi, 2024, p. 88).
+
+A razão entre os dois é de **sete a onze vezes na rigidez**. Nenhuma diferença entre espécies medida neste corpus chega perto disso. A conclusão prática é quase constrangedora de tão simples: quem escolhe painel de bambu passa meses discutindo qual espécie usar e minutos decidindo a orientação das lâminas, e está discutindo a variável menor.
+
+O trabalho registra um dado que ele mesmo não explica: o módulo perpendicular, 2.237 MPa em outro ponto do texto, é dez vezes menor que o paralelo, e o estudo não discute a razão. O cisalhamento também aparece com duas grafias, 7,15 MPa na tabela e 7.015 MPa no texto (Tarverdi, 2024, p. 88 e 93). Quem citar esta obra precisa escolher qual leu.
+
+### Por que o colmo não é a lâmina: a microfísica
+
+Há uma diferença entre o colmo que sai do mato e a lâmina que sai da prensa, e ela não é só de formato. Dentro da parede do colmo existe um espaço vazio: **vazios, que chegam a quase 47% do volume em algumas camadas**, medidos por microtomografia (Krause, 2015, p. 77 e 139). É por isso que a densidade aparente do colmo fica em torno de 0,6 a 0,8 g/cm³, e não nos 1,4 da parede celular em si.
+
+Comprimir o colmo para virar lâmina é, em boa parte, fechar vazios. Isso explica por que a densificação dobra a resistência: não se está mudando o material, está-se removendo o que não sustenta. E explica também por que o ganho tem limite: quando os vazios fecham, a água que entra depois incha o material de volta.
+
+### O que a norma permite calcular
+
+Uma comparação internacional de normas de bambu-colmo encontrou divergência onde se esperava convergência: os 15 MPa contra 5 MPa do começo deste texto. Mas a comparação registra um detalhe que só aparece na hora de calcular: a resistência perpendicular às fibras de **1,4 MPa** só vale com o entrenó preenchido (Marçal, 2018, p. 116 e 122). Preencher o colmo com argamassa, prática construtiva antiga, deixa de ser reforço e passa a ser **condição de validade** do número normativo.
+
+A norma equatoriana, a mais detalhada do corpus, mostra o que uma norma de bambu consegue fazer quando leva o material a sério. Ela fixa **tensões admissíveis** — o valor que a norma deixa usar no cálculo, já com a margem de segurança embutida — a 12% de umidade: flexão **15 MPa**, tração **19 MPa**, compressão paralela **14 MPa**, compressão perpendicular **1,4 MPa**, corte **1,2 MPa**. E publica, na mesma tabela, os valores últimos correspondentes: 45, 117, 37 e 7 MPa (Morán Ubidia, 2016, p. 39). Ou seja, o fator entre último e admissível não é constante: é 3 na flexão e 6 na tração. Quem adota um fator único está errando em alguma das duas.
+
+A mesma norma exige tratamento como condição inegociável, proíbe pregos, fixa **esbeltez** máxima de **150** — esbeltez é a relação entre o comprimento e a largura da seção: quanto mais esbelta, mais suscetível à flambagem — e temperatura de serviço máxima de **65 °C**, e estabelece manutenção datada: reaperto dos parafusos seis meses após a construção e inspeção anual pelo proprietário (Morán Ubidia, 2016, pp. 41–60). E declara seu próprio limite: o campo de aplicação é até **dois pavimentos** e carga viva de no máximo 2,0 kN/m².
+
+O manual internacional de 2025, que comenta a ISO 22156, vai além e lista os cinco pontos em que a própria norma pode estar errada: o mais direto diz que a formulação de flambagem da Cláusula 9.3.3 "may be unconservative, as buckling...", aviso de que a fórmula pode ser **não conservadora** — ou seja, pode estar a favor da ruptura, superestimando a capacidade, porque a capacidade de flambagem não entra com o fator de segurança do material (Trujillo, 2025, p. 15). Um manual que corrige a norma que comenta é mais confiável que um que a repete.
+
+E uma tensão que a norma teria de lidar: a geometria do colmo é afunilada e oval (Fritz (2024)), o nó muda o módulo por um fator de 1,6 quando é modelado (Seixas (2024)), e a esbeltez entra com dois expoentes no laminado colado (Manggapis (2026)). O modelo equivalente da ISO 22156:2021 é aceitável na viga e falha no pórtico com colmo afunilado (Fabiani (2026)): a norma de projeto descreve um colmo que não é o que se mede. E nenhuma norma entrega **valor característico** — o valor que se pode tomar como resistência de projeto com probabilidade de falha conhecida — para o colmo brasileiro.
+
+### O gargalo: a conexão
+
+Se há um assunto em que a literatura é unânime, é este, e é desconfortável. Uma revisão de conexões conclui que **nenhuma solução de ligação reúne ao mesmo tempo capacidade, rigidez, durabilidade, facilidade construtiva e baixo custo** (Hong et al., 2019, p. 720). Uma segunda revisão, mais recente, confirma e acrescenta o motivo: a geometria do colmo, cilíndrico, oco, de parede fina e variável, é o que impede a padronização industrial das conexões (Lao, 2021, p. 1 e seguintes).
+
+Há números que mostram o quanto se ganha ao investir nesse ponto: braçadeiras de aço elevam a rigidez em pelo menos **29%** e a resistência em pelo menos **250%** frente às ligações tradicionais e às injetadas com argamassa (Lao, 2021, p. 5 e seguintes; Hong et al., 2019, p. 719). É um ganho enorme, obtido num componente que **não é bambu**.
+
+O tema tem uma medição direta, e ela é o padrão de referência do corpus. Um nó de bambu laminado contraplacado, ensaiado em oito direções, sustentou cerca de **10 kN de tração** com variação estreita, e a ruptura foi **frágil**, por cisalhamento entre as lâminas (Krause, 2009, p. 110–112). Ruptura frágil quer dizer que o material avisa pouco antes de romper, e a mesma obra mostra o que acontece quando a conexão é projetada por componentes pré-fabricados: a ponteira de compósito **falhou nos três corpos de prova**, sem ruptura, por erro geométrico de detalhamento: a inclinação interna era de 3° quando a máxima admissível era 6° (Krause, 2009, p. 107). "O que denota falha de detalhamento", diz o autor.
+
+Sob norma, a determinação de capacidade de ligação tem margem conhecida. Ensaiando 40 corpos de prova de uma ligação de pino, a capacidade última média foi de **1428 N** com coeficiente de variação de 0,29, e o **valor característico** derivado pela ISO 12122-5 caiu para **693 N**, 48,5% da média (Harries, 2022, p. 8, Tabela 3; p. 9, Tabela 4). No **escoamento** — o ponto em que a ligação começa a deformar de forma permanente — o colapso estatístico foi mais severo: 115 N característicos contra 831 N medidos, razão de 0,14. Quem projeta com a média está projetando com o dobro do que a norma permite.
+
+**Conexões: o que a literatura de manuais recomenda.** Os manuais de construção com bambu, anteriores à pesquisa experimental, catalogam ligações por amarração, cunha, entalhe e pino, com fichas de detalhe e dimensões (Hidalgo López, 1981, p. 7–8). São receituários, não medições: entram como fonte do repertório construtivo, não como prova de capacidade.
+
+**A conexão ensaiada sozinha, no Brasil, em 2025.** Um ensaio de **push-out** — o ensaio de arrancamento, que a literatura cita pelo nome inglês *push-out* — comparou duas configurações de ligação entre bambu laminado colado e bioconcreto de bambu, com o **mesmo parafuso** nas duas, de 5,5 mm e 7,6 cm de comprimento, mudando apenas o detalhe: parafuso reto contra **entalhe de 2 cm por 1 cm com o parafuso no centro** (Siqueira, 2025, tese 141–142; PDF 168–169).
+
+O conjunto em cada corpo de prova é um par de blocos de bioconcreto com uma ripa de bambu laminado colado entre eles, ligada por um único parafuso vertical atravessando a ripa; o ensaio puxa a ripa para fora do concreto e mede quanto a ligação suporta antes de o deslizamento avançar. O que muda entre as duas configurações é só o recorte: na segunda, o concreto recebe um entalhe onde a ripa se apoia, de modo que a carga passa a ser transmitida por apoio direto e não só pelo corte do parafuso.
+
+| | Simplesmente parafusada | Entalhe + parafuso |
 |---|---|---|
-| Tratamento térmico e vapor | Confiança alta (janela operacional; convergência) | 5 |
-| Preservação, modificação química e pirolenhoso | Moderada (boro/tanino); insuficiente (pirolenhoso) | 8 |
-| Propriedades do material e espécies | Moderada | 3 |
-| Densificação | Moderada (bancada) | 2 |
-| Laminados, painéis e CLB | Moderada (bancada; lacunas normativas) | 7 |
-| Estruturas e conexões | Moderada (prática); insuficiente (validação em escala real) | 5 |
-| Compósitos e materiais derivados | Baixa a moderada (laboratório) | 8 |
-| Pragas e durabilidade | Moderada (diagnóstico); insuficiente (controle) | 5 |
-| Normas, patentes, mercado e cadeia | Moderada (registro documental) | 7 |
-| Sustentabilidade e ACV | Evidência insuficiente (caso único artesanal) | 1 |
-| **Total** |  | **51** |
+| Carga última | 24,20 kN | **32,03 kN** (+32%) |
+| Rigidez a 0,4Fmáx | 10,64 kN/mm | **61,25 kN/mm** (5,8×) |
+| Deslizamento em Fmáx | 9,91 mm | **5,05 mm** |
+| Ductilidade | 4,07 | **27,46** |
 
-**Níveis de confiança (escala curatorial, inspirada no GRADE, sem adoção formal — decisão do curador):** *Confiança alta* — múltiplas fichas independentes e convergentes; *Confiança moderada* — evidência consistente, porém limitada em número, escopo ou natureza (bancada, exploração ou registro documental); *Confiança baixa* — poucas fontes ou fontes de natureza frágil; *Hipótese promissora* — desempenho expressivo em bancada aguardando validação em escala e norma; *Evidência insuficiente* — a gaveta não contém base documental para a afirmação (ex.: conformidade normativa do pirolenhoso, eficácia de campo de longo prazo, sustentabilidade automática).
-## Linha do tempo (1990–2025)
+(Siqueira, 2025, Tabela 6-2, tese 161; PDF 188)
 
-- **1990** — [Cordero (EESC-USP)](cordero-1990-casa-paineis-bambu-argamassa.md): painéis de bambu-argamassa — antecedente histórico do eixo.
-- **2007** — [Circular Técnica 65 (Embrapa)](embrapa-2007-extrato-pirolenhoso.md): produção do extrato pirolenhoso.
-- **2010** — [NSR-10, Título G](nsr10-titulo-g-guadua.md): a guadua como material estrutural regulado na Colômbia.
-- **2011** — [Silva (Unicamp)](silva-2011-tratamento-pirolenhoso-bambu.md): pirolenhoso contra brocas em BLC — ensaio inconclusivo.
-- **2013** — [Pena](pena-2013-coleopteros-banisteriopsis.md): coleópteros xilófagos associados a *Banisteriopsis caapi* (referência comparativa).
-- **2014** — [Puma Alvarez](ficha-desempenho-sismico-bambu-concreto-puma-2014.md): ensaio sísmico bambu-concreto (escala 1:20); [Gutiérrez-González e Takeuchi-Tam](ficha-efecto-humedad-guadua-gutierrez-2014.md): umidade × tração da guadua; [Matsuoka & Beraldo](resenha-beraldo-bambu-pirolenhoso.md): pirolenhoso em taliscas (inconclusivo em solo).
-- **2015** — [Costa](costa-2015-tratamento-termico-dendrocalamus.md): tratamento térmico de *D. asper* para BLC; [Silveira](silveira-2015-controle-dinoderus.md): controle do caruncho *Dinoderus minutus*.
-- **2016** — [Shangguan et al.](ficha-effects-heat-treatment-bamboo-scrimber.md): tratamento térmico de *bamboo scrimber*.
-- **2017** — [Chung & Wang](chung-wang-2017-peeling-steam-bamboo.md): descasque e vapor em *Phyllostachys*; [Martins](martins-2017-licor-pirolenhoso-antifungico.md): licor pirolenhoso antifúngico *in vitro*.
-- **2018** — [Marçal](marcal-2018-normas-internacionais-bambu.md): normas internacionais para bambu-colmo; [Reghin Filho](reghin-2018-bambu-laminado-colado.md): BLC artesanal; [Mendonça](mendonca-2018-substituicao-cimento-cinzas-bambu.md): cinzas de bambu no cimento.
-- **2019** — [Rusch et al.](rusch-2019-paineis-bambu-laminado.md): painéis laminados; [Lima](lima-2019-bambus-nativos-cadeia-conservacao.md): cadeia dos bambus nativos; [Hong et al.](china-bamboo-connections-review-2019.md): revisão de conexões.
-- **2020** — [Wang et al.](ficha-high-temperature-saturated-steam-moso-bamboo.md): vapor saturado em moso (140–180 °C); [Zhang et al.](ficha-heat-treatment-pdms-bamboo.md): tratamento térmico em PDMS; [Gauss](gauss-2020-tratamento-preservativo-modificacao-quimica.md): preservativo e modificação química; [Santos](santos-2020-composito-bambu-residuos-industriais.md): compósito com resíduos industriais.
-- **2021** — [Martins](martins-2021-industrializacao-bambu-laminado.md): industrialização do BaLC; [Ruggiero](ruggiero-2021-estruturas-reticuladas-bambu-laminado.md): estruturas reticuladas; [CERNE](cerne-2021-minijardim-clonal-bambusa-vulgaris.md): minijardim clonal de *B. vulgaris*.
-- **2022** — [Sá](sa-2022-densificacao-dendrocalamus-asper.md): densificação de *D. asper*; [Laroque](laroque-2022-liquido-pirolenhoso-pinus.md): pirolenhoso em pinus (reprovado por norma); [Moreira & Silva](moreira-silva-2022-bambu-protendido.md): patente de bambu protendido (concessão); [Revista Bambu (RBB)](revista-bambu-rbb-2022.md).
-- **2023** — [BJB](bjb-2023-coleobrocas-bambusa-amazonia-meridional.md): coleobrocas na Amazônia Meridional; [BJB](bjb-2023-antimicrobiano-guadua-amazonia.md): potencial antimicrobiano de *Guadua* nativa; [Pandoli et al.](pandoli-ghavami-sa-2023-microrreator-bambu.md): patente do microrreator capilar (concessão); [Santos](santos-2023-polpa-celulosica-bambu.md): polpa celulósica; [Adier et al.](adier-2023-propriedades-tratamento-bambu.md): revisão de propriedades e tratamento; [Gauss](gauss-2023-tratamentos-bambu-palestra.md): palestra (material didático); [Stefanditya et al.](ficha-rocket-stove-cfd.md): fogão foguete avaliado por CFD.
-- **2024** — [Bussinger](bussinger-2024-bambu-sistemas-estruturais.md): sistemas estruturais paulistas; [Tarverdi](tarverdi-2024-paineis-bambu-achatado-colado.md): painéis achatado-densificados; [Hernández-Mena et al.](neotropical-bamboo-review-2024.md): revisão neotropical; [RMAT](rmat-2024-bioconcreto-particulas-bambu.md): bioconcreto; [Santos](santos-2024-poetica-narrativa-tectonica-bambu.md): tectônica; [Godoy Júnior](godoy-junior-2024-pretratamento-alcalino-densificacao.md): pré-tratamento alcalino e densificação.
-- **2025** — [Alves](alves-2025-bambu-engenheirado-clb.md): CLB; [Oliveira et al.](oliveira-2025-tratamentos-termicos-durabilidade.md): tratamentos térmicos e durabilidade; [Louredo et al.](louredo-2025-bambu-materia-prima-mercado-brasileiro.md): mercado; [CONTECC](contecc-2025-especies-nativas-amazonia-construcao.md): espécies nativas; [CONTECC](contecc-2025-patologias-quiosque-coco-rio-branco.md): patologias em obra; [INBAR](inbar-bru-v6n2-2025.md): periódico institucional; [Araujo et al.](ficha-acv-bambu-unesp-araujo2025.md): ACV.
-## 2. Material bambu: propriedades, tratamento térmico e preservação
+A linha de rigidez está em **kN/mm** — carga por milímetro de deslocamento, a lógica de uma mola: **61,25 kN/mm** quer dizer que cada milímetro de deslizamento exige cerca de 61 kN, seis toneladas. Não é resistência última; é rigidez da ligação.
 
-### 2.1. Propriedades físicas e mecânicas do colmo
+O achado é limpo e é o tipo de resultado que muda prática: **o ganho não vem do conector, vem do mecanismo.** O entalhe faz a carga passar por apoio direto e o parafuso deixa de trabalhar sozinho. A rigidez sextuplica, a ductilidade septuplica, e a dispersão da rigidez cai de 43,9% para 24,5%: mais rígido e mais previsível.
 
-A [ficha de Adier et al. (2023)](adier-2023-propriedades-tratamento-bambu.md) — revisão sistemática conduzida segundo as diretrizes PRISMA sobre artigos de 2010–2023 nas bases Scopus e Web of Science — compila faixas de propriedades das espécies mais estudadas: resistência à tração de *Guadua angustifolia* com média de **226 MPa**, *Phyllostachys edulis* entre **147 e 423 MPa**, resistência à compressão paralela às fibras de *G. angustifolia* de até **220 MPa** e densidade entre **500 e 1.100 kg/m³**. A [ficha de Gutiérrez-González e Takeuchi-Tam (2014)](ficha-efecto-humedad-guadua-gutierrez-2014.md) qualifica o uso estrutural da guadua colombiana: no intervalo de umidade usual de serviço (aproximadamente 12% a 19%), a resistência à tração paralela às fibras não apresentou variação relevante atribuível à umidade; variações mais importantes ocorreram abaixo do equilíbrio higroscópico e acima do ponto de saturação das fibras. A [ficha de Oliveira et al. (2025)](oliveira-2025-tratamentos-termicos-durabilidade.md) registra, para *Dendrocalamus strictus* (bambu maciço, colmos de 3 a 5 anos, ensaios conforme NBR 16828-2), resistências médias de **68,83 MPa** à compressão paralela e cerca de **123,5 MPa** à tração paralela, com teor de umidade médio de 15,29% — valores da própria fonte, obtidos com amostragem mínima (um corpo de prova por condição). A [ficha CONTECC (2025) sobre espécies nativas](contecc-2025-especies-nativas-amazonia-construcao.md) compara as espécies consagradas (*G. angustifolia*, *Dendrocalamus giganteus*) com nativas amazônicas (*Guadua weberbaueri*, *Guadua* spp.), concluindo por potencial estrutural e não estrutural condicionado à ausência de normatização brasileira, à carência de pesquisas aplicadas e à necessidade de tratamentos preservativos.
+Mas há um número que precisa ser dito junto, porque é o que separa entusiasmo de projeto: **o deslizamento do entalhe tem coeficiente de variação de 51,5%**. A configuração que vence na média é a que menos se repete, e a tese publica média e CV, não valor característico. Quem projetar com ela precisa de minoração que o trabalho não fornece.
 
-### 2.2. Tratamento térmico: vapor, meios líquidos e estufa
+**Consolidação de coluna de scrimber e de laminado.** A revisão de colunas curtas de scrimber (Goonewardena (2024)) é a única obra do corpus que reúne efeito de tamanho, esbeltez e modo de falha por cisalhamento numa tabela; a dedução da capacidade de coluna de laminado sob carga excêntrica (Manggapis (2026)) é a única equação empírica de coluna no corpus. As duas são previsão, não ensaio: 18 colunas e 35 séries revisadas — dimensão muito abaixo do que uma norma exige para coeficiente de minoração.
 
-A [ficha sobre vapor saturado em alta temperatura em bambu moso](ficha-high-temperature-saturated-steam-moso-bamboo.md) (Wang et al., 2020) mostra que o tratamento de colmos frescos a 140–180 °C por 10–30 min reduziu a umidade de equilíbrio, sobretudo por degradação de hemiceluloses, mas produziu uma troca entre estabilidade dimensional e resistência mecânica: a **180 °C por 30 min, MOR e MOE caíram aproximadamente 47% e 20%** em relação ao controle; os autores indicaram **160 °C/30 min ou 180 °C/10 min** como condições promissoras para equilibrar redução de umidade e preservação mecânica.
+### O que o compósito promete e não entrega
 
-A [ficha de Chung e Wang (2017)](chung-wang-2017-peeling-steam-bamboo.md) examina o descasque da epiderme e o tratamento a vapor a **120 °C por 6 h** em colmos de *Phyllostachys makinoi* e *P. pubescens*: nas condições ensaiadas, os dois fatores alteraram composição, densidade, umidade de equilíbrio, absorção de água, estabilidade dimensional e resistência à flexão. A [ficha sobre tratamento térmico em polidimetilsiloxano (PDMS)](ficha-heat-treatment-pdms-bamboo.md) (Zhang et al., 2020) mostra que tiras de bambu moso aquecidas por 3 h em PDMS a 120–210 °C reduziram umidade de equilíbrio, inchamento e molhabilidade, com redução de propriedades mecânicas em parte das condições; a ficha registra que o trabalho não comprova equivalência ambiental com tratamentos sem polímeros sintéticos.
+A promessa é sedutora: transformar o resíduo, isto é, a parte que a indústria descarta, em material nobre. A promessa é testada em duas frentes, e a resposta é a mesma.
 
-Em estufa convencional, a [ficha de Costa (2015)](costa-2015-tratamento-termico-dendrocalamus.md) avaliou taliscas de *Dendrocalamus asper* (colmos de aproximadamente 3 anos) a 150 e 180 °C por 2 e 4 h, com confecção de BLC de 4 camadas: a perda de massa variou de **11,47%** (150 °C/2 h) a **14,86%** (180 °C/4 h); no BLC, o tratamento **150 °C/2 h elevou o MOE (11.794 MPa)** em relação à testemunha (9.387 MPa), enquanto **180 °C/4 h piorou** as propriedades mecânicas (MOE 8.996 MPa); em taliscas, o melhor MOR médio foi o de 150 °C/4 h (198,5 MPa). A [ficha de Oliveira et al. (2025)](oliveira-2025-tratamentos-termicos-durabilidade.md), com plano fatorial 3×3 (160–200 °C; 1–2 h) em *D. strictus*, concluiu que as faixas adotadas pouco interferiram nas resistências à compressão e à tração paralelas (testemunha: 64,42 e 126,76 MPa) e que o tratamento retardou o ataque do caruncho — com a ressalva explícita da amostragem mínima e da ausência de análise de variância. A [ficha sobre *bamboo scrimber*](ficha-effects-heat-treatment-bamboo-scrimber.md) (Shangguan et al., 2016) alerta para a especificidade dos compósitos: em feixes de *Neosinocalamus affinis* impregnados com resina fenol-formaldeído (densidade média de 1,22 g/cm³) e aquecidos por 2 h entre 50 e 230 °C, a resistência à compressão atingiu máximo em torno de **170 °C**, atribuído pelos autores à cura adicional do adesivo, e temperaturas mais altas passaram a degradar o desempenho.
+A primeira substitui parte do cimento Portland por **cinza de bambu**. E aqui há uma precisão que muda tudo: o estudo mede **argamassa**, não concreto (Mendonça, 2018, p. vi–vii). Argamassa é cimento, areia e água, sem agregado graúdo; concreto é outra coisa, outra trabalhabilidade, outro comportamento. A distinção parece acadêmica até o momento em que se tenta aplicar o resultado numa viga.
 
-### 2.3. Tratamento preservativo e modificação química
+A segunda incorpora **partículas finas de bambu** a um bioconcreto com 55% de cimentos suplementares. A compressão aos 28 dias fica entre **9,04 e 10,42 MPa** (Gangorra, 2024, p. 13). É um décimo da resistência de um laminado. Os próprios autores condicionam o uso à carga requerida, o que, em linguagem de obra, significa: serve para o que não precisa ser estrutural.
 
-A [tese de Gauss (2020)](gauss-2020-tratamento-preservativo-modificacao-quimica.md) quantifica a retenção de boro (DOT) em *D. asper*: **14,79 kg/m³** com solução a 5% e **21,79 kg/m³** a 8%, acima das recomendações AWPA (2,7 kg/m³) e IS 401:2001 (5 kg/m³) para uso interno; o tratamento com tanino/hexamina/boro (T10HB5) manteve baixa perda de massa por fungos mesmo após lixiviação (**7,58%** para *Pycnoporus sanguineus* e **1,35%** para *Gloeophyllum trabeum*, contra 15,03% e 10,52% da referência lixiviada). A [palestra de Gauss (2023)](gauss-2023-tratamentos-bambu-palestra.md) é registro de material didático (12 páginas) que organiza o vocabulário de preservação — métodos passivos e ativos, difusão/capilaridade versus processos pressurizados, Boucherie, autoclave — e, como registra a própria ficha, não deve ser tratada como citação literal do palestrante nem como evidência de desempenho.
+Há ainda uma terceira rota, que parte da polpa desfibrada em vez do colmo: a fibra de bambu tratada entra numa matriz cimentícia. O trabalho mede o efeito com precisão incômoda: a polpa **aumenta** a porosidade do compósito em **75,4%** (Rodrigues, 2004, p. 94). Polpa não é bambu estrutural, e misturar os dois é o erro de citação mais comum nesta área.
 
-### 2.4. Extrato pirolenhoso e rotas orgânicas
+A lição não é que o compósito de bambu fracassou. É que ele ainda não é **estrutural**, e chamá-lo assim no título de um artigo é uma escolha editorial que o dado não sustenta.
 
-A [Circular Técnica 65 da Embrapa (2007)](embrapa-2007-extrato-pirolenhoso.md) é referência de processo: orienta a produção do extrato com menor contaminação por alcatrão, alerta para os riscos de alcatrão e benzopirenos e, como registra a ficha, **não demonstra segurança ou eficácia** de qualquer extrato. As fichas experimentais sobre o pirolenhoso apresentam quadro misto, mas nenhuma demonstra conformidade. A [ficha de Silva (2011)](silva-2011-tratamento-pirolenhoso-bambu.md) documenta ensaio de 20 semanas com BLC em diluições de 10%, 20% e 30%: 46,67% dos corpos de prova permaneceram intactos, 10,48% tiveram sinais de penetração (dez dos onze atacados na região do nó), e **não houve diferença estatística** que sustentasse eficácia de uma diluição sobre as demais ou sobre a testemunha — o próprio autor conclui que o ensaio não permitiu demonstrar durabilidade. A [ficha de Matsuoka e Beraldo (2014)](resenha-beraldo-bambu-pirolenhoso.md), com taliscas usinadas de *D. giganteus* imersas em soluções aquecidas (produto puro e diluições de 5% a 30%, 15 a 180 min) e exposição em solo a 80% da capacidade de retenção de água, registra que perda de massa e ultrassom não permitiram distinguir os efeitos do solo, da concentração ou do tempo de imersão, sem eficácia fungicida conclusiva. A [ficha de Laroque (2022)](laroque-2022-liquido-pirolenhoso-pinus.md) — estudo sobre *Pinus elliottii*, não bambu — é o contraponto metodológico explícito: o líquido bruto reduziu perdas por fungos (26,07% no controle para 14,09% em autoclave e 10,47% em imersão) e por cupins (3,68% para 0,83% e 1,31%), mas **todas as condições superaram o limite de 3% adotado pela autora**, que não considerou o preservante bruto adequado pela norma de referência. A [ficha de Martins (2017)](martins-2017-licor-pirolenhoso-antifungico.md) é triagem *in vitro*: *Trametes versicolor* ainda cresceu 0,85 cm na condição de 0,5% citada na conclusão; não houve crescimento de *Neolentinus lepideus* nas placas tratadas; o próprio autor recomenda ensaios adicionais para distinguir efeito fungicida de fungistático. A [ficha do tratamento bi-óleo de Pimentel (s.d.)](pimentel-tratamento-bi-oleo-bambu.md) é evidência exploratória: banhos de óleo de colza (quente) e linhaça (frio) provocaram trincas na maioria das amostras de compressão de *D. giganteus* (apenas uma das seis não trincou), e a própria autora declara que faltam análises.
+### A indústria que existe e a que se anuncia
 
-### 2.5. Estado deste eixo
+Entre o laboratório e a obra há uma camada de que o meio acadêmico fala pouco: quem fabrica. O corpus tem uma medição rara desse mundo. No levantamento global do bambu engenheirado, **20 empresas** produzem o material no mundo, e **13 delas estão na China** (Alves, 2025, p. 170). O Brasil, que tem a maior diversidade de bambu do planeta, não aparece nessa lista.
 
-**Confiança moderada** (alta para a janela térmica; evidência insuficiente para conformidade do pirolenhoso). As fontes sustentam que (i) o tratamento térmico melhora estabilidade dimensional e reduz a atratividade a insetos, mas tem **janela operacional**: acima de certa severidade (180 °C/4 h em estufa em Costa 2015; 180 °C/30 min em vapor em Wang et al. 2020; a partir de 170 °C no *scrimber*) as propriedades mecânicas caem; e (ii) o pirolenhoso reduz atividade de xilófagos e fungos em ensaios laboratoriais, mas **nenhuma ficha demonstra conformidade como preservante por norma** — a única que aplicou critério normativo (Laroque 2022, em pinus) reprovou o produto bruto. As fichas não sustentam equivalência do pirolenhoso a preservantes comerciais, nem eficácia de campo de longo prazo: o único ensaio controlado em bambu (Silva 2011) não encontrou diferença estatística, e o único critério normativo aplicado (Laroque 2022, em pinus) reprovou o produto (ver seção 8).
+O mesmo trabalho mede o que o produto faz quando bem feito: o bambu laminado cruzado, feito de 3 a 8 camadas, supera a madeira laminada cruzada em flexão e compressão (Alves, 2025, p. 381), o material que a construção civil brasileira começou a adotar como solução de painel tem um concorrente vegetal direto.
 
----
+A rota artesanal de industrialização também está documentada, e tem o dado que nenhuma narrativa de sustentabilidade gosta de citar. Sete etapas vão da espécie à colagem, com aproveitamento de cerca de **30% do colmo** em ripas (Martins, 2021, p. 47 e 101). Aproveitar 30% significa descartar 70%. Um manual argentino de industrialização dá os parâmetros de processo do começo ao fim: idade de corte de 4 a 6 anos, imersão em boro a 60 °C, secagem em câmara a 80–100 °C até abaixo de 15% de umidade, prensagem a 1,5–2 MPa a 100–110 °C, consumo de adesivo de 150 g/m². E conta que de um colmo saem 5 a 10 lâminas de 3 cm (Botero Cortés, 2006, pp. 30–60).
 
-## 3. Transformação industrial: densificação, laminados, CLB e painéis
+O que existe de tecnologia patenteada aponta no mesmo sentido do gargalo: uma patente brasileira protege um **colmo protendido** por cabos externos — protensão é o recurso de comprimir a peça antes de carregar, como se faz com concreto para reduzir a abertura de fissuras — com 6 m de vão, espaçadores a cada 2 m e deslocamento lateral de 122 mm sob 10,73 kN (Moreira & Silva, 2022, s/p.). A protensão é uma solução de engenharia de concreto, aplicada ao colmo, e o fato de ela ser patenteada, e não normatizada, diz muito sobre o estágio da cadeia.
 
-### 3.1. Densificação
+**Graduação estrutural de espécie africana.** 506 corpos de prova de *Oldeania alpina* dão compressão média de **62,79 MPa** (CoV 16,94 %; 40,37–105,34 MPa), carga última média de 79,33 kN, e a massa linear a 12 % de umidade é o melhor indicador simples da capacidade (r = 0,744; R² = 0,553); a posição no colmo pesa mais que o nó — o nó não reduz a carga última (p = 0,507), o fundo suporta 80,76 kN contra 55,10 kN do topo, e a graduação por capacidade em 8 classes funciona; a por resistência, não (R² = 12,2 %; Shikur, 2026, p. 1, 7, 13, 16, 18–20). É o trabalho que produz algo parecido com classificação estrutural para uma espécie africana.
 
-A [dissertação de Sá (2022)](sa-2022-densificacao-dendrocalamus-asper.md) caracterizou elementos de *D. asper* laminados (não densificados) e densificados com casca (DC) e sem casca (DS), por prensa termo-hidráulica a **140 °C, 5 MPa por 15 min**: a densidade aparente passou de **0,79 para 0,92–0,99 g/cm³**, com destaque para o grupo DC (MOR médio de aproximadamente **312 MPa**; MOE de **31,44 GPa**), e o aproveitamento da matéria-prima subiu de **28% (laminação) para 46%** (densificação com retificação); o custo registrado é a maior absorção de água e inchamento radial, mitigados quando a casca é mantida. A [dissertação de Godoy Júnior (2024)](godoy-junior-2024-pretratamento-alcalino-densificacao.md) testou deslignificação alcalina (NaOH 2,5 mol/L + Na₂SO₃ 0,4 mol/L a 25 °C e 100 °C), dois métodos de secagem (estufa a 100 °C e ambiente a 25 °C) e densificação termo-mecânica a 160 °C até 50% de redução de espessura: o pré-tratamento reduziu a tensão de compressão necessária (17 MPa na referência para 7–13,4 MPa; o grupo fervido e seco ao ambiente exigiu apenas **40% da tensão** do não tratado), mas degradou as propriedades mecânicas finais (**MOR −29% a −46%; MOE −18% a −33%**), levando o autor a concluir que a concentração de solução alcalina em sistema aberto com 50% de densificação não é suficiente para uma densificação adequada.
+**Predição de resistência por aprendizado de máquina.** Quarenta e cinco colmos de *Dendrocalamus sericeus* dão médias de **55,6 MPa** (compressão), **155,8 MPa** (tração) e **2,1 MPa** (cisalhamento), com R² de teste de 0,89, 0,71 e 0,68 em modelos linearmente regularizados; o trabalho não mede módulo nem flexão e deixa os dados "on request" (Tangphadungrat, 2026, p. 4–6, 10).
 
-### 3.2. Laminado colado e painéis
+**Monitoramento de uma cobertura construída.** Uma cobertura espacial de Glubam e aço (12 m × 3,6 m) erigida em 2017 na Zhejiang University foi levantada com drone: 459 fotos, 2,5 GB, 30 minutos, 3 milhões de pontos de **nuvem de pontos** e malha com 952.634 pontos e 1.867.241 triângulos; um detector YOLOv5s6 de parafusos deteriorados foi integrado a um aplicativo de realidade aumentada (Barrile, 2024, p. 4–7). O trabalho não mede nenhuma propriedade mecânica do bambu — os 12 MPa de cisalhamento citados são literatura (Barrile, 2024, p. 2) — e não publica mAP, precisão nem recall do detector.
 
-A [dissertação de Reghin Filho (2018)](reghin-2018-bambu-laminado-colado.md) produziu BLC artesanal de *D. giganteus* com adesivo poliuretano à base de óleo de mamona: densidade aparente de **0,79 g/cm³**, resistência média à compressão paralela de **74,67 MPa** e registro de obstáculos produtivos (falta de equipamentos, padronização, mão de obra e oferta comercial) e, na pesquisa de opinião, de necessidade de maior divulgação técnico-científica. A [ficha de Rusch et al. (2019)](rusch-2019-paineis-bambu-laminado.md) comparou painéis de *P. aurea* e *D. asper* por laminação colada e processo termomecânico: densidade aparente entre 0,75 e 0,79 g/cm³, umidade de equilíbrio entre 7,83% e 10,42%, maiores valores mecânicos no processo termomecânico — para *D. asper*, MOR de **146,8 MPa**, cisalhamento de **6,36 MPa** e dureza Janka de **3.852 N**; para *P. aurea*, MOE máximo citado de **19.603 MPa**. A [dissertação de Tarverdi (2024)](tarverdi-2024-paineis-bambu-achatado-colado.md) investigou painéis de bambu achatado-densificado de *D. asper* (colmos de 3 anos) com adesivo de poliuretano à base de óleo de rícino e prensagem a 170 °C: o grupo paralelo com faces internas coladas (P IN-IN) apresentou os melhores resultados de flexão (**MOR 239,24 MPa; MOE 25.032 MPa**) e menor absorção de água (**4,47% em 24 h**), evidenciando a orientação das lâminas como determinante. A [dissertação de Martins (2021)](martins-2021-industrializacao-bambu-laminado.md) analisa a industrialização do bambu laminado colado (BaLC) no Brasil: sete etapas de beneficiamento (espécie → colmos → ripamento → imunização → secagem/estocagem → colagem → ensaios/protótipos), rendimento de cerca de **30% do colmo em ripas**, adesivos PVA (uso interno) e MUF/RF (externo/estrutural), ausência de plantações comerciais, custo do adesivo importado, falta de norma específica para o BaLC e PNMCB não regulamentada.
+### O que a obra construída revela que o laboratório não revela
 
-### 3.3. Bambu engenheirado e CLB
+Há um privilégio raro em pesquisa de material: obras que foram construídas, ficaram de pé e foram examinadas depois. É nelas que a diferença entre "resiste no ensaio" e "resiste na chuva" aparece.
 
-A [dissertação de Alves (2025)](alves-2025-bambu-engenheirado-clb.md) caracteriza a indústria global do bambu engenheirado estrutural — mais de 635 websites investigados, 20 empresas selecionadas, com forte concentração na China (13) — e apresenta revisão sistemática sobre o *cross-laminated bamboo* (CLB): base em *bamboo scrimber*, lamelas de 6,25–20 mm, 3–8 camadas, adesivos PUR/RF/PRF/MUF, prensa fria 0,2–5 MPa. Segundo a ficha, o CLB mostra desempenho superior ao CLT em flexão, compressão e cisalhamento transversal, mas enfrenta **lacunas de padronização, normas específicas e dados de durabilidade**.
+Um levantamento paulista cobre **16 obras entre 2003 e 2023**, das quais 6 em campo (Bussinger, 2024, p. 28). O detalhe que salta é uma ausência: cinco espécies dominam: as do INBAR, a rede internacional do bambu, e a *Guadua angustifolia*, referência mundial de bambu estrutural, **não aparece na amostra** (Bussinger, 2024, p. 30). O país constrói com o que tem, não com o que a literatura consagra.
 
-### 3.4. Fabricação digital e antecedentes históricos
+A outra ponta da mesma questão está no Acre. Um quiosque público examinado após **onze anos**, com o colmo tratado por imersão em preservante a 5% e **sem manutenção programada**, apresentava **patologia** em **55 de 55** peças de cobertura; fissuras em **100%** delas e fissuras longas em 98% (Afonso, 2025, p. 4). O tratamento foi feito; o que faltou foi o programa de manutenção, e é isso que onze anos revelaram.
 
-A [tese de Ruggiero (2021)](ruggiero-2021-estruturas-reticuladas-bambu-laminado.md) valida por simulação (Karamba 3D) uma estrutura reticulada em bambu laminado com três secções (10×3,8 / 10×7,6 / 15,2×7,6 cm; massas de 445 / 892 / 1.355 kg; deslocamentos máximos de 13,94 / 3,76 / 1,71 cm), **sem colapso em nenhuma opção**, relacionando a fabricação digital ao controle de qualidade e à reprodutibilidade — resultado de simulação, sem correspondente construído. A [dissertação de Cordero (1990)](cordero-1990-casa-paineis-bambu-argamassa.md) é o antecedente histórico do eixo (EESC-USP, digitalizada em 2026, scan com OCR imperfeito): 16 vigas de bambu-argamassa (3 × 20 × 120 cm) com régua de *Bambusa gigantea* e tratamentos CCA, Pentox e frio asfalto; a impermeabilização com frio asfalto deu a menor absorção de água (**2,3% contra 3,8% da testemunha**) e o melhor desempenho em flexão, com conclusão de viabilidade para habitação de baixa renda.
+Há uma contradição produtiva entre outras duas obras, que vale mais do que qualquer uma delas isolada: uma ligação em "boca de peixe" está abandonada em São Paulo desde 2003 por problemas de desempenho (Bussinger, 2024, p. 122), e a mesma ligação segue em uso numa obra goiana de 2022 (Santos, 2024, p. 146). Não é que uma esteja errada. É que a prática construtiva do país não é uniforme, e a norma, quando existe, não a uniformiza.
 
-### 3.5. Estado deste eixo
+Um antecedente que a literatura recente raramente cita: em **1990**, uma dissertação da Politécnica da USP já ensaiava casas de painel bambu-argamassa para habitação de baixa renda, com 16 vigas de 3 × 20 × 120 cm de *Bambusa gigantea* e três tratamentos. O frio asfalto deu a menor absorção de água em 24 h, **2,3%** (Cordero, 1990, p. 70), e a conclusão recomendava o sistema para habitação de baixa renda (Cordero, 1990, p. 112). Trinta e cinco anos depois, o Brasil ainda discute se o bambu serve para habitação de baixa renda, o que sugere que o gargalo nunca foi a técnica.
 
-**Confiança moderada** (desempenho de bancada; evidência insuficiente para escala industrial). As fichas sustentam que a densificação eleva densidade e resistência à flexão (Sá 2022), que a orientação das lâminas e a manutenção da casca condicionam o desempenho dos painéis (Tarverdi 2024; Sá 2022) e que o CLB é um material com desempenho promissor, ainda sem normas próprias (Alves 2025). O eixo **não sustenta validação em escala industrial brasileira**: os estudos são de bancada ou escala piloto (Reghin, Rusch, Tarverdi, Sá), e a ficha de Martins (2021) documenta barreiras estruturais (rendimento de ~30%, adesivo importado, ausência de norma para BaLC). O resultado negativo do pré-tratamento alcalino de Godoy Júnior (2024) é contraponto importante a rotas de deslignificação em sistema aberto.
+### O desempenho sísmico: o teste final, ensaiado uma vez
 
----
+Terremoto é o teste final de qualquer sistema construtivo em país tropical de risco. O corpus tem um único ensaio: um modelo misto de bambu e concreto armado. O trabalho mede **deslocamento relativo de nível**, não **distorção de pavimento** — a deriva entre dois andares dividida pela altura do pavimento — e transforma um no outro por cálculo. A deriva resultante, **7,6 por mil**, é admissível para uma estrutura de bambu ou madeira, cujo limite é de **10 por mil**, mas excede o limite de **7 por mil** para concreto armado — na régua da norma peruana que o autor adota (Alvarez, 2014, p. 110; PDF p. 12). A estrutura que serve de referência para o sistema misto já nasce fora do limite do concreto armado, não do bambu.
 
-## 4. Compósitos e materiais derivados (bioconcreto, cinzas, polpa, resíduos)
+O manual internacional acrescenta um dado que explica por que esse assunto avança devagar: o fator de comportamento sísmico é limitado a **2,5** pela ISO 22156, e o próprio manual recomenda, na prática, usar **1,5**, por falta de dados de redução de força (Trujillo, 2025, p. 33). Um sistema que só pode contar com 1,5 de redução sísmica precisa de muito mais material do que o concreto, que conta com fatores maiores.
 
-### 4.1. Compósitos com resíduos industriais
+Uma ressalva de método, e ela vale mais que o número. Esse ensaio foi feito em **mesa vibratória de escala reduzida**, e a aceleração foi medida com o **acelerômetro de um telefone celular**, porque o laboratório não tinha acelerômetros. O autor declara o expediente no resumo, e isso não desqualifica o trabalho: é o que a restrição de meios permitiu. Mas significa que o resultado mede uma tendência de escala, não uma resposta de protótipo.
 
-A [tese de Santos (2020)](santos-2020-composito-bambu-residuos-industriais.md) produziu compósitos de matriz poliéster insaturada isoftálica com fibras de *Bambusa vulgaris* (15 e 30 mm, in natura e tratadas com NaOH 5% por 2 h) e resíduos industriais amazônicos (lama vermelha da Hydro Alunorte/Barcarena, resíduo de flotação de cobre da VALE/Mina do Sossego e resíduo secundário de caulim da Imerys Rio Capim Caulim), por hand lay-up e prensagem. Segundo a ficha, os melhores resultados foram: tração de **41,07 MPa** (híbrido 20% caulim/3% fibras de 15 mm tratadas), flexão de **150,94 MPa** (fibras de 30 mm tratadas), impacto de **38,56 kJ/m²** (híbrido) e classificação **HB** no ensaio de flamabilidade horizontal (ASTM D635-10).
+O continente tem plataformas de ensaio sísmico, ao contrário do que se costuma supor. A Universidade de los Andes, em Bogotá, opera dois simuladores unidirecionais, um deles com **4,5 × 4,5 m e capacidade de 50 toneladas**; a Universidad del Valle, em Cali, tem mesa uniaxial para modelos de até uma tonelada. O que falta, dentro do corpus, não é equipamento: é **modelo de bambu em escala real para pôr em cima dele** — e, pelo resumo de obra externa consultada ao lado (VENGALA; RAO, 2020), ao menos um sistema em escala real já foi ensaiado fora do corpus, ainda sem leitura integral da fonte.
 
-### 4.2. Cinzas e bioconcretos
+**E o mundo ensaiou mais do que este corpus registra**, o que é diferente de "ninguém ensaiou". Há três casos fora do acervo: um pórtico de bambu engenheirado a **1/3 de escala e dois pavimentos**, na China (ZHU; LV, 2012), com deriva relativa entre pavimentos medida; um sistema de habitação em **escala real** na Índia, em shock table (VENGALA; RAO, 2020); um modelo de **meia escala** no Paquistão (LARI et al., 2021), que resistiu a 250% da intensidade do sismo de Kobe e só flambou a 670%. Este último é conhecido por reportagem, sem artigo indexado que tenha sido localizado. **Nenhum deles está custodiado neste acervo, e nenhum é de bambu laminado colado**: os ensaios existentes são de bambu em colmo. É aí que a lacuna é real e grande.
 
-A [dissertação de Mendonça (2018)](mendonca-2018-substituicao-cimento-cinzas-bambu.md) investigou a substituição parcial do cimento Portland por cinzas de bambu: a cinza de colmo de *B. vulgaris* calcinada a **600 °C** obteve índice de desempenho com cimento aos 28 dias superior ao exigido pela **NBR 12653 (ABNT 2014)**, com ganho de resistência à compressão das argamassas entre **10 e 15%** e consumo de hidróxido de cálcio mais expressivo com **10% de substituição**. A [ficha de Gangorra et al. (2024)](rmat-2024-bioconcreto-particulas-bambu.md) caracterizou bioconcretos com partículas finas de bambu (< 1,18 mm) substituindo 0%, 5%, 10% e 13% do volume de bio-agregados (matriz cimentícia ternária com 35% de cinza volante e 20% de cinza de casca de arroz; bio-agregados pré-tratados com hidróxido de cálcio): o traço com 13% de finos teve maior compactação, menor absorção capilar (**até 45,66% menor em 48 h**) e maior resistência à compressão aos 28 dias (**10,42 MPa; +15,27% em resistência e +5,90% em módulo** frente à referência), com maior retração por secagem.
+**Modelo numérico de pórtico de bambu laminado.** Um pórtico de 3 andares e 3 vãos, com ligação viga–coluna de chapa de aço em T e amortecedores rotacionais, modelado em OpenSEES, com 20 acelerogramas em três intensidades: o deslocamento relativo entre andares máximo foi de **0,74 % a 0,07 g** e **2,57 % a 0,4 g**, abaixo dos limites de 1 %, 2 % e 3 % adotados (IO, LS, CP); o período fundamental é 0,67 s e a razão de amortecimento 3 % (Zhao, 2023, p. 3–4). O trabalho não realiza nenhum ensaio; as propriedades do laminado são tabeladas de terceiros e a calibração da ligação vem de ensaio de outro grupo (Zhao, 2023, p. 3).
 
-### 4.3. Polpa celulósica
+O ensaio de mesa vibratória do corpus continua sendo um só: o modelo misto de bambu e concreto armado (PUMA, 2014), que nasce com a deriva de 7,6 por mil, acima do limite de 7 por mil do concreto armado na norma que ele adota e abaixo do de 10 por mil do bambu. O modelo numérico de Zhao não muda esse quadro: é previsão. A rigidez do colmo sob flexão dinâmica continua medida por uma obra só (Rosa, 2005, p. 71).
 
-A [dissertação de Santos (2023)](santos-2023-polpa-celulosica-bambu.md) caracterizou a biomassa de quatro espécies de *Bambusa* (*B. vulgaris* var. *vittata*, *B. tuldoides*, *B. oldhamii* e *B. nutans*) e submeteu cavacos à polpação kraft em oito cargas de álcali ativo (11% a 25%): rendimento depurado estimado de **50,3–52,5%** (kappa 18) e **57,0–59,3%** (kappa 58), com *B. nutans* e *B. vulgaris* superiores (menor carga alcalina para o mesmo kappa) e *B. tuldoides* desaconselhada; cargas de álcali ativo inferiores a 15% podem provocar reprecipitação de lignina, e a carga de 11% foi totalmente consumida durante a polpação. A autora insere o trabalho na economia de base biológica, indicando o bambu como alternativa de fibra longa não-madeira para a indústria brasileira de celulose.
+### Revisões e trabalhos de borda: o que não sustenta número de elemento
 
-### 4.4. Bioativos, química de fluxo e conversão energética
+Nem tudo o que se publica sobre bambu mede algo. Revisão organiza o que outros mediram e não mede nada; trabalho de borda toca o tema por outro objeto. As 18 obras deste tipo entram nas 102 do corpus e não sustentam frase de resultado — entram para o leitor saber que existem e ver o tamanho do que sobra fora do elemento estrutural.
 
-A [ficha de Sola et al. (2023)](bjb-2023-antimicrobiano-guadua-amazonia.md) registra o potencial antibacteriano *in vitro* de extratos hidroalcoólicos de folhas e colmos de *Guadua* aff. *lynnclarkiae* (Amazônia Ocidental): apenas as folhas tiveram efeito bactericida para as três cepas testadas (CBM de 1,55 a 25 mg/ml), enquanto os colmos tiveram ação bacteriostática (CIM de 1,55 a 6,25 mg/ml), com ação bactericida a 6,25 mg/ml somente para *Staphylococcus aureus*. A própria ficha classifica o estudo como **analogia técnica** com a linha do pirolenhoso (extratos líquidos de biomassa com atividade biológica relatada), sem endosso a alegações terapêuticas por parte da curadoria. A [patente do microrreator capilar de bambu](pandoli-ghavami-sa-2023-microrreator-bambu.md) (BR 102019003286-3 B1, Faculdades Católicas) documenta o uso dos canais vasculares do bambu como reator de fluxo funcionalizado com cobre e paládio, com rendimentos declarados de 50% a 95% nos exemplos e **espécie não identificada** — dados da patente, sem replicação independente. A [ficha do fogão foguete](ficha-rocket-stove-cfd.md) (Stefanditya et al., 2023) é resultado exclusivamente computacional: a adição de 30 mm de fibra cerâmica elevou a temperatura sob a panela de **374,91 °C para 452,94 °C** em simulação CFD, sem protótipo comparativo, teste de eficiência térmica ou medição de emissões. A [revisão de Hernández-Mena et al. (2024)](neotropical-bamboo-review-2024.md) situa o conjunto: bambus lenhosos neotropicais como biomassa para bioprodutos e bioenergia, com o Brasil reunindo **258 espécies descritas, das quais 165 lenhosas**, e conhecimento fragmentado entre botânica, ecologia, energia e materiais.
+As revisões — seis no total — dividem-se em dois grupos. **As sistemáticas**, que declaram protocolo de busca: Liu (2025) varre o Scopus de 2013 a 2024, seleciona 59 artigos e chega a 17 fatores em cinco dimensões e a um quadro sem validação empírica (Liu, 2025, p. 1, 5–10). **As narrativas ou analíticas**, que não declaram busca: a de compósitos estruturais (Kelkar, 2023, p. 6, 12), a de processamento (Khajouei-Nezhad, 2023, p. 1, 5), a de colunas de scrimber (Goonewardena, 2024, p. 3, 9–11), a narrativa geral Davor (2026), com 13 entradas consolidadas e sem medição própria (Davor, 2026, p. 2, 6), e a decisão multicritério sobre 12 compósitos Fuqaha (2025), que ordena alternativas com dados de terceiros e notas de três especialistas (Fuqaha, 2025, p. 4–8).
 
-### 4.5. Estado deste eixo
+Os doze restantes medem outra coisa, ou não medem: ensino de construção com bambu (Franck, 2024, relato de disciplinas e ensaios exploratórios), solo reforçado com fibra Boruah (2025), viveiro de estacas de colmo Kalanzi (2023), secagem de colmo Awotwe-Mensah (2023) e Kumar (2024), fibra de outra palmeira Nisha (2025), compósito de matriz metálica com folha de bambu Chukwuneke (2025), fibras modificadas Jiyas (2023), bioengenharia de encosta Panmei (2025) e Maddalwar (2024), inquérito sobre uso do bambu após terremoto no Nepal Ghimire (2024) e clínica de fibra Reddy (2025). Nenhum deles mede colmo, lâmina, ligação ou elemento.
 
-**Confiança baixa a moderada** (todos os materiais caracterizados em escala de laboratório). As fichas sustentam o reaproveitamento de resíduos de processamento em matrizes cimentícias e poliméricas com ganhos pontuais de desempenho (Mendonça 2018; Gangorra et al. 2024; Santos 2020), o potencial do bambu como fibra longa não-madeira para polpa (Santos 2023) e a atividade biológica de extratos em ensaios *in vitro* (Sola et al. 2023). O eixo **não sustenta**: substituição de cimento sem ensaios normativos de durabilidade em escala; implicações terapêuticas de extratos; desempenho térmico real de fogões (resultado de simulação). Todos os materiais foram caracterizados em escala de laboratório, sem validação de longa duração ou produção contínua.
+### O que estas obras juntas revelam
 
----
+A maior contribuição de um texto assim não é o que ele reúne, mas o que ele revela como ausente. Cada ausência abaixo é afirmada contra as **100 fichas custodiadas** — as duas referências externas, não custodiadas e lidas só em resumo, não entram nessa conta: não há medição da lacuna em nenhuma das 100 obras lidas integralmente. Isso não é o mesmo que dizer que ninguém, no mundo, a fez — há obra externa registrada ao fim deste texto que mostra trabalho fora do acervo para alguma dessas lacunas. A diferença entre "não medido aqui" e "não medido" é a diferença entre um mapa honesto e um mapa que se confunde com o território.
 
-## 5. Estruturas e sistemas construtivos
+**O corpus não mede a degradação alcalina no bambu.** O mecanismo é reportado na literatura, sem a química detalhada: o concreto é alcalino, e a alcalinidade do concreto é incompatível com o bambu. Um trabalho de 2025 sobre aderência bambu-concreto registra o ponto, citando Ferreira (2020): *"havendo incompatibilidade do pH do concreto com o bambu que devido sua alcalinidade destrói a camada de fibras de celulose do bambu"* (Sasahara, 2025, p. 21) — é afirmação de literatura, não medição própria. É um ataque químico. E nenhuma das 100 obras custodiadas mede a perda de resistência da fibra nesse meio ao longo do tempo: a hipótese é o mecanismo relatado, não um resultado medido aqui.
 
-### 5.1. Prática arquitetônica e sistemas estruturais
+**O corpus não mede durabilidade em série longa.** Há ensaios acelerados e há registro de patologia em obra, mas não há série de exposição longa com manutenção documentada. Os manuais de durabilidade enumeram as três causas de deterioração — besouro, cupim e fungo — e fixam o limiar de umidade da podridão em **20%** (Kaminski, 2016, p. 7), mas a coluna de vida útil por exposição é, por admissão do próprio manual, **inferida da madeira**, não medida em bambu.
 
-A [dissertação de Bussinger (2024)](bussinger-2024-bambu-sistemas-estruturais.md) sistematiza a produção arquitetônica paulista com colmo estrutural de bambu: 16 obras identificadas (2003–2023) e 6 estudos de caso construídos entre 2017 e 2023, analisados sob os eixos arquitetura, sistema estrutural, qualidade e durabilidade. A ficha registra o uso recorrente de cinco espécies de interesse prioritário do INBAR, a diversidade de conectores (mais de um tipo por estrutura, sem correlação clara com a forma), **fissuras em todas as varas de todos os casos** e a centralidade do controle do teor de umidade, da redundância estrutural e das inspeções pós-obra para a durabilidade.
+**O corpus não mede valor de projeto de forma uniforme.** A norma equatoriana entrega admissíveis; a ISO entrega capacidades com FS; a academia entrega médias. Nenhuma das três entrega o que um projetista brasileiro precisa, que é um valor característico com coeficiente de minoração calibrado para o nosso material.
 
-### 5.2. Conexões
+**O corpus mede comparações pontuais entre espécies, não transferência entre elas.** Dois trabalhos comparam espécies (no mesmo sítio, Rivera-Segura (2024); em vigas de lamelas, Vasconcelos (2026)), mas quase toda medição mecânica é de uma espécie por estudo, e o trabalho de flexão de três espécies brasileiras ensaia **dois colmos por espécie**, limitação que o próprio autor registra (Scharfenberg et al., 2024, p. 7), e com dois colmos não se estima variação. O que não existe é a validação de que o valor medido numa espécie ou num sítio transfere para outra: os dois trabalhos medem diferenças, não equivalência.
 
-A [revisão de Hong et al. (2019)](china-bamboo-connections-review-2019.md) (*Journal of Renewable Materials*, v. 7, n. 8) organiza as conexões para estruturas de bambu roliço em duas famílias tradicionais — encaixes e amarrações — e quatro grupos de soluções modernas: juntas parafusadas; juntas com perfis ou chapas de aço; juntas reforçadas por preenchimento; e outras soluções (reforços poliméricos, componentes de madeira, peças personalizadas). A revisão trata a conexão como elemento decisivo para segurança, durabilidade e difusão das estruturas, mas **não declara protocolo de revisão sistemática** nem critérios formais de busca.
+**O corpus não mede o elo que interessa a quem constrói no Norte do Brasil.** O corpus mede compressão de ripa em laboratório do Sudeste, mede painel em bancada, mede patologia em um quiosque no Acre. Não mede a cadeia entre eles: não há sequência que vá do colmo colhido na floresta amazônica ao elemento estrutural instalado com controle de qualidade. O que existe são revisões que apontam a *Guadua acreana* como compatível com as espécies consagradas (Coreia, 2025, p. 3), compatibilidade que é uma agenda, não um dado consolidado (Coreia, 2025, p. 2).
 
-### 5.3. Estruturas mistas, protensão e desempenho dinâmico
+**O corpus não mede custo.** Nenhuma das 100 obras custodiadas compara custo com aço, madeira ou alvenaria. O que há é um número de processo — a área específica do scrimber exige 6 a 10 vezes mais resina que o LBL (Khajouei-Nezhad (2023)) — que é um custo relativo de insumo, não um custo de produto.
 
-A [ficha de Puma Alvarez (2014)](ficha-desempenho-sismico-bambu-concreto-puma-2014.md) documenta ensaios em mesa vibratória (escala 1:20) de protótipos de bambu e de estrutura mista bambu-concreto armado, excitados com o registro do sismo de Kobe e ondas senoidais: o modelo misto suportou as excitações aplicadas (deslocamento relativo máximo convertido em **2,3 cm** na escala equivalente, deriva estimada de **7,6/1000**), com o próprio artigo declarando que o experimento **não é suficiente para estabelecer a segurança** de estruturas reais com mais de dois pavimentos. A [patente de elemento estrutural de bambu protendido](moreira-silva-2022-bambu-protendido.md) (BR PI 1106035-2 B1, UFMG; depósito 2011, concessão 2022) descreve colmo com cabos longitudinais externos tensionados: o exemplo informa deslocamento lateral de **122 mm** sob carga de **10,73 kN** em elemento de 6 m com espaçadores a cada 2 m, **sem identificação da espécie** nem série experimental comparativa — como registra a ficha, a concessão protege novidade e atividade inventiva, mas não certifica desempenho estrutural para uso geral.
+**O corpus não mede sismo em escala real nem durabilidade em serviço.** Um ensaio em mesa vibratória de escala reduzida (Alvarez (2014)), um modelo numérico (Zhao (2023)) e uma coluna de concreto reforçada com bambu sob carga lateral cíclica (Muhtar (2025)) são tudo o que existe de dinâmico; e nenhuma das 100 obras mede vida útil em exposição real, com manutenção documentada — o ensaio acelerado mais duro é a queda dos anéis de um painel-sanduíche depois de 30 dias a 100 % de umidade (Napolitano (2024)), que é laboratório, não serviço.
 
-### 5.4. Tectônica e cultura construtiva
+**O que o corpus fecha.** A flambagem de coluna de compósito (Manggapis (2026)), a flexão perpendicular à fibra com nó (Hindman (2024)), as frequências do colmo afunilado (Fabiani (2026)), a geometria do colmo (Fritz (2024)), a maturidade anatômica (Cerrón-Oyague (2025)) e a colagem depois do tratamento térmico (Jimenez Jr. (2025)).
 
-A [dissertação de Santos (2024)](santos-2024-poetica-narrativa-tectonica-bambu.md) analisa a poética da narrativa tectônica em três projetos com bambu estrutural — Ananda House (2015) e The ARC (2021), do escritório IBUKU (Bali, Indonésia), e Refúgio das Borboletas, de Helena Ruette (Chapada dos Veadeiros-GO) — aplicando parâmetros analíticos da tectônica em três relações (sítio/estrutura formal, sistema portante/estrutura formal, vedação/estrutura formal). A ficha conclui que a narrativa tectônica do bambu estrutural se expressa sobretudo pela versatilidade da gramínea, pelos detalhes técnicos das junções — a conexão do Grupo 2 de Widyowijatnoko aparece nos três projetos — e por um processo de concepção consonante com a cultura construtiva do material.
+### O que fazer com isso
 
-### 5.5. Estado deste eixo
+Este texto não termina com uma conclusão, porque conclusão é o que se escreve depois de medir, e o que existe aqui é uma medição do medido. Ele termina com o que o corpus autoriza a afirmar, e com o que não.
 
-**Confiança moderada** (documentação de prática construída); **evidência insuficiente** para validação estrutural quantitativa em escala real. O eixo é forte em documentação de prática construída (Bussinger 2024; Santos 2024) e em exploração experimental (Puma Alvarez 2014), mas **fraco em validação estrutural quantitativa em escala real**: a única fonte com ensaio dinâmico é de escala reduzida; a protensão existe como patente, não como desempenho verificado; as simulações de Ruggiero (2021) não têm correspondente construído. As fichas sustentam que a durabilidade das obras depende mais do projeto — controle de umidade, redundância estrutural, manutenção — do que de um único tratamento, convergindo com a evidência de patologias da seção 6.
+Autoriza afirmar que o bambu é estruturalmente sério: os valores de compressão, tração e flexão de colmo competem com materiais industriais, e o caminho do bambu engenheirado, laminado, densificado ou em painel, dá controle de propriedade que o colmo *in natura* não dá.
 
----
+Autoriza afirmar que o maior ganho disponível não está no material, e sim em três decisões: **a orientação das lâminas** (sete a onze vezes na rigidez), **a conexão** (o gargalo que todas as obras nomeiam) e **a manutenção** (a variável que onze anos de obra real puseram no topo).
 
-## 6. Pragas, durabilidade e proteção
+Não autoriza afirmar que o material está pronto para escala. Falta valor de projeto, falta durabilidade em serviço, falta produtividade medida, falta ensaio de conexão em escala real com protocolo comum.
 
-### 6.1. Insetos xilófagos
+Um último ponto, e é o que este acervo acrescenta ao que já se publica sobre bambu. A literatura técnica mede bem o material isolado e mede mal o sistema em que ele entra. Este corpus, lido em conjunto, sustenta uma hipótese que a soma das obras não enuncia: **a resistência medida do material basta para boa parte do que se constrói, e o que falta é desempenho de sistema**, isto é, valor de projeto calibrado, conexão confiável, durabilidade em serviço e manutenção programada. É hipótese, não resultado: nenhuma das 100 obras mediu o sistema inteiro, e as três decisões que mais rendem (orientação das lâminas, conexão, manutenção) são as que o corpus mede pior.
 
-A [ficha de Oliveira, Silva e Garlet (2023)](bjb-2023-coleobrocas-bambusa-amazonia-meridional.md) registra levantamento entomológico em plantio de *Bambusa* sp. em Alta Floresta-MT (Amazônia Meridional), com 16 armadilhas etanólicas entre agosto de 2016 e julho de 2017: **2.144 indivíduos, 19 espécies, em 3 famílias** (Bostrichidae, Cerambycidae e Curculionidae), com *Xyleborus affinis* como espécie mais frequente (1.177 indivíduos) — e a constatação de que o bambu, por ser rico em amido, oferece pouca resistência natural a xilófagos, demandando tratamento. A [ficha de Pena (2013)](pena-2013-coleopteros-banisteriopsis.md) é comparativa, com hospedeiro distinto (*Banisteriopsis caapi*): 2.879 Scolytinae de 68 espécies e 299 Bostrichidae de cinco espécies, com contribuição taxonômica e metodológica — a própria ficha adverte que **não é evidência de ataque, prevenção ou tratamento de colmos de bambu**.
+### O que a busca externa encontrou fora do corpus
 
-### 6.2. Controle e manejo
+Quatro obras pertinentes a este tema não estão nas 102 entradas, e isso é deliberado: entrar no texto exige leitura, e leitura de resumo não sustenta afirmação. A tese de Siqueira está citada acima porque foi lida integralmente; estas quatro não.
 
-A [tese de Silveira (2015)](silveira-2015-controle-dinoderus.md) reúne experimentos sobre captura e alternativas de controle do caruncho *Dinoderus minutus* em pós-colheita: maior pluviosidade coincidiu com maior captura; armadilhas a 2,5 m favoreceram numericamente a captura, sem significância estatística no capítulo correspondente; a tese fornece protocolos de criação e captura úteis a novos estudos. A ficha adverte que os resultados **devem ser lidos por capítulo** e não formam uma validação única de "controle sustentável" por líquido de castanha de caju, exposição eletromagnética ou armadilhas.
+| Obra | O que é | Por que importa |
+|---|---|---|
+| **ISO 7567:2024** — *Glued laminated bamboo — Product specifications for structures* | norma de produto para bambu laminado colado | o texto discute a ISO 22156 (projeto) e não a norma de produto do BLC. Lacuna normativa real |
+| **ABNT NBR 17043:2023**, varas de bambu para uso estrutural | colheita, tratamento e classificação por diâmetro | é a norma brasileira de colmo que falta no enquadramento normativo do texto |
+| TERAI, M. **Bond properties of bamboo reinforcement**. 2024 | aderência bambu-concreto | medição de aderência que o corpus não tem em versão internacional recente |
+| LI, X.; SINGH, A.; ZHOU, Z. Vigas I de bambu laminado com conectores de parafuso e de pino de bambu. **Buildings**, 2024 | conexão + elemento fletido | segunda frente sobre o mesmo gargalo |
 
-### 6.3. Patologias em obra
+Nenhuma delas está na Parte III, e isso é deliberado: bibliografia é o que foi lido. Declarar a existência e declarar a ausência da leitura é o que separa uma lista de referências de um índice de intenções.
 
-A [ficha de Afonso (2025)](contecc-2025-patologias-quiosque-coco-rio-branco.md) é evidência direta em território de atuação do Acervo: inspeção visual e tátil não destrutiva (baseada na ABNT NBR 5674:2024) da estrutura de cobertura em bambu nativo (*Guadua* sp.) do Quiosque do Coco, no Parque do Tucumã, Rio Branco-AC, com cerca de 11 anos de construção e ausência de manutenção programada, constatou **100% das 55 peças estruturais afetadas**: fissuras (100% das peças, 98% do tipo longa), fotodegradação (100%), fungos manchadores (100%), 4 peças com nichos de maribondos e 2 com conexão incorreta; as causas apontadas foram exposição ao sol e chuva, umidade e falta de manutenção.
+## PARTE II. Glossário técnico
 
-### 6.4. Umidade e durabilidade
+> Para quem está começando. Cada verbete traz a definição, a unidade e, quando relevante, o número que este
+> corpus mediu, com a ficha. Verbete sem unidade é conceito; com unidade, é grandeza.
 
-A [ficha de Gutiérrez-González e Takeuchi-Tam (2014)](ficha-efecto-humedad-guadua-gutierrez-2014.md) delimita o intervalo de serviço (≈12% a 19% de umidade) no qual a tração paralela da guadua não varia de forma relevante. A [ficha de Oliveira et al. (2025)](oliveira-2025-tratamentos-termicos-durabilidade.md) registra o ensaio biológico com *D. minutus* (21 dias de exposição): perda de massa de **1,47% na testemunha para 0,51%, 0,41% e 0,19%** em 160 °C por 1 h, 1,5 h e 2 h, respectivamente — com as limitações declaradas de poucos insetos e de cobertura apenas da temperatura de 160 °C. A dissertação de Bussinger (2024) acrescenta a dimensão de obra: fissuras em todas as varas dos casos estudados e o controle do teor de umidade como fator central de durabilidade.
+### A. Solicitações e propriedades mecânicas
 
-### 6.5. Estado deste eixo
+**Aderência (bond stress).** Tensão que se opõe ao escorregamento entre a armadura e o concreto que a envolve.
+Unidade: MPa. Se a aderência falha antes do concreto, a armadura não trabalha. Neste corpus: 3,12 a 7,19 MPa em
+tiras de bambu (Navarro, 2011, p. 51).
 
-**Confiança moderada** (diagnóstico); **evidência insuficiente** para eficácia de campo de medidas de controle. As fichas sustentam que o ataque xilófago é o principal fator biológico de deterioração do bambu pós-colheita (riqueza e abundância documentadas na Amazônia Meridional; bjb-2023-coleobrocas), que o tratamento térmico em faixas moderadas retarda o ataque (Oliveira 2025) e que obras sem manutenção desenvolvem patologias generalizadas (Afonso 2025). O eixo **não sustenta** eficácia de campo de controle por armadilhas, líquido de castanha de caju ou exposição eletromagnética como produto homologado (Silveira 2015, por capítulo), nem equivalência de extratos orgânicos a preservantes comerciais. **Lacuna central:** ausência de ensaios de campo de longa duração com pirolenhoso ou tratamento térmico em bambu.
+**Anisotropia.** Propriedade de um material que tem comportamento diferente conforme a direção em que se mede. A
+madeira e o bambu são fortemente anisotrópicos: a resistência ao longo das fibras é dezenas de vezes maior que a
+resistência transversal. Consequência: todo número de material anisotrópico precisa declarar a direção.
 
----
+**Compressão paralela às fibras.** Esforço que aperta a peça no sentido do comprimento das fibras. Unidade: MPa.
+No bambu, é tipicamente a propriedade de referência do projeto. Neste corpus: 70,3 MPa sem nó e 63,4 MPa com nó
+em ripa de *D. giganteus* (Pereira, 2012, p. 104).
 
-## 7. Fitorremediação
+**Compressão perpendicular.** Esforço que aperta a peça atravessando as fibras, como no caso de uma viga que se apoia sobre outra. Muito menor que a paralela. Neste corpus: 1,4 MPa, e **só com o entrenó preenchido**
+(Marçal, 2018, p. 116).
 
-### 7.1. Cobre e chumbo em bambu-mossô (fontes primárias integrais)
+**Cisalhamento.** Esforço que faz duas seções paralelas deslizarem uma sobre a outra, como numa tesoura. No bambu,
+divide-se em *interlaminar* (entre as camadas de fibra da parede) e *paralelo* (no plano das fibras). Unidade: MPa.
 
-A gaveta passou a incluir a frente de fitorremediação, com duas fichas de fonte primária integral:
+**Ductilidade.** Capacidade de deformar-se muito antes de romper, avisando antes. O oposto é a **ruptura frágil**,
+que acontece quase sem aviso. Este corpus mede uma ruptura frágil típica em nó de bambu laminado
+(Krause, 2009, p. 110–112).
 
-- A [ficha de Chen et al. (2015)](ficha-chen-2015-cu-moso-fitorremediacao.md) — cobre (Cu) em *Phyllostachys pubescens* (moso): experimento de vaso (2 meses, 0–600 mg/kg Cu) com BAF radicular entre **0,54 e 1,41** e TF entre **0,07 e 0,23** (Tabela 3, p. 4–5); o artigo conclui que o moso **não é hiperacumulador** de Cu; a hidroponia (Tabela 4) mede apenas enzimas (SOD/POD/MDA) e prolina, sem BAF/TF.
-- A [ficha de Liu et al. (2015)](ficha-liu-2015-pb-moso-fitorremediacao.md) — chumbo (Pb) em *P. pubescens* (moso): hidroponia (30 dias, 0–400 µmol/L Pb) com BCF entre **10,97 e 37,64** e TF entre **0,07 e 0,37**; concentração máxima de **4.282,8 mg/kg** na raiz (400 µmol/L); todos os TF < 1 e BCF > 10.
+**Flambagem.** Perda de estabilidade de uma peça esbelta sob compressão: ela encurva e colapsa muito antes de o
+material atingir a resistência. Unidade de carga: kN. A fórmula de Euler prevê a carga crítica em função de
+rigidez e comprimento. Neste corpus, a fórmula errou por −14% e por +33% em dois corpos de prova do mesmo
+comprimento (Sánchez Cruz, 2002, p. 98 e 104).
 
-Ambas são **experimentais e específicas das condições do ensaio** (vaso/hidroponia; mudas jovens; solução nutritiva). **Não constituem recomendação geral de fitorremediação**, não atestam desempenho em solo real e não equivalem a certificação. As fichas registram a definição literal dos fatores (BAF = tecido/solo; TF = CS/CR, BCF = Cp/Cm) e a nota nomenclatural (*P. pubescens* = sinônimo de *P. edulis*, GBIF).
+**Fluência.** Deformação lenta ao longo do tempo, sob carga constante. Relevante em estruturas de bambu, sobretudo
+sob umidade alta.
 
-### 7.2. Fontes pendentes ou privadas (NÃO contadas como evidência)
+**Módulo de elasticidade (MOE, E).** Rigidez do material na fase elástica: quanta tensão é precisa para produzir
+uma unidade de deformação. Unidade: GPa (1 GPa = 1.000 MPa). Quanto maior, menos a peça se deforma. Neste corpus:
+8,28 a 10,81 GPa no módulo **dinâmico** de três espécies (Rosa, 2005, p. 71), e 18,3
+a 24,6 GPa no módulo **estático** de *Dendrocalamus* (Azadeh, 2018, p. 127).
 
-As seguintes fontes de fitorremediação **não integram** este estado da arte até confirmação por fonte primária integral (regra da GOVERNANCA_DOCUMENTAL.md): a revisão Nemenyi (2022) — privada, com divergências a resolver (Zn FT, Pb, Cu 3,04); Bian 2017 (paywall); Liu 2014 (Zn, paywall); Li 2016 (Cd, paywall); Li 2014 (26.388 mg/kg, não localizada); Zhang 2011 (P. fortunei, não localizada); Torres 2008 (não verificada). Nenhum valor dessas fontes é citado como fato.
+**Módulo de ruptura (MOR).** Tensão máxima de flexão que a peça suporta antes de romper. Unidade: MPa. Não é uma
+propriedade pura do material: depende da seção e do esquema de ensaio.
 
-### 7.3. Estado deste eixo
+**Módulo de cisalhamento (G).** Rigidez ao cisalhamento. Unidade: MPa. Neste corpus: G₁₃ = 1148 MPa em Mosô
+(Kravtsova, 2011, p. 90).
 
-**Confiança moderada e escopo restrito**: duas fontes primárias integrais (Cu e Pb em moso, condições de ensaio específicas); evidência insuficiente para generalizar a bambus nativos, solos reais ou outras espécies. **Lacuna central:** ausência de ensaios de campo e de fichas para espécies nativas (*Guadua* spp.) com fonte integral confirmada.
+**Resistência à tração.** Tensão máxima de estiramento antes da ruptura. Unidade: MPa. No bambu, é a propriedade
+de maior valor absoluto e maior dispersão: 159 MPa de média — cerca de 1,6 tonelada de força por centímetro quadrado — numa síntese de 52 resultados
+(Sánchez Vivas, 2019, p. 4).
 
----
+**Tensão.** Força por unidade de área. Unidade: MPa (1 MPa = 1 N/mm² ≈ 10 kgf/cm²). Dizer "resiste 70 MPa" é
+dizer "suporta 70 newtons em cada milímetro quadrado de seção". 1 kgf ≈ 9,8 N; 1 kN = 1 000 N ≈ 100 kg de força; 1 GPa = 1 000 MPa.
 
-## 8. Normas, patentes, mercado e industrialização no Brasil
+**Tenacidade.** Capacidade de absorver energia antes de romper, incluindo a fase de propagação da trinca. Em
+mecânica da fratura, mede-se por **K** (fator de intensidade de tensão, unidade MPa·m^0,5) ou por **G** (energia
+liberada, kJ/m²). Neste corpus: K_IIC = 2,12 ± 0,15 MPa·m^0,5 e G_IIC = 0,45 kJ/m² em modo II
+(Rusinque Guatibonza, 2009, p. 60).
 
-### 8.1. Panorama normativo
+**Torção.** Esforço que gira uma seção em relação à outra, como o que um cabo de chave de fenda faz. Unidade de
+momento: kN·mm. Neste corpus: 445 a 800 kN·mm em colmo inteiro (Kravtsova, 2011, p. 83–89).
 
-A [dissertação de Marçal (2018)](marcal-2018-normas-internacionais-bambu.md) compara normas internacionais e nacionais estrangeiras aplicáveis ao bambu-colmo: as normas compartilham tendências, mas adaptam espécies, parâmetros e práticas a realidades locais; a variabilidade, a conicidade e a ausência de padronização industrial aumentam a complexidade de projeto e execução; o autor destaca a **norma equatoriana como referência ampla** no recorte temporal estudado; e uma cadeia capaz de entregar colmos maduros, selecionados, preservados e secos é condição relevante para a normalização. A [ficha NSR-10, Título G (2010)](nsr10-titulo-g-guadua.md) registra o regulamento colombiano de construção sismo-resistente que **reconhece a guadua como material estrutural regulado** (156 páginas na cópia conferida), integrando matéria-prima, preservação, cálculo e execução — com a ressalva da ficha de que a norma estrangeira não autoriza dimensionar obras brasileiras nem substitui ABNT e responsabilidade técnica. A [revisão de Adier et al. (2023)](adier-2023-propriedades-tratamento-bambu.md) mapeia a evolução dos códigos (ISO 22157, ABNT NBR 16828, NSR-10) e aponta como principal lacuna da engenharia contemporânea de bambu a falta de **preenchimentos sustentáveis não friáveis nas conexões** para impedir o cisalhamento nos nós. As fichas brasileiras de ensaio e industrialização citam as normas NBR 16828-1/2 (Oliveira 2025), NBR 7190/97, NBR 9531/86 e NBR 16828 (Martins 2021), e a ficha de Louredo et al. (2025) registra as normas **NBR 16828:2020 e NBR 17043:2023**.
+### B. Estados, modos e teoria de fratura
 
-**Genealogia normativa (Índia → ISO → América Latina).** Marçal (2018) e a atualização documental de 2026 situam o corpo normativo para o bambu-colmo numa genealogia: as normas **ISO 22156/22157** (comitê ISO/TC 165) e a norma indiana **IS 15912** aparecem como referências formadoras; a **NSR-10 (Colômbia, 2010)** é um marco regional; e as normas **NTE E.100 (Peru)** e **NEC-SE-GUADÚA (Equador)** foram publicadas posteriormente, com adaptações próprias — sem implicar sucessão normativa automática. As edições registradas são **IS 15912:2018** (First Revision; 2012 foi a primeira publicação e é a edição analisada por Marçal), **ISO 22156:2021** e **ISO 22157:2019** (protegidas; fichas apenas com metadados, escopo e condição de acesso). Para a **Costa Rica**, nenhuma norma estrutural aplicável foi localizada nas fontes e buscas delimitadas desta revisão; o artigo de 2022 sobre uma casa construída com *Guadua* e *Dendrocalamus* é contexto construtivo, não norma.
+**Modo I, II e III de fratura.** Três formas clássicas de a trinca se abrir: I = abertura perpendicular ao plano
+(a "tração" da trinca); II = deslizamento no plano, no sentido do carregamento; III = rasgamento fora do plano.
+**K_IC** é a tenacidade em modo I. Este corpus mostra que, no bambu, o modo I **não se realiza** como previsto: a
+trinca desvia e corre paralela às fibras (Rusinque Guatibonza, 2009, p. 55 e 62).
 
-**Comparação de escopo andino.** A **NSR-10**, a **NTE E.100** e a **NEC-SE-GUADÚA** são regulamentos técnicos nacionais ou regionais para o bambu. A dimensão sismo-resistente é descrita apenas onde cada norma efetivamente a trata; os limites de pavimentos e demais parâmetros devem ser conferidos separadamente em cada documento. As normas diferem em espécie-alvo, tensões admissíveis, caracterização, ligações e vedações, portanto **não são intercambiáveis**. A **IS 15912** trata de espécies indianas; as **ISO 22156/22157** permanecem protegidas e são usadas aqui apenas como referência de metadados, sem reprodução integral.
+**Cisalhamento interlaminar.** Deslizamento entre camadas de fibra. É o modo de ruptura típico das ligações em
+bambu laminado (tipo 3, "rasgamento"), e o que governa a carga de 10 kN do nó
+(Krause, 2009, p. 110–112).
 
-**Aproveitamento no Brasil.** O referencial andino e internacional fornece um **mapa comparável** de etapas (produção, preservação, projeto, conexões, sismo) útil para subsidiar uma eventual norma brasileira, e reforça o diagnóstico de Marçal (2018) de que **não foi localizada, no corpus desta revisão, uma norma ABNT específica equivalente** para a construção estrutural com bambu. Mas espécies brasileiras, classes de serviço, sismo/ventos locais, umidade de equilíbrio e cadeia de fornecimento exigem **validação brasileira** (a ISO 22157 é o protocolo laboratorial independente de espécie): nenhuma norma estrangeira equivale a ABNT e nenhuma substitui responsabilidade técnica.
+**Lignina.** Polímero natural que liga as fibras de celulose e dá rigidez à parede celular. No bambu, é o elo fraco
+entre fibras: sua resistência é da ordem de **4 MPa**, contra centenas de MPa da fibra
+(Rusinque Guatibonza, 2009, p. 54). É por isso que o bambu fendilha ao longo.
 
-### 8.2. Cadeia produtiva e mercado
+**Parênquima.** Tecido de células de parede fina que forma a matriz em volta das fibras, funcionando como
+"enchimento" e reserva. É matriz, não fibra, e é o que colapsa primeiro com o calor
+(Azadeh, 2018, p. 129).
 
-A [tese de Lima (2019)](lima-2019-bambus-nativos-cadeia-conservacao.md) mapeou **222 iniciativas** produtivas e de PD&I com bambus nativos (concentradas no Acre, Sudeste e Sul), com estudo de caso de 23 iniciativas no Acre (entrevistas 2014–2016): arranjos institucionais, políticas e experiência prévia favoreceram as iniciativas; financiamento insuficiente, descontinuidade, conhecimento limitado e entraves regulatórios apareceram como restrições; e a autora observa menor protagonismo de atores locais e socioambientais nas redes analisadas. A [ficha de Louredo, Pantoja e Teixeira (2025)](louredo-2025-bambu-materia-prima-mercado-brasileiro.md) — trabalho exploratório do XVIII EBRAMEM — compila estimativas da fonte: **258 espécies nativas (35 gêneros, 68% endêmicas)**; reservas de *Guadua* no Acre estimadas em **21,8 bilhões de hastes (800,1 milhões de m³, 62% do território estadual)**; oferta natural avaliada em **4,4 bilhões de dólares para placas e 778,5 milhões de dólares para carvão**; e registra o marco legal (Lei nº 12.484/2011 — PNMCB), as normas NBR 16828:2020 e NBR 17043:2023 e a atuação da Rede Brasileira do Bambu. A [Revista Bambu (RBB, n. 3, 2022)](revista-bambu-rbb-2022.md) e o [Bamboo and Rattan Update (INBAR, v. 6, n. 2, 2025)](inbar-bru-v6n2-2025.md) são registros de periódicos institucionais: úteis para mapear atores e agendas (Seminário Nacional do Bambu, Rede Brasileira do Bambu; ação climática, restauração, meios de vida, substituição de plásticos), mas, como registram as próprias fichas, não devem ter números de mercado ou impacto reutilizados como evidência científica sem fonte primária. A [ficha de Teixeira et al. (2021)](cerne-2021-minijardim-clonal-bambusa-vulgaris.md) cobre a base da cadeia: protocolo de micropropagação de *Bambusa vulgaris* em sistema semi-hidropônico, com 21,9% de estabelecimento in vitro dos segmentos nodais (9 coletas entre abril de 2017 e março de 2018), ambiente de estufa como melhor doador (28,4%, contra 20,1% a campo e 14,3% em casa de sombra), contaminação fúngica como principal fator de mortalidade, **80,0% de sobrevivência e 50,0% de enraizamento adventício** no meio MS sem antibiótico, e ausência de variação somaclonal por marcadores ISSR após 16 subcultivos (~10 meses).
+**Fibras (feixes vasculares).** Elementos alongados que dão resistência e rigidez. Sua fração volumétrica cresce do
+interior para a casca do colmo, e é o principal preditor de resistência.
 
-### 8.3. Patentes
+### C. Umidade e estabilidade dimensional
 
-As duas cartas-patente da gaveta são fontes tecnológicas primárias, fora da contagem científica: a [protensão externa de colmos de bambu (UFMG)](moreira-silva-2022-bambu-protendido.md) e o [microrreator capilar de bambu (Faculdades Católicas)](pandoli-ghavami-sa-2023-microrreator-bambu.md). Ambas as fichas registram que a concessão protege novidade e atividade inventiva no escopo das reivindicações, mas **não certifica desempenho para uso geral** — faltam, nos documentos, séries de corpos de prova, comparação estatística, identificação botânica (espécie ausente em ambas), durabilidade e protocolo normativo.
+**Teor de umidade (TU, ou CH em espanhol).** Massa de água dividida pela massa seca, em percentual. Atenção: é
+percentual **sobre a massa seca**, e por isso pode passar de 100%. Neste corpus: 80% a 150% no colmo verde
+(Montoya Arango, 2006, p. 20).
 
-### 8.4. Estado deste eixo
+**Umidade de equilíbrio (UE).** Teor de umidade que o material atinge quando fica em contato com ar a uma dada
+umidade relativa, até estabilizar. Neste corpus: 6,27% a 35% UR, 10,87% a 65% UR e 12,15% a 85% UR a 20 °C
+(Montoya Arango, 2006, p. 31). É por isso que a norma de projeto fixa 12%: é o valor de
+referência de um clima temperado.
 
-**Confiança moderada** (registro documental); estimativas de mercado não auditadas por estudos independentes. As fichas sustentam que o Brasil tem marco legal (PNMCB, Lei nº 12.484/2011), normas ABNT em vigor para estruturas de bambu (NBR 16828:2020; NBR 17043:2023) e rede institucional ativa (Rede Brasileira do Bambu, INBAR), mas que a cadeia enfrenta **barreiras estruturais**: ausência de plantações comerciais, rendimento baixo de beneficiamento (~30%), adesivos importados, falta de norma específica para o BaLC, PNMCB não regulamentada (Martins 2021; Louredo 2025; Lima 2019) e lacuna de normas para materiais engenheirados como o CLB (Alves 2025). As estimativas de oferta e valor de mercado (Louredo 2025) são da fonte, de caráter exploratório, e **não foram auditadas por estudos independentes** na gaveta.
+**Inchamento e retração.** Aumento e redução de dimensão com a entrada e a saída de água. São **anisotrópicos**:
+no bambu, menos de 0,5% no sentido longitudinal contra 8% a 12% no radial
+(Azadeh, 2018, p. 131).
 
-### 8.5. Políticas públicas e soberania tecnológica
+**Ponto de saturação das fibras (PSF).** Teor de umidade em que as paredes celulares estão saturadas e a água
+começa a ocupar os vazios. Acima dele, o material praticamente não incha nem ganha resistência.
 
-O acervo sustenta uma **agenda de políticas**, não uma política pronta. A Lei nº 12.484/2011, as normas brasileiras citadas pelas fichas e os registros da cadeia produtiva mostram que já existem marcos e iniciativas, mas não demonstram, por si só, uma cadeia nacional integrada de produção, preservação, ensaio, projeto, execução, manutenção e destinação final do bambu estrutural. Uma política responsável deveria articular pesquisa com espécies brasileiras, formação profissional, laboratórios, rastreabilidade de colmos, compras públicas experimentais, assistência técnica e monitoramento pós-ocupação.
+### D. Classes de solicitação, projeto e norma
 
-O apoio público ao cultivo e ao beneficiamento deve ser condicionado a manejo, diversidade genética, direitos territoriais, segurança ocupacional, tratamento e destinação de resíduos. A adoção de normas estrangeiras pode orientar perguntas e métodos comparáveis, mas não substitui validação brasileira nem deve produzir dependência tecnológica automática. A agenda de cooperativas, unidades semi-industriais e cadeias locais permanece **hipótese de organização produtiva** a ser avaliada por estudos econômicos, ambientais e sociais próprios.
+**Tensões admissíveis.** Método de projeto em que se compara a tensão solicitante a uma fração da resistência:
+σ_adm = f_último / FS. Mais simples que estados limites e mais conservador. É o método da ISO 22156 e da norma
+equatoriana (Trujillo, 2025, p. 31; Morán Ubidia, 2016, p. 39).
 
-### 8.6. Sustentabilidade material, ambiental e de ciclo de vida
+**Estados limites.** Método de projeto que separa duas verificações: **último** (ruptura ou instabilidade: a estrutura não cai) e **de serviço** (deformação e vibração: a estrutura não incomoda). Usa coeficientes parciais
+de majoração das ações e de minoração da resistência. O manual da ISO declara que o bambu **ainda não tem dados**
+para calibrar esses coeficientes (Trujillo, 2025, p. 31), e é por isso que continua no método admissível.
 
-O bambu **não é automaticamente sustentável**. A ACV de Araujo et al. (2025), no sistema artesanal estudado, aponta impacto relevante associado a efluentes borados, lixiviação e resíduos contaminados; esses resultados são do **modelo e da unidade analisados**, não uma taxa universal para todo tratamento. O EDA deve considerar, em qualquer comparação, origem e toxicidade dos preservantes, lixiviação, aparas e resíduos potencialmente Classe 1, consumo de água, energia e combustível, transporte, VOCs quando houver formulações aplicáveis, durabilidade, manutenção e fim de vida.
+**Valor característico (f_k, x_k).** Valor que caracteriza um lote de material, definido por estatística: no caso
+de bambu, o **percentil 5**, ou seja, o valor abaixo do qual ficam só 5% dos resultados, com 75% de confiança. Não é a
+média, e não é um valor de projeto: para chegar ao valor de cálculo, ainda se divide por um coeficiente.
 
-Tratamentos térmicos, pirolenhoso, vapor, alcalinização e outras rotas aparecem como **caminhos de pesquisa**, não como alternativas já comprovadamente superiores. A comparação só será válida com espécie, teor de umidade, método de aplicação, concentração, tempo/temperatura, desempenho, toxicidade e ACV definidos de forma comparável. Sem esse conjunto, não se pode afirmar menor pegada de carbono, menor toxicidade ou superioridade ambiental.
+**Percentil 5.** Numa série de ensaios ordenada, o valor que deixa 5% dos resultados abaixo dele. A norma
+equatoriana exige no mínimo **20 ensaios** para estimá-lo (Morán Ubidia, 2016, p. 39); a ISO
+recomenda **30 corpos de prova** por ensaio, por classe
+(Trujillo, 2025, p. 32).
 
-### 8.7. Evidência, hipótese e agenda
+**Coeficiente de variação (COV).** Desvio padrão dividido pela média, em percentual. Mede a dispersão relativa.
+No bambu, o COV da tração chega a **90%**, contra 20% a 52% da madeira estrutural
+(Sánchez Vivas, 2019, p. 4). Dispersão alta significa que a média diz pouco
+sobre a peça que está na sua frente.
 
-| Camada | O que o acervo permite dizer |
-|---|---|
-| **Evidência** | Há dados de cadeia, tratamentos, ensaios, normas e uma ACV localizada, cada qual restrito ao seu método e contexto. |
-| **Hipótese** | Rotas de menor impacto, manejo nacional, tratamento térmico/vapor e cadeias cooperativas podem reduzir passivos, mas ainda exigem comparação controlada. |
-| **Agenda** | Ensaios de lixiviação e toxicidade; ACV comparativa; inventário de energia/transporte; protocolos de resíduos; durabilidade; espécies brasileiras; custos e governança de cadeias locais. |
+**Fator de segurança (FS).** Número pelo qual se divide a resistência para obter a tensão admissível. Quanto mais
+variável o material, maior o FS. A ISO usa **FS = 2** no comportamento longitudinal e **FS = 4** onde há
+fendilhamento (Trujillo, 2025, p. 31–32).
 
-Nenhuma dessas agendas equivale a certificação, segurança estrutural, TRL ou política pública validada.
+**Esbeltez (λ).** Relação entre o comprimento da peça e a sua menor dimensão transversal (λ = L/i, onde i é o raio
+de giração). Quanto maior, mais a peça flamba. A norma equatoriana proíbe λ acima de **150** em colunas
+Morán Ubidia (2016).
 
----
+**Serviço (classe de) e classe de uso.** Classificação pelo ambiente em que a peça vai ficar: interior seco,
+interior úmido, exterior. Define quais tratamentos são exigíveis e qual vida útil se pode prometer. No manual
+internacional, só três classes de uso são permitidas em estrutura permanente
+(Trujillo, 2025, p. 35).
 
-## Convergências do conjunto documental
+**Entrenó (internó) e nó.** O nó é o diafragma transversal que interrompe o colmo; o entrenó é o trecho de parede
+lisa entre dois nós. As propriedades mudam de um para o outro, e o comprimento do entrenó é máximo na região
+central do colmo (Ghavami, 2003, p. 5).
 
-- **Janela térmica.** Fichas independentes convergem para um intervalo de severidade em que o tratamento térmico melhora estabilidade dimensional e retarda o ataque biológico sem perda mecânica relevante, e para um limite além do qual o material degrada ([Costa 2015](costa-2015-tratamento-termico-dendrocalamus.md); [Wang et al. 2020](ficha-high-temperature-saturated-steam-moso-bamboo.md); [Shangguan et al. 2016](ficha-effects-heat-treatment-bamboo-scrimber.md); [Oliveira et al. 2025](oliveira-2025-tratamentos-termicos-durabilidade.md)).
-- **Desempenho mecânico do bambu transformado.** Densificação e laminados atingem, em bancada, resistências à flexão muito superiores às do colmo natural, com a orientação das lâminas e a manutenção da casca como condicionantes ([Sá 2022](sa-2022-densificacao-dendrocalamus-asper.md); [Tarverdi 2024](tarverdi-2024-paineis-bambu-achatado-colado.md); [Rusch et al. 2019](rusch-2019-paineis-bambu-laminado.md); [Reghin Filho 2018](reghin-2018-bambu-laminado-colado.md)).
-- **Durabilidade como propriedade de sistema.** A durabilidade em obra depende do projeto — controle de umidade, redundância estrutural, inspeção e manutenção — tanto quanto do tratamento ([Bussinger 2024](bussinger-2024-bambu-sistemas-estruturais.md); [CONTECC 2025, patologias](contecc-2025-patologias-quiosque-coco-rio-branco.md); [Gutiérrez-González e Takeuchi-Tam 2014](ficha-efecto-humedad-guadua-gutierrez-2014.md)).
-- **Ausência de norma brasileira como barreira.** A falta de normas específicas para materiais engenheirados e a regulamentação pendente do PNMCB aparecem como entraves em fichas independentes ([Marçal 2018](marcal-2018-normas-internacionais-bambu.md); [Martins 2021](martins-2021-industrializacao-bambu-laminado.md); [Alves 2025](alves-2025-bambu-engenheirado-clb.md); [CONTECC 2025, nativas](contecc-2025-especies-nativas-amazonia-construcao.md)).
-- **Impacto ambiental do processamento químico.** A "sustentabilidade" do bambu não é automática: o tratamento químico gera passivos (efluentes borados, lixiviação) que podem dominar o impacto do ciclo de vida ([Araujo et al. 2025](ficha-acv-bambu-unesp-araujo2025.md); [Gauss 2020](gauss-2020-tratamento-preservativo-modificacao-quimica.md)).
-- **Pirolenhoso sem conformidade demonstrada.** Nenhuma ficha demonstra eficácia normativa do pirolenhoso: inconclusivo em bambu ([Silva 2011](silva-2011-tratamento-pirolenhoso-bambu.md)), inconclusivo em solo ([Matsuoka & Beraldo 2014](resenha-beraldo-bambu-pirolenhoso.md)), reprovado pelo critério normativo aplicado em pinus ([Laroque 2022](laroque-2022-liquido-pirolenhoso-pinus.md)) — com a [Circular Embrapa 65](embrapa-2007-extrato-pirolenhoso.md) registrando que não demonstra segurança ou eficácia.
+### E. Produtos de bambu engenheirado
 
----
+**Bambu laminado colado (glulam de bambu).** Lâminas retangulares de colmo coladas sob pressão, formando peças de
+seção previsível. Ganha regularidade e perde resistência face à ripa original
+(Pereira, 2012, p. 104).
 
-## 9. Controvérsias e lacunas
+**Bambu laminado cruzado (CLB, *cross-laminated bamboo*).** Camadas de lâminas cruzadas em ângulo reto,
+3 a 8 camadas, formando painel com rigidez nos dois sentidos
+(Alves, 2025, p. 381).
 
-### Controvérsias
+**Bambu densificado.** Colmo aquecido e prensado até fechar os vazios e reduzir a espessura da parede. Ganha
+resistência (MOR de 170 para até 312 MPa) e perde estabilidade dimensional (quatro ciclos de estabilização contra
+um; Sá, 2022, p. 59 e 66).
 
-1. **Eficácia do pirolenhoso: demonstrada ou inconclusiva?** A gaveta contém uma única ficha Silva (2011) ([tratamento contra brocas](silva-2011-tratamento-pirolenhoso-bambu.md)), que documenta 20 semanas de ensaio com BLC em diluições de 10%, 20% e 30% **sem diferença estatística** entre diluições e testemunha. Soma-se Laroque (2022), que reprovou o líquido bruto pelo critério normativo adotado (em pinus), e Matsuoka & Beraldo (2014), inconclusivo em solo. **O conjunto documental não permite afirmar conformidade preservativa normativa do pirolenhoso em bambu.**
+**Compósito cimentício com bambu.** Mistura de fibra, partícula ou cinza de bambu em matriz de cimento ou
+argamassa. Neste corpus, medido em argamassa Mendonça (2018) e em bioconcreto
+com partículas Gangorra (2024).
 
-2. **Janela térmica: onde está o limite?** Vapor saturado mostra perdas relevantes a 180 °C/30 min (Wang et al. 2020, ficha high-temperature); estufa mostra 180 °C/4 h prejudicial no BLC (Costa 2015); o *scrimber* degrada acima de 170 °C (Shangguan et al. 2016); já Oliveira et al. (2025) não observa alterações relevantes em 160–200 °C por 1–2 h — mas com amostragem mínima, sem estatística. A divergência parcial entre fontes quanto à severidade-limite deve ser declarada em qualquer uso normativo.
+**Argamassa x concreto.** Argamassa = cimento + areia fina + água, sem agregado graúdo. Concreto = com agregado
+graúdo (brita). A distinção não é acadêmica: resistências, trabalhabilidade e aplicação são diferentes, e trocar
+uma pela outra invalida a transferência de resultados.
 
-**Nota de resolução (2026-08-01):** as duplicidades e divergências de registro apontadas em versões anteriores foram resolvidas — fichas fabricadas removidas (Silva 2011 "conservação"; Wang 2020 com DOI -7 inexistente) e duplicata reconciliada (Araujo 2025). Fichas preservadas em backup privado. Ver log de correção.
+### F. Física e dinâmica das estruturas
 
-3. **"Bambu sustentável" versus passivos do processamento.** A [ACV de Araujo et al. (2025)](ficha-acv-bambu-unesp-araujo2025.md), aplicada a uma unidade artesanal de Rio Branco-AC (berço ao portão, 1 kg de colmo tratado), estima que a toxicidade carcinogênica humana representou cerca de **93% do impacto potencial** (efluentes borados e resíduos químicos descartados no solo) e que resíduos contaminados de aparas e colmos descartados responderam por **91% do impacto total** do sistema, com cerca de **10% da solução de banho químico lixiviada** por falta de piso impermeável. A ficha adverte que os valores descrevem o modelo e a unidade estudados — mas a controvérsia é real: a rotulagem automática de "verde" para o bambu não encontra respaldo documental na gaveta sem auditoria do processo de tratamento.
+**Amortecimento (ξ).** Fração da energia de vibração dissipada em cada ciclo. Unidade: percentual. Neste corpus:
+1,518% em *D. giganteus*, contra 0,332% do aço na mesma geometria
+(Rosa, 2005, p. 70). Não confundir amortecimento de **material** com amortecimento
+de **estrutura**: numa obra real, ligações e atrito dominam.
 
-4. **Evidência de bancada versus escala industrial.** Densificação, bioconcretos, compósitos e CLB têm resultados promissores em laboratório (Sá 2022; Tarverdi 2024; Gangorra et al. 2024; Santos 2020; Alves 2025), mas nenhuma ficha valida produção contínua ou desempenho em obra de longa duração; as patentes da gaveta são propositivas, e as seções de "alinhamento com a tecnologia do Acervo" presentes em algumas fichas são interpretação autoral, não evidência.
+**Frequência natural (f).** Frequência em que a estrutura vibra livremente. Unidade: Hz (ciclos por segundo). Cai
+quando a estrutura é mais flexível. Neste corpus: 8,0 a 11,25 Hz em segmentos de bambu, contra 20,5 Hz do aço na
+mesma geometria (Rosa, 2005, p. 70).
 
-### Lacunas
+**Modo de vibração.** Forma característica de deformação associada a uma frequência. O 1º modo é a forma mais
+simples (uma curva só); o 2º tem duas curvas, e assim por diante.
 
-1. **Ensaios de campo de longa duração** (intemperismo, fungos, insetos) para tratamentos térmicos e pirolenhosos em bambu — a gaveta só contém ensaios de laboratório ou de curta duração.
-2. **Normas brasileiras específicas** para BaLC, bambu densificado e CLB; regulamentação do PNMCB (Martins 2021; Alves 2025).
-3. **Dados de durabilidade e padronização do CLB** (lacuna declarada em Alves 2025).
-4. **Caracterização mecânica própria de espécies nativas amazônicas** — as fichas usam analogia com *G. angustifolia* e *D. giganteus* (CONTECC 2025).
-5. **ACV de rotas alternativas de tratamento** (Boucherie, pirolenhoso, tratamento térmico) — a própria ACV de Araujo et al. (2025) declara não tê-las avaliado.
-6. **Validação estrutural em escala real** — sísmica (Puma Alvarez 2014, escala 1:20), protensão (patente UFMG), reticuladas (Ruggiero 2021, simulação).
-7. **Economia da cadeia** — as estimativas de oferta e valor de mercado (Louredo 2025) não têm auditoria independente na gaveta.
+**Módulo dinâmico (E_din).** Módulo de elasticidade obtido por vibração, não por ensaio estático. Costuma ser
+maior que o estático, porque a vibração é rápida demais para a fluência atuar. Neste corpus: razão E_din/E_est de
+0,91 a 1,15 (Rosa, 2005, p. 71).
 
----
+**Deriva (drift).** Deslocamento horizontal relativo entre dois pavimentos consecutivos, dividido pela altura do
+pavimento. Adimensional, expressa em "por mil". É o critério de desempenho sísmico mais usado. Neste corpus:
+7,6 por mil num modelo misto bambu-concreto — admissível para bambu ou madeira (limite de 10 por mil), acima do limite de 7 por mil para concreto armado na norma peruana que o autor adota (Alvarez, 2014, p. 110; PDF p. 12).
 
-## 10. Síntese e inserção no Acervo
+**Distorção de pavimento.** A deriva propriamente dita. Medir "deslocamento relativo" e converter por cálculo é
+diferente de medir distorção diretamente, e a diferença importa quando o resultado fica perto do limite.
 
-O conjunto documental sustenta três constatações fortes. **Primeira:** o tratamento térmico é a rota de preservação mais bem documentada da gaveta — múltiplas fichas independentes (Costa 2015; Wang et al. 2020; Oliveira et al. 2025; Shangguan et al. 2016) convergem para uma janela operacional em que estabilidade dimensional e durabilidade melhoram sem perda mecânica relevante, e para a existência de um limite de severidade além do qual o material degrada. **Segunda:** a transformação industrial (densificação, laminados, painéis, CLB) tem evidência de bancada promissora — com números expressivos, como MOR de ~312 MPa no densificado de Sá (2022) e 239,24 MPa no painel de Tarverdi (2024) —, mas esbarra em barreiras normativas e de escala no Brasil documentadas por Martins (2021) e Alves (2025). **Terceira:** a durabilidade em obra depende tanto do tratamento quanto do projeto, do controle de umidade e da manutenção (Bussinger 2024; Afonso 2025).
+**Mesa vibratória.** Equipamento que submete o modelo a acelerações de terremoto, medindo a resposta real. Neste corpus há **um** ensaio em mesa: modelo
+**1:20**, misto de bambu e concreto, sob simulador unidirecional (PUMA, 2014). Nenhum em escala real, e
+nenhum de bambu laminado colado.
 
-O conjunto também impõe duas constatações honestas. O pirolenhoso permanece evidência laboratorial **inconclusiva quanto à conformidade normativa**: a gaveta registra ausência de diferença estatística no único ensaio controlado em bambu (Silva 2011), resultado inconclusivo em solo (Matsuoka & Beraldo 2014) e reprovação pelo único critério normativo aplicado (Laroque 2022, em pinus). E a "sustentabilidade" do bambu **não é automática**: a ACV da cadeia artesanal amazônica (Araujo et al. 2025) localiza o impacto dominante no descarte de efluentes borados, o que tensiona qualquer narrativa de material "verde" por natureza.
+### G. Preservação, durabilidade e ciclo de vida
 
-No Acervo, o eixo alimenta diretamente a síntese crítica dos Cadernos de Revisão Ecológica e Soberania Tecnológica — [Caderno 1 (preservação sob perspectiva socioecológica)](../visao-do-autor/caderno-01-preservacao-socioecologica-bambu.md), [Caderno 2 (do colmo condicionado ao componente protegido)](../visao-do-autor/caderno-02-colmo-condicionado-componente-protegido.md) e [Caderno 4 (do protótipo à conformidade)](../visao-do-autor/caderno-04-prototipo-conformidade-normas-ensaios.md) —, com a separação de papéis que o Acervo exige: as fichas fornecem evidência atribuída; as seções de alinhamento tecnológico e os cadernos são proposição autoral. **Interpretação curatorial:** com a reconciliação de registros concluída (2026-08-01, ver seção 8), os próximos passos naturais da gaveta são (i) converter este estado da arte em Mapa de Evidências, Mapa de Lacunas e Agenda de Pesquisa; e (ii) priorizar a aquisição de fontes que cubram ensaios de campo de longa duração e caracterização de espécies nativas amazônicas, as duas lacunas mais custosas para o eixo.
+**Preservativo hidrossolúvel.** Produto aplicado em solução aquosa que penetra o colmo e torna o material
+resistente a insetos e fungos. Os sais de boro (ácido bórico + bórax) são os mais usados em bambu
+(Botero Cortés, 2006, pp. 30–60).
 
----
+**Retenção (de preservativo).** Massa de preservativo que fica no material por unidade de volume, em kg/m³.
+Define a proteção: não basta "tratar", é preciso reter o suficiente.
 
-## Referências das fichas utilizadas
+**Cura na moita.** Método em que o colmo é cortado deitado e deixado na própria touceira, ainda com as folhas,
+para que a seiva evapore lentamente. O manual de 1981 recomenda no mínimo **4 semanas** e o declara o melhor
+método "por não manchar o colmo" (Hidalgo López, 1981, p. 8).
 
-As fichas citadas neste estado da arte são documentos do próprio Acervo, localizados na mesma gaveta:
+**Três causas de deterioração.** Besouro (broca), cupim e fungo, nesta ordem de importância no ambiente tropical
+(Kaminski, 2016, p. 7).
 
-- [Adier et al. (2023) — propriedades, tratamento e normas do bambu](adier-2023-propriedades-tratamento-bambu.md)
-- [Alves (2025) — bambu engenheirado estrutural e CLB](alves-2025-bambu-engenheirado-clb.md)
-- [Araujo et al. (2025) — ACV do bambu artesanal no Acre](ficha-acv-bambu-unesp-araujo2025.md)
-- [BJB — coleobrocas em Bambusa sp. (2023)](bjb-2023-coleobrocas-bambusa-amazonia-meridional.md)
-- [BJB — potencial antimicrobiano de Guadua nativa (2023)](bjb-2023-antimicrobiano-guadua-amazonia.md)
-- [Bussinger (2024) — sistemas estruturais contemporâneos](bussinger-2024-bambu-sistemas-estruturais.md)
-- [CERNE — minijardim clonal de Bambusa vulgaris (2021)](cerne-2021-minijardim-clonal-bambusa-vulgaris.md)
-- [China — revisão de conexões para bambu roliço (2019)](china-bamboo-connections-review-2019.md)
-- [Chung e Wang (2017) — descasque e vapor](chung-wang-2017-peeling-steam-bamboo.md)
-- [CONTECC — espécies nativas da Amazônia na construção (2025)](contecc-2025-especies-nativas-amazonia-construcao.md)
-- [CONTECC — patologias do Quiosque do Coco, Rio Branco-AC (2025)](contecc-2025-patologias-quiosque-coco-rio-branco.md)
-- [Cordero (1990) — casa de painéis de bambu-argamassa](cordero-1990-casa-paineis-bambu-argamassa.md)
-- [Costa (2015) — tratamento térmico de D. asper para BLC](costa-2015-tratamento-termico-dendrocalamus.md)
-- [Embrapa — produção de extrato pirolenhoso (2007)](embrapa-2007-extrato-pirolenhoso.md)
-- [Ficha — ACV do bambu artesanal (UNESP/Araujo 2025)](ficha-acv-bambu-unesp-araujo2025.md)
-- [Ficha — desempenho sísmico de estrutura mista bambu-concreto (2014)](ficha-desempenho-sismico-bambu-concreto-puma-2014.md)
-- [Ficha — efeito da umidade na tração da Guadua (2014)](ficha-efecto-humedad-guadua-gutierrez-2014.md)
-- [Ficha — tratamento térmico de bamboo scrimber (2016)](ficha-effects-heat-treatment-bamboo-scrimber.md)
-- [Ficha — tratamento térmico em PDMS (2020)](ficha-heat-treatment-pdms-bamboo.md)
-- [Ficha — vapor saturado em alta temperatura no bambu moso (2020)](ficha-high-temperature-saturated-steam-moso-bamboo.md)
-- [Ficha — fogão foguete avaliado por CFD (2023)](ficha-rocket-stove-cfd.md)
-- [Gauss (2020) — tratamento preservativo e modificação química](gauss-2020-tratamento-preservativo-modificacao-quimica.md)
-- [Gauss (2023) — palestra sobre tratamentos para bambu](gauss-2023-tratamentos-bambu-palestra.md)
-- [Godoy Júnior (2024) — pré-tratamento alcalino e densificação](godoy-junior-2024-pretratamento-alcalino-densificacao.md)
-- [INBAR — Bamboo and Rattan Update v. 6, n. 2 (2025)](inbar-bru-v6n2-2025.md)
-- [Laroque (2022) — líquido pirolenhoso em Pinus elliottii](laroque-2022-liquido-pirolenhoso-pinus.md)
-- [Lima (2019) — bambus nativos, cadeia produtiva e conservação](lima-2019-bambus-nativos-cadeia-conservacao.md)
-- [Louredo et al. (2025) — bambu como matéria-prima para o mercado brasileiro](louredo-2025-bambu-materia-prima-mercado-brasileiro.md)
-- [Marçal (2018) — normas internacionais para bambu-colmo](marcal-2018-normas-internacionais-bambu.md)
-- [Martins (2021) — industrialização do bambu laminado colado](martins-2021-industrializacao-bambu-laminado.md)
-- [Martins (2017) — licor pirolenhoso antifúngico in vitro](martins-2017-licor-pirolenhoso-antifungico.md)
-- [Mendonça (2018) — substituição do cimento por cinzas de bambu](mendonca-2018-substituicao-cimento-cinzas-bambu.md)
-- [Moreira e Silva (2022) — patente de bambu protendido (UFMG)](moreira-silva-2022-bambu-protendido.md)
-- [Neotropical — revisão de bambus lenhosos para bioprodutos (2024)](neotropical-bamboo-review-2024.md)
-- [NSR-10, Título G — madeira e guadua (2010)](nsr10-titulo-g-guadua.md)
-- [Oliveira et al. (2025) — tratamentos térmicos e durabilidade](oliveira-2025-tratamentos-termicos-durabilidade.md)
-- [Pandoli, Ghavami e Sá (2023) — patente do microrreator capilar](pandoli-ghavami-sa-2023-microrreator-bambu.md)
-- [Pena (2013) — coleópteros associados a Banisteriopsis caapi](pena-2013-coleopteros-banisteriopsis.md)
-- [Pimentel (s.d.) — tratamento bi-óleo aplicado ao bambu](pimentel-tratamento-bi-oleo-bambu.md)
-- [Reghin Filho (2018) — bambu laminado colado no Noroeste do Paraná](reghin-2018-bambu-laminado-colado.md)
-- [Resenha — Beraldo e Matsuoka, ácido pirolenhoso em taliscas (2014)](resenha-beraldo-bambu-pirolenhoso.md)
-- [Revista Bambu — RBB, n. 3 (2022)](revista-bambu-rbb-2022.md)
-- [RMAT — bioconcretos de bambu com partículas finas (2024)](rmat-2024-bioconcreto-particulas-bambu.md)
-- [Ruggiero (2021) — estruturas reticuladas de bambu laminado](ruggiero-2021-estruturas-reticuladas-bambu-laminado.md)
-- [Rusch et al. (2019) — painéis laminados de bambu](rusch-2019-paineis-bambu-laminado.md)
-- [Sá (2022) — densificação de Dendrocalamus asper](sa-2022-densificacao-dendrocalamus-asper.md)
-- [Santos (2024) — poética da narrativa tectônica com bambu](santos-2024-poetica-narrativa-tectonica-bambu.md)
-- [Santos (2023) — polpa celulósica de espécies de bambu](santos-2023-polpa-celulosica-bambu.md)
-- [Santos (2020) — compósito com fibras de bambu e resíduos industriais](santos-2020-composito-bambu-residuos-industriais.md)
-- [Silva (2011) — tratamento de bambu com ácido pirolenhoso contra brocas](silva-2011-tratamento-pirolenhoso-bambu.md)
-- [Silveira (2015) — controle de Dinoderus minutus](silveira-2015-controle-dinoderus.md)
-- [Tarverdi (2024) — painéis de bambu achatado-densificado colado](tarverdi-2024-paineis-bambu-achatado-colado.md)
-- [Wang et al. (2020) — tratamento térmico a vapor saturado em bambu](ficha-high-temperature-saturated-steam-moso-bamboo.md)
+**Limiar de podridão.** Teor de umidade acima do qual o fungo sobrevive e ataca: **20%**
+(Kaminski, 2016, p. 7). É o argumento de todo detalhe que mantém o colmo seco.
 
-> **Nota metodológica:** este documento é uma síntese curatorial de fontes já fichadas. Números, citações e interpretações são atribuídos às respectivas fichas-fonte, todas com fonte integral conferida e em estado `em-revisao-documental`. Patentes, normas, revistas, circulares e palestras não entram na contagem científica; simulação, ensaio laboratorial e relato de experiência são evidências de naturezas diferentes; e nenhum estado documental equivale a validação experimental pelo Acervo. As duplicidades e divergências de registro apontadas em versões anteriores foram resolvidas em 2026-08-01 (ver seção 8).
+**Análise de ciclo de vida (ACV).** Contagem dos impactos ambientais de um produto desde a extração até o descarte.
+Não é medida de material, é medida de processo, e nenhuma das 100 obras custodiadas deste corpus a realiza.
 
----
+### H. Manejo e obtenção
 
-## Relação com a agenda autoral
+**Idade de corte.** Idade em que o colmo tem a maturidade certa para uso estrutural. Abaixo dela, o colmo ainda não
+fechou as fibras; acima, começa a ficar quebradiço. Neste corpus: **4 a 6 anos**, com maturidade entre 4 e 5
+(Botero Cortés, 2006, p. 25). O manual de 1981 exige 3 anos ou mais para estrutura
+permanente (Hidalgo López, 1981, p. 7).
 
-As convergências, controvérsias e lacunas deste Estado da Arte dialogam com os Cadernos de Revisão Ecológica e Soberania Tecnológica e com outros instrumentos autorais de Fabio Takwara.
+**Produtividade do guadual.** Número de colmos que uma touceira produz por hectare por ano. Neste corpus: 1.200 a
+1.350 colmos/ha/ano para *G. angustifolia* (Botero Cortés, 2006, p. 25).
 
-Esses documentos formulam hipóteses, arquiteturas de investigação, critérios de decisão e agendas experimentais. Não constituem evidência independente de desempenho das tecnologias propostas e não entram na contagem de estudos que sustentam as conclusões deste Estado da Arte.
+**Entresaca.** Corte seletivo de parte dos colmos, preservando a touceira. Neste corpus: no máximo 50% dos colmos
+comerciais, a cada 12 a 18 meses (Botero Cortés, 2006, p. 25).
 
-A relação entre evidência externa e formulação autoral encontra-se registrada na [Matriz de Rastreabilidade](00-matriz-rastreabilidade-evidencia-agenda-autoral.md).
+**Fissura longitudinal.** Trinca que corre ao longo das fibras do colmo, típica de furos e de secagem rápida. É o defeito que mais compromete ligações: retira 70% a 75% do torque de uma seção
+(Kravtsova, 2011, p. 83–89).
 
-## Fontes externas que sustentam a síntese evidencial
+**Conicidade.** Redução gradual do diâmetro do colmo ao longo do comprimento. A norma equatoriana tabela desvio
+máximo de conicidade por trecho (Morán Ubidia, 2016, p. 41).
 
-As fontes externas que sustentam a síntese evidencial estão listadas na seção "Referências das fichas utilizadas" acima — artigos científicos, teses, dissertações, relatórios técnicos, normas, patentes, documentos institucionais e fontes históricas fichadas no eixo.
+### I. Produtos engenheirados, colunas e dinâmica
 
-## Corpus autoral relacionado
+**Lâmina.** Tira retangular cortada do colmo no sentido do comprimento das fibras, que é depois colada para formar painel, piso ou viga. Unidade de espessura: mm.
 
-Relações registradas na [Matriz de Rastreabilidade](00-matriz-rastreabilidade-evidencia-agenda-autoral.md) (coluna "Caderno relacionado" e fonte "Anexo 1"). Seguindo a regra de seleção do eixo, listam-se apenas os instrumentos com relação mapeada na matriz:
+**Ripa.** Tira mais larga e mais curta que a lâmina, cortada do colmo e usada em vigas mistas ou em painéis, muitas vezes colada em camadas. Unidade: mm.
 
-- [Caderno 1 — Preservação do bambu sob perspectiva socioecológica](../visao-do-autor/caderno-01-preservacao-socioecologica-bambu.md) (H-BAM-002, 005, 007, 008, 009, 010, 011, 024) — preservação, tratamentos
-- [Caderno 2 — Do colmo condicionado ao componente protegido](../visao-do-autor/caderno-02-colmo-condicionado-componente-protegido.md) (H-BAM-001, 002, 003, 004, 005, 011, 018, 028) — interfaces, PU vegetal, preenchimento
-- [Caderno 3 — Do componente à capacidade produtiva territorial](../visao-do-autor/caderno-03-capacidade-produtiva-territorial.md) (H-BAM-012, 013, 014, 015, 016, 020, 025, 027) — produção, OPEX, cadeia
-- [Caderno 4 — Do protótipo à conformidade](../visao-do-autor/caderno-04-prototipo-conformidade-normas-ensaios.md) (H-BAM-004, 005, 016, 017, 018, 026) — normas, ensaios, liberação
-- [Caderno 5 — Do componente conforme ao habitar](../visao-do-autor/caderno-05-do-componente-ao-habitar.md) (H-BAM-019, 027) — conexão pontual com habitação (H-BAM-019) e viabilidade econômica (H-BAM-027)
-- [Caderno 6 — Biochar de biomassa e uso em cascata do bambu](../visao-do-autor/caderno-06-biochar-pirolise-uso-cascata.md) (H-BAM-006, 021, 022, 025, 027, 029) — pirólise, resíduos
-- [Caderno 7 — O ciclo que não termina no descarte](../visao-do-autor/caderno-07-ciclo-fechado-crise-planetaria.md) (H-BAM-001, 006, 013, 018, 022, 023, 030) — integração sistêmica
-- [Anexo 1 — Matriz de viabilidade econômica e continuidade territorial](../visao-do-autor/anexo-01-viabilidade-economica-territorial.md) (H-BAM-027; portão de evidência econômica, também referido em H-BAM-012)
+**LBL e SBL.** Siglas inglesas para *laminated bamboo lumber* (bambu laminado em ripas) e *strand bamboo lumber* (bambu em feixes ou tiras longas prensados em placa). Entram como produto de painel. Unidade: MPa (resistência), kg/m³ (densidade).
 
-> **Nota de advertência:** Os Cadernos e o Anexo não foram contabilizados como evidência independente nas contagens deste Estado da Arte (a síntese utiliza exclusivamente as fichas externas do eixo). O DOI de cada depósito é identificador persistente, não indicador de força científica.
+**Scrimber (painel reconstituído).** Painel feito de feixes de fibra de bambu amolecidos e prensados com resina, em vez de lâminas. A diferença de custo é grande: a área de superfície a colar dos feixes fissurados é 6 a 10 vezes a do laminado, e a resina é o que encarece (Khajouei-Nezhad, 2023, p. 1, 5). Neste corpus: densidade de 0,78 a 1,00 g/cm³ e MOR de 49,19 a 113,15 N/mm² conforme a pressão de prensagem (Dhyani, 2025, p. 4–5).
+
+**Área específica.** Superfície de colagem por volume de material, que diz quanto adesivo o produto vai consumir. Unidade: m²/m³. Neste corpus: 421 m²/m³ nas ripas sem trinca e 1.708 m²/m³ nos feixes fissurados do scrimber (Khajouei-Nezhad, 2023, p. 1, 5).
+
+**Pele externa (casca).** A camada mais externa do colmo, mais densa e mais rica em sílica. Na densificação, mantê-la na face comprimida eleva o MOR de 40 % a 86 % em relação ao densificado sem pele de (Sá, 2023, p. 1, 5).
+
+**Painel-sanduíche.** Painel feito de duas faces rígidas com um núcleo leve entre elas. No corpus, anéis de bambu entre chapas de alumínio com poliuretano. Unidade: N (carga máxima), MPa (resistência), GPa (módulo). Neste corpus: a carga máxima do núcleo compactado cai de 2.228 N para 1.112 N depois de 30 dias a 100 % de umidade (Napolitano, 2024, p. 6–8).
+
+**Coluna excêntrica.** Coluna em que a carga não passa pelo centro da seção; o efeito da excentricidade soma-se ao da esbeltez. Unidade: kN (capacidade). Neste corpus: capacidade de 35,04 kN (50 × 50 × 300 mm) a 4,06 kN (25 × 25 × 600 mm; Manggapis, 2026, p. 10).
+
+**Efeito de tamanho.** Queda da resistência medida conforme o corpo de prova cresce, por causa de defeitos e da probabilidade de encontrar um ponto fraco. Unidade: MPa. Neste corpus: o scrimber cai de 91,7 MPa em corpo de 20 × 20 mm para 67,4 MPa em 140 × 140 mm, −26 % (Goonewardena, 2024, p. 9–11).
+
+**Frequência modal.** Frequência natural de vibração da estrutura em cada modo (o primeiro é o fundamental). Unidade: Hz, ou período em segundos. Neste corpus: o modelo equivalente da norma erra **55,30 %** no primeiro modo de uma haste afunilada engastada na base e livre no topo (Fabiani, 2026, p. 6).
+
+**Ovalidade.** O quanto a seção do colmo foge de ser um círculo perfeito, em porcentagem. Unidade: %. Neste corpus: média de 3,884 % na base externa e 3,509 % no topo externo (Fritz, 2024, p. 8–9).
+
+**Pré-deflexão.** Curvatura inicial que o colmo já tem antes de qualquer carga; é ela que explica boa parte do erro da fórmula de Euler. Unidade: mm. Neste corpus: 3,5 mm de desvio em quatro eixos num colmo de 36 mm de diâmetro (Sánchez Cruz, 2002, p. 92).
+
+**Flexão perpendicular à fibra.** Flexão que atravessa as fibras (o que acontece no apoio de uma viga sobre outra), e não ao longo delas. Unidade: MPa. Neste corpus: o nó é **2,6 vezes** mais resistente que o entrenó nesse modo (Hindman, 2024, p. 6).
+
+**Maturidade anatômica do colmo.** Critério histológico — células dos feixes vasculares completamente preenchidas por fibras — para saber se o colmo colhido está maduro. Neste corpus: **60 %** das amostras examinadas eram de colmos imaturos (Cerrón-Oyague, 2025, p. 5).
+
+**Fibrila.** A fibra elementar que compõe o feixe de fibra da parede do colmo. Unidade: MPa (tração). Neste corpus: 11,3 MPa (seção externa, com nó) a 3,89 MPa (seção interna, sem nó; Sarmah, 2025, p. 4–5).
+
+## PARTE III. Bibliografia (ABNT NBR 6023:2018)
+
+> **Como ler esta lista.** 102 entradas, em ordem alfabética pelo primeiro elemento (autor pessoal quando há;
+> entidade quando a obra é institucional). Ao fim de cada uma vem a **marca de conferência**:
+> `PASS`: a ficha se comprovou no original; `REVISAO`: a fonte confere, mas uma afirmação específica precisa de
+> ajuste; `ÁREA VIZINHA`: a obra é de área próxima e só sustenta o que este texto declara expressamente. As
+> 48 entradas de *Advances in Bamboo Science* trazem `[PASS · auditoria Teco r1–r4]` (sem ressalva) ou
+> `[PASS · auditoria Teco r1–r4, com ressalva]` (com ressalva anotada na ficha) e seguem a ABNT para
+> artigo periódico: autor, título, **v.** (volume do fascículo), **n.** (número do artigo — a coleção não
+> numera fascículos nem páginas por fascículo, numera cada artigo), ano, nome da revista, **ISSN 2773-1391**
+> e **DOI**. Não há ISBN: é periódico, não livro.
+> Nenhuma entrada está em `FAIL`. Duas delas,
+> Zhu & Lv (2012) e Vengala & Rao (2020), são **externas**: achadas por busca, resumo lido, fonte **não
+> custodiada**, e por isso entram sem marca de conferência.
+>
+> **Sobre as lacunas.** Há cinco entradas com campos incompletos, marcados por `[S.l.]`, `[s.n.]` ou a ausência de
+> volume e página. Não são falhas de estilo: são lacunas reais de conferência: o exemplar custodiado não traz, na
+> primeira página, o dado que falta. Estão listadas ao fim e precisam ser fechadas antes de qualquer publicação
+> fora do acervo.
+
+### Obras citadas
+
+ALVES, Larissa Fé. **Bambu engenheirado estrutural, caracterização da indústria global e uma revisão sobre o cross-laminated bamboo (CLB)**. 2025. Dissertação (Mestrado em Engenharia Civil) — UFSCar, São Carlos. Registro 20.500.14289/21502. [PASS]
+
+AMARAL, LEO MAIA DO; RODRIGUES, CONRADO DE SOUZA; POGGIALI, FLÁVIA SPITALE JACQUES. **Assessment of physical, mechanical, and chemical properties of Dendrocalamus asper bamboo after application of wetting and drying cycles**. v. 2, n. 100014, 2023. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2022.100014. [PASS · auditoria Teco r1–r4]
+
+ATOYEBI, OLUMOYEWA D.; KOLAJO, OLUWAFEMI O.; ALADEGBOYE, OLUWASEGUN J.; et al.. **Durability and strength sustainability assessment of rockwool-bamboo reinforced ceiling boards**. v. 5, n. 100046, 2023. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2023.100046. [PASS · auditoria Teco r1–r4, com ressalva]
+
+AWOTWE-MENSAH, MICHAEL; MITCHUAL, STEPHEN JOBSON; APPIAH-KUBI, EMMANUEL; et al.. **Assessment of the drying behaviour of young and mature Bambusa vulgaris from Ghana**. v. 5, n. 100044, 2023. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2023.100044. [PASS · auditoria Teco r1–r4]
+
+AZADEH, Arash. **Influence of heat on physical and mechanical properties of Dendrocalamus giganteus bamboo**. 2018. Tese (Doutorado em Engenharia Civil) — Pontifícia Universidade Católica do Rio de Janeiro, Rio de Janeiro. [PASS]
+
+BARRILE, VINCENZO; GENOVESE, EMANUELA. **Bamboo structures: Innovative methods and applications for structural health monitoring and dissemination**. v. 7, n. 100079, 2024. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2024.100079. [PASS · auditoria Teco r1–r4]
+
+BORUAH, RADHA PALPI; MOHANADHAS, BERLIN; KAMALANATHAN, JAYAKESH. **A comparative study of the shear strength of a poorly graded soil using Bacillus subtilis, vetiver fibre and bamboo fibre**. v. 11, n. 100146, 2025. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2025.100146. [PASS · auditoria Teco r1–r4]
+
+BOTERO CORTÉS, Luis Fernando. **Manual de industrialización del bambú**: guía técnica para la producción de
+latillas, tableros y elementos laminados de *Guadua angustifolia*. Armenia, Colômbia: [s.n.], 2006. [PASS]
+
+BUSSINGER, Brianna Catharina. **Bambu: sistemas estruturais contemporâneos na prática arquitetônica**. 2024. Dissertação (Mestrado em Arquitetura e Urbanismo) — FAU-USP, São Paulo. DOI 10.11606/D.16.2024.tde-21012025-125540. [PASS]
+
+CERRÓN-OYAGUE, TANIA; RUIZ-SANCHEZ, EDUARDO; TORRES-ZULES, GONZALO; et al.. **Anatomy of the culm of Dendrocalamus asper (Bambusoideae: Bambuseae) to determine its mature status: Case study of its use in construction**. v. 11, n. 100155, 2025. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2025.100155. [PASS · auditoria Teco r1–r4]
+
+CHUKWUNEKE, J.L.; DIGITEMIE, I.E.; ACHEBE, C.H.; et al.. **Enhancing mechanical, structural and wear properties of Al-Mg-Si-Ni-based biocomposites: Additives of hybrid high-temperature materials and bamboo leaf particulates**. v. 12, n. 100185, 2025. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2025.100185. [PASS · auditoria Teco r1–r4]
+
+CONSÓRCIO TECNOLÓGICO DO ACRE (CONTECC). **Espécies nativas de bambu da Amazônia para a construção civil**:
+revisão técnica. Rio Branco: CONTECC, 2025. [PASS]
+
+CONSÓRCIO TECNOLÓGICO DO ACRE (CONTECC). **Patologias em quiosque público com cobertura de bambu após onze anos de
+serviço**: laudo técnico. Rio Branco: CONTECC, 2025. [PASS]
+
+CORDERO, Rubens. **Casas de painéis de bambu-argamassa para habitação de baixa renda**: estudo experimental de
+tratamentos. 1990. Dissertação (Mestrado em Engenharia Civil) — Escola Politécnica, Universidade de São Paulo,
+São Paulo, 1990. [PASS]
+
+DAVOR, WONDER SALAMI; DAMOAH, LUCAS NANA WIREDU; AGYEI-TUFFOUR, BENJAMIN. **Bamboo as a sustainable alternative construction material: A review**. v. 15, n. 100243, 2026. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2026.100243. [PASS · auditoria Teco r1–r4]
+
+DE SÁ, A. D.; KADIVAR, M.; BARBIRATO, G. H. A.; et al.. **Influence of the outer skin on the flexural properties and thermal conductivity of densified Dendrocalamus asper bamboo**. v. 5, n. 100041, 2023. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2023.100041. [PASS · auditoria Teco r1–r4]
+
+DHYANI, NIRMAL; KHALI, DWARIKA PRASAD; RAWAT, RAKESH SINGH. **Physical and mechanical properties of bamboo reconstituted destructured boards/scrimbers prepared from Bambusa nutans Wall. ex Munro using phenol formaldehyde (PF) adhesive**. v. 10, n. 100136, 2025. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2025.100136. [PASS · auditoria Teco r1–r4]
+
+DRUMOND, Patrícia Maria; WIEDMAN, Guilherme (org.). **Bambus no Brasil**: da biologia à tecnologia. Brasília:
+Embrapa; Instituto Ciência Hoje; MCTIC, 2017. 659 p. Publicação integrante do **Memorando de Entendimento
+Brasil–China de 2011** (MCTI × MOST), **Projeto 04.15.00.008**, executoras Embrapa e *Chinese Academy of Forestry*,
+coordenação Embrapa Acre (PDF p. 4 e 7). **Coletânea de capítulos, não revisão**: citar por capítulo.
+[PASS · custodiado na cópia da Infoteca-e, idêntica à que já existia no acervo local]
+
+FABIANI, MARCO; TOMBARI, ALESSANDRO; BIONDI, SAMUELE. **Influence of tapered geometry on modal frequencies of bamboo frames**. v. 15, n. 100235, 2026. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2026.100235. [PASS · auditoria Teco r1–r4]
+
+FRANCK, PASCAL; BLETZ-MÜHLDORFER, OLIVER; WEIL, MICHAEL; et al.. **Teaching students about sustainable construction dealing with bamboo building and trial investigations on mechanical properties of the bamboo culms**. v. 7, n. 100086, 2024. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2024.100086. [PASS · auditoria Teco r1–r4, com ressalva]
+
+FRITZ, HENRIEKE; KRAUS, MATTHIAS. **Natural geometrical variations of Italian Phyllostachys edulis bamboo culms for construction purposes**. v. 9, n. 100116, 2024. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2024.100116. [PASS · auditoria Teco r1–r4]
+
+FUQAHA, SAMEH; ZAKI, AHMAD; NUGROHO, GUNTUR. **A hybrid IVIF-MDL-MARCOS framework for sustainable selection of bamboo composites in green construction**. v. 13, n. 100213, 2025. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2025.100213. [PASS · auditoria Teco r1–r4]
+
+GHANEM, Khalil. **Bamboo connections**. [S.l.]: INBAR Technical Series, 2002. Tradução do acervo. [REVISAO]
+
+GHAVAMI, Khosrow; MARINHO, Albanise Barbosa. Propriedades geométricas e mecânicas de colmos dos bambus. In:
+GHAVAMI, Khosrow (org.). **Construções com bambu**: manual técnico. Rio de Janeiro: PUC-Rio, 2003. cap. 1.
+[PASS]
+
+GHIMIRE, PRAMOD; LAMICHHANE, UCHITA. **Importance of bamboo for immediate earthquake recovery: A study from Nepal**. v. 6, n. 100059, 2024. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2024.100059. [PASS · auditoria Teco r1–r4]
+
+GODOY JÚNIOR, José Almir de. **Pré-tratamento alcalino para densificação de bambu**: efeitos sobre a tensão de
+prensagem e as propriedades mecânicas. 2024. Dissertação (Mestrado em Engenharia de Materiais) — Universidade
+Estadual Paulista, Bauru, 2024. [REVISAO]
+
+GOONEWARDENA, JANESHKA; SUBHANI, MAHBUBE; REINER, JOHANNES; et al.. **Behaviour of short and long columns made from bamboo scrimber subjected to uniaxial compression**. v. 7, n. 100082, 2024. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2024.100082. [PASS · auditoria Teco r1–r4, com ressalva]
+
+GUTIÉRREZ-GONZÁLEZ, Mateo; TAKEUCHI-TAMAYO, Caori Patricia. Efecto de la humedad en las propiedades mecánicas de
+la guadua angustifolia. **Revista de Ingeniería**, 2014. [REVISAO]
+
+HARRIES, KENT A.. **Material characterisation of bamboo for glued-laminated products**. v. 3, n. 100023, 2023. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2023.100023. [PASS · auditoria Teco r1–r4]
+
+HIDALGO LÓPEZ, Oscar. **Manual de construcción con bambú**. Bogotá: Estudios Técnicos Colombianos; Centro de
+Investigación de Bambú y Madera, Universidad Nacional de Colombia, 1981. [PASS · conferido por página renderizada,
+porque o OCR do exemplar é incompleto]
+
+HINDMAN, DANIEL; SATIR, ESRA; RARA, ANGELA; et al.. **Evaluation of Tre Gai bamboo (Bambusa spinosa) bending strength perpendicular-to-fibre along the culm length**. v. 7, n. 100066, 2024. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2024.100066. [PASS · auditoria Teco r1–r4]
+
+HONG, Chaokun; LI, Haitao; LORENZO, Rodolfo; WU, Gang; CORBI, Ileana; CORBI, Ottavia; XIONG, Zhenhua; YANG,
+Dong; ZHANG, Huizhong. Review on connections for original bamboo structures. **Journal of Renewable Materials**,
+v. 7, n. 8, p. 713-730, 2019. DOI 10.32604/jrm.2019.07647. [REVISAO]
+
+INSTITUTO NACIONAL DE INVESTIGACIÓN Y CAPACITACIÓN EDUCATIVA INTERNACIONAL (INBAR). **Modelo de transferência de
+tecnologia (TOTEM)**: preservação da seiva. [S.l.]: INBAR, 2001. [REVISAO]
+
+INTERNATIONAL ORGANIZATION FOR STANDARDIZATION. **ISO 22156:2021**: Bamboo structures — Bamboo culms — Structural
+design. Geneva: ISO, 2022. [REVISAO]
+
+INZUNZA-ARAGÓN, INDIRA; AMAYA-GALLARDO, EDMUNDO; LLAVEN-JOSÉ, HÉCTOR DANIEL; et al.. **Estimation of stress–strain curves and elastic modulus of a native Mexican bamboo (Otatea fimbriata Soderstr.)**. v. 14, n. 100222, 2026. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2026.100222. [PASS · auditoria Teco r1–r4]
+
+JACINTO, JHUN M.. **Buckling behaviour of cold-formed steel beam C-lipped sections using Bambusa spinosa Roxb. (Thorny Bamboo) strips as stiffening elements**. v. 11, n. 100168, 2025. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2025.100168. [PASS · auditoria Teco r1–r4]
+
+JIMENEZ JR., JUANITO P.; RAMOS, JAMES EDELBERT C.. **Glue-bond performance of oil-heat-treated bamboo using cold-setting and thermosetting adhesives for engineered bamboo applications**. v. 11, n. 100140, 2025. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2025.100140. [PASS · auditoria Teco r1–r4]
+
+JIYAS, N.; SASIDHARAN, INDU; BINDU KUMAR, K.. **Tensile properties and morphological insights into chemically modified fibres of Pseudoxytenanthera bamboo species as sustainable reinforcements in composites**. v. 5, n. 100050, 2023. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2023.100050. [PASS · auditoria Teco r1–r4]
+
+KALANZI, FRED; MWANJA, CHRISTINE KALEMBE. **Effect of nodal cutting position and plant growth regulator on bud sprouting of Dendrocalamus giganteus Wall. Ex Munro in Uganda**. v. 2, n. 100016, 2023. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2023.100016. [PASS · auditoria Teco r1–r4]
+
+KAMINSKI, Sebastian; LAWRENCE, Andrew; TRUJILLO, David. **Uso estrutural do bambu. Parte 2**: durabilidade e
+preservação. [S.l.]: INBAR, 2016. [PASS]
+
+KELKAR, B. U.; SHUKLA, S. R.; NAGRAIK, P.; et al.. **Structural bamboo composites: A review of processing, factors affecting properties and recent advances**. v. 3, n. 100026, 2023. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2023.100026. [PASS · auditoria Teco r1–r4]
+
+KHAJOUEI-NEZHAD, MOHAMMAD; SEMPLE, KATE; NASIR, VAHID; et al.. **Advances in engineered bamboo processing: Material conversion and structure**. v. 5, n. 100045, 2023. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2023.100045. [PASS · auditoria Teco r1–r4]
+
+KRAUSE, João Queiroz. **Desenvolvimento de elementos especiais de bambu para treliças espaciais**. 2009. Dissertação (Mestrado em Engenharia Civil) — Pontifícia Universidade Católica do Rio de Janeiro, Rio de Janeiro. Orientador: Khosrow Ghavami. [PASS]
+
+KRAUSE, João Queiroz. **Micro e macromecânica de lâminas de bambu Dendrocalamus giganteus**. 2015. Tese (Doutorado em Engenharia Civil) — Pontifícia Universidade Católica do Rio de Janeiro, Rio de Janeiro, 2015. Orientador: Khosrow Ghavami. [PASS]
+
+KRAVTSOVA, Daria. **Estudo experimental de bambu da espécie “Phyllostachys Pubescens” sob torção e flexão**. 2011. Pontifícia Universidade Católica do Rio de Janeiro — Certificação Digital Nº 0912748/CB. [PASS]
+
+KUMAR, SANJIE DUTT A.; MANGGAPIS, FRANKLYN F.; LUCENA, JOE ROBERT PAUL G.; et al.. **Investigation of the flexural capacity of glue-laminated Bambusa spinosa Roxb. beams using an experimental procedure and finite element analysis**. v. 12, n. 100183, 2025. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2025.100183. [PASS · auditoria Teco r1–r4]
+
+KUMAR, SHAILENDRA. **Studies on microwave vacuum drying of round Bambusa tulda**. v. 6, n. 100053, 2024. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2023.100053. [PASS · auditoria Teco r1–r4]
+
+LAO, Hange. **Conexões para estruturas de bambu**. 2021. University College London; IOP Conference Series: Earth and Environmental Science, v. 783, 012028. DOI 10.1088/1755-1315/783/1/012028. [REVISAO · volume e página não conferidos]
+
+LIU, JIAXING; KHAMAKSORN, ACHARA; HANSAPINYO, CHAYANON; et al.. **A knowledge management and innovation diffusion framework for bamboo building design and construction: A systematic literature review**. v. 11, n. 100145, 2025. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2025.100145. [PASS · auditoria Teco r1–r4]
+
+LONGUINHO, Rogério. **Estudo das propriedades mecânicas do bambu**: aplicação a mobiliário de baixo custo. 2006.
+Dissertação (Mestrado) — Universidade Federal do Rio de Janeiro, Rio de Janeiro, 2006. [PASS]
+
+MADDALWAR, SHRIRANG; KUMAR, TINKU; TIJARE, GAYATRI; et al.. **A global perspective on a bioengineering approach to landslide mitigation using bamboo diversity**. v. 8, n. 100093, 2024. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2024.100093. [PASS · auditoria Teco r1–r4]
+
+MANGGAPIS, FRANKLYN; LUCENA, JOE ROBERT PAUL; KUMAR, SANJIE DUTT; et al.. **Influence of slenderness ratio and eccentricity on the load-bearing capacity of laminated bamboo lumber (LBL) columns derived from Bambusa spinosa Roxb**. v. 16, n. 100252, 2026. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2026.100252. [PASS · auditoria Teco r1–r4]
+
+MARÇAL, Vitor Hugo Silva. **Análise comparativa de normas técnicas internacionais para o emprego do bambu-colmo em estruturas prediais**. 2018. Dissertação (Mestrado em Arquitetura e Urbanismo) — UnB, Brasília. [REVISAO]
+
+MARINHO, Nelson P.; [coautoria Embrapa Florestas]; [coautoria IQSC/USP]; [coautoria UTFPR]. Caracterização física e
+térmica de compósito de poliuretano derivado de óleo de mamona associado com partículas de bambu. **Polímeros**,
+v. 23, n. 2, p. 201-205, 2013. DOI 10.1590/S0104-14282013005000007. [PASS]
+
+MARTINS, Rodrigo. **Industrialização do bambu laminado**: rota de sete etapas e aproveitamento de matéria-prima.
+2021. Dissertação (Mestrado em Engenharia Civil) — Universidade Estadual de Campinas, Campinas, 2021. [REVISAO]
+
+MEBRATIE, BERIHUN ABEBAW; AYELE, BEKALU SINTAYEHU; MEKU, ADDISU ALAMIREW. **Investigating the tensile and flexural strength of sunflower oil treated Ethiopian Highland bamboo fibre reinforced polyester composites**. v. 3, n. 100021, 2023. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2023.100021. [PASS · auditoria Teco r1–r4, com ressalva]
+
+MENDONÇA, Maria Cecília de. **Substituição parcial do cimento Portland por cinza de bambu em argamassas**. 2018.
+Dissertação (Mestrado em Engenharia Civil) — Universidade Federal de Viçosa, Viçosa, 2018. [PASS]
+
+MINISTERIO DE DESARROLLO URBANO Y VIVIENDA (Equador). **NEC-SE-GUADÚA**: estructuras de Guadúa (GaK). Quito:
+MIDUVI, 2016. Norma ecuatoriana de la construcción. [PASS]
+
+MONTOYA ARANGO, José Alejandro. **Procesos de secado de la especie de bambú Guadua angustifolia Kunth**. 2006.
+Tese (Doutorado) — Universität Hamburg, Hamburgo, 2006. [PASS]
+
+MOREIRA, Luís Eustáquio. **Resistência mecânica dos bambus**: cinco espécies, ensaio pareado verde e seco ao ar.
+2018. Tese (Doutorado em Engenharia Civil) — Universidade Federal de Minas Gerais, Belo Horizonte, 2018. [PASS]
+
+MOREIRA, Luís Eustáquio; SILVA, Renato. **Viga de bambu protendido com cabos externos**. Brasil: patente, 2022.
+[REVISAO · número do depósito não transcrito]
+
+MOSQUERA G., S.; MARIÑO C., A.; LUNA T., P.. **Influence of dry etching plasma treatment energy on the Young’s modulus and surface appearance of bamboo fibres**. v. 12, n. 100180, 2025. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2025.100180. [PASS · auditoria Teco r1–r4]
+
+MUHTAR. **The use of a bamboo reinforced concrete foundation for a simple environmentally friendly house in Indonesia**. v. 6, n. 100056, 2024. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2024.100056. [PASS · auditoria Teco r1–r4]
+
+MUHTAR; GUNASTI, AMRI; MANGGALA, ADHITYA SURYA; et al.. **Lateral cyclic performance of bamboo reinforced concrete columns with pilecap systems and incorporated rebar strengthening**. v. 13, n. 100198, 2025. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2025.100198. [PASS · auditoria Teco r1–r4]
+
+NACCACHE, Anna Carolina Aiex. **Tratamentos do bambu como reforço em concreto**. Rio de Janeiro: Pontifícia
+Universidade Católica do Rio de Janeiro, Departamento de Engenharia Civil, [s.d.]. Orientador: Khosrow Ghavami.
+13 p. [PASS · fonte custodiada; mede absorção de água, não aderência]
+
+NAPOLITANO, FLÁVIO; DOS SANTOS, JÚLIO CESAR; DA SILVA, RODRIGO JOSÉ; et al.. **Moisture ageing effects on the mechanical performance of eco-friendly sandwich panels made of aluminium skins, bamboo ring core and bio-based adhesives**. v. 9, n. 100115, 2024. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2024.100115. [PASS · auditoria Teco r1–r4]
+
+NAVARRO, Sandra. **Bambu: material de alta tecnologia para reforço de concreto**. 2011. Tese (Doutorado em
+Engenharia Civil) — Pontifícia Universidade Católica do Rio de Janeiro, Rio de Janeiro, 2011. Orientador:
+Khosrow Ghavami. [PASS]
+
+NISHA, S. A.; SANTHOSHKUMAR, R.. **Effect of growth parameters on fibre traits of Ochlandra wightii (Munro) C.E.C. Fisch.: Variation with age of culms, height of culms and wall layers of culms**. v. 12, n. 100187, 2025. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2025.100187. [PASS · auditoria Teco r1–r4]
+
+PANMEI, LUMGAILU; SELVAN, THIRU; DURAI, JAYARAMAN; et al.. **Ecological restoration of fragile Eastern Himalayan landscapes through bamboo bioengineering**. v. 13, n. 100203, 2025. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2025.100203. [PASS · auditoria Teco r1–r4]
+
+PEREIRA, Marco Antonio dos Reis. **Projeto Bambu — introdução de espécies, manejo, caracterização e aplicações**. 2012. Livre-Docência — Unesp/Bauru. [REVISAO]
+
+PUMA ALVAREZ, Eduardo. **Desempenho sísmico de sistema misto bambu-concreto armado**. 2014. Dissertação
+(Mestrado em Engenharia Civil) — Pontifícia Universidade Católica do Rio de Janeiro, Rio de Janeiro, 2014.
+[REVISAO]
+
+RANJAN, MANISH; KUSHWAHA, PRADEEP KR.; NANDANWAR, ANAND; et al.. **Development of bamboo reinforced cement bonded particle board**. v. 8, n. 100095, 2024. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2024.100095. [PASS · auditoria Teco r1–r4]
+
+REDDY, P. MAHESWAR; SEN, TARA; PAL, JOYANTA. **Comprehensive characterization of Bengal bamboo (Bambusa tulda Roxb.) for advanced material applications: Physical, mechanical, thermal and microstructural insights**. v. 13, n. 100214, 2025. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2025.100214. [PASS · auditoria Teco r1–r4]
+
+REGHIN, Fernando. **Bambu laminado colado com poliuretano de mamona**: densidade e resistência à compressão. 2018.
+Dissertação (Mestrado em Engenharia Civil) — Universidade Estadual Paulista, Bauru, 2018. [REVISAO]
+
+RINCÓN, Juan Pablo; CHOQUE, Bregy. Caracterización mecánica comparativa de la Guadua angustifolia en seis
+localidades. 2025. [PASS · veículo não conferido]
+
+RIVERA-SEGURA, RAQUEL; MOYA, RÓGER; GAITÁN-ALVAREZ, JOHANA; et al.. **Analysis of the physical-mechanical properties of Dendrocalamus asper (Schult.) versus two Guadua angustifolia (Kunth) varieties, South and Caribe in the Atlantic Region of Costa Rica**. v. 6, n. 100057, 2024. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2024.100057. [PASS · auditoria Teco r1–r4, com ressalva]
+
+RODRIGUES, Cláudio. **Efeito da adição de cinza de casca de arroz no comportamento de compósitos de polpa de bambu
+e cimento**. 2004. Tese (Doutorado em Engenharia Civil) — Pontifícia Universidade Católica do Rio de Janeiro,
+Rio de Janeiro, 2004. Orientador: Khosrow Ghavami. [PASS]
+
+ROSA, Thiago. **Análise experimental das propriedades dinâmicas dos bambus**: frequência natural e amortecimento.
+2005. Dissertação (Mestrado em Engenharia Civil) — Pontifícia Universidade Católica do Rio de Janeiro, Rio de
+Janeiro, 2005. Orientador: Khosrow Ghavami. [PASS]
+
+RUGGIERO, Eduardo. **Estruturas reticuladas de bambu laminado**: simulação paramétrica de três seções. 2021. Tese
+(Doutorado em Arquitetura e Urbanismo) — Universidade de São Paulo, São Paulo, 2021. [REVISAO]
+
+RUSCH, Fernando. **Painéis de bambu laminado**: propriedades físicas e mecânicas de *D. asper* e *P. aurea*. 2019.
+Dissertação (Mestrado em Engenharia Civil) — Universidade Estadual Paulista, Bauru, 2019. [PASS]
+
+RUSINQUE GUATIBONZA, Camilo Andrés. **Determinação experimental da tenacidade do bambu do modo I (K_IC) e modo II
+(K_IIC)**. 2009. Dissertação (Mestrado em Engenharia Civil) — Pontifícia Universidade Católica do Rio de Janeiro,
+Rio de Janeiro, 2009. Orientador: Khosrow Ghavami. [PASS]
+
+SÁ, Thiago. **Densificação de Dendrocalamus asper**: efeito sobre densidade, módulo de ruptura e estabilidade
+dimensional. 2022. Dissertação (Mestrado em Engenharia Civil) — Universidade Estadual Paulista, Bauru, 2022.
+[REVISAO]
+
+SÁNCHEZ CRUZ, Martha Lissette. **Caracterização física e mecânica de colmos inteiros do bambu da espécie
+Phyllostachys aurea**: comportamento à flambagem. 2002. Dissertação (Mestrado em Engenharia Civil) — Pontifícia
+Universidade Católica do Rio de Janeiro, Rio de Janeiro, 2002. Orientador: Khosrow Ghavami. [PASS]
+
+SÁNCHEZ VIVAS, Lorena; MULLINS, Gray; CUNNINGHAM, Jeff. Mechanical properties of bamboo: a research synthesis.
+2019. [PASS · veículo não conferido]
+
+SANTOS, Ana Paula. **Compósito de fibra de bambu com resíduos industriais**: propriedades de tração. 2020.
+Dissertação (Mestrado em Engenharia de Materiais) — Universidade Federal de São Carlos, São Carlos, 2020.
+[ÁREA VIZINHA]
+
+SANTOS, Carolina. **Poética e narrativa tectônica do bambu**: o ginásio The ARC e a prática construtiva
+brasileira. 2024. Tese (Doutorado em Arquitetura) — Universidade de Brasília, Brasília, 2024. [ÁREA VIZINHA]
+
+SARMAH, RICHA RASHMI; DEKA, AMBARISH RAJ; NEOG, DIPANKAR. **Fibrils of Bambusa tulda Roxb. as a sustainable material for composites: Their characteristics within the culm wall**. v. 11, n. 100138, 2025. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2025.100138. [PASS · auditoria Teco r1–r4]
+
+SASAHARA, Antonio Toshiharu. **Estudo da aderência do bambu ao concreto**. 2025. Trabalho de conclusão —
+Instituto Federal de Educação, Ciência e Tecnologia do Amazonas, Manaus, 2025. 64 p. [PASS · custodiada em
+2026-12-02]
+
+SCHARFENBERG, Eduardo. **Flexão em três espécies de bambu no Brasil**: efeito do nó e da espécie. 2024.
+Dissertação (Mestrado em Engenharia Civil) — Universidade Estadual Paulista, Bauru, 2024. [REVISAO]
+
+SEIXAS, MARIO; CARDOSO, DANIEL; MOREIRA, LUÍS EUSTÁQUIO; et al.. **Influence of elastic properties and nodes on the flexural behaviour of bamboo culms**. v. 9, n. 100100, 2024. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2024.100100. [PASS · auditoria Teco r1–r4]
+
+SHIKUR, BEHARU D.; ZERAYOHANNES, GIRMA; TAREKEGN, ABRHAM GEBRE. **Predictive structural grading of Ethiopian highland bamboo (Oldeania alpina (K.Schum.) Stapleton) culms using regression analyses of compression properties**. v. 15, n. 100240, 2026. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2026.100240. [PASS · auditoria Teco r1–r4]
+
+SIQUEIRA, Thaís Pinto Lôbo. **Desenvolvimento de vigas compósitas de bambu laminado colado–bioconcreto de
+bambu**: experimentação e modelagem. 2025. Tese (Doutorado em Ciências em Engenharia Civil) — COPPE/UFRJ, Rio de
+Janeiro, 2025. Orientadores: Romildo Dias Toledo Filho e M'hamed Yassin Rajiv da Gloria. 236 p. [PASS]
+
+TANGPHADUNGRAT, PANUMAT; BUACHART, CHINNAPAT; SUWAN, TEEWARA; et al.. **A PCA-assisted machine learning framework for non-destructive multi-strength prediction of structural bamboo (Dendrocalamus sericeus Munro)**. v. 16, n. 100260, 2026. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2026.100260. [PASS · auditoria Teco r1–r4]
+
+TARVERDI, Abasalt. **Investigation of the effect of orientations and different side arrangements of Glued Flattened-Densified Bamboo Panels on Physical and Mechanical Properties**. 2024. Dissertação (Mestrado) — USP-FZEA, Pirassununga. [REVISAO · veículo não conferido]
+
+TEIXEIRA, Divino Eterno; ALMEIDA, Jaime Gonçalves de; ALMEIDA, Sergio Alberto de Oliveira; BAIA, Maírla Julia
+Freitas; ROCHA, Joyce Gonçalves; LOPES, Laís Ferreira; MELO, Cristhian Kelvin Amaro de. Piso laminado de
+bambu-MDF com tratamento termomecânico. **Pesquisa Florestal Brasileira**, v. 42, e202002091, p. 1-9, 2022. DOI
+10.4336/2022.pfb.42e202002091. [PASS]
+
+THAKUR, NITESH; RAMYASREE, PUDI; MALLIK, MAINAK; et al.. **A novel dataset for green bamboo compressive strength analysis**. v. 9, n. 100113, 2024. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2024.100113. [PASS · auditoria Teco r1–r4]
+
+TRUJILLO, David; HARRIES, Kent A.; KAMINSKI, Sebastian et al. **Manual for the design of bamboo structures
+according to ISO 22156**. [S.l.]: INBAR; IStructE, 2025. [PASS]
+
+VASCONCELOS, PEDRO QUEIROZ DE FREITAS; PACIORNIK, SIDNEI; SILVA, FLÁVIO DE ANDRADE. **Mechanical behaviour of bamboo slat structural beams**. v. 15, n. 100228, 2026. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2026.100228. [PASS · auditoria Teco r1–r4, com ressalva]
+
+VENGALA, Jagadish; RAO, Raghunath Seshagiri. Sustainable bamboo housing for the earthquake prone areas. **IOP Conference Series: Materials Science and Engineering**, v. 955, art. 012019, 2020. DOI 10.1088/1757-899X/955/1/012019. [EXTERNA · resumo lido; fonte não custodiada]
+
+WIDAYANTO, ERNO; WISWAMITRA, KETUT A.; SUBCHAN, BAGAS R.. **Flexural behaviour of bamboo-reinforced concrete beams soaked in salt solution and molasse treatments and wrapped in fibreglass tape: An experimental and numerical study**. v. 11, n. 100147, 2025. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2025.100147. [PASS · auditoria Teco r1–r4]
+
+ZHAO, JIAN-CHEN; QIU, HONG-XING. **Seismic performance assessment of a multi-story bamboo frame structure**. v. 2, n. 100011, 2023. *Advances in Bamboo Science*. ISSN 2773-1391. DOI 10.1016/j.bamboo.2022.100011. [PASS · auditoria Teco r1–r4]
+
+ZHU, Jin; LV, Qingfang. Shake Table Test of a Bamboo Frame Structure. **Key Engineering Materials**, v. 517, p. 217-221, 2012. DOI 10.4028/www.scientific.net/KEM.517.217. [EXTERNA · resumo lido; PDF sob paywall, não custodiada]
+
+### Fichas consultadas
+
+As 100 fichas custodiadas que sustentam este texto correspondem às entradas de Obras citadas com marca de conferência (`PASS`, `REVISAO` ou `ÁREA VIZINHA`): cada uma delas tem ficha no eixo, conferida contra o original e guardada na gaveta. As duas entradas sem marca — Zhu & Lv (2012) e Vengala & Rao (2020) — são externas e não têm ficha; entram declaradas como leitura de resumo. As fichas integrais não são aqui reproduzidas.
+
+### Lacunas de referência declaradas
+
+**Há cinco entradas com dado incompleto no exemplar custodiado**, que precisam de conferência no volume impresso
+ou no DOI antes de publicação fora do acervo:
+
+1. **GHANEM 2002**: editora e série ausentes na primeira página do exemplar traduzido.
+2. **ISO 22156**: a ficha do acervo tem a norma, mas a entrada aqui se refere à parte sobre capacidade de ligações;
+   ano de edição impressa a conferir (2021 ou 2022).
+3. **LAO 2021**: volume e páginas não constam do PDF em custódia.
+4. **SÁNCHEZ VIVAS 2019**: nome da revista não consta do PDF em custódia.
+5. **TARVERDI 2024**: nome da revista não consta do PDF em custódia.
+
+Declarar a lacuna é a única forma honesta de listar uma referência que não se pode citar por completo. Uma entrada
+completa e nenhuma lacuna declarada teria sido mais elegante, e falsa.
