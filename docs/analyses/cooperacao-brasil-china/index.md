@@ -66,19 +66,22 @@ fichas R3 acima permanecem intactas** (release 1 não se edita).
 - [Sá (2016) — R4](ficha-sa-2016.md)
 - [SRI/Embrapa 1992 — R4](ficha-sri-embrapa-1992.md)
 
-## Estado da arte em prosa (v3, 2026-12-24)
+## Estado da arte em prosa (v4, 2026-12-24)
 
 - [Cooperação Brasil–China: o que a evidência sustenta, o que não foi medido, o que o acesso não deixa ver](estado-da-arte-em-prosa.md)
-  ([página de leitura](estado-da-arte-em-prosa.html)) — estado da arte em prosa v3, 12 seções,
+  ([página de leitura](estado-da-arte-em-prosa.html)) — estado da arte em prosa v4, 12 seções,
   14 obras citadas com página; a v2 acrescentou a coletânea **Bambus no Brasil (2017)**, que o
   próprio projeto 04.15.00.008 (MCTI–MOST) declara parte integrante de suas atividades
   (`ficha-bambus-no-brasil-2017.md`); a v3 acata o parecer Sol R1 (F01–F09, `ACATAMENTO_SOL_R1.md`:
   sujeito e período da negativa sobre a Embrapa; financiamento FNDCT declarado no PPA; produto
   editorial como resultado de tipo próprio; capacidade experimental relatada no CBCIN; orçamento e
   divisão de trabalho do CBERS em Becard (2008, p. 140–141); resultado da Chamada 66/2013 como 14ª
-  obra; identificação de Ribeiro; menção à China em Cabral; política de controvérsia); conferência
-  das citações no [registro](REGISTRO_CONFERENCIA_ESTADO_DA_ARTE_EM_PROSA.json)
-  (`conferir_citacoes_prosa.py`: 103 citações, 108 páginas testadas contra as fichas R4, 0
+  obra; identificação de Ribeiro; menção à China em Cabral; política de controvérsia); a v4 acata os
+  três resíduos do segundo parecer Sol (§ R2-F01–R2-F03, `ACATAMENTO_SOL_R2.md`: harmoniza a síntese
+  comparativa com o resultado editorial; vínculo documental do PPA com a Chamada; comércio fora do
+  recorte, com a p. 123 de Becard na ficha); conferência das citações no
+  [registro](REGISTRO_CONFERENCIA_ESTADO_DA_ARTE_EM_PROSA.json)
+  (`conferir_citacoes_prosa.py`: 106 citações, 111 páginas testadas contra as fichas R4, 0
   faltando); substitui a versão anterior (`estado-da-arte-bam-chn-ago27.md`, que fica como
   histórico) como documento de leitura.
 
@@ -87,7 +90,7 @@ fichas R3 acima permanecem intactas** (release 1 não se edita).
 - [Estado da arte em prosa — leitura no protocolo do Almanakê (HTML)](estado-da-arte-em-prosa-ALMANAKE.html),
   gerado por [`gerar_html_almanake.py`](gerar_html_almanake.py) a partir do mesmo `.md` (E1–E8: índice
   lateral, uma coluna, nota, referências, chips de estado). Leitura em revisão sobre a v3
-  (acatamento Sol R1); o `.md` continua sendo a fonte. Rodape traz o sha256 do fonte (`f89eadea…`).
+  (acatamento Sol R1–R2); o `.md` continua sendo a fonte. Rodape traz o sha256 do fonte (`87e776ed…`).
   `em-revisao-documental` · não homologado.
 
 ### Pacote de auditoria externa (Sol), rodada R1
@@ -97,6 +100,7 @@ fichas R3 acima permanecem intactas** (release 1 não se edita).
   alvo** (`AUDITORIA_SOL_COOPERACAO-BRASIL-CHINA_MANIFEST_R1_<alvo>.json` e o par
   `..._HASHES_RESPONSE_R1_<alvo>.json`); leia o par mais recente, nomeado pelo último commit de conteúdo
 - [Configuração do pacote](pacote_cooperacao-brasil-china.json) — a cfg versionada da frente
+- Pareceres e acatamentos: [`auditoria_sol_r1/PARECER_SOL_R1.md`](auditoria_sol_r1/PARECER_SOL_R1.md), [`auditoria_sol_r1/ACATAMENTO_SOL_R1.md`](auditoria_sol_r1/ACATAMENTO_SOL_R1.md), [`auditoria_sol_r2/PARECER_SOL_R2.md`](auditoria_sol_r2/PARECER_SOL_R2.md), [`auditoria_sol_r2/ACATAMENTO_SOL_R2.md`](auditoria_sol_r2/ACATAMENTO_SOL_R2.md)
 
 Lote: 12 documentos, 1.109 páginas com texto, 25.752 blocos, 16.514 unidades de
 evidência (101 ACEITA, 13.887 REVISAR, 2.526 EXCLUÍDA). O estado da arte ainda
