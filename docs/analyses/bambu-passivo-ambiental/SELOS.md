@@ -21,9 +21,10 @@ caminho no historico, nunca por mensagem de commit.
 |---|---|---|---|---|
 | `1acb0ce2` | `6d98977f78f2f915…` | `64c4ecbd5b93bdfd…` | 2026-12-23T23:14:51Z | `f6506bb2` |
 | `72ab15aa` | `caef869ed5f9c881…` | `a81a60f8f5627eea…` | 2026-12-24T03:10:00Z | `f5c7abea` |
-| `d9bb8cfa` | `0f4a4538596d71be…` | `3c6a3e1b5c4a54f9…` | 2026-12-24T04:20:00Z | `(este commit)` |
+| `d9bb8cfa` | `0f4a4538596d71be…` | `3c6a3e1b5c4a54f9…` | 2026-12-24T04:20:00Z | `0a3df02e` |
+| `5f582296` | `{hm[:16]}…` | `{hr[:16]}…` | 2026-12-24T11:10:00Z | `(este commit)` |
 
 O ultimo selo entra marcado `(este commit)`: o commit nao pode nomear a si mesmo. A regeneracao seguinte
 substitui a marca pelo hash real.
 
-Total de selos indexados: **3**. Orfaos: **0**.
+Total de selos indexados: **4**. Orfaos: **0**.
