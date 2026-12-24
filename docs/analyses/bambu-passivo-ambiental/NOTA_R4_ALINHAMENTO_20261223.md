@@ -58,3 +58,22 @@ FAO-EPTA 1106 (1959); Liese & Grover (1961); Liese (1963, 1968, 1985, 1987); Com
 integral; volume IDRC integral; INBAR (2022) (captura truncada); BamCraft (2012); Arup TGN03 (2018);
 van der Lugt & King (2019); Bamboo U (página 403); Liese/Gutiérrez/González (2002); Kaminski et al.
 (2022); ficha própria de Liese 2019, de Liese 1980 e do manual IStructE.
+
+## 4. Correções do parecer sobre a PR #475
+
+Aplicadas na mesma branch:
+
+- **Manual IStructE, §A5.4 (pp. 59–60) incluído** no estado da arte (linha do tempo, mapa de
+  confiança), na LEITURA (nova seção 9, com as etapas: subprodutos do tratamento, poeira e aparas,
+  lixiviação, limites à reciclagem e compostagem, queima só em incinerador aprovado, risco de
+  combustível doméstico em projetos humanitários e países de renda baixa e média) e na matriz
+  (H2025I). Ficha científica integral criada:
+  [`ficha-istructe-2025-manual-iso22156.md`](ficha-istructe-2025-manual-iso22156.md).
+- **"Norma de engenharia" corrigido**: o documento é manual de orientação para aplicar a ISO
+  22156:2021, não a norma; retirada a expressão do título de seção e da prosa.
+- **2025 reposicionado**: a discussão saiu da seção 3 (1994–2003) e virou a nova seção 9 da LEITURA;
+  as duas seguintes passaram a 10 e 11.
+- **CNPJ do INBAMBU fora da narrativa científica**: removido do estado da arte, da LEITURA, das
+  referências e da peça do Almanakê; a informação fica na seção 7 da NOTA_R3 (registro institucional).
+- **WBO**: investigação curricular segue pendente de materiais; nenhum documento novo de avaliação
+  ou rubrica foi localizado nesta rodada.

@@ -94,8 +94,8 @@ Substituição da prosa do estado da arte e da edição de leitura pelas redaç�
   [`PENDENCIAS_AQUISICAO_R3_20261223.json`](PENDENCIAS_AQUISICAO_R3_20261223.json).
 - R4 (esta rodada): alinhamento da prosa à evidência nova — a advertência sanitária e a provisão
   pública estão em Liese 1980, p. 172 (não nascem em 1981); edição brasileira do manual é de maio de
-  2004, do Instituto do Bambu (Maceió; CNPJ baixado em 20/06/2025); manual IStructE 2025, §A5.7.3,
-  p. 63, entra no corpo da leitura; matriz e referências ajustadas —
+  2004, do Instituto do Bambu (Maceió; CNPJ baixado em 20/06/2025); manual IStructE 2025, §§A5.4 (pp. 59–60) e A5.7.3 (p. 63), entra no corpo da leitura e na
+  ficha [`ficha-istructe-2025-manual-iso22156.md`](ficha-istructe-2025-manual-iso22156.md); matriz e referências ajustadas —
   [`NOTA_R4_ALINHAMENTO_20261223.md`](NOTA_R4_ALINHAMENTO_20261223.md).
 
 ## O que ainda não existe
