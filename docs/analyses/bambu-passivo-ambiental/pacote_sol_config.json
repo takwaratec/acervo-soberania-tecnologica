@@ -1,9 +1,9 @@
 {
  "frente": "bambu-passivo-ambiental",
  "pasta": "docs/analyses/bambu-passivo-ambiental",
- "manifest_id": "BAMBU-PASSIVO-AMBIENTAL-AUDITORIA-EXTERNA-20261223-R2",
+ "manifest_id": "BAMBU-PASSIVO-AMBIENTAL-AUDITORIA-EXTERNA-20261223-R3",
  "autoridade": "FABIO (soberano) — pedido de preparar o pacote de auditoria externa (Sol) em 2026-12-23",
- "alvo_branch": "hermes/bambu-passivo-ambiental-r4-20261223",
+ "alvo_branch": "hermes/bambu-passivo-ambiental-r5-20261224",
  "aviso_de_leitura": "Este arquivo descreve o alvo_commit e vale apenas para ele; o nome do arquivo carrega o alvo por isso. O manifesto NAO existe dentro do proprio alvo_commit: foi publicado depois, no commit de empacotamento. Localize-o por `git log --all --format=%h -- docs/analyses/bambu-passivo-ambiental/AUDITORIA_SOL_BAMBU-PASSIVO-AMBIENTAL_MANIFEST_R1_<alvo>.json`. Nao ha ponteiro em ops/command-center/auditoria-atual/: a entrada do pacote e este manifesto, ao lado da resposta de hashes e do indice SELOS.md da gaveta.",
  "o_que_esta_auditoria_e": "CONTEUDO e FIDELIDADE A FONTE do estado da arte em prosa, das fichas da frente e da edicao de leitura em HTML. Nao e auditoria de runtime, de codigo, de governanca ou de autoridade. Os PDFs primarios sao de terceiros e nao estao no repositorio publico: estao em custodia privada, com sha256 declarado.",
  "pedido_do_soberano": "O soberano pediu, em 2026-12-23, o pacote de auditoria externa (Sol) da frente BAMBU-PASSIVO-AMBIENTAL, sobre o passivo quimico e a responsabilidade ambiental da preservacao do bambu.",
@@ -22,7 +22,7 @@
   "fichas": "todas em em-revisao-documental; nenhuma homologada; homologacao e ato do soberano",
   "estado_da_arte": "em prosa: uma versao de trabalho e uma edicao de leitor; ambas em em-revisao-documental",
   "homologacao_automatica": false,
-  "auditoria_interna": "houve auditoria interna adversarial (Teco, leitura apenas), em duas rodadas: a primeira reprovou por defeitos de conferencia, corrigidos; a segunda aprovou com uma ressalva, acatada. O parecer interno nao homologa conteudo.",
+  "auditoria_interna": "houve auditoria interna adversarial (Teco, leitura apenas), em tres rodadas: a primeira reprovou por defeitos de conferencia, corrigidos; a segunda aprovou com uma ressalva, acatada; a terceira (R3, 2026-12-24) aprovou com ressalvas de nivel BAIXO (notas, sem defeito de conteudo). O parecer interno nao homologa conteudo.",
   "o_que_a_homologacao_interna_NAO_e": "Nao e homologacao cientifica por par, nao e homologacao regulatoria e nao substitui esta auditoria."
  },
  "pergunta": "As afirmacoes do estado da arte, das fichas e da edicao de leitura sao fielmente sustentadas pelas fontes custodiadas neste pacote, e o que nao esta medido esta declarado como tal?",
@@ -331,6 +331,16 @@
     "id": "F7",
     "status": "corrigido",
     "descricao": "No commit de redacao R4 (ae9e61c1) a matriz de continuidade ficou com 0 bytes por reescrita de CSV sem descarga; foi restaurada de 8b05d347 e reaplicada em 72aea3b2. O diff da frente frente a main e de 12 linhas; o arquivo tem 37 linhas."
+   },
+   {
+    "id": "F8",
+    "status": "corrigido",
+    "descricao": "A redacao atribuia a S. Kaminski e L.-F. Lopez a autoria do caso filipino de 2022; o caso e de Kouyoumji, Heisel e Lopez. O elo e L.-F. Lopez; Kaminski e autor da TGN03/Arup (A5.11). Corrigido na ficha do manual e na LEITURA."
+   },
+   {
+    "id": "F9",
+    "status": "corrigido",
+    "descricao": "A ficha do manual localizava A5.4.2 na p.60 (impressa); esta na p.59 (PDF p.70 igual a p.59). Corrigido no texto e na tabela da ficha."
    }
   ]
  }
