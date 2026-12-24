@@ -49,6 +49,9 @@ de tratamento. Quando uma fonte servir a dois objetos, a ficha mora em uma só e
 - [Recorte do corpus candidato — `RECORTE_BAMBU-CARBONO_R1.json`](RECORTE_BAMBU-CARBONO_R1.json): saída medida do
   script de triagem, uma linha por obra (título, DOI, sublinha).
 - [Gerador do recorte](registro/triagem_carbono_20261220.py): script versionado que produziu o JSON.
+- [Texto para leitor leigo](LEITURA_carbono_para_leitor-leigo.md) e o HTML derivado
+  [`LEITURA_carbono_para_leitor-leigo.html`](LEITURA_carbono_para_leitor-leigo.html): a mesma matéria sem
+  as passagens de edição e de governança; gerado por `gerar_leitura_carbono.py` com o mesmo casco.
 - [Edição de leitura — estado da arte em prosa](LEITURA_estado-da-arte-carbono.md) e o HTML derivado
   [`LEITURA_estado-da-arte-carbono.html`](LEITURA_estado-da-arte-carbono.html), gerados por
   [`gerar_leitura_carbono.py`](gerar_leitura_carbono.py): 29 obras fichadas, 10 partes, referências com DOI.
