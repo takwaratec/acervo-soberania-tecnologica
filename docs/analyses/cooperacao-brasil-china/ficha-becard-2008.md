@@ -59,10 +59,15 @@ Pesquisa histórica e documental: notas taquigráficas, telegramas diplomáticos
 - A política externa de Figueiredo combinou a busca de acesso à «energia nuclear e à ciência e tecnologia de ponta» com o desenvolvimento da indústria de armamento voltada ao Terceiro Mundo (p. 88).
 - Registro de instrumento específico: telegrama sobre «Indústria nuclear da RPC. Acordo de cooperação Brasil-RPC» (nota 176, 18/10/1984, p. 89).
 - O livro trabalha com a hipótese de continuidade entre a «era Mao» e a «era Deng» quanto à integração ao sistema internacional (p. 86).
+- **CBERS — orçamento e repartição:** «definiu-se, pela primeira vez, o montante a ser empregado no Programa CBERS, orçado originalmente em US$150 milhões. A responsabilidade brasileira foi definida em 30% do total do programa (US$45 milhões), e a chinesa, em 70% restantes (US$105 milhões)» (p. 140).
+- **CBERS — gasto declarado:** «de 1988 a 1995, o Brasil investiu mais de US$ 64 milhões», com previsão de «mais US$ 33,5 milhões, de 1996 a 1999» (p. 140); os custos do projeto foram subestimados (p. 140).
+- **CBERS — divisão de trabalho:** «Quadro 2. Divisão do trabalho entre Brasil e China no Programa CBERS 1 e 2 (final dos anos 1980)», com subsistemas atribuídos ao INPE e à CAST (p. 141).
+- **Comércio bilateral:** «Tabela 1. Comércio Brasil-China, 1974-1979 (US$ FOB)» e o texto «Em 1979, as exportações brasileiras para a China somaram mais de US$118 milhões» (p. 75); no período 1974-1979 o Brasil obteve «um superávit de mais de US$400 milhões» (p. 75).
 
 ## 7. Limites declarados e limites da leitura
 
 - O recorte é a política externa e as relações bilaterais; a obra não é avaliação de resultado de projetos nem de transferência de tecnologia.
+- Os valores do CBERS em Becard (p. 140) são o orçamento original e o gasto declarado pela autora a partir de fontes oficiais (notas 314-315); não é prestação de contas certificada.
 - «Vinte e três atos bilaterais» é o número do aparato político-institucional da década de 1980: assinatura de atos não é execução de projetos.
 - A fonte é de 2008 e encerra o recorte em 2004: não cobre a fase do bambu (2011–2013) nem o CBCIN.
 - O livro é publicado pela FUNAG (órgão do Itamaraty): perspectiva institucional brasileira, com base documental própria.

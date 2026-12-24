@@ -61,6 +61,8 @@ Não se aplica. O balanço declara que a responsabilidade pela veracidade das in
 - Reconhecimento bilateral: na IV COSBAN (2017, Brasília) os dois lados «reconheceram as realizações do CBCIN» (p. 16); o relatório da Subcomissão de C,T&I na V COSBAN (Pequim, 23/05/2019) registra a «implementação de 10 projetos conjuntos» (p. 16); em 18/06/2019, na III reunião do Diálogo de Alto Nível, «foram ressaltados os frutos obtidos» (p. 16).
 - Desdobramento: laboratórios do CBCIN participaram da Chamada BRICS do CNPq, MCTI e Finep (p. 21), incluindo o LNNA/EMBRAPA (p. 21).
 - Projetos nomeados: BioCarb (LNNano/CNPEM com NERCN/Shanghai) e Biosafety (toxicidade de nanocarbonos) (p. 18); visitas técnicas a Xangai e Pequim em 2014, 2016 e 2017 (p. 26).
+- **Intercâmbio técnico declarado (fotorredução de CO₂):** «a troca de experiências permitiu que a equipe brasileira adquirisse expertise necessária para a realização de experimentos de fotorredução de CO₂» e, como contrapartida, «a equipe chinesa absorveu novas técnicas de preparação dos catalisadores» (p. 41); a parceria envolveu três missões da equipe brasileira à China e uma da equipe chinesa ao Brasil (p. 41).
+- **Artigos além dos 26:** o mesmo parágrafo registra dois artigos em fase de preparação (CCS/UNICAMP e Shoulder Electronics) e dois em fase de conclusão (LNNano-CNPEM/NERCN-NCNST) (p. 19).
 - **A palavra «bambu» não ocorre** no documento.
 
 ## 7. Limites declarados e limites da leitura

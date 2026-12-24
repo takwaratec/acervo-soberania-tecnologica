@@ -23,7 +23,7 @@ substitui: "cabral-2021-patrimonio-cientifico-embrapa.md (sha256 22e49f3b8c41bfd
 
 ## 1. Dados gerais
 
-Lídia Cabral (Research Fellow, Institute of Development Studies), *Development Policy Review*, 2021 (n. 5), DOI 10.1111/dpr.12531. Artigo em acesso aberto (CC-BY, p. 1), 22 páginas de PDF, publicado em inglês. © 2020 The Authors / Overseas Development Institute (p. 1). **A fonte não menciona China** — nem cooperação Brasil–China.
+Lídia Cabral (Research Fellow, Institute of Development Studies), *Development Policy Review*, 2021 (n. 5), DOI 10.1111/dpr.12531. Artigo em acesso aberto (CC-BY, p. 1), 22 páginas de PDF, publicado em inglês. © 2020 The Authors / Overseas Development Institute (p. 1). **A fonte menciona a China uma só vez**, nos agradecimentos, ao nomear o projeto que a financiou: «Green Revolutions in Brazil, China and India and their echoes in South-South Cooperation in Africa» (p. 19); não trata da relação bilateral nem de cooperação Brasil–China.
 
 | Campo | Registro da fonte |
 |---|---|
@@ -70,7 +70,7 @@ Entrevistas qualitativas com pesquisadores da Embrapa, amostragem estratificada 
 
 **Permite:** fundamentar metodologicamente a desconfiança sobre narrativas institucionais de sucesso (no caso, a da Embrapa) e sobre a transposição automática de modelos; citar o conceito de *heritage brand*; mostrar que a própria literatura de desenvolvimento trata «success transfer» como obsessão tecnocrática.
 
-**Não permite:** afirmar qualquer coisa sobre a China, sobre cooperação Brasil–China ou sobre bambu — a fonte não trata desses objetos. Não permite concluir que os resultados da Embrapa não existem; só que a memória dela é seletiva.
+**Não permite:** afirmar qualquer coisa sobre a China, sobre cooperação Brasil–China ou sobre bambu — a fonte não estuda esses objetos (a China aparece só no título do projeto financiador, nos agradecimentos, p. 19). Não permite concluir que os resultados da Embrapa não existem; só que a memória dela é seletiva.
 
 ## 9. Inserção e relações
 
@@ -79,7 +79,7 @@ Serve à frente como **régua epistemológica**: é o argumento externo de que n
 ## Nota de régua
 
 - Citações literais em «» com página do PDF; DOI conferido na primeira página do artigo.
-- A ausência de menção à China foi medida nas 112 âncoras desta fonte: é ausência da fonte, não lacuna de leitura.
+- A menção à China é uma só (o nome do projeto financiador, p. 19) e não é objeto do artigo: ausência de tratamento, não ausência lexical.
 - Ficha de fonte acadêmica (tipo `ficha-cientifica`), não de documento institucional.
 
 ## Registro do motor (MTCC R38)
