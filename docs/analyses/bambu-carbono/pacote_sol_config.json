@@ -1,0 +1,744 @@
+{
+ "frente": "bambu-carbono",
+ "pasta": "docs/analyses/bambu-carbono",
+ "manifest_id": "BAMBU-CARBONO-AUDITORIA-EXTERNA-20261224-R1",
+ "autoridade": "FABIO (soberano) — pedido 'Pacote Sol' em 2026-12-24",
+ "alvo_branch": "main",
+ "aviso_de_leitura": "Este arquivo descreve o alvo_commit e vale apenas para ele; o nome do arquivo carrega o alvo por isso. O manifesto NAO existe dentro do proprio alvo_commit: foi publicado depois, no commit de empacotamento. Localize-o por `git log --all --format=%h -- docs/analyses/bambu-carbono/AUDITORIA_SOL_BAMBU-CARBONO_MANIFEST_R1_<alvo>.json`. Nao ha ponteiro em ops/command-center/auditoria-atual/: a entrada do pacote e este manifesto, ao lado da resposta de hashes.",
+ "o_que_esta_auditoria_e": "CONTEUDO e FIDELIDADE A FONTE do estado da arte do carbono do bambu (versao tecnica e versao leiga em HTML), das 52 fichas da gaveta e do recorte pela leitura do corpo do acervo. Nao e auditoria de runtime, de codigo, de governanca ou de autoridade. Os PDFs primarios sao de terceiros e nao estao no repositorio publico: estao em custodia privada, com sha256 declarado.",
+ "pedido_do_soberano": "O soberano pediu, em 2026-12-24, o pacote de auditoria externa (Sol) da frente BAMBU-CARBONO — o estado da arte do carbono do bambu, as 52 fichas da gaveta e a edicao de leitura (tecnica e leiga, em HTML).",
+ "objeto": {
+  "estado_da_arte_tecnico_md": "docs/analyses/bambu-carbono/LEITURA_estado-da-arte-carbono.md",
+  "estado_da_arte_tecnico_html": "docs/analyses/bambu-carbono/LEITURA_estado-da-arte-carbono.html",
+  "edicao_de_leitura_leiga_md": "docs/analyses/bambu-carbono/LEITURA_carbono_para_leitor-leigo.md",
+  "edicao_de_leitura_leiga_html": "docs/analyses/bambu-carbono/LEITURA_carbono_para_leitor-leigo.html",
+  "fichas": "docs/analyses/bambu-carbono/fichas/ — uma por obra: o lote R1, o lote do corpo e o de certificacao",
+  "fichas_herdadas": "docs/analyses/bambu-carbono/ — fichas herdadas de outras gavetas: ficha-biochar-negative-emissions-review.md, ficha-tome-acu-brancher-2010-carbono.md, maia-biochar-eucalipto-2021.md, martins-2004-carbono-matas-ciliares.md)",
+  "recorte_pelo_corpo": "docs/analyses/bambu-carbono/RECORTE_BAMBU-CARBONO_R4.md",
+  "recorte_json": "docs/analyses/bambu-carbono/RECORTE_BAMBU-CARBONO_R4.json",
+  "fechamento_custodia": "docs/analyses/bambu-carbono/FECHAMENTO_CUSTODIA_20261224.md",
+  "manifestos": "docs/analyses/bambu-carbono/LOTE_R4_20261224_CORPO_MANIFESTO.json e docs/analyses/bambu-carbono/LOTE_R4_20261224_CERTIFICACOES_MANIFESTO.json",
+  "nota": "a contagem de fontes NAO e escrita aqui: e calculada no bloco de fontes, num lugar so"
+ },
+ "estado_declarado": {
+  "fichas": "todas em em-revisao-documental; nenhuma homologada; homologacao e ato do soberano",
+  "estado_da_arte": "em prosa: versao tecnica e versao leiga; ambas em em-revisao-documental",
+  "homologacao_automatica": false,
+  "auditoria_interna": "houve auditoria interna adversarial (Teco, leitura apenas) do lote do corpo: R1 REPROVADO com 7 achados; a frente acatou 4 (limiar x selecao das 19, classe editorial 'sem ficha', proveniencia das normas, aspas de 100219) e mediu os 3 ALTO como falso positivo (o trecho existe na pagina indicada; a extracao tem hifen suave U+00AD que quebra a comparacao literal). O parecer interno nao homologa conteudo.",
+  "o_que_a_homologacao_interna_NAO_e": "Nao e homologacao cientifica por par, nao e homologacao regulatoria e nao substitui esta auditoria."
+ },
+ "pergunta": "As afirmacoes do estado da arte (tecnico e leigo), das 52 fichas e do recorte pelo corpo sao fielmente sustentadas pelas fontes custodiadas neste pacote, e o que nao esta medido esta declarado como tal?",
+ "parte_1_perguntas": [
+  {
+   "id": "Q1",
+   "pergunta": "Cada citacao literal entre aspas nas fichas e na edicao de leitura existe na obra custodiada, e a pagina declarada e a pagina em que ela aparece?",
+   "arquivo": "docs/analyses/bambu-carbono/fichas/ficha-*.md e docs/analyses/bambu-carbono/LEITURA_estado-da-arte-carbono.md",
+   "criterio": "Abra o PDF no caminho_privado declarado, localize a passagem e confira a pagina impressa. Citacao que nao existe, ou pagina errada, e furo material. ATENCAO: a extracao custodiada traz hifen suave (U+00AD) em palavras quebradas por linha (ex.: 'pyrol­ysis'); a comparacao por substring literal falha nisso — conte a passagem, nao o byte."
+  },
+  {
+   "id": "Q2",
+   "pergunta": "Cada numero do texto e o sujeito desse numero sao os da fonte citada?",
+   "arquivo": "docs/analyses/bambu-carbono/fichas/ficha-*.md e docs/analyses/bambu-carbono/LEITURA_estado-da-arte-carbono.md",
+   "criterio": "Conferir contra a pagina declarada: 56,59 t/ha de biomassa, 30,55 t C/ha acima do solo, 32,08 t C/ha com raiz, 24,29 t C/ha no solo (Ogunjobi e Ojo, 2023); R2 de 0,94 e a equacao AGB (Sumarga, 2025); 19.000 J/g do pellet 100 % bambu e 13.500 J/g da folha (Baur, 2025); 305,22 g → 79,19 g (Ostapiv, 2025); 537 m2/g a 800 °C (Doan Thi Thao, 2026); H/Corg 0,7 (Verra VM0044 e Puro.earth). Conta derivada no texto deve estar declarada como derivada."
+  },
+  {
+   "id": "Q3",
+   "pergunta": "As afirmacoes de ausencia (o que o documento nao traz) se sustentam pelo texto da obra, e nao apenas por busca de palavra?",
+   "arquivo": "docs/analyses/bambu-carbono/fichas/ficha-*.md, secao de limites, e docs/analyses/bambu-carbono/RECORTE_BAMBU-CARBONO_R4.md",
+   "criterio": "Onde a ficha ou o recorte diz que a obra nao trata de um tema, conferir por leitura da obra e nao so pela contagem de termo. Onde a afirmacao e restringida aos termos buscados, a restricao deve estar escrita."
+  },
+  {
+   "id": "Q4",
+   "pergunta": "As contagens declaradas no estado da arte, no recorte e no fechamento conferem com o JSON e com o manifesto?",
+   "arquivo": "docs/analyses/bambu-carbono/RECORTE_BAMBU-CARBONO_R4.md, docs/analyses/bambu-carbono/RECORTE_BAMBU-CARBONO_R4.json e docs/analyses/bambu-carbono/FECHAMENTO_CUSTODIA_20261224.md",
+   "criterio": "Soma do JSON: 25 fichada-25 + 10 novo-A + 13 novo-B + 201 fora + 5 sem-extracao-custodiada = 254. 52 fichas em fichas/; 52/52 sha256 de PDF. Contagem que nao fecha e furo material."
+  },
+  {
+   "id": "Q5",
+   "pergunta": "A atribuicao de cada afirmacao e a de quem a diz, e nao a do autor do texto?",
+   "arquivo": "docs/analyses/bambu-carbono/LEITURA_estado-da-arte-carbono.md e docs/analyses/bambu-carbono/LEITURA_carbono_para_leitor-leigo.md",
+   "criterio": "Frases que leem o conjunto devem estar marcadas como leitura (inclusive as contas didaticas da secao 'Para ler os numeros deste texto', que sao derivadas e declaradas); frases atribuidas a intervistas citadas por um autor devem dizer que sao citadas."
+  }
+ ],
+ "criterios": {
+  "PASS": "Nenhum furo material. Furos de forma (typo, formatacao, numeracao) podem existir e sao listados sem bloquear.",
+  "PASS_COM_RESSALVA": "Nenhum furo material, mas ha afirmacao que o texto faz e a fonte nao sustenta com a forca usada.",
+  "FAIL": "Ao menos um furo material: citacao que aponta para fonte que nao contem a afirmacao; numero que nao fecha; contagem que nao confere; atribuicao errada."
+ },
+ "severidade": {
+  "ALTO": "Altera conclusao ou afirmacao central. Exige correcao antes de qualquer publicacao definitiva.",
+  "MEDIO": "Afirmacao periferica mal sustentada, ou atribuicao de fonte imprecisa. Corrigivel na rodada seguinte.",
+  "BAIXO": "Forma, estilo, numeracao, formatacao."
+ },
+ "formato_resposta": {
+  "campos_obrigatorios": [
+   "VEREDITO",
+   "MANIFEST_ID",
+   "COMMIT_CONFERIDO",
+   "HASHES_CONFEREM",
+   "FUROS (lista aberta — sem teto; um item por achado, com arquivo, trecho e gravidade)",
+   "O_QUE_ESTA_CORRETO (o que voce conferiu e passou — para a frente saber o que nao precisa refazer)",
+   "OBSERVACOES_DE_PROTOCOLO",
+   "LIMITES_DESTA_AUDITORIA"
+  ],
+  "sem_teto": "Nao ha limite de furos. Relate tudo o que sustentar com arquivo e trecho."
+ },
+ "limites": [
+  "Voce le apenas o que esta publicado no commit fixado ou no caminho_privado declarado. Nao ha runtime, ledger, claim ou codigo em execucao neste pacote — nada disso e afirmado aqui.",
+  "As fontes primarias sao PDFs de terceiros e NAO estao no repositorio publico: estao em custodia privada com sha256 declarado. A ausencia do PDF deve ser lida como ausencia de acesso, nao como ausencia de pesquisa.",
+  "As 4 fichas herdadas de outras gavetas (Seebeck? nao — ver objeto.fichas_herdadas) sao fragmentos de um corpus em andamento; nao todas tem copia privada declarada neste pacote.",
+  "Todas as fichas estao em em-revisao-documental. Homologacao e ato do soberano (Constituicao R4, Art. 7.4). Sua aprovacao NAO homologa — ela confirma ou refuta fidelidade a fonte.",
+  "Esta rodada audita CONTEUDO. Ela nao autoriza merge, promocao nem mudanca de estado do sistema.",
+  "A extracao custodiada das obras da revista tem hifen suave (U+00AD) e quebra de linha: comparacao literal de bytes falha em palavras hifenizadas. Isso e artefato da extração, nao da ficha."
+ ],
+ "nao_homologa": [
+  "a correcao cientifica das fichas",
+  "a homologacao interna, que e ato do soberano",
+  "a instalacao ou o runtime do sistema R4",
+  "o merito das normas citadas (Verra, Gold Standard, Puro.earth, EBC)"
+ ],
+ "como_reproduzir": [
+  "git clone https://github.com/takwaratec/acervo-soberania-tecnologica",
+  "git checkout <alvo_commit> — leia o manifesto nomeado por esse alvo, nao o que aparecer dentro dele.",
+  "Leia docs/analyses/bambu-carbono/LEITURA_estado-da-arte-carbono.md de ponta a ponta (versao tecnica, 11 partes).",
+  "Leia docs/analyses/bambu-carbono/LEITURA_carbono_para_leitor-leigo.md (versao leiga, 10 secoes, com a secao 'Para ler os numeros deste texto').",
+  "Para cada citacao, abra a ficha em docs/analyses/bambu-carbono/fichas/ e localize a pagina declarada no PDF em custodia privada (caminho_privado da ficha).",
+  "Compare as contagens com docs/analyses/bambu-carbono/RECORTE_BAMBU-CARBONO_R4.json e docs/analyses/bambu-carbono/FECHAMENTO_CUSTODIA_20261224.md.",
+  "Reproduza a triagem pelo corpo: python3 docs/analyses/bambu-carbono/registro/triagem_carbono_corpo_20261224.py <raiz_das_extr_abs> <all254_with_doi.json> <saida.json>",
+  "Gere os HTML: cd docs/analyses/bambu-carbono && python3 gerar_leitura_carbono.py (tecnico) e python3 gerar_leitura_carbono.py LEITURA_carbono_para_leitor-leigo.md LEITURA_carbono_para_leitor-leigo.html"
+ ],
+ "nao_medido_declarado": {
+  "aviso": "Esta secao existe para que o limite seja declarado, nao descoberto. Auditor que recebe o limite escrito pode julgar o que importa.",
+  "citacoes": "As citacoes literais e os achados com pagina das fichas do lote do corpo foram conferidos por substring na pagina da extracao custodiada (zero falhas); as do lote R1, do mesmo modo.",
+  "o_que_o_registro_mede_e_o_que_nao_mede": "A conferencia por substring mede se o trecho existe na pagina declarada. Ela NAO mede se a fonte sustenta a afirmacao — isso e o objeto desta auditoria.",
+  "lacunas_declaradas": "PDFs do corpus sem extracao custodiada (dois deles de carbono: 100002 e 100008); obras triadas pela leitura do corpo e deixadas sem ficha (100024, 100032, 100047, 100063); fichas herdadas de outras gavetas sem pacote_fonte_privado neste pacote.",
+  "cinza": "Nenhuma obra do conjunto tem cinza de bambu no titulo; nenhum estudo de teor de cinza do carvao ou do biochar de bambu brasileiro."
+ },
+ "como_ler": "Este arquivo descreve o alvo_commit acima e vale apenas para ele. NAO ha ponteiro em ops/command-center/auditoria-atual/: a entrada do pacote e este arquivo, ao lado da resposta de hashes (AUDITORIA_SOL_BAMBU-CARBONO_HASHES_RESPONSE_R1_<alvo>.json).",
+ "fontes": [
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-2022-100005.md",
+   "papel": "ficha — The current status and potential research directions of soil microbial carbon in bamboo fo",
+   "no_repositorio": true
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-2022-100005.md",
+   "papel": "__PDF__",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/advance-bamboo-science-collection/Vol1/The-current-status-and-potential-research-directions-of_2022_Advances-in-Bam.pdf",
+   "sha256": "67a99c4395720f801f4c0328826aa23230cd1da9d67c6751d82ee656c0e12b45"
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-2022-100009.md",
+   "papel": "ficha — Fighting climate change with bamboo in Africa: The case of Kyela, Rungwe and Mufindi distr",
+   "no_repositorio": true
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-2022-100009.md",
+   "papel": "__PDF__",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/advance-bamboo-science-collection/Vol1/Fighting-climate-change-with-bamboo-in-Africa--The-case-o_2022_Advances-in-B.pdf",
+   "sha256": "27b7621475d52712b5b5640949c9ff59930886d674db79173805af92f7aab165"
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-2023-100012.md",
+   "papel": "ficha — Potential application and regeneration of bamboo biochar for wastewater treatment: A revie",
+   "no_repositorio": true
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-2023-100012.md",
+   "papel": "__PDF__",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/advance-bamboo-science-collection/Vol2/Potential-application-and-regeneration-of-bamboo-biocha_2023_Advances-in-Bam.pdf",
+   "sha256": "dd1d64ee33f212f90f0fe7388cac7fb428adba9de103706950e45a43c800c9a9"
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-2023-100029.md",
+   "papel": "ficha — Evaluation of the biomass, carbon sequestered and microbiota in a naturally growing Bambus",
+   "no_repositorio": true
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-2023-100029.md",
+   "papel": "__PDF__",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/advance-bamboo-science-collection/Vol4/Evaluation-of-the-biomass--carbon-sequestered-and-microbiot_2023_Advances-in.pdf",
+   "sha256": "e080f5833e9df04af1d4bf5b9c1cb82cddfe1e36e137870861b57e8c6706b731"
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-2023-100049.md",
+   "papel": "ficha — Use of the Wise method as a pretreatment for the selective removal of lignin to enhance th",
+   "no_repositorio": true
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-2023-100049.md",
+   "papel": "__PDF__",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/advance-bamboo-science-collection/Vol5/Use-of-the-Wise-method-as-a-pretreatment-for-the-selective_2023_Advances-in-.pdf",
+   "sha256": "b1d823c789fabd71c9f83268ca485313a8069dc15099de0e424d67bcf126c8a8"
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-2024-100054.md",
+   "papel": "ficha — Advancing circular economy for the growth, root development and elemental characteristics ",
+   "no_repositorio": true
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-2024-100054.md",
+   "papel": "__PDF__",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/advance-bamboo-science-collection/Vol6/Advancing-circular-economy-for-the-growth--root-development-_2024_Advances-i.pdf",
+   "sha256": "9ee83700aa77edfd5aa4b043a3cd0c0f965dea06e89fab0e01d19e7042b21db4"
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-2024-100055.md",
+   "papel": "ficha — Remote sensing, allometry, and carbon stocks of Phyllostachys aurea in the Western Highlan",
+   "no_repositorio": true
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-2024-100055.md",
+   "papel": "__PDF__",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/advance-bamboo-science-collection/Vol6/Remote-sensing--allometry--and-carbon-stocks-of-Phyllosta_2024_Advances-in-B.pdf",
+   "sha256": "6fbc6316b5e4e9eb86190b7c05094a82eae9a68a813ee9f58cfeb5ed3754def6"
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-2024-100060.md",
+   "papel": "ficha — Integrated CO2-hydrothermal carbonization and high-temperature steam gasification of bambo",
+   "no_repositorio": true
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-2024-100060.md",
+   "papel": "__PDF__",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/advance-bamboo-science-collection/Vol6/Integrated-CO2-hydrothermal-carbonization-and-high-temperat_2024_Advances-in.pdf",
+   "sha256": "d32dfe79fcbba95bd3b141225cd3399b53cf2c56e5ebb4626409a6e82662e0f0"
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-2024-100067.md",
+   "papel": "ficha — Valorization of bamboo charcoal as a low-cost adsorbent for waste water treatment: A mini ",
+   "no_repositorio": true
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-2024-100067.md",
+   "papel": "__PDF__",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/advance-bamboo-science-collection/Vol7/Valorization-of-bamboo-charcoal-as-a-low-cost-adsorbent-_2024_Advances-in-Ba.pdf",
+   "sha256": "ad73670ce9402603d11a31faef3704607d39000317c4abec1544f667059c18bc"
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-2024-100105.md",
+   "papel": "ficha — Solid residues after gasification of agricultural residues as scalable and economical CO2 ",
+   "no_repositorio": true
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-2024-100105.md",
+   "papel": "__PDF__",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/advance-bamboo-science-collection/Vol8/Solid-residues-after-gasification-of-agricultural-residue_2024_Advances-in-B.pdf",
+   "sha256": "4accc45c1e85ca645649916329ca574f11a7e1dd675041f173b327961d866572"
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-2024-100106.md",
+   "papel": "ficha — An assessment of bamboo charcoal briquettes derived from the two main bamboo species in Et",
+   "no_repositorio": true
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-2024-100106.md",
+   "papel": "__PDF__",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/advance-bamboo-science-collection/Vol9/An-assessment-of-bamboo-charcoal-briquettes-derived-from_2024_Advances-in-Ba.pdf",
+   "sha256": "8ccddc9463e2e82c59bc52904fa1b334c4a44813bca8b38748605a348c814ffd"
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-2024-100107.md",
+   "papel": "ficha — Development of site-specific allometric equation and predicting aboveground biomass of nat",
+   "no_repositorio": true
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-2024-100107.md",
+   "papel": "__PDF__",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/advance-bamboo-science-collection/Vol9/Development-of-site-specific-allometric-equation-and-predictin_2024_Advances.pdf",
+   "sha256": "17cff492eeec7416bd00558d4eeaa751c40ac1aeda583a75c921a6c574c1e36a"
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-2025-100126.md",
+   "papel": "ficha — Bamboo forests in Anji, China: An emerging nature-based solution to tackle climate change",
+   "no_repositorio": true
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-2025-100126.md",
+   "papel": "__PDF__",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/advance-bamboo-science-collection/Vol10/Bamboo-forests-in-Anji--China--An-emerging-nature-based_2025_Advances-in-Bam.pdf",
+   "sha256": "c13dc07cf4a5503ff812e44a63444b479b7017f37a726d684dae3a0289197c40"
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-2025-100139.md",
+   "papel": "ficha — Allometric equations for estimating biomass and carbon stocks of on-farm bamboo species in",
+   "no_repositorio": true
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-2025-100139.md",
+   "papel": "__PDF__",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/advance-bamboo-science-collection/Vol11/Allometric-equations-for-estimating-biomass-and-carbon-stoc_2025_Advances-in.pdf",
+   "sha256": "35142d3d24570e160444435e65415ec9715aa5fa1f51f75f900c969950b27559"
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-2025-100144.md",
+   "papel": "ficha — Bamboo-derived biochar as an efficient adsorbent for oxytetracycline removal from water",
+   "no_repositorio": true
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-2025-100144.md",
+   "papel": "__PDF__",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/advance-bamboo-science-collection/Vol11/Bamboo-derived-biochar-as-an-efficient-adsorbent-for-o_2025_Advances-in-Bamb.pdf",
+   "sha256": "a24b2c22235360633a12f62f1a3103911c96aa275c5f0f1af6563c69d92976ff"
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-2025-100148.md",
+   "papel": "ficha — Preparation and characterization of activated carbon from commercially important bamboo sp",
+   "no_repositorio": true
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-2025-100148.md",
+   "papel": "__PDF__",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/advance-bamboo-science-collection/Vol11/Preparation-and-characterization-of-activated-carbon-from-_2025_Advances-in-.pdf",
+   "sha256": "3366a08df7f9bc76939cfe5c1266de679374dffe49702c4e224e7d6454c76369"
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-2025-100153.md",
+   "papel": "ficha — Optimizing biomass pellet quality from sugarcane leaves and bamboo for sustainable biofuel",
+   "no_repositorio": true
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-2025-100153.md",
+   "papel": "__PDF__",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/advance-bamboo-science-collection/Vol11/Optimizing-biomass-pellet-quality-from-sugarcane-leaves-_2025_Advances-in-Ba.pdf",
+   "sha256": "11f691a56c7d8fb2d7c817102965233502d5e23eabebbad13f1ba4e1f5de6136"
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-2025-100161.md",
+   "papel": "ficha — Activation process optimization and MnO2/Ag modification results of bamboo-based columnar-",
+   "no_repositorio": true
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-2025-100161.md",
+   "papel": "__PDF__",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/advance-bamboo-science-collection/Vol11/Activation-process-optimization-and-MnO2-Ag-modification-_2025_Advances-in-B.pdf",
+   "sha256": "1342b9b396c7681b517f8d71535ea829fbfb4530d40aeabd36558ab7ece6cec0"
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-2025-100173.md",
+   "papel": "ficha — Harnessing the potentials of bamboo as a sustainable feedstock for bioenergy production",
+   "no_repositorio": true
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-2025-100173.md",
+   "papel": "__PDF__",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/advance-bamboo-science-collection/Vol12/Harnessing-the-potentials-of-bamboo-as-a-sustainable-f_2025_Advances-in-Bamb.pdf",
+   "sha256": "209c161edfcfb5ae64ca2843fbc6b2ae74064a878ac7df088c450d101a513300"
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-2025-100179.md",
+   "papel": "ficha — Potential barriers to bamboo-based carbon credit initiatives in Nepal: What stands in the ",
+   "no_repositorio": true
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-2025-100179.md",
+   "papel": "__PDF__",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/advance-bamboo-science-collection/Vol12/Potential-barriers-to-bamboo-based-carbon-credit-initia_2025_Advances-in-Bam.pdf",
+   "sha256": "a2e21274f460df3c72f7dddc733d54a96e4756d6e40e7771c22f43f681805d12"
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-2025-100184.md",
+   "papel": "ficha — Effects of soil composition and mulching treatments on biomass variations of Oxytenanthera",
+   "no_repositorio": true
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-2025-100184.md",
+   "papel": "__PDF__",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/advance-bamboo-science-collection/Vol12/Effects-of-soil-composition-and-mulching-treatments-on-biom_2025_Advances-in.pdf",
+   "sha256": "d913447751b0e8c18ab1d1942f01d0ece9f2fdaace5fb16e8be6fac2c2ee48da"
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-2025-100186.md",
+   "papel": "ficha — Study on the properties of activated carbon based on activation process and NaOH modificat",
+   "no_repositorio": true
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-2025-100186.md",
+   "papel": "__PDF__",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/advance-bamboo-science-collection/Vol12/Study-on-the-properties-of-activated-carbon-based-on-ac_2025_Advances-in-Bam.pdf",
+   "sha256": "27377a630454c9a49850d5282d10be7ebad526fde18cbb07c9e65ebc7a2c172c"
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-2025-100190.md",
+   "papel": "ficha — Carbon storage potential of Dendrocalamus hamiltonii Nees outside forest across different ",
+   "no_repositorio": true
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-2025-100190.md",
+   "papel": "__PDF__",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/advance-bamboo-science-collection/Vol12/Carbon-storage-potential-of-Dendrocalamus-hamiltonii-Nees-_2025_Advances-in-.pdf",
+   "sha256": "720d1ca426a99e8ff5d69665991cac32176e5a1e7950179163ebb9a90735e24b"
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-2025-100193.md",
+   "papel": "ficha — A minimum viable reactor for pyrolysis in wood-burning stoves: Bamboo biochar as a potenti",
+   "no_repositorio": true
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-2025-100193.md",
+   "papel": "__PDF__",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/advance-bamboo-science-collection/Vol12/A-minimum-viable-reactor-for-pyrolysis-in-wood-burning-stoves-_2025_Advances.pdf",
+   "sha256": "e018f22a6636f8c0b9ce757701539f87b4d170aac1dfc9359d329471fa3246bc"
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-2025-100205.md",
+   "papel": "ficha — Assessment of Bambusa vulgaris Schrad. ex J.C. Wendl., Dendrocalamus asper (Schult. & Schu",
+   "no_repositorio": true
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-2025-100205.md",
+   "papel": "__PDF__",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/advance-bamboo-science-collection/Vol13/Assessment-of-Bambusa-vulgaris-Schrad--ex-J-C--Wendl---Dendroc_2025_Advances.pdf",
+   "sha256": "6c1ae8c03735e54f07598bac7ba8fa68eb4e8f7a18d129b40abd835ad317f137"
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-2025-100207.md",
+   "papel": "ficha — Straw mulching increased soil organic carbon content and stability by stimulating mineral ",
+   "no_repositorio": true
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-2025-100207.md",
+   "papel": "__PDF__",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/advance-bamboo-science-collection/Vol13/Straw-mulching-increased-soil-organic-carbon-content-and-st_2025_Advances-in.pdf",
+   "sha256": "2fbbe7b94742fdb97d0c95a1a36fc5edb5a254852eb61b8d5532282ebc820666"
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-2025-100208.md",
+   "papel": "ficha — Allometric model for estimating above- and belowground biomass of Gigantochloa apus (Schul",
+   "no_repositorio": true
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-2025-100208.md",
+   "papel": "__PDF__",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/advance-bamboo-science-collection/Vol13/Allometric-model-for-estimating-above--and-belowground-bi_2025_Advances-in-B.pdf",
+   "sha256": "5c31bf38d01aaa2dda73cf41fa9b31e4f8bc63d34cc502285ee5f894b40f9e84"
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-2025-100209.md",
+   "papel": "ficha — Beyond carbon: Navigating ecosystem service synergies and trade-offs in bamboo expansion",
+   "no_repositorio": true
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-2025-100209.md",
+   "papel": "__PDF__",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/advance-bamboo-science-collection/Vol13/Beyond-carbon--Navigating-ecosystem-service-synergies-a_2025_Advances-in-Bam.pdf",
+   "sha256": "f305506d7485a002e8ed812749c1c38813e569166e8792175eb5d5e9757c1326"
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-2025-100216.md",
+   "papel": "ficha — Carbon stock of Oxytenanthera abyssinica (A.Rich.) Munro forests in northern Uganda: A vit",
+   "no_repositorio": true
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-2025-100216.md",
+   "papel": "__PDF__",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/advance-bamboo-science-collection/vol14/Carbon-stock-of-Oxytenanthera-abyssinica--A-Rich---Munro-f_2026_Advances-in-.pdf",
+   "sha256": "40618c674a0a3cd20bd0e9cabb8de20c77f746068ad98c37494737ae78514597"
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-2025-100217.md",
+   "papel": "ficha — Guide to bamboo carbon inventory and estimation in non-forest areas of Nepal: Insights fro",
+   "no_repositorio": true
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-2025-100217.md",
+   "papel": "__PDF__",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/advance-bamboo-science-collection/vol14/Guide-to-bamboo-carbon-inventory-and-estimation-in-non-fo_2026_Advances-in-B.pdf",
+   "sha256": "05dbdae03224b54515c797d2b21c7f6750cca6c60819874be8592131d6f3e238"
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-2026-100219.md",
+   "papel": "ficha — Transforming economic and environmental sustainability through bamboo: a systematic review",
+   "no_repositorio": true
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-2026-100219.md",
+   "papel": "__PDF__",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/advance-bamboo-science-collection/vol14/Transforming-economic-and-environmental-sustainability-_2026_Advances-in-Bam.pdf",
+   "sha256": "fb4ed046779e94da5653862258c5aeabaad0d0ad4ac988797151181d15ccedbd"
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-2026-100226.md",
+   "papel": "ficha — Reclamation of mature Bambusa bambos (L.) Voss culms into activated carbon for adsorptive ",
+   "no_repositorio": true
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-2026-100226.md",
+   "papel": "__PDF__",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/advance-bamboo-science-collection/vol14/Reclamation-of-mature-Bambusa-bambos--L---Voss-culms-into_2026_Advances-in-B.pdf",
+   "sha256": "666e4afca8dcc7fbe3f1b6f632f036ec9479e32c819b062774b5373062058076"
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-2026-100227.md",
+   "papel": "ficha — Variation in carbon stock along a slope gradient for a highland bamboo (Oldeania alpina (K",
+   "no_repositorio": true
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-2026-100227.md",
+   "papel": "__PDF__",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/advance-bamboo-science-collection/vol14/Variation-in-carbon-stock-along-a-slope-gradient-for-a-highlan_2026_Advances.pdf",
+   "sha256": "d0ef30a0c6326bc386124e2ce1db852e2ce342c995924fcf017a143d4669313d"
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-2026-100229.md",
+   "papel": "ficha — Carbon transfer dynamics in Moso bamboo (Phyllostachys edulis (Carri`ere) J.Houz.) sliced ",
+   "no_repositorio": true
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-2026-100229.md",
+   "papel": "__PDF__",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/advance-bamboo-science-collection/Vol15/Carbon-transfer-dynamics-in-Moso-bamboo--Phyllostachys-edulis_2026_Advances-.pdf",
+   "sha256": "201898401097c5348fdf4d60a5dd1b34454a80945e0c856736c3f95ed9608583"
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-2026-100230.md",
+   "papel": "ficha — Unbiased carbon sequestration estimation in parring bamboo (Gigantochloa atter (Hassk.) Ku",
+   "no_repositorio": true
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-2026-100230.md",
+   "papel": "__PDF__",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/advance-bamboo-science-collection/Vol15/Unbiased-carbon-sequestration-estimation-in-parring-bamboo--G_2026_Advances-.pdf",
+   "sha256": "1616b9629630dce708c8dbe4c55585473bdca5f41d6cf0e2f5fcbc415f8e20cc"
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-2026-100233.md",
+   "papel": "ficha — Environmental absorption by carbon derived from Bambusa bambos (L.) Voss: Characterization",
+   "no_repositorio": true
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-2026-100233.md",
+   "papel": "__PDF__",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/advance-bamboo-science-collection/Vol15/Environmental-absorption-by-carbon-derived-from-Bambusa-bam_2026_Advances-in.pdf",
+   "sha256": "58ca7c261f4d86abf1f42b09f61082e7c03164d7fa9ab6e12d039b5ed1adaaa9"
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-2026-100242.md",
+   "papel": "ficha — Effect of pyrolysis temperature on the properties of bamboo charcoal and its potential use",
+   "no_repositorio": true
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-2026-100242.md",
+   "papel": "__PDF__",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/advance-bamboo-science-collection/Vol15/Effect-of-pyrolysis-temperature-on-the-properties-of-bamb_2026_Advances-in-B.pdf",
+   "sha256": "3e31fda11876889716e89d85d2ad0bfe6bfac985c4cb839a7e67faf54e0b03ed"
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-2026-100245.md",
+   "papel": "ficha — Bamboo biomass-derived biochar for advanced water treatment: A comprehensive review of syn",
+   "no_repositorio": true
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-2026-100245.md",
+   "papel": "__PDF__",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/advance-bamboo-science-collection/Vol15/Bamboo-biomass-derived-biochar-for-advanced-water-treatment--_2026_Advances-.pdf",
+   "sha256": "5bf12edb0a6f86303c1437754b88ef89441d297d2d5f0bd2505154009f2c9d36"
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-2026-100249.md",
+   "papel": "ficha — Comparative iso-conversional kinetics of raw and carbonized Dendrocalamus asper (Schult. &",
+   "no_repositorio": true
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-2026-100249.md",
+   "papel": "__PDF__",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/advance-bamboo-science-collection/Vol15/Comparative-iso-conversional-kinetics-of-raw-and-carbonized-_2026_Advances-i.pdf",
+   "sha256": "592787ee228904116341a82213b4910d860382bd1e662dd4bc5bc9d1f7805366"
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-2026-100250.md",
+   "papel": "ficha — Palms and bamboos of Tanzania: Ecological, conservation and utilization structure",
+   "no_repositorio": true
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-2026-100250.md",
+   "papel": "__PDF__",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/advance-bamboo-science-collection/Vol16/Palms-and-bamboos-of-Tanzania--Ecological--conservati_2026_Advances-in-Bambo.pdf",
+   "sha256": "3619a7e61fc919f05e7bdf466d85fb13b30f63bd7d20aa0fc6d4e7ad46fb1060"
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-2026-100253.md",
+   "papel": "ficha — Harnessing the potential of bamboo for sustainable livelihoods in Sub-Saharan Africa: A me",
+   "no_repositorio": true
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-2026-100253.md",
+   "papel": "__PDF__",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/advance-bamboo-science-collection/Vol16/Harnessing-the-potential-of-bamboo-for-sustainable-livel_2026_Advances-in-Ba.pdf",
+   "sha256": "dfe2276eb8a454b430e014d15c22d4bc86e8a21b001167b9cc1a0b4bf978efa3"
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-2026-100254.md",
+   "papel": "ficha — Characterization of densified bamboo as an alternative to unsustainable woody biomass cook",
+   "no_repositorio": true
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-2026-100254.md",
+   "papel": "__PDF__",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/advance-bamboo-science-collection/Vol16/Characterization-of-densified-bamboo-as-an-alternative-to_2026_Advances-in-B.pdf",
+   "sha256": "d54058c410cac50526639acfda9421d1b04755f536b4537708e331092a58ffdd"
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-2026-100256.md",
+   "papel": "ficha — Recent advances in the synthesis and application of bamboo-based carbonaceous materials fo",
+   "no_repositorio": true
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-2026-100256.md",
+   "papel": "__PDF__",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/advance-bamboo-science-collection/Vol16/Recent-advances-in-the-synthesis-and-application-of-bamboo-_2026_Advances-in.pdf",
+   "sha256": "787c1a7e54d6f977d97941f0c23b912cf2059f667a4aa2d5ec1e08866ec6da00"
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-2026-100259.md",
+   "papel": "ficha — Effect of soil mounding on growth and barrier formation of bamboo bio-fence under close sp",
+   "no_repositorio": true
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-2026-100259.md",
+   "papel": "__PDF__",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/advance-bamboo-science-collection/Vol16/Effect-of-soil-mounding-on-growth-and-barrier-formation-of_2026_Advances-in-.pdf",
+   "sha256": "d9bccc94f27a67858232554aaf43f714c3dba9bfd87253920d98bd2c09536770"
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-chambers-2025-bamboo-to-biochar.md",
+   "papel": "ficha — From bamboo to biochar: a critical review of bamboo pyrolysis conditions and products with",
+   "no_repositorio": true
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-chambers-2025-bamboo-to-biochar.md",
+   "papel": "__PDF__",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/bambu-carbono-fontes-externas-20261220/chambers-2025-bamboo-to-biochar-rsc.pdf",
+   "sha256": "d28bfa76377e014cce6444d7798763658e7f1b5576b03fa225cfe13017389dab"
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-ebc-2024-guidelines-biochar-v10-4e.md",
+   "papel": "ficha — European Biochar Certificate — Guidelines for a Sustainable Production of Biochar",
+   "no_repositorio": true
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-ebc-2024-guidelines-biochar-v10-4e.md",
+   "papel": "__PDF__",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/bambu-carbono-fontes-externas-20261220/ebc-2024-guidelines-v10-4.pdf",
+   "sha256": "3575bc37847d90d430844fef26553020aa0aac1c48ce407ece59ee8e8d165ae4"
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-goldstandard-2026-parc-m400-16-v1-0.md",
+   "papel": "ficha — GS4GG PAA M400-16 — Production and Application for the Removal of Carbon via Biochar (PARC",
+   "no_repositorio": true
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-goldstandard-2026-parc-m400-16-v1-0.md",
+   "papel": "__PDF__",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/bambu-carbono-certificacoes-20261224/gs_parc_m400-16_v1.0.pdf",
+   "sha256": "97372d2a5e656094aa0de4089fb8d1197afa870e36c8effa4789b599cd3a9f8a"
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-matarru-shin-2025-biochar-emissoes-negativas.md",
+   "papel": "ficha — Biochar Production Technology as a Negative Emission Strategy: A Review",
+   "no_repositorio": true
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-matarru-shin-2025-biochar-emissoes-negativas.md",
+   "papel": "__PDF__",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/bambu-carbono-fontes-externas-20261220/matarru-shin-2025-biochar-negative-emission-energies.pdf",
+   "sha256": "92488e945cbbaf861a46b42416dba6f82c3403a66088071b478040842dd3f368"
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-puro-2025-biochar-edition-2025-v2.md",
+   "papel": "ficha — Puro.earth Certification Framework — Biochar, Edition 2025 V2",
+   "no_repositorio": true
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-puro-2025-biochar-edition-2025-v2.md",
+   "papel": "__PDF__",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/bambu-carbono-certificacoes-20261224/puro_biochar_2025_v2.pdf",
+   "sha256": "fd21d44b81b4b3c8e375e7bc36a5e152b208ec6df6a0b7c206e1dad396d48c6b"
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-rodrigues-2023-qualidade-biochar-rendimento-pirolise.md",
+   "papel": "ficha — The importance of biochar quality and pyrolysis yield for soil carbon sequestration in pra",
+   "no_repositorio": true
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-rodrigues-2023-qualidade-biochar-rendimento-pirolise.md",
+   "papel": "__PDF__",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/bambu-carbono-fontes-externas-20261220/rodrigues-2023-biochar-quality-pyrolysis-yield-ejss.pdf",
+   "sha256": "eb736d1bd5f582a8b35c12dc993371c527001632e8b405aabac7f9c08790a572"
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-verra-2025-vm0044-biochar-v1-2.md",
+   "papel": "ficha — VM0044 Biochar Utilization in Soil and Non-Soil Applications, Version 1.2",
+   "no_repositorio": true
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-verra-2025-vm0044-biochar-v1-2.md",
+   "papel": "__PDF__",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/bambu-carbono-certificacoes-20261224/vm0044_v1.2.pdf",
+   "sha256": "5ceeb2e7e8d6f85d9881790bf440a0e4ce6c93bed84d4e9ea2d5fbe5219ac7b0"
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-verra-2025-vm0047-arr-v1-1.md",
+   "papel": "ficha — VM0047 Afforestation, Reforestation, and Revegetation, Version 1.1",
+   "no_repositorio": true
+  },
+  {
+   "path": "docs/analyses/bambu-carbono/fichas/ficha-verra-2025-vm0047-arr-v1-1.md",
+   "papel": "__PDF__",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/bambu-carbono-certificacoes-20261224/vm0047_v1.1.pdf",
+   "sha256": "2fdccb9764a0b06283e974142d0ff250910f81686dc53bcc197f6cf90d53de3d"
+  }
+ ]
+}
