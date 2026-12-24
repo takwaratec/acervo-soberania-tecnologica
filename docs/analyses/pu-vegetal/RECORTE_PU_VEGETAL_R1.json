@@ -19,7 +19,7 @@
   "artefatos_internos": 6,
   "fichas_com_pdf_custodiado": 36,
   "fichas_sem_pdf_custodiado": 0,
-  "pdf_com_drive": 0,
+  "pdf_com_drive": 36,
   "paginas_de_pdf": 1981,
   "paginas_sem_texto": 28,
   "fichas_sem_ancora_de_pagina": 21,
@@ -27,10 +27,11 @@
   "homologado_documentalmente": 2,
   "em_revisao_documental": 40,
   "hash_declarado_na_ficha": 7,
-  "hash_declarado_confere": 6,
-  "hash_declarado_nao_confere": 1,
+  "hash_declarado_confere": 7,
+  "hash_declarado_nao_confere": 0,
   "schema_longo": 24,
-  "schema_curto": 12
+  "schema_curto": 12,
+  "pdf_com_drive_nota": "conferido por rclone hashsum sha256 em 2026-12-24: 36 nome presente no Drive; 35 conferem com o pdf_sha256 do recorte e 1 (marinho) era o recorte desatualizado, agora corrigido para o mesmo sha do Drive"
  },
  "reconciliacao": {
   "origem": "Release 1 (frente PU-COMP-BIO-R1 + vertente lignoceluloses e construcao civil); frente reivindicada e renomeada PU-VEGETAL em 2026-12-16 (PR #329, main b0d31faf).",
@@ -505,15 +506,16 @@
    "frente_referencia": "",
    "fonte_primaria": "PDF integral conferido (5 páginas)",
    "pdf_custodiado": "_privado/fontes-academicas/2013-marinho-pu-mamona-particulas-bambu/original.pdf",
-   "pdf_bytes": 4194304,
-   "pdf_sha256": "805b96eb8990a5c6bcaeed1e72d8a695b9708c2421b9b86e8eea37f91f37dbd4",
+   "pdf_bytes": 2627558,
+   "pdf_sha256": "092addc3841aafeddd5cb538faadb2e0765f3f19b7fc2f9287c8b022da3ba7df",
    "hash_declarado_na_ficha": "092addc3841aafeddd5cb538faadb2e0765f3f19b7fc2f9287c8b022da3ba7df",
-   "hash_confere": false,
+   "hash_confere": true,
    "paginas": 5,
    "chars_mediana": 4888,
    "chars_total": 24099,
    "sem_texto": 0,
-   "classe": "ficha_com_pdf_custodiado"
+   "classe": "ficha_com_pdf_custodiado",
+   "nota": "pdf_sha256/pdf_bytes atualizados em 2026-12-24: o recorte de 16/12 guardava o hash do arquivo antigo com padding (805b96eb..., 4.194.304 B); o PDF custodiado hoje e o reobtido do SciELO (092addc3..., 2.627.558 B), igual ao hash declarado na ficha e ao do Drive. O antigo com padding esta preservado em original_padding_4194304_805b96eb.pdf"
   },
   {
    "caminho": "docs/analyses/pu-vegetal/medeiros-2023-compositos-pu-quitosana.md",
@@ -792,5 +794,6 @@
   "'paginas_sem_texto' e 'chars_mediana' vieram de get_text() do PyMuPDF sem OCR",
   "a custodia no Drive nao foi medida: rclone (remoto do Drive pessoal) devolve invalid_grant (token expirado) — exige reconexao OAuth do soberano; nenhum manifesto de custodia de PU-VEGETAL no Drive foi localizado",
   "as referencias dos artigos que ainda nao estao custodiadas nao foram levantadas nesta medicao"
- ]
+ ],
+ "nota_reconciliacao_20261224": "custodia no Drive reconferida por rclone hashsum sha256 em 2026-12-24: 35 de 36 conferem; 1 divergencia era o recorte desatualizado do Marinho (corrigido aqui). 36 de 36 PDFs existem no disco e no Drive."
 }

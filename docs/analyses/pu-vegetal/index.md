@@ -161,3 +161,9 @@ Capítulo de contexto (16/12/2026): a planta e o óleo que dão origem a este PU
 ## Nota de pesquisa (20/12/2026)
 
 - [Warka Water: o colapso da torre de bambu e a hipótese não testada da impermeabilização com PU vegetal](NOTA_PESQUISA_warka_water_pu_vegetal_20261220.md) — hipótese declarada; fonte custodiada (AGA 2019, 16 p.)
+
+## Nota de custódia e varredura (24/12/2026)
+
+- [Custódia reconciliada — Drive quarentena-20261224 e reprocessamento R4 (24/12/2026)](NOTA_CUSTODIA_RECONCILIADA_20261224.md) — 36 de 36 PDFs no Drive, hash confere contra o recorte; 21 fichas sem âncora de página.
+- [Varredura Advances in Bamboo Science (254 PDFs) por PU vegetal (24/12/2026)](VARREDURA_BAMBOO_SCIENCE_254_PU_VEGETAL_20261224.json) — achado: Napolitano et al. 2024 (DOI 10.1016/j.bamboo.2024.100115), ficha própria aberta.
+- [Ficha: Napolitano et al. 2024 — painéis sanduíche de alumínio e anéis de bambu com adesivo PU de mamona](napolitano-2024-paineis-sanduiche-bambu-pu-mamona-umidade.md)
