@@ -1,0 +1,166 @@
+{
+ "schema": "ACERVO_LOTE_R4_BAMBU_CARBONO_CORPO",
+ "gaveta": "bambu-carbono",
+ "frente": "BAMBU-CARBONO",
+ "data": "2026-12-24",
+ "origem": "Recorte pela leitura do corpo (RECORTE_BAMBU-CARBONO_R4.json): 19 obras fora do recorte R1 de 25, extracoes EN integral custodiadas em _privado/governanca-operacional/extracoes/advance-bamboo-science/lote_producao_final_2026-08-27/",
+ "estado_documental": "em-revisao-documental",
+ "homologacao": "pendente (Codex e chancela humana)",
+ "total_fichas": 19,
+ "citacoes_literais_conferidas": 68,
+ "achados_com_pagina": 144,
+ "fichas": [
+  {
+   "arquivo": "docs/analyses/bambu-carbono/fichas/ficha-2023-100012.md",
+   "doi": "10.1016/j.bamboo.2022.100012",
+   "sha256": "ae4a18a38b38e4cbf4f964ef65e6eeca4009acd0f921ef9358d379a610c1313a",
+   "bytes": 9675,
+   "citacoes": 4,
+   "achados": 11
+  },
+  {
+   "arquivo": "docs/analyses/bambu-carbono/fichas/ficha-2024-100067.md",
+   "doi": "10.1016/j.bamboo.2024.100067",
+   "sha256": "a8cde5c4166daa4ba8a1950601929aa5059e628c7ea965f5343074edf5c7ac25",
+   "bytes": 5840,
+   "citacoes": 1,
+   "achados": 2
+  },
+  {
+   "arquivo": "docs/analyses/bambu-carbono/fichas/ficha-2025-100205.md",
+   "doi": "10.1016/j.bamboo.2025.100205",
+   "sha256": "b2c6293cc1a0f6a82528df7efd3e8b38946979a985e33f20012f980f8b3460bb",
+   "bytes": 9059,
+   "citacoes": 4,
+   "achados": 10
+  },
+  {
+   "arquivo": "docs/analyses/bambu-carbono/fichas/ficha-2024-100055.md",
+   "doi": "10.1016/j.bamboo.2023.100055",
+   "sha256": "7e269cb4bdf3385f2faff9386f44f229a62e6463b37c9a2b79d2295d1bae9d79",
+   "bytes": 8580,
+   "citacoes": 4,
+   "achados": 8
+  },
+  {
+   "arquivo": "docs/analyses/bambu-carbono/fichas/ficha-2022-100009.md",
+   "doi": "10.1016/j.bamboo.2022.100009",
+   "sha256": "09d17024d65f1f757fb80efe6aa44993aba3b8a4196b22457444dbbd663ba39b",
+   "bytes": 9529,
+   "citacoes": 4,
+   "achados": 15
+  },
+  {
+   "arquivo": "docs/analyses/bambu-carbono/fichas/ficha-2024-100054.md",
+   "doi": "10.1016/j.bamboo.2023.100054",
+   "sha256": "ee2502a832cf1c3d65b78dd4829af521166cbebf299943485a4d25f298f4944d",
+   "bytes": 8527,
+   "citacoes": 3,
+   "achados": 9
+  },
+  {
+   "arquivo": "docs/analyses/bambu-carbono/fichas/ficha-2026-100259.md",
+   "doi": "10.1016/j.bamboo.2026.100259",
+   "sha256": "01b2118c4dc9a2d6969f5cc8a28d0b589eb61ea6d8be12478071ce1cb4f99eb7",
+   "bytes": 9323,
+   "citacoes": 4,
+   "achados": 12
+  },
+  {
+   "arquivo": "docs/analyses/bambu-carbono/fichas/ficha-2026-100253.md",
+   "doi": "10.1016/j.bamboo.2026.100253",
+   "sha256": "b677f7e5500939608352bcca7df41fe9dce8187b16b12856afc3f15a9bed36a5",
+   "bytes": 8708,
+   "citacoes": 4,
+   "achados": 9
+  },
+  {
+   "arquivo": "docs/analyses/bambu-carbono/fichas/ficha-2025-100173.md",
+   "doi": "10.1016/j.bamboo.2025.100173",
+   "sha256": "76dd77b0428156079be3342399ee74d486b283375eff424e49cc36a0832136b4",
+   "bytes": 7776,
+   "citacoes": 4,
+   "achados": 9
+  },
+  {
+   "arquivo": "docs/analyses/bambu-carbono/fichas/ficha-2023-100029.md",
+   "doi": "10.1016/j.bamboo.2023.100029",
+   "sha256": "6563d4d16868348011401ffff04f471e8fbf947d90a053ff9e2a44a0d4343980",
+   "bytes": 7602,
+   "citacoes": 4,
+   "achados": 10
+  },
+  {
+   "arquivo": "docs/analyses/bambu-carbono/fichas/ficha-2025-100209.md",
+   "doi": "10.1016/j.bamboo.2025.100209",
+   "sha256": "445f0f9ef66a08498953604b308dbdb6a3d6c1594464f62dd09b1c98c27d721a",
+   "bytes": 6799,
+   "citacoes": 4,
+   "achados": 4
+  },
+  {
+   "arquivo": "docs/analyses/bambu-carbono/fichas/ficha-2022-100005.md",
+   "doi": "10.1016/j.bamboo.2022.100005",
+   "sha256": "df49f777c745135dc69b13709ca6dddef438a3d7c1837ae9983219c65ca49d32",
+   "bytes": 7470,
+   "citacoes": 4,
+   "achados": 7
+  },
+  {
+   "arquivo": "docs/analyses/bambu-carbono/fichas/ficha-2025-100126.md",
+   "doi": "10.1016/j.bamboo.2025.100126",
+   "sha256": "e2bc9efbdf45e7734af4fa06918e7f3fef1f1188d8090c124d790b0885bf74d9",
+   "bytes": 6434,
+   "citacoes": 3,
+   "achados": 3
+  },
+  {
+   "arquivo": "docs/analyses/bambu-carbono/fichas/ficha-2026-100250.md",
+   "doi": "10.1016/j.bamboo.2026.100250",
+   "sha256": "39bfeed3f3a2937b85444ac3c347b34d4ad0169f825253d8e89975940c219a22",
+   "bytes": 6383,
+   "citacoes": 3,
+   "achados": 3
+  },
+  {
+   "arquivo": "docs/analyses/bambu-carbono/fichas/ficha-2026-100219.md",
+   "doi": "10.1016/j.bamboo.2025.100219",
+   "sha256": "ced6bb4ff269aef2a97909d66c4a94115a7d18a19da0329520ef23880f78548d",
+   "bytes": 6011,
+   "citacoes": 3,
+   "achados": 3
+  },
+  {
+   "arquivo": "docs/analyses/bambu-carbono/fichas/ficha-2026-100256.md",
+   "doi": "10.1016/j.bamboo.2026.100256",
+   "sha256": "5c01d1a46e099fe14fc1f825c4041404311e8b721738b4097782c3b1f73dd278",
+   "bytes": 8319,
+   "citacoes": 4,
+   "achados": 11
+  },
+  {
+   "arquivo": "docs/analyses/bambu-carbono/fichas/ficha-2023-100049.md",
+   "doi": "10.1016/j.bamboo.2023.100049",
+   "sha256": "73a4ebeda38a5d692c0d3fcba5fb254316d1e2f0165ecdfd2aba39c460a7c0e8",
+   "bytes": 6061,
+   "citacoes": 3,
+   "achados": 4
+  },
+  {
+   "arquivo": "docs/analyses/bambu-carbono/fichas/ficha-2024-100060.md",
+   "doi": "10.1016/j.bamboo.2024.100060",
+   "sha256": "1fe10a2e9cccab3ee96a5532a64b02ca396c18c0db335fa4b3c567e56d7b8966",
+   "bytes": 6133,
+   "citacoes": 4,
+   "achados": 6
+  },
+  {
+   "arquivo": "docs/analyses/bambu-carbono/fichas/ficha-2024-100105.md",
+   "doi": "10.1016/j.bamboo.2024.100105",
+   "sha256": "5719e7323b5ba3878f5af66682fa688cc202b8af622e4d006ccb4013971e7120",
+   "bytes": 6809,
+   "citacoes": 4,
+   "achados": 8
+  }
+ ]
+}

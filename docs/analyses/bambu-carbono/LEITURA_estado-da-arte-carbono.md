@@ -5,7 +5,7 @@ titulo: "Bambu, carbono — do estoque ao produto"
 subtitulo: "Síntese Curatorial Baseada em Evidências — edição de leitura"
 natureza: edicao-de-leitura
 estado_documental: em-revisao-documental
-responsavel_curadoria: Fabio F. Resck
+responsavel_curadoria: Fabio Takwara
 versao: 1
 data_revisao: 2026-12-24
 gaveta: bambu-carbono
@@ -16,7 +16,7 @@ frente: BAMBU-CARBONO
 
 ## O que este texto faz, e o que ele não faz
 
-Este texto reúne o que vinte e nove obras custodiadas medem sobre o carbono do bambu — do colmo no campo ao carvão que sai do forno. Ele é a edição de leitura da gaveta `bambu-carbono`: escrita em prosa, para quem chega sem química e sem direito, com cada número e cada página conferidos contra a fonte.
+Este texto reúne o que quarenta e oito obras científicas custodiadas, e quatro documentos normativos de certificação, medem e exigem sobre o carbono do bambu — do colmo no campo ao carvão que sai do forno. Ele é a edição de leitura da gaveta `bambu-carbono`: escrita em prosa, para quem chega sem química e sem direito, com cada número e cada página conferidos contra a fonte.
 
 A regra que governa todas as páginas seguintes é uma só: o que a fonte mediu fica dito com o número e com a página; o que a fonte apenas cita de outro estudo fica dito como citação; e o que a gaveta ainda não tem fica declarado como lacuna. Esconder uma divergência interna da fonte seria mentir sobre a qualidade da prova, e por isso, onde a própria fonte se contradiz, as duas versões aparecem lado a lado.
 
@@ -38,7 +38,7 @@ A gaveta `bambu-carbono` nasceu em 20 de dezembro de 2026, por ato do soberano, 
 
 O recorte que a gaveta adotou, já decidido pelo soberano em 26 de novembro, é amplo: o carbono do bambu, do estoque ao produto. A fronteira com as gavetas vizinhas foi escrita antes de qualquer ficha: o que **queima para gerar calor** é da gaveta do forno e do fogão; o carvão que sai do forno é desta; a polpa e a celulose ficam fora; o dano de ataque biológico é da fitossanidade; o desempenho estrutural do colmo é da gaveta estrutural; o líquido pirolenhoso e os tratamentos por biocida são das gavetas de tratamento.
 
-Em 20 de dezembro, uma conferência de custódia mediu o corpus candidato: a triagem das 254 obras do Bamboo Science por título e DOI deu 25 obras de carbono, e a bibliografia do Caderno 6 do autor — peça autoral que não entra nesta gaveta como fonte — indicava dez fontes de terceiro, das quais nove estão custodiadas e uma está local a confirmar. A busca externa achou, na mesma data, quatro fontes que faltavam: Chambers 2025, Matarru e Shin 2025, Rodrigues 2023 e o European Biochar Certificate v10.4E. Todas foram custodiadas em local e no Drive, com hash conferido, e ficharadas pela R4.
+Em 20 de dezembro, uma conferência de custódia mediu o corpus candidato: a triagem das 254 obras do Bamboo Science por título e DOI deu 25 obras de carbono; a leitura do corpo das 249 extrações custodiadas, em 24 de dezembro, achou outras 19 obras de carbono que o título não mostrava, e a gaveta passou a ter 44 fichas científicas do acervo (mais 4 obras de outras gavetas e 4 normas de certificação), e a bibliografia do Caderno 6 do autor — peça autoral que não entra nesta gaveta como fonte — indicava dez fontes de terceiro, das quais nove estão custodiadas e uma está local a confirmar. A busca externa achou, na mesma data, quatro fontes que faltavam: Chambers 2025, Matarru e Shin 2025, Rodrigues 2023 e o European Biochar Certificate v10.4E. Todas foram custodiadas em local e no Drive, com hash conferido, e ficharadas pela R4.
 
 **Nota de custódia.** As 29 fichas apontam para o PDF integral guardado na área de custódia privada do acervo, com o hash conferido contra o campo de hash do front matter; a conferência das quatro fontes externas no Drive foi refeita em 24 de dezembro e deu cinco arquivos com zero diferenças. Nenhum arquivo foi promovido a público, e a custódia não é homologação.
 
@@ -56,6 +56,9 @@ O estoque de carbono de um povoamento de bambu é, antes de qualquer conversa so
 
 **Um exemplo de conta:** a obra de Baharuddin e Daud (2026) sobre *Gigantochloa atter* escolheu o modelo BM1, `W = 0,348 × D^1,830` (PDF p. 1, 8), e obteve por balanço de composição química um teor total de carbono de 49,17 % da biomassa seca, com 38,57 % de celulose, 18,20 % de hemicelulose e 2,97 % de cinza (PDF p. 4). É o tipo de número que vale para aquela espécie e aquele método: quem propõe a conta para outra espécie precisa medir de novo.
 
+
+**O que a leitura do corpo acrescentou.** A triagem de dezembro, feita pelo título, deixou de fora obras que tratam de estoque no texto e não no nome. A leitura do corpo do acervo achou outras seis de estoque. Masisi e colegas (2022) mediram sessenta parcelas destrutivas em três distritos da Tanzânia e acharam estoque médio de 41,2 t C/ha em Kyela, 21,6 em Mufindi e 13,7 em Rungwe, com 68 % do carbono acima do solo no colmo (PDF p. 4); o estoque diminui com a idade do colmo (PDF p. 4) e a menor altitude rendeu o maior estoque (PDF p. 4). Kaam e colegas (2024) ajustaram equações alométricas para *Phyllostachys aurea* nos Camarões com setenta e cinco bambus medidos e Landsat 8 (PDF p. 3), comparando modelos por viés e R2 (PDF p. 6). A obra de Ogunjobi e colegas (2023), na Nigéria, mediu um povoamento natural de *Bambusa vulgaris* e achou 59,42 t/ha de biomassa total, 30,55 t C/ha de carbono acima do solo e 24,29 t C/ha no solo até 45 cm (PDF p. 2) — mas o rizoma foi estimado como 5 % da biomassa acima do solo, não medido (PDF p. 3). Cheng e colegas (2022) revisam o carbono microbiano do solo e lembram que os estoques de carbono do solo somam cerca de 75 % do carbono do ecossistema de floresta de bambu (PDF p. 4). Kumar e colegas (2026) mediram uma cerca viva de *Bambusa bambos* e *Dendrocalamus strictus* num experimento de amontoamento e acharam um ganho de 70 % na biomassa de colmos de *B. bambos* (PDF p. 9) e a maior reserva de carbono em *B. bambos* com amontoamento (1,83 t por 100 m de cerca, PDF p. 6). Li e colegas (2025) foram além do carbono: em cinco cenários de expansão do bambu, mediram trocas e sinergias entre estoque de carbono, água e outros serviços (PDF p. 1) — o estoque de carbono não é o único serviço que o bambu leva ao território.
+
 ## Parte 4, biomassa para o produto — pellets, briquetes e combustível
 
 O carbono sai do campo de duas maneiras: como colmo que vai para construção, ou como material que vai para forno. A fronteira entre as duas é objeto de outra gaveta; aqui interessa o que o forno produz e o que o processo de densificação conserva ou perde.
@@ -68,6 +71,9 @@ O carbono sai do campo de duas maneiras: como colmo que vai para construção, o
 
 **O que as três obras dizem juntas.** Pellets, briquetes e carvão são três respostas à mesma pergunta prática — como tirar mais energia de um material que perde massa quando carboniza. As três convergem num ponto: a carbonização aumenta o poder calorífico por quilo (a obra de Jimenez e colegas, 2026, mediu aumento de 35,7–44,1 % no GCV, PDF p. 6) e reduz a massa, de modo que o produto caro é o mais concentrado. Quem decide entre vender o colmo cru, o briquete ou o carvão está decidindo, antes de tudo, quanto carbono deseja embarcar por tonelada transportada.
 
+
+**O carvão como produto, e o briquete comparado ao carvão mineral.** Mubiru e colegas (2025), em Uganda, carbonizaram 65 kg de bambu seco de três espécies e mostraram que *Bambusa vulgaris* teve o maior rendimento e o carvão mais energético, com o maior carbono fixo e o menor teor de cinza, enquanto o teor de cinza baixou o poder calorífico em todas (PDF p. 6–7). Awogbemi e Desai (2025) revisam a bioenergia do bambu — torrefação a 200–300 °C (PDF p. 4), pellets moídos a 70 °C (PDF p. 8) e pellets a 60 MPa como alternativa ao carvão (PDF p. 9). Alamerew e colegas (2026), em revisão sistemática de 71 artigos de 1147, registram que o briquete de bambu tem 3400–4200 kcal/kg, abaixo do carvão mineral (5000–8000 kcal/kg) (PDF p. 8). Nguyen et al. (2024) dão a rota do hidrochar: HTC com CO2 a 240 °C e gaseificação a vapor a 900 °C, com eficiência de gaseificação 88 % maior que a do bambu cru (PDF p. 2).
+
 ## Parte 5, biochar — o carbono que fica no solo
 
 Biochar é o carvão que não é queimado: é produzido em pirólise controlada e enterrado ou incorporado ao solo, onde se espera que permaneça por séculos. A promessa de "emissões negativas" repousa sobre essa permanência, e a gaveta tem três revisões e uma norma que medem até onde a promessa se sustenta.
@@ -79,6 +85,9 @@ Biochar é o carvão que não é queimado: é produzido em pirólise controlada 
 **O que o artigo de Rodrigues e colegas mede.** Rodrigues, Budai, Elsgaard e colegas (2023) examinam a relação entre a qualidade do biochar e o rendimento da pirólise em 77 pontos de dados: o ajuste entre a fração permanente de carbono e a razão H/Corg deu R² de 0,35 (R² ajustado 0,33), e a queda da fração permanente ficou mais acentuada acima de H/Corg = 0,6 (PDF pp. 4–5). Em 13 das 20 matérias-primas, a relação entre o carbono entregue (C-yield) e a razão H/Corg foi estatisticamente significativa, com queda média de 1,7 % no C-yield para cada aumento de 0,1 em H/Corg (PDF p. 6). Para biochars com H/Corg abaixo de 0,6, o carbono estabilizado (CSE) calculado ficou entre 25 % e 50 %; o ótimo médio estimado foi 41,4 %, com intervalo de confiança de 36,9 %–45,9 %, associado a temperaturas de 500–550 °C (PDF p. 7). A tradução é: a temperatura que maximiza a estabilidade também diminui o rendimento em massa — não há almoço grátis na pirólise.
 
 **A norma que disciplina o biochar.** O *European Biochar Certificate* v10.4E (2024) é diretriz voluntária de produtor, não lei internacional. Ela trabalha com uma lista positiva de matéria-prima, com restrições adicionais para classes destinadas a uso agrícola; exige que cada lote tenha identificação e código QR, com duração máxima de 365 dias; limita a variação da temperatura de pirólise a 20 % do valor declarado — 600 °C admite 480–720 °C — e a composição da biomassa a uma variação relativa da mesma ordem, com o exemplo 50/50 → 40/60; fixa a razão molar H/Corg em < 0,7 no geral e < 0,4 para as classes FeedPlus e Feed (PDF pp. 17, 21–22); e prevê limites de PAH e de metais por classe, inspeção anual e aproveitamento de pelo menos 70 % do calor excedente (PDF pp. 26–30, 44). Uma passagem do texto remete a uma transição de Feed até 31/12/2023, anterior à versão datada de 2024; a ficha registra que ela não pode ser tratada como vigente sem checagem adicional.
+
+
+**O biochar como insumo agronômico.** Odega e colegas (2023) revisam o biochar de bambu para tratamento de água: o carvão melhora a adsorção com modificação (PDF p. 1), é melhor formado a 400 °C, porque acima de 500 °C grupos funcionais se perdem (PDF p. 2), e a regeneração térmica é o método mais comum (PDF p. 6). Asante e colegas (2024), no Gana, testaram biochar e esterco de galinha em solo degradado por garimpo com *B. vulgaris* e acharam resposta significativa no crescimento (PDF p. 3) — mas o tratamento com 10 t/ha de biochar teve o pior resultado (PDF p. 3), o que a obra registra sem explicar na extração.
 
 ## Parte 6, carvão ativado — o que mede a área, e o que mede a água
 
@@ -96,27 +105,49 @@ Carvão ativado é carvão de bambu submetido a vapor ou a agente químico que a
 
 **O que o conjunto não permite.** Nenhuma das obras mede adsorção em efluente real com matriz complexa; quase todas usam solução padrão em batelada; e os números de capacidade máxima são de um contaminante por vez, em condições de laboratório. A passagem do batelada para o filtro real exige coluna, ciclos de reuso e água de composição conhecida, e as obras declaram falta.
 
-## Parte 7, crédito de carbono — uma obra, e o que ela mostra
 
-A sublinha do crédito tem uma única obra, e ela é uma revisão narrativa: Ayer (2025) pergunta o que impede o Nepal de converter bambu em crédito de carbono. O autor revisou 95 documentos — artigos, relatórios técnicos, política e literatura cinza até 2024 — e mapeou as barreiras em metodologia, monitoramento, verificação e financiamento (PDF p. 2).
+**O carbono do bambu como filtro e como área.** A revisão de Nzyoki e colegas (2026) compila área superficial de até 1798 m²/g em hidrochar de bambu ativado (PDF p. 6), 558 mg/g de remoção de azul de metileno (PDF p. 6) e rejeita a ideia de que a ativação é barata: o custo de produção de biochar e hidrochar fica entre US$ 70 e 150 por tonelada (PDF p. 13). A obra que usa o método Wise como pré-tratamento (2023) mostrou que a deslignificação leva a área BET a 1370 m²/g (PDF p. 5). Nguyen (2024) testou o resíduo sólido da gaseificação do bambu como adsorvente de CO2: o SR-Bamboo ficou atrás do bagaço, com 8,x wt% de capacidade a 25 °C e 3 wt% em gás de combustão (PDF p. 6), e manteve 90–91 % da capacidade após 30 ciclos (PDF p. 6). O carvão de bambu como adsorvente barato também tem revisão própria (Narzary e colegas, 2024), e o calor do carvão de bambu serve para tratar água.
 
-**Os números que ela reporta do mercado global.** Os dados de mercado são citados de outros estudos, e não medidos pelo autor: o conjunto de florestas de bambu acumula de 94 a 392 Mg C/ha (Van der Lugt et al., 2018, PDF p. 2); espécies de bambu no mundo cobrem mais de 53 espécies em 12 gêneros, e a taxa média global de sequestro reportada é 12 Mg CO₂/ha/ano (PDF pp. 1–2); na Índia, o sequestro em biomassa aérea ficou entre 1 e 2,3 Mg/ha/ano e no solo entre 0,14 e 0,39 Mg/ha/ano (Debnath et al., 2022, PDF p. 2). No mercado, os projetos de bambu no VCS eram 13 de 520 projetos florestais e 0,34 % das reduções anuais (PDF p. 4); o único projeto de bambu no CCER chinês, o Tongshan, tem 700 ha e sequestro anual estimado de cerca de 6.556 Mg (PDF p. 3). No Brasil, a obra não é objeto.
+## Parte 7, crédito de carbono — o que a gaveta tem depois da leitura do corpo
+
+A sublinha do crédito tinha uma única obra, e ela é uma revisão narrativa: Ayer (2025) pergunta o que impede o Nepal de converter bambu em crédito de carbono. O autor revisou 95 documentos — artigos, relatórios técnicos, política e literatura cinza até 2024 — e mapeou as barreiras em metodologia, monitoramento, verificação e financiamento (PDF p. 2).
+
+**Os números que ela reporta do mercado global.** Os dados de mercado são citados de outros estudos, e não medidos pelo autor: o conjunto de florestas de bambu acumula de 94 a 392 Mg C/ha (Van der Lugt et al., 2018, PDF p. 2); espécies de bambu no mundo cobrem mais de 53 espécies em 12 gêneros, e a taxa média global de sequestro reportada é 12 Mg CO₂/ha/ano (PDF pp. 1–2); na Índia, o sequestro em biomassa aérea ficou entre 1 e 2,3 Mg/ha/ano e no solo entre 0,14 e 0,39 Mg/ha/ano (Debnath et al., 2022, PDF p. 2). No mercado, os projetos de bambu no VCS eram 13 de 520 projetos florestais e 0,34 % das reduções anuais (PDF p. 4); o que as metodologias exigem hoje, depois dessa revisão, está na parte 8; o único projeto de bambu no CCER chinês, o Tongshan, tem 700 ha e sequestro anual estimado de cerca de 6.556 Mg (PDF p. 3). No Brasil, a obra não é objeto.
 
 **As barreiras que ela identifica.** O texto aponta a falta de definição de floresta que inclua bambu, a ausência de protocolos de MRV específicos, a indefinição de direitos sobre o carbono e a falta de incentivo financeiro dirigido (PDF p. 5). A revisão declara ser narrativa, e não sistemática; o mapa de distribuição potencial foi modelado e não validado em campo (PDF p. 5). É o tipo de obra que organiza a pergunta e não a responde com medição.
 
-**O que falta.** A gaveta não tem obra sobre o mercado de carbono brasileiro, nem sobre o MRV do bambu no Brasil, nem sobre linhas de crédito para projetos de bambu. A peça não deve ser lida como se essas medições existissem.
 
-## Parte 8, o que a gaveta não tem ainda
+**Depois da leitura do corpo, a sublinha do crédito ganha três obras.** Wakweya (2026), meta-síntese sobre cinco países da África Subsaariana, registra que o carvão de bambu em fornos melhorados tem eficiência de 25–30 % e, em briquete, cerca de 28 MJ/kg contra 25 MJ/kg do carvão de madeira (PDF p. 5), que a Etiópia tem uma National Clean Cooking Roadmap (2025–2030) que integra o carvão de bambu (PDF p. 6) e que projetos comunitários elevaram a renda em mais de 40 % (PDF p. 6) — números de fontes citadas, não medidos pela autora. Pan e colegas (2025), sobre o distrito chinês de Anji, citam estoque total de ecossistema de até 392 t C/ha em florestas de bambu da Ásia, África e Américas (PDF p. 1) e lembram que a comoditização de florestas em mercados de carbono responde por cerca de metade das categorias de remoção de CO2 (PDF p. 1). Makonda e colegas (2026) usam o inventário florestal nacional da Tanzânia (NAFORMA) e dados de campo de 2015 a 2023 (PDF p. 1) — a base de qualquer contabilidade de país — e situam o sequestro de carbono entre os serviços do bambu (PDF p. 1). Nenhuma das três é medição de crédito: são contexto, política e base de dados, e a ficha de cada uma diz isso.
+
+**O que falta.** A gaveta não tem obra sobre o mercado de carbono brasileiro, nem sobre o MRV do bambu no Brasil, nem sobre linhas de crédito para projetos de bambu. A peça não deve ser lida como se essas medições existissem. O que existe de norma está na parte 8, e norma não é medição.
+
+## Parte 8, certificações — Verra, Gold Standard, Puro e o selo do biochar
+
+A revisão de Ayer (2025), lida na parte 7, diz que o bambu não tem metodologia própria e que as regras do mercado foram desenhadas para florestas tradicionais. A afirmação é verdadeira para o conjunto que ela examinou, mas não para o estado atual dos registros: em 2025 e 2026, três programas abriram ou consolidaram rotas de certificação que alcançam o biochar de bambu, e uma delas nomeia o bambu expressamente. Quatro documentos foram lidos para esta parte, custodiados com hash e fichados.
+
+**Verra, o VCS e a VM0044 — o biochar como remoção.** A metodologia *VM0044 Biochar Utilization in Soil and Non-Soil Applications*, versão 1.2 de 27 de junho de 2025, é global, do Escopo Setorial 13 (manuseio e disposição de resíduos), e credita apenas o biochar que chega a uma aplicação elegível (PDF p. 4). Quatro condições definem quem entra: instalação nova (greenfield); insumo de biomassa residual, «purely biogenic waste biomass and not purpose-grown» (p. 9); uso do biochar em até um ano da produção (p. 13); e razão molar H:Corg menor ou igual a 0,7 (p. 13). Torrefação e carbonização hidrotérmica ficam fora (p. 9), e o carvão para queima é excluído (p. 8, nota 6). No solo, são elegíveis lavoura, pastagem, solo urbano vegetado e floresta, exceto áreas úmidas (p. 13); fora do solo, só biochar de instalações de alta tecnologia, em cimento, asfalto e produtos de longa vida (p. 13). A permanência é calculada em 100 anos, com fator de decaimento por temperatura de pirólise: 0,89 acima de 600 °C, 0,80 entre 450 e 600 °C e 0,65 entre 350 e 450 °C (p. 22, Tabela 3). A adicionalidade usa lista positiva, com a massa convertida limitada a 5 % da biomassa residual mundial (p. 4).
+
+**Verra e a VM0047 — o bambu entra pela porta do ARR.** A metodologia *VM0047 Afforestation, Reforestation, and Revegetation*, versão 1.1 de 14 de maio de 2025, não é de biochar: é de plantio e restauração. Mas ela resolve, no texto, uma das barreiras que Ayer aponta: a definição de unidade de plantio inclui expressamente «discrete bamboo clump» (p. 7), e a definição de biomassa lenhosa inclui «trees, shrubs, palms, and bamboo» (p. 8). Na abordagem por censo, o plantio direto disperso é aceito até 50 unidades por hectare (p. 10), com linha de base zero nas condições declaradas e sem desconto de vazamento (p. 6). O limite é o escopo: a metodologia exige que a atividade estabeleça, aumente ou restaure cobertura vegetal, ou aumente estoque em floresta existente não manejada para madeira nos últimos dez anos; um bambuzal comercial já estabelecido e manejado não é automaticamente elegível.
+
+**Gold Standard e a PARC — a rota que aceita o fogão doméstico.** A metodologia *GS4GG PAA M400-16 — Production and Application for the Removal of Carbon via Biochar (PARC)*, versão 1.0 publicada em 2 de novembro de 2026, credita «durable carbon dioxide removals only» e não credita emissões evitadas (p. 1). A remoção é medida como o carbono que se espera que permaneça no sumidouro depois de 200 anos, líquido de emissões e vazamento (p. 2). A arquitetura é por porte: a Faixa 1 cobre unidades manuais e semimanuais abaixo de 1 t de biomassa seca por dia, em rede sob agregador; a Faixa 2, de 1 a 15 t/dia; a Faixa 3, acima de 15 t/dia (p. 1). No lugar do H:Corg único, a norma combina qualidade e eficiência: H:Corg de até 0,4 na Faixa 1 e até 0,5 nas Faixas 2 e 3 para o crédito padrão de 200 anos (p. 11), e uma razão de eficiência de carbono (NCER) de pelo menos 5, ou seja, cinco unidades de carbono estocado para cada unidade de emissão da atividade (p. 18). A reserva de reversão mínima é de 2,5 % (p. 54). E há uma exclusão que interessa diretamente à parte 6 deste texto: carvão ativado com índice de iodo acima de 500 mg/g e coke metalúrgico «are fundamentally incompatible with the durable storage requirements of this methodology» (p. 18).
+
+**Puro.earth — o padrão dedicado só à remoção.** A *Puro.earth Certification Framework — Biochar*, edição 2025 v2 aprovada em 27 de novembro de 2025, emite certificados de remoção (CORCs) de uma tonelada métrica de CO₂ equivalente líquida (p. 4), na forma CORC200+ (pp. 8, 11), para biochar com H/Corg «strictly below 0.70» (p. 34) e carbono «durably stored over several centuries» (p. 16). A metodologia não exige tecnologia específica — qualquer reator serve, desde que o produto passe no teste de H/Corg (p. 34).
+
+**O European Biochar Certificate não é emissor de crédito.** Vale a distinção que a parte 5 já registra: o EBC v10.4E certifica qualidade e processo do biochar, com classes de uso e limites de contaminantes, e não emite crédito de carbono. Os quatro documentos desta parte são outra coisa: são as regras de quem transforma tonelada de carbono em tonelada de crédito.
+
+**O que isso muda na leitura.** Primeiro, a lacuna de crédito deixa de ser «uma obra, uma revisão narrativa»: passa a ser uma revisão científica mais quatro documentos normativos, três dos quais publicados em 2025 e 2026. Segundo, a barreira do bambu é mais estreita do que parecia: não há metodologia de biochar que nomeie o bambu, e isso importa para resíduo de beneficiamento; mas há metodologia de ARR que o nomeia, e isso importa para plantio e restauração. Terceiro, as três rotas de crédito de biochar têm exigências que se movem juntas: qualidade do carbono (H/Corg), permanência (100 ou 200 anos) e eficiência (NCER ou lista positiva) — e nenhuma delas aceita carvão destinado a queima.
+
+## Parte 9, o que a gaveta não tem ainda
 
 O que falta é parte do resultado. Cinco lacunas estão declaradas, com o número que as mede.
 
 - **Cinza de bambu — 0 obras no acervo.** Nenhuma das 254 obras tem cinza no título; os estudos de cinza entram por fichas de outras gavetas, e a gaveta do carbono não tem ficha própria.
-- **Crédito e MRV — 1 obra, revisão narrativa.** Não há estudo primário, nem dado de mercado brasileiro, nem análise de metodologia do VCS ou do CCER com números do Brasil.
+- **Crédito e MRV — 4 obras científicas e 4 documentos normativos.** Há a revisão narrativa das barreiras no Nepal, a meta-síntese de meios de vida na África Subsaariana, o caso de Anji e o inventário de palmeiras e bambus da Tanzânia, além das metodologias Verra VM0044, Verra VM0047, Gold Standard PARC e Puro.earth Biochar; não há estudo primário, nem dado de mercado brasileiro, nem análise do CCER com números do Brasil.
 - **Cinética, escala e reuso — não medidos.** As obras de adsorção são de batelada, com solução padrão, sem reuso e sem coluna; as de produção são de bancada, com um só lote.
 - **Estoque em campo — sítios específicos.** As equações alométricas existem para algumas espécies e sítios, e não há uma série temporal de longo prazo que mostre como o estoque evolui com o manejo.
 - **Durabilidade do carbono no solo — presunção, não observação.** A estabilidade do biochar em solo é inferida de limiares de literatura (O/C < 0,4 e H/C < 0,6), e a obra que o faz declara que a pesquisa está "primarily confined to laboratory settings" (PDF p. 8).
 
-## Parte 9, como ler os números deste texto
+## Parte 10, como ler os números deste texto
 
 Os números vêm da fonte, e cada um traz a página. Onde a fonte escreve em % de massa, em MJ/kg ou em mg/g, o texto mantém a unidade da fonte; onde ela usa m²/g, mantém m²/g. A conversão para unidades do Sistema Internacional não foi feita porque a fonte já está no SI exceto por unidades usuais do setor (tonelada, hectare, megagrama), e a conversão de t para Mg é 1:1.
 
@@ -124,9 +155,9 @@ Onde duas obras medem o mesmo objeto com unidades diferentes, o texto as mantém
 
 A unidade que mais importa aqui é a de carbono: um hectare de bambu bem manejado estoca dezenas de toneladas de carbono, e por isso um pequeno erro de equação em gramas por colmo vira centenas de toneladas em uma área. É por isso que a gaveta começa pelas equações, e não pelos créditos.
 
-## Parte 10, a agenda de pesquisa
+## Parte 11, a agenda de pesquisa
 
-As lacunas medidas na parte 8 viram, nesta parte, perguntas com medida e critério de fracasso. Elas não são pedido de autorização: são o que o leitor deve esperar ver respondido.
+As lacunas medidas na parte 9 viram, nesta parte, perguntas com medida e critério de fracasso. Elas não são pedido de autorização: são o que o leitor deve esperar ver respondido.
 
 1. **Equações para o Brasil.** Existe equação alométrica calibrada para bambu nativo ou cultivado no Brasil? **Medida:** R² e MAPE de modelos para pelo menos duas espécies e três sítios; **fracasso:** R² abaixo de 0,7 fora do sítio de calibração.
 2. **Cinza:** qual o teor de cinza do carvão e do biochar de bambu brasileiro, por espécie e por temperatura? **Medida:** % de cinza em análise imediata, com n e desvio; **fracasso:** ausência de n e de desvio.
@@ -136,7 +167,7 @@ As lacunas medidas na parte 8 viram, nesta parte, perguntas com medida e critér
 
 ## Referências e fontes de localização
 
-As 29 obras fichadas, com ano e DOI. Todas as fichas estão em `fichas/` e todas as fontes foram conferidas contra o PDF custodiado.
+As 48 obras científicas fichadas, com ano e DOI, e — em bloco separado — as 4 normas e metodologias de certificação lidas para a parte 8. Todas as fichas estão em `fichas/` e todas as fontes foram conferidas contra o PDF custodiado.
 
 - ABEBE, Shiferaw; JAYARAMAN, Durai; MALINGA, Michael; PERRY, Ayakaka; REZA, Selim (2025). *Carbon stock of Oxytenanthera abyssinica (A.Rich.) Munro forests in northern Uganda: A vital nature-based climate solution*. Advances in Bamboo Science. DOI 10.1016/j.bamboo.2025.100216.
 - AYER, Santosh (2025). *Potential barriers to bamboo-based carbon credit initiatives in Nepal: What stands in the way?* Advances in Bamboo Science. DOI 10.1016/j.bamboo.2025.100179.
@@ -168,11 +199,38 @@ As 29 obras fichadas, com ano e DOI. Todas as fichas estão em `fichas/` e todas
 - ZHANG, Suzhen; LIU, Huan; LIANG, Yipeng; e outros (2025). *Activation process optimization and MnO2/Ag modification results of bamboo-based columnar-shaped activated carbon*. Advances in Bamboo Science. DOI 10.1016/j.bamboo.2025.100161.
 - OSTAPIV, Fabiano; OSTAPIV, Gabriel; FRANCIA, João; e outros (2025). *A minimum viable reactor for pyrolysis in wood-burning stoves: Bamboo biochar as a potential solid fuel*. Advances in Bamboo Science. DOI 10.1016/j.bamboo.2025.100193.
 
+- ALAMEREW, Amsalu Nigatu; ZHU, Zhen; KOZAK, Robert; NELSON, Harry; SHRESTHA, Anil Kumar; HE, Mei; e outros (2026). *Transforming economic and environmental sustainability through bamboo: a systematic review*. Advances in Bamboo Science. DOI 10.1016/j.bamboo.2025.100219.
+- ASANTE, Kwaku Onwona-Hwesofour; AKOTO, Daniel Sarfo; DERKYI, Nana Sarfo Agyemang; ABUGRE, Simon (2024). *Advancing circular economy for the growth, root development and elemental characteristics of bamboo (Bambusa vulgaris) on galamsey-degraded soil*. Advances in Bamboo Science. DOI 10.1016/j.bamboo.2023.100054.
+- AWOGEMI, Omojola; DESAI, Dawood A. (2025). *Harnessing the potentials of bamboo as a sustainable feedstock for bioenergy production*. Advances in Bamboo Science. DOI 10.1016/j.bamboo.2025.100173.
+- BEGNA WAKWEYA, Rusha (2026). *Harnessing the potential of bamboo for sustainable livelihoods in Sub-Saharan Africa: A meta-synthesis*. Advances in Bamboo Science. DOI 10.1016/j.bamboo.2026.100253.
+- CHENG, Xuekun; LIU, Shuhan; ZHOU, Yufeng; SHI, Yongjun; XU, Lin (2022). *The current status and potential research directions of soil microbial carbon in bamboo forest*. Advances in Bamboo Science. DOI 10.1016/j.bamboo.2022.100005.
+- KUMAR, Dinesh; YADAV, Ram Swaroop; SHARMA, Prashant; KADAM, Darshan Manikrao; SHANKAR, Kripa; SINGH, Deepak; MEENA, Mukesh; PATEL, Ramkishor; JINGER, Dinesh; KAUSHAL, Rajesh (2026). *Effect of soil mounding on growth and barrier formation of bamboo bio-fence under close spacing in semi-arid conditions*. Advances in Bamboo Science. DOI 10.1016/j.bamboo.2026.100259.
+- LI, Chong-En; WANG, Sheng-Hong; WU, Shu-Ping; CHEN, Wei-Hong; YUAN, Mei-Hua (2025). *Beyond carbon: Navigating ecosystem service synergies and trade-offs in bamboo expansion*. Advances in Bamboo Science. DOI 10.1016/j.bamboo.2025.100209.
+- MAKONDA, Fortunatus Bulabo; ZAHABU, Eliakimu Mnkondo; MWETA, Mbonea Joshua (2026). *Palms and bamboos of Tanzania: Ecological, conservation and utilization structure*. Advances in Bamboo Science. DOI 10.1016/j.bamboo.2026.100250.
+- MASISI, Bhoke; ZABEL, Astrid; BLASER, Jürgen; AUGUSTINO, Suzana (2022). *Fighting climate change with bamboo in Africa: The case of Kyela, Rungwe and Mufindi districts – Tanzania*. Advances in Bamboo Science. DOI 10.1016/j.bamboo.2022.100009.
+- MUBIRU, Derrick; KALANZI, Fred; SYOFUNA, Agatha; MWANJA, Christine Kalembe; KIYINGI, Isaac (2025). *Assessment of Bambusa vulgaris Schrad. ex J.C. Wendl., Dendrocalamus asper (Schult. & Schult.f.) Backer and Dendrocalamus strictus (Roxb.) Nees charcoal for biomass energy applications in Uganda*. Advances in Bamboo Science. DOI 10.1016/j.bamboo.2025.100205.
+- NARZARY, Illora; MAHATO, Rinki Kumari; MIDDHA, Sushil Kumar; USHA, Talambedu; GOYAL, Arvind Kumar (2024). *Valorization of bamboo charcoal as a low-cost adsorbent for waste water treatment: A mini review*. Advances in Bamboo Science. DOI 10.1016/j.bamboo.2024.100067.
+- NGUYEN, Hong Nam (2024). *Solid residues after gasification of agricultural residues as scalable and economical CO2 adsorption materials*. Advances in Bamboo Science. DOI 10.1016/j.bamboo.2024.100105.
+- NGUYEN et al. (2024). *Integrated CO2-hydrothermal carbonization and high-temperature steam gasification of bamboo feedstock*. Advances in Bamboo Science. DOI 10.1016/j.bamboo.2024.100060.
+- NZYOKI, Kevin; CHEPNGENO, Deffler; MAENA, Kevin; OKELLO, Veronica A.; NDUNDA, Elizabeth; SHIKUKU, Victor (2026). *Recent advances in the synthesis and application of bamboo-based carbonaceous materials for environmental remediation: A review*. Advances in Bamboo Science. DOI 10.1016/j.bamboo.2026.100256.
+- ODEGA, Chioma A.; AYODELE, Olubunmi O.; OGUTUGA, Samson O.; ANGURUWA, Gloria T.; ADEKUNLE, Abiodun E.; FAKOREDE, Clement O. (2023). *Potential application and regeneration of bamboo biochar for wastewater treatment: A review*. Advances in Bamboo Science. DOI 10.1016/j.bamboo.2022.100012.
+- OGUNJOBI, Joseph O.; OJO, Peter O. (2023). *Evaluation of the biomass, carbon sequestered and microbiota in a naturally growing Bambusa vulgaris stand*. Advances in Bamboo Science. DOI 10.1016/j.bamboo.2023.100029.
+- PAN, Chunyu; WANG, Guangyu; XU, Lin; LI, Chong; SHRESTHA, Anil; YING, Mengjia; LU, Wenming; INNES, John L.; KOZAK, Robert; ZHOU, Guomo (2025). *Bamboo forests in Anji, China: An emerging nature-based solution to tackle climate change*. Advances in Bamboo Science. DOI 10.1016/j.bamboo.2025.100126.
+- KAAM, Rene; TCHAMBA, Martin; NFORNKAH, Barnabas Neba; DJOMO, Cédric Chimi (2024). *Remote sensing, allometry, and carbon stocks of Phyllostachys aurea in the Western Highlands of Cameroon*. Advances in Bamboo Science. DOI 10.1016/j.bamboo.2023.100055.
+- *Use of the Wise method as a pretreatment for the selective removal of lignin to enhance the preparation of porous carbon from bamboo* (2023). Advances in Bamboo Science. DOI 10.1016/j.bamboo.2023.100049.
+
+**Normas e metodologias de certificação (4):**
+
+- GOLD STANDARD FOR THE GLOBAL GOALS (2026). *GS4GG PAA M400-16 — Production and Application for the Removal of Carbon via Biochar (PARC)*, v1.0, publicação 02/11/2026. Gold Standard. Sem DOI.
+- PURO.EARTH (2025). *Puro.earth Certification Framework — Biochar*, Edition 2025 V2, aprovada em 27 de novembro de 2025. Puro.earth Oy. Sem DOI.
+- VERRA (2025). *VM0044 Biochar Utilization in Soil and Non-Soil Applications*, v1.2, 27 de junho de 2025. Verified Carbon Standard, Escopo Setorial 13. Sem DOI.
+- VERRA (2025). *VM0047 Afforestation, Reforestation, and Revegetation*, v1.1, 14 de maio de 2025. Verified Carbon Standard, Escopo Setorial 14. Sem DOI.
+
 **Fontes citadas de outras gavetas (por link, não migram):** Brancher (2010), *Estoque e ciclagem de carbono de sistemas agroflorestais em Tomé-Açu*; Maia e outros (2021), *Biochar e o eucalipto* (Embrapa Florestas, cap. 13); Martins (2004), *Determinação do potencial de sequestro de carbono na recuperação de matas ciliares*; Matarru e Shin (2025), *Biochar Production Technology as a Negative Emission Strategy: A Review* (ficha herdada, linkada).
 
 ## Nota de autoria, assistência e responsabilidade
 
-Texto de Fabio F. Resck. A pergunta, a seleção das obras e a decisão sobre o que se afirma são do autor. A assistência de agente de IA se deu na leitura das fichas, na conferência de cada número e de cada página contra a fonte e na composição do texto; o autor responde pela versão publicada.
+Texto de Fabio Takwara. A pergunta, a seleção das obras e a decisão sobre o que se afirma são do autor. A assistência de agente de IA se deu na leitura das fichas, na conferência de cada número e de cada página contra a fonte e na composição do texto; o autor responde pela versão publicada.
 
 **Sobre as fontes.** Cada número citado foi conferido contra a obra, com página ou localização por seção, artigo ou registro. O que não pôde ser lido em texto integral aparece declarado como tal, e não é usado para atribuir requisito, prazo ou método a nenhuma norma. Onde duas fontes oficiais divergem, as duas aparecem.
 

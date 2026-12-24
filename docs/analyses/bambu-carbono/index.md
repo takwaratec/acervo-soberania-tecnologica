@@ -16,8 +16,10 @@ existir no mapa: o acervo *Advances in Bamboo Science* (254 PDFs) é **fonte** d
 não frente própria.
 
 > **Estado.** Gaveta aberta em 20/12/2026; o **lote R4 inicial** (25 fichas das obras de carbono do acervo
-> *Advances in Bamboo Science*) está em `fichas/`, todas `em-revisao-documental` — nada homologado. A conferência
-> de custódia e a fila de busca externa seguem em `CONFERENCIA_BUSCA_EXTERNA_20261220.md`.
+> *Advances in Bamboo Science*) e o **lote R4 do corpo** (19 fichas novas, achadas pela leitura do corpo das 249
+> extrações — 44 fichas do acervo ao todo) estão em `fichas/`, todas `em-revisao-documental` — nada homologado.
+> A conferência de custódia e a fila de busca externa seguem em `CONFERENCIA_BUSCA_EXTERNA_20261220.md`; o
+> recorte pela leitura do corpo está em `RECORTE_BAMBU-CARBONO_R4.md`.
 
 ## Objeto
 
@@ -51,8 +53,11 @@ de tratamento. Quando uma fonte servir a dois objetos, a ficha mora em uma só e
 - [Gerador do recorte](registro/triagem_carbono_20261220.py): script versionado que produziu o JSON.
 - [Edição de leitura — estado da arte em prosa](LEITURA_estado-da-arte-carbono.md) e o HTML derivado
   [`LEITURA_estado-da-arte-carbono.html`](LEITURA_estado-da-arte-carbono.html), gerados por
-  [`gerar_leitura_carbono.py`](gerar_leitura_carbono.py): 29 obras fichadas, 10 partes, referências com DOI.
-  Todas as fichas em `em-revisao-documental`; nada homologado.
+  [`gerar_leitura_carbono.py`](gerar_leitura_carbono.py): 52 fichas (48 obras científicas + 4 normas de
+  certificação), 11 partes, referências com DOI. Todas as fichas em `em-revisao-documental`; nada homologado.
+- [Texto para leitor leigo](LEITURA_carbono_para_leitor-leigo.md) e o HTML derivado
+  [`LEITURA_carbono_para_leitor-leigo.html`](LEITURA_carbono_para_leitor-leigo.html): a mesma matéria sem as
+  passagens de edição e de governança; gerado pelo mesmo script com o mesmo casco.
 
 ## Lote R4 — 25 fichas em leitura integral (20/12/2026)
 
@@ -62,6 +67,19 @@ de tratamento. Quando uma fonte servir a dois objetos, a ficha mora em uma só e
 - Todas `em-revisao-documental`: 100 citações literais conferidas no marcador de página da extração e 706 achados
   do §4 com página. Revisão Codex/Teco e chancela humana pendentes — nada homologado.
 
+## Lote R4 do corpo — 19 fichas novas (24/12/2026)
+
+- [Recorte pela leitura do corpo — 254 PDFs](RECORTE_BAMBU-CARBONO_R4.md) e o JSON
+  [`RECORTE_BAMBU-CARBONO_R4.json`](RECORTE_BAMBU-CARBONO_R4.json), gerados por
+  [`registro/triagem_carbono_corpo_20261224.py`](registro/triagem_carbono_corpo_20261224.py): 25 do recorte R1
+  + 23 candidatas do script (10 forte + 13 média) → 19 fichadas (10 fortes + 9 médias) e 4 descartadas na leitura + 201 fora
+  + 5 PDFs sem extração custodiada.
+- 19 fichas novas em `fichas/` (100009, 100012, 100005, 100054, 100055, 100067, 100173, 100205, 100253,
+  100256, 100259, 100029, 100049, 100060, 100105, 100126, 100209, 100219, 100250), ficha R4 de leitura
+  integral: 68 citações literais conferidas no marcador de página e 144 achados do §4 com página; manifesto em
+  `LOTE_R4_20261224_CORPO_MANIFESTO.json`. Todas `em-revisao-documental`; 4 obras triadas e sem ficha
+  (100024, 100032, 100047, 100063) ficam registradas no recorte para a próxima rodada.
+
 ## Fontes externas custodiadas — 4 fichas (20/12/2026)
 
 - 4 fichas das fontes do Caderno 6 achadas na busca externa e custodiadas em local e Drive em 20/12/2026:
@@ -69,6 +87,17 @@ de tratamento. Quando uma fonte servir a dois objetos, a ficha mora em uma só e
   [Matarru & Shin 2025](fichas/ficha-matarru-shin-2025-biochar-emissoes-negativas.md),
   [Rodrigues 2023](fichas/ficha-rodrigues-2023-qualidade-biochar-rendimento-pirolise.md),
   [EBC v10.4E (2024)](fichas/ficha-ebc-2024-guidelines-biochar-v10-4e.md); todas `em-revisao-documental`.
+
+## Certificações — 4 fichas (24/12/2026)
+
+- [Verra VM0044 v1.2 (2025) — biochar](fichas/ficha-verra-2025-vm0044-biochar-v1-2.md)
+- [Verra VM0047 v1.1 (2025) — ARR, com bambu nomeado](fichas/ficha-verra-2025-vm0047-arr-v1-1.md)
+- [Gold Standard PARC M400-16 v1.0 (2026) — biochar](fichas/ficha-goldstandard-2026-parc-m400-16-v1-0.md)
+- [Puro.earth Biochar Edition 2025 v2 (2025)](fichas/ficha-puro-2025-biochar-edition-2025-v2.md)
+
+Custódia em `_privado/fontes-documentais/bambu-carbono-certificacoes-20261224/` e extração em
+`_privado/governanca-operacional/extracoes/bambu-carbono-certificacoes-20261224/` (`MANIFESTO_SHA256.txt`).
+Busca externa de 24/12/2026; as fichas leem os documentos direto.
 
 ## O que a gaveta NÃO contém ainda
 

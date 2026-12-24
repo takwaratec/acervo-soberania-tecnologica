@@ -4,7 +4,9 @@
 LEITURA — a edição de leitura do estado da arte do carbono do bambu, em
 arquivo único, offline, no molde editorial da casa (o mesmo da peça das cúpulas geodésicas).
 
-Texto-fonte: LEITURA_estado-da-arte-carbono.md (esta gaveta).
+Texto-fonte: LEITURA_estado-da-arte-carbono.md (esta gaveta), ou o arquivo passado
+como primeiro argumento (e a saída como segundo), para gerar edições derivadas:
+    python3 gerar_leitura_carbono.py LEITURA_carbono_para_leitor-leigo.md LEITURA_carbono_para_leitor-leigo.html
 Casco, CSS e conversor vêm do gerador da prévia de bambu-tratamento.
 
 R2 (2026-12-23): a redação candidata R2 cita o Acervo, as fichas e permalinks do
@@ -184,5 +186,9 @@ def validar(doc, med):
 
 
 if __name__ == "__main__":
+    if len(sys.argv) >= 2:
+        PECA = sys.argv[1]
+    if len(sys.argv) >= 3:
+        SAIDA = sys.argv[2]
     doc, med = montar()
     sys.exit(0 if not validar(doc, med) else 1)
