@@ -7,8 +7,8 @@ estado_documental: em-revisao-documental
 homologacao_automatica: false
 gaveta: soberania-social
 frente: SOBERANIA-SOCIAL
-versao: 1
-data_revisao: 2026-12-18
+versao: 2
+data_revisao: 2026-12-24
 responsavel_curadoria: Fabio Takwara
 assistencia_documental: "agente de IA, sujeito a revisao humana"
 escopo: "estado da arte em prosa — corpus da CPI das ONGs (Senado) com o recorte do FDD; material custodiado em 2026-12-18"
@@ -45,11 +45,14 @@ não governamentais, e o que produziu foi um inventário de fluxos e de lacunas 
 inventário para chegar à pergunta de controle: **existe hoje um mecanismo que obrigue o gestor a aplicar o
 recurso finalístico na finalidade para a qual ele foi arrecadado — e que o responsabilize quando não aplica?**
 
-**O mecanismo de controle não aparece no corpus revisado.** O que a série de execução e as autorizações de
-redirecionamento mostram é que a obrigação de aplicar o recurso na finalidade não é exigível no desenho legal
-vigente, até onde este corpo documenta. Esta é uma afirmação sobre o que foi medido aqui, não sobre a existência
-ou inexistência absoluta. O caminho até ela passa por entender o que a comissão fez, com que limite, e o que
-ela deixou de medir.
+**Não foi localizado, neste corpus, um mecanismo que obrigue o gestor a aplicar o recurso na finalidade.** O
+que a série de execução e as autorizações de redirecionamento mostram é que, no período documentado, os
+recursos saíram da destinação finalística por decisão administrativa e por norma expressa — e o corpus registra
+também instrumentos de controle existentes (atuação do TCU, prestação de contas, deliberações do CFDD,
+requerimentos parlamentares). Se esses instrumentos bastam para garantir a destinação é a pergunta; este texto
+não conclui pela inexigibilidade da obrigação e não faz parecer jurídico. Esta é uma afirmação sobre o que foi
+localizado aqui, não sobre a existência ou inexistência de controle no ordenamento. O caminho até ela passa por
+entender o que a comissão fez, com que limite, e o que ela deixou de medir.
 
 ### O objeto: a CPI das ONGs e o que ela produziu
 
@@ -164,7 +167,10 @@ Depois de desfeita a troca, o que o relatório informa é 2022 = R$ 69.549.590 e
 último é o total impresso, e a soma recalculada dos cinco itens de 2021 dá **R$ 67.941.230**, um real a mais. A
 diferença de R$ 1,00 entre a soma recalculada de 2021 (R$ 67.941.230) e o total impresso (R$ 67.941.229) foi
 observada e sua causa não está demonstrada na fonte — o documento não explica. **Mais de 80% das receitas são de origem estrangeira**, nos dois exercícios. A despesa de pessoal
-em 2022 foi de **R$ 27.405.316** — mais de 40% das receitas.
+em 2022 foi de **R$ 27.405.316**; o relatório da CPI afirma (p. 135) que ela "superou 40%" das receitas, mas,
+com o total corrigido pela própria comissão (R$ 69.549.590), o percentual é **39,4%** (R$ 27.405.316 ÷
+R$ 69.549.590) — a conclusão percentual da CPI não fecha com a correção que ela mesma fez dos totais, e a
+divergência fica registrada. Sobre o total de 2021 (R$ 67.941.229), o percentual seria 40,3%.
 
 **Instituto do Homem e Meio Ambiente da Amazônia (Imazon).** Receitas por financiador em 2021 totalizam, como
 impresso, **R$ 17.772.000**. Mas somando as 14 linhas da tabela chega-se a **R$ 17.671.000** — **diferença
@@ -172,7 +178,9 @@ de R$ 101.000**, cuja origem não foi identificada. O relatório registra que em
 10 estrangeiros (R$ 12,5 mi, 52,5%) e 11 brasileiros (R$ 11,3 mi, 47,3%) —, dos quais o **BNDES transferiu
 R$ 4,2 mi (17,7%)** em recursos públicos. E aponta que dois documentos da própria entidade divergem em
 **R$ 4,6 milhões** entre si: o Relatório de Auditoria registra R$ 19.275.000 de receitas líquidas em 2021,
-enquanto o Relatório de Atividades registra R$ 23.877.235,40 de "entrada de recursos".
+enquanto o Relatório de Atividades registra R$ 23.877.235,40 de "entrada de recursos". A diferença confere
+(23.877.235,40 − 19.275.000 = R$ 4.602.235,40), mas as rubricas são distintas e a equivalência contábil entre
+"receitas líquidas" e "entrada de recursos" não está demonstrada nos documentos lidos.
 
 **Fundação Amazônia Sustentável (FAS).** Receitas 2022 com parcerias, contribuições e fundos:
 **R$ 28.447.000**; investimentos financeiros em 31/12/2022: **R$ 55.217.000** (R$ 62.910.000 em 2021);
@@ -198,8 +206,9 @@ Transparência (CGU), e abriu os 26 projetos das entidades citadas na CPI um a u
 **Fundo Amazônia — 26 projetos, R$ 740,8 milhões de apoio.** Somando os 26 projetos das onze entidades
 citadas, o apoio é de **R$ 740.780.046,51**, com **R$ 427.878.254,67 desembolsados** (57,8%). Os maiores apoios
 são do CI-Brasil (3 projetos, R$ 197,5 mi), da FAS (4 projetos, R$ 158,8 mi), da TNC Brasil (3 projetos,
-R$ 91,5 mi) e do IPÊ (2 projetos, R$ 65,2 mi). Os 100% de desembolso do Imazon, do Imaflora, do Iepé e do
-Arapyaú são de projetos **concluídos**, onde 100% é o esperado.
+R$ 91,5 mi) e do IPÊ (2 projetos, R$ 65,2 mi). Dos dezesseis projetos dessas entidades em que o campo de desembolso marca 100%, catorze estão na situação
+**concluído**; dois — *Florestas de Valor* (Imaflora) e *MapBiomas* (Arapyaú) — aparecem como **contratado**
+mesmo com 100% desembolsado, o que impede tratar 100% como sinônimo de projeto concluído.
 
 **A ressalva sem a qual esse dado se volta contra o texto.** Percentual baixo de desembolso **não é indício
 de irregularidade**. O Fundo Amazônia libera em parcelas vinculadas ao cronograma físico-financeiro de cada
@@ -215,12 +224,16 @@ R$ 7,5 mi), o IEB (5 convênios, R$ 5,6 mi) e o CI-Brasil (6 convênios, R$ 1,3 
 localizado: IPÊ, Imaflora, FAS, Iepé, TNC Brasil, ICS e Arapyaú.
 
 **O achado que contraria a hipótese inicial.** O repasse federal direto é **pequeno** perto do financiamento
-estrangeiro e do Fundo Amazônia. O ISA recebeu R$ 18,5 mi em convênios em 19 anos, contra R$ 69,5 mi de
-receita só em 2022 — mais de 80% estrangeira. O IPAM recebeu R$ 7,5 mi em convênios contra R$ 62,4 mi do
-Fundo Amazônia. A crítica sólida não é "receberam muito do governo e não aplicaram"; é **"o dinheiro que
-deveria reparar dano socioambiental no Brasil é decidido fora do Brasil"**, que é a síntese de uma tese da CPI
-— o relatório afirma (p. 124) que doadores estrangeiros "comandam" a atuação das ONGs, mas não usa esta
-formulação; a frase é interpretação deste dossiê, não citação.
+estrangeiro e do Fundo Amazônia. O ISA pactuou R$ 18,5 mi em convênios em 19 anos (R$ 9,43 mi liberados),
+contra R$ 69,5 mi de receita só em 2022 — mais de 80% estrangeira. O IPAM pactuou R$ 7,5 mi (R$ 4,64 mi
+liberados) contra R$ 62,4 mi do Fundo Amazônia. Isso não sustenta como fato que "receberam muito do governo e
+não aplicaram": os valores pactuados não equivalem a liberados, e não há prestação de contas rejeitada nos
+convênios localizados. Como **hipótese de leitura**, e não como conclusão financeira demonstrada, formula-se
+"o dinheiro que deveria reparar dano socioambiental no Brasil é decidido fora do Brasil": a origem estrangeira
+predominante é medida, mas o corpus não demonstra que ela determine a subordinação decisória das entidades — e
+os recursos privados não têm o mesmo regime jurídico dos valores arrecadados pelo FDD (condenação e multa). O
+relatório afirma (p. 124) que doadores estrangeiros "comandam" a atuação das ONGs; é afirmação da CPI, e a
+formulação anterior é interpretação deste dossiê, não citação.
 
 **O dado que o texto precisa declarar.** Dos 75 convênios, **51 (68%) estão concluídos ou com contas
 aprovadas**. **Nenhuma prestação de contas rejeitada, nenhum inadimplente, nenhuma tomada de contas
@@ -265,14 +278,20 @@ Lei 4.320/1964, **poderá ser destinado à amortização da dívida pública o s
 listados, e o **inciso I é o Fundo de Defesa de Direitos Difusos (FDD)**. O FDD não é atingido por
 interpretação: está **nomeado em lei**, por seis exercícios.
 
-**O que efetivamente saiu, em maio de 2026.** Duas portarias da Secretaria do Tesouro Nacional, ambas de
-2026: a **Portaria STN/MF nº 1.260/2026** (06/05/2026, FNMC) atribui ao FDD **R$ 61.795.255,06**; a
-**Portaria STN/MF nº 1.464/2026** (21/05/2026, BNDES) atribui **R$ 118.539.677,00**. Total retirado do FDD em
-maio de 2026: **R$ 180.334.932,06**. O total dos **17 fundos** nas duas portarias é de **R$ 40.462.108.837,06**.
-A fonte é o **RIC 1772/2026** (Câmara dos Deputados, Dep. Zé Vitor, 10/06/2026), que registra que as portarias
-destinaram "25% do superávit" de cada fundo ao Plano Nacional sobre Mudança do Clima. *Nota de precisão:* o RIC
-não explicita sobre qual base incide o percentual de 25% — se superávit do exercício de 2025 ou acumulado —, e
-esse detalhe depende da Portaria 1.464/2026, ainda não obtida na íntegra; não inferir base sem a portaria.
+**O que as portarias destinaram, em maio de 2026.** Duas portarias da Secretaria do Tesouro Nacional, ambas
+de 2026: a **Portaria STN/MF nº 1.260/2026** (06/05/2026, FNMC) atribui ao FDD **R$ 61.795.255,06**; a
+**Portaria STN/MF nº 1.464/2026** (21/05/2026, BNDES) atribui **R$ 118.539.677,00**. Total atribuído ao FDD
+nas duas: **R$ 180.334.932,06**. O total dos **17 fundos** nas duas portarias é de **R$ 40.462.108.837,06**.
+Estas são grandezas de espécie diferente do superávit acumulado que a ata do MJSP declara (R$ 7,3 bi entre
+2008 e 2025): uma é destinação indicada em portarias de maio de 2026; o outro é estoque contábil acumulado —
+não se compara um com o outro, e não há demonstração de que os R$ 180,3 mi sejam parcela contábil daquele
+estoque.
+A fonte é o **RIC 1772/2026** (Câmara dos Deputados, Dep. Zé Vitor, 10/06/2026) — requerimento parlamentar de
+informações; a resposta que o acompanha registra que as portarias destinaram "25% do superávit" de cada fundo
+ao Plano Nacional sobre Mudança do Clima. Não é resposta do Ministério da Fazenda nem comprovante de
+transferência financeira. *Nota de precisão:* a resposta ao RIC não explicita sobre qual base incide o
+percentual de 25% — se superávit do exercício de 2025 ou acumulado —, e esse detalhe depende da Portaria
+1.464/2026, ainda não obtida na íntegra; não inferir base sem a portaria.
 
 **A precisão que protege o texto.** A Portaria 1.464/2026 não abate dívida diretamente. Destina ao
 Ministério da Fazenda (UG 170639) para **financiamento reembolsável**, com o BNDES como agente financeiro, e
@@ -281,11 +300,18 @@ a portaria. O enquadramento correto é: **o recurso sai do fundo e muda de natur
 crédito**.
 
 **A execução orçamentária, o número que faltava.** Levantada na API do Portal da Transparência (unidade
-orçamentária 30905), série 2019–2026: a dotação de 2019 foi de R$ 715,2 mi com **88,3%** empenhados; em 2020
-caiu para **11,0%** (R$ 77,1 mi sobre R$ 701,9 mi); em 2021, **10,1%** (R$ 31,5 mi sobre R$ 312,0 mi); em
-2022, **15,4%**; em 2023, **12,6%**; em 2024, **18,0%**; em 2025, **25,8%**; e em 2026, ano em curso, **11,3%**
-(R$ 72,7 mi sobre R$ 646,5 mi). **O dado central: entre 2020 e 2026, o FDD empenhou entre 10% e 26% da
-dotação anual.** Em 2021, foram R$ 31,5 milhões empenhados sobre R$ 312 milhões de dotação.
+orçamentária 30905), série 2019–2026. A API traz **duas dotações** — a inicial (LOA) e a atualizada —, e os
+percentuais desta seção são **empenho sobre a dotação inicial**, denominador declarado a cada linha; onde a
+atualizada muda a leitura, ela vem em parênteses. Com esse denominador: 2019 — **88,3%** (R$ 631,4 mi
+empenhados sobre R$ 715,2 mi de LOA; 91,1% da atualizada); 2020 — **11,0%** (R$ 77,1 mi sobre R$ 701,9 mi;
+13,5%); 2021 — **10,1%** (R$ 31,5 mi sobre R$ 312,0 mi; 10,2%); 2022 — **15,4%** (15,6%); 2023 — **12,6%**
+(12,6%); 2024 — **18,0%** (16,8%); 2025 — **25,8%** (R$ 159,0 mi sobre R$ 616,9 mi de LOA, e **49,1%** sobre
+a atualizada de R$ 323,6 mi — a divergência entre as duas dotações é o que muda a leitura de 2025); 2026, ano
+em curso — **11,3%** (R$ 72,7 mi sobre R$ 646,5 mi de LOA; 10,4% da atualizada de R$ 701,5 mi). **O dado que
+se sustenta:** entre 2020 e 2026, o empenho anual do FDD ficou entre ~10% e ~26% da dotação inicial — e, em
+2025, em 49,1% da atualizada. **Empenho não é pagamento:** o campo de valor executado da mesma API — o pago —
+fica entre 2% e 8% da LOA em toda a série (8,0% em 2025, R$ 49,5 mi). A baixa execução do fundo aparece nas
+duas medidas; a mais dura é a do pagamento, e é a que deve ser citada quando se disser "execução".
 
 **Divergência de método, declarada.** A declaração da Senacon na CT-CGE (28/10/2025) fala em R$ 103 mi
 empenhados em 2025; a execução orçamentária registra **R$ 159,0 mi**. A diferença é de método e de data de
@@ -312,22 +338,28 @@ sustenta o ato administrativo, e ainda não foi analisada neste corpo: lacuna de
 é anterior e multipartidário. O que a LC 211/2024 fez foi **converter uma prática administrativa em autorização
 legal**.
 
-### E não há edital
+### Sem chamamento em andamento: a página, e o que os editais de 2023 mostram
 
-A página oficial "Seleções em andamento" do FDD, **atualizada em 08/07/2026**, responde: **"Não há"**. O
-último chamamento de **seleção de projetos** do fundo é de **2020**. Em 2022 houve edital, mas de outro objeto:
-seleção de organização da sociedade civil para compor o CFDD. Em 2023 houve dois editais, também de programas
-específicos (PRONASCI 2 e NAS-Superendividados).
+A página oficial "Seleções em andamento" do FDD, **atualizada em 08/07/2026**, responde: **"Não há"** — o que
+ela informa é a ausência de seleção em andamento naquela data.
 
-**Formulação precisa:** não há chamamento em andamento em 29/11/2026, e não há registro de chamamento de
-seleção de projetos entre 2021 e 2026. A afirmação negativa sobre o período inteiro não é sustentável com a
-evidência em disco — e a página "Seleções Anteriores", que fecharia a prova, não foi capturada como artefato.
+**Há chamamentos no período, e são temáticos.** O corpus contém o **Edital FDD nº 1/2023** (PRONASCI) —
+seleção de propostas de projetos culturais, mediante termo de fomento — e o **Edital FDD nº 2/2023** (NAS —
+Superendividados) — seleção de entes públicos para implantação ou aperfeiçoamento de núcleos de atendimento aos
+superendividados. Em 2022 houve edital de outro objeto: seleção de organização da sociedade civil para compor
+o CFDD.
+
+**O que se pode afirmar:** não há chamamento em andamento em 29/11/2026; e não se localizou, neste corpus,
+chamamento **geral** de seleção de projetos do fundo — o último localizado nessa espécie é de 2020. **O que
+não se pode afirmar:** que não houve chamamento algum entre 2021 e 2026 — houve dois, temáticos, em 2023. A
+página "Seleções Anteriores", que fecharia a série, não foi capturada como artefato; a ausência de chamamento
+geral no período é lacuna declarada, não fato medido.
 
 Na Ata da 286ª Reunião do CFDD (26/06/2025), o diretor do DPPDD informa ao Conselho que o Departamento
 "também está sendo demandado para viabilizar lançamento de editais de chamamento público" e lista quatro
-propostas sugeridas — ou
-seja: em junho de 2025, o edital ainda era intenção. **O paradoxo:** o fundo arrecada recorde, acumula R$ 7,3 bi
-de superávit, não abre edital — e o superávit tem destino legal definido fora da reparação.
+propostas sugeridas — ou seja: em junho de 2025, o edital ainda era intenção. **O paradoxo:** o fundo arrecada
+recorde, acumula R$ 7,3 bi de superávit, não abre chamamento geral — e o superávit tem destino legal definido
+fora da reparação.
 
 ### Os oito projetos de lei, e o que o Congresso fez com o principal
 
@@ -347,7 +379,7 @@ relator designado**.
 incluem proposições acrescidas por aditamento ao relatório. Citar as duas contagens com a explicação evita a
 leitura de número inflado.
 
-### O caso PEAC 60224: onde a proposta esbarra no fundo que não abre edital
+### O caso PEAC 60224: onde a proposta esbarra no fundo que não executa
 
 **Declaração de interesse:** o autor deste dossiê integrou o projeto como instrutor, sob coordenação da Profa.
 Dra. Tânia Cristina da Silva Cruz. O caso é apresentado como observação participante declarada, não como
@@ -385,8 +417,8 @@ exercício.
 **Não se afirma crime.** O TCU julgou improcedente; o TRF-3 validou a incorporação de R$ 3.198.177.688,74 do FDD
 ao Tesouro (o MPF tentou reverter; a AGU venceu). O enquadramento defensável é **esvaziamento da função legal do
 fundo**, com apoio doutrinário — não condenação judicial. **Os números da CT-CGE são declaração em ata**, não
-execução orçamentária certificada. **A ausência de edital** é o estado da página em 08/07/2026, não prova de
-inexistência em todo o período. **O Caderno 2 está incompleto**: falta a consolidação financeira por entidade.
+execução orçamentária certificada. **A ausência de chamamento em andamento** é o estado da página em 08/07/2026; não
+prova inexistência de chamamento em todo o período (houve dois, temáticos, em 2023). **O Caderno 2 está incompleto**: falta a consolidação financeira por entidade.
 Hash de cada artefato no inventário; hash não homologa conteúdo.
 
 Da pergunta de controle decorrem **quatro proposições** que o dossiê entrega à legislatura:
@@ -401,9 +433,11 @@ Da pergunta de controle decorrem **quatro proposições** que o dossiê entrega 
    ser público, já que se trata de dinheiro de condenação coletiva.
 
 **Por que isso interessa a um deputado de base e a um de oposição.** Para a base: os recursos do FDD são de
-reparação socioambiental — área prioritária do governo; perder R$ 7,3 bi de superávit para crédito é perder
-política pública. Para a oposição: a LC 211/2024 é do governo atual e nomeia o fundo expressamente. É o raro
-tema em que os dois lados têm argumento — e o dossiê deve dizer isso abertamente.
+reparação socioambiental — área prioritária do governo; as portarias de maio de 2026 destinam R$ 180,3 mi do
+fundo a financiamento reembolsável, com devolução a partir de 2031 — o que se demonstra é essa destinação, não
+a perda do estoque declarado de R$ 7,3 bi, que é grandeza de outra natureza. Para a oposição: a LC 211/2024 é
+do governo atual e nomeia o fundo expressamente. É o raro tema em que os dois lados têm argumento — e o dossiê
+deve dizer isso abertamente.
 
 ### As evidências paralelas: consultas ao sistema do Legislativo e o que elas provam
 
@@ -420,13 +454,14 @@ no mundo**: busca em sistema não é inventário exaustivo do Legislativo.
 ### O que estas obras juntas revelam
 
 Um só mecanismo descreve os dois corpos deste texto, e ele é de controle, não de substância: **o recurso sai
-de onde foi carimbado para outro destino, e — no que este corpus mede — não há, na cadeia documentada, quem
-responda pelo trajeto.** No FDD, o
-não-aplicar virou autorização legal no art. 2º da LC 211/2024 — o dinheiro arrecadado por condenações tem, por
-lei, destino fora da reparação, e uma série orçamentária mostra execução entre 10% e 26% da dotação entre 2020 e
-2026. Nas entidades, a comissão mediu **fluxo e transparência** — quatro entidades receberam, em 2021-2022,
-entre R$ 17,7 e R$ 69,5 milhões por ano, com predominância estrangeira, e uma em cada três não publicou nem
-relatório nem demonstrações num dos dois anos —, mas **não calculou desvio nem deixou de aplicar** em nenhuma.
+de onde foi carimbado para outro destino, e — nos documentos lidos — não se localizou registro de
+responsabilização pelo trajeto.** No FDD, o não-aplicar virou autorização legal no art. 2º da LC 211/2024 — o
+dinheiro arrecadado por condenações tem, por lei, destino fora da reparação, e a série orçamentária mostra
+empenho entre ~10% e ~26% da dotação inicial entre 2020 e 2026 (49,1% da atualizada em 2025; pagamento entre 2%
+e 8% da LOA). Nas entidades, a comissão mediu **fluxo e transparência** — quatro entidades receberam, em
+2021-2022, entre R$ 17,7 e R$ 69,5 milhões por ano, com predominância estrangeira medida, e uma em cada três
+não publicou nem relatório nem demonstrações num dos dois anos —, mas **não calculou desvio nem deixou de
+aplicar** em nenhuma.
 
 O que a CPI sustenta e este texto usa: **existe fluxo bilionário para a região, com controle frágil, e a
 pobreza sobre a qual ele opera é medida por instituto de pesquisa citado em nota (p. 210)**. O que ela não
@@ -458,11 +493,15 @@ trinta estão em custódia.
 **Arrecadação.** Valor efetivamente ingressado no fundo no exercício — aqui, condenações, multas, acordos. Não
 é sinônimo de dotação nem de disponibilidade. No FDD 2025: **R$ 721 milhões** (declaração da Senacon).
 
-**Dotação (LOA).** Valor autorizado na Lei Orçamentária Anual para o exercício. No FDD, 2026: **R$ 646,5
-milhões**. A dotação pode ser muito maior do que o arrecadado no ano e muito maior do que o empenhado.
+**Dotação (LOA).** Valor autorizado na Lei Orçamentária Anual para o exercício — a **dotação inicial**; a API
+traz também a **dotação atualizada**, e todo percentual de empenho tem de declarar qual delas usa. No FDD,
+2026: inicial **R$ 646,5 milhões**; atualizada R$ 701,5 milhões. Em 2025: inicial R$ 616,9 mi; atualizada
+R$ 323,6 mi. A dotação pode ser muito maior do que o arrecadado no ano e muito maior do que o empenhado.
 
-**Empenho.** Atilde que reserva a dotação para um compromisso — é o primeiro estágio da despesa. **Empenho não é
-pagamento.** No FDD 2021: **R$ 31,5 mi empenhados sobre R$ 312 mi de dotação (10,1%)**.
+**Empenho.** Ato que reserva a dotação para um compromisso — é o primeiro estágio da despesa. **Empenho não é
+pagamento** (o valor executado/pago é estágio posterior e menor). No FDD 2021: **R$ 31,5 mi empenhados sobre
+R$ 312 mi de dotação inicial (10,1%)**. Na série 2019–2026, o pago ficou entre 2% e 8% da dotação inicial — a
+medida mais dura da baixa execução é a do pagamento.
 
 **Superávit financeiro.** Saldo acumulado entre a arrecadação de todos os exercícios e a despesa executada;
 **estoque**, não sobra do exercício. No FDD: **R$ 7,3 bi entre 2008 e 2025** (declaração da Senacon na
@@ -510,7 +549,8 @@ pública o superávit financeiro de cinco fundos, entre eles o **FDD (inciso I)*
 prática de esvaziamento em autorização expressa.
 
 **RIC 1772/2026.** Requerimento de Informação da Câmara (Dep. Zé Vitor, 10/06/2026) cuja resposta tabula as
-portarias STN de maio de 2026 e aparece como a fonte oficial dos **R$ 180,3 mi** do FDD e dos **17 fundos**.
+portarias STN de maio de 2026 — fonte formal dos **R$ 180,3 mi** do FDD e dos **17 fundos**; é requerimento
+parlamentar, não comprovante de transferência financeira.
 
 **RQS 292/2023.** Requerimento do Senado sobre o tema da CPI; a consulta mostra a tramitação encerrada em
 13/03/2024.
@@ -573,8 +613,8 @@ CÂMARA DOS DEPUTADOS. **PL nº 1.398/2024**: consulta à tramitação. Brasíli
 [PASS · snapshot `camara_PL-1398-2024.html`]
 
 CÂMARA DOS DEPUTADOS. **Requerimento de Informação nº 1772/2026**, de 10 de junho de 2026, Dep. Zé Vitor.
-Brasília: Câmara dos Deputados, 2026. Resposta oficial às Portarias STN/MF 1.260/2026 e 1.464/2026.
-[PASS · `RIC-1772-2026_Camara_ZéVitor.pdf`]
+Brasília: Câmara dos Deputados, 2026. Requerimento parlamentar de informações; a resposta que o acompanha tabula
+as Portarias STN/MF 1.260/2026 e 1.464/2026. [PASS · `RIC-1772-2026_Camara_ZéVitor.pdf`]
 
 FUNDAÇÃO UNIVERSIDADE DE BRASÍLIA. **Anexo II — Formulário 'Proposta de Trabalho 2019/2020'**, de 15 de outubro
 de 2018, da proposta PEAC 60224 ao FDD. Brasília, 2018. [PASS · arquivado com o autor; ver inventário do FDD]
