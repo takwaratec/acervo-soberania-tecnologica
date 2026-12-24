@@ -11,7 +11,7 @@ escopo: "reprocessamento R4 (lote MTCC R38 de 2026-12-20) de Ribeiro (2016), Con
 licenca: "nao-declarada-na-fonte"
 doi: 10.1590/S0102-8529.2016380200008
 identificador: "FICHA-R4-ribeiro-2016"
-fonte_primaria: "Ribeiro, C. de O. (2016). Brazilian Science and Technology Policy and the Case of Embrapa Semiarid. Contexto Internacional 38(2) — 26 p., PDF custodiado no lote LOTE-MTCC-COOPERACAO-BRASIL-CHINA-20261220-R1"
+fonte_primaria: "Ribeiro, M. C. (2016). Brazilian Science and Technology Policy and the Case of Embrapa Semiarid. Contexto Internacional 38(2) — 26 p., PDF custodiado no lote LOTE-MTCC-COOPERACAO-BRASIL-CHINA-20261220-R1"
 pacote_privado: "mtcc-cooperacao-brasil-china-20261220"
 motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-COOPERACAO-BRASIL-CHINA-20261220-R1)"
 selo_documento: "SELO_ribeiro-2016.pdf.json"
@@ -23,15 +23,15 @@ substitui: "ribeiro-2016-politica-ciencia-tecnologia-embrapa-semiarido.md (sha25
 
 ## 1. Dados gerais
 
-Clotilde de Oliveira Ribeiro (Universidade Federal do Vale do São Francisco, Petrolina–PE), *Contexto Internacional*, vol. 38(2), maio/agosto 2016, DOI 10.1590/S0102-8529.2016380200008 (p. 1). 26 páginas, em inglês. Título: «Brazilian Science and Technology Policy and the Case of Embrapa Semiarid» (p. 1).
+Maria Clotilde Ribeiro (Universidade Federal do Vale do São Francisco, Petrolina–PE), *Contexto Internacional*, vol. 38(2), maio/agosto 2016, p. 685–710 impressas (26 páginas de arquivo), DOI 10.1590/S0102-8529.2016380200008 (p. 1). Em inglês. Título: «Brazilian Science and Technology Policy and the Case of Embrapa Semiarid» (p. 1).
 
 | Campo | Registro da fonte |
 |---|---|
-| Autora | Clotilde de Oliveira Ribeiro (UNIVASF) |
+| Autora | Maria Clotilde Ribeiro (UNIVASF) |
 | Título | *Brazilian Science and Technology Policy and the Case of Embrapa Semiarid* |
 | Veículo | *Contexto Internacional*, v. 38, n. 2, maio–ago. 2016 |
 | DOI | 10.1590/S0102-8529.2016380200008 |
-| Páginas | 26 |
+| Páginas | 26 (impressas 685–710) |
 
 ## 2. Estrutura e organização
 
