@@ -41,7 +41,7 @@ regente da frente, **sem criar nem alterar arquivos em `docs/analyses/pu-vegetal
 | Lopes et al. (2021) — *JMR&T* 12:2317–2324, compósito de fibra residual de bambu × OSB (`ficha-lopes-2021-fibra-residuo-osb.md`, gaveta passivo) | `lopes-2020-osb-residuos-bambu.md` — dissertação de Master de Mariana Dias Machado Lopes (UENF, 2020), mesma autoria e mesma comparação fibra residual/PU mamona × OSB | O artigo 2021 deriva da dissertação; a gaveta `pu-vegetal` tem o texto acadêmico anterior. |
 | Zaia et al. (2015) — *BioResources* 10(1):1424–1433, painéis de resíduo de *Dendrocalamus giganteus* + PU mamona (`ficha-zaia-2015-bambu-particulas-laminas.md`, gaveta passivo) | **não há ficha própria**; é citado em `barbirato-2022-osb-bambu-pu.md` (referência de segunda mão) | Candidato a ficha própria na gaveta destinatária, se o regente julgar. |
 
-Outros estudos já fichados em `pu-vegetal` (sem preservante químico no resíduo): `barbirato-2022-osb-bambu-pu.md`,
+Outros estudos já fichados em `pu-vegetal` (sem preservante declarado no resíduo): `barbirato-2022-osb-bambu-pu.md`,
 `cazella-2022-paineis-pinus-pet-pu.md`, `carvalho-2023-paineis-casca-mamona-pu.md`,
 `oliveira-2019-paineis-eucalipto-couro-pu.md`, `silvaneto-2026-paineis-pinus-pet-pu.md`,
 `lopes-2020-composto-bagaco-cana.md`, `chen-tai-2018-castor-oil-polyurethane-bamboo-charcoal.md`.
@@ -83,7 +83,7 @@ partícula tratada:
 
 1. **Citar** os dois Bertolini na gaveta `pu-vegetal` (ex.: em `estado-da-arte.md` e
    `mapa-de-evidencias.md`) como precedentes de PU de mamona com resíduo **preservado** (CCB/CCA),
-   mantendo separado do resíduo de bambu sem preservante?
+   mantendo separado do resíduo de bambu sem preservante declarado?
 2. **Substituir ou anular a duplicação** de Lopes 2021 × `lopes-2020-osb-residuos-bambu.md` (a
    dissertação cobre o artigo?) e citar Zaia et al. 2015 a partir do Barbirato?
 3. **Adquirir** as fontes ainda pendentes (Kartal 2001, Clausen 2006, zinco-borato 2014, Bertolini
