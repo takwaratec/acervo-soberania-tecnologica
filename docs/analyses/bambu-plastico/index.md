@@ -13,12 +13,33 @@ Gaveta da frente `BAMBU-PLASTICO`, aberta no ledger R4 em 23 de dezembro de 2026
 «Vc assume esta frente como regente e executor. Deixa de ser um tópico e vira pesquisa ativa.» Até aqui o
 assunto vivia como tópico da peça de orientação ao decreto e como porta `P2` da frente `BAMBU-POLITICA`.
 
-> **Estado.** Gaveta aberta em 23/12/2026, sem ficha nova nesta abertura. O ponto de partida é o que a frente
-> `BAMBU-POLITICA` já publicou sobre o tópico — a porta P2
+> **Estado.** Gaveta aberta em 23/12/2026. O lote de abertura fechou a custódia do tópico P2 (17 arquivos,
+> 13 fontes; [`CUSTODIA_P2_20261223.md`](CUSTODIA_P2_20261223.md)) e produziu 10 fichas, todas
+> `em-revisao-documental`. O ponto de partida é o que a frente `BAMBU-POLITICA` já publicou — a porta P2
 > ([`../mercado-e-atores/plastico-de-bambu-p2.md`](../mercado-e-atores/plastico-de-bambu-p2.md), revisão de
 > 15/12/2026) e a seção «Plástico de bambu, o que a fonte aberta fecha» da peça de orientação ao decreto
-> (versão 3, 16/12/2026) —, lido como evidência herdada e reaberto onde o próprio texto declara o que ficou
-> sem medida.
+> (versão 3, 16/12/2026) —, lido como evidência herdada e reconferido contra a fonte primária.
+
+## Fontes custodiadas e fichas (lote de abertura, 23/12/2026)
+
+Custódia: [`CUSTODIA_P2_20261223.md`](CUSTODIA_P2_20261223.md) — 17 arquivos, 13 fontes, sha256 17/17 (18 linhas no manifesto, com o registro).
+
+| ficha | fonte | o que fixa |
+|---|---|---|
+| [`ficha-bfr-2026-faq-melamina-bambu.md`](ficha-bfr-2026-faq-melamina-bambu.md) | BfR, FAQ 17/07/2026 | «bamboo ware» é plástico; 1/3 acima do limite vs 15%; formaldeído até 60× |
+| [`ficha-ce-bamboozling-2022.md`](ficha-ce-bamboozling-2022.md) | Comissão Europeia, ação 2022 | 748 casos, 21 países, 644/104/580 |
+| [`ficha-fcm-wg-note-2020-bambu.md`](ficha-fcm-wg-note-2020-bambu.md) | Nota do grupo FCM, 23/06/2020 | «não existe base legal» para farinha de bambu como aditivo |
+| [`ficha-liu-2024-toxics-melamina.md`](ficha-liu-2024-toxics-melamina.md) | Liu et al. 2024, *Toxics* 12:143 | 35,90% da louça de bambu acima do LME chinês de melamina |
+| [`ficha-anvisa-rdc-589-2021.md`](ficha-anvisa-rdc-589-2021.md) | ANVISA RDC 589/2021 | altera 105/1999, 56/2012 e 88/2016; não nomeia bambu |
+| [`ficha-anvisa-rdc-56-2012.md`](ficha-anvisa-rdc-56-2012.md) | ANVISA RDC 56/2012 | formaldeído 15 mg/kg (p. 13), melamina 2,5 mg/kg (p. 18); 0 «bambu» |
+| [`ficha-anvisa-qa-materiais-contato-2020.md`](ficha-anvisa-qa-materiais-contato-2020.md) | ANVISA Q&A, 2020 | Q76 (p. 41): 15 e 2,5 mg/kg pela RDC 56/12; 0 «bambu» |
+| [`ficha-gb-18580-2025.md`](ficha-gb-18580-2025.md) | GB 18580-2025, ficha oficial | publicada 30/05/2025, em vigor 01/06/2026; corpo pago, não lido |
+| [`ficha-lgl-bayern-2018-bambu.md`](ficha-lgl-bayern-2018-bambu.md) | LGL Bayern, 2018 | 3/20 (15%) acima do limite (333/266/191 mg/kg), recall |
+| [`ficha-comex-4ncm-2020-2025.md`](ficha-comex-4ncm-2020-2025.md) | Comex Stat, 2020–2025 | US$ 18,24 mi importados em 2025; 48236100 5,3× em 5 anos |
+
+O que ficou sem custódia está declarado em [`CUSTODIA_P2_20261223.md`](CUSTODIA_P2_20261223.md): corpo da
+GB 18580-2025 (pago), parecer da EFSA sobre FCM 96, nota FCM de 2019 (substituída) e o
+`REGISTRO_CUSTODIA_P2.json` da frente `BAMBU-POLITICA` (não localizado).
 
 ## Objeto
 
@@ -66,9 +87,9 @@ citação com localizador são permitidas e esperadas; escrita nessas gavetas é
 
 1. **Definição operacional** — o que esta frente chama de «plástico de bambu», separando composição,
    matéria-prima, aditivo, alegação comercial e uso.
-2. **Custódia** — recompõe e sela a lista de fontes primárias do tópico com identificador, versão, data,
-   localizador e sha256, incluindo o `REGISTRO_CUSTODIA_P2.json` citado como existente no acervo privado e
-   não localizado no disco na abertura.
+2. **Custódia** — **feito no lote de abertura** ([`CUSTODIA_P2_20261223.md`](CUSTODIA_P2_20261223.md)):
+   17 arquivos, 13 fontes, sha256 17/17, com o que falta declarado; o `REGISTRO_CUSTODIA_P2.json` antigo não
+   foi localizado e a custódia foi refeita da fonte primária.
 3. **Conferência** — peça v3 e porta P2 contra essas fontes, incluindo a atribuição (a versão 3 descreve o
    fechamento da P2 como mudança da versão 2) e o que cada norma nomeia; divergência é reportada, não
    corrigida em silêncio.
