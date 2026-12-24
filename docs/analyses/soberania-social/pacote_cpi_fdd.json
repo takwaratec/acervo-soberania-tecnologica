@@ -21,7 +21,7 @@
   "auditoria_interna": "auditoria Teco em tres rodadas: as duas primeiras CORRIGIR_ANTES com todos os achados acatados; a terceira APTO COM RESSALVA, e a ressalva foi acatada. Briefs e pareceres em registros/auditoria_teco/ (BRIEF_TECO_CPI_FDD_* e PARECER_TECO_CPI_FDD_R1.md, R2.md, R3.md).",
   "o_que_o_relatorio_nao_afirma": "Nao afirma crime nem desvio. O enquadramento e esvaziamento da funcao legal do fundo, com o redirecionamento convertido em autorizacao legal expressa pela LC 211/2024, art. 2o, I. O TCU julgou improcedente a representacao (Acordao 4113/2023, 1a Camara) e o TRF-3 validou a incorporacao. A CPI mediu publicacao de documento (transparencia), nao aplicacao de recurso. Nao afirma causalidade entre a retirada de maio de 2026 e a nao execucao do PEAC 60224; o desfecho do PEAC e relato do proponente e esta declarado NAO VERIFICADO.",
   "custodia": "O material binario do dossie esta no destino canonico da frente, e o recibo esta no objeto; os binarios efetivamente lidos estao declarados como fontes privadas com sha256 no manifesto.",
-  "parecer_externo": "Sol R1 (transcricao recebida em 2026-12-24): FAIL — F01–F07 ALTO e F08–F10 ressalvas; todos acatados na R1 (ACATAMENTO_SOL_R1.md, ao lado). Relatorio na versao 2. O par selado anterior (alvo 981d0454) fica no pacote como SUPERADO."
+  "parecer_externo": "Sol R1 (2026-12-24): FAIL — F01–F07 ALTO e F08–F10 ressalvas; acatado (ACATAMENTO_SOL_R1.md). Sol R2 (reauditoria): DEVOLVIDO PARA ACATAMENTO TERMINAL — R2-F01/F02 ALTO, R2-F03 MEDIO e tres ajustes editoriais; acatado (ACATAMENTO_SOL_R2.md). Relatorio na versao 3. Os pares selados anteriores (alvos 981d0454 e 869ca8dd) ficam no pacote como SUPERADO."
  },
  "pergunta": "As afirmacoes e os numeros do relatorio em prosa sao fielmente sustentados pelas fontes custodiadas neste pacote, e o que o relatorio declara NAO MEDIDO e de fato nao medido?",
  "parte_1_perguntas": [
@@ -107,7 +107,8 @@
   "Os JSON de evidencia citados estao em material/dados/ (execucao orcamentaria do FDD 2019-2026, convenios, Fundo Amazonia, LC 211 e captura de selecoes): recalcule os percentuais e totais.",
   "Leia os pareceres da auditoria interna em registros/auditoria_teco/PARECER_TECO_CPI_FDD_R1.md, PARECER_TECO_CPI_FDD_R2.md e PARECER_TECO_CPI_FDD_R3.md: eles registram os achados acatados e a ressalva final.",
   "Compare o que a Parte III declara como LACUNA com o que o pacote traz — a lacuna tem de ser real, nao conveniencia.",
-  "Leia o acatamento em ACATAMENTO_SOL_R1.md e o parecer transcrito em parecer-sol-r1/PARECER_SOL_R1_TRANSCRICAO.md (nomes relativos ao diretorio deste manifesto; nao existem no commit alvo — vieram no commit de empacotamento)."
+  "Leia o acatamento em ACATAMENTO_SOL_R1.md e o parecer transcrito em parecer-sol-r1/PARECER_SOL_R1_TRANSCRICAO.md (nomes relativos ao diretorio deste manifesto; nao existem no commit alvo — vieram no commit de empacotamento).",
+  "Leia tambem o parecer Sol R2 e o acatamento: parecer-sol-r2/PARECER_SOL_R2_TRANSCRICAO.md e ACATAMENTO_SOL_R2.md (nomes relativos ao diretorio deste manifesto)."
  ],
  "nao_medido_declarado": {
   "aviso": "Esta secao existe para que o limite seja declarado, nao descoberto.",

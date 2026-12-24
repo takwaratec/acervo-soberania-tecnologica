@@ -1,0 +1,643 @@
+{
+  "schema": "TAKWARATEC_R4_AUDIT_MANIFEST_R1",
+  "versao": "2.0.0",
+  "manifest_id": "SOBERANIA-SOCIAL-CPI-FDD-AUDITORIA-EXTERNA-20261224-R1",
+  "status": "ABERTO",
+  "gerado_utc": "2026-12-24T21:30:27+00:00",
+  "tipo": "CONTEUDO",
+  "frente": "soberania-social",
+  "autoridade": "FABIO (soberano) — pedido 'Pacote Sol' de 2026-12-24, depois da auditoria Teco de encerramento e do merge da PR #408",
+  "alvo_branch": "hermes/cpi-fdd-pacote-sol-20261224",
+  "alvo_commit": "d4f07851c6b25baa5eef8af9c62cb6849ea18951",
+  "alvo_nota": "alvo_commit e o ultimo commit que mudou os bytes auditados. O manifesto nao nomeia o proprio commit: um objeto nao pode conter o proprio hash. Quem audita compara alvo_commit ao ultimo commit de CONTEUDO, nunca ao HEAD.",
+  "aviso_de_leitura": "Este manifesto descreve o alvo_commit fixado e vale apenas para ele: o nome do arquivo carrega o alvo. Ele foi publicado no commit de EMPACOTAMENTO, depois do commit de conteudo — nao existe dentro do commit de conteudo. A entrada do pacote e este arquivo, ao lado da resposta de hashes (AUDITORIA_SOL_SOBERANIA-SOCIAL_HASHES_RESPONSE_R1_<alvo>.json) e do diretorio material/.",
+  "o_que_esta_auditoria_e": "CONTEUDO e FIDELIDADE A FONTE do relatorio em prosa 'O dinheiro carimbado e a prestacao de contas: o que a CPI das ONGs mediu, e o que ainda nao mede' — relatorio dos apanhados da CPI das ONGs (Senado Federal, relatorio final de 05/12/2023, registro SF/23563.90220-77) com o recorte do Fundo de Defesa de Direitos Difusos (FDD). Nao e auditoria de runtime, de codigo, de governanca nem de autoridade. O relatorio declara suas lacunas e o limite do proprio corpus: verificar se o que declara nao medido e de fato nao medido faz parte da pergunta.",
+  "pedido_do_soberano": "Em 2026-12-24 o soberano pediu 'Pacote Sol' para o relatorio em prosa da CPI com recorte do FDD — a versao finalizada com a auditoria Teco de encerramento (tres rodadas; a ultima APTO COM RESSALVA, ressalva acatada) e mergeada na main pela PR #408.",
+  "objeto": {
+    "relatorio_md": "docs/analyses/soberania-social/RELATORIO_CPI_ONGs_FDD_20261218.md",
+    "relatorio_html": "docs/analyses/soberania-social/RELATORIO_CPI_ONGs_FDD_20261218.html",
+    "recibo_de_custodia": "docs/analyses/soberania-social/RECIBO_CUSTODIA_DOSSIE_LEGISLATURA_20261218.json",
+    "ficha_do_relatorio_da_cpi": "docs/analyses/soberania-social/cpi-ongs-relatorio-final-2023.md",
+    "extratos": "material/extratos/ — texto por pagina das fontes primarias privadas, com marcador '=== p. N ===' (no relatorio da CPI o folio impresso coincide com a pagina do arquivo)",
+    "dados": "material/dados/ — copia dos JSON e TXT de evidencia citados (execucao orcamentaria do FDD, convenios, Fundo Amazonia, LC 211 e captura de selecoes)",
+    "nota": "a composicao do pacote esta descrita sem contagem; os totais sao os do bloco denominador"
+  },
+  "estado_declarado": {
+    "tipo_documental": "sintese-critica (taxonomia do validador do acervo); estado_documental em-revisao-documental; homologacao_automatica false",
+    "auditoria_interna": "auditoria Teco em tres rodadas: as duas primeiras CORRIGIR_ANTES com todos os achados acatados; a terceira APTO COM RESSALVA, e a ressalva foi acatada. Briefs e pareceres em registros/auditoria_teco/ (BRIEF_TECO_CPI_FDD_* e PARECER_TECO_CPI_FDD_R1.md, R2.md, R3.md).",
+    "o_que_o_relatorio_nao_afirma": "Nao afirma crime nem desvio. O enquadramento e esvaziamento da funcao legal do fundo, com o redirecionamento convertido em autorizacao legal expressa pela LC 211/2024, art. 2o, I. O TCU julgou improcedente a representacao (Acordao 4113/2023, 1a Camara) e o TRF-3 validou a incorporacao. A CPI mediu publicacao de documento (transparencia), nao aplicacao de recurso. Nao afirma causalidade entre a retirada de maio de 2026 e a nao execucao do PEAC 60224; o desfecho do PEAC e relato do proponente e esta declarado NAO VERIFICADO.",
+    "custodia": "O material binario do dossie esta no destino canonico da frente, e o recibo esta no objeto; os binarios efetivamente lidos estao declarados como fontes privadas com sha256 no manifesto.",
+    "parecer_externo": "Sol R1 (2026-12-24): FAIL — F01–F07 ALTO e F08–F10 ressalvas; acatado (ACATAMENTO_SOL_R1.md). Sol R2 (reauditoria): DEVOLVIDO PARA ACATAMENTO TERMINAL — R2-F01/F02 ALTO, R2-F03 MEDIO e tres ajustes editoriais; acatado (ACATAMENTO_SOL_R2.md). Relatorio na versao 3. Os pares selados anteriores (alvos 981d0454 e 869ca8dd) ficam no pacote como SUPERADO."
+  },
+  "pergunta": "As afirmacoes e os numeros do relatorio em prosa sao fielmente sustentados pelas fontes custodiadas neste pacote, e o que o relatorio declara NAO MEDIDO e de fato nao medido?",
+  "parte_1_perguntas": [
+    {
+      "id": "Q1",
+      "pergunta": "Cada referencia da bibliografia ABNT (Parte III) existe e e identificavel pelo que o relatorio declara — e as marcadas LACUNA declaram a falta em vez de inventar?",
+      "arquivo": "RELATORIO_CPI_ONGs_FDD_20261218.md, Parte III; fontes privadas com sha256 no manifesto",
+      "criterio": "Para cada entrada: o documento existe; autor/ano/titulo/veiculo correspondem ao documento; identificador ausente esta declarado como lacuna, nunca inventado; as marcadas EXTERNA nao sao apresentadas como lidas."
+    },
+    {
+      "id": "Q2",
+      "pergunta": "Cada citacao entre aspas e cada numero atribuido a uma pagina aparecem na pagina declarada da fonte?",
+      "arquivo": "RELATORIO_CPI_ONGs_FDD_20261218.md; material/extratos/; fontes privadas",
+      "criterio": "Exemplos: p. 15, p. 97, p. 124, p. 129, p. 131, pp. 130-135, pp. 203-207 e p. 210 do relatorio da CPI; e o folio 22 (= p. 25 do PDF) do Relatorio de Gestao 2014. Confira que a pagina existe e contem o trecho; frase que o texto atribui a fonte tem de ser literal ou marcada como interpretacao."
+    },
+    {
+      "id": "Q3",
+      "pergunta": "As somas e os percentuais fecham, e o sujeito e o estagio orcamentario de cada numero sao os da fonte?",
+      "arquivo": "RELATORIO_CPI_ONGs_FDD_20261218.md; material/dados/; material/extratos/",
+      "criterio": "ISA: os totais impressos estao trocados (o relatorio diz isso); a soma recalculada de 2021 (R$ 67.941.230) supera em R$ 1,00 o total impresso (R$ 67.941.229) e a causa nao esta demonstrada. Imazon: a soma das linhas de 2021 (R$ 17.671.000) contra o impresso (R$ 17.772.000), diferenca de R$ 101.000; os dois documentos da entidade divergem em R$ 4,6 milhoes. Serie do FDD 2019-2026 (dotacao x empenho): 2019 = 88,3%, 2020 = 11,0%, 2021 = 10,1%. Nao confunda arrecadacao, dotacao, empenho e superavit (estoque). Duas portarias somam R$ 180.334.932,06 (R$ 61.795.255,06 + R$ 118.539.677,00). Fundo Amazonia: R$ 740.780.046,51 de apoio e R$ 427.878.254,67 desembolsado (57,8%). Convenios: 75 registros, R$ 33.621.442,79 pactuados."
+    },
+    {
+      "id": "Q4",
+      "pergunta": "A leitura do quadro de transparencia (p. 129) e o codigo de cores declarado sao o que o capitulo 6.4 sustenta?",
+      "arquivo": "RELATORIO_CPI_ONGs_FDD_20261218.md; extrato do relatorio da CPI (pp. 129 e 203-207)",
+      "criterio": "O quadro nao traz legenda; o texto diz que o codigo foi reconstruido por correspondencia com as frases do capitulo e que a correspondencia e PARCIAL. Confira: 350.Org, Arapyaú, Arayara e IIS com as quatro celulas vermelhas (16 das 23 vermelhas); TNC verde nas duas celulas de relatorio e vermelha nas duas de demonstracoes; o Imazon e que alterna — verde em 2021, vermelho em 2022 (relatorio e demonstracoes); FAS, IPE, ICS e ISA verdes nas quatro. Frase do capitulo que contrarie o codigo declarado e furo."
+    },
+    {
+      "id": "Q5",
+      "pergunta": "O que o relatorio declara NAO MEDIDO e de fato nao medido — e o que declara medido esta medido?",
+      "arquivo": "RELATORIO_CPI_ONGs_FDD_20261218.md, Parte III e secao final; material/",
+      "criterio": "As lacunas declaradas tem de ser reais (Portaria 1.464/2026 na integra; Acordao 4113/2023; relatorios de gestao 2021-2025; atas do CFDD 2024-2026; EC 136/2025; comprovante do PEAC; pagina 'Selecoes Anteriores'). As afirmacoes negativas (ausencia de edital; nova CPI) sao de snapshot e o texto diz que provam o que foi consultado naquela data, nao ausencia no mundo. O texto nao pode dizer 'desvio' onde a fonte diz falta de transparencia, nem afirmar causalidade direta para o PEAC."
+    },
+    {
+      "id": "Q6",
+      "pergunta": "O HTML de leitura e o .md dizem a mesma coisa?",
+      "arquivo": "RELATORIO_CPI_ONGs_FDD_20261218.md + RELATORIO_CPI_ONGs_FDD_20261218.html",
+      "criterio": "O HTML e derivado do mesmo .md pelo gerador da gaveta; deve conter as tres partes e as mesmas afirmacoes, sem tabela na Parte I e sem marcacao crua."
+    }
+  ],
+  "fontes": [
+    {
+      "path": "docs/analyses/soberania-social/RELATORIO_CPI_ONGs_FDD_20261218.md",
+      "sha256": "25ecd53822b2fba25bfa5ef946583fc3379b91e7e96b6553472c54e4c60c75e0",
+      "bytes": 58388,
+      "papel": "objeto auditado — relatorio em prosa (sintese critica) da CPI das ONGs com recorte do FDD",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    },
+    {
+      "path": "docs/analyses/soberania-social/RELATORIO_CPI_ONGs_FDD_20261218.html",
+      "sha256": "a7731d852d6cd43ffd29de64d2f23f1a07289a9b7aaaa07c8ffea4aba2b1e1c4",
+      "bytes": 70795,
+      "papel": "leitura HTML derivada do mesmo .md (gerador da gaveta)",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    },
+    {
+      "path": "docs/analyses/soberania-social/RECIBO_CUSTODIA_DOSSIE_LEGISLATURA_20261218.json",
+      "sha256": "504c745420780c576711355d89502b770d57dac23829783c85ea1c4bf14805d8",
+      "bytes": 4669,
+      "papel": "recibo de custodia do material do dossie (81/81 no destino canonico)",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    },
+    {
+      "path": "docs/analyses/soberania-social/cpi-ongs-relatorio-final-2023.md",
+      "sha256": "047d77805b3e508a252a1404c566d829bb68f175732a7da10b63cf6ce1f81fbe",
+      "bytes": 4999,
+      "papel": "ficha do relatorio final da CPI das ONGs (2023)",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    },
+    {
+      "path": "_privado/fontes-documentais/soberania-social-cpi-2026-12-06/cpi-ongs-relatorio-final-2023.pdf",
+      "sha256": "d1cb7d8cc3922b1c7834d1810d29cd737820d521ecfbf5c1f0873b0506be0364",
+      "bytes": 2577198,
+      "papel": "relatorio final da CPI das ONGs (Senado, 2023), 274 pp.",
+      "no_repositorio": false,
+      "caminho_privado": "_privado/fontes-documentais/soberania-social-cpi-2026-12-06/cpi-ongs-relatorio-final-2023.pdf",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "_privado/fontes-documentais/soberania-social-cpi-2026-12-06/fundo-direitos-difusos-ec127.txt",
+      "sha256": "92ed1ff8a4aab31faeac2543586cdb2cf7d688838269dc3b008c8e0d63243cb7",
+      "bytes": 52324,
+      "papel": "texto sobre o Fundo de Defesa de Direitos Difusos e a EC 127",
+      "no_repositorio": false,
+      "caminho_privado": "_privado/fontes-documentais/soberania-social-cpi-2026-12-06/fundo-direitos-difusos-ec127.txt",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "_privado/fontes-documentais/soberania-social-cpi-corpus-2026-12-16/MJSP-RelatorioGestao2014.pdf",
+      "sha256": "4819890de780a2d9a3a23fcd78a13971fe03d220eb29626811f7b4906027f858",
+      "bytes": 478687,
+      "papel": "documento do corpus da CPI — MJSP-RelatorioGestao2014.pdf",
+      "no_repositorio": false,
+      "caminho_privado": "_privado/fontes-documentais/soberania-social-cpi-corpus-2026-12-16/MJSP-RelatorioGestao2014.pdf",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "_privado/fontes-documentais/soberania-social-cpi-corpus-2026-12-16/PAUTA-2a-Reuniao-CTFC-2025-03-12_contem-PL6047-e-PL3953.pdf",
+      "sha256": "f26acd86724fdcfb466f3dc269c4877b40b93d6cb4561e731207f595a23e2021",
+      "bytes": 3888004,
+      "papel": "documento do corpus da CPI — PAUTA-2a-Reuniao-CTFC-2025-03-12_contem-PL6047-e-PL3953.pdf",
+      "no_repositorio": false,
+      "caminho_privado": "_privado/fontes-documentais/soberania-social-cpi-corpus-2026-12-16/PAUTA-2a-Reuniao-CTFC-2025-03-12_contem-PL6047-e-PL3953.pdf",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "_privado/fontes-documentais/soberania-social-cpi-corpus-2026-12-16/PL6047-2023_emendas-CTFC-1a5.pdf",
+      "sha256": "432f97fe22c694284f33304de8f29cf92405fbe9b57c2e529b5f9506e59bd475",
+      "bytes": 358379,
+      "papel": "documento do corpus da CPI — PL6047-2023_emendas-CTFC-1a5.pdf",
+      "no_repositorio": false,
+      "caminho_privado": "_privado/fontes-documentais/soberania-social-cpi-corpus-2026-12-16/PL6047-2023_emendas-CTFC-1a5.pdf",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "_privado/fontes-documentais/soberania-social-cpi-corpus-2026-12-16/PL6047-2023_original-CPI-das-ONGs.pdf",
+      "sha256": "ebe0b8131144ddb3abd8d0b09eeec92ef3ff508e83c1c6d42e3ecaa8867910f3",
+      "bytes": 504157,
+      "papel": "documento do corpus da CPI — PL6047-2023_original-CPI-das-ONGs.pdf",
+      "no_repositorio": false,
+      "caminho_privado": "_privado/fontes-documentais/soberania-social-cpi-corpus-2026-12-16/PL6047-2023_original-CPI-das-ONGs.pdf",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "_privado/fontes-documentais/soberania-social-cpi-corpus-2026-12-16/PL6047-2023_parecer-CTFC-2024-quatro-emendas-sem-numeracao.pdf",
+      "sha256": "d36db8c01e00a7d91338d87746f8d0d79c5f474e5130e605d3b822eebe92ecd9",
+      "bytes": 123873,
+      "papel": "documento do corpus da CPI — PL6047-2023_parecer-CTFC-2024-quatro-emendas-sem-numeracao.pdf",
+      "no_repositorio": false,
+      "caminho_privado": "_privado/fontes-documentais/soberania-social-cpi-corpus-2026-12-16/PL6047-2023_parecer-CTFC-2024-quatro-emendas-sem-numeracao.pdf",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "_privado/fontes-documentais/soberania-social-cpi-corpus-2026-12-16/PL6048-2023_avulso_SF.pdf",
+      "sha256": "f6c2627fc06bd5da1321e0aa292e52904051d7ac7bfd30e709635d68bc009bb2",
+      "bytes": 334166,
+      "papel": "documento do corpus da CPI — PL6048-2023_avulso_SF.pdf",
+      "no_repositorio": false,
+      "caminho_privado": "_privado/fontes-documentais/soberania-social-cpi-corpus-2026-12-16/PL6048-2023_avulso_SF.pdf",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "_privado/fontes-documentais/soberania-social-cpi-corpus-2026-12-16/PL6049-2023_avulso_SF.pdf",
+      "sha256": "a520be37a5742014542f23266d2dbee16521d15f3e453f0eb4c0e59d112bb8cf",
+      "bytes": 366813,
+      "papel": "documento do corpus da CPI — PL6049-2023_avulso_SF.pdf",
+      "no_repositorio": false,
+      "caminho_privado": "_privado/fontes-documentais/soberania-social-cpi-corpus-2026-12-16/PL6049-2023_avulso_SF.pdf",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "_privado/fontes-documentais/soberania-social-cpi-corpus-2026-12-16/PL6050-2023_avulso_SF.pdf",
+      "sha256": "d1e1ff86952ab6a3170a2c85da8ec6fdf0a1254c254369816e5af4bc2fb2703a",
+      "bytes": 2440443,
+      "papel": "documento do corpus da CPI — PL6050-2023_avulso_SF.pdf",
+      "no_repositorio": false,
+      "caminho_privado": "_privado/fontes-documentais/soberania-social-cpi-corpus-2026-12-16/PL6050-2023_avulso_SF.pdf",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "_privado/fontes-documentais/soberania-social-cpi-corpus-2026-12-16/PL6051-2023_avulso_SF.pdf",
+      "sha256": "40536a130a95eddeac037601613009508cecbd245fae9872e36e42c64ed992e5",
+      "bytes": 498604,
+      "papel": "documento do corpus da CPI — PL6051-2023_avulso_SF.pdf",
+      "no_repositorio": false,
+      "caminho_privado": "_privado/fontes-documentais/soberania-social-cpi-corpus-2026-12-16/PL6051-2023_avulso_SF.pdf",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "_privado/fontes-documentais/soberania-social-cpi-corpus-2026-12-16/PL6052-2023_avulso_SF.pdf",
+      "sha256": "48f913de7ff2fa94c4dc03af47a2ae816d34bc0d542523100a2196da265830be",
+      "bytes": 331773,
+      "papel": "documento do corpus da CPI — PL6052-2023_avulso_SF.pdf",
+      "no_repositorio": false,
+      "caminho_privado": "_privado/fontes-documentais/soberania-social-cpi-corpus-2026-12-16/PL6052-2023_avulso_SF.pdf",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "_privado/fontes-documentais/soberania-social-cpi-corpus-2026-12-16/PL6053-2023_avulso_SF.pdf",
+      "sha256": "81f123f3fa82ec259e6553e4f80805e9a88b496ba07546e6468f6c1fda71de0b",
+      "bytes": 389449,
+      "papel": "documento do corpus da CPI — PL6053-2023_avulso_SF.pdf",
+      "no_repositorio": false,
+      "caminho_privado": "_privado/fontes-documentais/soberania-social-cpi-corpus-2026-12-16/PL6053-2023_avulso_SF.pdf",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "_privado/fontes-documentais/soberania-social-cpi-corpus-2026-12-16/PL6054-2023_avulso_SF.pdf",
+      "sha256": "a8a323a214d20de05516876dc98e2f366df04de0d30dce1c965a141dd331327f",
+      "bytes": 187562,
+      "papel": "documento do corpus da CPI — PL6054-2023_avulso_SF.pdf",
+      "no_repositorio": false,
+      "caminho_privado": "_privado/fontes-documentais/soberania-social-cpi-corpus-2026-12-16/PL6054-2023_avulso_SF.pdf",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "_privado/fontes-documentais/soberania-social-cpi-corpus-2026-12-16/relatorio-final-cpi-ongs-2010-1478p.pdf",
+      "sha256": "442c9da952faf307ab37c39348ff00a182d05227e59efb075d486b1dc369c70d",
+      "bytes": 6326878,
+      "papel": "relatorio final da CPI das ONGs (2007-2010), 1.478 pp. — antecedente bibliografico, sem extrato no pacote",
+      "no_repositorio": false,
+      "caminho_privado": "_privado/fontes-documentais/soberania-social-cpi-corpus-2026-12-16/relatorio-final-cpi-ongs-2010-1478p.pdf",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "_privado/fontes-documentais/soberania-social-evidencia-fdd-20261218/CAPTURA_selecoes-em-andamento_2026-11-29.txt",
+      "sha256": "27e30c7df7b8bbb7e9a655edbabdb66e0c19a3ac0cbc1a24831ebe19c031b40d",
+      "bytes": 879,
+      "papel": "evidencia do FDD — CAPTURA_selecoes-em-andamento_2026-11-29.txt",
+      "no_repositorio": false,
+      "caminho_privado": "_privado/fontes-documentais/soberania-social-evidencia-fdd-20261218/CAPTURA_selecoes-em-andamento_2026-11-29.txt",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "_privado/fontes-documentais/soberania-social-evidencia-fdd-20261218/CFDD_Ata-26-Extraordinaria_2024-05-10.pdf",
+      "sha256": "728506bc97aaa3ce60f90014f1cb2a553dbe99cc95d3be651a60a3fd8c245f61",
+      "bytes": 741285,
+      "papel": "evidencia do FDD — CFDD_Ata-26-Extraordinaria_2024-05-10.pdf",
+      "no_repositorio": false,
+      "caminho_privado": "_privado/fontes-documentais/soberania-social-evidencia-fdd-20261218/CFDD_Ata-26-Extraordinaria_2024-05-10.pdf",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "_privado/fontes-documentais/soberania-social-evidencia-fdd-20261218/CFDD_Ata-286_2025-06-26.pdf",
+      "sha256": "9291b5f7c24873de001ea821a982da87b5e487904acd4a493255d9e77a9ff52d",
+      "bytes": 198172,
+      "papel": "evidencia do FDD — CFDD_Ata-286_2025-06-26.pdf",
+      "no_repositorio": false,
+      "caminho_privado": "_privado/fontes-documentais/soberania-social-evidencia-fdd-20261218/CFDD_Ata-286_2025-06-26.pdf",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "_privado/fontes-documentais/soberania-social-evidencia-fdd-20261218/CFDD_Ata-291_2025-11-26.pdf",
+      "sha256": "23ef2667a2b6db36438926869d8db200ff0ca590c4cff83f37db4a2bdeef2a00",
+      "bytes": 513514,
+      "papel": "evidencia do FDD — CFDD_Ata-291_2025-11-26.pdf",
+      "no_repositorio": false,
+      "caminho_privado": "_privado/fontes-documentais/soberania-social-evidencia-fdd-20261218/CFDD_Ata-291_2025-11-26.pdf",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "_privado/fontes-documentais/soberania-social-evidencia-fdd-20261218/CFDD_Ata-291_2025-11-26.txt",
+      "sha256": "f0ce97cac793dd1c2c2ab9120b3bf5d450746c3fbfaa01e82e2c49d999f29c9b",
+      "bytes": 43650,
+      "papel": "evidencia do FDD — CFDD_Ata-291_2025-11-26.txt",
+      "no_repositorio": false,
+      "caminho_privado": "_privado/fontes-documentais/soberania-social-evidencia-fdd-20261218/CFDD_Ata-291_2025-11-26.txt",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "_privado/fontes-documentais/soberania-social-evidencia-fdd-20261218/CFDD_Ata-293_2026-01-29.pdf",
+      "sha256": "cb857567cefb9268247bc9ea4e8cb70dadd59b19a5c8d6a7ddf7ecf584964a17",
+      "bytes": 204795,
+      "papel": "evidencia do FDD — CFDD_Ata-293_2026-01-29.pdf",
+      "no_repositorio": false,
+      "caminho_privado": "_privado/fontes-documentais/soberania-social-evidencia-fdd-20261218/CFDD_Ata-293_2026-01-29.pdf",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "_privado/fontes-documentais/soberania-social-evidencia-fdd-20261218/FDD_execucao_orcamentaria_2019-2026.json",
+      "sha256": "60ca13168194952de5c1cb420b71158486831e44acf25e46b5a94e3130c93f8b",
+      "bytes": 1194,
+      "papel": "evidencia do FDD — FDD_execucao_orcamentaria_2019-2026.json",
+      "no_repositorio": false,
+      "caminho_privado": "_privado/fontes-documentais/soberania-social-evidencia-fdd-20261218/FDD_execucao_orcamentaria_2019-2026.json",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "_privado/fontes-documentais/soberania-social-evidencia-fdd-20261218/FUNDO_AMAZONIA_carteira_157_projetos_2026-11-29.json",
+      "sha256": "cdde819b8c7a063a6e0c07ec0c00460b416a3a960d515d0b6b7b911d0f1bbb30",
+      "bytes": 46049,
+      "papel": "evidencia do FDD — FUNDO_AMAZONIA_carteira_157_projetos_2026-11-29.json",
+      "no_repositorio": false,
+      "caminho_privado": "_privado/fontes-documentais/soberania-social-evidencia-fdd-20261218/FUNDO_AMAZONIA_carteira_157_projetos_2026-11-29.json",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "_privado/fontes-documentais/soberania-social-evidencia-fdd-20261218/FUNDO_AMAZONIA_desembolsos_entidades_CPI_2026-11-29.json",
+      "sha256": "fe164e3b575896025cb2580b903ba9276ab057aa0d4a98d40011751466d3dc4e",
+      "bytes": 10465,
+      "papel": "evidencia do FDD — FUNDO_AMAZONIA_desembolsos_entidades_CPI_2026-11-29.json",
+      "no_repositorio": false,
+      "caminho_privado": "_privado/fontes-documentais/soberania-social-evidencia-fdd-20261218/FUNDO_AMAZONIA_desembolsos_entidades_CPI_2026-11-29.json",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "_privado/fontes-documentais/soberania-social-evidencia-fdd-20261218/LC-211-2024_DOU.html",
+      "sha256": "62f76c14dd1f93454bcf716c15e9b376dc2fa8bf864444bf566a7b49482f9e02",
+      "bytes": 134218,
+      "papel": "evidencia do FDD — LC-211-2024_DOU.html",
+      "no_repositorio": false,
+      "caminho_privado": "_privado/fontes-documentais/soberania-social-evidencia-fdd-20261218/LC-211-2024_DOU.html",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "_privado/fontes-documentais/soberania-social-evidencia-fdd-20261218/LC-211-2024_art2_FDD.txt",
+      "sha256": "f0869e9a7820aa0369c452b7578a46f0a4c05fa6c28e2cb5cd3cbfd8de81d91f",
+      "bytes": 834,
+      "papel": "evidencia do FDD — LC-211-2024_art2_FDD.txt",
+      "no_repositorio": false,
+      "caminho_privado": "_privado/fontes-documentais/soberania-social-evidencia-fdd-20261218/LC-211-2024_art2_FDD.txt",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "_privado/fontes-documentais/soberania-social-evidencia-fdd-20261218/MJSP_Ata-10-CT-CGE_2025-10-28_numeros-FDD.pdf",
+      "sha256": "53d6635b90bfb9b3c635b7855e4665d3b641a6ff89dfd59e90704424e724218e",
+      "bytes": 209807,
+      "papel": "evidencia do FDD — MJSP_Ata-10-CT-CGE_2025-10-28_numeros-FDD.pdf",
+      "no_repositorio": false,
+      "caminho_privado": "_privado/fontes-documentais/soberania-social-evidencia-fdd-20261218/MJSP_Ata-10-CT-CGE_2025-10-28_numeros-FDD.pdf",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "_privado/fontes-documentais/soberania-social-evidencia-fdd-20261218/PORTAL_TRANSPARENCIA_convenios_entidades_CPI_2026-11-29.json",
+      "sha256": "775ae01c0a61a73311eb7d4e650aa5c46abb3ac728c214b3f6235e2ccee32eda",
+      "bytes": 34904,
+      "papel": "evidencia do FDD — PORTAL_TRANSPARENCIA_convenios_entidades_CPI_2026-11-29.json",
+      "no_repositorio": false,
+      "caminho_privado": "_privado/fontes-documentais/soberania-social-evidencia-fdd-20261218/PORTAL_TRANSPARENCIA_convenios_entidades_CPI_2026-11-29.json",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "_privado/fontes-documentais/soberania-social-evidencia-fdd-20261218/RIC-1772-2026_Camara_ZéVitor.pdf",
+      "sha256": "2c0d8d2325f9d1289e15c85d478938f248915cb2bff356139ab41b7b490f327b",
+      "bytes": 156910,
+      "papel": "evidencia do FDD — RIC-1772-2026_Camara_ZéVitor.pdf",
+      "no_repositorio": false,
+      "caminho_privado": "_privado/fontes-documentais/soberania-social-evidencia-fdd-20261218/RIC-1772-2026_Camara_ZéVitor.pdf",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "_privado/fontes-documentais/soberania-social-evidencia-fdd-20261218/edital-1-2023-PRONASCI.pdf",
+      "sha256": "87522784ef8ee9c9c257bcfd33711016aeef3349eb5804a100aef9bc38ffc34f",
+      "bytes": 710457,
+      "papel": "evidencia do FDD — edital-1-2023-PRONASCI.pdf",
+      "no_repositorio": false,
+      "caminho_privado": "_privado/fontes-documentais/soberania-social-evidencia-fdd-20261218/edital-1-2023-PRONASCI.pdf",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "_privado/fontes-documentais/soberania-social-evidencia-fdd-20261218/edital-2-2023-NAS.pdf",
+      "sha256": "29ae28a28ce312a8265a8ab3d54fc0838e7cca571e7cb254dac6342aaead322d",
+      "bytes": 418333,
+      "papel": "evidencia do FDD — edital-2-2023-NAS.pdf",
+      "no_repositorio": false,
+      "caminho_privado": "_privado/fontes-documentais/soberania-social-evidencia-fdd-20261218/edital-2-2023-NAS.pdf",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "_privado/fontes-documentais/soberania-social-evidencia-fdd-20261218/edital-estaduais-2020.pdf",
+      "sha256": "a591cb380bfb8ab21c9418635dec0f0c6b5767ca96d1cb257ae7f5845ed39061",
+      "bytes": 191317,
+      "papel": "evidencia do FDD — edital-estaduais-2020.pdf",
+      "no_repositorio": false,
+      "caminho_privado": "_privado/fontes-documentais/soberania-social-evidencia-fdd-20261218/edital-estaduais-2020.pdf",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "_privado/fontes-documentais/soberania-social-evidencia-fdd-20261218/edital-federais-2019.pdf",
+      "sha256": "04e78d31ce73a38c1f08c5f9789753a0ad2a1db30932b9f5f773261a3a3a3ab8",
+      "bytes": 168287,
+      "papel": "evidencia do FDD — edital-federais-2019.pdf",
+      "no_repositorio": false,
+      "caminho_privado": "_privado/fontes-documentais/soberania-social-evidencia-fdd-20261218/edital-federais-2019.pdf",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "_privado/fontes-documentais/soberania-social-evidencia-fdd-20261218/edital-federais-2020-SEI-12617608.pdf",
+      "sha256": "8f15cb11f873b966000ef92a9ce0f5e0ed814928b03188761b57a92d40857ecd",
+      "bytes": 1330628,
+      "papel": "evidencia do FDD — edital-federais-2020-SEI-12617608.pdf",
+      "no_repositorio": false,
+      "caminho_privado": "_privado/fontes-documentais/soberania-social-evidencia-fdd-20261218/edital-federais-2020-SEI-12617608.pdf",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "_privado/fontes-documentais/soberania-social-evidencia-fdd-20261218/edital-federais-2020.pdf",
+      "sha256": "b44a5568407897a986ed3f6f837fbfe97465cb8d915dad66075beb643ae99f57",
+      "bytes": 181994,
+      "papel": "evidencia do FDD — edital-federais-2020.pdf",
+      "no_repositorio": false,
+      "caminho_privado": "_privado/fontes-documentais/soberania-social-evidencia-fdd-20261218/edital-federais-2020.pdf",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "_privado/fontes-documentais/soberania-social-evidencia-fdd-20261218/propostas-habilitadas-2017-2018.pdf",
+      "sha256": "1ffd773840e40473a658a56aa60d255194807b6b263ad868b8b4079ac01500c5",
+      "bytes": 258455,
+      "papel": "evidencia do FDD — propostas-habilitadas-2017-2018.pdf",
+      "no_repositorio": false,
+      "caminho_privado": "_privado/fontes-documentais/soberania-social-evidencia-fdd-20261218/propostas-habilitadas-2017-2018.pdf",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "_privado/fontes-documentais/soberania-social-evidencia-fdd-20261218/resultado-final-2017-2018_Portaria09.pdf",
+      "sha256": "ada4a2c32837f6401964ff52f9c8ebd075f6b6a9db0d03453c3a96e767f65b4f",
+      "bytes": 313188,
+      "papel": "evidencia do FDD — resultado-final-2017-2018_Portaria09.pdf",
+      "no_repositorio": false,
+      "caminho_privado": "_privado/fontes-documentais/soberania-social-evidencia-fdd-20261218/resultado-final-2017-2018_Portaria09.pdf",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "_privado/fontes-documentais/soberania-social-evidencia-fdd-20261218/consulta/api_materia_161630_PL6047-2023.xml",
+      "sha256": "6c1828354b297a9afffc54d308660f21cce7439290ed9308443ef96ad63c317b",
+      "bytes": 6483,
+      "papel": "snapshot de consulta a sistema do Legislativo — api_materia_161630_PL6047-2023.xml",
+      "no_repositorio": false,
+      "caminho_privado": "_privado/fontes-documentais/soberania-social-evidencia-fdd-20261218/consulta/api_materia_161630_PL6047-2023.xml",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "_privado/fontes-documentais/soberania-social-evidencia-fdd-20261218/consulta/api_materia_161631_PL6048-2023.xml",
+      "sha256": "3d97e9c29754f2ee99acdf572832d7e43293e2147bb129dcfac54e00269dea7f",
+      "bytes": 5280,
+      "papel": "snapshot de consulta a sistema do Legislativo — api_materia_161631_PL6048-2023.xml",
+      "no_repositorio": false,
+      "caminho_privado": "_privado/fontes-documentais/soberania-social-evidencia-fdd-20261218/consulta/api_materia_161631_PL6048-2023.xml",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "_privado/fontes-documentais/soberania-social-evidencia-fdd-20261218/consulta/api_materia_161632_PL6049-2023.xml",
+      "sha256": "86dc3cb723a75737b0a31f81b3cd12eee6fc73347f95b77169dc659eb08c0e64",
+      "bytes": 6396,
+      "papel": "snapshot de consulta a sistema do Legislativo — api_materia_161632_PL6049-2023.xml",
+      "no_repositorio": false,
+      "caminho_privado": "_privado/fontes-documentais/soberania-social-evidencia-fdd-20261218/consulta/api_materia_161632_PL6049-2023.xml",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "_privado/fontes-documentais/soberania-social-evidencia-fdd-20261218/consulta/api_materia_161634_PL6050-2023.xml",
+      "sha256": "35145affbb103283972f39c5eca09ed20764fd4f36c7ac961c578bd303ce79a0",
+      "bytes": 6870,
+      "papel": "snapshot de consulta a sistema do Legislativo — api_materia_161634_PL6050-2023.xml",
+      "no_repositorio": false,
+      "caminho_privado": "_privado/fontes-documentais/soberania-social-evidencia-fdd-20261218/consulta/api_materia_161634_PL6050-2023.xml",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "_privado/fontes-documentais/soberania-social-evidencia-fdd-20261218/consulta/api_materia_161637_PL6051-2023.xml",
+      "sha256": "4e1af34d4858c1318f2cd68d4b3a3c58b0b72d4c9979526f8a6111eb325d9759",
+      "bytes": 6127,
+      "papel": "snapshot de consulta a sistema do Legislativo — api_materia_161637_PL6051-2023.xml",
+      "no_repositorio": false,
+      "caminho_privado": "_privado/fontes-documentais/soberania-social-evidencia-fdd-20261218/consulta/api_materia_161637_PL6051-2023.xml",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "_privado/fontes-documentais/soberania-social-evidencia-fdd-20261218/consulta/api_materia_161638_PL6052-2023.xml",
+      "sha256": "4c54e9cd3386c0100fecdec7bfd8ad8e30a662c66923bcb944c09c13e2da6d96",
+      "bytes": 5586,
+      "papel": "snapshot de consulta a sistema do Legislativo — api_materia_161638_PL6052-2023.xml",
+      "no_repositorio": false,
+      "caminho_privado": "_privado/fontes-documentais/soberania-social-evidencia-fdd-20261218/consulta/api_materia_161638_PL6052-2023.xml",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "_privado/fontes-documentais/soberania-social-evidencia-fdd-20261218/consulta/api_materia_161639_PL6053-2023.xml",
+      "sha256": "615b4a5ea99e5987eefb86f7485a2953b866c235a370348b8a0c45753d4a290a",
+      "bytes": 5154,
+      "papel": "snapshot de consulta a sistema do Legislativo — api_materia_161639_PL6053-2023.xml",
+      "no_repositorio": false,
+      "caminho_privado": "_privado/fontes-documentais/soberania-social-evidencia-fdd-20261218/consulta/api_materia_161639_PL6053-2023.xml",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "_privado/fontes-documentais/soberania-social-evidencia-fdd-20261218/consulta/api_materia_161640_PL6054-2023.xml",
+      "sha256": "c3347d7e593bdb918e8563d1f7b3cfb0f40c0bb344ada8338b753cab8b4f19d3",
+      "bytes": 5351,
+      "papel": "snapshot de consulta a sistema do Legislativo — api_materia_161640_PL6054-2023.xml",
+      "no_repositorio": false,
+      "caminho_privado": "_privado/fontes-documentais/soberania-social-evidencia-fdd-20261218/consulta/api_materia_161640_PL6054-2023.xml",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "_privado/fontes-documentais/soberania-social-evidencia-fdd-20261218/consulta/camara_PL-1398-2024.html",
+      "sha256": "741bb097bbfc9e0bfbcbabec79643a483e201d563e5daa6d00d8ee1cd712590b",
+      "bytes": 61529,
+      "papel": "snapshot de consulta a sistema do Legislativo — camara_PL-1398-2024.html",
+      "no_repositorio": false,
+      "caminho_privado": "_privado/fontes-documentais/soberania-social-evidencia-fdd-20261218/consulta/camara_PL-1398-2024.html",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "_privado/fontes-documentais/soberania-social-evidencia-fdd-20261218/consulta/senado_comissao_2597_CPI-ONGs.html",
+      "sha256": "e975132a7516bb4e9dae37461830cb08c199739651de3034dd77160220cc18ee",
+      "bytes": 57306,
+      "papel": "snapshot de consulta a sistema do Legislativo — senado_comissao_2597_CPI-ONGs.html",
+      "no_repositorio": false,
+      "caminho_privado": "_privado/fontes-documentais/soberania-social-evidencia-fdd-20261218/consulta/senado_comissao_2597_CPI-ONGs.html",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "_privado/fontes-documentais/soberania-social-evidencia-fdd-20261218/consulta/senado_materia_PL-6047-2023.html",
+      "sha256": "061f6c1b3293a45090b15dc284cae69522f8e6776d047dd02c72813285625fe2",
+      "bytes": 97818,
+      "papel": "snapshot de consulta a sistema do Legislativo — senado_materia_PL-6047-2023.html",
+      "no_repositorio": false,
+      "caminho_privado": "_privado/fontes-documentais/soberania-social-evidencia-fdd-20261218/consulta/senado_materia_PL-6047-2023.html",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "_privado/fontes-documentais/soberania-social-evidencia-fdd-20261218/consulta/senado_materia_RQS-292-2023.html",
+      "sha256": "9afa99188fe06f6ec28a156db18c1235707fc4dffe75d3c6ec2092cfb85120b3",
+      "bytes": 377937,
+      "papel": "snapshot de consulta a sistema do Legislativo — senado_materia_RQS-292-2023.html",
+      "no_repositorio": false,
+      "caminho_privado": "_privado/fontes-documentais/soberania-social-evidencia-fdd-20261218/consulta/senado_materia_RQS-292-2023.html",
+      "metodo": "registro_custodia_privada"
+    }
+  ],
+  "criterios": {
+    "PASS": "Nenhum furo material. Furos de forma (typo, formatacao, numeracao) podem existir e sao listados sem bloquear.",
+    "PASS_COM_RESSALVA": "Nenhum furo material, mas ha afirmacao que o texto faz e a fonte nao sustenta com a forca usada (ex.: generalizacao alem do medido).",
+    "FAIL": "Ao menos um furo material: citacao que aponta para fonte que nao contem a afirmacao; numero que nao fecha; afirmacao contrariada por fonte que o proprio texto cita; referencia inexistente."
+  },
+  "severidade": {
+    "ALTO": "Altera conclusao ou afirmacao central. Exige correcao antes de qualquer publicacao definitiva.",
+    "MEDIO": "Afirmacao periferica mal sustentada, ou atribuicao de fonte imprecisa. Corrigivel na rodada seguinte.",
+    "BAIXO": "Forma, estilo, numeracao, formatacao."
+  },
+  "formato_resposta": {
+    "campos_obrigatorios": [
+      "VEREDITO",
+      "MANIFEST_ID",
+      "COMMIT_CONFERIDO",
+      "HASHES_CONFEREM",
+      "FUROS (lista aberta — sem teto; um item por achado, com arquivo, trecho e gravidade)",
+      "O_QUE_ESTA_CORRETO (o que voce conferiu e passou — para a frente saber o que nao precisa refazer)",
+      "OBSERVACOES_DE_PROTOCOLO",
+      "LIMITES_DESTA_AUDITORIA"
+    ],
+    "sem_teto": "Nao ha limite de furos. Relate tudo o que sustentar com arquivo e trecho."
+  },
+  "limites": [
+    "Voce le o que esta publicado no commit fixado e o material do pacote. Nao ha runtime, ledger, claim nem codigo em execucao neste pacote — nada disso e afirmado aqui.",
+    "As fontes primarias sao documentos oficiais e consultas a APIs publicas; NAO estao no repositorio: estao em custodia privada com sha256 declarado no manifesto. Para conferir citacao por pagina, o pacote traz material/extratos/ com o texto da camada de texto por pagina. A ausencia do PDF deve ser lida como ausencia de acesso, nao como ausencia de pesquisa.",
+    "O estado_documental do relatorio e em-revisao-documental e a homologacao e ato do soberano. Sua aprovacao NAO homologa: confirma ou refuta fidelidade a fonte.",
+    "Esta rodada audita o CONTEUDO. Ela nao autoriza merge, promocao nem mudanca de estado do sistema R4.",
+    "O relatorio foi escrito com assistencia de IA; a conferencia e responsabilidade humana."
+  ],
+  "nao_homologa": [
+    "a homologacao interna do relatorio, que e ato do soberano",
+    "o enquadramento juridico das normas citadas (LC 211/2024, Lei 7.347/1985, Lei 9.008/1995, EC 136/2025)",
+    "o juizo sobre a comissao parlamentar, seus membros ou as entidades citadas",
+    "a instalacao ou o runtime do sistema R4"
+  ],
+  "como_reproduzir": [
+    "1. Os objetos auditados estao no commit de CONTEUDO d4f07851c6b25baa5eef8af9c62cb6849ea18951: faca `git checkout d4f07851c6b25baa5eef8af9c62cb6849ea18951` para ler o texto, as fichas e os registros.",
+    "2. Este manifesto NAO existe dentro do commit de conteudo — ele foi publicado depois, no commit de EMPACOTAMENTO. Localize-o assim: `git log --all --format=%h -- docs/analyses/soberania-social/auditoria_sol_cpi_fdd_20261224/AUDITORIA_SOL_SOBERANIA-SOCIAL_MANIFEST_R1_d4f07851.json` e leia o mais recente. Procurar o manifesto em d4f07851 encontra a rodada anterior, ou nada.",
+    "3. git clone https://github.com/takwaratec/acervo-soberania-tecnologica",
+    "4. git checkout <alvo_commit>",
+    "5. Leia docs/analyses/soberania-social/RELATORIO_CPI_ONGs_FDD_20261218.md de ponta a ponta; o HTML e derivado do mesmo .md.",
+    "6. Confira o recibo de custodia em docs/analyses/soberania-social/RECIBO_CUSTODIA_DOSSIE_LEGISLATURA_20261218.json e a ficha do relatorio da CPI em docs/analyses/soberania-social/cpi-ongs-relatorio-final-2023.md.",
+    "7. Para conferir citacao ou numero com pagina, localize a pagina no extrato da fonte em material/extratos/ (marcador '=== p. N ===', N = pagina do PDF; no relatorio da CPI o folio impresso coincide com a pagina do arquivo).",
+    "8. Os JSON de evidencia citados estao em material/dados/ (execucao orcamentaria do FDD 2019-2026, convenios, Fundo Amazonia, LC 211 e captura de selecoes): recalcule os percentuais e totais.",
+    "9. Leia os pareceres da auditoria interna em registros/auditoria_teco/PARECER_TECO_CPI_FDD_R1.md, PARECER_TECO_CPI_FDD_R2.md e PARECER_TECO_CPI_FDD_R3.md: eles registram os achados acatados e a ressalva final.",
+    "10. Compare o que a Parte III declara como LACUNA com o que o pacote traz — a lacuna tem de ser real, nao conveniencia.",
+    "11. Leia o acatamento em ACATAMENTO_SOL_R1.md e o parecer transcrito em parecer-sol-r1/PARECER_SOL_R1_TRANSCRICAO.md (nomes relativos ao diretorio deste manifesto; nao existem no commit alvo — vieram no commit de empacotamento).",
+    "12. Leia tambem o parecer Sol R2 e o acatamento: parecer-sol-r2/PARECER_SOL_R2_TRANSCRICAO.md e ACATAMENTO_SOL_R2.md (nomes relativos ao diretorio deste manifesto)."
+  ],
+  "erro_anterior_declarado": {
+    "nota": "",
+    "itens": []
+  },
+  "metodos_de_hash": {
+    "git_show_no_commit": "bytes servidos por `git show <alvo>:<path>`, nunca copia local",
+    "registro_custodia_privada": "bytes do arquivo em disco no caminho privado declarado, hash conferido contra o registro de custodia; `git show` NAO se aplica"
+  },
+  "registros_de_conferencia": [],
+  "denominador": {
+    "aviso": "Estas sao as unicas contagens do pacote. Quantidade de ARQUIVO nao e quantidade de OBRA: uma obra pode ter PDF custodiado, extrato textual e ficha, e tres arquivos contam uma fonte.",
+    "fontes_no_manifesto": 53,
+    "no_repositorio": 4,
+    "em_custodia_privada": 49,
+    "por_metodo": {
+      "git_show_no_commit": 4,
+      "registro_custodia_privada": 49
+    },
+    "o_que_conta_como_fonte": "documento primario (relatorio de CPI, proposicao legislativa, ato normativo, ato administrativo, ata de conselho, resposta oficial de API ou de consulta) usado como lastro do relatorio; e o proprio relatorio em prosa, o seu HTML e o recibo de custodia",
+    "o_que_NAO_conta": [
+      "extrato textual (derivado da obra)",
+      "ficha (documento proprio da frente)",
+      "instrumento de medicao",
+      "registro de conferencia",
+      "parecer interno da auditoria Teco"
+    ]
+  },
+  "pacote": {
+    "manifest_path": "docs/analyses/soberania-social/auditoria_sol_cpi_fdd_20261224/AUDITORIA_SOL_SOBERANIA-SOCIAL_MANIFEST_R1_d4f07851.json",
+    "commit_do_conteudo": "d4f07851c6b25baa5eef8af9c62cb6849ea18951",
+    "commit_do_pacote": null,
+    "nota": "commit_do_pacote fica nulo porque o commit nao pode nomear a si mesmo. Quem audita localiza o pacote pelo caminho do manifesto no historico, nunca dentro do commit de conteudo."
+  },
+  "total_fontes": 53,
+  "fontes_por_metodo": {
+    "git_show_no_commit": 4,
+    "registro_custodia_privada": 49
+  },
+  "nao_medido_declarado": {
+    "aviso": "Esta secao existe para que o limite seja declarado, nao descoberto.",
+    "o_que_o_relatorio_nao_mede": "O relatorio nao calcula desvio nem 'quanto deixou de ser aplicado' em nenhuma entidade; a CPI mediu publicacao de documento (transparencia), nao aplicacao de recurso, e o texto diz isso.",
+    "series_e_aberturas": "A serie orcamentaria do FDD em custodia cobre 2019-2026 (Portal da Transparencia, unidade orcamentaria 30905); 2018 nao esta em disco e o relatorio nao afirma aquele exercicio. Nao ha abertura por acao orcamentaria 00YA — a serie e por unidade orcamentaria.",
+    "documentos_nao_obtidos": "Portaria STN/MF 1.464/2026 na integra (a URL do DOU retorna 404); Acordao 4113/2023 do TCU (conhecido pelo que o relatorio descreve); relatorios de gestao do FDD 2021-2025; a maior parte das atas do CFDD de 2024-2026; EC 136/2025 nao analisada; comprovante do PEAC 60224 (nao existe); pagina 'Selecoes Anteriores' do FDD nao capturada.",
+    "extratos": "Os extratos em material/extratos/ sao a camada de texto dos PDFs por pagina: permitem localizar a pagina e conferir a frase, e NAO substituem o PDF (o sha256 da fonte esta no manifesto). O relatorio final da CPI de 2007-2010 (1.478 pp.) nao tem extrato no pacote: e citado como antecedente bibliografico, sem afirmacao de pagina.",
+    "contagem": "as contagens do pacote estao no bloco denominador; nenhuma foi digitada aqui."
+  },
+  "como_ler": "Este arquivo descreve o alvo_commit fixado e vale apenas para ele. A entrada do pacote e este manifesto, ao lado da resposta de hashes e do diretorio material/ (extratos por pagina e dados)."
+}
