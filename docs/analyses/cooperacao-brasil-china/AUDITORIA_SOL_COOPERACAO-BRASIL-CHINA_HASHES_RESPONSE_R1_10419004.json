@@ -1,10 +1,10 @@
 {
   "schema": "TAKWARATEC_R4_HASHES_RESPONSE_R1",
   "manifest_id": "COOPERACAO-BRASIL-CHINA-AUDITORIA-SOL-20261220-R1",
-  "commit_alvo": "c92779832049d0697007928a2495af621a43604b",
-  "manifest_path_lido": "docs/analyses/cooperacao-brasil-china/AUDITORIA_SOL_COOPERACAO-BRASIL-CHINA_MANIFEST_R1_c9277983.json",
-  "sha256_do_manifesto": "eee86cc7f9917dcdeb724ebd697e42a1f806b69b3e5a500819fc89229bee2e22",
-  "metodo": "Para os 19 itens presentes no repositorio, o sha256 foi calculado sobre os bytes servidos por `git show <commit>:<path>`. Para os 13 itens fora do rastreio, o sha256 vem do arquivo em disco no caminho privado declarado, conferido contra o registro de custodia; `git show` NAO se aplica a eles.",
+  "commit_alvo": "1041900409f000e988587819c9a00520af3c3733",
+  "manifest_path_lido": "docs/analyses/cooperacao-brasil-china/AUDITORIA_SOL_COOPERACAO-BRASIL-CHINA_MANIFEST_R1_10419004.json",
+  "sha256_do_manifesto": "17990b81e15f05253dc2c715a64171d844cbcd1ed4da9cedd47590122ee0dd35",
+  "metodo": "Para os 21 itens presentes no repositorio, o sha256 foi calculado sobre os bytes servidos por `git show <commit>:<path>`. Para os 13 itens fora do rastreio, o sha256 vem do arquivo em disco no caminho privado declarado, conferido contra o registro de custodia; `git show` NAO se aplica a eles.",
   "sha256_por_metodo": {
     "registro_custodia_privada": [
       "_privado/governanca-operacional/mtcc-cooperacao-brasil-china-20261220/fontes/abramovay-1985/original.pdf",
@@ -40,10 +40,12 @@
       "docs/analyses/cooperacao-brasil-china/REGISTRO_CONFERENCIA_ESTADO_DA_ARTE_EM_PROSA.json",
       "docs/analyses/cooperacao-brasil-china/conferir_citacoes_prosa.py",
       "scripts/gera_v5_html_standalone.py",
-      "docs/analyses/cooperacao-brasil-china/index.md"
+      "docs/analyses/cooperacao-brasil-china/index.md",
+      "docs/analyses/cooperacao-brasil-china/estado-da-arte-em-prosa-ALMANAKE.html",
+      "docs/analyses/cooperacao-brasil-china/gerar_html_almanake.py"
     ]
   },
-  "total_fontes": 32,
+  "total_fontes": 34,
   "fontes_sha256": {
     "registro_custodia_privada:_privado/governanca-operacional/mtcc-cooperacao-brasil-china-20261220/fontes/abramovay-1985/original.pdf": "37c5eb0050fd3e8e2e206b3efa2753a088089814ecb2e480853b8ea21bbac3bc",
     "git_show_no_commit:docs/analyses/cooperacao-brasil-china/ficha-abramovay-1985.md": "16b57b204bdd257c62033dc8e5ffd767104ef91102da07d634f5faf12b078845",
@@ -76,7 +78,9 @@
     "git_show_no_commit:docs/analyses/cooperacao-brasil-china/REGISTRO_CONFERENCIA_ESTADO_DA_ARTE_EM_PROSA.json": "6909b8546392d68d3502f2db175129882746485942e6a88e60fd771a6d149e24",
     "git_show_no_commit:docs/analyses/cooperacao-brasil-china/conferir_citacoes_prosa.py": "5097606d98a970cc10915b297de091109c67b58e686345195ae9530d5be36aa0",
     "git_show_no_commit:scripts/gera_v5_html_standalone.py": "cfced5e7e440deb30ecaf258acc21c4df703c92ab43f03cce2dde4cf33cc953a",
-    "git_show_no_commit:docs/analyses/cooperacao-brasil-china/index.md": "faac3d64af15cb6cadc34b8563fbf3c7f07925b1f2fa01f67de9667bc46e5953"
+    "git_show_no_commit:docs/analyses/cooperacao-brasil-china/index.md": "437036b7ac716818d5cbab43a2366220a029ddd628065248f7742eb39374fe74",
+    "git_show_no_commit:docs/analyses/cooperacao-brasil-china/estado-da-arte-em-prosa-ALMANAKE.html": "764f9425f9e141cf8b66d91fb9bf0ed08e87b0b0d691e7124603e7bd596cbf67",
+    "git_show_no_commit:docs/analyses/cooperacao-brasil-china/gerar_html_almanake.py": "43dd436c9bcb40b8e927b687735d6d49fd4ec1fbae2a723a3e9b2ce589b97fcf"
   },
-  "bytes_do_manifesto": 27090
+  "bytes_do_manifesto": 27999
 }
