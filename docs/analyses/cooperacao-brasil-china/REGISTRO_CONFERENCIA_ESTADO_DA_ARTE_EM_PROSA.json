@@ -1,19 +1,19 @@
 {
  "schema": "ACERVO_REGISTRO_CONFERENCIA_CITACOES_R1",
  "artefato": "docs/analyses/cooperacao-brasil-china/estado-da-arte-em-prosa.md",
- "sha256_artefato": "f89eadeab68221b8c976bebe0e2785dd9e8b0b108c46602df42036ee00051e1d",
+ "sha256_artefato": "87e776ed99b9ecf08226764dcfa124452552c67aa319ed620bce1001ba62e137",
  "regra_do_denominador": "unidade = cada parêntese (Autor, ano, p. N…) do texto, com página; página nomeada em faixa conta pelo primeiro número; denominador contado antes da medição",
  "instrumento": "docs/analyses/cooperacao-brasil-china/conferir_citacoes_prosa.py",
  "o_que_mede": "se cada página nomeada na citação aparece na ficha R4 correspondente (a ficha transcreve a passagem com a página); NÃO mede se a fonte sustenta a afirmação",
- "denominador": 103,
- "conferidas": 103,
- "paginas_testadas": 108,
+ "denominador": 106,
+ "conferidas": 106,
+ "paginas_testadas": 111,
  "paginas_faltando": 0,
- "cobertura": "103/103",
+ "cobertura": "106/106",
  "registros": [
   {
    "n": 1,
-   "linha": 0,
+   "linha": 44,
    "citacao": "Becard, 2008, p. 75–76",
    "ficha": "ficha-becard-2008.md",
    "paginas": [
@@ -24,18 +24,18 @@
   },
   {
    "n": 2,
-   "linha": 58,
-   "citacao": "SRI/Embrapa, 1992, p. 22",
-   "ficha": "ficha-sri-embrapa-1992.md",
+   "linha": 45,
+   "citacao": "Becard, 2008, p. 123",
+   "ficha": "ficha-becard-2008.md",
    "paginas": [
-    "22"
+    "123"
    ],
    "veredito": "OK",
    "paginas_faltando": []
   },
   {
    "n": 3,
-   "linha": 58,
+   "linha": 59,
    "citacao": "SRI/Embrapa, 1992, p. 22",
    "ficha": "ficha-sri-embrapa-1992.md",
    "paginas": [
@@ -46,29 +46,7 @@
   },
   {
    "n": 4,
-   "linha": 70,
-   "citacao": "Embrapa, 1999, p. 20",
-   "ficha": "ficha-embrapa-relatorio-1999.md",
-   "paginas": [
-    "20"
-   ],
-   "veredito": "OK",
-   "paginas_faltando": []
-  },
-  {
-   "n": 5,
-   "linha": 76,
-   "citacao": "SRI/Embrapa, 1992, p. 6",
-   "ficha": "ficha-sri-embrapa-1992.md",
-   "paginas": [
-    "6"
-   ],
-   "veredito": "OK",
-   "paginas_faltando": []
-  },
-  {
-   "n": 6,
-   "linha": 58,
+   "linha": 59,
    "citacao": "SRI/Embrapa, 1992, p. 22",
    "ficha": "ficha-sri-embrapa-1992.md",
    "paginas": [
@@ -78,8 +56,41 @@
    "paginas_faltando": []
   },
   {
+   "n": 5,
+   "linha": 71,
+   "citacao": "Embrapa, 1999, p. 20",
+   "ficha": "ficha-embrapa-relatorio-1999.md",
+   "paginas": [
+    "20"
+   ],
+   "veredito": "OK",
+   "paginas_faltando": []
+  },
+  {
+   "n": 6,
+   "linha": 77,
+   "citacao": "SRI/Embrapa, 1992, p. 6",
+   "ficha": "ficha-sri-embrapa-1992.md",
+   "paginas": [
+    "6"
+   ],
+   "veredito": "OK",
+   "paginas_faltando": []
+  },
+  {
    "n": 7,
-   "linha": 87,
+   "linha": 59,
+   "citacao": "SRI/Embrapa, 1992, p. 22",
+   "ficha": "ficha-sri-embrapa-1992.md",
+   "paginas": [
+    "22"
+   ],
+   "veredito": "OK",
+   "paginas_faltando": []
+  },
+  {
+   "n": 8,
+   "linha": 88,
    "citacao": "Becard, 2008, p. 83",
    "ficha": "ficha-becard-2008.md",
    "paginas": [
@@ -89,8 +100,8 @@
    "paginas_faltando": []
   },
   {
-   "n": 8,
-   "linha": 89,
+   "n": 9,
+   "linha": 90,
    "citacao": "Becard, 2008, p. 89",
    "ficha": "ficha-becard-2008.md",
    "paginas": [
@@ -100,8 +111,8 @@
    "paginas_faltando": []
   },
   {
-   "n": 9,
-   "linha": 90,
+   "n": 10,
+   "linha": 91,
    "citacao": "Becard, 2008, p. 63",
    "ficha": "ficha-becard-2008.md",
    "paginas": [
@@ -111,8 +122,8 @@
    "paginas_faltando": []
   },
   {
-   "n": 10,
-   "linha": 87,
+   "n": 11,
+   "linha": 88,
    "citacao": "Becard, 2008, p. 8",
    "ficha": "ficha-becard-2008.md",
    "paginas": [
@@ -122,8 +133,8 @@
    "paginas_faltando": []
   },
   {
-   "n": 11,
-   "linha": 109,
+   "n": 12,
+   "linha": 110,
    "citacao": "INPE, 2021, p. 9",
    "ficha": "ficha-inpe-historia.md",
    "paginas": [
@@ -133,8 +144,8 @@
    "paginas_faltando": []
   },
   {
-   "n": 12,
-   "linha": 110,
+   "n": 13,
+   "linha": 111,
    "citacao": "INPE, 2021, p. 13",
    "ficha": "ficha-inpe-historia.md",
    "paginas": [
@@ -144,8 +155,8 @@
    "paginas_faltando": []
   },
   {
-   "n": 13,
-   "linha": 112,
+   "n": 14,
+   "linha": 113,
    "citacao": "INPE, 2021, p. 10",
    "ficha": "ficha-inpe-historia.md",
    "paginas": [
@@ -155,8 +166,8 @@
    "paginas_faltando": []
   },
   {
-   "n": 14,
-   "linha": 114,
+   "n": 15,
+   "linha": 115,
    "citacao": "INPE, 2021, p. 15",
    "ficha": "ficha-inpe-historia.md",
    "paginas": [
@@ -166,19 +177,8 @@
    "paginas_faltando": []
   },
   {
-   "n": 15,
-   "linha": 112,
-   "citacao": "INPE, 2021, p. 10",
-   "ficha": "ficha-inpe-historia.md",
-   "paginas": [
-    "10"
-   ],
-   "veredito": "OK",
-   "paginas_faltando": []
-  },
-  {
    "n": 16,
-   "linha": 112,
+   "linha": 113,
    "citacao": "INPE, 2021, p. 10",
    "ficha": "ficha-inpe-historia.md",
    "paginas": [
@@ -189,7 +189,18 @@
   },
   {
    "n": 17,
-   "linha": 117,
+   "linha": 113,
+   "citacao": "INPE, 2021, p. 10",
+   "ficha": "ficha-inpe-historia.md",
+   "paginas": [
+    "10"
+   ],
+   "veredito": "OK",
+   "paginas_faltando": []
+  },
+  {
+   "n": 18,
+   "linha": 118,
    "citacao": "INPE, 2021, p. 3",
    "ficha": "ficha-inpe-historia.md",
    "paginas": [
@@ -199,19 +210,8 @@
    "paginas_faltando": []
   },
   {
-   "n": 18,
-   "linha": 131,
-   "citacao": "Becard, 2008, p. 140",
-   "ficha": "ficha-becard-2008.md",
-   "paginas": [
-    "140"
-   ],
-   "veredito": "OK",
-   "paginas_faltando": []
-  },
-  {
    "n": 19,
-   "linha": 131,
+   "linha": 132,
    "citacao": "Becard, 2008, p. 140",
    "ficha": "ficha-becard-2008.md",
    "paginas": [
@@ -222,7 +222,18 @@
   },
   {
    "n": 20,
-   "linha": 133,
+   "linha": 132,
+   "citacao": "Becard, 2008, p. 140",
+   "ficha": "ficha-becard-2008.md",
+   "paginas": [
+    "140"
+   ],
+   "veredito": "OK",
+   "paginas_faltando": []
+  },
+  {
+   "n": 21,
+   "linha": 134,
    "citacao": "Becard, 2008, p. 141",
    "ficha": "ficha-becard-2008.md",
    "paginas": [
@@ -232,19 +243,8 @@
    "paginas_faltando": []
   },
   {
-   "n": 21,
-   "linha": 141,
-   "citacao": "CBCIN, 2020, p. 15",
-   "ficha": "ficha-cbcin-2020.md",
-   "paginas": [
-    "15"
-   ],
-   "veredito": "OK",
-   "paginas_faltando": []
-  },
-  {
    "n": 22,
-   "linha": 141,
+   "linha": 142,
    "citacao": "CBCIN, 2020, p. 15",
    "ficha": "ficha-cbcin-2020.md",
    "paginas": [
@@ -255,7 +255,18 @@
   },
   {
    "n": 23,
-   "linha": 143,
+   "linha": 142,
+   "citacao": "CBCIN, 2020, p. 15",
+   "ficha": "ficha-cbcin-2020.md",
+   "paginas": [
+    "15"
+   ],
+   "veredito": "OK",
+   "paginas_faltando": []
+  },
+  {
+   "n": 24,
+   "linha": 144,
    "citacao": "CBCIN, 2020, p. 16",
    "ficha": "ficha-cbcin-2020.md",
    "paginas": [
@@ -265,8 +276,8 @@
    "paginas_faltando": []
   },
   {
-   "n": 24,
-   "linha": 145,
+   "n": 25,
+   "linha": 146,
    "citacao": "CBCIN, 2020, p. 18",
    "ficha": "ficha-cbcin-2020.md",
    "paginas": [
@@ -276,19 +287,8 @@
    "paginas_faltando": []
   },
   {
-   "n": 25,
-   "linha": 145,
-   "citacao": "CBCIN, 2020, p. 19",
-   "ficha": "ficha-cbcin-2020.md",
-   "paginas": [
-    "19"
-   ],
-   "veredito": "OK",
-   "paginas_faltando": []
-  },
-  {
    "n": 26,
-   "linha": 145,
+   "linha": 146,
    "citacao": "CBCIN, 2020, p. 19",
    "ficha": "ficha-cbcin-2020.md",
    "paginas": [
@@ -299,7 +299,7 @@
   },
   {
    "n": 27,
-   "linha": 145,
+   "linha": 146,
    "citacao": "CBCIN, 2020, p. 19",
    "ficha": "ficha-cbcin-2020.md",
    "paginas": [
@@ -310,18 +310,18 @@
   },
   {
    "n": 28,
-   "linha": 148,
-   "citacao": "CBCIN, 2020, p. 20",
+   "linha": 146,
+   "citacao": "CBCIN, 2020, p. 19",
    "ficha": "ficha-cbcin-2020.md",
    "paginas": [
-    "20"
+    "19"
    ],
    "veredito": "OK",
    "paginas_faltando": []
   },
   {
    "n": 29,
-   "linha": 148,
+   "linha": 149,
    "citacao": "CBCIN, 2020, p. 20",
    "ficha": "ficha-cbcin-2020.md",
    "paginas": [
@@ -332,7 +332,18 @@
   },
   {
    "n": 30,
-   "linha": 153,
+   "linha": 149,
+   "citacao": "CBCIN, 2020, p. 20",
+   "ficha": "ficha-cbcin-2020.md",
+   "paginas": [
+    "20"
+   ],
+   "veredito": "OK",
+   "paginas_faltando": []
+  },
+  {
+   "n": 31,
+   "linha": 154,
    "citacao": "CBCIN, 2020, p. 22",
    "ficha": "ficha-cbcin-2020.md",
    "paginas": [
@@ -342,8 +353,8 @@
    "paginas_faltando": []
   },
   {
-   "n": 31,
-   "linha": 156,
+   "n": 32,
+   "linha": 157,
    "citacao": "CBCIN, 2020, p. 41",
    "ficha": "ficha-cbcin-2020.md",
    "paginas": [
@@ -353,19 +364,8 @@
    "paginas_faltando": []
   },
   {
-   "n": 32,
-   "linha": 143,
-   "citacao": "CBCIN, 2020, p. 16",
-   "ficha": "ficha-cbcin-2020.md",
-   "paginas": [
-    "16"
-   ],
-   "veredito": "OK",
-   "paginas_faltando": []
-  },
-  {
    "n": 33,
-   "linha": 143,
+   "linha": 144,
    "citacao": "CBCIN, 2020, p. 16",
    "ficha": "ficha-cbcin-2020.md",
    "paginas": [
@@ -376,7 +376,7 @@
   },
   {
    "n": 34,
-   "linha": 143,
+   "linha": 144,
    "citacao": "CBCIN, 2020, p. 16",
    "ficha": "ficha-cbcin-2020.md",
    "paginas": [
@@ -387,18 +387,18 @@
   },
   {
    "n": 35,
-   "linha": 179,
-   "citacao": "PPA, 2013, p. 75",
-   "ficha": "ficha-ppa-2013.md",
+   "linha": 144,
+   "citacao": "CBCIN, 2020, p. 16",
+   "ficha": "ficha-cbcin-2020.md",
    "paginas": [
-    "75"
+    "16"
    ],
    "veredito": "OK",
    "paginas_faltando": []
   },
   {
    "n": 36,
-   "linha": 179,
+   "linha": 180,
    "citacao": "PPA, 2013, p. 75",
    "ficha": "ficha-ppa-2013.md",
    "paginas": [
@@ -409,7 +409,7 @@
   },
   {
    "n": 37,
-   "linha": 179,
+   "linha": 180,
    "citacao": "PPA, 2013, p. 75",
    "ficha": "ficha-ppa-2013.md",
    "paginas": [
@@ -420,7 +420,7 @@
   },
   {
    "n": 38,
-   "linha": 179,
+   "linha": 180,
    "citacao": "PPA, 2013, p. 75",
    "ficha": "ficha-ppa-2013.md",
    "paginas": [
@@ -431,7 +431,7 @@
   },
   {
    "n": 39,
-   "linha": 179,
+   "linha": 180,
    "citacao": "PPA, 2013, p. 75",
    "ficha": "ficha-ppa-2013.md",
    "paginas": [
@@ -442,7 +442,7 @@
   },
   {
    "n": 40,
-   "linha": 179,
+   "linha": 180,
    "citacao": "PPA, 2013, p. 75",
    "ficha": "ficha-ppa-2013.md",
    "paginas": [
@@ -453,7 +453,7 @@
   },
   {
    "n": 41,
-   "linha": 179,
+   "linha": 180,
    "citacao": "PPA, 2013, p. 75",
    "ficha": "ficha-ppa-2013.md",
    "paginas": [
@@ -464,7 +464,7 @@
   },
   {
    "n": 42,
-   "linha": 179,
+   "linha": 180,
    "citacao": "PPA, 2013, p. 75",
    "ficha": "ficha-ppa-2013.md",
    "paginas": [
@@ -475,7 +475,18 @@
   },
   {
    "n": 43,
-   "linha": 200,
+   "linha": 180,
+   "citacao": "PPA, 2013, p. 75",
+   "ficha": "ficha-ppa-2013.md",
+   "paginas": [
+    "75"
+   ],
+   "veredito": "OK",
+   "paginas_faltando": []
+  },
+  {
+   "n": 44,
+   "linha": 201,
    "citacao": "Chamada, 2013, p. 7",
    "ficha": "ficha-chamada-cnpq-66-2013.md",
    "paginas": [
@@ -485,8 +496,8 @@
    "paginas_faltando": []
   },
   {
-   "n": 44,
-   "linha": 204,
+   "n": 45,
+   "linha": 205,
    "citacao": "Chamada, 2013, p. 1",
    "ficha": "ficha-chamada-cnpq-66-2013.md",
    "paginas": [
@@ -496,8 +507,8 @@
    "paginas_faltando": []
   },
   {
-   "n": 45,
-   "linha": 205,
+   "n": 46,
+   "linha": 206,
    "citacao": "Chamada, 2013, p. 6",
    "ficha": "ficha-chamada-cnpq-66-2013.md",
    "paginas": [
@@ -507,19 +518,8 @@
    "paginas_faltando": []
   },
   {
-   "n": 46,
-   "linha": 200,
-   "citacao": "Chamada, 2013, p. 7",
-   "ficha": "ficha-chamada-cnpq-66-2013.md",
-   "paginas": [
-    "7"
-   ],
-   "veredito": "OK",
-   "paginas_faltando": []
-  },
-  {
    "n": 47,
-   "linha": 200,
+   "linha": 201,
    "citacao": "Chamada, 2013, p. 7",
    "ficha": "ficha-chamada-cnpq-66-2013.md",
    "paginas": [
@@ -530,40 +530,7 @@
   },
   {
    "n": 48,
-   "linha": 205,
-   "citacao": "Chamada, 2013, p. 6",
-   "ficha": "ficha-chamada-cnpq-66-2013.md",
-   "paginas": [
-    "6"
-   ],
-   "veredito": "OK",
-   "paginas_faltando": []
-  },
-  {
-   "n": 49,
-   "linha": 211,
-   "citacao": "Chamada, 2013, p. 10",
-   "ficha": "ficha-chamada-cnpq-66-2013.md",
-   "paginas": [
-    "10"
-   ],
-   "veredito": "OK",
-   "paginas_faltando": []
-  },
-  {
-   "n": 50,
-   "linha": 212,
-   "citacao": "Chamada, 2013, p. 13",
-   "ficha": "ficha-chamada-cnpq-66-2013.md",
-   "paginas": [
-    "13"
-   ],
-   "veredito": "OK",
-   "paginas_faltando": []
-  },
-  {
-   "n": 51,
-   "linha": 200,
+   "linha": 201,
    "citacao": "Chamada, 2013, p. 7",
    "ficha": "ficha-chamada-cnpq-66-2013.md",
    "paginas": [
@@ -573,8 +540,41 @@
    "paginas_faltando": []
   },
   {
+   "n": 49,
+   "linha": 206,
+   "citacao": "Chamada, 2013, p. 6",
+   "ficha": "ficha-chamada-cnpq-66-2013.md",
+   "paginas": [
+    "6"
+   ],
+   "veredito": "OK",
+   "paginas_faltando": []
+  },
+  {
+   "n": 50,
+   "linha": 212,
+   "citacao": "Chamada, 2013, p. 10",
+   "ficha": "ficha-chamada-cnpq-66-2013.md",
+   "paginas": [
+    "10"
+   ],
+   "veredito": "OK",
+   "paginas_faltando": []
+  },
+  {
+   "n": 51,
+   "linha": 213,
+   "citacao": "Chamada, 2013, p. 13",
+   "ficha": "ficha-chamada-cnpq-66-2013.md",
+   "paginas": [
+    "13"
+   ],
+   "veredito": "OK",
+   "paginas_faltando": []
+  },
+  {
    "n": 52,
-   "linha": 200,
+   "linha": 201,
    "citacao": "Chamada, 2013, p. 7",
    "ficha": "ficha-chamada-cnpq-66-2013.md",
    "paginas": [
@@ -585,7 +585,18 @@
   },
   {
    "n": 53,
-   "linha": 212,
+   "linha": 201,
+   "citacao": "Chamada, 2013, p. 7",
+   "ficha": "ficha-chamada-cnpq-66-2013.md",
+   "paginas": [
+    "7"
+   ],
+   "veredito": "OK",
+   "paginas_faltando": []
+  },
+  {
+   "n": 54,
+   "linha": 213,
    "citacao": "Chamada, 2013, p. 13",
    "ficha": "ficha-chamada-cnpq-66-2013.md",
    "paginas": [
@@ -595,30 +606,52 @@
    "paginas_faltando": []
   },
   {
-   "n": 54,
-   "linha": 224,
-   "citacao": "Resultado, 2013, p. 1",
-   "ficha": "ficha-resultado-chamada-66-2013.md",
-   "paginas": [
-    "1"
-   ],
-   "veredito": "OK",
-   "paginas_faltando": []
-  },
-  {
    "n": 55,
-   "linha": 224,
-   "citacao": "Resultado, 2013, p. 1",
-   "ficha": "ficha-resultado-chamada-66-2013.md",
+   "linha": 180,
+   "citacao": "PPA, 2013, p. 75",
+   "ficha": "ficha-ppa-2013.md",
    "paginas": [
-    "1"
+    "75"
    ],
    "veredito": "OK",
    "paginas_faltando": []
   },
   {
    "n": 56,
-   "linha": 270,
+   "linha": 227,
+   "citacao": "Resultado, 2013, p. 1",
+   "ficha": "ficha-resultado-chamada-66-2013.md",
+   "paginas": [
+    "1"
+   ],
+   "veredito": "OK",
+   "paginas_faltando": []
+  },
+  {
+   "n": 57,
+   "linha": 227,
+   "citacao": "Resultado, 2013, p. 1",
+   "ficha": "ficha-resultado-chamada-66-2013.md",
+   "paginas": [
+    "1"
+   ],
+   "veredito": "OK",
+   "paginas_faltando": []
+  },
+  {
+   "n": 58,
+   "linha": 132,
+   "citacao": "Becard, 2008, p. 140",
+   "ficha": "ficha-becard-2008.md",
+   "paginas": [
+    "140"
+   ],
+   "veredito": "OK",
+   "paginas_faltando": []
+  },
+  {
+   "n": 59,
+   "linha": 278,
    "citacao": "Wiedman, 2017, p. 4",
    "ficha": "ficha-bambus-no-brasil-2017.md",
    "paginas": [
@@ -628,8 +661,8 @@
    "paginas_faltando": []
   },
   {
-   "n": 57,
-   "linha": 277,
+   "n": 60,
+   "linha": 285,
    "citacao": "Wiedman, 2017, p. 7",
    "ficha": "ficha-bambus-no-brasil-2017.md",
    "paginas": [
@@ -639,63 +672,30 @@
    "paginas_faltando": []
   },
   {
-   "n": 58,
-   "linha": 279,
-   "citacao": "Wiedman, 2017, p. 5",
-   "ficha": "ficha-bambus-no-brasil-2017.md",
-   "paginas": [
-    "5"
-   ],
-   "veredito": "OK",
-   "paginas_faltando": []
-  },
-  {
-   "n": 59,
-   "linha": 279,
-   "citacao": "Wiedman, 2017, p. 5",
-   "ficha": "ficha-bambus-no-brasil-2017.md",
-   "paginas": [
-    "5"
-   ],
-   "veredito": "OK",
-   "paginas_faltando": []
-  },
-  {
-   "n": 60,
-   "linha": 308,
-   "citacao": "Ribeiro, 2016, p. 4",
-   "ficha": "ficha-ribeiro-2016.md",
-   "paginas": [
-    "4"
-   ],
-   "veredito": "OK",
-   "paginas_faltando": []
-  },
-  {
    "n": 61,
-   "linha": 311,
-   "citacao": "Ribeiro, 2016, p. 12",
-   "ficha": "ficha-ribeiro-2016.md",
+   "linha": 287,
+   "citacao": "Wiedman, 2017, p. 5",
+   "ficha": "ficha-bambus-no-brasil-2017.md",
    "paginas": [
-    "12"
+    "5"
    ],
    "veredito": "OK",
    "paginas_faltando": []
   },
   {
    "n": 62,
-   "linha": 0,
-   "citacao": "Ribeiro, 2016, p. 13",
-   "ficha": "ficha-ribeiro-2016.md",
+   "linha": 287,
+   "citacao": "Wiedman, 2017, p. 5",
+   "ficha": "ficha-bambus-no-brasil-2017.md",
    "paginas": [
-    "13"
+    "5"
    ],
    "veredito": "OK",
    "paginas_faltando": []
   },
   {
    "n": 63,
-   "linha": 308,
+   "linha": 316,
    "citacao": "Ribeiro, 2016, p. 4",
    "ficha": "ficha-ribeiro-2016.md",
    "paginas": [
@@ -706,6 +706,39 @@
   },
   {
    "n": 64,
+   "linha": 319,
+   "citacao": "Ribeiro, 2016, p. 12",
+   "ficha": "ficha-ribeiro-2016.md",
+   "paginas": [
+    "12"
+   ],
+   "veredito": "OK",
+   "paginas_faltando": []
+  },
+  {
+   "n": 65,
+   "linha": 0,
+   "citacao": "Ribeiro, 2016, p. 13",
+   "ficha": "ficha-ribeiro-2016.md",
+   "paginas": [
+    "13"
+   ],
+   "veredito": "OK",
+   "paginas_faltando": []
+  },
+  {
+   "n": 66,
+   "linha": 316,
+   "citacao": "Ribeiro, 2016, p. 4",
+   "ficha": "ficha-ribeiro-2016.md",
+   "paginas": [
+    "4"
+   ],
+   "veredito": "OK",
+   "paginas_faltando": []
+  },
+  {
+   "n": 67,
    "linha": 0,
    "citacao": "Ribeiro, 2016, p. 19",
    "ficha": "ficha-ribeiro-2016.md",
@@ -716,63 +749,41 @@
    "paginas_faltando": []
   },
   {
-   "n": 65,
-   "linha": 341,
-   "citacao": "Gaona, 2025, p. 8",
-   "ficha": "ficha-gaona-2025.md",
-   "paginas": [
-    "8"
-   ],
-   "veredito": "OK",
-   "paginas_faltando": []
-  },
-  {
-   "n": 66,
-   "linha": 341,
-   "citacao": "Gaona, 2025, p. 8",
-   "ficha": "ficha-gaona-2025.md",
-   "paginas": [
-    "8"
-   ],
-   "veredito": "OK",
-   "paginas_faltando": []
-  },
-  {
-   "n": 67,
-   "linha": 341,
-   "citacao": "Gaona, 2025, p. 8",
-   "ficha": "ficha-gaona-2025.md",
-   "paginas": [
-    "8"
-   ],
-   "veredito": "OK",
-   "paginas_faltando": []
-  },
-  {
    "n": 68,
-   "linha": 348,
-   "citacao": "Gaona, 2025, p. 70",
+   "linha": 349,
+   "citacao": "Gaona, 2025, p. 8",
    "ficha": "ficha-gaona-2025.md",
    "paginas": [
-    "70"
+    "8"
    ],
    "veredito": "OK",
    "paginas_faltando": []
   },
   {
    "n": 69,
-   "linha": 348,
-   "citacao": "Gaona, 2025, p. 70",
+   "linha": 349,
+   "citacao": "Gaona, 2025, p. 8",
    "ficha": "ficha-gaona-2025.md",
    "paginas": [
-    "70"
+    "8"
    ],
    "veredito": "OK",
    "paginas_faltando": []
   },
   {
    "n": 70,
-   "linha": 348,
+   "linha": 349,
+   "citacao": "Gaona, 2025, p. 8",
+   "ficha": "ficha-gaona-2025.md",
+   "paginas": [
+    "8"
+   ],
+   "veredito": "OK",
+   "paginas_faltando": []
+  },
+  {
+   "n": 71,
+   "linha": 356,
    "citacao": "Gaona, 2025, p. 70",
    "ficha": "ficha-gaona-2025.md",
    "paginas": [
@@ -782,8 +793,30 @@
    "paginas_faltando": []
   },
   {
-   "n": 71,
-   "linha": 372,
+   "n": 72,
+   "linha": 356,
+   "citacao": "Gaona, 2025, p. 70",
+   "ficha": "ficha-gaona-2025.md",
+   "paginas": [
+    "70"
+   ],
+   "veredito": "OK",
+   "paginas_faltando": []
+  },
+  {
+   "n": 73,
+   "linha": 356,
+   "citacao": "Gaona, 2025, p. 70",
+   "ficha": "ficha-gaona-2025.md",
+   "paginas": [
+    "70"
+   ],
+   "veredito": "OK",
+   "paginas_faltando": []
+  },
+  {
+   "n": 74,
+   "linha": 380,
    "citacao": "Abramovay, 1985, p. 13",
    "ficha": "ficha-abramovay-1985.md",
    "paginas": [
@@ -793,8 +826,8 @@
    "paginas_faltando": []
   },
   {
-   "n": 72,
-   "linha": 372,
+   "n": 75,
+   "linha": 380,
    "citacao": "Abramovay, 1985, p. 1",
    "ficha": "ficha-abramovay-1985.md",
    "paginas": [
@@ -804,8 +837,8 @@
    "paginas_faltando": []
   },
   {
-   "n": 73,
-   "linha": 372,
+   "n": 76,
+   "linha": 380,
    "citacao": "Abramovay, 1985, p. 13",
    "ficha": "ficha-abramovay-1985.md",
    "paginas": [
@@ -815,7 +848,7 @@
    "paginas_faltando": []
   },
   {
-   "n": 74,
+   "n": 77,
    "linha": 0,
    "citacao": "Abramovay, 1985, p. 3",
    "ficha": "ficha-abramovay-1985.md",
@@ -826,8 +859,8 @@
    "paginas_faltando": []
   },
   {
-   "n": 75,
-   "linha": 382,
+   "n": 78,
+   "linha": 390,
    "citacao": "Abramovay, 1985, p. 6",
    "ficha": "ficha-abramovay-1985.md",
    "paginas": [
@@ -837,8 +870,8 @@
    "paginas_faltando": []
   },
   {
-   "n": 76,
-   "linha": 402,
+   "n": 79,
+   "linha": 410,
    "citacao": "Sá, 2016, p. 1",
    "ficha": "ficha-sa-2016.md",
    "paginas": [
@@ -848,52 +881,52 @@
    "paginas_faltando": []
   },
   {
-   "n": 77,
-   "linha": 405,
-   "citacao": "Sá, 2016, p. 3",
-   "ficha": "ficha-sa-2016.md",
-   "paginas": [
-    "3"
-   ],
-   "veredito": "OK",
-   "paginas_faltando": []
-  },
-  {
-   "n": 78,
-   "linha": 405,
-   "citacao": "Sá, 2016, p. 3",
-   "ficha": "ficha-sa-2016.md",
-   "paginas": [
-    "3"
-   ],
-   "veredito": "OK",
-   "paginas_faltando": []
-  },
-  {
-   "n": 79,
-   "linha": 407,
-   "citacao": "Sá, 2016, p. 5",
-   "ficha": "ficha-sa-2016.md",
-   "paginas": [
-    "5"
-   ],
-   "veredito": "OK",
-   "paginas_faltando": []
-  },
-  {
    "n": 80,
-   "linha": 407,
-   "citacao": "Sá, 2016, p. 5",
+   "linha": 413,
+   "citacao": "Sá, 2016, p. 3",
    "ficha": "ficha-sa-2016.md",
    "paginas": [
-    "5"
+    "3"
    ],
    "veredito": "OK",
    "paginas_faltando": []
   },
   {
    "n": 81,
-   "linha": 410,
+   "linha": 413,
+   "citacao": "Sá, 2016, p. 3",
+   "ficha": "ficha-sa-2016.md",
+   "paginas": [
+    "3"
+   ],
+   "veredito": "OK",
+   "paginas_faltando": []
+  },
+  {
+   "n": 82,
+   "linha": 415,
+   "citacao": "Sá, 2016, p. 5",
+   "ficha": "ficha-sa-2016.md",
+   "paginas": [
+    "5"
+   ],
+   "veredito": "OK",
+   "paginas_faltando": []
+  },
+  {
+   "n": 83,
+   "linha": 415,
+   "citacao": "Sá, 2016, p. 5",
+   "ficha": "ficha-sa-2016.md",
+   "paginas": [
+    "5"
+   ],
+   "veredito": "OK",
+   "paginas_faltando": []
+  },
+  {
+   "n": 84,
+   "linha": 418,
    "citacao": "Sá, 2016, p. 6",
    "ficha": "ficha-sa-2016.md",
    "paginas": [
@@ -903,8 +936,8 @@
    "paginas_faltando": []
   },
   {
-   "n": 82,
-   "linha": 418,
+   "n": 85,
+   "linha": 426,
    "citacao": "Cabral, 2021, p. 19",
    "ficha": "ficha-cabral-2021.md",
    "paginas": [
@@ -914,8 +947,8 @@
    "paginas_faltando": []
   },
   {
-   "n": 83,
-   "linha": 422,
+   "n": 86,
+   "linha": 430,
    "citacao": "Cabral, 2021, p. 4",
    "ficha": "ficha-cabral-2021.md",
    "paginas": [
@@ -925,8 +958,8 @@
    "paginas_faltando": []
   },
   {
-   "n": 84,
-   "linha": 422,
+   "n": 87,
+   "linha": 430,
    "citacao": "Cabral, 2021, p. 4",
    "ficha": "ficha-cabral-2021.md",
    "paginas": [
@@ -936,8 +969,8 @@
    "paginas_faltando": []
   },
   {
-   "n": 85,
-   "linha": 424,
+   "n": 88,
+   "linha": 432,
    "citacao": "Cabral, 2021, p. 8",
    "ficha": "ficha-cabral-2021.md",
    "paginas": [
@@ -947,8 +980,8 @@
    "paginas_faltando": []
   },
   {
-   "n": 86,
-   "linha": 426,
+   "n": 89,
+   "linha": 434,
    "citacao": "Cabral, 2021, p. 18",
    "ficha": "ficha-cabral-2021.md",
    "paginas": [
@@ -958,8 +991,8 @@
    "paginas_faltando": []
   },
   {
-   "n": 87,
-   "linha": 76,
+   "n": 90,
+   "linha": 77,
    "citacao": "SRI/Embrapa, 1992, p. 6",
    "ficha": "ficha-sri-embrapa-1992.md",
    "paginas": [
@@ -969,8 +1002,8 @@
    "paginas_faltando": []
   },
   {
-   "n": 88,
-   "linha": 224,
+   "n": 91,
+   "linha": 227,
    "citacao": "Resultado, 2013, p. 1",
    "ficha": "ficha-resultado-chamada-66-2013.md",
    "paginas": [
@@ -980,8 +1013,8 @@
    "paginas_faltando": []
   },
   {
-   "n": 89,
-   "linha": 277,
+   "n": 92,
+   "linha": 285,
    "citacao": "Wiedman, 2017, p. 7",
    "ficha": "ficha-bambus-no-brasil-2017.md",
    "paginas": [
@@ -991,8 +1024,8 @@
    "paginas_faltando": []
   },
   {
-   "n": 90,
-   "linha": 131,
+   "n": 93,
+   "linha": 132,
    "citacao": "Becard, 2008, p. 140",
    "ficha": "ficha-becard-2008.md",
    "paginas": [
@@ -1002,8 +1035,8 @@
    "paginas_faltando": []
   },
   {
-   "n": 91,
-   "linha": 76,
+   "n": 94,
+   "linha": 77,
    "citacao": "SRI/Embrapa, 1992, p. 6",
    "ficha": "ficha-sri-embrapa-1992.md",
    "paginas": [
@@ -1013,8 +1046,8 @@
    "paginas_faltando": []
   },
   {
-   "n": 92,
-   "linha": 58,
+   "n": 95,
+   "linha": 59,
    "citacao": "SRI/Embrapa, 1992, p. 22",
    "ficha": "ficha-sri-embrapa-1992.md",
    "paginas": [
@@ -1024,8 +1057,8 @@
    "paginas_faltando": []
   },
   {
-   "n": 93,
-   "linha": 70,
+   "n": 96,
+   "linha": 71,
    "citacao": "Embrapa, 1999, p. 20",
    "ficha": "ficha-embrapa-relatorio-1999.md",
    "paginas": [
@@ -1035,8 +1068,8 @@
    "paginas_faltando": []
   },
   {
-   "n": 94,
-   "linha": 470,
+   "n": 97,
+   "linha": 478,
    "citacao": "Becard, 2008, p. 83, p. 8",
    "ficha": "ficha-becard-2008.md",
    "paginas": [
@@ -1047,8 +1080,8 @@
    "paginas_faltando": []
   },
   {
-   "n": 95,
-   "linha": 90,
+   "n": 98,
+   "linha": 91,
    "citacao": "Becard, 2008, p. 63",
    "ficha": "ficha-becard-2008.md",
    "paginas": [
@@ -1058,7 +1091,7 @@
    "paginas_faltando": []
   },
   {
-   "n": 96,
+   "n": 99,
    "linha": 0,
    "citacao": "INPE, 2021, p. 10, p. 15, p. 13",
    "ficha": "ficha-inpe-historia.md",
@@ -1071,8 +1104,8 @@
    "paginas_faltando": []
   },
   {
-   "n": 97,
-   "linha": 475,
+   "n": 100,
+   "linha": 483,
    "citacao": "CBCIN, 2020, p. 18, p. 19, p. 20",
    "ficha": "ficha-cbcin-2020.md",
    "paginas": [
@@ -1084,8 +1117,8 @@
    "paginas_faltando": []
   },
   {
-   "n": 98,
-   "linha": 179,
+   "n": 101,
+   "linha": 180,
    "citacao": "PPA, 2013, p. 75",
    "ficha": "ficha-ppa-2013.md",
    "paginas": [
@@ -1095,8 +1128,8 @@
    "paginas_faltando": []
   },
   {
-   "n": 99,
-   "linha": 205,
+   "n": 102,
+   "linha": 206,
    "citacao": "Chamada, 2013, p. 6",
    "ficha": "ficha-chamada-cnpq-66-2013.md",
    "paginas": [
@@ -1106,8 +1139,8 @@
    "paginas_faltando": []
   },
   {
-   "n": 100,
-   "linha": 277,
+   "n": 103,
+   "linha": 285,
    "citacao": "Wiedman, 2017, p. 7",
    "ficha": "ficha-bambus-no-brasil-2017.md",
    "paginas": [
@@ -1117,8 +1150,8 @@
    "paginas_faltando": []
   },
   {
-   "n": 101,
-   "linha": 485,
+   "n": 104,
+   "linha": 493,
    "citacao": "Ribeiro, 2016, p. 12, ",
    "ficha": "ficha-ribeiro-2016.md",
    "paginas": [
@@ -1128,8 +1161,8 @@
    "paginas_faltando": []
   },
   {
-   "n": 102,
-   "linha": 156,
+   "n": 105,
+   "linha": 157,
    "citacao": "CBCIN, 2020, p. 41",
    "ficha": "ficha-cbcin-2020.md",
    "paginas": [
@@ -1139,8 +1172,8 @@
    "paginas_faltando": []
   },
   {
-   "n": 103,
-   "linha": 279,
+   "n": 106,
+   "linha": 287,
    "citacao": "Wiedman, 2017, p. 5",
    "ficha": "ficha-bambus-no-brasil-2017.md",
    "paginas": [

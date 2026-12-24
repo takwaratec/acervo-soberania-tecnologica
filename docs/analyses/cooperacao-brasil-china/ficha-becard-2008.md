@@ -63,6 +63,7 @@ Pesquisa histórica e documental: notas taquigráficas, telegramas diplomáticos
 - **CBERS — gasto declarado:** «de 1988 a 1995, o Brasil investiu mais de US$ 64 milhões», com previsão de «mais US$ 33,5 milhões, de 1996 a 1999» (p. 140); os custos do projeto foram subestimados (p. 140).
 - **CBERS — divisão de trabalho:** «Quadro 2. Divisão do trabalho entre Brasil e China no Programa CBERS 1 e 2 (final dos anos 1980)», com subsistemas atribuídos ao INPE e à CAST (p. 141).
 - **Comércio bilateral:** «Tabela 1. Comércio Brasil-China, 1974-1979 (US$ FOB)» e o texto «Em 1979, as exportações brasileiras para a China somaram mais de US$118 milhões» (p. 75); no período 1974-1979 o Brasil obteve «um superávit de mais de US$400 milhões» (p. 75).
+- **Composição das exportações:** «Em 1979, as exportações brasileiras concentraram-se em três grupos de produtos: minérios e siderurgia (44%), agropecuários (30%) e óleos vegetais (26%). Em 1981, estes três grupos (9%, 23% e 11%, respectivamente) cederam espaço na pauta de exportação para produtos têxteis (27%) e químicos e farmacêuticos (28%)» (p. 123).
 
 ## 7. Limites declarados e limites da leitura
 

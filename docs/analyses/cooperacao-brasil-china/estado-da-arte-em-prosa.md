@@ -5,7 +5,7 @@ titulo: "Cooperação Brasil–China: o que a evidência sustenta, o que não fo
 gaveta: cooperacao-brasil-china
 frente: COOPERACAO-BRASIL-CHINA
 ano: 2026
-versao: 3
+versao: 4
 data_revisao: 2026-12-24
 responsavel_curadoria: Fabio Takwara
 publico_alvo: "leitor que precisa da fronteira entre o que a evidência sustenta e o que o desenho institucional apenas promete"
@@ -39,9 +39,10 @@ A relação Brasil–China tem cinquenta anos de documentos e uma pergunta que s
 medida a cooperação científica e tecnológica entre os dois países produziu algo que se possa chamar
 de capacidade? A pergunta é estreita de propósito, porque o corpus não fecha outra. Nenhum dos quatorze
 documentos mede de forma sistemática comércio bilateral, investimento chinês no Brasil, balança
-tecnológica, número de patentes ou qualquer grandeza agregada da relação: o que há é a série
-histórica de comércio Brasil–China dos anos 1970, com exportações e importações por ano (Becard,
-2008, p. 75–76), dentro do recorte político da obra, e nada além disso. O que eles medem é outra coisa, mais modesta e mais dura de
+tecnológica, número de patentes ou qualquer grandeza agregada da relação — o comércio bilateral está
+fora do recorte analítico desta frente, e o corpus só o toca de passagem, na série dos anos 1970
+(exportações e importações por ano, Becard, 2008, p. 75–76) e na composição das exportações de 1981
+(Becard, 2008, p. 123). O que eles medem é outra coisa, mais modesta e mais dura de
 sustentar. Um conta missões. Outro conta atos assinados. Um terceiro conta projetos e
 artigos. E cada um diz, em alguma página, até onde a conta vale.
 
@@ -100,7 +101,7 @@ um todo, e o próprio corpus traz o contraexemplo: o acordo espacial de 1988 e o
 1999, tratados na seção seguinte.
 
 
-## Onde a cooperação produziu resultado, e não foi no bambu
+## Onde a cooperação produziu resultado tecnológico, e não foi no bambu
 
 A dimensão espacial é o caso em que a sequência se completa. A página institucional de História do
 Instituto Nacional de Pesquisas Espaciais (INPE) registra que o instituto, com os ministérios da
@@ -216,8 +217,10 @@ A Chamada é, pela própria natureza do documento, uma oferta de financiamento, 
 resultado. O texto admite que o valor é estimado e pode ser ajustado pela Diretoria Executiva
 (Chamada, 2013, p. 7), admite redistribuição de propostas entre regiões se não houver recomendadas
 (Chamada, 2013, p. 13), e não menciona China, cooperação bilateral nem bambu chinês em nenhum de
-seus pontos. O vínculo com a frente Brasil–China é temático, não documental; a Chamada é o que o
-Estado brasileiro desenhou para a cadeia do bambu, e é desse desenho que fala a frente.
+seus pontos. O vínculo documental com a frente não está no texto da Chamada: está no PPA, que
+afirma a «relação direta» entre o projeto de cooperação e o edital (PPA, 2013, p. 75). A Chamada é o
+instrumento que o Estado brasileiro desenhou para a cadeia do bambu, e é desse desenho que fala a
+frente.
 
 O resultado da Chamada está no corpus. A página de resultado do CNPq lista seis candidatos e as
 instituições — USP, Universidade Federal de Viçosa, Universidade Federal do Ceará, Universidade
@@ -230,28 +233,33 @@ desembolso nem resultado científico.
 ## O desenho é grande, o resultado é pequeno, e a distância é o achado
 
 Juntando as três peças, o que se pode dizer sobre a frente Brasil–China é uma frase desconfortável. A
-cadeia de documentos sobre o bambu termina, no corpus, no desenho, com uma exceção, que é o
-livro de 2017 tratado na seção seguinte. Não há, em nenhum dos quatorze documentos, implantação dos
-seis núcleos regionais previstos na Chamada, desembolso dos R$ 6 milhões do FNDCT, desembolso do
-R$ 1 milhão previsto para a Embrapa Acre, relatório de operação do Comitê Gestor, nem avaliação de
-resultado do projeto de bambu. O que há é o instrumento, o valor previsto, o prazo e a linha
-temática. E há, do outro lado, o caso em que a mesma cadeia se completou (CBERS) e o caso em que
-ela se completou em parte (CBCIN, com artigos e TRL medido, mas sem desembolso e sem absorção
+cadeia de documentos sobre o bambu termina, no corpus, no desenho e em um produto editorial — o
+livro de 2017, tratado na seção seguinte —, sem documento de execução financeira nem de avaliação de
+resultado. Não há, em nenhum dos quatorze documentos, implantação dos seis núcleos regionais
+previstos na Chamada, desembolso dos R$ 6 milhões do FNDCT, desembolso do R$ 1 milhão previsto para
+a Embrapa Acre, relatório de operação do Comitê Gestor, nem avaliação de resultado do projeto de
+bambu. O que há é o instrumento, o valor previsto, o prazo e a linha temática. E há, do outro lado,
+o caso em que a mesma cadeia produziu resultado tecnológico datado (CBERS) e o caso em que produziu
+resultado científico medido em parte (CBCIN, com artigos e TRL, sem desembolso e sem absorção
 industrial demonstrados).
 
 A comparação entre os três casos é o instrumento analítico mais útil do texto, e exige cuidado de
 grandeza. CBERS é co-produção bilateral de satélite, com divisão formal de trabalho entre dois
-institutos, plano conjunto e resultado em órbita. CBCIN é centro binacional de nanotecnologia, com
-dez projetos, vinte e seis artigos conjuntos e maturidade medida por questionário. Bambu é um
-Memorando bilateral com uma Chamada nacional, uma coletânea que o próprio projeto declara como sua
-(Drumond; Wiedman, 2017) e nenhum documento de execução financeira ou de avaliação de resultado. As três coisas não são
-o mesmo tipo de objeto, e a comparação só vale como critério de escolha. A pergunta que ela abre é
-qual diferença de desenho distingue o caso com resultado do caso sem resultado. O corpus não responde a causa, mas
-responde ao desenho. Há um padrão estável no caso com resultado, que são autoridade bilateral definida, plano
-com prazo, orçamento com contrapartida e uma unidade de execução responsável. No caso do bambu, dos
-quatro elementos o corpus documenta três, que são a autoridade cooperante (CAF), a unidade de execução
-(Embrapa Acre, e depois a rede prevista), e um plano com prazo e linhas. O que não está documentado
-é o orçamento com contrapartida e, sobretudo, a execução financeira.
+institutos, plano conjunto, orçamento repartido e resultado em órbita. CBCIN é centro binacional de
+nanotecnologia, com dez projetos, vinte e seis artigos conjuntos e maturidade medida por
+questionário. Bambu é um Memorando bilateral com uma Chamada nacional, uma coletânea que o próprio
+projeto declara como sua (Drumond; Wiedman, 2017) e nenhum documento de execução financeira ou de
+avaliação de resultado. As três coisas não são o mesmo tipo de objeto, e a comparação só vale como
+critério de escolha. A pergunta que ela abre é qual diferença de desenho distingue o caso cujo
+resultado tecnológico se pode verificar do caso cujo resultado ainda não foi medido. O corpus não
+responde a causa, mas responde ao desenho. Há um padrão estável no caso em que o resultado
+tecnológico se completou — o CBERS —, que reúne autoridade bilateral definida, plano com prazo,
+orçamento repartido com contrapartida declarada (Becard, 2008, p. 140) e uma unidade de execução
+responsável. No CBCIN o corpus documenta autoridade, projetos, artigos e maturidade, mas não
+orçamento nem contrapartida. No caso do bambu, dos quatro elementos o corpus documenta três, que são
+a autoridade cooperante (CAF), a unidade de execução (Embrapa Acre, e depois a rede prevista), e um
+plano com prazo e linhas. O que não está documentado é o orçamento com contrapartida e, sobretudo, a
+execução financeira.
 
 ## O único produto que o projeto declara como seu
 
@@ -481,7 +489,7 @@ atividades (Drumond; Wiedman, 2017, p. 7), sem orçamento nem avaliação de res
 Não autoriza afirmar que houve transferência de tecnologia concluída em qualquer das três áreas, porque o
 corpus não a mede e o CBCIN, com todo o seu balanço, não a demonstra. Não autoriza afirmar que a
 rede de bambu foi implantada, que os núcleos regionais existem, ou que os valores previstos foram
-desembolsados; o livro de 2017 é registro de produto, não de desembolso nem de resultado. Não autoriza afirmar que a ausência de cooperação em uma unidade da Embrapa
+desembolsados; o livro de 2017 é produto editorial e científico verificável, não é desembolso nem avaliação de resultado tecnológico. Não autoriza afirmar que a ausência de cooperação em uma unidade da Embrapa
 significa ausência na empresa inteira (Ribeiro, 2016, p. 12, mede uma unidade). Não autoriza afirmar
 que a cooperação Brasil–China produziu capacidade industrial no Brasil, em bambu ou em qualquer
 outro setor; o máximo verificável é que ela produziu satélites, artigos de nanotecnologia,
@@ -492,15 +500,15 @@ mostra os resultados, mas o número de casos é três, e nenhum deles testou o q
 
 O que o acervo acrescenta ao que se publica sobre o tema não é uma tese nova sobre a relação
 bilateral. É um inventário de etapas observáveis e a fronteira entre elas. Quem for escrever o
-artigo desta frente pode dizer, com página, que existe um padrão de desenho que precede o resultado e
-um padrão de protocolo que não o produz; pode dizer que a mesma empresa que tem vinte e dois
+artigo desta frente pode dizer, com página, que existe um padrão de desenho que precede o resultado
+tecnológico e um padrão de protocolo que não o produz; pode dizer que a mesma empresa que tem vinte e dois
 memorandos em negociação registra, no mesmo ano, seis missões da China e nenhum projeto; pode dizer
 que a nanotecnologia, com centro binacional, chegou a artigos e a protótipo em laboratório, e que o
 bambu, com memorando, chamada e a coletânea que o próprio projeto declara como sua, ainda não tem
 um documento de execução financeira nem de avaliação de resultado. A tese que o corpus entrega,
-e não mais que isso, é esta, a diferença entre a cooperação que produz resultado e a que produz
-protocolo não está documentada na vontade, está documentada no desenho, e o desenho do bambu, até
-onde o acervo alcança, é o primeiro, sem a parte que faz o segundo.
+e não mais que isso, é esta: a diferença entre a cooperação que produz resultado tecnológico e a que
+produz protocolo não está documentada na vontade, está documentada no desenho; e o desenho do bambu,
+até onde o acervo alcança, é o primeiro, sem a parte que faz o segundo.
 
 
 ## Referências
