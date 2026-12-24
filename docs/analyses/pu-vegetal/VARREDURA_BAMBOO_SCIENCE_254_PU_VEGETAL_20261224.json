@@ -1,0 +1,107 @@
+{
+ "schema": "ACERVO_REGISTRO_DE_VARREDURA",
+ "titulo": "Varredura do acervo Advances in Bamboo Science (254 PDFs) por PU vegetal — frente PU-VEGETAL",
+ "gaveta": "pu-vegetal",
+ "frente": "PU-VEGETAL",
+ "tipo_documental": "instrumento-de-pesquisa",
+ "estado_documental": "em-revisao-documental",
+ "homologacao_automatica": false,
+ "data_revisao": "2026-12-24",
+ "responsavel_curadoria": "Fabio F. Resck",
+ "assistencia_documental": "agente de IA, sujeito a revisao humana",
+ "base": "_privado/fontes-documentais/advance-bamboo-science-collection",
+ "manifesto": "MANIFESTO_BAMBOO_SCIENCE_254.json (sha256 dos 254 conferidos 254/254 em 2026-12-24)",
+ "criterio": "texto nativo extraido por pagina com PyMuPDF 1.24.14 (venv ~/.venvs/pdf); termos: 'polyurethane'|'poliuretan', 'castor oil'|'castor-oil'|'castor bean'|'castor seed', 'imperveg', 'mamona'",
+ "totais": {
+  "pdfs_varridos": 254,
+  "com_camada_de_texto": 254,
+  "com_polyurethane": 9,
+  "com_castor_oil": 2,
+  "com_imperveg": 1,
+  "com_mamona": 0
+ },
+ "achado_primario": {
+  "arquivo": "Vol9/Moisture-ageing-effects-on-the-mechanical-performance-of-eco_2024_Advances-i.pdf",
+  "autoria": "Napolitano F., dos Santos J.C., da Silva R.J., Braga G.G., Tarpani J.R., Panzera T.H., Scarpa F.",
+  "revista": "Advances in Bamboo Science 9 (2024) 100115",
+  "doi": "10.1016/j.bamboo.2024.100115",
+  "paginas": 12,
+  "polyurethane": 14,
+  "castor_oil": 23,
+  "imperveg": 5,
+  "objeto": "paineis sanduiche: pele de aluminio 3105-O (1,5 mm), nucleo de aneis de bambu (compacted/spaced) e adesivo PU de oleo de mamona bi-componente fornecido pela Imperveg (Brasil), proporcao A:B 1:1,2 em massa, cura 14 dias",
+  "ensaios": "envelhecimento em umidade: camara 100% RH a 25 C (8 e 30 dias) + envelhecimento natural 1 e 2 anos; compressao/tracao dos aneis e do PU (ASTM E8/D638/D695), flexao 3 pontos em painel (ASTM C393); DoE fatorial",
+  "resultado_chave": "PU de mamona melhora com exposicao a umidade (modulo compressivo +261% e resistencia +373% em 30 dias a 100% RH; tracao 38,5% modulo, sem mudanca significativa de resistencia); autores atribuem a trimerizacao de isocianato por agua (urea); paineis: queda de carga maxima em 100% RH/30 dias, sem variacao a 50% RH",
+  "limite": "painel sanduiche com pele de aluminio; nao e colmo natural nem componente construtivo de bambu revestido; a melhora do PU em umidade e medida em corpo de prova padrao, nao em interface bambu-PU",
+  "estado_no_acervo": "NAO FICHADO em docs/analyses/pu-vegetal (0 ocorrencias de Napolitano ou do DOI em 2026-12-24)",
+  "citacoes_literais": [
+   {
+    "pagina": 1,
+    "trecho": "The mechanical properties of the bio-based polymer were enhanced through water-ageing exposure."
+   },
+   {
+    "pagina": 4,
+    "trecho": "The castor-oil polyurethane (PU), a bi-component polymer system provided by Imperveg Company (Brazil), was obtained by blending a diisocyanate-based hardener (component A) with a polyol (component B) in a mass mixing ratio of 1:1.2 (A:B)."
+   },
+   {
+    "pagina": 7,
+    "trecho": "demonstrating significant increases in both elastic modulus (+261 %) and strength (+373 %) after 30 days of ageing"
+   },
+   {
+    "pagina": 7,
+    "trecho": "Water is considered a crosslinking agent for castor oil PU due to its interaction with isocyanate groups within the polyurethane formulation. This interaction initiates isocyanate trimerization, leading to the formation of urea linkages"
+   },
+   {
+    "pagina": 2,
+    "trecho": "sandwich structure integrating aluminium skins, bamboo ring core and castor oil bio-adhesive has emerged as a promising eco-friendly solution (de Oliveira et al. 2021)"
+   }
+  ],
+  "especie": "Bambusa tuldoides Munro, colhida no Brasil (21.1408 S, 44.2616 O), aneis de 30 mm de diametro x 14 mm de altura"
+ },
+ "achados_secundarios": [
+  {
+   "arquivo": "Vol15/Impacts-of-multiple-recycling-on-bamboo-flour-thermoplasti_2026_Advances-in-.pdf",
+   "polyurethane": 58,
+   "tema": "farinha de bambu + PU termoplastico (TPU) reciclado em filamento 3D",
+   "observacao": "PU termoplastico (nao PU vegetal de mamona); objeto de impressao 3D; 2026"
+  },
+  {
+   "arquivo": "Vol3/Structural-bamboo-composites--A-review-of-processing--fa_2023_Advances-in-Ba.pdf",
+   "polyurethane": 3,
+   "tema": "revisao de compositos estruturais de bambu; cita PU como adesivo nao-formaldeido"
+  },
+  {
+   "arquivo": "Vol11/Glue-bond-performance-of-oil-heat-treated-bamboo-using-cold_2025_Advances-in.pdf",
+   "polyurethane": 1,
+   "tema": "PU como adesivo de prateleira no Japao",
+   "observacao": "nao e PU vegetal"
+  },
+  {
+   "arquivo": "Vol12/Influence-of-dry-etching-plasma-treatment-energy-on-the-Y_2025_Advances-in-B.pdf",
+   "polyurethane": 1,
+   "tema": "referencia (Acosta et al. 2021, composto guadua+PU ou poliester)"
+  },
+  {
+   "arquivo": "Vol11/Activation-process-optimization-and-MnO2-Ag-modification-_2025_Advances-in-B.pdf",
+   "polyurethane": 1,
+   "tema": "referencia (bamboo tar PU)"
+  },
+  {
+   "arquivo": "Vol6/Integrated-CO2-hydrothermal-carbonization-and-high-temperat_2024_Advances-in.pdf",
+   "polyurethane": 1,
+   "tema": "referencia (PU foam waste gasification)"
+  },
+  {
+   "arquivo": "vol14/Transforming-economic-and-environmental-sustainability-_2026_Advances-in-Bam.pdf",
+   "polyurethane": 1,
+   "tema": "referencia: cita Lopes et al. 2021 (JMR&T)"
+  },
+  {
+   "arquivo": "Vol8/Fungal-degradation-of-bamboo-treated-with-crude-lake-sa_2024_Advances-in-Bam.pdf",
+   "castor_oil": 1,
+   "tema": "referencia: castor bean oil em tratamento de madeira jabon (Priadi 2021), nao PU"
+  }
+ ],
+ "nao_achado_e_limite": "Nenhum dos 254 PDFs cita PU de mamona em colmo natural, em espuma expansiva no colmo, ou em composito estrutura de bambu com PU vegetal alem do painel de aluminio do Napolitano et al. 2024 (que e o unico com PU de mamona, extraido de fornecedor brasileiro, Imperveg).",
+ "rota_para_ficha": "candidato a ficha nova em docs/analyses/pu-vegetal — independe de custodia (PDF em _privado do lote de 254, sha256 no manifesto)"
+}
