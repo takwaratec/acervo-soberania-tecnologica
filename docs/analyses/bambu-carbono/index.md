@@ -16,8 +16,10 @@ existir no mapa: o acervo *Advances in Bamboo Science* (254 PDFs) é **fonte** d
 não frente própria.
 
 > **Estado.** Gaveta aberta em 20/12/2026; o **lote R4 inicial** (25 fichas das obras de carbono do acervo
-> *Advances in Bamboo Science*) está em `fichas/`, todas `em-revisao-documental` — nada homologado. A conferência
-> de custódia e a fila de busca externa seguem em `CONFERENCIA_BUSCA_EXTERNA_20261220.md`.
+> *Advances in Bamboo Science*) e o **lote R4 do corpo** (19 fichas novas, achadas pela leitura do corpo das 249
+> extrações — 44 fichas do acervo ao todo) estão em `fichas/`, todas `em-revisao-documental` — nada homologado.
+> A conferência de custódia e a fila de busca externa seguem em `CONFERENCIA_BUSCA_EXTERNA_20261220.md`; o
+> recorte pela leitura do corpo está em `RECORTE_BAMBU-CARBONO_R4.md`.
 
 ## Objeto
 
@@ -51,7 +53,7 @@ de tratamento. Quando uma fonte servir a dois objetos, a ficha mora em uma só e
 - [Gerador do recorte](registro/triagem_carbono_20261220.py): script versionado que produziu o JSON.
 - [Edição de leitura — estado da arte em prosa](LEITURA_estado-da-arte-carbono.md) e o HTML derivado
   [`LEITURA_estado-da-arte-carbono.html`](LEITURA_estado-da-arte-carbono.html), gerados por
-  [`gerar_leitura_carbono.py`](gerar_leitura_carbono.py): 33 fichas (29 obras científicas + 4 normas de
+  [`gerar_leitura_carbono.py`](gerar_leitura_carbono.py): 52 fichas (48 obras científicas + 4 normas de
   certificação), 11 partes, referências com DOI. Todas as fichas em `em-revisao-documental`; nada homologado.
 - [Texto para leitor leigo](LEITURA_carbono_para_leitor-leigo.md) e o HTML derivado
   [`LEITURA_carbono_para_leitor-leigo.html`](LEITURA_carbono_para_leitor-leigo.html): a mesma matéria sem as
@@ -64,6 +66,19 @@ de tratamento. Quando uma fonte servir a dois objetos, a ficha mora em uma só e
   `LOTE_R4_20261220_LEITURA_INTEGRAL_MANIFESTO.json`; gerador em `registro/gerar_fichas_carbono_20261220.py`.
 - Todas `em-revisao-documental`: 100 citações literais conferidas no marcador de página da extração e 706 achados
   do §4 com página. Revisão Codex/Teco e chancela humana pendentes — nada homologado.
+
+## Lote R4 do corpo — 19 fichas novas (24/12/2026)
+
+- [Recorte pela leitura do corpo — 254 PDFs](RECORTE_BAMBU-CARBONO_R4.md) e o JSON
+  [`RECORTE_BAMBU-CARBONO_R4.json`](RECORTE_BAMBU-CARBONO_R4.json), gerados por
+  [`registro/triagem_carbono_corpo_20261224.py`](registro/triagem_carbono_corpo_20261224.py): 25 do recorte R1
+  + 19 novas fichadas (10 de entrada forte e 9 triadas de entrada média) + 4 triadas sem ficha + 201 fora
+  + 5 PDFs sem extração custodiada.
+- 19 fichas novas em `fichas/` (100009, 100012, 100005, 100054, 100055, 100067, 100173, 100205, 100253,
+  100256, 100259, 100029, 100049, 100060, 100105, 100126, 100209, 100219, 100250), ficha R4 de leitura
+  integral: 68 citações literais conferidas no marcador de página e 144 achados do §4 com página; manifesto em
+  `LOTE_R4_20261224_CORPO_MANIFESTO.json`. Todas `em-revisao-documental`; 4 obras triadas e sem ficha
+  (100024, 100032, 100047, 100063) ficam registradas no recorte para a próxima rodada.
 
 ## Fontes externas custodiadas — 4 fichas (20/12/2026)
 
@@ -82,8 +97,7 @@ de tratamento. Quando uma fonte servir a dois objetos, a ficha mora em uma só e
 
 Custódia em `_privado/fontes-documentais/bambu-carbono-certificacoes-20261224/` e extração em
 `_privado/governanca-operacional/extracoes/bambu-carbono-certificacoes-20261224/` (`MANIFESTO_SHA256.txt`).
-A consulta ao acervo histórico e à cartilha autoral (`manual-bioeconomia-comunitaria-bambu`) apontou a rota
-VERRA VM0044 e o Gold Standard; as fichas leem os documentos direto.
+Busca externa de 24/12/2026; as fichas leem os documentos direto.
 
 ## O que a gaveta NÃO contém ainda
 

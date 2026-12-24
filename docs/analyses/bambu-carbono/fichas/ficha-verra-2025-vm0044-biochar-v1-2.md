@@ -29,7 +29,7 @@ declaracao_ia: "Ficha estruturada com assistência de IA a partir do PDF custodi
 
 ## Síntese
 
-Metodologia do programa VCS da Verra, de escopo global, para quantificar remoções de carbono pela conversão de biomassa residual em biochar e pelo uso do biochar em solo ou em aplicações não solos (cimento, asfalto). Exige instalação nova (greenfield), insumo de biomassa residual não cultivada para esse fim, uso do biochar em até um ano, razão H/Corg ≤ 0,7 e permanência calculada em 100 anos, com fatores de decaimento por temperatura (0,65 a 0,89). É a rota que a cartilha autoral da casa cita como caminho de certificação do biochar.
+Metodologia do programa VCS da Verra, de escopo global, para quantificar remoções de carbono pela conversão de biomassa residual em biochar e pelo uso do biochar em solo ou em aplicações não solos (cimento, asfalto). Exige instalação nova (greenfield), insumo de biomassa residual não cultivada para esse fim, uso do biochar em até um ano, razão H/Corg ≤ 0,7 e permanência calculada em 100 anos, com fatores de decaimento por temperatura (0,65 a 0,89).
 
 ## 1. O que a obra é
 
@@ -81,7 +81,7 @@ As citações literais do §2 foram conferidas contra a extração, nos marcador
 
 ## 7. Relação com a gaveta
 
-A obra alimenta a sublinha `credito, norma e certificação` da gaveta `bambu-carbono`. Fecha a lacuna apontada na leitura de que a gaveta não tinha a metodologia de referência do mercado de crédito para biochar. A cartilha autoral da casa (manual de bioeconomia comunitária do bambu) cita a VM0044 como rota de certificação do biochar; esta ficha lê a metodologia diretamente. Conversa com a ficha 2025-100179 (Ayer), que traz os números do mercado VCS e a barreira das metodologias feitas para florestas tradicionais, e com a ficha-ebc-2024 (norma de qualidade de biochar), cujos critérios a VM0044 aceita como equivalentes para qualidade do solo.
+A obra alimenta a sublinha `credito, norma e certificação` da gaveta `bambu-carbono`. Fecha a lacuna apontada na leitura de que a gaveta não tinha a metodologia de referência do mercado de crédito para biochar. Conversa com a ficha 2025-100179 (Ayer), que traz os números do mercado VCS e a barreira das metodologias feitas para florestas tradicionais, e com a ficha-ebc-2024 (norma de qualidade de biochar), cujos critérios a VM0044 aceita como equivalentes para qualidade do solo.
 
 ## 8. O que permite e o que não permite afirmar
 

@@ -21,11 +21,12 @@ declaracao_ia: "conferência de custódia e contagem medida por script em 24/12/
 
 ## 1. O que a gaveta contém (medido em `origin/main`, 24/12/2026)
 
-- **42 arquivos `.md`** na gaveta: 33 fichas em `fichas/` (25 do acervo *Advances in Bamboo Science*, 4 de
+- **58 arquivos `.md`** na gaveta: 52 fichas em `fichas/` (44 do acervo *Advances in Bamboo Science* — 25 do
+  recorte R1 e 19 do recorte pelo corpo (24/12/2026) —, 4 de
   fontes externas e 4 normas/metodologias de certificação), 4 fichas herdadas na raiz da gaveta, o `index.md`,
   a edição de leitura (`LEITURA_estado-da-arte-carbono.md`), a versão para leitor leigo
   (`LEITURA_carbono_para_leitor-leigo.md`), este documento e o `CONFERENCIA_BUSCA_EXTERNA_20261220.md`.
-- **33 fichas em `fichas/`**, todas `estado_documental: em-revisao-documental`, `homologacao_automatica: false`.
+- **52 fichas em `fichas/`**, todas `estado_documental: em-revisao-documental`, `homologacao_automatica: false`.
   A distribuição por sublinha (um número por obra, podendo uma obra ter mais de uma sublinha):
   estoque 11 · produto 8 · produto+biochar 2 · biochar/produtos de carbono 2 · estoque+produto+biochar 1 ·
   estoque+produto 1 · biochar+norma 1 · biochar+estoque 1 · crédito 1 · produto+combustível 1 ·
@@ -34,8 +35,7 @@ declaracao_ia: "conferência de custódia e contagem medida por script em 24/12/
   `em-revisao-documental`.
 - **4 fichas de certificação** (Verra VM0044 v1.2 e VM0047 v1.1; Gold Standard PARC v1.0; Puro.earth
   Biochar Edition 2025 v2), custodiadas no lote `bambu-carbono-certificacoes-20261224`, todas
-  `em-revisao-documental`; lidas depois de consulta ao acervo histórico e à cartilha autoral, que já
-  indicavam a rota VERRA VM0044 e o Gold Standard.
+  `em-revisao-documental`; lidas na busca externa de 24/12/2026.
 - **4 fichas herdadas** de outras gavetas (migradas em 20/12/2026): Matarru e Shin (2025), Maia e outros (2021),
   Martins (2004) e Brancher (2010).
 - **Edição de leitura** [`LEITURA_estado-da-arte-carbono.md`](LEITURA_estado-da-arte-carbono.md) e o HTML derivado
@@ -48,9 +48,9 @@ declaracao_ia: "conferência de custódia e contagem medida por script em 24/12/
 
 ## 2. Custódia — a conferência feita em 24/12/2026
 
-**PDFs das 33 fichas.** Todos os caminhos declarados em `pacote_fonte_privado` resolvem no disco, e o
-sha256 de cada PDF confere com o campo `hash_sha256` do front matter: **33/33**, zero divergências.
-- 25 fichas do acervo *Advances in Bamboo Science*: PDFs em `_privado/fontes-documentais/advance-bamboo-science-collection/`
+**PDFs das 52 fichas.** Todos os caminhos declarados em `pacote_fonte_privado` resolvem no disco, e o
+sha256 de cada PDF confere com o campo `hash_sha256` do front matter: **52/52**, zero divergências.
+- 44 fichas do acervo *Advances in Bamboo Science*: PDFs em `_privado/fontes-documentais/advance-bamboo-science-collection/`
   (volumes 1–16), extrações em `_privado/governanca-operacional/extracoes/advance-bamboo-science/lote_producao_final_2026-08-27/`.
 - 4 fichas de fontes externas: PDFs em `_privado/fontes-documentais/bambu-carbono-fontes-externas-20261220/`,
   extrações EN em `_privado/governanca-operacional/extracoes/bambu-carbono-fontes-externas-20261220/`.
@@ -118,7 +118,7 @@ leitura já contém as perguntas, mas o roteiro pede arquivo próprio) e a chanc
 
 ## 6. Próximo passo (uma frase)
 
-Chancela humana das 29 fichas e publicação do `agenda-de-pesquisa.md` próprio, com as cinco perguntas
+Chancela humana das 52 fichas e publicação do `agenda-de-pesquisa.md` próprio, com as cinco perguntas
 da Parte 10 já convertidas em rodadas com critério de fracasso; nada disso é novo fichamento.
 
 ## 7. Limites

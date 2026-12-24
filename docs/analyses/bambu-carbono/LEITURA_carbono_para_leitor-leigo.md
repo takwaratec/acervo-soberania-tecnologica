@@ -16,7 +16,7 @@ frente: BAMBU-CARBONO
 
 O bambu cresce rápido e, por isso, aparece nas conversas sobre clima como uma promessa de captura de carbono. A promessa é feita em lugares diferentes, e cada um tem sua própria conta: o colmo que estoca carbono no campo; o produto que leva esse carbono para dentro de uma casa, de um briquete ou de uma lâmina; o carvão e o biochar que queimam ou enterram esse carbono depois; e o crédito de carbono, que só existe quando alguém consegue medir, verificar e vender a diferença.
 
-Este texto percorre o que vinte e nove obras científicas, lidas integralmente, e quatro documentos de certificação medem e exigem nesses lugares. Cada número aparece com a página de onde veio; quando um estudo apenas cita outro, isso é dito; e quando o próprio estudo se contradiz, as duas versões aparecem lado a lado, porque esconder uma contradição seria esconder a qualidade da prova. A escrita evita química e jargão de mercado: quem não é especialista deve conseguir acompanhar sem dicionário.
+Este texto percorre o que quarenta e oito obras científicas, lidas integralmente, e quatro documentos de certificação medem e exigem nesses lugares. Cada número aparece com a página de onde veio; quando um estudo apenas cita outro, isso é dito; e quando o próprio estudo se contradiz, as duas versões aparecem lado a lado, porque esconder uma contradição seria esconder a qualidade da prova. A escrita evita química e jargão de mercado: quem não é especialista deve conseguir acompanhar sem dicionário.
 
 ## O que está medido e o que ainda não está
 
@@ -86,9 +86,9 @@ Carvão ativado é carvão de bambu submetido a vapor ou a um agente químico qu
 
 **O que o conjunto não permite.** Nenhum dos estudos mede adsorção em efluente real com matriz complexa; quase todos usam solução padrão em batelada; e os números de capacidade máxima são de um contaminante por vez, em condições de laboratório. Passar da batelada para o filtro real exige coluna, ciclos de reuso e água de composição conhecida, e os estudos declaram a falta.
 
-## Crédito de carbono: um estudo, e o que ele mostra
+## Crédito de carbono: o que a gaveta tem
 
-Sobre crédito de carbono há um único estudo, e ele é uma revisão narrativa: Ayer (2025) pergunta o que impede o Nepal de converter bambu em crédito de carbono. O autor revisou 95 documentos, entre artigos, relatórios técnicos, política e literatura cinza até 2024, e mapeou as barreiras em metodologia, monitoramento, verificação e financiamento (p. 2).
+Sobre crédito de carbono havia um único estudo, e ele é uma revisão narrativa: Ayer (2025) pergunta o que impede o Nepal de converter bambu em crédito de carbono. O autor revisou 95 documentos, entre artigos, relatórios técnicos, política e literatura cinza até 2024, e mapeou as barreiras em metodologia, monitoramento, verificação e financiamento (p. 2).
 
 **Os números do mercado global.** Esses dados são citados de outros estudos, e não medidos pelo autor: as florestas de bambu acumulam de 94 a 392 Mg C/ha (Van der Lugt et al., 2018, p. 2); o bambu cobre mais de 53 espécies em 12 gêneros, e a taxa média global de sequestro reportada é de 12 Mg de CO₂ por hectare por ano (pp. 1–2); na Índia, o sequestro em biomassa aérea ficou entre 1 e 2,3 Mg/ha/ano e no solo entre 0,14 e 0,39 Mg/ha/ano (Debnath et al., 2022, p. 2). No mercado, os projetos de bambu no registro VCS eram 13 de 520 projetos florestais e respondiam por 0,34 % das reduções anuais (p. 4); o único projeto de bambu no registro chinês CCER, o Tongshan, tem 700 ha e sequestro anual estimado de cerca de 6.556 Mg (p. 3). O Brasil não é objeto do estudo.
 
@@ -108,12 +108,15 @@ Uma coisa é medir o carbono; outra é conseguir vendê-lo como crédito. Para i
 
 **O selo não é crédito.** O *European Biochar Certificate* (EBC), já descrito, certifica a qualidade e o processo do biochar, com classes de uso e limites de contaminantes; não emite crédito de carbono. As três rotas acima são as que transformam tonelada de carbono em tonelada de crédito. E todas têm o mesmo cuidado: medir a estabilidade do carvão, contar a permanência e descontar as emissões de produzir e transportar. Nenhuma delas aceita carvão que vai queimar.
 
+
+**O que mais entrou sobre crédito.** Depois da leitura do corpo do acervo apareceram outras três obras que falam de crédito e de mercado. A primeira é uma síntese sobre meios de vida em cinco países da África Subsaariana: nela se lê que o carvão de bambu feito em fornos melhorados converte 25 a 30 % da massa, que o briquete de bambu tem cerca de 28 MJ/kg contra 25 MJ/kg do carvão de madeira (p. 5), que a Etiópia tem um plano nacional de fogões limpos que inclui o carvão de bambu (p. 6) e que projetos comunitários elevaram a renda em mais de 40 % (p. 6) — valores citados de outras fontes, não medidos pela autora. A segunda olha o distrito chinês de Anji e recorda que o estoque total de um ecossistema de bambu pode chegar a 392 t C/ha (p. 1), e que quase metade das categorias de remoção de carbono do mundo está na venda de florestas como crédito (p. 1). A terceira usa o inventário florestal nacional da Tanzânia, que é a base que qualquer país precisa para contar carbono (p. 1). Nenhuma delas mede um crédito: dão contexto, política e base de dados.
+
 ## O que ainda não se sabe
 
 O que falta é parte do resultado. Cinco lacunas aparecem com clareza.
 
 - **Cinza de bambu.** Nenhum dos 254 artigos da revista tem cinza no título, e não há estudo de teor de cinza do carvão ou do biochar de bambu brasileiro.
-- **Crédito e MRV.** Há a revisão das barreiras no Nepal e quatro documentos de certificação (Verra VM0044 e VM0047, Gold Standard PARC, Puro.earth Biochar); não há estudo primário, nem dado de mercado brasileiro, nem análise do CCER com números do Brasil. Norma não é medição.
+- **Crédito e MRV.** Há a revisão das barreiras no Nepal, três estudos que dão o contexto (meios de vida na África Subsaariana, o distrito de Anji e o inventário da Tanzânia) e quatro documentos de certificação (Verra VM0044 e VM0047, Gold Standard PARC, Puro.earth Biochar); não há estudo primário, nem dado de mercado brasileiro, nem análise do CCER com números do Brasil. Norma não é medição.
 - **Cinética, escala e reuso.** Os estudos de adsorção são de batelada, com solução padrão, sem reuso e sem coluna; os de produção são de bancada, com um só lote.
 - **Estoque em campo.** As equações alométricas existem para algumas espécies e sítios, e não há uma série temporal de longo prazo que mostre como o estoque evolui com o manejo.
 - **Durabilidade do carbono no solo.** A estabilidade do biochar em solo é inferida de limiares de literatura (O/C < 0,4 e H/C < 0,6), e o estudo que o faz declara que a pesquisa está "primarily confined to laboratory settings" (p. 8), ou seja, principalmente em laboratório.
@@ -122,7 +125,7 @@ A unidade que mais importa aqui é a de carbono: um hectare de bambu bem manejad
 
 ## Referências
 
-As 29 obras citadas, com ano e DOI, e — em bloco separado — as 4 normas e metodologias de certificação.
+As 48 obras citadas, com ano e DOI, e — em bloco separado — as 4 normas e metodologias de certificação.
 
 - ABEBE, Shiferaw; JAYARAMAN, Durai; MALINGA, Michael; PERRY, Ayakaka; REZA, Selim (2025). *Carbon stock of Oxytenanthera abyssinica (A.Rich.) Munro forests in northern Uganda: A vital nature-based climate solution*. Advances in Bamboo Science. DOI 10.1016/j.bamboo.2025.100216.
 - AYER, Santosh (2025). *Potential barriers to bamboo-based carbon credit initiatives in Nepal: What stands in the way?* Advances in Bamboo Science. DOI 10.1016/j.bamboo.2025.100179.
