@@ -2,7 +2,7 @@
 tipo_documental: indice
 estado_documental: em-revisao-documental
 responsavel_curadoria: Fabio Takwara
-data_revisao: 2026-12-20
+data_revisao: 2026-12-24
 gaveta: bambu-carbono
 frente: BAMBU-CARBONO
 ---
@@ -49,6 +49,10 @@ de tratamento. Quando uma fonte servir a dois objetos, a ficha mora em uma só e
 - [Recorte do corpus candidato — `RECORTE_BAMBU-CARBONO_R1.json`](RECORTE_BAMBU-CARBONO_R1.json): saída medida do
   script de triagem, uma linha por obra (título, DOI, sublinha).
 - [Gerador do recorte](registro/triagem_carbono_20261220.py): script versionado que produziu o JSON.
+- [Edição de leitura — estado da arte em prosa](LEITURA_estado-da-arte-carbono.md) e o HTML derivado
+  [`LEITURA_estado-da-arte-carbono.html`](LEITURA_estado-da-arte-carbono.html), gerados por
+  [`gerar_leitura_carbono.py`](gerar_leitura_carbono.py): 29 obras fichadas, 10 partes, referências com DOI.
+  Todas as fichas em `em-revisao-documental`; nada homologado.
 
 ## Lote R4 — 25 fichas em leitura integral (20/12/2026)
 

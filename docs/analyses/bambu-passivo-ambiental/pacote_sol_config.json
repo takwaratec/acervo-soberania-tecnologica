@@ -1,291 +1,400 @@
 {
-  "frente": "bambu-passivo-ambiental",
-  "pasta": "docs/analyses/bambu-passivo-ambiental",
-  "manifest_id": "BAMBU-PASSIVO-AMBIENTAL-AUDITORIA-EXTERNA-20261223-R1",
-  "autoridade": "FABIO (soberano) — pedido de preparar o pacote de auditoria externa (Sol) em 2026-12-23",
-  "alvo_branch": "hermes/bambu-passivo-ambiental-lote1-20261223",
-  "aviso_de_leitura": "Este arquivo descreve o alvo_commit e vale apenas para ele; o nome do arquivo carrega o alvo por isso. O manifesto NAO existe dentro do proprio alvo_commit: foi publicado depois, no commit de empacotamento. Localize-o por `git log --all --format=%h -- docs/analyses/bambu-passivo-ambiental/AUDITORIA_SOL_BAMBU-PASSIVO-AMBIENTAL_MANIFEST_R1_<alvo>.json`. Nao ha ponteiro em ops/command-center/auditoria-atual/: a entrada do pacote e este manifesto, ao lado da resposta de hashes e do indice SELOS.md da gaveta.",
-  "o_que_esta_auditoria_e": "CONTEUDO e FIDELIDADE A FONTE do estado da arte em prosa, das fichas da frente e da edicao de leitura em HTML. Nao e auditoria de runtime, de codigo, de governanca ou de autoridade. Os PDFs primarios sao de terceiros e nao estao no repositorio publico: estao em custodia privada, com sha256 declarado.",
-  "pedido_do_soberano": "O soberano pediu, em 2026-12-23, o pacote de auditoria externa (Sol) da frente BAMBU-PASSIVO-AMBIENTAL, sobre o passivo quimico e a responsabilidade ambiental da preservacao do bambu.",
-  "objeto": {
-    "estado_da_arte": "docs/analyses/bambu-passivo-ambiental/estado-da-arte-passivo-bambu.md",
-    "edicao_de_leitura_md": "docs/analyses/bambu-passivo-ambiental/LEITURA_estado-da-arte-passivo-ambiental.md",
-    "edicao_de_leitura_html": "docs/analyses/bambu-passivo-ambiental/LEITURA_estado-da-arte-passivo-ambiental.html",
-    "fichas": "docs/analyses/bambu-passivo-ambiental/ (uma ficha por obra; a ficha do prospecto cobre duas edicoes)",
-    "matriz_de_continuidade": "docs/analyses/bambu-passivo-ambiental/MATRIZ_CONTINUIDADE_LOTE0_20261223.csv",
-    "custodia_do_lote": "docs/analyses/bambu-passivo-ambiental/CUSTODIA_LOTE0_20261223.json",
-    "pendencias_de_aquisicao": "docs/analyses/bambu-passivo-ambiental/PENDENCIAS_AQUISICAO_20261223.json",
-    "auditoria_interna": "docs/analyses/bambu-passivo-ambiental/auditoria_interna_teco/ (brief e pareceres da auditoria interna adversarial)",
-    "nota": "a contagem de fontes NAO e escrita aqui: e calculada no bloco denominador, num lugar so"
+ "frente": "bambu-passivo-ambiental",
+ "pasta": "docs/analyses/bambu-passivo-ambiental",
+ "manifest_id": "BAMBU-PASSIVO-AMBIENTAL-AUDITORIA-EXTERNA-20261223-R4",
+ "autoridade": "FABIO (soberano) — pedido de preparar o pacote de auditoria externa (Sol) em 2026-12-23",
+ "alvo_branch": "hermes/bambu-passivo-valorizacao-r1-20261224",
+ "aviso_de_leitura": "Este arquivo descreve o alvo_commit e vale apenas para ele; o nome do arquivo carrega o alvo por isso. O manifesto NAO existe dentro do proprio alvo_commit: foi publicado depois, no commit de empacotamento. Localize-o por `git log --all --format=%h -- docs/analyses/bambu-passivo-ambiental/AUDITORIA_SOL_BAMBU-PASSIVO-AMBIENTAL_MANIFEST_R1_<alvo>.json`. Nao ha ponteiro em ops/command-center/auditoria-atual/: a entrada do pacote e este manifesto, ao lado da resposta de hashes e do indice SELOS.md da gaveta.",
+ "o_que_esta_auditoria_e": "CONTEUDO e FIDELIDADE A FONTE do estado da arte em prosa, das fichas da frente e da edicao de leitura em HTML. Nao e auditoria de runtime, de codigo, de governanca ou de autoridade. Os PDFs primarios sao de terceiros e nao estao no repositorio publico: estao em custodia privada, com sha256 declarado.",
+ "pedido_do_soberano": "O soberano pediu, em 2026-12-23, o pacote de auditoria externa (Sol) da frente BAMBU-PASSIVO-AMBIENTAL, sobre o passivo quimico e a responsabilidade ambiental da preservacao do bambu.",
+ "objeto": {
+  "estado_da_arte": "docs/analyses/bambu-passivo-ambiental/estado-da-arte-passivo-bambu.md",
+  "edicao_de_leitura_md": "docs/analyses/bambu-passivo-ambiental/LEITURA_estado-da-arte-passivo-ambiental.md",
+  "edicao_de_leitura_html": "docs/analyses/bambu-passivo-ambiental/LEITURA_estado-da-arte-passivo-ambiental.html",
+  "fichas": "docs/analyses/bambu-passivo-ambiental/ (uma ficha por obra; a ficha do prospecto cobre duas edicoes)",
+  "matriz_de_continuidade": "docs/analyses/bambu-passivo-ambiental/MATRIZ_CONTINUIDADE_LOTE0_20261223.csv",
+  "custodia_do_lote": "docs/analyses/bambu-passivo-ambiental/CUSTODIA_LOTE0_20261223.json",
+  "pendencias_de_aquisicao": "docs/analyses/bambu-passivo-ambiental/PENDENCIAS_AQUISICAO_20261223.json",
+  "auditoria_interna": "docs/analyses/bambu-passivo-ambiental/auditoria_interna_teco/ (brief e pareceres da auditoria interna adversarial)",
+  "nota": "a contagem de fontes NAO e escrita aqui: e calculada no bloco denominador, num lugar so"
+ },
+ "estado_declarado": {
+  "fichas": "todas em em-revisao-documental; nenhuma homologada; homologacao e ato do soberano",
+  "estado_da_arte": "em prosa: uma versao de trabalho e uma edicao de leitor; ambas em em-revisao-documental",
+  "homologacao_automatica": false,
+  "auditoria_interna": "houve auditoria interna adversarial (Teco, leitura apenas), em tres rodadas: a primeira reprovou por defeitos de conferencia, corrigidos; a segunda aprovou com uma ressalva, acatada; a terceira (R3, 2026-12-24) aprovou com ressalvas de nivel BAIXO (notas, sem defeito de conteudo). O parecer interno nao homologa conteudo.",
+  "o_que_a_homologacao_interna_NAO_e": "Nao e homologacao cientifica por par, nao e homologacao regulatoria e nao substitui esta auditoria."
+ },
+ "pergunta": "As afirmacoes do estado da arte, das fichas e da edicao de leitura sao fielmente sustentadas pelas fontes custodiadas neste pacote, e o que nao esta medido esta declarado como tal?",
+ "parte_1_perguntas": [
+  {
+   "id": "Q1",
+   "pergunta": "Cada citacao literal entre aspas nas fichas e na edicao de leitura existe na obra custodiada, e a pagina declarada e a pagina em que ela aparece?",
+   "arquivo": "docs/analyses/bambu-passivo-ambiental/ficha-*.md e docs/analyses/bambu-passivo-ambiental/LEITURA_estado-da-arte-passivo-ambiental.md",
+   "criterio": "Abra o PDF no caminho_privado declarado, localize a passagem e confira a pagina impressa. Para Liese 1981 e Jayanetti e Follett 1998 a ficha declara tambem a pagina do PDF, porque a compilacao tem folio proprio. Citacao que nao existe, ou pagina errada, e furo material."
   },
-  "estado_declarado": {
-    "fichas": "todas em em-revisao-documental; nenhuma homologada; homologacao e ato do soberano",
-    "estado_da_arte": "em prosa: uma versao de trabalho e uma edicao de leitor; ambas em em-revisao-documental",
-    "homologacao_automatica": false,
-    "auditoria_interna": "houve auditoria interna adversarial (Teco, leitura apenas), em duas rodadas: a primeira reprovou por defeitos de conferencia, corrigidos; a segunda aprovou com uma ressalva, acatada. O parecer interno nao homologa conteudo.",
-    "o_que_a_homologacao_interna_NAO_e": "Nao e homologacao cientifica por par, nao e homologacao regulatoria e nao substitui esta auditoria."
+  {
+   "id": "Q2",
+   "pergunta": "Cada numero do texto e o sujeito desse numero sao os da fonte citada?",
+   "arquivo": "docs/analyses/bambu-passivo-ambiental/ficha-*.md, docs/analyses/bambu-passivo-ambiental/estado-da-arte-passivo-bambu.md e docs/analyses/bambu-passivo-ambiental/LEITURA_estado-da-arte-passivo-ambiental.md",
+   "criterio": "Conferir contra a pagina declarada: 2,4 mg/L e 0,17 mg/kg/dia (OMS, 2009); 3,0 e 2,0 e 5 mg/L (EPA, 2008); 300 a 500 g de sal por colmo de seis metros e menos de meio dolar (Stamm e Vahanvati, 2018); 1,5 kg de cada sal em 30 litros (Mankou, 2019); percentuais de boro dos dois sais, que sao calculo de massa molar e nao frase da fonte. A conta de 100 g de sais por litro e de cerca de 6 mil vezes o valor de diretriz e derivada no texto e declarada como derivada."
   },
-  "pergunta": "As afirmacoes do estado da arte, das fichas e da edicao de leitura sao fielmente sustentadas pelas fontes custodiadas neste pacote, e o que nao esta medido esta declarado como tal?",
-  "parte_1_perguntas": [
-    {
-      "id": "Q1",
-      "pergunta": "Cada citacao literal entre aspas nas fichas e na edicao de leitura existe na obra custodiada, e a pagina declarada e a pagina em que ela aparece?",
-      "arquivo": "docs/analyses/bambu-passivo-ambiental/ficha-*.md e docs/analyses/bambu-passivo-ambiental/LEITURA_estado-da-arte-passivo-ambiental.md",
-      "criterio": "Abra o PDF no caminho_privado declarado, localize a passagem e confira a pagina impressa. Para Liese 1981 e Jayanetti e Follett 1998 a ficha declara tambem a pagina do PDF, porque a compilacao tem folio proprio. Citacao que nao existe, ou pagina errada, e furo material."
-    },
-    {
-      "id": "Q2",
-      "pergunta": "Cada numero do texto e o sujeito desse numero sao os da fonte citada?",
-      "arquivo": "docs/analyses/bambu-passivo-ambiental/ficha-*.md, docs/analyses/bambu-passivo-ambiental/estado-da-arte-passivo-bambu.md e docs/analyses/bambu-passivo-ambiental/LEITURA_estado-da-arte-passivo-ambiental.md",
-      "criterio": "Conferir contra a pagina declarada: 2,4 mg/L e 0,17 mg/kg/dia (OMS, 2009); 3,0 e 2,0 e 5 mg/L (EPA, 2008); 300 a 500 g de sal por colmo de seis metros e menos de meio dolar (Stamm e Vahanvati, 2018); 1,5 kg de cada sal em 30 litros (Mankou, 2019); percentuais de boro dos dois sais, que sao calculo de massa molar e nao frase da fonte. A conta de 100 g de sais por litro e de cerca de 6 mil vezes o valor de diretriz e derivada no texto e declarada como derivada."
-    },
-    {
-      "id": "Q3",
-      "pergunta": "As afirmacoes de ausencia (o que o documento nao traz) se sustentam pelo texto da obra, e nao apenas por busca de palavra?",
-      "arquivo": "docs/analyses/bambu-passivo-ambiental/ficha-*.md, secao de limites",
-      "criterio": "Onde a ficha diz que a obra nao trata de destino de solucao ou de toxicidade, conferir por leitura da obra e nao so pela contagem de palavra. Onde a ficha restringe a afirmacao aos termos buscados, a restricao deve estar escrita."
-    },
-    {
-      "id": "Q4",
-      "pergunta": "As contagens declaradas no estado da arte e na edicao de leitura conferem com a matriz e com a custodia?",
-      "arquivo": "docs/analyses/bambu-passivo-ambiental/estado-da-arte-passivo-bambu.md, docs/analyses/bambu-passivo-ambiental/MATRIZ_CONTINUIDADE_LOTE0_20261223.csv e docs/analyses/bambu-passivo-ambiental/CUSTODIA_LOTE0_20261223.json",
-      "criterio": "Contagem por legenda (T, P, O, A, E) na matriz; numero de itens na custodia; a soma de novos e reaproveitados. Contagem que nao fecha e furo material."
-    },
-    {
-      "id": "Q5",
-      "pergunta": "A atribuicao de cada afirmacao e a de quem a diz, e nao a do autor do texto?",
-      "arquivo": "docs/analyses/bambu-passivo-ambiental/estado-da-arte-passivo-bambu.md e docs/analyses/bambu-passivo-ambiental/LEITURA_estado-da-arte-passivo-ambiental.md",
-      "criterio": "Frases que leem o conjunto (por exemplo, que o corpus nomeia o problema e nao o mede) devem estar marcadas como leitura, e nao como fato das fontes. Onde o texto afirma algo que nenhuma fonte mede, isso e furo."
-    }
-  ],
-  "criterios": {
-    "PASS": "Nenhum furo material. Furos de forma (typo, formatacao, numeracao) podem existir e sao listados sem bloquear.",
-    "PASS_COM_RESSALVA": "Nenhum furo material, mas ha afirmacao que o texto faz e a fonte nao sustenta com a forca usada (generalizacao alem do medido, atribuicao imprecisa).",
-    "FAIL": "Ao menos um furo material: citacao que aponta para fonte que nao contem a afirmacao; numero que nao fecha; afirmacao contrariada por fonte que o proprio texto cita; referencia inexistente."
+  {
+   "id": "Q3",
+   "pergunta": "As afirmacoes de ausencia (o que o documento nao traz) se sustentam pelo texto da obra, e nao apenas por busca de palavra?",
+   "arquivo": "docs/analyses/bambu-passivo-ambiental/ficha-*.md, secao de limites",
+   "criterio": "Onde a ficha diz que a obra nao trata de destino de solucao ou de toxicidade, conferir por leitura da obra e nao so pela contagem de palavra. Onde a ficha restringe a afirmacao aos termos buscados, a restricao deve estar escrita."
   },
-  "severidade": {
-    "ALTO": "Altera conclusao ou afirmacao central. Exige correcao antes de qualquer publicacao definitiva.",
-    "MEDIO": "Afirmacao periferica mal sustentada, ou atribuicao de fonte imprecisa. Corrigivel na rodada seguinte.",
-    "BAIXO": "Forma, estilo, numeracao, formatacao."
+  {
+   "id": "Q4",
+   "pergunta": "As contagens declaradas no estado da arte e na edicao de leitura conferem com a matriz e com a custodia?",
+   "arquivo": "docs/analyses/bambu-passivo-ambiental/estado-da-arte-passivo-bambu.md, docs/analyses/bambu-passivo-ambiental/MATRIZ_CONTINUIDADE_LOTE0_20261223.csv e docs/analyses/bambu-passivo-ambiental/CUSTODIA_LOTE0_20261223.json",
+   "criterio": "Contagem por legenda (T, P, O, A, E) na matriz; numero de itens na custodia; a soma de novos e reaproveitados. Contagem que nao fecha e furo material."
   },
-  "formato_resposta": {
-    "campos_obrigatorios": [
-      "VEREDITO",
-      "MANIFEST_ID",
-      "COMMIT_CONFERIDO",
-      "HASHES_CONFEREM",
-      "FUROS (lista aberta, um item por achado, com arquivo, trecho e gravidade)",
-      "O_QUE_ESTA_CORRETO (o que voce conferiu e passou)",
-      "OBSERVACOES_DE_PROTOCOLO",
-      "LIMITES_DESTA_AUDITORIA"
-    ],
-    "sem_teto": "Nao ha limite de furos. Relate tudo o que sustentar com arquivo e trecho."
-  },
-  "limites": [
-    "Voce le apenas o que esta publicado no commit fixado ou no caminho_privado declarado. Nao ha runtime, ledger, claim ou codigo em execucao neste pacote.",
-    "Os PDFs primarios sao de terceiros e nao estao no repositorio publico: estao em custodia privada, com sha256 declarado. A ausencia do PDF no repositorio deve ser lida como ausencia de acesso, nao como ausencia de pesquisa.",
-    "Nenhuma ficha esta homologada. Sua aprovacao nao homologa: ela confirma ou refuta fidelidade a fonte.",
-    "A edicao de leitura omite de proposito o vocabulario de custodia e de governanca; a verificacao dela se faz contra as fichas e as obras, nao contra o vocabulario.",
-    "Obras do mesmo tema custodiadas em docs/analyses/bambu-tratamento existem e nao fazem parte deste pacote."
-  ],
-  "nao_homologa": [
-    "a correcao cientifica das fichas",
-    "a homologacao interna, que e ato do soberano",
-    "a instalacao ou o runtime do sistema R4",
-    "o merito das normas citadas (EPA, OMS, WBO)"
-  ],
-  "como_reproduzir": [
-    "git clone https://github.com/takwaratec/acervo-soberania-tecnologica",
-    "git checkout <alvo_commit> — leia o manifesto nomeado por esse alvo, nao o que aparecer dentro dele.",
-    "Leia docs/analyses/bambu-passivo-ambiental/LEITURA_estado-da-arte-passivo-ambiental.md de ponta a ponta.",
-    "Para cada citacao, abra a ficha correspondente em docs/analyses/bambu-passivo-ambiental/ e confira a pagina contra o PDF no caminho_privado.",
-    "Confira a matriz em docs/analyses/bambu-passivo-ambiental/MATRIZ_CONTINUIDADE_LOTE0_20261223.csv contra as fichas.",
-    "Confira a custodia em docs/analyses/bambu-passivo-ambiental/CUSTODIA_LOTE0_20261223.json contra os sha256 do bloco fontes.",
-    "Rode o gerador da edicao de leitura: python3 docs/analyses/bambu-passivo-ambiental/gerar_leitura_passivo_ambiental.py"
-  ],
-  "nao_medido_declarado": {
-    "aviso": "Esta secao existe para que o limite seja declarado, nao descoberto. Auditor que descobre o limite sozinho conclui reprovacao; auditor que recebe o limite escrito pode julgar o que importa.",
-    "citacoes": "O placar da auditoria interna esta em docs/analyses/bambu-passivo-ambiental/auditoria_interna_teco/ e mede citacao contra a extracao de texto, nao contra a imagem da pagina.",
-    "o_que_o_registro_mede_e_o_que_nao_mede": "O registro interno mede se o bloco citado existe na extracao textual. Ele NAO mede se a fonte sustenta a afirmacao, nem confere a imagem da pagina.",
-    "obras_nao_obtidas": "Ha itens declarados como pendencia de aquisicao em docs/analyses/bambu-passivo-ambiental/PENDENCIAS_AQUISICAO_20261223.json; a tese pode mudar quando eles entrarem.",
-    "obras_de_outra_gaveta": "Obras do mesmo tema custodiadas em docs/analyses/bambu-tratamento nao entram neste pacote.",
-    "data_atribuida": "O relato filipino (Kouyoumji, Heisel e Lopez, 2022) e o curriculo indiano (2025) tem data atribuida por metadado ou por revisao impressa, nao por pagina de rosto."
-  },
-  "como_ler": "Este arquivo descreve o alvo_commit acima e vale apenas para ele. A entrada do pacote e este manifesto, ao lado da resposta de hashes (AUDITORIA_SOL_BAMBU-PASSIVO-AMBIENTAL_HASHES_RESPONSE_R1_<alvo>.json) e do indice SELOS.md da gaveta.",
-  "o_que_conta_como_fonte": "obra cientifica, normativa ou tecnica referenciada pelo texto do estado da arte, pelas fichas ou pela edicao de leitura",
-  "o_que_nao_conta": [
-    "extrato textual (derivado da obra)",
-    "ficha (documento proprio da frente)",
-    "instrumento de medicao",
-    "registro de conferencia",
-    "matriz de continuidade e listas internas"
-  ],
-  "fontes": [
-    {
-      "path": "docs/analyses/bambu-passivo-ambiental/ficha-liese-1981-methods-treatment-preservation.md",
-      "papel": "ficha — Liese, Methods of Treatment and Preservation (gate, 1981)",
-      "no_repositorio": true
-    },
-    {
-      "path": "docs/analyses/bambu-passivo-ambiental/ficha-liese-1981-methods-treatment-preservation.md",
-      "papel": "__PDF__",
-      "no_repositorio": false,
-      "caminho_privado": "_privado/fontes-documentais/bambu-passivo-ambiental-20261223/D01_liese-1981-gate-bamboo-methods-treatment-preservation.pdf",
-      "sha256": "8a67444bbc1657788f2c6c48fc7f51000fd5bdab1738599824f29eb3bc180ce1"
-    },
-    {
-      "path": "docs/analyses/bambu-passivo-ambiental/ficha-jayanetti-follett-1998-bamboo-in-construction.md",
-      "papel": "ficha — Jayanetti e Follett, Bamboo in Construction (INBAR, 1998)",
-      "no_repositorio": true
-    },
-    {
-      "path": "docs/analyses/bambu-passivo-ambiental/ficha-jayanetti-follett-1998-bamboo-in-construction.md",
-      "papel": "__PDF__",
-      "no_repositorio": false,
-      "caminho_privado": "_privado/fontes-documentais/tratamentos-liese-20261207/03_BAMBOO_AS_A_BUILDING_MATERIAL_INBAR_sem_pagina_de_rosto.pdf",
-      "sha256": "86adc39a06516a7e77ee3c02685437e046f01def12e56db484e5760a2056423f"
-    },
-    {
-      "path": "docs/analyses/bambu-passivo-ambiental/ficha-epa-2008-boron-health-advisory.md",
-      "papel": "ficha — EPA, Health Advisory for Boron (2008)",
-      "no_repositorio": true
-    },
-    {
-      "path": "docs/analyses/bambu-passivo-ambiental/ficha-epa-2008-boron-health-advisory.md",
-      "papel": "__PDF__",
-      "no_repositorio": false,
-      "caminho_privado": "_privado/fontes-documentais/bambu-passivo-ambiental-20261223/D28_epa-boron-health-advisory-ccl2.pdf",
-      "sha256": "2bb9d7d6d07918b7007b615beefa20cd7fb1fc98f98fd8292a6b2929e7929723"
-    },
-    {
-      "path": "docs/analyses/bambu-passivo-ambiental/ficha-who-2009-boron-drinking-water.md",
-      "papel": "ficha — OMS, Guidelines for Drinking-water Quality, verbete Boron (2009)",
-      "no_repositorio": true
-    },
-    {
-      "path": "docs/analyses/bambu-passivo-ambiental/ficha-who-2009-boron-drinking-water.md",
-      "papel": "__PDF__",
-      "no_repositorio": false,
-      "caminho_privado": "_privado/fontes-documentais/bambu-passivo-ambiental-20261223/D29_who-boron-chemical-fact-sheet.pdf",
-      "sha256": "edff699e55696b39e90c4f7715e904b8253013c421d6ba97a74b00246d6d061b"
-    },
-    {
-      "path": "docs/analyses/bambu-passivo-ambiental/ficha-singer-2010-echo-asia-notes-boratos.md",
-      "papel": "ficha — Singer, Preserving Bamboo with Borates (ECHO Asia Notes 4, 2010)",
-      "no_repositorio": true
-    },
-    {
-      "path": "docs/analyses/bambu-passivo-ambiental/ficha-singer-2010-echo-asia-notes-boratos.md",
-      "papel": "__PDF__",
-      "no_repositorio": false,
-      "caminho_privado": "_privado/fontes-documentais/bambu-passivo-ambiental-20261223/D08_singer-echo-asia-notes-4-preserving-bamboo-borates.pdf",
-      "sha256": "2bb8e1c350aae1492e88e646f7530321a9329f89205fc13319529a7553bf4d2d"
-    },
-    {
-      "path": "docs/analyses/bambu-passivo-ambiental/ficha-stamm-vahanvati-2018-guia-vanuatu.md",
-      "papel": "ficha — Stamm e Vahanvati, Bamboo Treatment User Guide (Vanuatu, 2018)",
-      "no_repositorio": true
-    },
-    {
-      "path": "docs/analyses/bambu-passivo-ambiental/ficha-stamm-vahanvati-2018-guia-vanuatu.md",
-      "papel": "__PDF__",
-      "no_repositorio": false,
-      "caminho_privado": "_privado/fontes-documentais/bambu-passivo-ambiental-20261223/D10_unido-vanuatu-2018-bamboo-treatment-user-guide.pdf",
-      "sha256": "2742d1b72255f572c82caf6efcd88ad6d62ddadf5be12036352f51271f2f13b4"
-    },
-    {
-      "path": "docs/analyses/bambu-passivo-ambiental/ficha-mankou-2019-foder-camaroes.md",
-      "papel": "ficha — Mankou, Training Manual on Bamboo (FODER, 2019)",
-      "no_repositorio": true
-    },
-    {
-      "path": "docs/analyses/bambu-passivo-ambiental/ficha-mankou-2019-foder-camaroes.md",
-      "papel": "__PDF__",
-      "no_repositorio": false,
-      "caminho_privado": "_privado/fontes-documentais/bambu-passivo-ambiental-20261223/D11_foder-2019-cameroon-bamboo-primary-processing-training-manual.pdf",
-      "sha256": "a0e328775154edee2f422fdecb41f916f1c283f08ab1cfa8ac1d953748f9e257"
-    },
-    {
-      "path": "docs/analyses/bambu-passivo-ambiental/ficha-kouyoumji-heisel-lopez-2022-tratamento-industrial.md",
-      "papel": "ficha — Kouyoumji, Heisel e Lopez, tratamento industrial (2022)",
-      "no_repositorio": true
-    },
-    {
-      "path": "docs/analyses/bambu-passivo-ambiental/ficha-kouyoumji-heisel-lopez-2022-tratamento-industrial.md",
-      "papel": "__PDF__",
-      "no_repositorio": false,
-      "caminho_privado": "_privado/fontes-documentais/bambu-passivo-ambiental-20261223/D23_kouyoumji-heisel-lopez-2022-biosourced-material-wbworkshop.pdf",
-      "sha256": "3892e1eb98c53e90bbf0451ffcc1c4fa2bc765f72e707a12cfbdc41a9cdb966a"
-    },
-    {
-      "path": "docs/analyses/bambu-passivo-ambiental/ficha-bharat-skills-bamboo-works-curriculo.md",
-      "papel": "ficha — Directorate General of Training, Bamboo Works (India, 2025)",
-      "no_repositorio": true
-    },
-    {
-      "path": "docs/analyses/bambu-passivo-ambiental/ficha-bharat-skills-bamboo-works-curriculo.md",
-      "papel": "__PDF__",
-      "no_repositorio": false,
-      "caminho_privado": "_privado/fontes-documentais/bambu-passivo-ambiental-20261223/D19_bharat-skills-bamboo-works-cts-3.0.pdf",
-      "sha256": "c04d2e7676f15685d675da867ac4e734a4883ce9503a95f542e8dd13d641d4d7"
-    },
-    {
-      "path": "docs/analyses/bambu-passivo-ambiental/ficha-wbo-2026-requirements.md",
-      "papel": "ficha — WBO, Education Certification Program 2026: Requirements",
-      "no_repositorio": true
-    },
-    {
-      "path": "docs/analyses/bambu-passivo-ambiental/ficha-wbo-2026-requirements.md",
-      "papel": "__PDF__",
-      "no_repositorio": false,
-      "caminho_privado": "_privado/fontes-documentais/bambu-passivo-ambiental-20261223/W03_wbo-requirements-2026.pdf",
-      "sha256": "8d6499933b6ab3a4cb608f600b9f8c8d1ac1c940c1ac1fe94cff2585879da853"
-    },
-    {
-      "path": "docs/analyses/bambu-passivo-ambiental/ficha-wbo-2026-prospecto-duas-edicoes.md",
-      "papel": "ficha — WBO, Education Certification Program 2026: prospecto (duas edicoes)",
-      "no_repositorio": true
-    },
-    {
-      "path": "docs/analyses/bambu-passivo-ambiental/ficha-wbo-2026-prospecto-duas-edicoes.md#W04",
-      "papel": "__PDF__ — edicao de 13 pp.",
-      "no_repositorio": false,
-      "caminho_privado": "_privado/fontes-documentais/bambu-passivo-ambiental-20261223/W04_wbo-prospecto-2026-13p.pdf",
-      "sha256": "bcd6730a94e488f35bbb943d62854e79cd70ea539e77c6d885406e5d3d62414e"
-    },
-    {
-      "path": "docs/analyses/bambu-passivo-ambiental/ficha-wbo-2026-prospecto-duas-edicoes.md#W05",
-      "papel": "__PDF__ — edicao de 12 pp.",
-      "no_repositorio": false,
-      "caminho_privado": "_privado/fontes-documentais/bambu-passivo-ambiental-20261223/W05_wbo-prospecto-breve-2026-12p.pdf",
-      "sha256": "15b348481e1a4fc9b0517fd86003d873cea863859931ebba1bca5b9733ce1ba4"
-    }
-  ],
-  "registros": [
-    {
-      "path": "docs/analyses/bambu-passivo-ambiental/CUSTODIA_LOTE0_20261223.json",
-      "campo": "estado",
-      "lista": "itens"
-    }
-  ],
-  "erro_anterior_declarado": {
-    "nota": "Declarar o que ja se sabe, para o auditor nao gastar a rodada no que foi medido antes dele.",
-    "itens": [
-      {
-        "id": "F1",
-        "status": "corrigido",
-        "descricao": "A ficha do Bharat Skills declarava o ano 2019; a pagina 1 do proprio documento imprime 'Revised in August 2025' e 'Version: 3.0'. Corrigida para 2025, com nota de data."
-      },
-      {
-        "id": "F2",
-        "status": "corrigido",
-        "descricao": "A afirmacao de ausencia sobre o que fazer com a solucao quimica era mais ampla que a busca registrada; restringida aos termos efetivamente buscados e declarada a busca."
-      },
-      {
-        "id": "F3",
-        "status": "corrigido",
-        "descricao": "O item D27 do lote 0 estava descrito como resenha do compendio de bambu; o PDF e a resenha da FAO de 'Paragons of forest management in Central Africa'. Arquivo renomeado e pendencia corrigida."
-      }
-    ]
+  {
+   "id": "Q5",
+   "pergunta": "A atribuicao de cada afirmacao e a de quem a diz, e nao a do autor do texto?",
+   "arquivo": "docs/analyses/bambu-passivo-ambiental/estado-da-arte-passivo-bambu.md e docs/analyses/bambu-passivo-ambiental/LEITURA_estado-da-arte-passivo-ambiental.md",
+   "criterio": "Frases que leem o conjunto (por exemplo, que o corpus nomeia o problema e nao o mede) devem estar marcadas como leitura, e nao como fato das fontes. Onde o texto afirma algo que nenhuma fonte mede, isso e furo."
   }
+ ],
+ "criterios": {
+  "PASS": "Nenhum furo material. Furos de forma (typo, formatacao, numeracao) podem existir e sao listados sem bloquear.",
+  "PASS_COM_RESSALVA": "Nenhum furo material, mas ha afirmacao que o texto faz e a fonte nao sustenta com a forca usada (generalizacao alem do medido, atribuicao imprecisa).",
+  "FAIL": "Ao menos um furo material: citacao que aponta para fonte que nao contem a afirmacao; numero que nao fecha; afirmacao contrariada por fonte que o proprio texto cita; referencia inexistente."
+ },
+ "severidade": {
+  "ALTO": "Altera conclusao ou afirmacao central. Exige correcao antes de qualquer publicacao definitiva.",
+  "MEDIO": "Afirmacao periferica mal sustentada, ou atribuicao de fonte imprecisa. Corrigivel na rodada seguinte.",
+  "BAIXO": "Forma, estilo, numeracao, formatacao."
+ },
+ "formato_resposta": {
+  "campos_obrigatorios": [
+   "VEREDITO",
+   "MANIFEST_ID",
+   "COMMIT_CONFERIDO",
+   "HASHES_CONFEREM",
+   "FUROS (lista aberta, um item por achado, com arquivo, trecho e gravidade)",
+   "O_QUE_ESTA_CORRETO (o que voce conferiu e passou)",
+   "OBSERVACOES_DE_PROTOCOLO",
+   "LIMITES_DESTA_AUDITORIA"
+  ],
+  "sem_teto": "Nao ha limite de furos. Relate tudo o que sustentar com arquivo e trecho."
+ },
+ "limites": [
+  "Voce le apenas o que esta publicado no commit fixado ou no caminho_privado declarado. Nao ha runtime, ledger, claim ou codigo em execucao neste pacote.",
+  "Os PDFs primarios sao de terceiros e nao estao no repositorio publico: estao em custodia privada, com sha256 declarado. A ausencia do PDF no repositorio deve ser lida como ausencia de acesso, nao como ausencia de pesquisa.",
+  "Nenhuma ficha esta homologada. Sua aprovacao nao homologa: ela confirma ou refuta fidelidade a fonte.",
+  "A edicao de leitura omite de proposito o vocabulario de custodia e de governanca; a verificacao dela se faz contra as fichas e as obras, nao contra o vocabulario.",
+  "Obras do mesmo tema custodiadas em docs/analyses/bambu-tratamento existem e nao fazem parte deste pacote."
+ ],
+ "nao_homologa": [
+  "a correcao cientifica das fichas",
+  "a homologacao interna, que e ato do soberano",
+  "a instalacao ou o runtime do sistema R4",
+  "o merito das normas citadas (EPA, OMS, WBO)"
+ ],
+ "como_reproduzir": [
+  "git clone https://github.com/takwaratec/acervo-soberania-tecnologica",
+  "git checkout <alvo_commit> — leia o manifesto nomeado por esse alvo, nao o que aparecer dentro dele.",
+  "Leia docs/analyses/bambu-passivo-ambiental/LEITURA_estado-da-arte-passivo-ambiental.md de ponta a ponta.",
+  "Para cada citacao, abra a ficha correspondente em docs/analyses/bambu-passivo-ambiental/ e confira a pagina contra o PDF no caminho_privado.",
+  "Confira a matriz em docs/analyses/bambu-passivo-ambiental/MATRIZ_CONTINUIDADE_LOTE0_20261223.csv contra as fichas.",
+  "Confira a custodia em docs/analyses/bambu-passivo-ambiental/CUSTODIA_LOTE0_20261223.json contra os sha256 do bloco fontes.",
+  "Rode o gerador da edicao de leitura: python3 docs/analyses/bambu-passivo-ambiental/gerar_leitura_passivo_ambiental.py"
+ ],
+ "nao_medido_declarado": {
+  "aviso": "Esta secao existe para que o limite seja declarado, nao descoberto. Auditor que descobre o limite sozinho conclui reprovacao; auditor que recebe o limite escrito pode julgar o que importa.",
+  "citacoes": "O placar da auditoria interna esta em docs/analyses/bambu-passivo-ambiental/auditoria_interna_teco/ e mede citacao contra a extracao de texto, nao contra a imagem da pagina.",
+  "o_que_o_registro_mede_e_o_que_nao_mede": "O registro interno mede se o bloco citado existe na extracao textual. Ele NAO mede se a fonte sustenta a afirmacao, nem confere a imagem da pagina.",
+  "obras_nao_obtidas": "Ha itens declarados como pendencia de aquisicao em docs/analyses/bambu-passivo-ambiental/PENDENCIAS_AQUISICAO_20261223.json; a tese pode mudar quando eles entrarem.",
+  "obras_de_outra_gaveta": "Obras do mesmo tema custodiadas em docs/analyses/bambu-tratamento nao entram neste pacote.",
+  "data_atribuida": "O relato filipino (Kouyoumji, Heisel e Lopez, 2022) e o curriculo indiano (2025) tem data atribuida por metadado ou por revisao impressa, nao por pagina de rosto."
+ },
+ "como_ler": "Este arquivo descreve o alvo_commit acima e vale apenas para ele. A entrada do pacote e este manifesto, ao lado da resposta de hashes (AUDITORIA_SOL_BAMBU-PASSIVO-AMBIENTAL_HASHES_RESPONSE_R1_<alvo>.json) e do indice SELOS.md da gaveta.",
+ "o_que_conta_como_fonte": "obra cientifica, normativa ou tecnica referenciada pelo texto do estado da arte, pelas fichas ou pela edicao de leitura",
+ "o_que_nao_conta": [
+  "extrato textual (derivado da obra)",
+  "ficha (documento proprio da frente)",
+  "instrumento de medicao",
+  "registro de conferencia",
+  "matriz de continuidade e listas internas"
+ ],
+ "fontes": [
+  {
+   "path": "docs/analyses/bambu-passivo-ambiental/ficha-liese-1981-methods-treatment-preservation.md",
+   "papel": "ficha — Liese, Methods of Treatment and Preservation (gate, 1981)",
+   "no_repositorio": true
+  },
+  {
+   "path": "docs/analyses/bambu-passivo-ambiental/ficha-liese-1981-methods-treatment-preservation.md",
+   "papel": "__PDF__",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/bambu-passivo-ambiental-20261223/D01_liese-1981-gate-bamboo-methods-treatment-preservation.pdf",
+   "sha256": "8a67444bbc1657788f2c6c48fc7f51000fd5bdab1738599824f29eb3bc180ce1"
+  },
+  {
+   "path": "docs/analyses/bambu-passivo-ambiental/ficha-jayanetti-follett-1998-bamboo-in-construction.md",
+   "papel": "ficha — Jayanetti e Follett, Bamboo in Construction (INBAR, 1998)",
+   "no_repositorio": true
+  },
+  {
+   "path": "docs/analyses/bambu-passivo-ambiental/ficha-jayanetti-follett-1998-bamboo-in-construction.md",
+   "papel": "__PDF__",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/tratamentos-liese-20261207/03_BAMBOO_AS_A_BUILDING_MATERIAL_INBAR_sem_pagina_de_rosto.pdf",
+   "sha256": "86adc39a06516a7e77ee3c02685437e046f01def12e56db484e5760a2056423f"
+  },
+  {
+   "path": "docs/analyses/bambu-passivo-ambiental/ficha-epa-2008-boron-health-advisory.md",
+   "papel": "ficha — EPA, Health Advisory for Boron (2008)",
+   "no_repositorio": true
+  },
+  {
+   "path": "docs/analyses/bambu-passivo-ambiental/ficha-epa-2008-boron-health-advisory.md",
+   "papel": "__PDF__",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/bambu-passivo-ambiental-20261223/D28_epa-boron-health-advisory-ccl2.pdf",
+   "sha256": "2bb9d7d6d07918b7007b615beefa20cd7fb1fc98f98fd8292a6b2929e7929723"
+  },
+  {
+   "path": "docs/analyses/bambu-passivo-ambiental/ficha-who-2009-boron-drinking-water.md",
+   "papel": "ficha — OMS, Guidelines for Drinking-water Quality, verbete Boron (2009)",
+   "no_repositorio": true
+  },
+  {
+   "path": "docs/analyses/bambu-passivo-ambiental/ficha-who-2009-boron-drinking-water.md",
+   "papel": "__PDF__",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/bambu-passivo-ambiental-20261223/D29_who-boron-chemical-fact-sheet.pdf",
+   "sha256": "edff699e55696b39e90c4f7715e904b8253013c421d6ba97a74b00246d6d061b"
+  },
+  {
+   "path": "docs/analyses/bambu-passivo-ambiental/ficha-singer-2010-echo-asia-notes-boratos.md",
+   "papel": "ficha — Singer, Preserving Bamboo with Borates (ECHO Asia Notes 4, 2010)",
+   "no_repositorio": true
+  },
+  {
+   "path": "docs/analyses/bambu-passivo-ambiental/ficha-singer-2010-echo-asia-notes-boratos.md",
+   "papel": "__PDF__",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/bambu-passivo-ambiental-20261223/D08_singer-echo-asia-notes-4-preserving-bamboo-borates.pdf",
+   "sha256": "2bb8e1c350aae1492e88e646f7530321a9329f89205fc13319529a7553bf4d2d"
+  },
+  {
+   "path": "docs/analyses/bambu-passivo-ambiental/ficha-stamm-vahanvati-2018-guia-vanuatu.md",
+   "papel": "ficha — Stamm e Vahanvati, Bamboo Treatment User Guide (Vanuatu, 2018)",
+   "no_repositorio": true
+  },
+  {
+   "path": "docs/analyses/bambu-passivo-ambiental/ficha-stamm-vahanvati-2018-guia-vanuatu.md",
+   "papel": "__PDF__",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/bambu-passivo-ambiental-20261223/D10_unido-vanuatu-2018-bamboo-treatment-user-guide.pdf",
+   "sha256": "2742d1b72255f572c82caf6efcd88ad6d62ddadf5be12036352f51271f2f13b4"
+  },
+  {
+   "path": "docs/analyses/bambu-passivo-ambiental/ficha-mankou-2019-foder-camaroes.md",
+   "papel": "ficha — Mankou, Training Manual on Bamboo (FODER, 2019)",
+   "no_repositorio": true
+  },
+  {
+   "path": "docs/analyses/bambu-passivo-ambiental/ficha-mankou-2019-foder-camaroes.md",
+   "papel": "__PDF__",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/bambu-passivo-ambiental-20261223/D11_foder-2019-cameroon-bamboo-primary-processing-training-manual.pdf",
+   "sha256": "a0e328775154edee2f422fdecb41f916f1c283f08ab1cfa8ac1d953748f9e257"
+  },
+  {
+   "path": "docs/analyses/bambu-passivo-ambiental/ficha-kouyoumji-heisel-lopez-2022-tratamento-industrial.md",
+   "papel": "ficha — Kouyoumji, Heisel e Lopez, tratamento industrial (2022)",
+   "no_repositorio": true
+  },
+  {
+   "path": "docs/analyses/bambu-passivo-ambiental/ficha-kouyoumji-heisel-lopez-2022-tratamento-industrial.md",
+   "papel": "__PDF__",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/bambu-passivo-ambiental-20261223/D23_kouyoumji-heisel-lopez-2022-biosourced-material-wbworkshop.pdf",
+   "sha256": "3892e1eb98c53e90bbf0451ffcc1c4fa2bc765f72e707a12cfbdc41a9cdb966a"
+  },
+  {
+   "path": "docs/analyses/bambu-passivo-ambiental/ficha-bharat-skills-bamboo-works-curriculo.md",
+   "papel": "ficha — Directorate General of Training, Bamboo Works (India, 2025)",
+   "no_repositorio": true
+  },
+  {
+   "path": "docs/analyses/bambu-passivo-ambiental/ficha-bharat-skills-bamboo-works-curriculo.md",
+   "papel": "__PDF__",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/bambu-passivo-ambiental-20261223/D19_bharat-skills-bamboo-works-cts-3.0.pdf",
+   "sha256": "c04d2e7676f15685d675da867ac4e734a4883ce9503a95f542e8dd13d641d4d7"
+  },
+  {
+   "path": "docs/analyses/bambu-passivo-ambiental/ficha-wbo-2026-requirements.md",
+   "papel": "ficha — WBO, Education Certification Program 2026: Requirements",
+   "no_repositorio": true
+  },
+  {
+   "path": "docs/analyses/bambu-passivo-ambiental/ficha-wbo-2026-requirements.md",
+   "papel": "__PDF__",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/bambu-passivo-ambiental-20261223/W03_wbo-requirements-2026.pdf",
+   "sha256": "8d6499933b6ab3a4cb608f600b9f8c8d1ac1c940c1ac1fe94cff2585879da853"
+  },
+  {
+   "path": "docs/analyses/bambu-passivo-ambiental/ficha-wbo-2026-prospecto-duas-edicoes.md",
+   "papel": "ficha — WBO, Education Certification Program 2026: prospecto (duas edicoes)",
+   "no_repositorio": true
+  },
+  {
+   "path": "docs/analyses/bambu-passivo-ambiental/ficha-wbo-2026-prospecto-duas-edicoes.md#W04",
+   "papel": "__PDF__ — edicao de 13 pp.",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/bambu-passivo-ambiental-20261223/W04_wbo-prospecto-2026-13p.pdf",
+   "sha256": "bcd6730a94e488f35bbb943d62854e79cd70ea539e77c6d885406e5d3d62414e"
+  },
+  {
+   "path": "docs/analyses/bambu-passivo-ambiental/ficha-wbo-2026-prospecto-duas-edicoes.md#W05",
+   "papel": "__PDF__ — edicao de 12 pp.",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/bambu-passivo-ambiental-20261223/W05_wbo-prospecto-breve-2026-12p.pdf",
+   "sha256": "15b348481e1a4fc9b0517fd86003d873cea863859931ebba1bca5b9733ce1ba4"
+  },
+  {
+   "path": "docs/analyses/bambu-passivo-ambiental/ficha-istructe-2025-manual-iso22156.md",
+   "papel": "ficha — IStructE, Manual for the design of bamboo structures to ISO 22156:2021 (2025)",
+   "no_repositorio": true
+  },
+  {
+   "path": "docs/analyses/bambu-passivo-ambiental/ficha-istructe-2025-manual-iso22156.md",
+   "papel": "__PDF__",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/bambu-passivo-ambiental-20261223/R3_20261223/ISTRUCTE_2025_Manual-for-the-design-of-bamboo-structures_ISO22156.pdf",
+   "sha256": "e485fc674fce7434718364711a7749df4b86563c78829bd9481efa5b9b4bd86b"
+  },
+  {
+   "path": "docs/analyses/bambu-passivo-ambiental/estado-da-arte-passivo-bambu.md",
+   "papel": "__PDF__ — Liese 1980, capítulo Preservation of Bamboos (IDRC, pp. 165–172); sem ficha própria",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/bambu-passivo-ambiental-20261223/R3_20261223/IDRC_1980_Bamboo-Research-in-Asia_LIESE_Preservation-of-Bamboos_pp165-172+frontmatter.pdf",
+   "sha256": "54168297ea874dbc61ee25f4f48033cfb8dd1f9496e7b75e3b7c15b24f0ad3cd"
+  },
+  {
+   "path": "docs/analyses/bambu-passivo-ambiental/estado-da-arte-passivo-bambu.md",
+   "papel": "__PDF__ — Liese 2019, A Glimpse on 65 Years (MRP 11, pp. 62–68); sem ficha própria",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/bambu-passivo-ambiental-20261223/R3_20261223/LIESE_2019_A-Glimpse-on-65-Years_MRP11_62-68.pdf",
+   "sha256": "9a0f0e9b8f34e8988f22f5b6e38ea7b15f766675d42e6110ac005e27ab866442"
+  },
+  {
+   "path": "docs/analyses/bambu-passivo-ambiental/ficha-bertolini-2011-ccb-pinus-particulas.md",
+   "papel": "ficha — Bertolini (2011), CCB em Pinus com PU de mamona",
+   "no_repositorio": true
+  },
+  {
+   "path": "docs/analyses/bambu-passivo-ambiental/ficha-bertolini-2014-cca-pinus-paineis.md",
+   "papel": "ficha — Bertolini et al. (2014), CCA em paineis com PU de mamona",
+   "no_repositorio": true
+  },
+  {
+   "path": "docs/analyses/bambu-passivo-ambiental/ficha-zaia-2015-bambu-particulas-laminas.md",
+   "papel": "ficha — Zaia et al. (2015), paineis de bambu com PU de mamona",
+   "no_repositorio": true
+  },
+  {
+   "path": "docs/analyses/bambu-passivo-ambiental/ficha-lopes-2021-fibra-residuo-osb.md",
+   "papel": "ficha — Lopes et al. (2021), fibra residual de bambu x OSB",
+   "no_repositorio": true
+  },
+  {
+   "path": "docs/analyses/bambu-passivo-ambiental/ficha-bertolini-2011-ccb-pinus-particulas.md",
+   "papel": "__PDF__",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/bambu-passivo-ambiental-20261223/R4_20261224/V01_bertolini-2011-usp-mestrado-ccb-pinus-particulas.pdf",
+   "sha256": "5c3def2a83f3fb3c074019ba4651727a50b54c7bb58b979d0882945c976273c4"
+  },
+  {
+   "path": "docs/analyses/bambu-passivo-ambiental/ficha-bertolini-2014-cca-pinus-paineis.md",
+   "papel": "__PDF__",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/bambu-passivo-ambiental-20261223/R4_20261224/V02_bertolini-et-al-2014-rev-arvore-cca-pinus-paineis.pdf",
+   "sha256": "eb2449c1bd1360f097061664bfbf24c7902c5ef53997a0b238eb949b8d1422c1"
+  },
+  {
+   "path": "docs/analyses/bambu-passivo-ambiental/ficha-zaia-2015-bambu-particulas-laminas.md",
+   "papel": "__PDF__",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/bambu-passivo-ambiental-20261223/R4_20261224/V03_zaia-et-al-2015-bioresources-bambu-particulas-laminas.pdf",
+   "sha256": "531585d9836a4a453332a33885c7898e39625f7140139e80aa65806a61c8a85f"
+  },
+  {
+   "path": "docs/analyses/bambu-passivo-ambiental/ficha-lopes-2021-fibra-residuo-osb.md",
+   "papel": "__PDF__",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/bambu-passivo-ambiental-20261223/R4_20261224/V04_lopes-et-al-2021-jmrt-fibra-residuo-osb.pdf",
+   "sha256": "74634b482f3a439260774d43d62939c3fbc25ffd90152b55e1f0eccc48415f01"
+  }
+ ],
+ "registros": [
+  {
+   "path": "docs/analyses/bambu-passivo-ambiental/CUSTODIA_LOTE0_20261223.json",
+   "campo": "estado",
+   "lista": "itens"
+  }
+ ],
+ "erro_anterior_declarado": {
+  "nota": "Declarar o que ja se sabe, para o auditor nao gastar a rodada no que foi medido antes dele.",
+  "itens": [
+   {
+    "id": "F1",
+    "status": "corrigido",
+    "descricao": "A ficha do Bharat Skills declarava o ano 2019; a pagina 1 do proprio documento imprime 'Revised in August 2025' e 'Version: 3.0'. Corrigida para 2025, com nota de data."
+   },
+   {
+    "id": "F2",
+    "status": "corrigido",
+    "descricao": "A afirmacao de ausencia sobre o que fazer com a solucao quimica era mais ampla que a busca registrada; restringida aos termos efetivamente buscados e declarada a busca."
+   },
+   {
+    "id": "F3",
+    "status": "corrigido",
+    "descricao": "O item D27 do lote 0 estava descrito como resenha do compendio de bambu; o PDF e a resenha da FAO de 'Paragons of forest management in Central Africa'. Arquivo renomeado e pendencia corrigida."
+   },
+   {
+    "id": "F4",
+    "status": "corrigido",
+    "descricao": "A redacao chamava o manual IStructE 2025 de 'norma de engenharia'; ele e manual de orientacao para aplicar a ISO 22156:2021, nao a norma. Corrigido na R4 e o objeto do selo R1 (1acb0ce2) foi superado por R2/R3/R4."
+   },
+   {
+    "id": "F5",
+    "status": "corrigido",
+    "descricao": "A redacao R2 datava a advertencia sanitaria em 1981; o capitulo de Liese 1980 (IDRC, p. 172), custodiado na R3 e lido, ja traz a advertencia e a provisao publica. A linha do tempo e o mapa de confianca passam a 1980-1981."
+   },
+   {
+    "id": "F6",
+    "status": "corrigido",
+    "descricao": "A edicao brasileira do manual estava com data a precisar; e a 1a edicao eletronica em portugues, maio de 2004, do Instituto do Bambu (INBAMBU). O rotulo 2003 do arquivo e da edicao original da EBF."
+   },
+   {
+    "id": "F7",
+    "status": "corrigido",
+    "descricao": "No commit de redacao R4 (ae9e61c1) a matriz de continuidade ficou com 0 bytes por reescrita de CSV sem descarga; foi restaurada de 8b05d347 e reaplicada em 72aea3b2. O diff da frente frente a main e de 12 linhas; o arquivo tem 37 linhas."
+   },
+   {
+    "id": "F8",
+    "status": "corrigido",
+    "descricao": "A redacao atribuia a S. Kaminski e L.-F. Lopez a autoria do caso filipino de 2022; o caso e de Kouyoumji, Heisel e Lopez. O elo e L.-F. Lopez; Kaminski e autor da TGN03/Arup (A5.11). Corrigido na ficha do manual e na LEITURA."
+   },
+   {
+    "id": "F9",
+    "status": "corrigido",
+    "descricao": "A ficha do manual localizava A5.4.2 na p.60 (impressa); esta na p.59 (PDF p.70 igual a p.59). Corrigido no texto e na tabela da ficha."
+   },
+   {
+    "id": "F10",
+    "status": "corrigido",
+    "descricao": "A curadoria estava atribuida como 'Fabio F. Resck' em fichas e textos; corrigida para Fabio Takwara em toda a gaveta (commit 5f582296)."
+   }
+  ]
+ }
 }

@@ -7,7 +7,7 @@ frente: BAMBU-PASSIVO-AMBIENTAL
 estado_documental: em-revisao-documental
 versao: 1
 data_revisao: 2026-12-23
-responsavel_curadoria: Fabio F. Resck
+responsavel_curadoria: Fabio Takwara
 assistencia_documental: "agente de IA, sujeito a revisao humana"
 objeto: "transmissão do conhecimento sobre os passivos químicos da preservação do bambu — resíduos, toxicidade e exposição, perdas, efluentes, beneficiamento, lixiviação, pós-uso, ciclo de vida, recuperação e destinação, infraestrutura, responsabilização, custos, currículos e certificações — de Walter Liese ao presente, com prioridade às obras que influenciam pequenos produtores e comunidades rurais"
 frente_relacionada: BAMBU-TRATAMENTO
@@ -86,6 +86,18 @@ Substituição da prosa do estado da arte e da edição de leitura pelas redaç�
   p. 82 localizada e custodiada.
 - Nota de conferência: [`NOTA_R2_CONFERENCIA_20261223.md`](NOTA_R2_CONFERENCIA_20261223.md).
 
+## Estado da R3 e da R4 (2026-12-23)
+
+- R3 (PR #473): custódia de Liese 1980 (pp. 165–172), Liese 2019, manual IStructE 2025 (188 p.) e
+  reconferência de Kouyoumji 2022 — [`CUSTODIA_R3_20261223.json`](CUSTODIA_R3_20261223.json),
+  [`NOTA_R3_FECHAMENTO_20261223.md`](NOTA_R3_FECHAMENTO_20261223.md),
+  [`PENDENCIAS_AQUISICAO_R3_20261223.json`](PENDENCIAS_AQUISICAO_R3_20261223.json).
+- R4 (esta rodada): alinhamento da prosa à evidência nova — a advertência sanitária e a provisão
+  pública estão em Liese 1980, p. 172 (não nascem em 1981); edição brasileira do manual é de maio de
+  2004, do Instituto do Bambu (Maceió; CNPJ baixado em 20/06/2025); manual IStructE 2025, §§A5.4 (pp. 59–60) e A5.7.3 (p. 63), entra no corpo da leitura e na
+  ficha [`ficha-istructe-2025-manual-iso22156.md`](ficha-istructe-2025-manual-iso22156.md); matriz e referências ajustadas —
+  [`NOTA_R4_ALINHAMENTO_20261223.md`](NOTA_R4_ALINHAMENTO_20261223.md).
+
 ## O que ainda não existe
 
 O dossiê WBO (portal e listas de acreditados) e a conferência página por página dos novos
@@ -98,3 +110,19 @@ o estado documental de todos os arquivos é em-revisão-documental.
 A matriz desta gaveta distingue formulação, agente, concentração, massa, condições de uso e país;
 trata evidência de ausência em uma página como ausência na página examinada, nunca no curso ou na
 obra inteira; e não converte recomendação histórica de destinação em procedimento contemporâneo.
+
+## Lote de valorização (2026-12-24)
+
+Novo lote R4 (`CUSTODIA_R4_20261224.json`): P01–P04 custodiados e fichados —
+Bertolini (2011, USP/CCB em Pinus), Bertolini et al. (2014, CCA), Zaia et al. (2015, bambu sem
+preservante) e Lopes et al. (2021, fibra residual de bambu/OSB). Quadro comparativo em
+`QUADRO_COMPARATIVO_VALORIZACAO_PU_VEGETAL_20261224.csv`; pendências complementares em
+`PENDENCIAS_VALORIZACAO_20261224.json`. A hipótese de valorização (PU vegetal) entra no estado da
+arte e na LEITURA (seção 11) como hipótese autoral em investigação, não como solução.
+
+### Indicação a PU-VEGETAL (2026-12-24)
+
+A sobreposição com a gaveta `pu-vegetal` (Lopes 2021 × `lopes-2020-osb-residuos-bambu.md`;
+Zaia et al. 2015 só citado no Barbirato; Bertolini 2011/2014 ausentes) está registrada no
+`HANDOFF_PU-VEGETAL_20261224.md`, endereçado ao regente da frente PU-VEGETAL. Nada foi escrito
+em `docs/analyses/pu-vegetal/` por esta frente.
