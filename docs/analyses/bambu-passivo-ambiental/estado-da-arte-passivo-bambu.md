@@ -8,7 +8,7 @@ frente: BAMBU-PASSIVO-AMBIENTAL
 estado_documental: em-revisao-documental
 versao: 2
 data_revisao: 2026-12-23
-responsavel_curadoria: Fabio F. Resck
+responsavel_curadoria: Fabio Takwara
 assistencia_documental: "redação candidata com assistência de IA; revisão e conferência documental pendentes"
 base: "PR 471, fichas e matriz dos lotes 0–1, referências históricas e documentos públicos suplementares"
 ---

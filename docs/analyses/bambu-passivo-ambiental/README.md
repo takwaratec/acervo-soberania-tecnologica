@@ -7,7 +7,7 @@ frente: BAMBU-PASSIVO-AMBIENTAL
 estado_documental: em-revisao-documental
 versao: 1
 data_revisao: 2026-12-23
-responsavel_curadoria: Fabio F. Resck
+responsavel_curadoria: Fabio Takwara
 assistencia_documental: "agente de IA, sujeito a revisao humana"
 objeto: "transmissão do conhecimento sobre os passivos químicos da preservação do bambu — resíduos, toxicidade e exposição, perdas, efluentes, beneficiamento, lixiviação, pós-uso, ciclo de vida, recuperação e destinação, infraestrutura, responsabilização, custos, currículos e certificações — de Walter Liese ao presente, com prioridade às obras que influenciam pequenos produtores e comunidades rurais"
 frente_relacionada: BAMBU-TRATAMENTO

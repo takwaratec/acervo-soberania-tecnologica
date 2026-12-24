@@ -18,7 +18,7 @@ estado_documental: em-revisao-documental
 homologacao_automatica: false
 versao: 1
 data_revisao: 2026-12-24
-responsavel_curadoria: Fabio F. Resck
+responsavel_curadoria: Fabio Takwara
 assistencia_documental: "agente de IA, sujeito a revisao humana"
 gaveta: bambu-passivo-ambiental
 frente: BAMBU-PASSIVO-AMBIENTAL

@@ -6,7 +6,7 @@ titulo: "Selos da frente do passivo químico e ambiental do bambu"
 tipo_documental: indice
 estado_documental: em-revisao-documental
 homologacao_automatica: false
-responsavel_curadoria: Fabio F. Resck
+responsavel_curadoria: Fabio Takwara
 assistencia_documental: agente de IA, sujeito a revisao humana
 versao: 1
 data_revisao: 2026-12-23

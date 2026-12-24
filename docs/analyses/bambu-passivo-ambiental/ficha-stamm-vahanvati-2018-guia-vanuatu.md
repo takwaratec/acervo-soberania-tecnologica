@@ -15,7 +15,7 @@ estado_documental: em-revisao-documental
 homologacao_automatica: false
 versao: 1
 data_revisao: 2026-12-23
-responsavel_curadoria: Fabio F. Resck
+responsavel_curadoria: Fabio Takwara
 assistencia_documental: "agente de IA, sujeito a revisao humana"
 gaveta: bambu-passivo-ambiental
 frente: BAMBU-PASSIVO-AMBIENTAL
@@ -145,7 +145,7 @@ modelo industrial de Kouyoumji (D23).
 
 ## Autoria, assistência e responsabilidade
 
-Curadoria assinada por Fábio F. Resck. A IA leu as seções de tratamento da extração, fez busca textual no
+Curadoria assinada por Fabio Takwara. A IA leu as seções de tratamento da extração, fez busca textual no
 restante, estruturou a ficha e conferiu o locator de cada citação contra o marcador de página. A seleção
 interpretativa, a perspectiva e a responsabilidade pela versão publicada permanecem com o autor.
 Nenhuma homologação foi dada.

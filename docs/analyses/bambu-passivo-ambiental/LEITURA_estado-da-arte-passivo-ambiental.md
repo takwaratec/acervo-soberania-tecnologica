@@ -5,7 +5,7 @@ titulo: "Bambu preservado: a história de um problema ambiental que atravessa ge
 subtitulo: "Síntese Curatorial Baseada em Evidências — edição de leitura"
 natureza: edicao-de-leitura
 estado_documental: em-revisao-documental
-responsavel_curadoria: Fabio F. Resck
+responsavel_curadoria: Fabio Takwara
 versao: 2
 data_revisao: 2026-12-23
 gaveta: bambu-passivo-ambiental
@@ -180,7 +180,7 @@ A presente edição é uma síntese em revisão documental. As fontes com texto 
 
 A consulta a documentos públicos, às fichas e a passagens acessíveis não equivale à conferência visual integral de todos os originais nem à homologação. Dados de campo e de avaliação de ciclo de vida são reproduzidos como resultados atribuídos aos autores, com sua abrangência própria. Nenhuma recomendação histórica de manejo ou descarte constitui procedimento vigente. Valores sanitários de água de consumo não são limites autorizados de lançamento ambiental.
 
-A curadoria é de responsabilidade de Fabio F. Resck. Esta redação candidata foi preparada com assistência de IA e deverá passar pela revisão humana e pela conferência documental das passagens alteradas.
+A curadoria é de responsabilidade de Fabio Takwara. Esta redação candidata foi preparada com assistência de IA e deverá passar pela revisão humana e pela conferência documental das passagens alteradas.
 
 ## Referências e fontes de localização
 
