@@ -7,7 +7,7 @@ titulo: "BRIEF — auditoria externa (Sol), rodada R1 — Cooperação Brasil–
 responsavel: Fabio Takwara
 responsavel_curadoria: Fabio Takwara
 assistencia_documental: "agente de IA, sujeito a revisao humana"
-versao: 3
+versao: 4
 data_revisao: 2026-12-24
 ---
 
@@ -22,7 +22,7 @@ a minha tese passe.
 
 ## Objeto
 
-`docs/analyses/cooperacao-brasil-china/estado-da-arte-em-prosa.md` — estado da arte em prosa v3,
+`docs/analyses/cooperacao-brasil-china/estado-da-arte-em-prosa.md` — estado da arte em prosa v4,
 12 seções de argumento, 14 obras citadas; sha256 no manifesto. Só ele é objeto.
 Há duas derivadas de leitura do mesmo `.md`, nenhuma delas objeto: `estado-da-arte-em-prosa.html`,
 gerada por `scripts/gera_v5_html_standalone.py` (rodar dentro do diretório regera o mesmo HTML e
@@ -31,15 +31,16 @@ imprime o sha256 do fonte no rodapé), e a leitura no protocolo do Almanakê (E1
 
 ## O par vigente (leia este, e só este)
 
-- `AUDITORIA_SOL_COOPERACAO-BRASIL-CHINA_MANIFEST_R1_dbb3bd7f.json` (alvo `dbb3bd7f`)
-- `AUDITORIA_SOL_COOPERACAO-BRASIL-CHINA_HASHES_RESPONSE_R1_dbb3bd7f.json`
+- `AUDITORIA_SOL_COOPERACAO-BRASIL-CHINA_MANIFEST_R1_2634840b.json` (alvo `2634840b`)
+- `AUDITORIA_SOL_COOPERACAO-BRASIL-CHINA_HASHES_RESPONSE_R1_2634840b.json`
 
-Par re-selado em 2026-12-24 depois do acatamento do parecer externo Sol R1 (F01–F09; ver
-`auditoria_sol_r1/ACATAMENTO_SOL_R1.md`) — a v3 acata os nove achados; 36 fontes (14 PDFs custodiados,
-14 fichas R4, a prosa v3 e os derivados e instrumentos). Os pares dos alvos `c002d621`, `958807e9`,
-`c9277983` e `10419004` foram eliminados em 2026-12-24, com ato registrado em
-`governanca/ELIMINACOES.json` (sha256 e bytes de cada arquivo eliminado). Os commits antigos continuam
-no histórico. Se um desses arquivos aparecer num pacote que você recebeu, ele veio de cópia antiga.
+Par re-selado em 2026-12-24 depois do acatamento dos resíduos do segundo parecer externo Sol (R2; ver
+`auditoria_sol_r1/ACATAMENTO_SOL_R1.md` e `auditoria_sol_r2/ACATAMENTO_SOL_R2.md`) — a v4 acata
+F01–F09 e R2-F01–R2-F03; 36 fontes (14 PDFs custodiados, 14 fichas R4, a prosa v4 e os derivados e
+instrumentos). Os pares dos alvos `c002d621`, `958807e9`, `c9277983`, `10419004` e `dbb3bd7f` foram
+eliminados em 2026-12-24, com ato registrado em `governanca/ELIMINACOES.json` (sha256 e bytes de cada
+arquivo eliminado). Os commits antigos continuam no histórico. Se um desses arquivos aparecer num
+pacote que você recebeu, ele veio de cópia antiga.
 
 ## A tese em quatro frases (é isto que você testa)
 
@@ -57,8 +58,11 @@ no histórico. Se um desses arquivos aparecer num pacote que você recebeu, ele 
    Embrapa e CAF (Chinese Academy of Forestry) como instituições executoras (p. 4) — produto
    editorial verificável (editora, ISBN, financiamento nomeado, p. 5), sem orçamento, sem
    contrapartida e sem cooperação bilateral em ação.
-4. Onde a cooperação produziu resultado verificável (satélites, artigos de nanotecnologia,
-   antimaláricos), o corpus o registra; o bambu não está nessa lista.
+4. Onde a cooperação produziu resultado tecnológico ou científico verificável — satélites (CBERS),
+   artigos de nanotecnologia e capacidade experimental (CBCIN) —, o corpus o registra; no bambu, o
+   resultado documentado é um produto editorial e científico verificável (Drumond; Wiedman, 2017),
+   não resultado tecnológico nem impacto avaliado. O acordo de 1982 na saúde (Sá, 2016, p. 5)
+   documenta a não concretização de artigos internacionais e de novos medicamentos naquele arranjo.
 
 ## O que conferir, e onde está
 
@@ -68,7 +72,7 @@ no histórico. Se um desses arquivos aparecer num pacote que você recebeu, ele 
 | Memorando 2011, R$ 1 milhão previsto, Chamada 66/2013 | `ficha-ppa-2013.md`; `ficha-chamada-cnpq-66-2013.md` |
 | valores, prazos e linhas temáticas da Chamada | `ficha-chamada-cnpq-66-2013.md`; PDF custodiado `chamada-cnpq-66-2013` |
 | a coletânea *Bambus no Brasil* (2017) e o vínculo com o Projeto 04.15.00.008 | `ficha-bambus-no-brasil-2017.md`; PDF custodiado `bambus-no-brasil-2017` |
-| casos com resultado (CBCIN, INPE, Sá) | `ficha-cbcin-2020.md`; `ficha-inpe-historia.md`; `ficha-sa-2016.md` |
+| casos de resultado (CBERS, CBCIN) e o caso sem resultado científico (Sá) | `ficha-cbcin-2020.md`; `ficha-inpe-historia.md`; `ficha-sa-2016.md` |
 | orçamento do CBERS e divisão de trabalho; capacidade experimental do CBCIN; resultado da Chamada | `ficha-becard-2008.md`; `ficha-cbcin-2020.md`; `ficha-resultado-chamada-66-2013.md` |
 | o que o texto diz que não sabe | seções «A medição que falta tem nome» e «O que o corpus autoriza afirmar» |
 | conferência de página das citações | `REGISTRO_CONFERENCIA_ESTADO_DA_ARTE_EM_PROSA.json` + `conferir_citacoes_prosa.py` |
@@ -81,8 +85,9 @@ no histórico. Se um desses arquivos aparecer num pacote que você recebeu, ele 
    a fonte sustenta a afirmação; isso é o que se pede da auditoria.
 3. O texto é de leitura e argumento: não é norma, não é avaliação de impacto e não homologa nada.
 4. O campo `afirmacoes_ancoradas` do front matter é declaração do autor sobre o próprio texto.
-5. Rodada após o parecer R1 (FAIL por consistência das conclusões): os achados F01–F09 foram
-   acatados na v3. O que mudou está em `auditoria_sol_r1/ACATAMENTO_SOL_R1.md`; os defeitos que
+5. Rodada após os pareceres externos R1 (FAIL por consistência das conclusões) e R2 (resíduos de
+   acatamento): F01–F09 foram acatados na v3 e R2-F01–R2-F03 na v4. O que mudou está em
+   `auditoria_sol_r1/ACATAMENTO_SOL_R1.md` e `auditoria_sol_r2/ACATAMENTO_SOL_R2.md`; os defeitos que
    permanecem são os desta lista.
 
 ## Perguntas fechadas
