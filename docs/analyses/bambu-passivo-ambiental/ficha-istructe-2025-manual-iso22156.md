@@ -54,7 +54,7 @@ culms — Structural design*). Os dois objetivos declarados (p. 3):
 
 A5.4.1 (durante o tratamento): "How will the by-products of the treatment process be disposed of safely?" (p. 59)
 
-A5.4.2 (durante a construção): "How will offcuts be safely disposed of? In humanitarian and developing world projects there may be a risk that the treated bamboo will be used as domestic fuel at its end-of-life." (p. 60)
+A5.4.2 (durante a construção): "How will offcuts be safely disposed of? In humanitarian and developing world projects there may be a risk that the treated bamboo will be used as domestic fuel at its end-of-life." (p. 59)
 
 A5.4.3 (durante o uso): "Some treatments can leach out of the bamboo and are not suitable for use where contact with humans, animals or food is possible." (p. 60); "Does the treatment comply with the local volatile organic compounds (VOC) emissions regulations?" (p. 60)
 
@@ -85,7 +85,7 @@ engenharia examinada nesta gaveta que o faz de modo explícito:
 |---|---|---|
 | Escolha do método | ponderar toxicidade residual, lixiviação, combustão e fim de vida | 59 |
 | Tratamento | como os subprodutos serão descartados com segurança; PPE do trabalhador | 59 |
-| Construção | PPE contra poeira; descarte das aparas; risco de queima como combustível doméstico em projetos humanitários e de desenvolvimento | 60 |
+| Construção | PPE contra poeira; descarte das aparas; risco de queima como combustível doméstico em projetos humanitários e de desenvolvimento | 59 |
 | Uso | lixiviação; contato com humanos, animais ou alimento; regras locais de COV | 60 |
 | Fim de vida | reciclagem e compostagem; queima só em incinerador aprovado; risco de queima doméstica em projetos humanitários e em países de renda baixa e média | 60 |
 | Banho e resíduos de boro | "cannot simply be poured into soil, river or sea"; água potável de rio ou poço; venda a agricultores como fertilizante; leitos de junco manejados | 62–63 |
@@ -113,8 +113,9 @@ contra a extração.
 
 - Retoma e encadeia: Kumar et al. (1994, TR3), Liese (1994), Jayanetti e Follett (1998, TR15), Liese e
   Kumar (2003, Compendium — citado como A5.10), Kaminski/Arup (2018, TGN03 — citado como A5.11).
-  Os dois autores, S. Kaminski e L.-F. Lopez, são também autores do caso filipino de Kouyoumji, Heisel e
-  Lopez (2022) — o que dá ao manual um vínculo autoral com a experiência de reforma do descarte.
+  O vínculo autoral com a experiência de reforma do descarte é do coautor L.-F. Lopez (Base Bahay), também
+  signatário do caso filipino de Kouyoumji, Heisel e Lopez (2022). S. Kaminski, coautor do manual, é autor da
+  nota técnica da Arup (TGN03, 2018), citada como A5.11 — não do caso filipino.
 - Na linha do tempo e na matriz: entrada de 2025, cobre A5.4 e A5.7.3, com hash.
 
 ## 8. O que permite e o que não permite afirmar
