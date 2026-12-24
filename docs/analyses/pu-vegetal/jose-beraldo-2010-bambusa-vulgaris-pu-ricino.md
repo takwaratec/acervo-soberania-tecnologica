@@ -80,7 +80,7 @@ compensados e madeira laminada colada (Dias et al. 2004; Campos & Lahr 2004; Jes
 - **Absorção de água (24 h):** 15 (57,58%) < 10 (60,46%) < 5 (79,06%) (p. 263).
 - **Tração perpendicular:** 5 (0,27) < 15 (0,33) < 10 (0,40) MPa; o ensaio falhou em parte por
   perda de aderência à placa metálica (p. 263-264).
-- Conclusão (e) literal: «Los tableros con resina a base de aceite de ricino no alcanzaron los
+- Conclusão (d) literal: «Los tableros con resina a base de aceite de ricino no alcanzaron los
   valores mínimos exigidos en la norma NBR 14810 (ABNT, 2002a, 2002b, 2002c) y de este modo las
   aplicaciones para los tableros son restringidas a la mueblería y a los ambientes protegidos de
   las intemperies» (p. 265).
