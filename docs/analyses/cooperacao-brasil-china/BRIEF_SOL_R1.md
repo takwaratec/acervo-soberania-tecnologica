@@ -24,19 +24,22 @@ a minha tese passe.
 
 `docs/analyses/cooperacao-brasil-china/estado-da-arte-em-prosa.md` — estado da arte em prosa v2,
 12 seções de argumento, 13 obras citadas; sha256 no manifesto. Só ele é objeto.
-A versão de leitura é derivada: `docs/analyses/cooperacao-brasil-china/estado-da-arte-em-prosa.html`,
+Há duas derivadas de leitura do mesmo `.md`, nenhuma delas objeto: `estado-da-arte-em-prosa.html`,
 gerada por `scripts/gera_v5_html_standalone.py` (rodar dentro do diretório regera o mesmo HTML e
-imprime o sha256 do fonte no rodapé).
+imprime o sha256 do fonte no rodapé), e a leitura no protocolo do Almanakê (E1–E8)
+`estado-da-arte-em-prosa-ALMANAKE.html`, gerada por `gerar_html_almanake.py`, para revisão humana.
 
 ## O par vigente (leia este, e só este)
 
-- `AUDITORIA_SOL_COOPERACAO-BRASIL-CHINA_MANIFEST_R1_c9277983.json` (alvo `c9277983`)
-- `AUDITORIA_SOL_COOPERACAO-BRASIL-CHINA_HASHES_RESPONSE_R1_c9277983.json`
+- `AUDITORIA_SOL_COOPERACAO-BRASIL-CHINA_MANIFEST_R1_10419004.json` (alvo `10419004`)
+- `AUDITORIA_SOL_COOPERACAO-BRASIL-CHINA_HASHES_RESPONSE_R1_10419004.json`
 
-Os pares dos alvos `c002d621` e `958807e9` foram eliminados em 2026-12-24, com ato registrado em
-`governanca/ELIMINACOES.json` (sha256 e bytes de cada arquivo eliminado). Eram rodadas superadas da
-mesma frente; o conteúdo auditado é o mesmo, prosa v2. Os commits `c002d621` e `958807e9` continuam no
-histórico. Se algum desses dois arquivos aparecer num pacote que você recebeu, ele veio de cópia antiga.
+Par re-selado em 2026-12-24 depois de a leitura no protocolo do Almanakê (E1–E8) entrar no pacote —
+34 fontes (13 PDFs custodiados, 14 fichas R4, a prosa v2 e os derivados e instrumentos). Os pares dos
+alvos `c002d621`, `958807e9` e `c9277983` foram eliminados em 2026-12-24, com ato registrado em
+`governanca/ELIMINACOES.json` (sha256 e bytes de cada arquivo eliminado). O conteúdo auditado é o mesmo,
+prosa v2; os commits antigos continuam no histórico. Se um desses arquivos aparecer num pacote que você
+recebeu, ele veio de cópia antiga.
 
 ## A tese em quatro frases (é isto que você testa)
 
