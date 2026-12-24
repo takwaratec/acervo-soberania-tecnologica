@@ -56,7 +56,7 @@ Os demais autores entram no ponto em que aparecem, com identificação breve, po
 
 ## O espanto de Montaigne, e por que ele abre este texto
 
-Montaigne escreve no fim do século XVI, e a frase que abre o ensaio 30 é um deslocamento de método. Ele diz que não encontra nada de bárbaro e selvagem naquela nação, «excepting, that every one gives the title of barbarism to everything that is not in use in his own country» (MONTAIGNE, 1580, ensaio 30). Nós não temos outro nível de verdade e razão além do exemplo e da ideia dos costumes do lugar em que vivemos (MONTAIGNE, 1580, ensaio 30).
+Montaigne escreve no fim do século XVI, e a frase que abre o ensaio 30 é um deslocamento de método. Ele diz que não encontra nada de bárbaro e selvagem naquela nação — os tupinambás do Brasil —, «excepting, that every one gives the title of barbarism to everything that is not in use in his own country» (MONTAIGNE, 1580, ensaio 30). Nós não temos outro nível de verdade e razão além do exemplo e da ideia dos costumes do lugar em que vivemos (MONTAIGNE, 1580, ensaio 30).
 
 Essa frase faz três coisas que este texto usa o tempo inteiro. Desloca o observador, mostrando que a régua é local. Institui a comparação como método, e não como curiosidade. E entrega o argumento que a modernização brasileira vai repetir sem citar, o de que o padrão de civilização de quem chega é tomado como medida de quem já estava.
 
