@@ -19,9 +19,10 @@ caminho no historico, nunca por mensagem de commit.
 
 | alvo (commit de conteudo) | sha256 do manifesto | sha256 da resposta | data | commit onde o par vive |
 |---|---|---|---|---|
-| `1acb0ce2` | `6d98977f78f2f915…` | `64c4ecbd5b93bdfd…` | 2026-12-23T23:14:51Z | `(este commit)` |
+| `1acb0ce2` | `6d98977f78f2f915…` | `64c4ecbd5b93bdfd…` | 2026-12-23T23:14:51Z | `f6506bb2` |
+| `72ab15aa` | `caef869ed5f9c881…` | `a81a60f8f5627eea…` | 2026-12-24T03:10:00Z | `(este commit)` |
 
 O ultimo selo entra marcado `(este commit)`: o commit nao pode nomear a si mesmo. A regeneracao seguinte
 substitui a marca pelo hash real.
 
-Total de selos indexados: **1**. Orfaos: **0**.
+Total de selos indexados: **2**. Orfaos: **0**.
