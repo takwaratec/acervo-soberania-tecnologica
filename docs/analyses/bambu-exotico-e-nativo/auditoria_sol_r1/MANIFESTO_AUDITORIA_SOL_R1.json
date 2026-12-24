@@ -7,15 +7,15 @@
  "objeto": {
   "arquivo": "docs/analyses/bambu-exotico-e-nativo/estado-da-arte.md",
   "copia_no_pacote": "material/PUBLICADO_prosa.md",
-  "sha256": "cf9b2102cd049c6a4df87e5a2060552bae5c0395e0e48723b0a0df0ed6f786bd",
-  "bytes": 43070,
+  "sha256": "d009d3b76f7d5622e2e2cd8b598c291e0253558f5b6cb9837be81b4240677b9e",
+  "bytes": 44035,
   "e_o_objeto": true
  },
  "derivado": {
   "arquivo": "docs/analyses/bambu-exotico-e-nativo/estado-da-arte.html",
   "copia_no_pacote": "material/PUBLICADO_leitura.html",
-  "sha256": "e0d41e32aa26419a9fdcd3fabe78680183008399b6c89f22afc7cbb24600a455",
-  "bytes": 51695,
+  "sha256": "9c8fe95333b348042d1fbd614f70d1164e462e8989fb1d107e65e87a7a782636",
+  "bytes": 52930,
   "e_o_objeto": false
  },
  "material_de_consulta": [
@@ -41,13 +41,13 @@
   },
   {
    "arquivo": "material/PUBLICADO_leitura.html",
-   "bytes": 51695,
-   "sha256": "e0d41e32aa26419a9fdcd3fabe78680183008399b6c89f22afc7cbb24600a455"
+   "bytes": 52930,
+   "sha256": "9c8fe95333b348042d1fbd614f70d1164e462e8989fb1d107e65e87a7a782636"
   },
   {
    "arquivo": "material/PUBLICADO_prosa.md",
-   "bytes": 43070,
-   "sha256": "cf9b2102cd049c6a4df87e5a2060552bae5c0395e0e48723b0a0df0ed6f786bd"
+   "bytes": 44035,
+   "sha256": "d009d3b76f7d5622e2e2cd8b598c291e0253558f5b6cb9837be81b4240677b9e"
   },
   {
    "arquivo": "material/conferir_pagina_custodiada_20261218.py",
@@ -101,8 +101,8 @@
   },
   {
    "arquivo": "material/fichas/holambra.md",
-   "bytes": 3159,
-   "sha256": "b65eacf955a51bfe4f3188e767bb17e2ea6cc603e73e2cea5fa3495ee0284d26"
+   "bytes": 4441,
+   "sha256": "10c9be9d5fa7b94aad0833a5a2c25551df40809a8729ae1e0fdd6defcd447b23"
   },
   {
    "arquivo": "material/fichas/iap-pr-portaria-59-2015-execucao.md",
@@ -121,8 +121,8 @@
   },
   {
    "arquivo": "material/fichas/icmbio-lista-eei-uc-federais-2025-xlsx.md",
-   "bytes": 5817,
-   "sha256": "8ee36d90864268dbef721040a70b293a3d468f34042a558acf2726419ce7ea0d"
+   "bytes": 6199,
+   "sha256": "f7fd2cc36e4c683f15da0feb687fff579358fa0ff04cf5b0dc8342a07c9448d6"
   },
   {
    "arquivo": "material/fichas/icmbio-pagina-manejo-eei-2026.md",

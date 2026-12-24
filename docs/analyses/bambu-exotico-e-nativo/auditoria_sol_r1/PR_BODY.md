@@ -24,9 +24,9 @@ consome — brief, manifesto, fichas e manifestos das fontes web.
 |---|---|
 | arquivo | `docs/analyses/bambu-exotico-e-nativo/estado-da-arte.md` |
 | cópia no pacote | `auditoria_sol_r1/material/PUBLICADO_prosa.md` |
-| sha256 | `cf9b2102cd049c6a…` |
-| bytes | 43.070 |
-| escopo | 11 seções, 36 entradas de bibliografia, 7.065 palavras |
+| sha256 | `d009d3b76f7d5622…` |
+| bytes | 44.035 |
+| escopo | 11 seções, 33 entradas de bibliografia, 7.208 palavras |
 
 ## O que o Sol tem de testar
 
