@@ -7,15 +7,15 @@
  "objeto": {
   "arquivo": "docs/analyses/bambu-exotico-e-nativo/estado-da-arte.md",
   "copia_no_pacote": "material/PUBLICADO_prosa.md",
-  "sha256": "d009d3b76f7d5622e2e2cd8b598c291e0253558f5b6cb9837be81b4240677b9e",
-  "bytes": 44035,
+  "sha256": "7b9e59cf24988d6421d5323f5ebae77c1d39260ab5ff92e0f963cc9ec9b00efc",
+  "bytes": 44874,
   "e_o_objeto": true
  },
  "derivado": {
   "arquivo": "docs/analyses/bambu-exotico-e-nativo/estado-da-arte.html",
   "copia_no_pacote": "material/PUBLICADO_leitura.html",
-  "sha256": "9c8fe95333b348042d1fbd614f70d1164e462e8989fb1d107e65e87a7a782636",
-  "bytes": 52930,
+  "sha256": "2381126ed25487151a06cd2068a585559682ee6464a7da1bebbb9169292529b9",
+  "bytes": 53904,
   "e_o_objeto": false
  },
  "material_de_consulta": [
