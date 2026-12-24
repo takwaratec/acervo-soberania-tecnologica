@@ -141,6 +141,28 @@
    "autorizacao": "Acatamento do parecer Sol R1 (F01–F09) e re-selagem da frente, 2026-12-24",
    "por": "FABIO_SOBERANO",
    "substituto": "docs/analyses/cooperacao-brasil-china/AUDITORIA_SOL_COOPERACAO-BRASIL-CHINA_MANIFEST_R1_dbb3bd7f.json"
+  },
+  {
+   "slug": "auditoria-sol-coop-dbb3bd7f-manifest",
+   "caminho": "docs/analyses/cooperacao-brasil-china/AUDITORIA_SOL_COOPERACAO-BRASIL-CHINA_MANIFEST_R1_dbb3bd7f.json",
+   "sha256": "4b462e4e6982be6c84050c2d582400e2db65257cd75a9c93139a9bb1d46a49aa",
+   "bytes": 29104,
+   "data": "2026-12-24",
+   "motivo": "par de selos SUPERADO: o segundo parecer Sol (R2) pediu correcao terminal localizada (R2-F01–R2-F03); a v4 acatou e tem selo novo sobre 2634840b; um so par vigente — o nome do arquivo carrega o alvo.",
+   "autorizacao": "Acatamento dos residuos R2-F01–R2-F03 do segundo parecer Sol e re-selagem da frente, 2026-12-24",
+   "por": "FABIO_SOBERANO",
+   "substituto": "docs/analyses/cooperacao-brasil-china/AUDITORIA_SOL_COOPERACAO-BRASIL-CHINA_MANIFEST_R1_2634840b.json"
+  },
+  {
+   "slug": "auditoria-sol-coop-dbb3bd7f-hashes",
+   "caminho": "docs/analyses/cooperacao-brasil-china/AUDITORIA_SOL_COOPERACAO-BRASIL-CHINA_HASHES_RESPONSE_R1_dbb3bd7f.json",
+   "sha256": "9adfe4ff0b12b976570164e34090dc3b018e3128aad2b08b0c05ea09d212d9bf",
+   "bytes": 10401,
+   "data": "2026-12-24",
+   "motivo": "resposta de hashes do par de selos SUPERADO (alvo dbb3bd7f): a prosa v4, que acata os residuos R2-F01–R2-F03, tem par novo sobre 2634840b.",
+   "autorizacao": "Acatamento dos residuos R2-F01–R2-F03 do segundo parecer Sol e re-selagem da frente, 2026-12-24",
+   "por": "FABIO_SOBERANO",
+   "substituto": "docs/analyses/cooperacao-brasil-china/AUDITORIA_SOL_COOPERACAO-BRASIL-CHINA_MANIFEST_R1_2634840b.json"
   }
  ]
 }
