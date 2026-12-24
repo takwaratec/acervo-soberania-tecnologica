@@ -14,16 +14,16 @@ Gaveta da frente `BAMBU-PLASTICO`, aberta no ledger R4 em 23 de dezembro de 2026
 assunto vivia como tópico da peça de orientação ao decreto e como porta `P2` da frente `BAMBU-POLITICA`.
 
 > **Estado.** Gaveta aberta em 23/12/2026. O lote de abertura fechou a custódia do tópico P2 (17 arquivos,
-> 13 fontes; [`CUSTODIA_P2_20261223.md`](CUSTODIA_P2_20261223.md)) e produziu 10 fichas, todas
+> 13 fontes; [`CUSTODIA_P2_20261223.md`](CUSTODIA_P2_20261223.md)) e produziu 12 fichas, todas
 > `em-revisao-documental`. O ponto de partida é o que a frente `BAMBU-POLITICA` já publicou — a porta P2
 > ([`../mercado-e-atores/plastico-de-bambu-p2.md`](../mercado-e-atores/plastico-de-bambu-p2.md), revisão de
 > 15/12/2026) e a seção «Plástico de bambu, o que a fonte aberta fecha» da peça de orientação ao decreto
 > (versão 3, 16/12/2026) —, lido como evidência herdada e medido contra as capturas do lote de abertura
 > ([`CUSTODIA_P2_20261223.md`](CUSTODIA_P2_20261223.md)).
 
-## Fontes custodiadas e fichas (lote de abertura, 23/12/2026)
+## Fontes custodiadas e fichas (lote de abertura + aprofundamento, 23/12/2026)
 
-Custódia: [`CUSTODIA_P2_20261223.md`](CUSTODIA_P2_20261223.md) — 17 arquivos, 13 fontes, sha256 17/17 (18 linhas no manifesto, com o registro).
+Custódia: [`CUSTODIA_P2_20261223.md`](CUSTODIA_P2_20261223.md) — 26 arquivos capturados (15 fontes P2 + 7 de aprofundamento), sha256 26/26 (27 linhas no manifesto, com o registro).
 
 | ficha | fonte | o que fixa |
 |---|---|---|
@@ -37,6 +37,8 @@ Custódia: [`CUSTODIA_P2_20261223.md`](CUSTODIA_P2_20261223.md) — 17 arquivos,
 | [`ficha-gb-18580-2025.md`](ficha-gb-18580-2025.md) | GB 18580-2025, ficha oficial | publicada 30/05/2025, em vigor 01/06/2026; corpo pago, não lido |
 | [`ficha-lgl-bayern-2018-bambu.md`](ficha-lgl-bayern-2018-bambu.md) | LGL Bayern, 2018 | 3/20 (15%) acima do limite (333/266/191 mg/kg), recall |
 | [`ficha-comex-4ncm-2020-2025.md`](ficha-comex-4ncm-2020-2025.md) | Comex Stat, 2020–2025 | US$ 18,24 mi importados em 2025; 48236100 5,3× em 5 anos |
+| [`ficha-aesan-2021-plasticos-bambu.md`](ficha-aesan-2021-plasticos-bambu.md) | AESAN (Espanha), 2021 | carga vegetal não autorizada: não conforme, não comercializável; alegações podem violar 1935/2004 |
+| [`ficha-fsa-uk-2024-bambu-plastico.md`](ficha-fsa-uk-2024-bambu-plastico.md) | FSA (Reino Unido), 2024 | mistura plástico+bambu; libera formaldeído/melamina; não reciclável |
 
 O que ficou sem custódia está declarado em [`CUSTODIA_P2_20261223.md`](CUSTODIA_P2_20261223.md): corpo da
 GB 18580-2025 (pago), parecer da EFSA sobre FCM 96, nota FCM de 2019 (substituída) e o

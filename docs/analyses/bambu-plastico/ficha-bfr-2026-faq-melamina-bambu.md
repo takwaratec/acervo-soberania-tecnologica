@@ -14,7 +14,7 @@ estado_documental: em-revisao-documental
 homologacao_automatica: false
 versao: 1
 data_revisao: 2026-12-23
-responsavel_curadoria: Fabio F. Resck
+responsavel_curadoria: Fabio Takwara
 assistencia_documental: "agente de IA, sujeito a revisao humana"
 gaveta: bambu-plastico
 frente: BAMBU-PLASTICO
@@ -116,6 +116,6 @@ mercado (produtos saíram do mercado) que a P2 não trazia.
 
 ## Autoria, assistência e responsabilidade
 
-Curadoria assinada por Fábio F. Resck. A IA leu a extração integral (7 páginas), estruturou a ficha,
+Curadoria assinada por Fabio Takwara. A IA leu a extração integral (7 páginas), estruturou a ficha,
 transcreveu as citações e conferiu o locator. A seleção interpretativa e a responsabilidade pela versão
 publicada permanecem com o autor. Nenhuma homologação foi dada.

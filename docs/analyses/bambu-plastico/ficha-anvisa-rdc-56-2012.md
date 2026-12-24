@@ -12,7 +12,7 @@ estado_documental: em-revisao-documental
 homologacao_automatica: false
 versao: 1
 data_revisao: 2026-12-23
-responsavel_curadoria: Fabio F. Resck
+responsavel_curadoria: Fabio Takwara
 assistencia_documental: "agente de IA, sujeito a revisao humana"
 gaveta: bambu-plastico
 frente: BAMBU-PLASTICO
@@ -85,5 +85,5 @@ Fonte P2-08; é a lista que a P2 e a Q&A da ANVISA nomeiam como base dos limites
 
 ## Autoria, assistência e responsabilidade
 
-Curadoria assinada por Fábio F. Resck. A IA leu a extração integral, estruturou a ficha e conferiu as
+Curadoria assinada por Fabio Takwara. A IA leu a extração integral, estruturou a ficha e conferiu as
 citações. Nenhuma homologação foi dada.

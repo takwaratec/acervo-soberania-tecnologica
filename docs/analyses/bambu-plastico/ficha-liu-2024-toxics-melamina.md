@@ -20,7 +20,7 @@ estado_documental: em-revisao-documental
 homologacao_automatica: false
 versao: 1
 data_revisao: 2026-12-23
-responsavel_curadoria: Fabio F. Resck
+responsavel_curadoria: Fabio Takwara
 assistencia_documental: "agente de IA, sujeito a revisao humana"
 gaveta: bambu-plastico
 frente: BAMBU-PLASTICO
@@ -102,6 +102,6 @@ Fonte P2-06; a porta P2 cita 46 peças (24 tigelas e 22 copos), 35,90% vs 2,33% 
 
 ## Autoria, assistência e responsabilidade
 
-Curadoria assinada por Fábio F. Resck. A IA leu a extração integral (15 páginas), estruturou a ficha,
+Curadoria assinada por Fabio Takwara. A IA leu a extração integral (15 páginas), estruturou a ficha,
 transcreveu as citações e conferiu o locator. A responsabilidade pela versão publicada permanece com o
 autor. Nenhuma homologação foi dada.
