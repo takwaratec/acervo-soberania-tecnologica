@@ -1,12 +1,12 @@
 {
  "frente": "bambu-passivo-ambiental",
  "pasta": "docs/analyses/bambu-passivo-ambiental",
- "manifest_id": "BAMBU-PASSIVO-AMBIENTAL-AUDITORIA-EXTERNA-20261223-R4",
- "autoridade": "FABIO (soberano) — pedido de preparar o pacote de auditoria externa (Sol) em 2026-12-23",
+ "manifest_id": "BAMBU-PASSIVO-AMBIENTAL-AUDITORIA-EXTERNA-20261224-R5-FINAL",
+ "autoridade": "FABIO (soberano) — pedido de preparar o pacote final de auditoria externa (Sol) em 2026-12-24, encerrando a curadoria da frente",
  "alvo_branch": "hermes/bambu-passivo-valorizacao-r1-20261224",
  "aviso_de_leitura": "Este arquivo descreve o alvo_commit e vale apenas para ele; o nome do arquivo carrega o alvo por isso. O manifesto NAO existe dentro do proprio alvo_commit: foi publicado depois, no commit de empacotamento. Localize-o por `git log --all --format=%h -- docs/analyses/bambu-passivo-ambiental/AUDITORIA_SOL_BAMBU-PASSIVO-AMBIENTAL_MANIFEST_R1_<alvo>.json`. Nao ha ponteiro em ops/command-center/auditoria-atual/: a entrada do pacote e este manifesto, ao lado da resposta de hashes e do indice SELOS.md da gaveta.",
  "o_que_esta_auditoria_e": "CONTEUDO e FIDELIDADE A FONTE do estado da arte em prosa, das fichas da frente e da edicao de leitura em HTML. Nao e auditoria de runtime, de codigo, de governanca ou de autoridade. Os PDFs primarios sao de terceiros e nao estao no repositorio publico: estao em custodia privada, com sha256 declarado.",
- "pedido_do_soberano": "O soberano pediu, em 2026-12-23, o pacote de auditoria externa (Sol) da frente BAMBU-PASSIVO-AMBIENTAL, sobre o passivo quimico e a responsabilidade ambiental da preservacao do bambu.",
+ "pedido_do_soberano": "O soberano pediu, em 2026-12-24, o pacote final de auditoria externa (Sol) da frente BAMBU-PASSIVO-AMBIENTAL — o estado da arte, as 16 fichas e a edicao de leitura sobre o passivo quimico e a responsabilidade ambiental da preservacao do bambu, incluindo o lote de valorizacao de residuos em compostos com PU vegetal — para finalizar a frente.",
  "objeto": {
   "estado_da_arte": "docs/analyses/bambu-passivo-ambiental/estado-da-arte-passivo-bambu.md",
   "edicao_de_leitura_md": "docs/analyses/bambu-passivo-ambiental/LEITURA_estado-da-arte-passivo-ambiental.md",
@@ -22,10 +22,10 @@
   "fichas": "todas em em-revisao-documental; nenhuma homologada; homologacao e ato do soberano",
   "estado_da_arte": "em prosa: uma versao de trabalho e uma edicao de leitor; ambas em em-revisao-documental",
   "homologacao_automatica": false,
-  "auditoria_interna": "houve auditoria interna adversarial (Teco, leitura apenas), em tres rodadas: a primeira reprovou por defeitos de conferencia, corrigidos; a segunda aprovou com uma ressalva, acatada; a terceira (R3, 2026-12-24) aprovou com ressalvas de nivel BAIXO (notas, sem defeito de conteudo). O parecer interno nao homologa conteudo.",
+  "auditoria_interna": "houve auditoria interna adversarial (Teco, leitura apenas), em tres rodadas: a primeira reprovou por defeitos de conferencia, corrigidos; a segunda aprovou com uma ressalva, acatada; a terceira (R3, 2026-12-24) aprovou com ressalvas de nivel BAIXO (notas, sem defeito de conteudo). O lote de valorizacao (V01-V04) e posterior e nao teve rodada Teco propria. O parecer interno nao homologa conteudo.",
   "o_que_a_homologacao_interna_NAO_e": "Nao e homologacao cientifica por par, nao e homologacao regulatoria e nao substitui esta auditoria."
  },
- "pergunta": "As afirmacoes do estado da arte, das fichas e da edicao de leitura sao fielmente sustentadas pelas fontes custodiadas neste pacote, e o que nao esta medido esta declarado como tal?",
+ "pergunta": "As afirmacoes do estado da arte, das 16 fichas e da edicao de leitura sao fielmente sustentadas pelas fontes custodiadas neste pacote (35 fontes: 16 fichas no repositorio e 19 PDFs em custodia privada), e o que nao esta medido esta declarado como tal?",
  "parte_1_perguntas": [
   {
    "id": "Q1",
@@ -86,7 +86,8 @@
   "Os PDFs primarios sao de terceiros e nao estao no repositorio publico: estao em custodia privada, com sha256 declarado. A ausencia do PDF no repositorio deve ser lida como ausencia de acesso, nao como ausencia de pesquisa.",
   "Nenhuma ficha esta homologada. Sua aprovacao nao homologa: ela confirma ou refuta fidelidade a fonte.",
   "A edicao de leitura omite de proposito o vocabulario de custodia e de governanca; a verificacao dela se faz contra as fichas e as obras, nao contra o vocabulario.",
-  "Obras do mesmo tema custodiadas em docs/analyses/bambu-tratamento existem e nao fazem parte deste pacote."
+  "O lote de valorizacao de residuos (V01-V04) entrou depois das rodadas Teco; o parecer Teco R3 cobre o objeto d9bb8cfa (F1-F9). Nao ha parecer interno proprio para V01-V04.",
+  "Os curtos-textos publicos da WBO (anuncios de Sumatra e Veneza) nao estao nas extracoes custodiadas; a verificacao deles e contra pagina publica, nao contra PDF."
  ],
  "nao_homologa": [
   "a correcao cientifica das fichas",
@@ -101,17 +102,19 @@
   "Para cada citacao, abra a ficha correspondente em docs/analyses/bambu-passivo-ambiental/ e confira a pagina contra o PDF no caminho_privado.",
   "Confira a matriz em docs/analyses/bambu-passivo-ambiental/MATRIZ_CONTINUIDADE_LOTE0_20261223.csv contra as fichas.",
   "Confira a custodia em docs/analyses/bambu-passivo-ambiental/CUSTODIA_LOTE0_20261223.json contra os sha256 do bloco fontes.",
-  "Rode o gerador da edicao de leitura: python3 docs/analyses/bambu-passivo-ambiental/gerar_leitura_passivo_ambiental.py"
+  "Rode o gerador da edicao de leitura: python3 docs/analyses/bambu-passivo-ambiental/gerar_leitura_passivo_ambiental.py",
+  "Leia o pedido de valorizacao em docs/analyses/bambu-passivo-ambiental/QUADRO_COMPARATIVO_VALORIZACAO_PU_VEGETAL_20261224.csv e as fichas V01-V04.",
+  "Confira a custodia R4 em CUSTODIA_R4_20261224.json e o mapa de custodia privada em MAPA_CUSTODIA_SOL_R4_5f582296.md."
  ],
  "nao_medido_declarado": {
   "aviso": "Esta secao existe para que o limite seja declarado, nao descoberto. Auditor que descobre o limite sozinho conclui reprovacao; auditor que recebe o limite escrito pode julgar o que importa.",
   "citacoes": "O placar da auditoria interna esta em docs/analyses/bambu-passivo-ambiental/auditoria_interna_teco/ e mede citacao contra a extracao de texto, nao contra a imagem da pagina.",
   "o_que_o_registro_mede_e_o_que_nao_mede": "O registro interno mede se o bloco citado existe na extracao textual. Ele NAO mede se a fonte sustenta a afirmacao, nem confere a imagem da pagina.",
-  "obras_nao_obtidas": "Ha itens declarados como pendencia de aquisicao em docs/analyses/bambu-passivo-ambiental/PENDENCIAS_AQUISICAO_20261223.json; a tese pode mudar quando eles entrarem.",
-  "obras_de_outra_gaveta": "Obras do mesmo tema custodiadas em docs/analyses/bambu-tratamento nao entram neste pacote.",
+  "obras_nao_obtidas": "Ha itens declarados como pendencia de aquisicao em PENDENCIAS_AQUISICAO_20261223.json, PENDENCIAS_AQUISICAO_R3_20261223.json e PENDENCIAS_VALORIZACAO_20261224.json; a tese pode mudar quando eles entrarem.",
+  "obras_de_outra_gaveta": "Obras do mesmo tema custodiadas em docs/analyses/bambu-tratamento e docs/analyses/pu-vegetal nao entram neste pacote; a sobreposicao com pu-vegetal esta em HANDOFF_PU-VEGETAL_20261224.md.",
   "data_atribuida": "O relato filipino (Kouyoumji, Heisel e Lopez, 2022) e o curriculo indiano (2025) tem data atribuida por metadado ou por revisao impressa, nao por pagina de rosto."
  },
- "como_ler": "Este arquivo descreve o alvo_commit acima e vale apenas para ele. A entrada do pacote e este manifesto, ao lado da resposta de hashes (AUDITORIA_SOL_BAMBU-PASSIVO-AMBIENTAL_HASHES_RESPONSE_R1_<alvo>.json) e do indice SELOS.md da gaveta.",
+ "como_ler": "Este arquivo descreve o alvo_commit acima e vale apenas para ele. A entrada do pacote e este manifesto, ao lado da resposta de hashes (AUDITORIA_SOL_BAMBU-PASSIVO-AMBIENTAL_HASHES_RESPONSE_R1_<alvo>.json, do pacote final) e do indice SELOS.md da gaveta.",
  "o_que_conta_como_fonte": "obra cientifica, normativa ou tecnica referenciada pelo texto do estado da arte, pelas fichas ou pela edicao de leitura",
  "o_que_nao_conta": [
   "extrato textual (derivado da obra)",
