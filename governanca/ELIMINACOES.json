@@ -97,6 +97,28 @@
    "autorizacao": "autorizacao do soberano em 2026-12-24, DM: 'Resolver os tres pares de selo com o PR e remover a branch remota'",
    "por": "FABIO_SOBERANO",
    "substituto": "docs/analyses/cooperacao-brasil-china/AUDITORIA_SOL_COOPERACAO-BRASIL-CHINA_MANIFEST_R1_c9277983.json"
+  },
+  {
+   "slug": "auditoria-sol-coop-c9277983-manifest",
+   "caminho": "docs/analyses/cooperacao-brasil-china/AUDITORIA_SOL_COOPERACAO-BRASIL-CHINA_MANIFEST_R1_c9277983.json",
+   "sha256": "eee86cc7f9917dcdeb724ebd697e42a1f806b69b3e5a500819fc89229bee2e22",
+   "bytes": 27090,
+   "data": "2026-12-24",
+   "motivo": "par de selos SUPERADO: re-selagem da frente sobre 10419004 depois de a leitura no protocolo do Almanake entrar no pacote (34 fontes). O conteudo auditado nao muda (prosa v2); um so par vigente — o nome do arquivo carrega o alvo.",
+   "autorizacao": "DM do soberano em 2026-12-24: 'Re selar'",
+   "por": "FABIO_SOBERANO",
+   "substituto": "docs/analyses/cooperacao-brasil-china/AUDITORIA_SOL_COOPERACAO-BRASIL-CHINA_MANIFEST_R1_10419004.json"
+  },
+  {
+   "slug": "auditoria-sol-coop-c9277983-hashes",
+   "caminho": "docs/analyses/cooperacao-brasil-china/AUDITORIA_SOL_COOPERACAO-BRASIL-CHINA_HASHES_RESPONSE_R1_c9277983.json",
+   "sha256": "f3d4b14ae440158526778d829a3a7ff316e9a1c577a095ad33f372a4883862d2",
+   "bytes": 9330,
+   "data": "2026-12-24",
+   "motivo": "resposta de hashes do par de selos SUPERADO: re-selagem da frente sobre 10419004 depois de a leitura no protocolo do Almanake entrar no pacote (34 fontes). O conteudo auditado nao muda (prosa v2); o par vigente e o do alvo 10419004.",
+   "autorizacao": "DM do soberano em 2026-12-24: 'Re selar'",
+   "por": "FABIO_SOBERANO",
+   "substituto": "docs/analyses/cooperacao-brasil-china/AUDITORIA_SOL_COOPERACAO-BRASIL-CHINA_MANIFEST_R1_10419004.json"
   }
  ]
 }
