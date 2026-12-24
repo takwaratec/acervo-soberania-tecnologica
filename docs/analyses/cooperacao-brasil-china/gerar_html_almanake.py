@@ -54,7 +54,7 @@ a{color:var(--destaque);}
 .lead{font-size:1.04rem;color:#333;}
 .cit{color:var(--suave);}
 .chips{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--suave);margin:0 0 2.2rem;padding-bottom:1rem;border-bottom:1px solid var(--linha);white-space:normal;}
-.chips span{display:inline;margin-right:14px;white-space:nowrap;}
+.chips span{display:inline-block;margin-right:14px;}
 .chips .alerta{color:#8a3d1e;font-weight:700;}
 .nota{background:#fff;border-left:3px solid var(--destaque);padding:12px 16px;margin:0 0 1.6rem;font-size:.95rem;}
 .fontes{column-span:all;margin-top:40px;border-top:3px double var(--tinta);padding-top:18px;}
@@ -114,6 +114,7 @@ def render_body(corpo: str) -> tuple[str, list]:
     i = 0
     n = len(linhas)
     sec_atual = 0
+    lead_usado = False
     while i < n:
         s = linhas[i].strip()
         if not s:
@@ -128,7 +129,7 @@ def render_body(corpo: str) -> tuple[str, list]:
             if sem_acento(titulo).lower().startswith("referencias"):
                 sid = "referencias"
                 sec_atual += 1
-                out.append(f'<h1 id="{sid}">{inline(titulo)}</h1>')
+                out.append(f'<h2 id="{sid}" class="secao">{inline(titulo)}</h2>')
                 nav.append((1, sid, titulo))
                 i += 1
                 # lista numerada
@@ -137,7 +138,7 @@ def render_body(corpo: str) -> tuple[str, list]:
                     if linhas[i].strip():
                         itens.append(linhas[i].strip())
                     i += 1
-                out.append('<div class="fontes"><h2>Referências</h2><ol>')
+                out.append('<div class="fontes"><ol>')
                 for it in itens:
                     t = re.sub(r"^\d+\.\s*", "", it)
                     out.append(f"<li>{inline(t)}</li>")
@@ -166,7 +167,9 @@ def render_body(corpo: str) -> tuple[str, list]:
             buf.append(linhas[i].strip())
             i += 1
         par = " ".join(buf)
-        classe = ' class="lead"' if not out else ""
+        classe = ' class="lead"' if (not lead_usado and len(par) >= 120) else ""
+        if classe:
+            lead_usado = True
         out.append(f"<p{classe}>{inline(par)}</p>")
     return "\n".join(out), nav
 
