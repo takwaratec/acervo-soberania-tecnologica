@@ -70,12 +70,27 @@ Entraram na gaveta, ainda em revisão documental:
   — é a resenha da FAO de *Paragons of forest management in Central Africa* (Unasylva 214/215, 2003);
   foi renomeado e a pendência da resenha do Compendium ficou registrada.
 
+## Estado da R2 (2026-12-23)
+
+Substituição da prosa do estado da arte e da edição de leitura pelas redações candidatas R2
+(`Síntese Curatorial Baseada em Evidências`), que incorporam a linha do tempo probatória de
+1951 a 2026 e a genealogia Liese–INBAR–EBF–extensão rural–WBO:
+
+- [`estado-da-arte-passivo-bambu.md`](estado-da-arte-passivo-bambu.md) — versão 2, com a
+  cronologia marcada por tipo de evidência (B, D, F, E, P), mapa de confiança e agenda científica.
+- [`LEITURA_estado-da-arte-passivo-ambiental.md`](LEITURA_estado-da-arte-passivo-ambiental.md) e
+  o HTML derivado, regerado pelo mesmo gerador (que passou a converter os links do markdown e
+  teve o gate de conteúdo ajustado: o texto R2 cita o Acervo, as fichas e permalinks).
+- `MATRIZ_CONTINUIDADE_LOTE0_20261223.csv` cresceu de 17 para 36 linhas (antecedentes 1959–2003 e
+  itens pendentes); `PENDENCIAS_AQUISICAO_20261223.json` passou a 20 itens, com a resenha da FAO de
+  p. 82 localizada e custodiada.
+- Nota de conferência: [`NOTA_R2_CONFERENCIA_20261223.md`](NOTA_R2_CONFERENCIA_20261223.md).
+
 ## O que ainda não existe
 
-Linha do tempo probatória e dossiê WBO (portal e listas de acreditados) ainda não foram escritos. As
-aquisições pendentes (INBAR 2022, UNIDO/KEFRI BamCraft, Bamboo U, Kaminski 2022, van der Lugt e King,
-Arup 2018, INBAR TR22, EBF 2003/2005, INBAR TR20, bloco Liese 1959–2015, resenha FAO do Compendium)
-estão em [`PENDENCIAS_AQUISICAO_20261223.json`](PENDENCIAS_AQUISICAO_20261223.json). Nada é homologado:
+O dossiê WBO (portal e listas de acreditados) e a conferência página por página dos novos
+originais de 1959–2003 ainda não foram feitos. As aquisições pendentes estão em
+[`PENDENCIAS_AQUISICAO_20261223.json`](PENDENCIAS_AQUISICAO_20261223.json). Nada é homologado:
 o estado documental de todos os arquivos é em-revisão-documental.
 
 ## Regra de leitura

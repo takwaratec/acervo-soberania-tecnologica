@@ -1,132 +1,172 @@
 ---
 schema: ACERVO_ESTADO_DA_ARTE_R1
 tipo_documental: estado-da-arte
-titulo: "Passivo químico e responsabilidade ambiental do bambu — estado da arte (lote 0)"
+titulo: "Passivo químico e responsabilidade ambiental do bambu — genealogia e transmissão do conhecimento"
+subtitulo: "Síntese Curatorial Baseada em Evidências"
 gaveta: bambu-passivo-ambiental
 frente: BAMBU-PASSIVO-AMBIENTAL
 estado_documental: em-revisao-documental
-versao: 1
+versao: 2
 data_revisao: 2026-12-23
 responsavel_curadoria: Fabio F. Resck
-assistencia_documental: "agente de IA, sujeito a revisao humana"
-base: "lote 0 — 14 PDFs novos e 6 reaproveitados; 10 fichas novas e 1 preexistente; matriz de 17 linhas"
-declaracao_ia: "sintese escrita com assistencia de IA a partir das fichas do lote 0; conferencia humana pendente"
+assistencia_documental: "redação candidata com assistência de IA; revisão e conferência documental pendentes"
+base: "PR 471, fichas e matriz dos lotes 0–1, referências históricas e documentos públicos suplementares"
 ---
 
-# Passivo químico e responsabilidade ambiental do bambu — estado da arte
+# Passivo químico e responsabilidade ambiental do bambu
 
-## O que este texto responde
+## Síntese executiva
 
-Este é o estado da arte da gaveta `bambu-passivo-ambiental` no **lote 0**: o que se sabe, com o que
-está custodiado em 2026-12-23, sobre o passivo químico da preservação do bambu — o que se perde antes,
-durante e depois do tratamento; quem responde por cada perda; e o que a formação e a certificação
-ensinam a respeito. Não é revisão exaustiva: é a leitura do primeiro lote, com as fronteiras declaradas.
+**✓ Evidências localizadas:** a atividade de Liese em preservação do bambu antecede em mais de duas décadas o artigo de 1981; o relatório FAO nº 1106 (1959) é identificado, assim como o estudo de Liese e Grover (1961), efetivamente citado por Kumar et al. (1994). Em 1981, Liese vincula redução de perigos, controle público e viabilidade econômica à difusão rural. Em 1994, fontes identificadas registram preocupações com a destinação. O manuscrito *Preservation of Bamboo in Service*, posterior a 2001, traz advertência expressa sobre os resíduos, a falta de infraestrutura e a competência técnica dos operadores.
 
-## A tese que o corpus sustenta hoje
+**✓ Continuidade demonstrável:** Kumar et al. (1994) registram revisão de Liese; Liese/Kumar (2003) sistematizam a preservação em compêndio que, segundo a resenha da FAO, contempla segurança, ambiente e economia. Liese participou do desenvolvimento da tecnologia de tratamento da EBF; a adaptação brasileira reconhece sua contribuição. Singer/ECHO (2010) explicita a origem na EBF e recupera advertências ambientais em nota editorial. Kouyoumji, Heisel e Lopez (2022) relatam substituição de uma prática inadequada de descarte em instalações filipinas. Araújo et al. (2025) descrevem, em estudo brasileiro, fluxos de resíduos e os impactos potenciais estimados por ACV.
 
-O tratamento químico do bambu é ensinado como uma técnica de eficácia — e o passivo entra na
-literatura de três modos: como aviso genérico de higiene (1981), como alerta sobre descarte (2003), e
-como atributo de um processo proprietário (2022). Em nenhum documento do lote o destino da solução
-usada é objeto de número: não há massa, volume, caracterização química, limite de descarga ou
-procedimento para a solução que sobra. A frase mais forte a favor da mudança vem de um desenvolvedor
-industrial, que diz que a prática de descartar a solução no entorno do tanque "is unacceptable" — e a
-mesma fonte não nomeia o ativo nem a concentração que substitui. O que o corpus sustenta, então, é que
-o campo **nomeia** o problema desde 1981 e **não o mede** em 2022.
+**⚠ Conhecimento transmitido de forma desigual:** manuais rurais e programas de formação variam na especificidade da orientação referente ao passivo e na identificação das condições para administrá-lo. Nem todo documento estabelece destinação, caracterização, responsáveis, infraestrutura, custos ou instrumentos de avaliação de competência. Não confundir ausência de orientação em material examinado com ausência em toda formação, nem uma lacuna informacional com comprovação de dano ou de intenção.
 
-## Como o vazio se distribui (lote 0, matriz de 17 linhas)
+**⚠ WBO:** a Organização mantém compromissos gerais de formação ética, segurança, evidência verificável e correspondência entre certificado e realização do participante. Os requisitos públicos examinados não individualizam a competência relativa à gestão de resíduos químicos. Há cursos reconhecidos com tratamento em seu escopo; currículos, materiais e avaliações integrais precisam ser cotejados. Não há base para imputar omissão generalizada ou declarar que a certificação constitui licença de operador.
 
-A matriz registra 17 entradas: 7 de continuidade T/P (alerta e responsabilidade) e 1 T/O (Liese 1981);
-2 de ausência declarada de orientação (O/P: Vanuatu, Camarões); 2 de afirmação de aceitabilidade do
-borato (A: EBF 2021, INBAMBU); e 5 de trilha educacional ou empírica (E: currículo indiano, ACV de
-Araújo e os três WBO; a categoria E agrega os rótulos E/P e E/I da matriz). A distribuição não é cronológica nem geográfica: o vazio aparece tanto em
-manuais de campo (Vanuatu, Camarões) quanto em currículo nacional (Índia) e em certificação (WBO).
-Resumo por linha de evidência:
+**✗ Ainda não demonstrado:** primazia histórica absoluta da advertência; nexo causal entre recomendações de determinado difusor e eventos de campo; eliminação integral de todos os fluxos de resíduos na experiência filipina; cobertura curricular universal de resíduos; suficiência de infraestrutura e financiamento nas comunidades alcançadas. A hipótese de externalização é uma questão a investigar, não uma conclusão estabelecida.
 
-- **Liese 1981 (D01)** — a precaução existe antes do conceito de resíduo: "o preservante não deve conter
-  componentes venenosos a seres humanos e animais, porque nos trópicos é difícil observar sempre a
-  precaução higiênica necessária" (p. 11 do fólio). A solução proposta é governamental: tanque controlado
-  pelo serviço florestal, insumo gratuito, taxa nominal do usuário, inspeção.
-- **Liese (s.d., pós-2001; provável 2003) (D02, ficha em BAMBU-TRATAMENTO)** — a fórmula do resíduo:
-  perdas no preparo, no tratamento, na limpeza, no descarte de soluções, aparas, lodo; aterro
-  aprovado "raramente disponível"; o tratamento rural, sem habilidades técnicas, é o lugar do dano.
-- **Kumar et al. 1994 (D03)** e **Jayanetti & Follett 1998 (D04)** — a formulação técnico-regulatória:
-  TCLP da EPA; classificação de resíduo varia por país; efluente "if generated on a large scale" deve
-  ser tratado antes do descarte; o perigo está na formulação e na impregnação, não no material tratado.
-- **EBF 2021 / INBAMBU (D06/D07)**, **Singer 2010 (D08)**, **Stamm e Vahanvati 2018 (D10)**,
-  **Mankou 2019 (D11)** — a fórmula de campo: boratos "ambientalmente aceitáveis" (comparados a CCA);
-  "não tóxico a não ser se ingerido"; o rótulo exige EPI que o guia de Vanuatu considera "unrealista no
-  longo prazo"; a solução é reutilizada até a última gota (Kouyoumji), sem regra de descarte; "não
-  tóxico, mas altamente salino" (EBF). O único aviso de toxicidade a peixes e proibição de descarga vem
-  do editor do ECHO, citando o rótulo (p. 4–5), não da receita.
-- **Bharat Skills (D19)** e **WBO 2026 (W03, W04, W05)** — a fórmula institucional: o currículo nacional
-  da Índia ensina "Use of Borax & Boric Acid" (p. 15 e 21) sem unidade sobre destino da solução; o
-  programa de certificação da WBO não menciona preservantes em nenhuma página, e tem em uma lista
-  ("Safety and ethical standards in training", p. 4) todo o seu conteúdo de segurança.
-- **Kouyoumji, Heisel e Lopez 2022 (D23)** — a rejeição explícita: a solução tradicional era descartada
-  depois de duas semanas no entorno do tanque; o processo novo mantém a solução até a última gota, com
-  contenção dupla, treinamento, e auditoria anual; o produto seria "not considered as a dangerous
-  material". Nada disso vem acompanhado de número público.
-- **Araújo et al. 2025 (D22, ficha em BAMBU-TRATAMENTO)** — a única avaliação de ciclo de vida do lote:
-  93 % do impacto total na categoria de toxicidade carcinogénica humana e 91 % nas aparas, cortes e varas
-  descartadas (p. 19), numa unidade artesanal do Acre. Não é medida de dose nem de doença: é modelagem de
-  impacto potencial.
-- **EPA 2008 (D28)** e **OMS 2009 (D29)** — a régua de saúde: 3,0 / 2,0 / 5 mg/L (EPA, p. 2) e diretriz
-  de 2,4 mg/L com TDI de 0,17 mg/kg/dia (OMS, p. 1). É contra essa régua que a expressão "não é tóxico"
-  dos manuais precisa ser lida: a mesma substância que manuais chamam de não tóxica tem valor de
-  diretriz de água de beber.
+## 1. Objeto, escopo e método documental
 
-## Quem deixa a lacuna: a sequência de 40 anos
+A frente investiga a genealogia da preocupação ambiental com a preservação química do bambu. Examina preparo, tratamento, limpeza, perdas, soluções esgotadas, lodos, embalagens, resíduos do beneficiamento, lixiviação, desmontagem e fim de vida. Examina também a distribuição de responsabilidades e os recursos necessários para gerir esses passivos.
 
-Em 1981, Liese escreve a única frase que transfere o problema para o Estado. Entre 1994 e 1998, o INBAR
-traduz a preocupação para a linguagem de norma: TCLP, classificação de resíduo, "tratamento de
-efluente antes do descarte" — mas com a condicional "em grande escala". Entre 2010 e 2019, os manuais
-de campo adaptam o borato para o trabalho cotidiano, reduzem-no a "não tóxico" e acrescentam o aviso
-de EPI, que reconhecem ser impraticável. Em 2022, uma empresa substitui a prática de descarte por
-contenção e reúso, e transforma isso em argumento de venda e de qualidade: "no disposal of chemicals
-(no fermentation, no smell)". O padrão não é o de uma ciência que evoluiu: é o de uma questão que
-**circulou** entre a técnica, a norma e o mercado, sem que nenhum deles a tenha medido.
+Não se confunde com BAMBU-TRATAMENTO, cujo objeto prioritário é a eficácia e a tecnologia de preservação. Fichas e originais de escopo misto mantêm titularidade canônica e referências cruzadas. O boro é subtema, não uma frente autônoma.
 
-## O que falta no corpus do lote 0
+O corpus do PR #471, incorporado em 23/12/2026, é uma primeira rodada de custódia e fichamento. Esta revisão candidata não o equipara ao conjunto da literatura: agrega referências documentais localizadas, identificando explicitamente o que é registro bibliográfico, passagem acessível, ficha preexistente, material integral pendente ou conteúdo de curso não acessível. Não declara nova custódia de originais, leitura integral de todo o corpus nem medição R4 realizada. A verificação local segundo AGENTS_LOCAL.md é necessária antes de adoção e homologação.
 
-1. Medição de massa e concentração em campo: quantos litros, quilogramas ou miligramas por vara, por
-   tanque, por mês — em nenhum manual do lote.
-2. Caracterização do efluente ou da solução exaurida: pH, DQO, boro dissolvido, sólidos; ausente.
-3. Regra de descarte por escala e competência: a única regra legal citada é o TCLP; a única regra local
-   é "consulte a regra do seu país". Ausente.
-4. Exposição ocupacional: nem a dose dérmica, nem a inalatória; o máximo que existe é "use luvas e
-   óculos" e "é irrealista".
-5. Custo e provisão para a responsabilidade: nenhum custo de descarte, de aterro ou de tratamento de
-   água de lavagem; a única contabilidade é a do insumo.
-6. Supervisão independente: os dados de eficácia e segurança do processo proprietário são
-   auto-declarados; não há laudo público.
-7. Adaptação ao Brasil: nenhuma norma brasileira específica sobre efluente de tratamento de bambu
-   entrou no lote.
+## 2. Linha do tempo probatória
 
-## Quem não está no lote (e já ocupa a agenda)
+**Tipo de evidência:** B = registro bibliográfico (não prova conteúdo integral); D = documento ou passagem de autoria direta localizada; F = referência/ficha de documento original ainda a confrontar visualmente; E = ementa/informação institucional; P = aquisição ou verificação complementar pendente. Estes marcadores qualificam a base de evidência desta cronologia; não substituem estados documentais nem classificadores de continuidade já utilizados na matriz.
 
-As fichas já existentes em BAMBU-TRATAMENTO (Liese 1986, Kumar 1994, EBF/INBAMBU, Kaminski, Araújo
-2025) foram consultadas e estão referenciadas nas fichas desta gaveta; mas os documentos vindos do
-Banco Mundial/INBAR 2022 (D05), do UNIDO/KEFRI BamCraft (D09), do Bamboo U (D13/D14), do Kaminski 2022
-(D25), do van der Lugt e King 2019 (D26), do Arup 2018 (W12) e a resenha da FAO do *Bamboo Preservation
-Compendium* (FAO-RES) ficaram de fora por falha de aquisição — as tentativas estão registradas em
-`PENDENCIAS_AQUISICAO_20261223.json`.
+| Ano/intervalo | Documento ou evento | Evidência e limite |
+|---|---|---|
+| 1951–1957 | Liese, contato inicial com o bambu, investigação microscópica e missão FAO na Índia | D: retrospectiva autoral de 2019, pp. 62–64. Cronologia da atuação, não alerta específico. |
+| 1959 | *Bamboo Preservation and Soft Rot*, FAO-EPTA 1106 | B: lista histórica FAO, bibliografia TU/e e referência em Kumar 1994. Primeiro relatório localizado nesta cronologia. Integral pendente; investigar resíduos. |
+| 1961 | Liese & P. N. Grover, estudo de umidade dos colmos indianos, Ber. Deutsche Bot. Ges. 74:105–117 | B/D: referência e citação no TR3 de Kumar, fólios 3 e 39; original pendente. Elo efetivo sobre anatomia e umidade, não advertência de resíduos. |
+| 1963 | *Bamboo Preservation in Asian Countries*, FAO/WTC/63/WP/11 | B: bibliografia TU/e. Original pendente. |
+| 1968 | *Bamboo Preservation in East Pakistan*, Reinbek | B: bibliografia TU/e; abordagem técnica/econômica, atual Bangladesh. Original pendente. |
+| 1980 | *Preservation of Bamboos*, anais do encontro de Singapura, IDRC | B: Smithsonian, bibliografia TU/e e Kumar 1994 (pp. 165–172). Cotejar paginação da edição. Integral pendente. |
+| 1981 | *Methods of Treatment and Preservation*, GATE, pp. 9–11 | D/F: ficha D01, p. 11. Precaução sanitária e provisão pública para aldeias; não se identificou orientação específica de destinação no texto do lote. |
+| 1985 | *Bamboos: Biology, Silvics, Properties, Utilization*, GTZ 180 | B: retrospectiva de Liese 2019, TR3 e catálogo. Integral pendente. |
+| 1986–1987 | IUFRO Ljubljana; *Research on Bamboo* (1987) | B/D: referências em TR3 e menção retrospectiva no manuscrito. Não confundir evento de Ljubljana com a experiência de Bangladesh ou datar o manuscrito posterior como 1986. |
+| 1994 | Liese, *Biological aspects of bamboo and rattan for quality improvement by polymer impregnation* | F: ficha canônica de BAMBU-TRATAMENTO, PDF p. 2/fólio 44. Preocupação com segurança da destinação; conferir OCR na imagem. |
+| 1994 | Kumar et al., *Bamboo Preservation Techniques: A Review*, TR3 | D: prólogo e fólios 33–35; revisão de Liese, ambiente, efluentes e pós-uso. Primeiras advertências específicas identificadas neste percurso documental, não primazia absoluta. |
+| 1998 | Jayanetti & Follett, TR15 | F/D: pp. 21–22; continuidade do problema de efluentes e destinação pós-uso, com limitação de escala na orientação. |
+| 1998/2002 | Liese/Gutiérrez/González, preservação para habitação de baixa renda, Costa Rica | B: sumário/registro e citação em Kaminski et al. (2016). Integral pendente para o alerta ambiental específico. |
+| 2000 | Janssen, *Designing and Building with Bamboo*, TR20 | B/F: identificação e passagem indicada no handoff; integral/foliação a verificar. |
+| Pós-2001, publicação candidata em 2003 | Liese, *Preservation/Protection of Bamboo in Service* | D: pp. 4–5; enumera perdas, soluções, lodos e aparas; alerta para insuficiência de competências e instalações de destinação. Data editorial a cotejar. |
+| 2003 | Liese/Kumar, *Bamboo Preservation Compendium* | B: FAO, Unasylva 214/215, p. 82; escopo inclui ambiente, segurança e economia. Original integral ainda pendente. |
+| 2003–2005 / tradução de data a precisar | Garland/EBF e INBAMBU, manual VSD | D/F: expediente da tradução confirma colaboração de Liese; seção de descarte p. 23 contém declaração genérica de segurança e recomendação sem condições ambientais quantificadas na passagem. Não atribuir a seção ao prefaciador. |
+| 2004/2005–2015 | Liese: Ghana, Guadua, obras de 2010 e capítulo Liese/Tang (2015) | B/P: recuperar e ler documentos; não declarar continuidade ou omissão do alerta antes disso. |
+| 2010 | Thomas Singer, ECHO Asia Notes n. 4 | D: p. 1 e pp. 4–5. Adaptação explícita da EBF; inserção editorial recupera advertências de rotulagem do produto. |
+| 2012 | UNIDO/KEFRI BamCraft, Stamm/Brias | F/P: ficha e relatório de avaliação localizados; original do manual pendente. Testar o conteúdo difundido e os custos/recursos fornecidos. |
+| 2016 | Kaminski et al., *Structural use of bamboo, part 2* | B/F: citação de Liese/Gutiérrez/González 2002 e discussão de durabilidade. Examinar integralmente a destinação e referências. |
+| 2018 | UNIDO/Vanuatu, Stamm/Vahanvati | F: pp. 8–12, limitações de EPI explicitadas, alcance da orientação de destinação a conferir. |
+| 2018 | Kaminski/Arup, guia para Cox's Bazar | P: fonte pendente no lote; recuperar a edição institucional e contrastar orientação ambiental, água e condições de infraestrutura humanitária. |
+| 2019 | Mankou/FODER, Camarões | F: pp. 14–16; recolhimento de solução, destino final não localizado no trecho pertinente. |
+| 2019 | Liese, retrospectiva autobiográfica | D: narra a experiência desde 1951/1957; relata a colaboração com a EBF e o Compendium. Novo elo explícito para reconstruir a genealogia. |
+| 2019 | Van der Lugt/King, *Bamboo in the Circular Economy* | P: cotejar limites de circularidade e preservantes; original pendente no lote. |
+| 2022 | INBAR, tratamento pós-colheita, programa para pequenos produtores | P: aquisição não concluída; investigar relações bibliográficas com TR3/Liese-Tang e gestão do resíduo. |
+| 2022 | Kouyoumji, Eric Heisel e Luis Lopez, BSInnovations/Base Bahay | D: relato primário, pp. 1–4, de abandono do descarte anterior e reorganização técnica. Declaração autoral, não balanço independente completo. |
+| 2025 | Araújo et al., ACV da produção artesanal em Rio Branco, Acre | D/F: p. 19 e metodologia. Inventário/modelagem de impactos e descarte de efluente no solo; sem nexo comprovado com manuais. |
+| 2025 | Currículo Bamboo Works, Índia | F/E: prevê tratamento e competências ambientais gerais; competência específica de destinação não identificada nas unidades examinadas. Curso real não observado. |
+| 2025 | Manual IStructE para ISO 22156:2021 | P/F: localizar integral e cotejar seção A5.7.3 e referência ao Compendium na discussão de penetração. Não excluir contraprovas. |
+| 2026 | WBO, certificação, Sumatra e Veneza | D/E: requisitos, código de ética, prospectos, anúncio e relato de cursos; conteúdos completos e rubricas não acessados. |
+| Consulta em 2026 | Bamboo U, ementa online de tratamento | E: anuncia expressamente reaproveitamento e descarte da solução no módulo 2. Material integral e avaliação pendentes. |
 
-## Limites desta peça
+## 3. Convergências, contrastes e elos de transmissão
 
-(a) Ela depende do lote 0 (14 PDFs novos e 6 reaproveitados), das 11 fichas descritas e de nenhuma
-leitura exterior a esses arquivos. (b) O texto é síntese; não substitui as fichas e não afirma o que
-elas não afirmam. (c) A data e a edição de algumas obras (D02, D04, D06) dependem de metadado ou de
-atribuição externa, como registrado nas fichas. (d) Onde não há número, este texto diz que não há; onde
-há, atribui a ficha. (e) Declaração de assistência: escrita com assistência de IA, e conferência humana
-pendente.
+A questão histórica apresenta três dimensões: a origem científica do conhecimento; o reconhecimento técnico e ambiental do passivo; e a transferência das condições de segurança/controle a quem utiliza a tecnologia.
 
-## Agenda imediata (próximos lotes)
+| Elo documentado | O que demonstra | O que não demonstra |
+|---|---|---|
+| Liese/Grover (1961) → Kumar et al. (1994) | Citação explícita de pesquisa sobre umidade, além da bibliografia de Liese de 1959–1987 no TR3 | Que o artigo de 1961 discuta resíduos. |
+| Liese → Kumar (1994) | Revisão declarada do relatório, que contém discussão ambiental | Autoria de Liese de cada recomendação editorial. |
+| Kumar (1994) → TRADA/INBAR (1998) | Relação bibliográfica e conteúdo ambiental a cotejar | Que o alerta de escala pequena esteja resolvido. |
+| Liese/Kumar (2003) → formação e engenharia posteriores | Compêndio com seção ambiental reconhecida em resenha/catálogo; referências posteriormente identificadas ao compêndio | Que os capítulos ambientais tenham sido integralmente assimilados. |
+| Liese/Garland → EBF → tradução INBAMBU → Singer/ECHO | Cooperação declarada e adaptação explícita. Seção de descarte da tradução e ressalvas editoriais de ECHO permitem comparar a transmissão | Que Liese tenha endossado cada orientação; que a edição ECHO constitua validação contemporânea de destinação. |
+| Liese (1998/2002) → Kaminski (2016) | Referência explícita sobre habitação de baixa renda/preservação | Que os procedimentos de gestão ambiental foram transmitidos. |
+| Liese e Garland → WBO | Reconhecimento institucional da trajetória e colaboração no VSD | Que o programa de certificação tenha incorporado todas as competências ambientais. |
+| Kouyoumji (2022) → rede WBO | Pesquisador embaixador e autor de caso de recuperação da responsabilidade técnica | Citação direta de Liese, validação integral do processo ou transmissão do caso a todo curso WBO. |
 
-1. Fechar as aquisições pendentes (D05, D09, D13/D14, D25, D26, W12, FAO-RES) e reler a tese com elas.
-2. Extrair das fichas de BAMBU-TRATAMENTO o que elas têm de passivo (Liese 1986, Kumar 1994, TR15,
-   Kaminski) para uma linha de continuidade única.
-3. Localizar normas brasileiras aplicáveis a efluente e resíduo de tratamento de preservantes de
-   madeira e testar se elas cobrem bambu.
-4. Compor a linha do tempo probatória (1981–2022) com documentador por ano.
-5. Auditar o sistema de certificação da WBO no portal (documentos e listas de acreditados) — o lote 0
-   só viu os três folhetos.
+A continuidade não é uniforme. O relatório de Kumar, o manual de Jayanetti/Follett, Singer/ECHO e a experiência relatada por Kouyoumji mostram que a advertência reaparece em momentos e suportes distintos. A comparação entre a seção de descarte da tradução INBAMBU e a nota ECHO documenta tratamentos diferentes do problema em materiais ligados à mesma tradição de extensão.
+
+Não cabe dizer que a ciência não evoluiu. Cabe investigar quais dimensões da tecnologia estão mais desenvolvidas e como a difusão incorpora (ou não explicita) as condições de controle dos passivos.
+
+## 4. Mapa resumido de evidências e confiança curatorial
+
+A escala abaixo descreve a força documental para a afirmação delimitada, não a qualidade de toda a obra nem a validação científica da técnica. Alta = fonte direta/passagem inequívoca para a afirmação; moderada = registro/ficha/ementa ou relato de autores com limite; indeterminada = material pertinente não adquirido ou evidência insuficiente. A contagem de fichas, obras e passagens deve ser reconciliada no Acervo pelo executor; não se atribuem percentuais de cobertura sem denominador fixado.
+
+| Questão | Evidência principal | Confiança / condição | Limite |
+|---|---|---|---|
+| Histórico anterior a 1981 | Liese 2019, FAO 1959, bibliografia TU/e, Kumar 1994 | Alta para existência/cronologia; indeterminada para conteúdo ambiental dos originais pendentes | Não equiparar antecedente científico a alerta específico. |
+| Responsabilidade pública/rural | GATE 1981, p. 11; manuscrito pós-2001, pp. 4–5 | Alta para posição do autor; confirmar edição e imagem na custódia | Não generalizar para todas as comunidades ou países. |
+| Destinação na literatura institucional | Liese 1994, Kumar 1994, TR15 1998, Compendium 2003 | Moderada a alta para passagens localizadas; pendente para livro integral | Não declarar primeiro alerta absoluto. |
+| Adaptação em extensão rural | EBF/INBAMBU, Singer/ECHO, Vanuatu, FODER | Alta para contraste das passagens; moderada para suficiência de cada currículo | Ausência localizada não prova prática de campo. |
+| Reorganização técnica do passivo | Kouyoumji et al. 2022 | Alta para relato autoral; indeterminada para eliminação integral e validação ambiental | Conter e reutilizar não equivale a destruir o agente. |
+| Caso brasileiro | Araújo et al. 2025, p. 19 | Alta para resultado atribuível à ACV, condicionado ao inventário/método | Não é incidência de câncer nem prova causal de manual; evitar extrapolação. |
+| Formação e certificação | Bharat Skills, Bamboo U e WBO 2026 | Alta para exigências/ementas acessíveis; indeterminada para aulas, rubricas e prática | Separar reconhecimento, participação, competência e licença. |
+
+## 5. O passivo como questão de infraestrutura e custo
+
+O objeto científico não se reduz a comparar propriedades químicas ou concentrações nominais. A quantidade utilizada, a massa retida no colmo, as perdas e a destinação final são variáveis distintas. A matriz deve separar a entrada de preservante dos fluxos de resíduo, sem presumir que dados de consumo por colmo equivalem a carga descartada.
+
+A experiência das Filipinas relata conter vazamentos, reaproveitar solução e preparar operadores. A nota ECHO recupera advertências de rotulagem para uma tecnologia adequada à extensão rural. Esses casos devem ser tratados como respostas parciais ou promissoras e analisados com o mesmo rigor que as lacunas.
+
+A observação brasileira de Araújo et al. (2025), p. 19, fornece um exemplo de inventário: os autores relatam efluente equivalente a 10% da água do tratamento e seu lançamento no solo. Na ACV daquela unidade, 93% do impacto total estimado corresponde à categoria de toxicidade carcinogênica humana; 91% do impacto total do sistema é atribuído aos resíduos contaminados considerados. Referenciar metodologia, fronteira e unidade funcional, sem confundir categorias de LCIA com doença ou carcinogenicidade do elemento. Não se declara nova verificação integral das cifras; serão reconferidas na fonte pelo executor.
+
+A tradução INBAMBU inclui campos de controle de litros no plano de trabalho (p. 24), o que não constitui por si só um balanço material ou registro de destinação. A presença de variáveis quantitativas invalida a conclusão absoluta de que nenhum documento do campo mede ou registra volumes; é preciso distinguir o parâmetro de controle produtivo da informação ambiental necessária.
+
+Os valores sanitários da EPA e da OMS para água de consumo, já fichados, são referência contextual sobre exposição; não devem ser usados como limite de lançamento, régua de segurança de um banho preservante ou razão de concentração convertida em probabilidade de dano. Diluição não demonstra segurança ambiental. A classificação atual depende da formulação, caracterização, vias de exposição e marco normativo aplicável.
+
+## 6. Dossiê WBO — auditoria curricular a concluir
+
+O programa de certificação educacional da WBO foi lançado em 20/01/2026. A documentação pública prevê acreditação de facilitadores, centros e instituições acadêmicas; requisitos para demonstrar experiência, Código de Ética, segurança, conhecimento verificável, avaliação objetiva e correspondência do certificado com o aprendizado realizado. Os requisitos públicos não individualizam competências de manejo de passivos da preservação química.
+
+O exame deve distinguir os seguintes níveis:
+
+| Competência a verificar quando o tratamento químico é ensinado | Requisitos gerais WBO | Material curricular e avaliação |
+|---|---|---|
+| Identificação dos agentes e perigos, segurança do operador | Compromisso geral com formação segura e responsável | Solicitar módulo, atividades e avaliação específicos. |
+| Controle de perdas, limpeza e contenção | Infraestrutura/experiência de formação em termos gerais | Verificar procedimento, capacidade e responsabilidade. |
+| Caracterização e destino de banho, lodos, água, filtros, sólidos tratados | Não localizado requisito individualizado nos textos públicos de requisitos e prospectos | Não se conclui ausência na aula; obter as unidades e rubricas. |
+| Pós-uso e reciclagem | Sustentabilidade e ética em termos gerais | Identificar materiais e condições para fim de vida. |
+| Responsáveis, custos e assistência a pequenos produtores | Conhecimento verificável e compromisso ético | Verificar se o currículo orienta o fechamento dos fluxos e a viabilidade local. |
+| Certificado | Código de Ética, art. V.3, exige que reflita formação e realização verificada | Separar participação, competência avaliada e licença pública. |
+
+Casos prioritários: Sumatra/Giant Grass/Bamboo Unboxed (abril de 2026), BAC e Veneza (julho de 2026). Obter ementas, apostilas, livro e materiais sobre preservação, instrumentos de avaliação e documentação efetivamente aplicada. O anúncio do curso de Sumatra inclui tratamento no escopo. O relato de Veneza documenta realização do evento e seus organizadores, não a integralidade do conteúdo ministrado. A apresentação de Kouyoumji indicada na investigação anterior precisa ser recuperada e confrontada com seu relato de 2022, não presumida como efetivamente ministrada a todos.
+
+O portal de autenticidade documenta registros de certificados; não é inventário de competências. As contagens devem ser datadas e agregadas, sem divulgar dados pessoais. Os congressos internacionais são outra trilha de circulação do conhecimento: investigar anais, sessões, autores e workshops, com distinção entre o congresso e o programa de certificação da WBO. O 13º Congresso anunciado para Rotterdam em 2027 oferece oportunidade de discussão, não compromisso de participação.
+
+A Bamboo U deve ser tratada separadamente: sua ementa online expressamente inclui aproveitamento e destinação de soluções no módulo 2, o que impede classificá-la como omissa com base apenas em apostilas indisponíveis. A avaliação da suficiência dos conteúdos depende das unidades integrais.
+
+## 7. Agenda científica
+
+**Prioridade histórica:** obter FAO 1106 (1959), obra de Liese/Grover (1961), FAO/WTC/63/WP/11 (1963), relatório de Reinbek (1968), IDRC (1980), GTZ/IUFRO/Springer (1985–1987); consultar 1994, 2002, Compendium 2003 e manuscrito. Verificar a primeira ocorrência específica, em vez de fixá-la por conveniência. Cotejar a referência da provável publicação de 2003 do manuscrito com seu original e corrigir a data contraditória na ficha de tratamento pelo regente responsável.
+
+**Prioridade de difusão rural:** EBF 2003/2005, INBAMBU, ECHO 2010, BamCraft, Vanuatu, FODER, INBAR 2022 e guias humanitários de Cox's Bazar. Investigar etapas, omissões localizadas, revisão, recursos, acompanhamento e custos. Acrescentar especialistas e provedores selecionados por alcance documentado: Janssen, Minke, Hidalgo-López, Stamm, Kaminski/Trujillo, van der Lugt, Bamboo U, centros de formação e organismos de extensão. Não atribuir omissão a livros ou cursos inacessíveis.
+
+**Prioridade de contraprova:** Kouyoumji/Eric Heisel/Luis Lopez, Base Bahay, Singer/ECHO, guias que retomam o alerta e ACV brasileira. Solicitar dados de validação, componentes do produto, balanços de massa, comprovantes de destinação, custos e relatórios de campo sob condições legítimas. Sem experimentalismo improvisado nem instruções genéricas de descarte.
+
+**Prioridade institucional:** WBO, requisitos, regras de certificação, portais, currículos e congressos. Confrontar formação oferecida e competência avaliada. Preparar consulta construtiva às instituições, sem enviar em nome do titular.
+
+A tese a investigar é a eventual transferência dos encargos ambientais quando a técnica é difundida sem a provisão equivalente de meios de controle e gestão. A investigação deve testar essa hipótese com evidência documental e de projetos reais, preservar contraprovas e deixar explícitos os limites. A sustentabilidade da matéria-prima não encerra a avaliação da tecnologia de preservação.
+
+## Referências essenciais e rotas de verificação
+
+- LIESE (2019). *A Glimpse on 65 Years of Passion-driven Work for Bamboo*. [DOI 10.21741/9781644900178-2](https://doi.org/10.21741/9781644900178-2), [PDF](https://mrforum.com/wp-content/uploads/open_access/9781644900178/2.pdf), pp. 62–68.
+- LIESE (1959). FAO-EPTA nº 1106. [Lista FAO](https://www.fao.org/4/x5398e/x5398e09.htm). LIESE (1959/1963/1968/1980): [bibliografia TU/e](https://pure.tue.nl/ws/files/4331252/758395.pdf#page=40), pp. 30–31. 1980: [Smithsonian](https://mci.si.edu/node/1310257). LIESE (1987): [DOI 10.1007/BF00351391](https://doi.org/10.1007/BF00351391).
+- LIESE; GROVER (1961). *Untersuchungen über den Wassergehalt von indischen Bambushalmen*. Ber. Deutsche Bot. Ges. 74:105–117. Citado em KUMAR et al. (1994), [TR3](https://bamboo-cane.kfri.res.in/ebooks/Ebook-04.pdf), fólios 3 e 39. Original pendente.
+- LIESE (1981). [GATE 1/81, reprodução, pp. 9–11](https://iffybooks.net/wp-content/uploads/Appropriate_Technology_Library/MF25-658%20A%20Series%20of%20Articles%20on%20the%20Use%20of%20Bamboo%20in%20Building%20Construction.pdf).
+- LIESE (1994). [Ficha canônica de impregnação por polímeros](../bambu-tratamento/ficha-liese-1994-impregnacao-polimeros.md), fólio 44; OCR ainda a conferir. KUMAR et al. (1994), [TR3](https://bamboo-cane.kfri.res.in/ebooks/Ebook-04.pdf). JAYANETTI; FOLLETT (1998), [TR15](https://naturalhomes.org/img/bamboo-in-construction.pdf).
+- LIESE; GUTIÉRREZ; GONZÁLEZ (2002). [Sumário](https://brill.com/display/book/9789004473911/front-1.pdf). KAMINSKI et al. (2016). [DOI 10.56330/TRBW8039](https://doi.org/10.56330/TRBW8039).
+- LIESE (s.d., posterior a 2001). [Preservation of Bamboo in Service](https://www.greenb.it/wp-content/uploads/2021/06/W._Liese_-_Protection_of_Bamboo_in_Service.pdf), pp. 4–5. LIESE; KUMAR (2003). *Bamboo Preservation Compendium*. [AGRIS](https://agris.fao.org/search/en/providers/122621/records/647396903ed73003714ccfb2); resenha [FAO Unasylva 214/215, p. 82](https://www.fao.org/4/y5189e/y5189e13.pdf#page=7), [HTML](https://www.fao.org/4/y5189e/y5189e14.htm).
+- EBF/INBAMBU. [Manual de difusão vertical, tradução brasileira](https://bambusc.org.br/wp-content/uploads/2024/05/Manual-pratico-do-bambu-Difusao-Vertical.pdf). WBO. [Liese](https://www.worldbamboo.net/bamboo-pioneer-2009/walter-liese-); [Garland](https://www.worldbamboo.net/bamboo-pioneers-2018/linda-garland).
+- SINGER (2010). [ECHO Asia Notes 4](https://bamboo-cane.kfri.res.in/ebooks/Ebook-07.pdf). STAMM; VAHANVATI (2018). [Guia Vanuatu](https://downloads.unido.org/ot/29/05/29050209/Annex%20II%20-%20Bamboo%20Treatment%20User%20guide.PDF). MANKOU (2019). [FODER](https://forest4dev.org/wp-content/uploads/2024/05/A-Training-Manual-on-primary-processing-treatment-and-componentization-of-bamboo-BAT.pdf).
+- INBAR (2022). [Post-Harvest Bamboo Treatment, Preservation and Storage Practices](https://www.inbar.int/wp-content/uploads/2023/01/2022_Post-Harvest-Bamboo-Treatment-Preservation-and-Storage-Practices.pdf), integral pendente.
+- KOUYOUMJI; HEISEL; LOPEZ (2022). [Design, Build and Preservation](https://base-builds.com/wp-content/uploads/2025/02/Building-with-biosourced-material-WBWorkshop2022.pdf). [Perfil WBO de Kouyoumji](https://www.worldbamboo.net/team-2/jean-luc-kouyoumji).
+- ARAÚJO et al. (2025). [DOI 10.14295/bjs.v4i4.719](https://doi.org/10.14295/bjs.v4i4.719), [PDF](https://periodicos.cerradopub.com.br/bjs/article/download/719/574/4412), pp. 18–21.
+- DGT (2025). [Bamboo Works](https://www.bharatskills.gov.in/pdf/Curriculum/CTS/English/Bamboo%20Works_CTS3.0_NSQF.pdf). BAMBOO U. [Bamboo Treatment Online Course](https://www.bamboou.com/bamboo-treatment-online-course-revamp).
+- WBO (2026). [Lançamento](https://www.worldbamboo.net/news-1/wbo-launches-its-official-education-certification-program); [Requirements](https://www.worldbamboo.net/_files/ugd/9191d7_6dfed0c32496412d8768a0810d6c9a05.pdf); [Prospecto A](https://www.worldbamboo.net/_files/ugd/9191d7_245b046b3be345849e638bbe23ad0f9e.pdf); [Prospecto B](https://www.worldbamboo.net/_files/ugd/9191d7_19e4f4249815474b97e46171643a0c51.pdf); [portal](https://www.worldbamboo.net/authenticity-portal); [Sumatra](https://www.worldbamboo.net/news-1/world-bamboo-certified-training-to-be-held-at-orangutan-haven%2C-north-sumatra); [Veneza](https://www.worldbamboo.net/news-1/venice-turns-bamboo-into-collective-action-to-build-a-more-sustainable-future). [WBC Rotterdam 2027](https://wbc2027.org/call-for-papers/).
+

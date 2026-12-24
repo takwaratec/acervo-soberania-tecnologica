@@ -1,90 +1,150 @@
 {
- "lote": "bambu-passivo-ambiental-20261223",
- "data": "2026-12-23T16:30:00-03:00",
- "itens": [
-  {
-   "id": "D05",
-   "obra": "INBAR (2022) Post-Harvest Bamboo Treatment, Preservation and Storage Practices",
-   "tentativa": "curl direto a https://www.inbar.int/.../2022_Post-Harvest...pdf: HTTP 200 text/html (challenge Aliyun WAF); browser: 403 UA ACL; wayback 20230330220019id_: PDF truncado em 1 MiB (fitz: page 0 not in document)",
-   "motivo": "WAF/CDN bloqueia agente; snapshot wayback incompleto",
-   "proximo": "biblioteca INBAR/instituição; ou solicitar cópia; ou recuperar snapshot íntegro"
-  },
-  {
-   "id": "D09",
-   "obra": "UNIDO/KEFRI (2012) BamCraft Bamboo Harvesting and Preservation, Training Manual 1",
-   "tentativa": "curl https://www.unido.org/publications/ot/9654961/pdf: 403 Cloudflare; https://open.unido.org/api/documents/9654961/download: redireciona a compass.unido.org; https://www.unido.org/api/opentext/documents/download/9654961: 500",
-   "motivo": "WAF Cloudflare",
-   "proximo": "KEFRI/UNIDO; biblioteca; ficha existente cita p. PDF 34"
-  },
-  {
-   "id": "D13",
-   "obra": "Bamboo U, Fundamentals of Building with Bamboo — Module 3 Lesson 2 apostila",
-   "tentativa": "curl URL 2023/08: 404; wayback: 404",
-   "motivo": "arquivo removido do servidor",
-   "proximo": "solicitar ao Bamboo U; página do curso"
-  },
-  {
-   "id": "D14",
-   "obra": "Bamboo U, BTOC Roadmap 2023/11",
-   "tentativa": "curl URL 2023/11: 404; wayback: 404",
-   "motivo": "arquivo removido do servidor",
-   "proximo": "solicitar ao Bamboo U"
-  },
-  {
-   "id": "D25",
-   "obra": "Kaminski et al. (2022) Durability of whole culm bamboo... ISO 22156 (DOI 10.5281/zenodo.6575090)",
-   "tentativa": "uwe-repository.worktribe.com/OutputFile/9851308: 403; zenodo.org/api/records/6575090: 403",
-   "motivo": "403 no repositório e na API Zenodo",
-   "proximo": "tentar zenodo web/novamente; ou ResearchGate"
-  },
-  {
-   "id": "D26",
-   "obra": "van der Lugt e King (2019) Bamboo in the Circular Economy (INBAR)",
-   "tentativa": "research.tudelft.nl/files/84146701/1578039902.pdf: 403; wayback: 404",
-   "motivo": "403 do repositório",
-   "proximo": "repositório TU Delft/INBAR"
-  },
-  {
-   "id": "W12",
-   "obra": "Arup TGN03 (2018) Durability and Treatment of Bamboo — Rohingya refugee camps, Cox's Bazar",
-   "tentativa": "researchgate 403",
-   "motivo": "ResearchGate bloqueia",
-   "proximo": "ResearchGate/página institucional Arup; arquivo Coventry"
-  },
-  {
-   "id": "TR22",
-   "obra": "Liese e Kumar (2003) Bamboo Preservation Compendium, INBAR TR22/CIBART TR1, 231 p.",
-   "tentativa": "registro de catálogo Koeltz; resenha FAO descarregada (D27)",
-   "motivo": "sem cópia pública localizada; livro comercial",
-   "proximo": "solicitação institucional legal a INBAR/CIBART/biblioteca"
-  },
-  {
-   "id": "EBF03/05",
-   "obra": "EBF, Vertical Soak Diffusion manual, 2003/2005 (edições originais)",
-   "tentativa": "cópia pública 2021 (wayback) e tradução INBAMBU descarregadas; Scribd indexado",
-   "motivo": "edições originais não estão publicamente em PDF",
-   "proximo": "solicitar à EBF/INBAMBU; conferir edição da cópia 2021"
-  },
-  {
-   "id": "TR20",
-   "obra": "Janssen (2000) Designing and Building with Bamboo, INBAR TR20",
-   "tentativa": "página TU/e e studylib localizadas (não baixadas)",
-   "motivo": "fora do lote imediato; verificar acesso",
-   "proximo": "baixar/custodiar na próxima rodada"
-  },
-  {
-   "id": "LIESE-HIST",
-   "obra": "Liese 1959 FAO-EPTA 1106; 1963 FAO/WTC/63/WP/11; 1968 Reinbek; 1985 GTZ 180; 1986 IUFRO Ljubljana pp.11-16; 1987 Wood Sci Technol 21:189-209 DOI 10.1007/BF00351391; 2004 Ghana J Forestry; 2010 Liese/Gutierrez/Gonzalez; 2015 Liese/Tang",
-   "tentativa": "nenhuma (P1)",
-   "motivo": "não iniciado nesta rodada",
-   "proximo": "FAO Library, Thünen-Institut, Sprinterlink/DOI; solicitações na fila (não enviadas)"
-  },
-  {
-   "id": "FAO-RES",
-   "obra": "Resenha do 'Bamboo Preservation Compendium' (Liese e Kumar, 2003) na FAO Unasylva",
-   "tentativa": "baixado https://www.fao.org/4/y5189e/y5189e14.pdf; OCR da p.1 mostra resenha de outro livro (FAO Forestry Paper 143, Africa)",
-   "motivo": "URL errada; a resenha do Compendium nao foi localizada",
-   "proximo": "localizar o artigo/resenha correto no Unasylva 214/215 (2003) ou em fonte FAO"
+  "lote": "bambu-passivo-ambiental-20261223",
+  "data": "2026-12-23T16:30:00-03:00",
+  "itens": [
+    {
+      "id": "D05",
+      "obra": "INBAR (2022) Post-Harvest Bamboo Treatment, Preservation and Storage Practices",
+      "tentativa": "curl direto a https://www.inbar.int/.../2022_Post-Harvest...pdf: HTTP 200 text/html (challenge Aliyun WAF); browser: 403 UA ACL; wayback 20230330220019id_: PDF truncado em 1 MiB (fitz: page 0 not in document)",
+      "motivo": "WAF/CDN bloqueia agente; snapshot wayback incompleto",
+      "proximo": "biblioteca INBAR/instituição; ou solicitar cópia; ou recuperar snapshot íntegro"
+    },
+    {
+      "id": "D09",
+      "obra": "UNIDO/KEFRI (2012) BamCraft Bamboo Harvesting and Preservation, Training Manual 1",
+      "tentativa": "curl https://www.unido.org/publications/ot/9654961/pdf: 403 Cloudflare; https://open.unido.org/api/documents/9654961/download: redireciona a compass.unido.org; https://www.unido.org/api/opentext/documents/download/9654961: 500",
+      "motivo": "WAF Cloudflare",
+      "proximo": "KEFRI/UNIDO; biblioteca; ficha existente cita p. PDF 34"
+    },
+    {
+      "id": "D13",
+      "obra": "Bamboo U, Fundamentals of Building with Bamboo — Module 3 Lesson 2 apostila",
+      "tentativa": "curl URL 2023/08: 404; wayback: 404",
+      "motivo": "arquivo removido do servidor",
+      "proximo": "solicitar ao Bamboo U; página do curso"
+    },
+    {
+      "id": "D14",
+      "obra": "Bamboo U, BTOC Roadmap 2023/11",
+      "tentativa": "curl URL 2023/11: 404; wayback: 404",
+      "motivo": "arquivo removido do servidor",
+      "proximo": "solicitar ao Bamboo U"
+    },
+    {
+      "id": "D25",
+      "obra": "Kaminski et al. (2022) Durability of whole culm bamboo... ISO 22156 (DOI 10.5281/zenodo.6575090)",
+      "tentativa": "uwe-repository.worktribe.com/OutputFile/9851308: 403; zenodo.org/api/records/6575090: 403",
+      "motivo": "403 no repositório e na API Zenodo",
+      "proximo": "tentar zenodo web/novamente; ou ResearchGate"
+    },
+    {
+      "id": "D26",
+      "obra": "van der Lugt e King (2019) Bamboo in the Circular Economy (INBAR)",
+      "tentativa": "research.tudelft.nl/files/84146701/1578039902.pdf: 403; wayback: 404",
+      "motivo": "403 do repositório",
+      "proximo": "repositório TU Delft/INBAR"
+    },
+    {
+      "id": "W12",
+      "obra": "Arup TGN03 (2018) Durability and Treatment of Bamboo — Rohingya refugee camps, Cox's Bazar",
+      "tentativa": "researchgate 403",
+      "motivo": "ResearchGate bloqueia",
+      "proximo": "ResearchGate/página institucional Arup; arquivo Coventry"
+    },
+    {
+      "id": "TR22",
+      "obra": "Liese e Kumar (2003) Bamboo Preservation Compendium, INBAR TR22/CIBART TR1, 231 p.",
+      "tentativa": "registro de catálogo Koeltz; resenha FAO descarregada (D27)",
+      "motivo": "sem cópia pública localizada; livro comercial",
+      "proximo": "solicitação institucional legal a INBAR/CIBART/biblioteca"
+    },
+    {
+      "id": "EBF03/05",
+      "obra": "EBF, Vertical Soak Diffusion manual, 2003/2005 (edições originais)",
+      "tentativa": "cópia pública 2021 (wayback) e tradução INBAMBU descarregadas; Scribd indexado",
+      "motivo": "edições originais não estão publicamente em PDF",
+      "proximo": "solicitar à EBF/INBAMBU; conferir edição da cópia 2021"
+    },
+    {
+      "id": "TR20",
+      "obra": "Janssen (2000) Designing and Building with Bamboo, INBAR TR20",
+      "tentativa": "página TU/e e studylib localizadas (não baixadas)",
+      "motivo": "fora do lote imediato; verificar acesso",
+      "proximo": "baixar/custodiar na próxima rodada"
+    },
+    {
+      "id": "LIESE-HIST",
+      "obra": "Liese 1959 FAO-EPTA 1106 (47 p.); 1961 Liese & Grover, Ber. Dt. Bot. Ges. 74:105-117; 1963 FAO/WTC/63/WP/11 (11 p.); 1968 Reinbek (32 p.); 1980 In: Bamboo Research in Asia, IDRC Singapore, p. 165-178 (Kumar 1994 cita 165-172); 1985 GTZ 180; 1986 IUFRO Ljubljana pp. 11-16; 1987 Wood Sci Technol, DOI 10.1007/BF00351391; 2004 Ghana J Forestry; 2010 Liese/Gutierrez/Gonzalez; 2015 Liese/Tang",
+      "tentativa": "2026-12-23 R2: FAO lista historica (x5398e09.htm, HTTP 200) confirma 'Ref. No 1106 Bamboo Preservation and Soft Rot - 1959 W. Liese'; bibliografia TU/e (pure.tue.nl/ws/files/4331252/758395.pdf, HTTP 200, sha256 ae5ffb7b...) descreve 1959, 1963, 1968, 1980 e 1981 nas p. 30-31 impressas; Liese & Grover 1961 confirmado em Kumar et al. 1994 (PDF p. 8, cita 'Liese and Grover, 1961')",
+      "motivo": "registros bibliograficos confirmados; originais ainda nao obtidos",
+      "proximo": "FAO Library, Thuenen-Institut, bibliotecas; solicitacoes na fila (nao enviadas)"
+    },
+    {
+      "id": "FAO-RES",
+      "obra": "Resenha do 'Bamboo Preservation Compendium' (Liese e Kumar, 2003) na FAO Unasylva 214/215, p. 82, 'How to treat bamboo for wider use'",
+      "tentativa": "2026-12-23 R2: baixado https://www.fao.org/4/y5189e/y5189e13.pdf (209052 B, sha256 53bac5254cc18f76353163d2a55ee810df6ab14c755a9982bdfdc16896795cd6, 7 p., texto na p. 7 = p. 82 impressa); HTML https://www.fao.org/4/y5189e/y5189e14.htm confere o mesmo texto; primeira tentativa em 2026-12-23 deu 502 no PDF",
+      "motivo": "resolvido por HTTP 200; a resenha confirma 'safety procedures, environmental impacts and the economics of bamboo preservation'",
+      "proximo": "custodiado em _privado/fontes-documentais/bambu-passivo-ambiental-20261223/R2_20261223/; livro integral (TR22) segue pendente"
+    },
+    {
+      "id": "LIESE-2019",
+      "obra": "Liese (2019) A Glimpse on 65 Years of Passion-driven Work for Bamboo, Materials Research Proceedings 11:62-68, DOI 10.21741/9781644900178-2",
+      "tentativa": "https://mrforum.com/wp-content/uploads/open_access/9781644900178/2.pdf: HTTP 403 em 2026-12-23",
+      "motivo": "403 do editor",
+      "proximo": "pedir copia ao editor (Materials Research Proceedings) ou ResearchGate; fonte primaria da cronologia 1951-1957 e da cooperacao com a EBF"
+    },
+    {
+      "id": "LIESE-GROVER-1961",
+      "obra": "Liese & Grover (1961) Untersuchungen ueber den Wassergehalt von indischen Bambushalmen, Ber. Dt. Bot. Ges. 74:105-117",
+      "tentativa": "citado em Kumar et al. 1994 (PDF p. 8); referencia nao localizada em busca aberta nesta rodada",
+      "motivo": "periodico antigo sem copia publica localizada",
+      "proximo": "buscar em biblioteca/BHL; nao inferir conteudo ambiental"
+    },
+    {
+      "id": "LIESE-1963-1968",
+      "obra": "Liese (1963) FAO/WTC/63/WP/11 (11 p.); Liese (1968) Bamboo preservation in East Pakistan (Reinbek, 32 p.)",
+      "tentativa": "descricoes na bibliografia TU/e (p. 31); sem copia publica localizada",
+      "motivo": "documentos de missao tecnica",
+      "proximo": "FAO Archives/Thuenen-Institut; solicitar copias"
+    },
+    {
+      "id": "LIESE-1980",
+      "obra": "Liese (1980) The preservation of bamboo, In: Bamboo Research in Asia, IDRC Singapore",
+      "tentativa": "TU/e p. 31 da paginacao 165-178; Kumar et al. 1994 cita 165-172; registro Smithsonian 403",
+      "motivo": "paginacao divergente entre as duas fontes secundarias",
+      "proximo": "obter o volume IDRC (Bamboo Research in Asia) e conferir pagina; corrigir a divergencia"
+    },
+    {
+      "id": "LIESE-1985-87",
+      "obra": "Liese (1985) GTZ 180; (1986) IUFRO Ljubljana pp. 11-16; (1987) Wood Sci Technol, DOI 10.1007/BF00351391",
+      "tentativa": "descricoes na bibliografia TU/e (p. 20) e DOI registrado",
+      "motivo": "sem copia local",
+      "proximo": "Thuenen-Institut; DOI Springer"
+    },
+    {
+      "id": "LIESE-2002-ESA",
+      "obra": "Liese, Gutierrez e Gonzalez (1998/2002) preservacao para habitacoes de baixa renda, Costa Rica",
+      "tentativa": "citado em Kaminski et al. (2016); sumario do volume Brill consultavel",
+      "motivo": "volume comercial",
+      "proximo": "obter o cap/Costa Rica (pp. 481-494) e ler o alerta ambiental"
+    },
+    {
+      "id": "ISTRUCTE-2025",
+      "obra": "IStructE (2025) Manual para ISO 22156:2021 — secao A5.7.3 e referencia ao Compendium",
+      "tentativa": "fonte nao adquirida nesta rodada",
+      "motivo": "manual institucional",
+      "proximo": "adquirir e cotejar a secao"
+    },
+    {
+      "id": "BAMBOO-U-EMENTA",
+      "obra": "Bamboo U — Bamboo Treatment Online Course, ementa publica",
+      "tentativa": "pagina publica acessivel; modulo 2 anuncia reaproveitamento e descarte da solucao",
+      "motivo": "material didatico integral nao acessivel",
+      "proximo": "solicitar ementa completa/materiais; nao concluir ausencia"
+    }
+  ],
+  "r2": {
+    "data": "2026-12-23",
+    "nota": "rodada R2: correcao substantiva do estado da arte e da edicao de leitura; registros novos, custodia de 3 arquivos em R2_20261223/"
   }
- ]
 }

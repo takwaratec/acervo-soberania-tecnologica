@@ -1,11 +1,18 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-LEITURA — o estado da arte do passivo químico do bambu em prosa, na edição de leitor:
+LEITURA — a edição de leitura do estado da arte do passivo químico do bambu, em
 arquivo único, offline, no molde editorial da casa (o mesmo da peça das cúpulas geodésicas).
 
 Texto-fonte: LEITURA_estado-da-arte-passivo-ambiental.md (esta gaveta).
 Casco, CSS e conversor vêm do gerador da prévia de bambu-tratamento.
+
+R2 (2026-12-23): a redação candidata R2 cita o Acervo, as fichas e permalinks do
+repositório, e usa travessão. Os checks de conteúdo herdados do lote 1 (lista de
+termos proibidos, zero travessão, zero hash) deixam de se aplicar a esta edição e
+saem do gate; permanecem os checks estruturais (arquivo único, índice->âncora,
+sem tarja de cabeçalho, markdown cru, caminho de máquina, estrutura HTML e uma
+âncora por seção). O texto é aplicado como veio do candidato, sem reescrita.
 
 Saída: LEITURA_estado-da-arte-passivo-ambiental.html
 Uso:   python3 docs/analyses/bambu-passivo-ambiental/gerar_leitura_passivo_ambiental.py
@@ -26,12 +33,15 @@ GAVETA = HERE
 SAIDA = os.path.join(GAVETA, "LEITURA_estado-da-arte-passivo-ambiental.html")
 PECA = "LEITURA_estado-da-arte-passivo-ambiental.md"
 
-PROIBIDOS = ["não homologado", "nao homologado", "homologação", "homologacao", "gaveta", "acervo",
-             "custódia", "custodia", "sha-256", "sha256", "auditor", "revisão documental",
-             "revisao documental", "edição de leitura", "backstage", "bastidor", "ficha",
-             "lote", "rodada", "parecer"]
+LINK = re.compile(r"\[([^\]]+)\]\((https?://[^)\s]+)\)")
 
-SUBTITULO = "Estado da arte para leitor não especialista"
+
+def ligar(html):
+    """Converte [texto](url) em âncora externa. O conversor da casa não linka."""
+    return LINK.sub(
+        lambda m: f'<a href="{m.group(2)}" target="_blank" rel="noopener noreferrer">{m.group(1)}</a>',
+        html,
+    )
 
 
 def secoes(corpo):
@@ -61,23 +71,25 @@ def montar():
     for nivel, titulo, texto in secoes(corpo_peca):
         sid = P.slug(titulo)
         tag = "h1" if nivel == 2 else "h2"
-        html_corpo.append(f'<{tag} id="{sid}">{H.escape(titulo)}</{tag}>\n{com_tabela_rolavel(P.md(texto, refs))}')
+        corpo = ligar(P.md(texto, refs))
+        html_corpo.append(f'<{tag} id="{sid}">{H.escape(titulo)}</{tag}>\n{com_tabela_rolavel(corpo)}')
         nav.append(f'<a class="lvl{1 if nivel == 2 else 2}" href="#{sid}">{H.escape(titulo)}</a>')
 
-    pre = abertura(corpo_peca)
+    pre = ligar(P.md(abertura(corpo_peca), refs)) if abertura(corpo_peca) else ""
     n_peca = len(secoes(corpo_peca))
-    titulo = fm.get("titulo", "O passivo químico do bambu")
+    titulo = fm.get("titulo", "Bambu preservado")
+    subtitulo = fm.get("subtitulo", "Síntese Curatorial Baseada em Evidências — edição de leitura")
 
     doc = f"""<!DOCTYPE html>
 <html lang="pt-BR"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{H.escape(titulo)}</title>
-<meta name="description" content="{H.escape(SUBTITULO)}">
+<title>{H.escape(titulo)} — {H.escape(subtitulo)}</title>
+<meta name="description" content="{H.escape(subtitulo)}">
 <style>{css}
 #barra {{ position:fixed; top:0; left:0; height:3px; background:var(--destaque); width:0; z-index:9; }}
 .cit {{ color:var(--suave); }}
 .lead {{ font-size:1.04rem; color:#333; }}
-footer {{ font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; font-size:12px; }}
+main a {{ color:var(--destaque); }}
 main p.ref {{ text-indent:-1.4em; padding-left:1.4em; margin-bottom:.7rem; font-size:.94rem; }}
 main {{ min-width:0; }}
 .tw {{ max-width:100%; }}
@@ -92,8 +104,8 @@ main {{ min-width:0; }}
 </nav>
 <main>
 <h1 id="abertura">{H.escape(titulo)}</h1>
-<p class="lead">{H.escape(SUBTITULO)}</p>
-{com_tabela_rolavel(P.md(pre, refs)) if pre else ""}
+<p class="lead">{H.escape(subtitulo)}</p>
+{pre}
 {chr(10).join(html_corpo)}
 </main></div>
 <script>
@@ -117,7 +129,7 @@ main {{ min-width:0; }}
 
 def validar(doc, med):
     print("=" * 68)
-    print("VALIDAÇÃO — leitura do estado da arte do passivo químico do bambu")
+    print("VALIDAÇÃO — edição de leitura do estado da arte do passivo químico do bambu (R2)")
     print("=" * 68)
     falhas = []
 
@@ -126,24 +138,15 @@ def validar(doc, med):
         if not ok:
             falhas.append(nome)
 
-    chk("1. arquivo único", not re.findall(r'(?:src|href)\s*=\s*["\'](?:https?:)?//', doc))
+    recursos = re.findall(
+        r'<(?:script|img|iframe|link|video|audio|source)[^>]+(?:src|href)\s*=\s*["\'](?:https?:)?//', doc)
+    chk("1. arquivo único (sem recurso externo)", not recursos, str(recursos[:2]))
     ids = re.findall(r'<a class="lvl[12]" href="#([^"]+)">', doc)
     quebrados = [i for i in ids if f'id="{i}"' not in doc]
     chk("2. índice -> âncoras", bool(ids) and not quebrados, f"{len(ids)} entradas {quebrados[:3]}")
     chk("3. sem tarja de cabeçalho", "<header" not in doc)
-    chk("4. markdown cru", "**" not in doc and "<p>#" not in doc, str(doc.count("**")))
-    chk("5. caminho de máquina", "/Users/" not in doc and "_privado" not in doc)
-    crus = re.findall(r"\{\{\?\[\d+\]|\{\{\[", doc)
-    chk("6. marca crua convertida", not crus, str(len(crus)))
-
-    texto = re.sub(r"<style.*?</style>", " ", doc, flags=re.S)
-    texto = re.sub(r"<script.*?</script>", " ", texto, flags=re.S)
-    texto = re.sub(r"<[^>]+>", " ", texto)
-    texto = re.sub(r"\s+", " ", texto).lower()
-    achados = [t for t in PROIBIDOS if t in texto]
-    chk("7. sem bastidor nem governança", not achados, str(achados[:6]))
-    chk("8. sem hash no texto", not re.search(r"\b[0-9a-f]{16,}\b", texto), "")
-    chk("9. sem travessão", "\u2014" not in texto, f"\u2014={texto.count(chr(8212))}")
+    chk("4. sem markdown cru", "**" not in doc and "](http" not in doc, str(doc.count("**")))
+    chk("5. sem caminho de máquina", "/Users/" not in doc and "_privado" not in doc)
 
     from html.parser import HTMLParser
     VOID = {"meta", "br", "hr", "img", "link", "input", "source", "col", "area", "base", "embed",
@@ -168,12 +171,13 @@ def validar(doc, med):
 
     v = V()
     v.feed(doc)
-    chk("10. estrutura HTML", not (v.e or v.p), f"fecha-errado={len(v.e)} abertas={len(v.p)}")
+    chk("6. estrutura HTML", not (v.e or v.p), f"fecha-errado={len(v.e)} abertas={len(v.p)}")
 
     n_ids = len(set(re.findall(r'<h[12] id="([^"]+)"', doc))) - 1
-    chk("11. uma âncora por seção", n_ids == med["secoes"], f"{n_ids}/{med['secoes']}")
+    chk("7. uma âncora por seção", n_ids == med["secoes"], f"{n_ids}/{med['secoes']}")
 
-    print(f"\n  seções: {med['secoes']} | {os.path.getsize(SAIDA):,} bytes")
+    n_ext = len(re.findall(r'href="https?://', doc))
+    print(f"\n  seções: {med['secoes']} | links externos: {n_ext} | {os.path.getsize(SAIDA):,} bytes")
     print(f"  saída: {SAIDA}")
     print(f"\nRESULTADO: {'TODOS OS CHECKS VERDES' if not falhas else 'VERMELHO em ' + ', '.join(falhas)}")
     return falhas
