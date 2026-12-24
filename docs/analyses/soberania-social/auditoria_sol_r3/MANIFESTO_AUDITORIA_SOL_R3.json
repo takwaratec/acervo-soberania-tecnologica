@@ -1,0 +1,282 @@
+{
+ "schema": "AUDITORIA_EXTERNA_MANIFESTO/1",
+ "frente": "SOBERANIA-SOCIAL",
+ "rodada": "SOL-R3-CONSULTORIA-EDITORIAL",
+ "data": "2026-12-18",
+ "auditor": "Sol (externo) — Editoria Sol",
+ "tipo_de_rodada": "consultoria editorial do corpus do Release 2 (nao e reauditoria de fidelidade)",
+ "pedido_do_soberano": "fazer um pacote para a editoria Sol e pedir uma consultoria editorial do corpus que sera publicado no Release 2, tendo a soberania social como um desses eixos; o que a editoria acha interessante que se cite nessa frente, a fim de direcionar o leitor ao acervo cientifico contido no repositorio",
+ "objeto": {
+  "arquivo": "docs/analyses/soberania-social/ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V12.md",
+  "copia_no_pacote": "material/PUBLICADO_prosa.md",
+  "sha256": "50c6d06da444e693db8ccc65618230d96af4ffcf6ddbaf7f6899e502faf1f7c0",
+  "bytes": 78602,
+  "e_o_objeto": true
+ },
+ "derivado": {
+  "arquivo": "docs/analyses/soberania-social/ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V12.html",
+  "copia_no_pacote": "material/PUBLICADO_leitura.html",
+  "sha256": "a3a47e1fb01e021fbfc81df68596bb638a7bf6474c9b31ce28000dd55a3070cc",
+  "bytes": 88075,
+  "e_o_objeto": false
+ },
+ "material_de_consulta": [
+  {
+   "arquivo": "material/CONFERENCIA_DE_CUSTODIA_20261218.md",
+   "bytes": 13366,
+   "sha256": "7d45591d40838fe05caf2672ae4c4e32515be8cad052747fe9286381f64b91fd"
+  },
+  {
+   "arquivo": "material/MANIFESTO_FONTES_SOL.json",
+   "bytes": 13276,
+   "sha256": "9cd6b32355169366b8c732702c45fccce28fa9959f5c19ae25713f7fcc81c822"
+  },
+  {
+   "arquivo": "material/PUBLICADO_leitura.html",
+   "bytes": 88075,
+   "sha256": "a3a47e1fb01e021fbfc81df68596bb638a7bf6474c9b31ce28000dd55a3070cc"
+  },
+  {
+   "arquivo": "material/PUBLICADO_prosa.md",
+   "bytes": 78602,
+   "sha256": "50c6d06da444e693db8ccc65618230d96af4ffcf6ddbaf7f6899e502faf1f7c0"
+  },
+  {
+   "arquivo": "material/REVISITA_FRENTES_20261218.md",
+   "bytes": 3353,
+   "sha256": "b74cd362674d57ced57d60c55133ec611d862370ce8d58991d51b3b652c59b33"
+  },
+  {
+   "arquivo": "material/fichas/abreu-2025-benchmarking-construtibilidade-his.md",
+   "bytes": 14420,
+   "sha256": "3bd74692e9da2bd941b592d16edab9986667ed1f502bd3ff3c6424a3181514aa"
+  },
+  {
+   "arquivo": "material/fichas/agriculturas-2007-organizacoes-locais-desenvolvimento.md",
+   "bytes": 3472,
+   "sha256": "dfc754f2415d7a6a447f0894cd1a1c81ec78050625c71684c081141ed7ef78ea"
+  },
+  {
+   "arquivo": "material/fichas/dark-earths-crescimento-arvores-2026.md",
+   "bytes": 12986,
+   "sha256": "506db3b730c79513651cd00e64b1f94bb9857c177c7e6697610c6927235373c7"
+  },
+  {
+   "arquivo": "material/fichas/ferreira-2023-politica-his-ponta-grossa.md",
+   "bytes": 3937,
+   "sha256": "980523212d8a622d1a002ae28f42a0d1a083d7c8bafbe833419dbbc9e7f249f9"
+  },
+  {
+   "arquivo": "material/fichas/furtado-1959-formacao-economica-do-brasil.md",
+   "bytes": 290666,
+   "sha256": "24c47b5bb06fe25d3e44f763d6b7539f9f23a5071b3f75f438324b0ffc5c455b"
+  },
+  {
+   "arquivo": "material/fichas/garrefa-2021-resiliencia-his-apo-coproducao.md",
+   "bytes": 15945,
+   "sha256": "f00173343bc6d5e0525d43afff6e2c81e78729a7b5c1ea3d7a8fbafa2c8085bb"
+  },
+  {
+   "arquivo": "material/fichas/graeber-wengrow-2021-dawn-of-everything.md",
+   "bytes": 9581,
+   "sha256": "b45079f3f3fd9b7ff49cc9b63a4719bf6207c87e8be2e9492bed72a5592d0a4a"
+  },
+  {
+   "arquivo": "material/fichas/hillenkamp-et-al-2025-raizes-da-resistencia.md",
+   "bytes": 9098,
+   "sha256": "844d1a646c2348f41b68c63be755688005a044f6bc9bc42a0b5a56c4a2bad894"
+  },
+  {
+   "arquivo": "material/fichas/ipea-atlas-violencia-2024.md",
+   "bytes": 99690,
+   "sha256": "d60f35c41e5f21c86a8b3b8f205086e971e1e150ef60113dd4c30a7090297485"
+  },
+  {
+   "arquivo": "material/fichas/ipea-como-construir-politicas-publicas.md",
+   "bytes": 116182,
+   "sha256": "2a2cbacec56ab224f903e50f4b8d75a89436e567f3bf92ee4044621bf2a2e8a7"
+  },
+  {
+   "arquivo": "material/fichas/joyce-santos-2009.md",
+   "bytes": 9980,
+   "sha256": "f58f263dea03c76320c4409f5958fd50b4490bcdd0b0c0c1542136274877004e"
+  },
+  {
+   "arquivo": "material/fichas/machin-sosa-et-al-2012-revolucao-agroecologica.md",
+   "bytes": 22156,
+   "sha256": "6c48713c90a6677041ad27a3688532574143305e0a10da20f547ee584b40a3ce"
+  },
+  {
+   "arquivo": "material/fichas/maia-biochar-eucalipto-2021.md",
+   "bytes": 12596,
+   "sha256": "4a1b5f0947a3c29b2268b75fbd44a3569a765434a430c29d1a92980c3426c554"
+  },
+  {
+   "arquivo": "material/fichas/maricato-2000-urbanismo-periferia-globalizada.md",
+   "bytes": 27416,
+   "sha256": "7bf7434239ed7dc6ed47db06726d944a3e8467e8ef9a87394b315f8c68b4a4aa"
+  },
+  {
+   "arquivo": "material/fichas/maricato-2003-metropole-legislacao-desigualdade.md",
+   "bytes": 27822,
+   "sha256": "f0a40af989c732293c318f3c16bb0334ac7432b66e66a39777037f7d45251e6f"
+  },
+  {
+   "arquivo": "material/fichas/maricato-2011-metropoles-desgovernadas.md",
+   "bytes": 14887,
+   "sha256": "a7562f327795fb5c0502ac6e89612162d25087d8c40581eec87d3fd1874b1d6e"
+  },
+  {
+   "arquivo": "material/fichas/marini-1973-dialectica-da-dependencia.md",
+   "bytes": 87382,
+   "sha256": "20502afd257cb0dad04f97f76b434012e78740a3a0531fc7d2bcd0f03fc3f8c8"
+  },
+  {
+   "arquivo": "material/fichas/miccolis-et-al-2016-restauracao-ecologica-safs.md",
+   "bytes": 15912,
+   "sha256": "57b3f41113d5b0db259d337b9212cb093530454cc5a881b5d8a7625967da0ab9"
+  },
+  {
+   "arquivo": "material/fichas/monteiro-2022-metodo-percepcao-valor-his.md",
+   "bytes": 15155,
+   "sha256": "0bcac78a3f61e2664269ec5b38041a2cd317d9edf093fd067e70b8332cf60bc8"
+  },
+  {
+   "arquivo": "material/fichas/oliveira-2020-meio-construido-jane-jacobs.md",
+   "bytes": 23180,
+   "sha256": "d964ce7fedff066cfdd6bde174b0641e19c41c3224b26afa4781cf2e4b054810"
+  },
+  {
+   "arquivo": "material/fichas/oliveira-villa-2024-covid-his.md",
+   "bytes": 9149,
+   "sha256": "9f7b11b97a732adec70b8dc62fed69fb372538a4f2b65840016d7ca4bbf803b3"
+  },
+  {
+   "arquivo": "material/fichas/otoni-villa-2024-resiliencia-ampliabilidade.md",
+   "bytes": 13782,
+   "sha256": "5f2e6b881058ec62fef1003727f4404d577ec1de9223e9959d7fefa32972ed84"
+  },
+  {
+   "arquivo": "material/fichas/pazos-et-al-2025-aerolevantamento-sbn-sol-nascente.md",
+   "bytes": 13984,
+   "sha256": "55478a979468920f71187a75f8b800a11b857bc0e5a8a2504f18d6855a63ef20"
+  },
+  {
+   "arquivo": "material/fichas/pereira-2023-governanca-megaprojetos-amazonia.md",
+   "bytes": 15660,
+   "sha256": "107c3037ffd5f5ed0e20fa87a3c265b1467719129c04b3a4bfbe6b04b7b27325"
+  },
+  {
+   "arquivo": "material/fichas/pessoa-1997-revanche-camponesa.md",
+   "bytes": 17496,
+   "sha256": "eb4a31647d6f1f45c44cac0c3a17802088c0883d459b0c856e814505a2c369a3"
+  },
+  {
+   "arquivo": "material/fichas/petersen-et-al-2017-metodo-analise-agroecossistemas.md",
+   "bytes": 10537,
+   "sha256": "e29411281c846dba4a84295f7d4067fbb4178d78102144a879fac6603f6ea7b8"
+  },
+  {
+   "arquivo": "material/fichas/petrone-1966-baixada-ribeira.md",
+   "bytes": 3557,
+   "sha256": "4625564956ca4bb84b517711ce40bb843871b8d83f3d06a5b5941bedb1eaf8e6"
+  },
+  {
+   "arquivo": "material/fichas/plataformas-digitais-bioeconomia-amazonica-2025.md",
+   "bytes": 11302,
+   "sha256": "c25ad933c5b0eff1f586eec021d2d5ae23e9e3ee94db1e442c44da6da29c2227"
+  },
+  {
+   "arquivo": "material/fichas/porangaba-2020-habitacao-baixa-renda.md",
+   "bytes": 18795,
+   "sha256": "0df0bc09bf4322aeb46759b9450e2482c530eea3b4d4e060ad6a839129fa4a85"
+  },
+  {
+   "arquivo": "material/fichas/rangel-2020-metodo-avaliacao-areas-comuns-his.md",
+   "bytes": 14282,
+   "sha256": "6b801252810a928274ac3a3d03433d9238bd13b40bee236c23b82c3540b2f1ed"
+  },
+  {
+   "arquivo": "material/fichas/reca-fgv-2016-conexao-local.md",
+   "bytes": 2728,
+   "sha256": "bd01a67fee29723cb80d35070921295ad050fb82a43748827a22be5512972f86"
+  },
+  {
+   "arquivo": "material/fichas/rolnik-1999-exclusao-territorial-violencia.md",
+   "bytes": 20816,
+   "sha256": "6b8161ad7a99bf8dd1527db2fa194d49581bd121a0985d345e8c9906a79ed5b4"
+  },
+  {
+   "arquivo": "material/fichas/rousseau-1755-discurso-desigualdade.md",
+   "bytes": 66814,
+   "sha256": "bbc40d6db47531bf98d8a576cca67f1ca36bdc625f72ffe3e3284e2e121b30e1"
+  },
+  {
+   "arquivo": "material/fichas/rousseau-1762-contrato-social.md",
+   "bytes": 227308,
+   "sha256": "06c810c1fa3b4d7bf30ebef897c1da71f5e6ceb5276807445aab72498f1f5679"
+  },
+  {
+   "arquivo": "material/fichas/scott-2025-retiradas-triunfais-deslocados.md",
+   "bytes": 16530,
+   "sha256": "49d061afbaafc45b6cf4622409569f6088a4e2d53b6c241492174109877bb804"
+  },
+  {
+   "arquivo": "material/fichas/simoes-leder-2024-assentamento-seriado.md",
+   "bytes": 10403,
+   "sha256": "06b65805c79f12229d02a01b885c32fe09fd154009cf9c8461da6d8088446d6b"
+  },
+  {
+   "arquivo": "material/fichas/sociobioeconomia-tecnologia-social-amazonia-2024.md",
+   "bytes": 12113,
+   "sha256": "1801525866272c7ad917e248f481620bca5a791186862e3b2de397e38fe6087d"
+  },
+  {
+   "arquivo": "material/fichas/souza-2014-apo-moradias-uniao-ferroviaria.md",
+   "bytes": 13452,
+   "sha256": "5d0183fb1eb8fe1c21d436eb0a99f8258af4841b49f7642228281db7eecb85f4"
+  },
+  {
+   "arquivo": "material/fichas/thielke-2021-apo-porto-alegre.md",
+   "bytes": 3966,
+   "sha256": "c874b2ff47b5a77d6dc9f2afebf081c2b0574abdd88d7c92cec996c8393b66ff"
+  },
+  {
+   "arquivo": "material/fichas/tome-acu-barros-homma-2009-percepcao.md",
+   "bytes": 3124,
+   "sha256": "20f13362579598faeaec7589965c4f8de4d190700572ba5024379aec4c0214ca"
+  },
+  {
+   "arquivo": "material/fichas/wood-2021-caso-ensino-grandes-obras.md",
+   "bytes": 15386,
+   "sha256": "7d4d698a98327dfe9349a7a74d51a60cefa2bd330c487a81512a6bbc73cd42a4"
+  },
+  {
+   "arquivo": "material/gerar_html_estado_da_arte_soberania.py",
+   "bytes": 10703,
+   "sha256": "a2542685551d2143d7c82e3ac219f86dfe5199bec46fe6201af925aed3e9023d"
+  },
+  {
+   "arquivo": "material/os-tupinamba-em-rouen-e-o-horror-de-montaigne.md",
+   "bytes": 8021,
+   "sha256": "a55b86666707646187997dab7029c0e1181888e39a8f6354e16f4040f766ef00"
+  }
+ ],
+ "total_material": 48,
+ "o_que_nao_viaja": "PDFs de terceiros: custodia privada <remoto>:CustodiaAcervo/soberania-social-auditoria-20261206/pdf/ com sha256; canonico gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/soberania-social-auditoria-20261205/pdf/, 46 de 46 conferidos em 2026-12-18",
+ "rodadas_anteriores": {
+  "R1": {
+   "data": "2026-12-16",
+   "objeto_sha256": "97eb4c0450502a52a978c6c57a6dff785549acb10e8fb3f4f60b25961f094d7d",
+   "objeto_bytes": 72085,
+   "parecer": "CORRIGIR_ANTES"
+  },
+  "R2": {
+   "data": "2026-12-16",
+   "objeto_sha256": "59610a72d52e4ca994633340b74fa242a30d38568921446aeb1b925866b425f9",
+   "objeto_bytes": 76050,
+   "parecer": "nao registrado no repositorio"
+  }
+ },
+ "nota": "a v12 evoluiu em 2026-12-18 (Graeber resolvido no Drive; nota de Montaigne incorporada); o objeto desta rodada e a versao vigente na main"
+}

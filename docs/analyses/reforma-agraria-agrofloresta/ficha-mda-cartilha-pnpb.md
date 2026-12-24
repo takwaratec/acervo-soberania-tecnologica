@@ -15,8 +15,8 @@ frente: REFORMA-AGRARIA
 data_revisao: 2026-12-19
 responsavel_curadoria: Fabio F. Resck
 assistencia_documental: "agente de IA, sujeito a revisao humana"
-fonte_primaria: "PDF integral conferido (biblioteca de custodia pu-vegetal-refs2-20261218)"
-pacote_fonte_privado: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/pu-vegetal-refs2-20261218/mda-cartilha-pnpb.pdf"
+fonte_primaria: "PDF integral conferido (biblioteca de custodia reforma-agraria-agrofloresta-refs2-20261218)"
+pacote_fonte_privado: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/reforma-agraria-agrofloresta-refs2-20261218/mda-cartilha-pnpb.pdf"
 hash_sha256: "e703f0ba3812a8c74557caf96f6fba25cbc46d8a3d7bfafa0d3a57e165013382"
 hash_verificado_em: 2026-12-19
 declaracao_ia: "ficha produzida com assistencia de IA a partir da leitura integral do texto extraido da obra custodiada; conferencia humana pendente"

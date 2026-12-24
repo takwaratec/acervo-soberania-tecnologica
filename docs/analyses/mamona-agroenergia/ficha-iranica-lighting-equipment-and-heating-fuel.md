@@ -15,8 +15,8 @@ frente: MAMONA-AGROENERGIA
 data_revisao: 2026-12-19
 responsavel_curadoria: Fabio F. Resck
 assistencia_documental: "agente de IA, sujeito a revisao humana"
-fonte_primaria: "pagina HTML integral conferida (biblioteca de custodia pu-vegetal-refs2-20261218)"
-pacote_fonte_privado: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/pu-vegetal-refs2-20261218/iranica-lighting-equipment-and-heating-fuel.html"
+fonte_primaria: "pagina HTML integral conferida (biblioteca de custodia mamona-agroenergia-refs2-20261218)"
+pacote_fonte_privado: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/mamona-agroenergia-refs2-20261218/iranica-lighting-equipment-and-heating-fuel.html"
 hash_sha256: "b061897a192c78940acc13e80b7adba9bbcce1d9451762300ba9e7dc7069c2cb"
 hash_verificado_em: 2026-12-19
 declaracao_ia: "ficha produzida com assistencia de IA a partir da leitura integral do texto extraido da obra custodiada; conferencia humana pendente"

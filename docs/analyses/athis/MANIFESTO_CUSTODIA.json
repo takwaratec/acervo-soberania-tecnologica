@@ -17,18 +17,18 @@
  "peca": {
   "markdown": {
    "arquivo": "docs/analyses/athis/estado-da-arte.md",
-   "bytes": 76688,
-   "sha256": "a1bdef6a11a41dad5d47495b85dabb3621639d79858db735b4cc445bf85408db"
+   "bytes": 78070,
+   "sha256": "29e7b5333b49b0df25ef0c26d7180fd7341743d2a5c23603405d96270bcc250c"
   },
   "pdf": {
    "arquivo": "estado-da-arte.pdf",
-   "sha256": "746dab3a0375c836ff420a1e600677c3a1e68acf1b7bf342d6887b66d14f8dab",
-   "bytes": 119920,
+   "sha256": "b2147d282b922fb52260eab456e364d55662ba0c459d7d1ac7fce90c3858e7ce",
+   "bytes": 118987,
    "caminho_no_drive": "TakwaraTec_Acervo/00_CUSTODIA_R4/his-athis-gaveta-r4-20261210/peca/estado-da-arte.pdf",
    "drive_id": "1BJzkWvM_2gYA8eB9llHCGUq7qF3Aj6Fk",
-   "nota": "edicao de 17/12/2026, com encerramento critico, ligacao com o bambu, glossario e bibliografia",
+   "nota": "edicao de 20/12/2026, acata o parecer externo Sol R2 (F01 a F06): 18 por cento sem 176, leitura integral declarada sem contradicao, denominadores de Bastos, normas ABNT de bambu, curriculo pela LDB e sem a nota de custodia na peca (e T2 do Teco R2.2: 'as tres ja estao medidas' qualificado)",
    "paginas": 22,
-   "data": "2026-12-17"
+   "data": "2026-12-20"
   },
   "edicoes_anteriores": [
    {
@@ -77,6 +77,12 @@
     "data": "2026-12-15",
     "bytes": 119924,
     "sha256": "58cff278c761dc9c036434c70fbb0033ce0b89e532ed18dcc04cf9aec4eed386",
+    "estado": "substituida"
+   },
+   {
+    "data": "2026-12-17",
+    "bytes": 119920,
+    "sha256": "746dab3a0375c836ff420a1e600677c3a1e68acf1b7bf342d6887b66d14f8dab",
     "estado": "substituida"
    }
   ]

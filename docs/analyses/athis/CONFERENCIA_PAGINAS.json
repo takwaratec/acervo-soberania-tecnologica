@@ -3,12 +3,11 @@
  "frente": "HIS-ATHIS",
  "peca": {
   "arquivo": "docs/analyses/athis/estado-da-arte.md",
-  "bytes": 76688,
-  "sha256": "a1bdef6a11a41dad5d47495b85dabb3621639d79858db735b4cc445bf85408db"
+  "bytes": 78070,
+  "sha256": "29e7b5333b49b0df25ef0c26d7180fd7341743d2a5c23603405d96270bcc250c"
  },
- "gerado_em": "2026-12-19",
+ "gerado_em": "2026-12-20",
  "mede": "para cada uma das 150 chamadas autor-ano entre parenteses do texto publicado, a pagina do PDF custodiado em que a afirmacao esta ancorada — ou o artigo da Lei 11.888/2008, quando a fonte e a lei",
- "nao_mede": "se a obra sustenta a afirmacao para alem da pagina; nem a leitura integral da obra, que nao foi feita e o texto diz",
  "convencao": "pagina do PDF (contagem do arquivo, primeira pagina = 1), nao a pagina impressa no rodape; a lei de 2008 e citada por artigo porque nao tem PDF custodiado",
  "totais": {
   "chamadas": 150,
@@ -18,7 +17,35 @@
   "rotulos_no_campo_obra": 28,
   "fontes_legais": 1
  },
- "nota_dos_totais": "obras_distintas separa o rotulo composto 'Oliveira e Villa, 2024; Garrefa et al., 2021' em duas obras e não conta 'Brasil, 2008'; rotulos_no_campo_obra conta os valores distintos do campo obra como impressos",
+ "obras_lista": [
+  "Abreu et al., 2025",
+  "Andrade e Meyer, 2025",
+  "Azevedo et al., 2025",
+  "Balbim et al., 2023",
+  "Barros, 2012",
+  "Bastos, 2023",
+  "Cardoso e Lopes, 2022",
+  "Correia, 2010",
+  "Costa, 2026",
+  "Garrefa et al., 2021",
+  "Ipea, 2024",
+  "Maricato, 2000",
+  "Maricato, 2011",
+  "Monteiro e Miron, 2018",
+  "Oliveira e Villa, 2024",
+  "Otoni e Villa, 2024",
+  "Quesada Tavares et al., 2025",
+  "Rangel et al., 2020",
+  "Rolnik, 1999",
+  "Santos, 2009",
+  "Scotton et al., 2021",
+  "Simões e Leder, 2024",
+  "Sombrio, 2025",
+  "Souza, 2020",
+  "Thielke, 2021",
+  "Viana et al., 2024"
+ ],
+ "nota_dos_totais": "obras_lista nomeia as 26 obras de obras_distintas; sai dos 28 rotulos do campo obra, menos 'Brasil, 2008', menos o rotulo composto 'Oliveira e Villa, 2024; Garrefa et al., 2021', que repete duas obras ja nomeadas; rotulos_no_campo_obra conta os 28 como impressos",
  "metodos": {
   "derivacao": 1,
   "juizo": 1,
@@ -1018,9 +1045,9 @@
    "i": 122,
    "obra": "Sombrio, 2025",
    "metodo": "sintese",
-   "pagina_pdf": 87,
-   "frase": "O repertório é territorial e administrativo, com diagnóstico por região a partir da pesquisa domiciliar, tipologias de solução padronizadas, catálogo de kits com orçamento fechado,",
-   "nota": "p.87: kits com projetos e orcamentos detalhados em catalogo que diferencia valores por estados e regioes; eixo solucao-padrao p.197"
+   "pagina_pdf": 210,
+   "frase": "As conclusões da tese pedem padronização de sistemas, bancos de dados e procedimentos entre os entes federativos, diagnóstico local detalhado como primeiro passo da execução, dois eixos de atendimento, um padronizado e outro individualizado, soluções-padrão regionais incentivadas pelas assistências técnicas locais, catálogo colaborativo dessas soluções e redes de agentes locais",
+   "nota": "p.210 (conclusoes da tese): padronizacao entre entes, diagnostico local como primeiro passo, dois eixos (padronizado e individualizado), solucoes-padrao regionais pelas assistencias tecnicas locais, catalogo colaborativo, redes de agentes locais"
   },
   {
    "i": 123,

@@ -9,13 +9,17 @@ responsavel_curadoria: Fabio Takwara
 
 Gaveta da frente `MAMONA-AGROENERGIA` (aberta por ato do soberano de 19/12/2026). Guarda o **capítulo da mamona** — o óleo por inteiro, os usos que não são poliuretano, o combustível e o veneno — e a **bibliografia que é o seu lastro**: a lamparina de óleo de mamona no Egito antigo, na Pérsia e na Índia, e os lubrificantes vegetais de motor.
 
-## O capítulo e o seu apêndice
+## O capítulo, o apêndice e a revisão em HTML
 
-[A mamona por inteiro: graxas, lubrificantes, combustível e o veneno](https://github.com/takwaratec/acervo-soberania-tecnologica/blob/main/docs/analyses/pu-vegetal/CAPITULO_MAMONA_GRAXAS_COMBUSTIVEL_RICINA_20261216.md) (16/12/2026) — está em [PU-VEGETAL](../pu-vegetal/index.md); a migração do capítulo e do apêndice para esta gaveta é o próximo PR desta frente.
+- [A mamona por inteiro: graxas, lubrificantes, combustível e o veneno](CAPITULO_MAMONA_GRAXAS_COMBUSTIVEL_RICINA_20261216.md) (16/12/2026) — o capítulo; veio de PU-VEGETAL por ato do soberano de 20/12/2026.
+- [Apêndice A de leitura](LEITURA_apendice-mamona.md) — a mesma matéria em leitura corrida.
+- [Revisão em HTML do capítulo](REVISAO_capitulo-mamona.html) — no molde editorial, gerada por [`gerar_revisao_mamona.py`](gerar_revisao_mamona.py).
+
+As fontes do capítulo foram custodiadas em 18/12/2026 sob a gaveta PU-VEGETAL (Drive `00_CUSTODIA_R4/pu-vegetal-20261218/`, 52 arquivos; extração local em `_privado/governanca-operacional/extracoes/pu-vegetal/mamona-20261216/`). Em 20/12/2026 as cópias da gaveta própria foram feitas em `_privado/governanca-operacional/extracoes/mamona-agroenergia/mamona-20261216/` (13 arquivos) — ver [custódia](CUSTODIA_MAMONA_AGROENERGIA_20261220.md).
 
 ## Bibliografia de lastro (6 fichas, `em-revisao-documental`)
 
-Custódia em `_privado/fontes-documentais/pu-vegetal-refs2-20261218/` e no Drive `00_CUSTODIA_R4/pu-vegetal-20261218-refs2/`.
+Custódia em `_privado/fontes-documentais/mamona-agroenergia-refs2-20261218/` (6 fontes) — ver [custódia](CUSTODIA_MAMONA_AGROENERGIA_20261220.md).
 
 - [Velu Pillai 1940 — Travancore State Manual, vol. 1](ficha-travancore-state-manual-vol1.md): o rícino como medicinal e lubrificante; a frase de "óleo de lamparina" não está aqui.
 - [Travancore State Manual, vol. 2](ficha-travancore-state-manual-vol2.md): o imposto pago em óleo de rícino para tochas.

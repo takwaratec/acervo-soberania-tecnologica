@@ -15,8 +15,8 @@ frente: MAMONA-AGROENERGIA
 data_revisao: 2026-12-19
 responsavel_curadoria: Fabio F. Resck
 assistencia_documental: "agente de IA, sujeito a revisao humana"
-fonte_primaria: "PDF integral conferido (biblioteca de custodia pu-vegetal-refs2-20261218)"
-pacote_fonte_privado: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/pu-vegetal-refs2-20261218/travancore-state-manual-vol2.pdf"
+fonte_primaria: "PDF integral conferido (biblioteca de custodia mamona-agroenergia-refs2-20261218)"
+pacote_fonte_privado: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/mamona-agroenergia-refs2-20261218/travancore-state-manual-vol2.pdf"
 hash_sha256: "d0aaf2d776db88e0476704b97595d331b5041620cf5ceb64106c06539af9a7b0"
 hash_verificado_em: 2026-12-19
 declaracao_ia: "ficha produzida com assistencia de IA a partir da leitura da obra custodiada (busca no texto integral e leitura das secoes pertinentes); conferencia humana pendente"

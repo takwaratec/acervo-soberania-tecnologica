@@ -1,0 +1,27 @@
+{
+ "front": "ORCID-ZENODO-R1",
+ "repo": "takwaratec/acervo-soberania-tecnologica",
+ "write_scope": [
+  "docs/analyses/visao-do-autor/**"
+ ],
+ "nome_humano": "ORCID–Zenodo — unificação dos perfis e correção documental da visão autoral",
+ "aberta_por": "FABIO_SOBERANO",
+ "aberta_em": "2026-12-19T15:21:54Z",
+ "topico": "orcid-zenodo",
+ "nota": "Frente aberta por ordem do soberano em 2026-12-19 (DM: autorizado), a partir do parecer do Sol sobre o PR #411 (auditoria externa da visão autoral): frente específica ORCID-ZENODO-R1, separada da MTCC-MEMORIA-AUTORAL. Objeto: unificação documental dos perfis ORCID (canônico 0000-0001-8815-3885; aposentar 0009-0002-6044-2583), correção dos 8 front matters + anais + leitura (orcid_autor 0009->8815), índice da gaveta (DOIs de versão atrasados), ficha de configuração ORCID e modelo de depósito Zenodo. NÃO altera o pacote selado do PR #411 (auditoria_sol_r1/**); NÃO toca em outra frente; NÃO publica no Zenodo nem edita o perfil ORCID (atos manuais do soberano).",
+ "estado": "ABERTA",
+ "criterio_terminal": [
+  "grep -rn '0009-0002-6044-2583' docs/analyses/visao-do-autor/ devolve 0 ocorrencias depois da correcao",
+  "orcid_autor dos 8 cadernos/anexo (pt+en), dos anais e a linha do autor nos corpos (pt/en) passam a 0000-0001-8815-3885 (canonico decidido em 19/12/2026)",
+  "index.md: Caderno 1 = 10.5281/zenodo.21778046 (v1.2) e Caderno 4 = 10.5281/zenodo.21780878 (v1.4); os outros 6 DOIs permanecem os ja listados",
+  "LEITURA_anais-pesquisa-2018-2024.html coerente com leitura-anais-pesquisa-2018-2024.md (mesmo ORCID)",
+  "pacote selado docs/analyses/visao-do-autor/auditoria_sol_r1/** byte a byte igual ao commit 70a563da (sha256 conferidos)",
+  "RELATORIO_CORRECAO_R1.md registra: arquivos alterados, contagem de substituicoes, DOIs de versao conferidos no Zenodo e o que NAO foi alterado",
+  "diff restrito a docs/analyses/visao-do-autor/** (mais o bootstrap do registro governanca/frentes/ORCID-ZENODO-R1.json, concedido pelo gate)"
+ ],
+ "origem": "TOPICO_ABERTO_PELO_SOBERANO",
+ "nao_e_map": true,
+ "aviso": "frente aberta em runtime; o MAPA_DE_FRENTES_R4 permanece o catalogo das herdadas",
+ "promovida_em": "2026-12-19T15:25:16Z",
+ "promovida_por_task": "ORCID-ZENODO-R1-CORRECAO-ORCID-INDICE-20261219-R1"
+}

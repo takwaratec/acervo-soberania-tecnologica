@@ -35,7 +35,7 @@ O Acervo já possui documentos que dialogam com esta gaveta e permanecem em seus
 - [Economia solidária e tecnologia social — Tânia Cristina da Silva Cruz](../respaldo-academico/tania-cruz-2006-economia-solidaria-tecnologia-social.md)
 - [Solo em sistemas integrados na Amazônia oriental](../bioeconomia-amazonica/souza-et-al-2024-solo-sistemas-integrados.md)
 - [Incêndios florestais no Acre](../bioeconomia-amazonica/silva-2017-dinamica-incendios-acre.md)
-- [Carbono em matas ciliares](../bioeconomia-amazonica/martins-2004-carbono-matas-ciliares.md)
+- [Carbono em matas ciliares](../bambu-carbono/martins-2004-carbono-matas-ciliares.md)
 
 Esses vínculos são temáticos. Não significam que as fontes analisaram o Assentamento Mário Lago, o Coletivo Terra Viva ou qualquer iniciativa específica da ECOSALA.
 
@@ -231,7 +231,7 @@ Fichas R4 do lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` (30 PDFs reba
 - [Siliprandi (2011) — Resumo da tese na Revista Brasileira de Agroecologia (2011)](ficha-siliprandi-2011-mulheres-agroecologia-resumo-rbagroecologia.md)
 - [Telles (2018) — Desvelando a economia invisível das agricultoras agroecológicas (2018)](ficha-telles-2018-economia-invisivel-agricultoras-agroecologicas.md)
 - [Barros & Homma (2009) — Percepção dos agricultores nipo-brasileiros de Tomé-Açu sobre SAFs (2009)](ficha-tome-acu-barros-homma-2009-percepcao.md)
-- [Brancher (2010) — Estoque e ciclagem de carbono de sistemas agroflorestais em Tomé-Açu (2010)](ficha-tome-acu-brancher-2010-carbono.md)
+- [Brancher (2010) — Estoque e ciclagem de carbono de sistemas agroflorestais em Tomé-Açu (2010)](../bambu-carbono/ficha-tome-acu-brancher-2010-carbono.md)
 - [Oliveira Neto et al. (2022) — Sistemas agroflorestais associados à regeneração natural em Tomé-Açu (2022)](ficha-tome-acu-oliveira-neto-et-al-2022-regeneracao-natural.md)
 - [Souza (2013) — Fluxo de óxido nitroso (N2O) do solo em sistema agroflorestal em Tomé Açu (2013)](ficha-tome-acu-souza-2013-n2o.md)
 - [Veiga & Tourrand (2004) — Potencial e adoção de sistemas silvipastoris na Amazônia Oriental (2004)](ficha-veiga-2004-potencial-e-adocao-de-sistemas-silvipastoris-.md)
@@ -254,3 +254,36 @@ Sete obras que estavam só como registro bibliográfico ganharam PDF custodiado 
 
 - [Cartilha do PNPB (MDA) — Inclusão social e desenvolvimento territorial](ficha-mda-cartilha-pnpb.md): a cartilha oficial do Programa Nacional de Produção e Uso de Biodiesel; compras de mamona de 2008 e 2009 (13 mil ha / 5,8 mil t e 46 mil ha / 24 mil t), sem ano impresso.
 - [Caderno da Comissão de Agroenergia da ANA — setembro de 2011](ficha-ana-caderno-comissao-agroenergia-2011.md): a Articulação Nacional de Agroecologia sobre agrocombustíveis e agricultura familiar; a frase «não há até hoje biodiesel feito de mamona» (p. 59 impressa / PDF p. 60).
+
+Custódia das duas fontes: `_privado/fontes-documentais/reforma-agraria-agrofloresta-refs2-20261218/` (local) — ver [custódia](CUSTODIA_REFORMA_AGRARIA_AGROFLORESTA_20261220.md).
+
+## Habitação, acampados e o bambu internacional (20/12/2026)
+
+- [Repórter Brasil 24/02/2025 — 145.100 famílias acampadas em 2.045 acampamentos](ficha-reporterbrasil-20250224-acampados.md): primeiro número oficial da demanda (Incra via LAI)
+- [Repórter Brasil 23/01/2025 — 71 mil assentados em 2024, MST contesta](ficha-reporterbrasil-20250123-assentados-71mil.md): o que conta como assentado
+- [Incra 15/05/2026 — R$ 1 bilhão do Crédito Instalação Habitacional](ficha-incra-20260515-credito-instalacao-1bilhao.md): 11.783 famílias (2023–05/2026); R$ 107 mil / R$ 97,5 mil
+- [Agência Gov 17/05/2026 — valores do Crédito Instalação Habitacional](ficha-agenciagov-202605-habitacao-assentamentos.md): R$ 107 mil, R$ 97,5 mil, R$ 55 mil, R$ 50 mil; carência 3 anos; 96%
+- [FJP 10/06/2026 — déficit habitacional total 2024](ficha-fjp-202606-deficit-habitacional-5773983.md): 5.773.983 domicílios (7,4%)
+- [Colômbia — Ley 2206 de 2022 (MinVivienda)](ficha-colombia-ley-2206-2022-guadua.md): incentivo ao uso produtivo da guadua e do bambu (página do MinVivienda; PDF da lei não baixado)
+- [Costa Rica — Proyecto Nacional de Bambú (bp617)](ficha-pnb-costa-rica-habitat-bp617.md): >2.600 casas, 350 ha, ~20% mais baratas, FUNBAMBU
+- [Costa Rica — PNB na Cúpula da Terra +5 (ONU)](ficha-un-earthsummit5-pnb-costa-rica.md): case de sucesso
+- [Warka Water — página do criador](ficha-warkawater-2026-warkatower.md): estrutura passiva de bambu
+- [Warka Water — relatório de revisão em sítio (AGA, 2019)](ficha-aga-khan-2019-warka-water.md): colapso em ≈11 meses, bambu por intemperismo, negligência/ausência de apropriação
+- [Boogaali Bikes (Uganda)](ficha-boogaali-bikes-uganda.md): quadros de bicicleta em bambu
+- [CooP-Africa — abordagem de acesso e mobilidade](ficha-coop-africa-2026-access-mobility.md): bicicletas como meio de acesso (Quênia/Uganda)
+- [CooP-Uganda](ficha-coop-uganda.md): braço ugandense
+- [Swissinfo 11/03/2022 — Equador: 260 casas de caña guadua em Manabí](ficha-swissinfo-2022-ecuador-viviendas-bambu.md): 56 m², US$ 18.700/casa
+- [Incra 20/07/2021 — Bahia: mais de 800 moradias em 39 assentamentos](ficha-incra-bahia-2021-800-moradias.md)
+- [Incra 07/04/2026 — Mato Grosso: R$ 76 milhões em Crédito Instalação](ficha-incra-mt-2026-76milhoes.md): 4,6 mil créditos, >4 mil famílias
+
+**Custódia:** capturas integrais em 20/12/2026 (binário + texto extraído) em `_privado/fontes-documentais/reforma-agraria-web-20261220/` (16 arquivos); hashes conferidos arquivo a arquivo contra as fichas. Fontes web não custodiadas que as notícias citam (ofício do Incra via LAI, planilhas, PDF da Ley 2206/2022, MNPO PNHR V018) **não** estão aqui.
+
+### Documentos primários da rodada 2 (20/12/2026)
+
+- [Colômbia — Ley 2206 de 2022, texto integral (11 p.)](ficha-colombia-ley-2206-2022-texto.md): art. 10 crédito/seguro; art. 17 § cota 30%; art. 21 exclusões
+- [FJP — Déficit Habitacional no Brasil 2024, relatório (90 p.)](ficha-fjp-deficit-habitacional-2024-relatorio.md): 5.773.983 total; rural 571.381 (9,9%)
+- [MNPO MCMV-Rural 2023 (49 p.)](ficha-mnpo-mcmv-rural-2023.md): §3.1.1 c técnicas/tecnologias construtivas regionais + normas ABNT; §3.1.6.3.1 assentado
+- [NEC-SE-Guadúa — Equador (103 p.)](ficha-ecuador-nec-se-guadua.md): Acuerdo 033-16/2016; 2 níveis; 2,0 kN/m²
+- [INCRA — Relatório de Gestão 2025 (164 p.)](ficha-incra-relatorio-gestao-2025.md): 104,8 mil famílias no PNRA; R$ 1 bi Crédito Instalação; Indicador 06 (sem valor absoluto)
+
+**Custódia rodada 2:** 26 arquivos locais (23.280.279 B), Drive 27 objetos, sha256 **26/26**; recibo atualizado `RECIBO_CUSTODIA_REFORMA_AGRARIA_WEB_20261220.json`.

@@ -51,6 +51,6 @@ cinco tem rota livre conhecida; só acesso institucional, compra ou empréstimo 
 
 ## 3. O que isto muda
 
-Não muda o estatuto de nenhuma citação do [capítulo da mamona](CAPITULO_MAMONA_GRAXAS_COMBUSTIVEL_RICINA_20261216.md).
+Não muda o estatuto de nenhuma citação do [capítulo da mamona](../mamona-agroenergia/CAPITULO_MAMONA_GRAXAS_COMBUSTIVEL_RICINA_20261216.md).
 O bulk passa a estar no Drive com recibo; as duas rodadas de custódia (17 + 8 documentos) seguem
 como estavam. Nada homologado.

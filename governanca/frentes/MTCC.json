@@ -10,8 +10,13 @@
  "aberta_em": "2026-11-21T13:42:44Z",
  "topico": "telegram-7514",
  "nota": "Consolidacao da R4 conduzida pelo MTCC. Executa o parecer do auditor Sol de 2026-11-21 (PARECER_AUDITORIA_TRIPLA nao homologa arquitetura integrada) dentro dos protocolos R4 homologados. Frente principal e modelo: Bambu Science. Cockpit espera o contrato unico e as correcoes. O MTCC conduz execucao; homologacao do padrao e do soberano com parecer de terceiro. Regra vigente: toda correcao baseada em auditoria volta ao mesmo auditor antes de ser declarada fechada.",
- "estado": "EM_SEMENTE",
- "criterio_terminal": null,
+ "estado": "ABERTA",
+ "criterio_terminal": [
+  "entregue ops/command-center/metodo/ENTREGA_HTML_REVISAO_ESTADO_DA_ARTE_R4.md (schema, status CANDIDATO, o que a frente entrega, front matter, estrutura, html autossuficiente, downgrade de layout ao DS do Almanake, citacao, limites)",
+  "entregue ops/command-center/metodo/validar_entrega_estado_da_arte.py — gate que mede a gaveta: md+html com nomes fixos, front matter, html autossuficiente sem caminho de maquina, um h1, h2/h3, procedencia/footer, zero nome .md no corpo; sai 0 so com tudo ok e 2 com alvo ausente",
+  "linha de base medida nas 20 gavetas do acervo em 61d63483: 3/20 com html de nome fixo; 9/20 com md de nome fixo; reprova ate 13/13 na bambu-exotico-e-nativo e 14/14 em reforma-agraria-agrofloresta; a medicao esta em task-results/MTCC/PADRAO-ENTREGA-HTML-ESTADO-DA-ARTE-20261223R1/LINHA_DE_BASE.json e RELATORIO.md",
+  "nenhuma gaveta alterada; nada publicado; nada homologado; sem alteracao em Midia/Editorial (layout do Almanake permanece dele)"
+ ],
  "origem": "TOPICO_ABERTO_PELO_SOBERANO",
  "nao_e_map": true,
  "aviso": "frente aberta em runtime; o MAPA_DE_FRENTES_R4 permanece o catalogo das herdadas",
@@ -34,5 +39,7 @@
    "ops/command-center/metodo/**"
   ],
   "o_que_nao_muda": "a frente ja aberta nao e cancelada; o registro anterior fica neste campo, nao se apaga (Art. 7.2)"
- }
+ },
+ "promovida_em": "2026-12-23T16:54:47Z",
+ "promovida_por_task": "MTCC-PADRAO-ENTREGA-HTML-ESTADO-DA-ARTE-20261223-R1"
 }

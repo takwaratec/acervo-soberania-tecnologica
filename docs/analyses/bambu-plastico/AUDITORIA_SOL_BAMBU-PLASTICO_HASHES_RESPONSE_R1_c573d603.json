@@ -1,0 +1,29 @@
+{
+ "schema": "TAKWARATEC_R4_AUDIT_HASHES_RESPONSE_R1",
+ "manifest_id": "BAMBU-PLASTICO-AUDITORIA-EXTERNA-20261223-R1",
+ "alvo_commit": "c573d6032d7ae771e97e60ef03f0a69f54f8d6c2",
+ "contagem": {
+  "objetos": 18,
+  "bytes_total": 306450
+ },
+ "hashes": {
+  "docs/analyses/bambu-plastico/CUSTODIA_P2_20261223.md": "b9640b7dd26a274e4cec79cefc03d68a369ae566a0e5767e4dbdd66c8dc3509b",
+  "docs/analyses/bambu-plastico/NOTA_TECO_R1_ACATAMENTO.md": "74f047142f7d696e16d871e4caa6f5b126ad77a855da7c686a55d18d336b8d54",
+  "docs/analyses/bambu-plastico/auditoria_interna_teco/BRIEF_R1.md": "5eca4cd91a164a013029d897e1070f29180d37544f288fed5d1900818546fe10",
+  "docs/analyses/bambu-plastico/auditoria_interna_teco/PARECER_TECO_R1.md": "2c2f58feb20f86f9be663e6bdc85393e7cf2aa1efbed65fc92a04ac63c07f713",
+  "docs/analyses/bambu-plastico/auditoria_interna_teco/TRANSCRIPT_R1.log": "6cf2daa6e00a368ba5fca8ac081aec46d22494f5868f89228d46f99a3e4d5dfa",
+  "docs/analyses/bambu-plastico/ficha-aesan-2021-plasticos-bambu.md": "15b145d678b08db55b2325a96039914634b62be4d390128e528e872cc8292e24",
+  "docs/analyses/bambu-plastico/ficha-anvisa-qa-materiais-contato-2020.md": "4c5d98978d25cd60b3d1590ffeb9331fbfcf9ba23e53d3b4a4c8920782640ef2",
+  "docs/analyses/bambu-plastico/ficha-anvisa-rdc-56-2012.md": "7d7e65bec45ad02e9fe45b3ad270310a5bc969fdbfc5a261c0c18d3c7f47e214",
+  "docs/analyses/bambu-plastico/ficha-anvisa-rdc-589-2021.md": "86bd355b7a39c3174b84f724735465b349c965b44230b34c9bed5c6b55d1092e",
+  "docs/analyses/bambu-plastico/ficha-bfr-2026-faq-melamina-bambu.md": "fc1e5e217d457bf1007edcb8912d53ed79626c9ea34145535feb322b4dfaec77",
+  "docs/analyses/bambu-plastico/ficha-ce-bamboozling-2022.md": "2a003e04abe628c71231b0c1ba5942400d564b6c07d0d221d47785d6a95461bf",
+  "docs/analyses/bambu-plastico/ficha-comex-4ncm-2020-2025.md": "58d775c3c9fe613615411acf23ecf85cb48ec5babde0100d967126e0e14dcb8c",
+  "docs/analyses/bambu-plastico/ficha-fcm-wg-note-2020-bambu.md": "454e9f6c5b94c8618db5654b4f394657192205174dc268fd2d3a28e9d685c5c6",
+  "docs/analyses/bambu-plastico/ficha-fsa-uk-2024-bambu-plastico.md": "a316831ef9e25e71fd0e1da1721b1b60c79f0a2ac7843de0473ab8ab9bb3cd43",
+  "docs/analyses/bambu-plastico/ficha-gb-18580-2025.md": "c2a2f2de23b4954b8e3de618b7aabda47c55482461ae2bad218cad084644f564",
+  "docs/analyses/bambu-plastico/ficha-lgl-bayern-2018-bambu.md": "c8968c87531c392948f2c86a2c1fa336032b3c029eaad937edb16b86b760523c",
+  "docs/analyses/bambu-plastico/ficha-liu-2024-toxics-melamina.md": "8548b5bfb4b62e8eb5ccb4e2bbab4eee2c043bcbddb2e24b006fdbd3d55a6ba6",
+  "docs/analyses/bambu-plastico/index.md": "5c1c2e5371591f87500169073a604b1ec8161aea77c3a16856589d4db89d114d"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "schema": "TAKWARATEC_R4_HASHES_RESPONSE_R1",
+ "manifest_id": "HIS-ATHIS-AUDIT-20261220-R2",
+ "commit_do_conteudo": "f78836e5f860fb0677e61befa72a6bfce618dd06",
+ "manifest_path": "ops/command-center/transicao-r4/auditoria-sol/HIS-ATHIS-20261212/MANIFESTO_AUDITORIA_R2.json",
+ "sha256_do_manifesto": "01e5656b563bb4db789e7eb22cccbb0a19e5087b1e91b7e4e6ec9dfb4b4285a5",
+ "bytes_do_manifesto": 12722,
+ "metodo": "sha256 calculado sobre os bytes do proprio manifesto; conferido depois com `git show <commit>:<path>` pelo mesmo algoritmo.",
+ "total_fontes": 5,
+ "fontes_sha256": {
+  "docs/analyses/athis/estado-da-arte.md": "29e7b5333b49b0df25ef0c26d7180fd7341743d2a5c23603405d96270bcc250c",
+  "docs/analyses/athis/estado-da-arte.html": "0760562357c56ab2004c21754999bd4f3cfee3809b37eb232d0099c5f53697e0",
+  "docs/analyses/athis/CONFERENCIA_PAGINAS.json": "decd855cc59ab2eba143864d2e5f54371603f45c101d9848b1e8fabd7bc3e845",
+  "docs/analyses/athis/MANIFESTO_CUSTODIA.json": "44e4fcab9fa2df65a979c7814907e9e2cc64785b10c4352913ce2fa6bf4f05fe",
+  "docs/analyses/athis/NOTA_DE_CUSTODIA.md": "555c1295b5e6d8361f49366243fb245457cb4f64cfe30c734c222cd25bc9c92e"
+ },
+ "sha256_do_parecer_teco": "96793c5dfd2604228302daea4afe1eea14892afc55719800f8e326d41b7f674d",
+ "sha256_do_acatamento_teco": "f58631f505c778074db23e3383522c75bdc6f80081091e9aebb1c87e5cf80d9e"
+}

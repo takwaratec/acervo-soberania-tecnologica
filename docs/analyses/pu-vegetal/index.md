@@ -128,12 +128,12 @@ O corpus foi herdado da R1 e está em reprocessamento pela R4. O inventário ver
 
 ---
 
-## 5. Capítulo — a mamona por inteiro: graxas, lubrificantes, combustível, veneno
+## 5. Capítulo da mamona — na gaveta própria (MAMONA-AGROENERGIA)
 
-Capítulo de contexto (16/12/2026): a planta e o óleo que dão origem a este PU, os usos industriais que não são PU, e a toxina.
+Capítulo de contexto (16/12/2026): a planta e o óleo que dão origem a este PU, os usos industriais que não são PU, e a toxina. Saiu desta gaveta por ato do soberano de 20/12/2026 e está em [Mamona e Agroenergia](../mamona-agroenergia/index.md).
 
-- [A mamona por inteiro: graxas, lubrificantes, combustível e o veneno](CAPITULO_MAMONA_GRAXAS_COMBUSTIVEL_RICINA_20261216.md) — 90% ácido ricinoléico; o 12-hidroxiestearato de lítio da graxa de lítio; o óleo nos motores rotativos (até 30% no combustível); o biodiesel de mamona e a barreira da viscosidade (ANP 7/2008); o mercado (Índia ~90% da produção, Brasil ~2% — 43,6 mil t em 2025, 94% na Bahia; importador líquido de óleo nos anos de 2024 e 2025 — leitura anual, não condição permanente); a lamparina no Egito antigo/Pérsia/Índia; a ricina (RIP-II; DL50 em modelo experimental, por rota) e a distinção com **antraz** (*Bacillus anthracis*, bactéria).
-- [Revisão em HTML do capítulo](REVISAO_capitulo-mamona.html) — a mesma matéria no molde editorial, para leitura; gerada por [`gerar_revisao_mamona.py`](gerar_revisao_mamona.py) a partir do `.md` (o `.md` é a fonte canônica).
+- [A mamona por inteiro: graxas, lubrificantes, combustível e o veneno](../mamona-agroenergia/CAPITULO_MAMONA_GRAXAS_COMBUSTIVEL_RICINA_20261216.md) — 90% ácido ricinoléico; o 12-hidroxiestearato de lítio da graxa de lítio; o óleo nos motores rotativos (até 30% no combustível); o biodiesel de mamona e a barreira da viscosidade (ANP 7/2008); o mercado (Índia ~90% da produção, Brasil ~2% — 43,6 mil t em 2025, 94% na Bahia; importador líquido de óleo nos anos de 2024 e 2025 — leitura anual, não condição permanente); a lamparina no Egito antigo/Pérsia/Índia; a ricina (RIP-II; DL50 em modelo experimental, por rota) e a distinção com **antraz** (*Bacillus anthracis*, bactéria).
+- [Revisão em HTML do capítulo](../mamona-agroenergia/REVISAO_capitulo-mamona.html) — a mesma matéria no molde editorial, para leitura; gerada por [`gerar_revisao_mamona.py`](../mamona-agroenergia/gerar_revisao_mamona.py) a partir do `.md` (o `.md` é a fonte canônica).
 - [Custódia no Drive do que faltava — 18/12/2026](CUSTODIA_WEB_E_MARINHO_20261218.md): 10 recortes web da rodada mamona + o PDF do Marinho reobtido sem padding (hash da ficha); Drive `pu-vegetal-20261218` com 52 arquivos / 156.363.639 B.
 - [Busca externa das referências sem cópia local — 18/12/2026](CUSTODIA_REFS_EXTERNAS_20261218.md): 17 documentos obtidos e custodiados (11 PDF, 6 HTML), 11 não obtidos com causa.
 - [Busca externa, 2ª rodada — 18/12/2026](CUSTODIA_REFS_EXTERNAS_FASE2_20261218.md): 8 documentos novos (cartilha MDA, caderno ANA, Iranica, Miniaci 2018, Travancore 3 vols, resumo do SAE 810849); 5 seguem fechados.
@@ -157,3 +157,14 @@ Capítulo de contexto (16/12/2026): a planta e o óleo que dão origem a este PU
 - **Contraste em Grandes Animais:** modelos submetidos a solicitação mecânica ortopédica (cães em B08) exibem encapsulamento fibroso e ausência de osteointegração, delimitando o comportamento como espaçador biológico;
 - **Evidência Clínica Humana:** limitada a relatos de casos (C01, $n=2$) e série aberta sem controle (A05, $n=15$), insuficiente para estabelecer segurança de longo prazo ou eficácia clínica universal;
 - **Imutabilidade e Custódia:** PDFs soberanos integrais permanecem preservados sob cálculo estrito de SHA-256 no repositório privado do Acervo.
+
+## Nota de pesquisa (20/12/2026)
+
+- [Warka Water: o colapso da torre de bambu e a hipótese não testada da impermeabilização com PU vegetal](NOTA_PESQUISA_warka_water_pu_vegetal_20261220.md) — hipótese declarada; fonte custodiada (AGA 2019, 16 p.)
+
+## Nota de custódia e varredura (24/12/2026)
+
+- [Custódia reconciliada — Drive quarentena-20261224 e reprocessamento R4 (24/12/2026)](NOTA_CUSTODIA_RECONCILIADA_20261224.md) — 36 de 36 PDFs no Drive, hash confere contra o recorte; 21 fichas sem âncora de página.
+- [Varredura Advances in Bamboo Science (254 PDFs) por PU vegetal (24/12/2026)](VARREDURA_BAMBOO_SCIENCE_254_PU_VEGETAL_20261224.json) — achado: Napolitano et al. 2024 (DOI 10.1016/j.bamboo.2024.100115), ficha própria aberta.
+- [Ficha: Napolitano et al. 2024 — painéis sanduíche de alumínio e anéis de bambu com adesivo PU de mamona](napolitano-2024-paineis-sanduiche-bambu-pu-mamona-umidade.md)
+- [Painéis de partículas de *Bambusa vulgaris* com resina PU de óleo de rícino — José & Beraldo (2010)](jose-beraldo-2010-bambusa-vulgaris-pu-ricino.md) — não atingiu a NBR 14810; aplicação restrita a mobiliário e ambientes protegidos (DOI 10.1590/S1678-86212010000400018; fonte custodiada em 24/12/2026).

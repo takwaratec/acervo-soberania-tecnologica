@@ -1,0 +1,9 @@
+## Parecer: **APROVADO COM RESSALVAS**
+
+1. **ALTO — espessura das peles de alumínio na ficha.** Em “Metodologia”, a ficha informa pele de alumínio 3105-O de **1,5 mm**. O artigo especifica chapas de alumínio de **0,4 mm**; os **1,5 mm** referem-se à camada adesiva. Corrigir para evitar atribuir à pele a espessura da camada de adesivo. [PDF, pp. 2–3](https://repositorio.usp.br/directbitstream/4c65602c-10d4-4747-965a-62efdf22393c/1-s2.0-S2773139124000600-main.pdf#page=2)
+
+2. **BAIXO — citações e achados verificados.** As citações literais conferidas correspondem ao artigo nas páginas indicadas. Os aumentos de **261% e 373%** em compressão e de **38,5% no módulo de tração**, bem como a razão **A:B 1:1,2**, a Imperveg, *Bambusa tuldoides* e os **17/23 anéis**, estão consistentes com a fonte. [PDF, pp. 1–4, 7 e 10](https://repositorio.usp.br/directbitstream/4c65602c-10d4-4747-965a-62efdf22393c/1-s2.0-S2773139124000600-main.pdf#page=1)
+
+3. **BAIXO — limites de desempenho.** A ficha contextualiza os resultados de umidade em câmara a 100% RH, nos intervalos de 8 e 30 dias; distingue o ensaio do PU em corpos de prova isolados e ressalva que os resultados não demonstram desempenho em colmo natural. A descrição do ensaio também está de acordo com o artigo. [PDF, pp. 3–4 e 7](https://repositorio.usp.br/directbitstream/4c65602c-10d4-4747-965a-62efdf22393c/1-s2.0-S2773139124000600-main.pdf#page=3)
+
+4. **BAIXO — nota de custódia.** A soma fecha: 36 PDFs + 13 arquivos de extração + 3 recibos = **52 arquivos**. A nota discrimina **35/36** hashes coincidentes e identifica Marinho como a divergência entre o recorte e o arquivo reobtido; mantém as **21 fichas sem âncora** e não declara homologação nem reescreve o histórico. Sugestão: considerar ajustar o título “36 de 36 PDFs no Drive, hash contra o recorte R1”, pois pode soar como 36 hashes coincidentes, embora o corpo explique a exceção.

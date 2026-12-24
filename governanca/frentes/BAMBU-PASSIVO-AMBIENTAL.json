@@ -1,0 +1,29 @@
+{
+ "front": "BAMBU-PASSIVO-AMBIENTAL",
+ "repo": "takwaratec/acervo-soberania-tecnologica",
+ "write_scope": [
+  "docs/analyses/bambu-passivo-ambiental/**",
+  "_privado/governanca-operacional/extracoes/bambu-passivo-ambiental/**"
+ ],
+ "nome_humano": "Passivo químico e responsabilidade ambiental do bambu",
+ "aberta_por": "FABIO_SOBERANO",
+ "aberta_em": "2026-12-23",
+ "topico": "Genealogia e transmissão do conhecimento sobre passivos químicos da preservação do bambu — resíduos, toxicidade/exposição, perdas, efluentes, beneficiamento, lixiviação, pós-uso, ciclo de vida, recuperação/destinação, infraestrutura, responsabilização, custos, currículos e certificações, inclusive WBO — de Walter Liese (1959–2015) ao presente, com prioridade a cursos, manuais, livros, artigos, certificações e práticas que influenciam pequenos produtores e comunidades rurais.",
+ "nota": "Frente aberta em 2026-12-23 por ato do soberano ('Autorizado abrir e admitir'), sobre o handoff R2 BAMBU_PASSIVO_AMBIENTAL_LIESE_WBO_CUSTODIA_FICHAMENTO_R2 e a consulta ao regente. O identificador e a separação da BAMBU-TRATAMENTO foram aprovados em princípio; à abertura o ledger r4-claims tinha 40 frentes e nenhuma BAMBU-PASSIVO-AMBIENTAL, e a gaveta docs/analyses/bambu-passivo-ambiental nao existia em origin/main (0 arquivos). O escopo declarado sao os dois caminhos acima; nenhum caminho de outra frente e reivindicado.",
+ "origem": "ATO_DO_SOBERANO_20261223_ABRIR_E_ADMITIR",
+ "nao_e_map": true,
+ "aviso": "frente aberta no ledger; o MAPA_DE_FRENTES_R4 permanece o catalogo das herdadas",
+ "estado": "ABERTA",
+ "frente_relacionada": "BAMBU-TRATAMENTO",
+ "nota_de_fronteira": "Objeto primario desta frente: o passivo quimico, a responsabilidade ambiental e a transferencia de competencia correspondente (residuos, efluentes, lixiviacao, pos-uso, ACV, destinacao, custos, curriculos e certificacoes). Preservacao, eficacia, penetracao, durabilidade e ensaios permanecem em BAMBU-TRATAMENTO; obras de escopo misto (Liese 1981/1994/2003, Kumar/Compendium, manuais EBF/UNIDO/INBAR, Kaminski, Kouyoumji) preservam a ficha canonica existente e recebem vinculo secundario e analise tematica. BORO segue como subtema de BAMBU-TRATAMENTO e, quanto a seus passivos, desta frente. Nao escreve em docs/analyses/bambu-tratamento/** nem em docs/analyses/boro/**; leitura cruzada e citacao com pagina sao permitidas.",
+ "executor_do_handoff": "regente e executor local designados; execucao local por HERMES_OPENCODE",
+ "lote_inicial": {
+  "em": "2026-12-23",
+  "custodia_privada": "_privado/fontes-documentais/bambu-passivo-ambiental-20261223/ (gitignored, area privada)",
+  "fontes_novas": 14,
+  "fontes_reaproveitadas_identicas": 6,
+  "manifesto": "MANIFESTO_SHA256.txt (14 linhas), CUSTODIA_LOTE0_20261223.json, PENDENCIAS_AQUISICAO_20261223.json, MATRIZ_CONTINUIDADE_LOTE0_20261223.csv, RECIBO_LOTE0_20261223.md",
+  "nota": "Nenhuma ficha nova escrita; nenhum commit em docs/; sem contrato de execucao. A abertura da frente nao homologa, nao publica nem altera estado documental de ficha existente."
+ },
+ "pendencia_declarada": "Sem contrato de execucao admitido e sem custodia no Drive desta frente; o lote 0 esta em area privada local. Fichas proprias, linha do tempo, dossie WBO e sintese ainda nao produzidos. Aquisicoes pendentes registradas em PENDENCIAS_AQUISICAO_20261223.json (INBAR 2022, UNIDO BamCraft 2012, Bamboo U modulo 3 licao 2 e roadmap, Kaminski 2022, van der Lugt e King 2019, Arup 2018, INBAR TR22, EBF 2003/2005, INBAR TR20, Liese 1959-2015)."
+}

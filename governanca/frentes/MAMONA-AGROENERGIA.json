@@ -3,16 +3,7 @@
  "repo": "takwaratec/acervo-soberania-tecnologica",
  "write_scope": [
   "docs/analyses/mamona-agroenergia/**",
-  "_privado/governanca-operacional/extracoes/mamona-agroenergia/**",
-  "docs/analyses/pu-vegetal/CAPITULO_MAMONA_GRAXAS_COMBUSTIVEL_RICINA_20261216.md",
-  "docs/analyses/pu-vegetal/LEITURA_apendice-mamona.md",
-  "docs/analyses/pu-vegetal/REVISAO_capitulo-mamona.html",
-  "docs/analyses/pu-vegetal/gerar_revisao_mamona.py",
-  "docs/analyses/pu-vegetal/index.md",
-  "docs/analyses/pu-vegetal/CUSTODIA_FAOSTAT_BULK_20261219.md",
-  "docs/analyses/pu-vegetal/CUSTODIA_REFS_EXTERNAS_20261218.md",
-  "docs/analyses/pu-vegetal/CUSTODIA_WEB_E_MARINHO_20261218.md",
-  "docs/analyses/pu-vegetal/gerar_leitura_pu_vegetal.py"
+  "_privado/governanca-operacional/extracoes/mamona-agroenergia/**"
  ],
  "nome_humano": "Mamona e agroenergia — o capítulo da mamona (graxas, lubrificantes, combustível, ricina), sua bibliografia e a lamparina antiga/Pérsia/Índia",
  "aberta_por": "FABIO_SOBERANO",
@@ -47,7 +38,30 @@
    ],
    "motivo": "a gaveta própria da mamona (ato de 19/12/2026) vai receber o capítulo da mamona: CAPITULO_MAMONA_GRAXAS_COMBUSTIVEL_RICINA_20261216.md, LEITURA_apendice-mamona.md, REVISAO_capitulo-mamona.html e gerar_revisao_mamona.py saem de docs/analyses/pu-vegetal. Os quatro caminhos antigos entram nominais para que o git mv seja mudança dentro do escopo (o gate mede rename fora do escopo como deleção sem ato, A9.3). Os cinco arquivos de pu-vegetal entram nominais porque citam o capítulo e têm de ser re-apontados no mesmo commit (link relativo a arquivo ausente reprova o mkdocs build --strict). Sobreposição estreita com o escopo de PU-VEGETAL (docs/analyses/pu-vegetal/**), registrada como emenda.",
    "autorizacao": "ato do soberano de 20/12/2026 ('Prossiga', DM Telegram) à proposta de mover o capítulo, o apêndice, a revisão HTML e o gerador para docs/analyses/mamona-agroenergia/, que declarava precisar decidir o write_scope (não cobre docs/analyses/pu-vegetal/**)"
+  },
+  {
+   "em": "2026-12-20T03:05:00Z",
+   "por": "FABIO_SOBERANO",
+   "escopo_anterior": [
+    "docs/analyses/mamona-agroenergia/**",
+    "_privado/governanca-operacional/extracoes/mamona-agroenergia/**",
+    "docs/analyses/pu-vegetal/CAPITULO_MAMONA_GRAXAS_COMBUSTIVEL_RICINA_20261216.md",
+    "docs/analyses/pu-vegetal/LEITURA_apendice-mamona.md",
+    "docs/analyses/pu-vegetal/REVISAO_capitulo-mamona.html",
+    "docs/analyses/pu-vegetal/gerar_revisao_mamona.py",
+    "docs/analyses/pu-vegetal/index.md",
+    "docs/analyses/pu-vegetal/CUSTODIA_FAOSTAT_BULK_20261219.md",
+    "docs/analyses/pu-vegetal/CUSTODIA_REFS_EXTERNAS_20261218.md",
+    "docs/analyses/pu-vegetal/CUSTODIA_WEB_E_MARINHO_20261218.md",
+    "docs/analyses/pu-vegetal/gerar_leitura_pu_vegetal.py"
+   ],
+   "escopo_novo": [
+    "docs/analyses/mamona-agroenergia/**",
+    "_privado/governanca-operacional/extracoes/mamona-agroenergia/**"
+   ],
+   "motivo": "retirada dos 9 nomes de pu-vegetal depois do move (#423) e da higiene (#425). Razão medida: com eles no write_scope, a verificação A9.2 reprova qualquer PR da frente PU-VEGETAL — 'o escopo <nome> de MAMONA-AGROENERGIA contém o declarado por PU-VEGETAL' (docs/analyses/pu-vegetal) — 9 FAILs no validate da PR #427 (run 50573308036). A emenda era para o move; cumpriu o que devia e sai agora.",
+   "autorizacao": "ato do soberano de 20/12/2026 ('Merge e prossiga', DM Telegram), que mandou mergear #422/#423 e prosseguir; a retirada é o conserto do defeito medido na #427"
   }
  ],
- "motivo_da_emenda": "caminhos nominais de pu-vegetal para a mudança do capítulo da mamona à gaveta mamona-agroenergia (20/12/2026); ver historico_write_scope"
+ "motivo_da_emenda": "emenda de 20/12/2026 (caminhos nominais de pu-vegetal) RETIRADA em 20/12/2026 após o move (#423) e a higiene (#425) — ver historico_write_scope"
 }

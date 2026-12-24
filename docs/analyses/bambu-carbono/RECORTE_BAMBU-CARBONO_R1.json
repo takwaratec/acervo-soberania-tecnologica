@@ -1,0 +1,241 @@
+{
+ "schema": "ACERVO_RECORTE_BAMBU_CARBONO_R1",
+ "gaveta": "bambu-carbono",
+ "frente": "BAMBU-CARBONO",
+ "data": "2026-12-20",
+ "fonte": "Advances in Bamboo Science — 254 PDFs (acervo bambu-science)",
+ "total_pdfs_medidos": 254,
+ "obras_carbono": 25,
+ "obra": [
+  {
+   "arquivo": "Vol11/Activation-process-optimization-and-MnO2-Ag-modification-_2025_Advances-in-B.pdf",
+   "paginas": 10,
+   "titulo": "Activation process optimization and MnO2/Ag modification results of bamboo-based columnar-shaped activated carbon",
+   "doi": "10.1016/j.bamboo.2025.100161",
+   "sublinha": [
+    "produto"
+   ]
+  },
+  {
+   "arquivo": "Vol11/Allometric-equations-for-estimating-biomass-and-carbon-stoc_2025_Advances-in.pdf",
+   "paginas": 9,
+   "titulo": "Allometric equations for estimating biomass and carbon stocks of on-farm bamboo species in the agricultural landscapes of Kenya",
+   "doi": "10.1016/j.bamboo.2025.100139",
+   "sublinha": [
+    "estoque"
+   ]
+  },
+  {
+   "arquivo": "Vol11/Bamboo-derived-biochar-as-an-efficient-adsorbent-for-o_2025_Advances-in-Bamb.pdf",
+   "paginas": 11,
+   "titulo": "Bamboo-derived biochar as an efficient adsorbent for oxytetracycline removal from water",
+   "doi": "10.1016/j.bamboo.2025.100144",
+   "sublinha": [
+    "produto",
+    "biochar"
+   ]
+  },
+  {
+   "arquivo": "Vol11/Optimizing-biomass-pellet-quality-from-sugarcane-leaves-_2025_Advances-in-Ba.pdf",
+   "paginas": 7,
+   "titulo": "Optimizing biomass pellet quality from sugarcane leaves and bamboo for sustainable biofuel production",
+   "doi": "10.1016/j.bamboo.2025.100153",
+   "sublinha": [
+    "estoque"
+   ]
+  },
+  {
+   "arquivo": "Vol11/Preparation-and-characterization-of-activated-carbon-from-_2025_Advances-in-.pdf",
+   "paginas": 9,
+   "titulo": "Preparation and characterization of activated carbon from commercially important bamboo species in north eastern India",
+   "doi": "10.1016/j.bamboo.2025.100148",
+   "sublinha": [
+    "produto"
+   ]
+  },
+  {
+   "arquivo": "Vol12/A-minimum-viable-reactor-for-pyrolysis-in-wood-burning-stoves-_2025_Advances.pdf",
+   "paginas": 7,
+   "titulo": "A minimum viable reactor for pyrolysis in wood-burning stoves: Bamboo biochar as a potential social alternative in Brazil for domestic fertilizer",
+   "doi": "10.1016/j.bamboo.2025.100193",
+   "sublinha": [
+    "produto",
+    "biochar"
+   ]
+  },
+  {
+   "arquivo": "Vol12/Carbon-storage-potential-of-Dendrocalamus-hamiltonii-Nees-_2025_Advances-in-.pdf",
+   "paginas": 7,
+   "titulo": "Carbon storage potential of Dendrocalamus hamiltonii Nees outside forest across different elevation ranges in central Nepal",
+   "doi": "10.1016/j.bamboo.2025.100190",
+   "sublinha": [
+    "estoque"
+   ]
+  },
+  {
+   "arquivo": "Vol12/Effects-of-soil-composition-and-mulching-treatments-on-biom_2025_Advances-in.pdf",
+   "paginas": 5,
+   "titulo": "Effects of soil composition and mulching treatments on biomass variations of Oxytenanthera abyssinica (A.Rich.) Munro, eastern Ethiopia",
+   "doi": "10.1016/j.bamboo.2025.100184",
+   "sublinha": [
+    "estoque"
+   ]
+  },
+  {
+   "arquivo": "Vol12/Potential-barriers-to-bamboo-based-carbon-credit-initia_2025_Advances-in-Bam.pdf",
+   "paginas": 11,
+   "titulo": "Review Potential barriers to bamboo-based carbon credit initiatives in Nepal: What",
+   "doi": "10.1016/j.bamboo.2025.100179",
+   "sublinha": [
+    "credito"
+   ]
+  },
+  {
+   "arquivo": "Vol12/Study-on-the-properties-of-activated-carbon-based-on-ac_2025_Advances-in-Bam.pdf",
+   "paginas": 9,
+   "titulo": "Study on the properties of activated carbon based on activation process and NaOH modification",
+   "doi": "10.1016/j.bamboo.2025.100186",
+   "sublinha": [
+    "produto"
+   ]
+  },
+  {
+   "arquivo": "Vol13/Allometric-model-for-estimating-above--and-belowground-bi_2025_Advances-in-B.pdf",
+   "paginas": 9,
+   "titulo": "Allometric model for estimating above- and belowground biomass of Gigantochloa apus (Schult.f.) Kurz ex Munro",
+   "doi": "10.1016/j.bamboo.2025.100208",
+   "sublinha": [
+    "estoque"
+   ]
+  },
+  {
+   "arquivo": "Vol13/Straw-mulching-increased-soil-organic-carbon-content-and-st_2025_Advances-in.pdf",
+   "paginas": 11,
+   "titulo": "Straw mulching increased soil organic carbon content and stability by stimulating mineral protection in a Moso bamboo plantation",
+   "doi": "10.1016/j.bamboo.2025.100207",
+   "sublinha": [
+    "estoque"
+   ]
+  },
+  {
+   "arquivo": "Vol15/Bamboo-biomass-derived-biochar-for-advanced-water-treatment--_2026_Advances-.pdf",
+   "paginas": 15,
+   "titulo": "Review Bamboo biomass-derived biochar for advanced water treatment: A",
+   "doi": "10.1016/j.bamboo.2026.100245",
+   "sublinha": [
+    "estoque",
+    "produto",
+    "biochar"
+   ]
+  },
+  {
+   "arquivo": "Vol15/Carbon-transfer-dynamics-in-Moso-bamboo--Phyllostachys-edulis_2026_Advances-.pdf",
+   "paginas": 9,
+   "titulo": "Carbon transfer dynamics in Moso bamboo (Phyllostachys edulis (Carri`ere) J.Houz.) sliced veneer production: Insights for sustainable bamboo",
+   "doi": "10.1016/j.bamboo.2026.100229",
+   "sublinha": [
+    "estoque"
+   ]
+  },
+  {
+   "arquivo": "Vol15/Comparative-iso-conversional-kinetics-of-raw-and-carbonized-_2026_Advances-i.pdf",
+   "paginas": 22,
+   "titulo": "Comparative iso-conversional kinetics of raw and carbonized Dendrocalamus asper (Schult. & Schult.f.) Backer under inert and",
+   "doi": "10.1016/j.bamboo.2026.100249",
+   "sublinha": [
+    "produto"
+   ]
+  },
+  {
+   "arquivo": "Vol15/Effect-of-pyrolysis-temperature-on-the-properties-of-bamb_2026_Advances-in-B.pdf",
+   "paginas": 9,
+   "titulo": "Effect of pyrolysis temperature on the properties of bamboo charcoal and its potential use in soil amendments",
+   "doi": "10.1016/j.bamboo.2026.100242",
+   "sublinha": [
+    "produto"
+   ]
+  },
+  {
+   "arquivo": "Vol15/Environmental-absorption-by-carbon-derived-from-Bambusa-bam_2026_Advances-in.pdf",
+   "paginas": 6,
+   "titulo": "Environmental absorption by carbon derived from Bambusa bambos (L.) Voss: Characterization and performance during methylene blue removal",
+   "doi": "10.1016/j.bamboo.2026.100233",
+   "sublinha": [
+    "produto"
+   ]
+  },
+  {
+   "arquivo": "Vol15/Unbiased-carbon-sequestration-estimation-in-parring-bamboo--G_2026_Advances-.pdf",
+   "paginas": 10,
+   "titulo": "Unbiased carbon sequestration estimation in parring bamboo (Gigantochloa atter (Hassk.) Kurz ex Munro): Integrating chemical composition and",
+   "doi": "10.1016/j.bamboo.2026.100230",
+   "sublinha": [
+    "estoque"
+   ]
+  },
+  {
+   "arquivo": "Vol16/Characterization-of-densified-bamboo-as-an-alternative-to_2026_Advances-in-B.pdf",
+   "paginas": 11,
+   "titulo": "Characterization of densified bamboo as an alternative to unsustainable woody biomass cooking energy sources",
+   "doi": "10.1016/j.bamboo.2026.100254",
+   "sublinha": [
+    "estoque",
+    "produto"
+   ]
+  },
+  {
+   "arquivo": "Vol9/An-assessment-of-bamboo-charcoal-briquettes-derived-from_2024_Advances-in-Ba.pdf",
+   "paginas": 9,
+   "titulo": "An assessment of bamboo charcoal briquettes derived from the two main bamboo species in Ethiopia",
+   "doi": "10.1016/j.bamboo.2024.100106",
+   "sublinha": [
+    "produto"
+   ]
+  },
+  {
+   "arquivo": "Vol9/Development-of-site-specific-allometric-equation-and-predictin_2024_Advances.pdf",
+   "paginas": 9,
+   "titulo": "Development of site-specific allometric equation and predicting aboveground biomass of natural and plantation forests of Oxytenathera",
+   "doi": "10.1016/j.bamboo.2024.100107",
+   "sublinha": [
+    "estoque"
+   ]
+  },
+  {
+   "arquivo": "vol14/Carbon-stock-of-Oxytenanthera-abyssinica--A-Rich---Munro-f_2026_Advances-in-.pdf",
+   "paginas": 8,
+   "titulo": "Carbon stock of Oxytenanthera abyssinica (A.Rich.) Munro forests in northern Uganda: A vital nature-based climate solution",
+   "doi": "10.1016/j.bamboo.2025.100216",
+   "sublinha": [
+    "estoque"
+   ]
+  },
+  {
+   "arquivo": "vol14/Guide-to-bamboo-carbon-inventory-and-estimation-in-non-fo_2026_Advances-in-B.pdf",
+   "paginas": 12,
+   "titulo": "Review Guide to bamboo carbon inventory and estimation in non-forest areas of",
+   "doi": "10.1016/j.bamboo.2025.100217",
+   "sublinha": [
+    "estoque"
+   ]
+  },
+  {
+   "arquivo": "vol14/Reclamation-of-mature-Bambusa-bambos--L---Voss-culms-into_2026_Advances-in-B.pdf",
+   "paginas": 10,
+   "titulo": "Reclamation of mature Bambusa bambos (L.) Voss culms into activated carbon for adsorptive removal of Bisphenol A",
+   "doi": "10.1016/j.bamboo.2026.100226",
+   "sublinha": [
+    "produto"
+   ]
+  },
+  {
+   "arquivo": "vol14/Variation-in-carbon-stock-along-a-slope-gradient-for-a-highlan_2026_Advances.pdf",
+   "paginas": 12,
+   "titulo": "Variation in carbon stock along a slope gradient for a highland bamboo (Oldeania alpina (K.Schum.) Stapleton) plantation: A case study from Banja",
+   "doi": "10.1016/j.bamboo.2026.100227",
+   "sublinha": [
+    "estoque"
+   ]
+  }
+ ]
+}
