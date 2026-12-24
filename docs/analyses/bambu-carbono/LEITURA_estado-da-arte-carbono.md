@@ -5,7 +5,7 @@ titulo: "Bambu, carbono — do estoque ao produto"
 subtitulo: "Síntese Curatorial Baseada em Evidências — edição de leitura"
 natureza: edicao-de-leitura
 estado_documental: em-revisao-documental
-responsavel_curadoria: Fabio F. Resck
+responsavel_curadoria: Fabio Takwara
 versao: 1
 data_revisao: 2026-12-24
 gaveta: bambu-carbono
@@ -16,7 +16,7 @@ frente: BAMBU-CARBONO
 
 ## O que este texto faz, e o que ele não faz
 
-Este texto reúne o que vinte e nove obras custodiadas medem sobre o carbono do bambu — do colmo no campo ao carvão que sai do forno. Ele é a edição de leitura da gaveta `bambu-carbono`: escrita em prosa, para quem chega sem química e sem direito, com cada número e cada página conferidos contra a fonte.
+Este texto reúne o que vinte e nove obras científicas custodiadas, e quatro documentos normativos de certificação, medem e exigem sobre o carbono do bambu — do colmo no campo ao carvão que sai do forno. Ele é a edição de leitura da gaveta `bambu-carbono`: escrita em prosa, para quem chega sem química e sem direito, com cada número e cada página conferidos contra a fonte.
 
 A regra que governa todas as páginas seguintes é uma só: o que a fonte mediu fica dito com o número e com a página; o que a fonte apenas cita de outro estudo fica dito como citação; e o que a gaveta ainda não tem fica declarado como lacuna. Esconder uma divergência interna da fonte seria mentir sobre a qualidade da prova, e por isso, onde a própria fonte se contradiz, as duas versões aparecem lado a lado.
 
@@ -100,23 +100,39 @@ Carvão ativado é carvão de bambu submetido a vapor ou a agente químico que a
 
 A sublinha do crédito tem uma única obra, e ela é uma revisão narrativa: Ayer (2025) pergunta o que impede o Nepal de converter bambu em crédito de carbono. O autor revisou 95 documentos — artigos, relatórios técnicos, política e literatura cinza até 2024 — e mapeou as barreiras em metodologia, monitoramento, verificação e financiamento (PDF p. 2).
 
-**Os números que ela reporta do mercado global.** Os dados de mercado são citados de outros estudos, e não medidos pelo autor: o conjunto de florestas de bambu acumula de 94 a 392 Mg C/ha (Van der Lugt et al., 2018, PDF p. 2); espécies de bambu no mundo cobrem mais de 53 espécies em 12 gêneros, e a taxa média global de sequestro reportada é 12 Mg CO₂/ha/ano (PDF pp. 1–2); na Índia, o sequestro em biomassa aérea ficou entre 1 e 2,3 Mg/ha/ano e no solo entre 0,14 e 0,39 Mg/ha/ano (Debnath et al., 2022, PDF p. 2). No mercado, os projetos de bambu no VCS eram 13 de 520 projetos florestais e 0,34 % das reduções anuais (PDF p. 4); o único projeto de bambu no CCER chinês, o Tongshan, tem 700 ha e sequestro anual estimado de cerca de 6.556 Mg (PDF p. 3). No Brasil, a obra não é objeto.
+**Os números que ela reporta do mercado global.** Os dados de mercado são citados de outros estudos, e não medidos pelo autor: o conjunto de florestas de bambu acumula de 94 a 392 Mg C/ha (Van der Lugt et al., 2018, PDF p. 2); espécies de bambu no mundo cobrem mais de 53 espécies em 12 gêneros, e a taxa média global de sequestro reportada é 12 Mg CO₂/ha/ano (PDF pp. 1–2); na Índia, o sequestro em biomassa aérea ficou entre 1 e 2,3 Mg/ha/ano e no solo entre 0,14 e 0,39 Mg/ha/ano (Debnath et al., 2022, PDF p. 2). No mercado, os projetos de bambu no VCS eram 13 de 520 projetos florestais e 0,34 % das reduções anuais (PDF p. 4); o que as metodologias exigem hoje, depois dessa revisão, está na parte 8; o único projeto de bambu no CCER chinês, o Tongshan, tem 700 ha e sequestro anual estimado de cerca de 6.556 Mg (PDF p. 3). No Brasil, a obra não é objeto.
 
 **As barreiras que ela identifica.** O texto aponta a falta de definição de floresta que inclua bambu, a ausência de protocolos de MRV específicos, a indefinição de direitos sobre o carbono e a falta de incentivo financeiro dirigido (PDF p. 5). A revisão declara ser narrativa, e não sistemática; o mapa de distribuição potencial foi modelado e não validado em campo (PDF p. 5). É o tipo de obra que organiza a pergunta e não a responde com medição.
 
-**O que falta.** A gaveta não tem obra sobre o mercado de carbono brasileiro, nem sobre o MRV do bambu no Brasil, nem sobre linhas de crédito para projetos de bambu. A peça não deve ser lida como se essas medições existissem.
+**O que falta.** A gaveta não tem obra sobre o mercado de carbono brasileiro, nem sobre o MRV do bambu no Brasil, nem sobre linhas de crédito para projetos de bambu. A peça não deve ser lida como se essas medições existissem. O que existe de norma está na parte 8, e norma não é medição.
 
-## Parte 8, o que a gaveta não tem ainda
+## Parte 8, certificações — Verra, Gold Standard, Puro e o selo do biochar
+
+A revisão de Ayer (2025), lida na parte 7, diz que o bambu não tem metodologia própria e que as regras do mercado foram desenhadas para florestas tradicionais. A afirmação é verdadeira para o conjunto que ela examinou, mas não para o estado atual dos registros: em 2025 e 2026, três programas abriram ou consolidaram rotas de certificação que alcançam o biochar de bambu, e uma delas nomeia o bambu expressamente. Quatro documentos foram lidos para esta parte, custodiados com hash e fichados.
+
+**Verra, o VCS e a VM0044 — o biochar como remoção.** A metodologia *VM0044 Biochar Utilization in Soil and Non-Soil Applications*, versão 1.2 de 27 de junho de 2025, é global, do Escopo Setorial 13 (manuseio e disposição de resíduos), e credita apenas o biochar que chega a uma aplicação elegível (PDF p. 4). Quatro condições definem quem entra: instalação nova (greenfield); insumo de biomassa residual, «purely biogenic waste biomass and not purpose-grown» (p. 9); uso do biochar em até um ano da produção (p. 13); e razão molar H:Corg menor ou igual a 0,7 (p. 13). Torrefação e carbonização hidrotérmica ficam fora (p. 9), e o carvão para queima é excluído (p. 8, nota 6). No solo, são elegíveis lavoura, pastagem, solo urbano vegetado e floresta, exceto áreas úmidas (p. 13); fora do solo, só biochar de instalações de alta tecnologia, em cimento, asfalto e produtos de longa vida (p. 13). A permanência é calculada em 100 anos, com fator de decaimento por temperatura de pirólise: 0,89 acima de 600 °C, 0,80 entre 450 e 600 °C e 0,65 entre 350 e 450 °C (p. 22, Tabela 3). A adicionalidade usa lista positiva, com a massa convertida limitada a 5 % da biomassa residual mundial (p. 4).
+
+**Verra e a VM0047 — o bambu entra pela porta do ARR.** A metodologia *VM0047 Afforestation, Reforestation, and Revegetation*, versão 1.1 de 14 de maio de 2025, não é de biochar: é de plantio e restauração. Mas ela resolve, no texto, uma das barreiras que Ayer aponta: a definição de unidade de plantio inclui expressamente «discrete bamboo clump» (p. 7), e a definição de biomassa lenhosa inclui «trees, shrubs, palms, and bamboo» (p. 8). Na abordagem por censo, o plantio direto disperso é aceito até 50 unidades por hectare (p. 10), com linha de base zero nas condições declaradas e sem desconto de vazamento (p. 6). O limite é o escopo: a metodologia exige que a atividade estabeleça, aumente ou restaure cobertura vegetal, ou aumente estoque em floresta existente não manejada para madeira nos últimos dez anos; um bambuzal comercial já estabelecido e manejado não é automaticamente elegível.
+
+**Gold Standard e a PARC — a rota que aceita o fogão doméstico.** A metodologia *GS4GG PAA M400-16 — Production and Application for the Removal of Carbon via Biochar (PARC)*, versão 1.0 publicada em 2 de novembro de 2026, credita «durable carbon dioxide removals only» e não credita emissões evitadas (p. 1). A remoção é medida como o carbono que se espera que permaneça no sumidouro depois de 200 anos, líquido de emissões e vazamento (p. 2). A arquitetura é por porte: a Faixa 1 cobre unidades manuais e semimanuais abaixo de 1 t de biomassa seca por dia, em rede sob agregador; a Faixa 2, de 1 a 15 t/dia; a Faixa 3, acima de 15 t/dia (p. 1). No lugar do H:Corg único, a norma combina qualidade e eficiência: H:Corg de até 0,4 na Faixa 1 e até 0,5 nas Faixas 2 e 3 para o crédito padrão de 200 anos (p. 11), e uma razão de eficiência de carbono (NCER) de pelo menos 5, ou seja, cinco unidades de carbono estocado para cada unidade de emissão da atividade (p. 18). A reserva de reversão mínima é de 2,5 % (p. 54). E há uma exclusão que interessa diretamente à parte 6 deste texto: carvão ativado com índice de iodo acima de 500 mg/g e coke metalúrgico «are fundamentally incompatible with the durable storage requirements of this methodology» (p. 18).
+
+**Puro.earth — o padrão dedicado só à remoção.** A *Puro.earth Certification Framework — Biochar*, edição 2025 v2 aprovada em 27 de novembro de 2025, emite certificados de remoção (CORCs) de uma tonelada métrica de CO₂ equivalente líquida (p. 4), na forma CORC200+ (pp. 8, 11), para biochar com H/Corg «strictly below 0.70» (p. 34) e carbono «durably stored over several centuries» (p. 16). A metodologia não exige tecnologia específica — qualquer reator serve, desde que o produto passe no teste de H/Corg (p. 34).
+
+**O European Biochar Certificate não é emissor de crédito.** Vale a distinção que a parte 5 já registra: o EBC v10.4E certifica qualidade e processo do biochar, com classes de uso e limites de contaminantes, e não emite crédito de carbono. Os quatro documentos desta parte são outra coisa: são as regras de quem transforma tonelada de carbono em tonelada de crédito.
+
+**O que isso muda na leitura.** Primeiro, a lacuna de crédito deixa de ser «uma obra, uma revisão narrativa»: passa a ser uma revisão científica mais quatro documentos normativos, três dos quais publicados em 2025 e 2026. Segundo, a barreira do bambu é mais estreita do que parecia: não há metodologia de biochar que nomeie o bambu, e isso importa para resíduo de beneficiamento; mas há metodologia de ARR que o nomeia, e isso importa para plantio e restauração. Terceiro, as três rotas de crédito de biochar têm exigências que se movem juntas: qualidade do carbono (H/Corg), permanência (100 ou 200 anos) e eficiência (NCER ou lista positiva) — e nenhuma delas aceita carvão destinado a queima.
+
+## Parte 9, o que a gaveta não tem ainda
 
 O que falta é parte do resultado. Cinco lacunas estão declaradas, com o número que as mede.
 
 - **Cinza de bambu — 0 obras no acervo.** Nenhuma das 254 obras tem cinza no título; os estudos de cinza entram por fichas de outras gavetas, e a gaveta do carbono não tem ficha própria.
-- **Crédito e MRV — 1 obra, revisão narrativa.** Não há estudo primário, nem dado de mercado brasileiro, nem análise de metodologia do VCS ou do CCER com números do Brasil.
+- **Crédito e MRV — 1 obra científica e 4 documentos normativos.** Há a revisão narrativa das barreiras no Nepal e as metodologias Verra VM0044, Verra VM0047, Gold Standard PARC e Puro.earth Biochar; não há estudo primário, nem dado de mercado brasileiro, nem análise do CCER com números do Brasil.
 - **Cinética, escala e reuso — não medidos.** As obras de adsorção são de batelada, com solução padrão, sem reuso e sem coluna; as de produção são de bancada, com um só lote.
 - **Estoque em campo — sítios específicos.** As equações alométricas existem para algumas espécies e sítios, e não há uma série temporal de longo prazo que mostre como o estoque evolui com o manejo.
 - **Durabilidade do carbono no solo — presunção, não observação.** A estabilidade do biochar em solo é inferida de limiares de literatura (O/C < 0,4 e H/C < 0,6), e a obra que o faz declara que a pesquisa está "primarily confined to laboratory settings" (PDF p. 8).
 
-## Parte 9, como ler os números deste texto
+## Parte 10, como ler os números deste texto
 
 Os números vêm da fonte, e cada um traz a página. Onde a fonte escreve em % de massa, em MJ/kg ou em mg/g, o texto mantém a unidade da fonte; onde ela usa m²/g, mantém m²/g. A conversão para unidades do Sistema Internacional não foi feita porque a fonte já está no SI exceto por unidades usuais do setor (tonelada, hectare, megagrama), e a conversão de t para Mg é 1:1.
 
@@ -124,9 +140,9 @@ Onde duas obras medem o mesmo objeto com unidades diferentes, o texto as mantém
 
 A unidade que mais importa aqui é a de carbono: um hectare de bambu bem manejado estoca dezenas de toneladas de carbono, e por isso um pequeno erro de equação em gramas por colmo vira centenas de toneladas em uma área. É por isso que a gaveta começa pelas equações, e não pelos créditos.
 
-## Parte 10, a agenda de pesquisa
+## Parte 11, a agenda de pesquisa
 
-As lacunas medidas na parte 8 viram, nesta parte, perguntas com medida e critério de fracasso. Elas não são pedido de autorização: são o que o leitor deve esperar ver respondido.
+As lacunas medidas na parte 9 viram, nesta parte, perguntas com medida e critério de fracasso. Elas não são pedido de autorização: são o que o leitor deve esperar ver respondido.
 
 1. **Equações para o Brasil.** Existe equação alométrica calibrada para bambu nativo ou cultivado no Brasil? **Medida:** R² e MAPE de modelos para pelo menos duas espécies e três sítios; **fracasso:** R² abaixo de 0,7 fora do sítio de calibração.
 2. **Cinza:** qual o teor de cinza do carvão e do biochar de bambu brasileiro, por espécie e por temperatura? **Medida:** % de cinza em análise imediata, com n e desvio; **fracasso:** ausência de n e de desvio.
@@ -136,7 +152,7 @@ As lacunas medidas na parte 8 viram, nesta parte, perguntas com medida e critér
 
 ## Referências e fontes de localização
 
-As 29 obras fichadas, com ano e DOI. Todas as fichas estão em `fichas/` e todas as fontes foram conferidas contra o PDF custodiado.
+As 29 obras científicas fichadas, com ano e DOI, e — em bloco separado — as 4 normas e metodologias de certificação lidas para a parte 8. Todas as fichas estão em `fichas/` e todas as fontes foram conferidas contra o PDF custodiado.
 
 - ABEBE, Shiferaw; JAYARAMAN, Durai; MALINGA, Michael; PERRY, Ayakaka; REZA, Selim (2025). *Carbon stock of Oxytenanthera abyssinica (A.Rich.) Munro forests in northern Uganda: A vital nature-based climate solution*. Advances in Bamboo Science. DOI 10.1016/j.bamboo.2025.100216.
 - AYER, Santosh (2025). *Potential barriers to bamboo-based carbon credit initiatives in Nepal: What stands in the way?* Advances in Bamboo Science. DOI 10.1016/j.bamboo.2025.100179.
@@ -168,11 +184,18 @@ As 29 obras fichadas, com ano e DOI. Todas as fichas estão em `fichas/` e todas
 - ZHANG, Suzhen; LIU, Huan; LIANG, Yipeng; e outros (2025). *Activation process optimization and MnO2/Ag modification results of bamboo-based columnar-shaped activated carbon*. Advances in Bamboo Science. DOI 10.1016/j.bamboo.2025.100161.
 - OSTAPIV, Fabiano; OSTAPIV, Gabriel; FRANCIA, João; e outros (2025). *A minimum viable reactor for pyrolysis in wood-burning stoves: Bamboo biochar as a potential solid fuel*. Advances in Bamboo Science. DOI 10.1016/j.bamboo.2025.100193.
 
+**Normas e metodologias de certificação (4):**
+
+- GOLD STANDARD FOR THE GLOBAL GOALS (2026). *GS4GG PAA M400-16 — Production and Application for the Removal of Carbon via Biochar (PARC)*, v1.0, publicação 02/11/2026. Gold Standard. Sem DOI.
+- PURO.EARTH (2025). *Puro.earth Certification Framework — Biochar*, Edition 2025 V2, aprovada em 27 de novembro de 2025. Puro.earth Oy. Sem DOI.
+- VERRA (2025). *VM0044 Biochar Utilization in Soil and Non-Soil Applications*, v1.2, 27 de junho de 2025. Verified Carbon Standard, Escopo Setorial 13. Sem DOI.
+- VERRA (2025). *VM0047 Afforestation, Reforestation, and Revegetation*, v1.1, 14 de maio de 2025. Verified Carbon Standard, Escopo Setorial 14. Sem DOI.
+
 **Fontes citadas de outras gavetas (por link, não migram):** Brancher (2010), *Estoque e ciclagem de carbono de sistemas agroflorestais em Tomé-Açu*; Maia e outros (2021), *Biochar e o eucalipto* (Embrapa Florestas, cap. 13); Martins (2004), *Determinação do potencial de sequestro de carbono na recuperação de matas ciliares*; Matarru e Shin (2025), *Biochar Production Technology as a Negative Emission Strategy: A Review* (ficha herdada, linkada).
 
 ## Nota de autoria, assistência e responsabilidade
 
-Texto de Fabio F. Resck. A pergunta, a seleção das obras e a decisão sobre o que se afirma são do autor. A assistência de agente de IA se deu na leitura das fichas, na conferência de cada número e de cada página contra a fonte e na composição do texto; o autor responde pela versão publicada.
+Texto de Fabio Takwara. A pergunta, a seleção das obras e a decisão sobre o que se afirma são do autor. A assistência de agente de IA se deu na leitura das fichas, na conferência de cada número e de cada página contra a fonte e na composição do texto; o autor responde pela versão publicada.
 
 **Sobre as fontes.** Cada número citado foi conferido contra a obra, com página ou localização por seção, artigo ou registro. O que não pôde ser lido em texto integral aparece declarado como tal, e não é usado para atribuir requisito, prazo ou método a nenhuma norma. Onde duas fontes oficiais divergem, as duas aparecem.
 
