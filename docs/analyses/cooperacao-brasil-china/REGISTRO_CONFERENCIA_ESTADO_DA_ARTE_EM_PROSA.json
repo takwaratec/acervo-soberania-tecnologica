@@ -1,15 +1,15 @@
 {
  "schema": "ACERVO_REGISTRO_CONFERENCIA_CITACOES_R1",
  "artefato": "docs/analyses/cooperacao-brasil-china/estado-da-arte-em-prosa.md",
- "sha256_artefato": "5b62bb0414377fa7b5b2cd9dade4e0bd7f5148fff3250d3f0155de28fa9f0512",
+ "sha256_artefato": "f89eadeab68221b8c976bebe0e2785dd9e8b0b108c46602df42036ee00051e1d",
  "regra_do_denominador": "unidade = cada parêntese (Autor, ano, p. N…) do texto, com página; página nomeada em faixa conta pelo primeiro número; denominador contado antes da medição",
  "instrumento": "docs/analyses/cooperacao-brasil-china/conferir_citacoes_prosa.py",
  "o_que_mede": "se cada página nomeada na citação aparece na ficha R4 correspondente (a ficha transcreve a passagem com a página); NÃO mede se a fonte sustenta a afirmação",
- "denominador": 102,
- "conferidas": 102,
- "paginas_testadas": 107,
+ "denominador": 103,
+ "conferidas": 103,
+ "paginas_testadas": 108,
  "paginas_faltando": 0,
- "cobertura": "102/102",
+ "cobertura": "103/103",
  "registros": [
   {
    "n": 1,
@@ -1129,6 +1129,17 @@
   },
   {
    "n": 102,
+   "linha": 156,
+   "citacao": "CBCIN, 2020, p. 41",
+   "ficha": "ficha-cbcin-2020.md",
+   "paginas": [
+    "41"
+   ],
+   "veredito": "OK",
+   "paginas_faltando": []
+  },
+  {
+   "n": 103,
    "linha": 279,
    "citacao": "Wiedman, 2017, p. 5",
    "ficha": "ficha-bambus-no-brasil-2017.md",

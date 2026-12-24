@@ -33,7 +33,7 @@ conclusão. Os nove achados foram **conferidos na fonte** e **todos acatados**; 
 | F01 | ALTO | generalização do sujeito histórico (Embrapa → cooperação bilateral) e "quinze anos" | acatado | título da seção, parágrafo de fecho (l. 97) |
 | F02 | ALTO | PPA reduzido a intenção; financiamento FNDCT omitido | acatado | l. 190–200 |
 | F03 | ALTO | produto bibliográfico é resultado verificável | acatado | l. 295–299 |
-| F04 | ALTO | CBCIN documenta capacidade experimental e artigos em preparação | acatado | l. 146, 152–157 |
+| F04 | ALTO | CBCIN documenta capacidade experimental e artigos em preparação | acatado | l. 146, 152–157; conclusão l. 488 |
 | F05 | ALTO | Becard tem orçamento, divisão de trabalho e comércio bilateral | acatado | l. 42–45, 127–135, 440–445 |
 | F06 | MÉDIO | resultado da Chamada 66/2013 fora do recorte | acatado (incorporado como 14ª obra) | l. 222–230, Referência 14 |
 | F07 | MÉDIO | identificação de Ribeiro (nome e páginas) | acatado | l. 303; Referência 11; ficha |
@@ -175,10 +175,10 @@ duas registradas.
 
 ## 3. Medição depois do acatamento
 
-- `conferir_citacoes_prosa.py`: **DENOMINADOR=102 OK=102 PAGINAS_TESTADAS=107 FALTANDO=0** (antes:
+- `conferir_citacoes_prosa.py`: **DENOMINADOR=103 OK=103 PAGINAS_TESTADAS=108 FALTANDO=0** (antes:
   86/86/91/0).
 - `validate_frontmatter.py`: Erros 0 | Avisos 55.
-- `estado-da-arte-em-prosa.md`: 7.076 palavras; sha256 `5b62bb0414377fa7…`; 12 seções; 14 obras.
+- `estado-da-arte-em-prosa.md`: 7.085 palavras; sha256 `f89eadeab68221b8…`; 12 seções; 14 obras.
 - HTML v5 e leitura no protocolo do Almanakê regerados a partir do `.md` v3.
 
 ## 4. O que não foi mudado

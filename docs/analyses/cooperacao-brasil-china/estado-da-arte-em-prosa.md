@@ -484,8 +484,9 @@ rede de bambu foi implantada, que os núcleos regionais existem, ou que os valor
 desembolsados; o livro de 2017 é registro de produto, não de desembolso nem de resultado. Não autoriza afirmar que a ausência de cooperação em uma unidade da Embrapa
 significa ausência na empresa inteira (Ribeiro, 2016, p. 12, mede uma unidade). Não autoriza afirmar
 que a cooperação Brasil–China produziu capacidade industrial no Brasil, em bambu ou em qualquer
-outro setor; o máximo verificável é que ela produziu satélites, artigos de nanotecnologia e uma
-coletânea científica com financiamento declarado (Drumond; Wiedman, 2017, p. 5). E não
+outro setor; o máximo verificável é que ela produziu satélites, artigos de nanotecnologia,
+capacidade experimental relatada no CBCIN (CBCIN, 2020, p. 41) e uma coletânea científica com
+financiamento declarado (Drumond; Wiedman, 2017, p. 5). E não
 autoriza afirmar nexo causal entre desenho institucional e resultado, porque o corpus mostra os desenhos, e
 mostra os resultados, mas o número de casos é três, e nenhum deles testou o que faltou nos outros.
 

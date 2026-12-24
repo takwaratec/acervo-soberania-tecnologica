@@ -78,7 +78,7 @@ fichas R3 acima permanecem intactas** (release 1 não se edita).
   divisão de trabalho do CBERS em Becard (2008, p. 140–141); resultado da Chamada 66/2013 como 14ª
   obra; identificação de Ribeiro; menção à China em Cabral; política de controvérsia); conferência
   das citações no [registro](REGISTRO_CONFERENCIA_ESTADO_DA_ARTE_EM_PROSA.json)
-  (`conferir_citacoes_prosa.py`: 102 citações, 107 páginas testadas contra as fichas R4, 0
+  (`conferir_citacoes_prosa.py`: 103 citações, 108 páginas testadas contra as fichas R4, 0
   faltando); substitui a versão anterior (`estado-da-arte-bam-chn-ago27.md`, que fica como
   histórico) como documento de leitura.
 
@@ -87,7 +87,7 @@ fichas R3 acima permanecem intactas** (release 1 não se edita).
 - [Estado da arte em prosa — leitura no protocolo do Almanakê (HTML)](estado-da-arte-em-prosa-ALMANAKE.html),
   gerado por [`gerar_html_almanake.py`](gerar_html_almanake.py) a partir do mesmo `.md` (E1–E8: índice
   lateral, uma coluna, nota, referências, chips de estado). Serve para revisão antes da auditoria
-  auditada (v3); o `.md` continua sendo a fonte. Rodape traz o sha256 do fonte (`5b62bb04…`).
+  auditada (v3); o `.md` continua sendo a fonte. Rodape traz o sha256 do fonte (`f89eadea…`).
   `em-revisao-documental` · não homologado.
 
 ### Pacote de auditoria externa (Sol), rodada R1
