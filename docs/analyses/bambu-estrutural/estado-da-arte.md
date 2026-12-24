@@ -931,7 +931,7 @@ ZHU, Jin; LV, Qingfang. Shake Table Test of a Bamboo Frame Structure. **Key Engi
 
 ### Fichas consultadas
 
-As 100 fichas custodiadas que sustentam este texto correspondem às entradas de Obras citadas com marca de conferência (`PASS`, `REVISAO` ou `ÁREA VIZINHA`): cada uma delas tem ficha no eixo, conferida contra o original e guardada na gaveta. As duas entradas sem marca — Zhu & Lv (2012) e Vengala & Rao (2020) — são externas e não têm ficha; entram declaradas como leitura de resumo. As fichas integrais não são aqui reproduzidas.
+O escopo deste texto é de 100 fichas custodiadas citadas na bibliografia mais 2 obras externas não custodiadas. Cada entrada de Obras citadas traz, ao fim, a sua marca: `PASS`, `REVISAO` ou `ÁREA VIZINHA` — explicadas na nota que abre a Parte III — ou, nas duas obras externas (Zhu & Lv, 2012; Vengala & Rao, 2020), a marca `EXTERNA · resumo lido; PDF sob paywall, não custodiada`. As fichas integrais ficam na gaveta e não são aqui reproduzidas.
 
 ### Lacunas de referência declaradas
 
