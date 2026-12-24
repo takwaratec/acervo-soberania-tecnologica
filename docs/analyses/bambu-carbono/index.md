@@ -2,7 +2,7 @@
 tipo_documental: indice
 estado_documental: em-revisao-documental
 responsavel_curadoria: Fabio Takwara
-data_revisao: 2026-12-20
+data_revisao: 2026-12-24
 gaveta: bambu-carbono
 frente: BAMBU-CARBONO
 ---
@@ -49,20 +49,30 @@ de tratamento. Quando uma fonte servir a dois objetos, a ficha mora em uma só e
 - [Recorte do corpus candidato — `RECORTE_BAMBU-CARBONO_R1.json`](RECORTE_BAMBU-CARBONO_R1.json): saída medida do
   script de triagem, uma linha por obra (título, DOI, sublinha).
 - [Gerador do recorte](registro/triagem_carbono_20261220.py): script versionado que produziu o JSON.
+- [Edição de leitura — estado da arte em prosa](LEITURA_estado-da-arte-carbono.md) e o HTML derivado
+  [`LEITURA_estado-da-arte-carbono.html`](LEITURA_estado-da-arte-carbono.html), gerados por
+  [`gerar_leitura_carbono.py`](gerar_leitura_carbono.py): 29 obras fichadas, 10 partes, referências com DOI.
+  Todas as fichas em `em-revisao-documental`; nada homologado.
 
-## Lote R4 inicial — 25 fichas (20/12/2026)
+## Lote R4 — 25 fichas em leitura integral (20/12/2026)
 
-- `fichas/` — 25 fichas `ficha-<ano>-<nº>.md`, uma por obra de carbono do recorte; manifesto em
-  `LOTE_R4_20261220_MANIFESTO.json`; gerador em `registro/gerar_fichas_carbono_20261220.py`.
-- Todas `em-revisao-documental`: ficha inicial de cobertura, com a citação literal do resumo conferida na p. 1 da
-  extração custodiada (25/25) e os valores e páginas de resultados apontados no PDF. Não são leitura integral
-  para citação textual extensa.
+- `fichas/` — 25 fichas `ficha-<ano>-<nº>.md`, uma por obra de carbono do recorte, em ficha R4 de leitura
+  integral (§1 o que a obra é … §9 controle de revisão); manifesto em
+  `LOTE_R4_20261220_LEITURA_INTEGRAL_MANIFESTO.json`; gerador em `registro/gerar_fichas_carbono_20261220.py`.
+- Todas `em-revisao-documental`: 100 citações literais conferidas no marcador de página da extração e 706 achados
+  do §4 com página. Revisão Codex/Teco e chancela humana pendentes — nada homologado.
+
+## Fontes externas custodiadas — 4 fichas (20/12/2026)
+
+- 4 fichas das fontes do Caderno 6 achadas na busca externa e custodiadas em local e Drive em 20/12/2026:
+  [Chambers 2025](fichas/ficha-chambers-2025-bamboo-to-biochar.md),
+  [Matarru & Shin 2025](fichas/ficha-matarru-shin-2025-biochar-emissoes-negativas.md),
+  [Rodrigues 2023](fichas/ficha-rodrigues-2023-qualidade-biochar-rendimento-pirolise.md),
+  [EBC v10.4E (2024)](fichas/ficha-ebc-2024-guidelines-biochar-v10-4e.md); todas `em-revisao-documental`.
 
 ## O que a gaveta NÃO contém ainda
 
-- **Fichas de fontes externas** (as 4 da fila de busca não custodiadas).
 - **Reprocessamento das fichas herdadas** de outras gavetas (por ora, link).
-- **Custódia de fonte nova no Drive**.
 
 ## Onde mora o carbono do acervo fora desta gaveta
 

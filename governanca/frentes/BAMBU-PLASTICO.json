@@ -1,0 +1,30 @@
+{
+ "front": "BAMBU-PLASTICO",
+ "repo": "takwaratec/acervo-soberania-tecnologica",
+ "write_scope": [
+  "docs/analyses/bambu-plastico/**",
+  "_privado/governanca-operacional/extracoes/bambu-plastico/**"
+ ],
+ "nome_humano": "Plastico de bambu — o que o nome cobre: resina, carga vegetal, aditivo, descartavel e a norma que falta",
+ "aberta_por": "FABIO_SOBERANO",
+ "aberta_em": "2026-12-23",
+ "topico": "Plastico de bambu como objeto proprio: o utensilio e o descartavel que se vendem como bambu (resina melamina-formaldeido com po de bambu como carga), a laminação e os adesivos, a carga vegetal como aditivo de plastico em contato com alimento, as alegacoes comerciais (biodegradavel, compostavel, natural, livre de plastico), os usos e o fim de vida, e o enquadramento normativo europeu e brasileiro. Separa composicao, materia-prima, aditivo, alegacao e uso; nao presume que o material seja plastico feito de bambu nem que exista cadeia tecnologica demonstrada.",
+ "nota": "Frente aberta em 2026-12-23 por ato do soberano (DM Telegram): 'Vc assume esta frente como regente e executor. Deixa de ser um topico e vira pesquisa ativa.' A abertura foi proposta em handoff de 23/12/2026 que partiu de tópico da peça de orientação ao decreto (docs/analyses/regulamentacao-lei-bambu/peca-de-orientacao-ao-decreto.md, v3, linha de tabela 'plastico de bambu e descartaveis | 0 | parcial') e da leitura do parecer da regencia, que recomendou recusar frente nova e fazer adendo em BAMBU-POLITICA. O soberano decidiu pela frente propria e ativa; o parecer fica registrado como divergencia, nao como veto. Medido na abertura: o ledger r4-claims (be3a1f95) tinha 41 frentes e nenhuma de plastico, zero ocorrencia de 'plastico' em todo o ledger; docs/analyses/bambu-plastico nao existia em origin/main (0 arquivos); nenhum write_scope de outra frente declara esse caminho. O caminho docs/analyses/bambu-plastico/** nasce nesta frente.",
+ "origem": "ATO_DO_SOBERANO_20261223_FRENTE_BAMBU-PLASTICO",
+ "nao_e_map": true,
+ "aviso": "frente aberta no ledger; o MAPA_DE_FRENTES_R4 permanece o catalogo das herdadas",
+ "estado": "ABERTA",
+ "regente_e_executor": "HERMES_OPENCODE, regente e executor local declarado pelo soberano em 23/12/2026",
+ "frente_relacionada": "BAMBU-POLITICA",
+ "nota_de_fronteira": "Objeto primario desta frente: o plastico de bambu como material e como alegacao — composicao (resina, carga vegetal, aditivos), enquadramento normativo (UE, Brasil, China), alegacoes comerciais, usos e fim de vida. Nao escreve em docs/analyses/regulamentacao-lei-bambu/** nem em docs/analyses/mercado-e-atores/** (BAMBU-POLITICA): leitura cruzada e citacao com pagina sao permitidas e desejadas. O ponto de partida ja publicado e docs/analyses/mercado-e-atores/plastico-de-bambu-p2.md (porta P2, revisao 2026-12-15, PR 306) e a secao 'Plastico de bambu, o que a fonte aberta fecha' da peca v3; esta frente parte deles como evidencia herdada e reabre o que ficou como nao medido. O que e tratamento de preservacao do colmo fica em BAMBU-TRATAMENTO; o que e logica de ciclo de vida e residuo fica em BAMBU-PASSIVO-AMBIENTAL; o que e composto bambu + PU fica em PU-VEGETAL.",
+ "criterio_terminal": [
+  "definicao operacional do que esta frente chama de plastico de bambu, separando composicao, materia-prima, aditivo, alegacao comercial e uso",
+  "fontes primarias localizadas e custodiadas com identificador, versao, data, localizador e limite de acesso; sha256 no manifesto de custodia",
+  "conferencia da peça v3 e da porta P2 contra essas fontes, com divergencia reportada e nao corrigida em silencio",
+  "separacao explicita entre fato da fonte, interpretacao curatorial, hipotese e lacuna",
+  "o que a evidencia permite e nao permite concluir sobre composicao, desempenho, seguranca, biodegradacao/compostabilidade e impacto ambiental, so onde houver fonte",
+  "index.md e agenda de pesquisa da gaveta; fichas conforme o metodo vigente; estado da arte quando houver corpus",
+  "PR com FRENTE=BAMBU-PLASTICO passando o gate de escopo"
+ ],
+ "pendencia_declarada": "docs/analyses/bambu-plastico/ nasce na primeira PR da frente; o espelho governanca/frentes/ do acervo se atualiza no mesmo ato; sem contrato de execucao admitido e sem custodia no Drive desta frente. A lista completa de fontes primarias do tópico (o REGISTRO_CUSTODIA_P2.json com sha256, citado como no acervo privado) nao foi localizada em disco na apertura; as fichas PLASTICO_BAMBU (schema PLASTICO-BAMBU-v1, 10 chaves, 10/12/2026) existem so em diretorio de auditoria local, nao em main."
+}

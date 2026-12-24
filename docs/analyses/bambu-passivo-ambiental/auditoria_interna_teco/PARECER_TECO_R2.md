@@ -1,0 +1,21 @@
+## VEREDITO: APROVADO COM RESSALVAS
+
+- **[ficha-bharat-skills-bamboo-works-curriculo.md](/Users/fabiotakwara/.hermes/cache/scratch/auditoria-teco-bambu-passivo-lote1-r2/gaveta/ficha-bharat-skills-bamboo-works-curriculo.md:87), §5** — A busca registrada no §1 sustenta a ausência de ocorrências dos termos listados, mas “o que o documento não trata” ainda generaliza para descarte de solução, lodo, efluente e toxicidade de preservantes. Delimitar essa frase aos termos e contextos efetivamente buscados. O §8 está mais bem limitado, mas sua lista de termos (“lixiviação e toxicidade”) não reproduz exatamente a busca do §1 (`lixivia` e `toxic`, além de `solution`, `residu` e `effluent`); harmonizar as descrições.
+
+- **[ficha-bharat-skills-bamboo-works-curriculo.md](/Users/fabiotakwara/.hermes/cache/scratch/auditoria-teco-bambu-passivo-lote1-r2/gaveta/ficha-bharat-skills-bamboo-works-curriculo.md:8), §1 e §5** — Correção de data coerente: a extração D19, PDF pp. 1–2, informa “Revised in August 2025” e “Version: 3.0”. A ficha agora identifica corretamente a edição custodiada e diz que a página de título não declara o ano original.
+
+- **[ficha-bharat-skills-bamboo-works-curriculo.md](/Users/fabiotakwara/.hermes/cache/scratch/auditoria-teco-bambu-passivo-lote1-r2/gaveta/ficha-bharat-skills-bamboo-works-curriculo.md:48), §2** — Os blocos citados foram localizados nas páginas indicadas da extração D19, inclusive as passagens sobre borax/ácido bórico e resíduos de madeira. A distinção entre o resíduo geral de madeira/bambu e a solução de preservante é compatível com a ficha; mantém-se a ressalva de busca acima.
+
+- **[ficha-wbo-2026-requirements.md](/Users/fabiotakwara/.hermes/cache/scratch/auditoria-teco-bambu-passivo-lote1-r2/gaveta/ficha-wbo-2026-requirements.md:101), §5** — A limitação revisada é adequada: informa os termos buscados e não reivindica ausência de qualquer conteúdo relevante além do que a busca permite. Citações e localizadores conferidos contra W03, incluindo o bloco do Código de Ética.
+
+- **[ficha-wbo-2026-prospecto-duas-edicoes.md](/Users/fabiotakwara/.hermes/cache/scratch/auditoria-teco-bambu-passivo-lote1-r2/gaveta/ficha-wbo-2026-prospecto-duas-edicoes.md:58), §§2 e 6** — Os blocos separados de W04 e W05 correspondem às extrações e páginas indicadas. A divergência de renovação trienal está em W04 PDF p. 7 (US$ 50/120/200) e W05 PDF p. 6 (US$ 25/60/100); a ficha não escolhe uma versão como correta sem fonte datada.
+
+- **[ficha-jayanetti-follett-1998-bamboo-in-construction.md](/Users/fabiotakwara/.hermes/cache/scratch/auditoria-teco-bambu-passivo-lote1-r2/gaveta/ficha-jayanetti-follett-1998-bamboo-in-construction.md:50), §2** — Trechos sobre segurança, toxicidade, EPI, derrames, efluentes e descarte conferem com D04 e com PDF pp. 23–24; o trecho sobre apêndices reproduzidos confere com p. 3. A ficha mantém explícita a limitação de autoria/data pela falta da página de rosto.
+
+- **[estado-da-arte-passivo-bambu.md](/Users/fabiotakwara/.hermes/cache/scratch/auditoria-teco-bambu-passivo-lote1-r2/gaveta/estado-da-arte-passivo-bambu.md:38), § “Como o vazio se distribui”** — A soma fecha em 17 linhas: 7 T/P, 1 T/O, 2 O/P, 2 A e 5 E. A nota agora explica que E agrega os rótulos E/P e E/I. A conferência considera os valores da coluna de continuidade, não os textos de busca ou localizadores registrados em outras linhas.
+
+- **[CUSTODIA_LOTE0_20261223.json](/Users/fabiotakwara/.hermes/cache/scratch/auditoria-teco-bambu-passivo-lote1-r2/gaveta/CUSTODIA_LOTE0_20261223.json:2)** — Conferidos 20 registros: 14 novos e 6 reaproveitados. D27 está identificado como resenha de *Paragons of forest management in Central Africa*, não do *Bamboo Preservation Compendium*. Os hashes listados no manifesto da gaveta conferem. As extrações citadas pelas fichas estão presentes em `_texto/`.
+
+## O que esta rodada não prova
+
+Não prova fidelidade visual das páginas, pois esta cópia contém texto extraído, não imagens para conferência. D04 continua sem autoria/data confirmadas por falta de página de rosto; as datas atribuídas a D02 e D06 continuam inconclusivas por dependerem de fontes externas. A auditoria textual não valida o OCR nem amplia as buscas de ausência para além dos termos e limites registrados. Também não julga, como questão de valor, o que cada obra “permite afirmar”.

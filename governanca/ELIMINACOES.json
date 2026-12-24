@@ -23,6 +23,80 @@
    "destino": "docs/analyses/athis/MANIFESTO_CUSTODIA.json",
    "sha256_destino": "77bf21cb6a1d7044",
    "nota": "sha256_destino abreviado; o manifesto da gaveta carrega o valor integral no commit da frente"
+  },
+  {
+   "slug": "espelho-legado-mercado-e-atores",
+   "caminho": "governanca/frentes/MERCADO-E-ATORES.json",
+   "sha256": "9e9f49c70db4e5573eed11eb7c3fc4dc56f8e8e058694bd940e41a48844cdf7b",
+   "bytes": 3578,
+   "data": "2026-12-23",
+   "motivo": "arquivo de frente que existe so no espelho derivado do acervo; o registro vivo r4-claims (41 frentes em 8df25948) nao o contem nem em commit anterior. O espelho e copia derivada exata do registro; entrada que so existe na copia nao e frente registrada. Conteudo fica no historico do acervo.",
+   "autorizacao": "sincronizacao do espelho derivado ao registro vivo r4-claims 8df25948, determinada pelo bloco encaminhado pelo soberano em 2026-12-23 (BAMBU-PASSIVO-AMBIENTAL; PROXIMA_ACAO=REGENCIA sincronizar o espelho); remocao declarada no corpo da PR; conteudo preservado no historico do acervo. Caminho inexistente em qualquer commit de r4-claims (registro vivo): e legado de sincronizacoes anteriores a migracao.",
+   "por": "FABIO_SOBERANO (bloco de 2026-12-23) — execucao REGENCIA"
+  },
+  {
+   "slug": "espelho-legado-revisao-cadernos-v1",
+   "caminho": "governanca/frentes/REVISAO-CADERNOS-V1.json",
+   "sha256": "c8b243c8685f5d93dd8ae80b2a7c35227f159416fbe12c60d4e67ce7317d083a",
+   "bytes": 3759,
+   "data": "2026-12-23",
+   "motivo": "arquivo de frente que existe so no espelho derivado do acervo; o registro vivo r4-claims (41 frentes em 8df25948) nao o contem nem em commit anterior. O espelho e copia derivada exata do registro; entrada que so existe na copia nao e frente registrada. Conteudo fica no historico do acervo.",
+   "autorizacao": "sincronizacao do espelho derivado ao registro vivo r4-claims 8df25948, determinada pelo bloco encaminhado pelo soberano em 2026-12-23 (BAMBU-PASSIVO-AMBIENTAL; PROXIMA_ACAO=REGENCIA sincronizar o espelho); remocao declarada no corpo da PR; conteudo preservado no historico do acervo. Caminho inexistente em qualquer commit de r4-claims (registro vivo): e legado de sincronizacoes anteriores a migracao.",
+   "por": "FABIO_SOBERANO (bloco de 2026-12-23) — execucao REGENCIA"
+  },
+  {
+   "slug": "espelho-legado-varredura-atores",
+   "caminho": "governanca/frentes/VARREDURA-ATORES.json",
+   "sha256": "71942bffaa408b1a55021ab7adb2e4f3e3364436ffecf789b337d987597f887d",
+   "bytes": 3443,
+   "data": "2026-12-23",
+   "motivo": "arquivo de frente que existe so no espelho derivado do acervo; o registro vivo r4-claims (41 frentes em 8df25948) nao o contem nem em commit anterior. O espelho e copia derivada exata do registro; entrada que so existe na copia nao e frente registrada. Conteudo fica no historico do acervo.",
+   "autorizacao": "sincronizacao do espelho derivado ao registro vivo r4-claims 8df25948, determinada pelo bloco encaminhado pelo soberano em 2026-12-23 (BAMBU-PASSIVO-AMBIENTAL; PROXIMA_ACAO=REGENCIA sincronizar o espelho); remocao declarada no corpo da PR; conteudo preservado no historico do acervo. Caminho inexistente em qualquer commit de r4-claims (registro vivo): e legado de sincronizacoes anteriores a migracao.",
+   "por": "FABIO_SOBERANO (bloco de 2026-12-23) — execucao REGENCIA"
+  },
+  {
+   "slug": "auditoria-sol-coop-c002d621-manifest",
+   "caminho": "docs/analyses/cooperacao-brasil-china/AUDITORIA_SOL_COOPERACAO-BRASIL-CHINA_MANIFEST_R1_c002d621.json",
+   "sha256": "313d5f169534c42cd39862e26d0e639642de4e6bbe4be262889fff1c70364b73",
+   "bytes": 26140,
+   "data": "2026-12-24",
+   "motivo": "manifesto do par de selos do alvo c002d621. par de selos SUPERADO do pacote Sol da gaveta COOPERACAO-BRASIL-CHINA: o alvo c002d621 foi substituido por 958807e9 e este por c9277983. Tres pares no mesmo diretorio deixam o auditor sem saber qual ler; a regra e um so par vigente, o que o nome do arquivo declara pelo alvo. O conteudo auditado (prosa v2) nao muda: o par vigente e AUDITORIA_SOL_COOPERACAO-BRASIL-CHINA_MANIFEST_R1_c9277983.json. Eliminar selo nao e eliminar fonte nem o alvo: os commits c002d621 e 958807e9 continuam no historico.",
+   "autorizacao": "autorizacao do soberano em 2026-12-24, DM: 'Resolver os tres pares de selo com o PR e remover a branch remota'",
+   "por": "FABIO_SOBERANO",
+   "substituto": "docs/analyses/cooperacao-brasil-china/AUDITORIA_SOL_COOPERACAO-BRASIL-CHINA_MANIFEST_R1_c9277983.json"
+  },
+  {
+   "slug": "auditoria-sol-coop-c002d621-hashes",
+   "caminho": "docs/analyses/cooperacao-brasil-china/AUDITORIA_SOL_COOPERACAO-BRASIL-CHINA_HASHES_RESPONSE_R1_c002d621.json",
+   "sha256": "8e808d2bacba15666cd53eff3bdd4e7d249bbaa61f4881fcef47f0e085c98cff",
+   "bytes": 8755,
+   "data": "2026-12-24",
+   "motivo": "resposta de hashes do par de selos do alvo c002d621. par de selos SUPERADO do pacote Sol da gaveta COOPERACAO-BRASIL-CHINA: o alvo c002d621 foi substituido por 958807e9 e este por c9277983. Tres pares no mesmo diretorio deixam o auditor sem saber qual ler; a regra e um so par vigente, o que o nome do arquivo declara pelo alvo. O conteudo auditado (prosa v2) nao muda: o par vigente e AUDITORIA_SOL_COOPERACAO-BRASIL-CHINA_MANIFEST_R1_c9277983.json. Eliminar selo nao e eliminar fonte nem o alvo: os commits c002d621 e 958807e9 continuam no historico.",
+   "autorizacao": "autorizacao do soberano em 2026-12-24, DM: 'Resolver os tres pares de selo com o PR e remover a branch remota'",
+   "por": "FABIO_SOBERANO",
+   "substituto": "docs/analyses/cooperacao-brasil-china/AUDITORIA_SOL_COOPERACAO-BRASIL-CHINA_MANIFEST_R1_c9277983.json"
+  },
+  {
+   "slug": "auditoria-sol-coop-958807e9-manifest",
+   "caminho": "docs/analyses/cooperacao-brasil-china/AUDITORIA_SOL_COOPERACAO-BRASIL-CHINA_MANIFEST_R1_958807e9.json",
+   "sha256": "bc50af8ca7039ddc25b118e8543ba7c7fbab12d1a78f0e35cd7fe706f9fc7920",
+   "bytes": 26140,
+   "data": "2026-12-24",
+   "motivo": "manifesto do par de selos do alvo 958807e9. par de selos SUPERADO do pacote Sol da gaveta COOPERACAO-BRASIL-CHINA: o alvo c002d621 foi substituido por 958807e9 e este por c9277983. Tres pares no mesmo diretorio deixam o auditor sem saber qual ler; a regra e um so par vigente, o que o nome do arquivo declara pelo alvo. O conteudo auditado (prosa v2) nao muda: o par vigente e AUDITORIA_SOL_COOPERACAO-BRASIL-CHINA_MANIFEST_R1_c9277983.json. Eliminar selo nao e eliminar fonte nem o alvo: os commits c002d621 e 958807e9 continuam no historico.",
+   "autorizacao": "autorizacao do soberano em 2026-12-24, DM: 'Resolver os tres pares de selo com o PR e remover a branch remota'",
+   "por": "FABIO_SOBERANO",
+   "substituto": "docs/analyses/cooperacao-brasil-china/AUDITORIA_SOL_COOPERACAO-BRASIL-CHINA_MANIFEST_R1_c9277983.json"
+  },
+  {
+   "slug": "auditoria-sol-coop-958807e9-hashes",
+   "caminho": "docs/analyses/cooperacao-brasil-china/AUDITORIA_SOL_COOPERACAO-BRASIL-CHINA_HASHES_RESPONSE_R1_958807e9.json",
+   "sha256": "6d7c6e78b57d5a776f4c25188635aae4ed3539e229dbac3f91636174e06bc3e6",
+   "bytes": 8755,
+   "data": "2026-12-24",
+   "motivo": "resposta de hashes do par de selos do alvo 958807e9. par de selos SUPERADO do pacote Sol da gaveta COOPERACAO-BRASIL-CHINA: o alvo c002d621 foi substituido por 958807e9 e este por c9277983. Tres pares no mesmo diretorio deixam o auditor sem saber qual ler; a regra e um so par vigente, o que o nome do arquivo declara pelo alvo. O conteudo auditado (prosa v2) nao muda: o par vigente e AUDITORIA_SOL_COOPERACAO-BRASIL-CHINA_MANIFEST_R1_c9277983.json. Eliminar selo nao e eliminar fonte nem o alvo: os commits c002d621 e 958807e9 continuam no historico.",
+   "autorizacao": "autorizacao do soberano em 2026-12-24, DM: 'Resolver os tres pares de selo com o PR e remover a branch remota'",
+   "por": "FABIO_SOBERANO",
+   "substituto": "docs/analyses/cooperacao-brasil-china/AUDITORIA_SOL_COOPERACAO-BRASIL-CHINA_MANIFEST_R1_c9277983.json"
   }
  ]
 }

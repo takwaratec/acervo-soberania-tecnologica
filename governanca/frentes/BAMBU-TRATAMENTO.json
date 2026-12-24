@@ -140,5 +140,16 @@
    "bambu-tratamento-sustentavel": 4
   },
   "registro": "docs/analyses/bambu-tratamento-sustentavel/RENOMEACAO_2026-12-12.json"
- }
+ },
+ "transferencia_de_executor": {
+  "em": "2026-12-23",
+  "por": "FABIO_SOBERANO",
+  "ordem": "novo executor segue no mesmo protocolo (Open Code com DeepSeek, mesmo sistema); preparar handoff de abertura da frente para o novo executor assumir BAMBU-TRATAMENTO e ligar a gestao de residuos a frente nova BAMBU-PASSIVO-AMBIENTAL",
+  "executor_anterior": "HERMES_OPENCODE",
+  "executor_novo": "HERMES_OPENCODE (hermes-agent + opencode-go/deepseek-v4.1-flash; mesma familia opencode, mesmo protocolo)",
+  "status": "NOMEACAO_DECLARADA_PELO_SOBERANO_EM_2026-12-23",
+  "observacao": "O novo executor usa o mesmo protocolo e o mesmo sistema (Open Code + DeepSeek); a mudanca e de titularidade operacional da frente, registrada por ato do soberano em audio de 2026-12-23. Nao altera write_scope nem admite contrato.",
+  "nota": "A nomeacao registra a indicacao do soberano; nao altera write_scope, nao admite contrato e nao autoriza escrita fora do escopo. A frente BAMBU-PASSIVO-AMBIENTAL e objeto de abertura propria (registro pendente no ledger a esta data)."
+ },
+ "executor": "HERMES_OPENCODE (hermes-agent + opencode-go/deepseek-v4.1-flash; familia opencode; executa o que o contrato admitir, sob o write_scope desta frente)"
 }

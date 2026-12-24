@@ -1,0 +1,89 @@
+{
+ "lote": "bambu-passivo-ambiental-20261223/R3_20261223",
+ "frente": "BAMBU-PASSIVO-AMBIENTAL",
+ "data": "2026-12-23T23:55:00-03:00",
+ "total_itens": 7,
+ "novos_custodiados": 5,
+ "reaproveitados": 2,
+ "itens": [
+  {
+   "id_lote": "R3-01",
+   "arquivo": "LIESE_2019_A-Glimpse-on-65-Years_MRP11_62-68.pdf",
+   "sha256": "9a0f0e9b8f34e8988f22f5b6e38ea7b15f766675d42e6110ac005e27ab866442",
+   "bytes": 1779459,
+   "paginas_pdf": 7,
+   "url_origem": "https://web.archive.org/web/20251215140203id_/https://mrforum.com/wp-content/uploads/open_access/9781644900178/2.pdf",
+   "rota": "wayback_snapshot",
+   "estado": "novo_custodiado_20261223",
+   "vinculo_pendencia": "LIESE-2019",
+   "observacao": "origem original (mrforum) respondeu 403; copia do PDF do editor via Wayback; pp. 62-68; DOI 10.21741/9781644900178-2"
+  },
+  {
+   "id_lote": "R3-02",
+   "arquivo": "IDRC_1980_Bamboo-Research-in-Asia_LIESE_Preservation-of-Bamboos_pp165-172+frontmatter.pdf",
+   "sha256": "54168297ea874dbc61ee25f4f48033cfb8dd1f9496e7b75e3b7c15b24f0ad3cd",
+   "bytes": 341122,
+   "paginas_pdf": 13,
+   "url_origem": "https://web.archive.org/web/20241118000038id_/https://idl-bnc-idrc.dspacedirect.org/server/api/core/bitstreams/30fe6353-b899-4360-873b-b6be223eb24d/content",
+   "rota": "wayback_snapshot",
+   "estado": "novo_custodiado_20261223",
+   "vinculo_pendencia": "LIESE-1980",
+   "observacao": "front matter (p. 1-5) + capitulo de Liese, pp. 165-172 (p. 6-13); OCR de digitalizacao; sumario confirma 165 e Janssen em 173"
+  },
+  {
+   "id_lote": "R3-03",
+   "arquivo": "IDRC_1980_Bamboo-Research-in-Asia_fragmento_70dca9d3.pdf",
+   "sha256": "4b89f9d6a54885d6455460c9e0933a0fc6543dda5b805a80414216c46c1a380c",
+   "bytes": 215836,
+   "paginas_pdf": 15,
+   "url_origem": "https://web.archive.org/web/20250221211226id_/https://idl-bnc-idrc.dspacedirect.org/server/api/core/bitstreams/70dca9d3-4ba5-4ba5-a761-7a5c341edb5f/content",
+   "rota": "wayback_snapshot",
+   "estado": "novo_custodiado_20261223",
+   "vinculo_pendencia": "LIESE-1980",
+   "observacao": "fragmento do mesmo volume (conteudo inicial/capitulos); nao contem o capitulo de preservacao"
+  },
+  {
+   "id_lote": "R3-04",
+   "arquivo": "IDRC_1980_Bamboo-Research-in-Asia_fragmento_1d16eb52.pdf",
+   "sha256": "4e305e8803ae517a69aec316ecd838fb2e6ea2197fa04edd64b4ac2e7ed520bc",
+   "bytes": 195547,
+   "paginas_pdf": 9,
+   "url_origem": "https://web.archive.org/web/?id_/https://idl-bnc-idrc.dspacedirect.org/server/api/core/bitstreams/1d16eb52-87a9-484a-8894-f7078679942a/content",
+   "rota": "wayback_snapshot",
+   "estado": "novo_custodiado_20261223",
+   "vinculo_pendencia": "LIESE-1980",
+   "observacao": "fragmento do mesmo volume"
+  },
+  {
+   "id_lote": "R3-05",
+   "arquivo": "ISTRUCTE_2025_Manual-for-the-design-of-bamboo-structures_ISO22156.pdf",
+   "sha256": "e485fc674fce7434718364711a7749df4b86563c78829bd9481efa5b9b4bd86b",
+   "bytes": 7856938,
+   "paginas_pdf": 188,
+   "url_origem": "https://web.archive.org/web/20260228043257id_/https://www.arup.com/globalassets/downloads/insights/d/designing-sustainable-and-resilient-bamboo-buildings/manual-for-the-design-of-bamboo-structures.pdf",
+   "rota": "wayback_snapshot",
+   "estado": "novo_custodiado_20261223",
+   "vinculo_pendencia": "ISTRUCTE-2025",
+   "observacao": "IStructE, v1.0 nov. 2025, ISBN 978-1-906335-82-3 (pdf); A5.7.3 p. 63; A5.10 Compendium; A5.11 TGN03"
+  },
+  {
+   "id_lote": "R3-06",
+   "arquivo": "KOUYOUMJI_HEISEL_LOPEZ_2022_Design-Build-and-Preservation.pdf",
+   "sha256": "3892e1eb98c53e90bbf0451ffcc1c4fa2bc765f72e707a12cfbdc41a9cdb966a",
+   "bytes": 224509,
+   "paginas_pdf": 5,
+   "estado": "reaproveitado_existente",
+   "observacao": "mesmo hash de D23 do lote 0; reconferido: 'disposed after two weeks of use, in the environment nearby the tank'; dupla contencao, membrana, chuveiro (p. 2-4)"
+  },
+  {
+   "id_lote": "R3-07",
+   "arquivo": "WBO_2026_Requirements-and-Code-of-Ethics.pdf",
+   "sha256": "8d6499933b6ab3a4cb608f600b9f8c8d1ac1c940c1ac1fe94cff2585879da853",
+   "bytes": 436635,
+   "paginas_pdf": 10,
+   "estado": "reaproveitado_existente",
+   "observacao": "mesmo hash de W03 do lote 0; reconferido 10 p."
+  }
+ ],
+ "nota_de_custodia": "originais em _privado/fontes-documentais/bambu-passivo-ambiental-20261223/R3_20261223/ (area privada, gitignored); hashes dos bytes preservados; nao ha binario neste diretorio versionado"
+}

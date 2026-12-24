@@ -1,0 +1,49 @@
+{
+ "lote": "R4_20261224",
+ "frente": "BAMBU-PASSIVO-AMBIENTAL",
+ "data": "2026-12-24",
+ "itens": [
+  {
+   "id": "V05",
+   "fonte": "KARTAL, S. N.; CLAUSEN, C. A. (2001). Leachability and decay resistance of particleboard made from acid extracted and bioremediated CCA-treated wood",
+   "url": "https://doi.org/10.1016/S0964-8305(01)00047-6",
+   "estado": "pendente de aquisicao (paywall)"
+  },
+  {
+   "id": "V06",
+   "fonte": "CLAUSEN et al. (2006). Properties of structural panels fabricated from bioremediated CCA-treated wood: pilot scale",
+   "url": "https://research.fs.usda.gov/treesearch/22994",
+   "estado": "pendente de aquisicao"
+  },
+  {
+   "id": "V07",
+   "fonte": "Biological performance of zinc borate-incorporated particleboard: Effects of leaching on efficacy (2014)",
+   "url": "https://www.sciencedirect.com/science/article/pii/S1359836813005507",
+   "estado": "pendente de aquisicao (metadados a confirmar)"
+  },
+  {
+   "id": "V08",
+   "fonte": "BERTOLINI, M. S. (2014). Paineis de residuos madeireiros e de borracha de pneu associados a espuma poliuretana a base de mamona",
+   "url": "https://doi.org/10.11606/T.18.2014.tde-23112014-113105",
+   "estado": "pendente de aquisicao"
+  },
+  {
+   "id": "V09",
+   "fonte": "Sustainable particle board from chopstick waste bamboo and castor oil-based polyurethane composite (2025)",
+   "url": "https://doi.org/10.1080/01694243.2025.2579031",
+   "estado": "pendente de aquisicao (metadados a confirmar)"
+  },
+  {
+   "id": "V10",
+   "fonte": "OSHA — Isocyanates",
+   "url": "https://www.osha.gov/isocyanates",
+   "estado": "consulta institucional complementar; regras dos EUA, nao legislacao brasileira"
+  },
+  {
+   "id": "V11",
+   "fonte": "Patente BR 1020130133919-1-2013 (citada em V03)",
+   "url": "INPI",
+   "estado": "pendente de conferencia de escopo/vigencia"
+  }
+ ]
+}

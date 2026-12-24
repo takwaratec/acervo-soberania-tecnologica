@@ -1,0 +1,129 @@
+{
+ "schema": "TAKWARATEC_R4_AUDIT_MANIFEST_R1",
+ "manifest_id": "BAMBU-PLASTICO-AUDITORIA-EXTERNA-20261223-R1",
+ "status": "ABERTO",
+ "gerado_utc": "2026-12-23T23:56:00+00:00",
+ "tipo": "CONTEUDO",
+ "frente": "bambu-plastico",
+ "autoridade": "FABIO (soberano) — pedido de pacote de auditoria (Sol), aprofundamento e auditoria Teco, 23/12/2026",
+ "alvo_branch": "hermes/bambu-plastico-20261223",
+ "alvo_commit": "c573d6032d7ae771e97e60ef03f0a69f54f8d6c2",
+ "alvo_nota": "alvo_commit e o ultimo commit de CONTEUDO (antes do empacotamento). O manifesto nao nomeia o proprio commit; localize-o pelo nome do arquivo.",
+ "o_que_esta_auditoria_e": "FIDELIDADE A FONTE e conferencia das 12 fichas e da custodia do topico plastico de bambu. Nao e auditoria de runtime, de codigo, de governanca ou de autoridade.",
+ "o_que_nao_e": "Nao se pede minuta normativa, parecer juridico nem avaliacao de politica. As fichas sao leitura documental; as fontes primarias sao de terceiros e estao em custodia privada (sha256 declarado).",
+ "pergunta": "Cada afirmacao numerica e cada citacao literal das 12 fichas sao fielmente sustentadas pelas fontes custodiadas, e o que nao foi medido esta declarado?",
+ "perguntas": [
+  {
+   "id": "Q1",
+   "pergunta": "Cada citacao literal entre aspas nas 12 fichas existe na fonte custodiada e na pagina declarada?",
+   "criterio": "PDFs paginados: localizar a passagem e a pagina. HTML: INCONCLUSIVO para pagina."
+  },
+  {
+   "id": "Q2",
+   "pergunta": "Cada numero e o seu sujeito sao os da fonte?",
+   "criterio": "15 e 2,5 mg/kg; 748/644/104/580/21; 1/3 vs 15% e 60x; 3/20 e 333/266/191 mg/kg; 35,90% vs 2,33% vs 0,00% e 0,17/0,07/<0,01 mg/dm²; 0,2 mg/dm²; 30/05/2025 e 01/06/2026; US$ 18.243.698 / 156.833 / 317.752 e ~5,3x."
+  },
+  {
+   "id": "Q3",
+   "pergunta": "As ausencias declaradas (0 ocorrencias de 'bambu' em RDC 56/2012, RDC 589/2021 e Q&A 2020; nenhuma mencao a sacola) se sustentam e estao limitadas ao termo buscado?",
+   "criterio": "Conferir a busca textual; a ausencia de termo nao pode ser escrita como proibicao expressa."
+  },
+  {
+   "id": "Q4",
+   "pergunta": "Custodia e contagem fecham: 12 fichas, 26 arquivos capturados, 27 linhas no manifesto privado, sha256 declarados?",
+   "criterio": "Comparar com REGISTRO_CUSTODIA_P2_20261223.json e MANIFESTO_SHA256.txt (privados; sha256 anexo)."
+  }
+ ],
+ "objetos": {
+  "docs/analyses/bambu-plastico/CUSTODIA_P2_20261223.md": {
+   "sha256": "b9640b7dd26a274e4cec79cefc03d68a369ae566a0e5767e4dbdd66c8dc3509b",
+   "bytes": 6059
+  },
+  "docs/analyses/bambu-plastico/NOTA_TECO_R1_ACATAMENTO.md": {
+   "sha256": "74f047142f7d696e16d871e4caa6f5b126ad77a855da7c686a55d18d336b8d54",
+   "bytes": 2090
+  },
+  "docs/analyses/bambu-plastico/auditoria_interna_teco/BRIEF_R1.md": {
+   "sha256": "5eca4cd91a164a013029d897e1070f29180d37544f288fed5d1900818546fe10",
+   "bytes": 3049
+  },
+  "docs/analyses/bambu-plastico/auditoria_interna_teco/PARECER_TECO_R1.md": {
+   "sha256": "2c2f58feb20f86f9be663e6bdc85393e7cf2aa1efbed65fc92a04ac63c07f713",
+   "bytes": 4753
+  },
+  "docs/analyses/bambu-plastico/auditoria_interna_teco/TRANSCRIPT_R1.log": {
+   "sha256": "6cf2daa6e00a368ba5fca8ac081aec46d22494f5868f89228d46f99a3e4d5dfa",
+   "bytes": 222427
+  },
+  "docs/analyses/bambu-plastico/ficha-aesan-2021-plasticos-bambu.md": {
+   "sha256": "15b145d678b08db55b2325a96039914634b62be4d390128e528e872cc8292e24",
+   "bytes": 5812
+  },
+  "docs/analyses/bambu-plastico/ficha-anvisa-qa-materiais-contato-2020.md": {
+   "sha256": "4c5d98978d25cd60b3d1590ffeb9331fbfcf9ba23e53d3b4a4c8920782640ef2",
+   "bytes": 4731
+  },
+  "docs/analyses/bambu-plastico/ficha-anvisa-rdc-56-2012.md": {
+   "sha256": "7d7e65bec45ad02e9fe45b3ad270310a5bc969fdbfc5a261c0c18d3c7f47e214",
+   "bytes": 3879
+  },
+  "docs/analyses/bambu-plastico/ficha-anvisa-rdc-589-2021.md": {
+   "sha256": "86bd355b7a39c3174b84f724735465b349c965b44230b34c9bed5c6b55d1092e",
+   "bytes": 5175
+  },
+  "docs/analyses/bambu-plastico/ficha-bfr-2026-faq-melamina-bambu.md": {
+   "sha256": "fc1e5e217d457bf1007edcb8912d53ed79626c9ea34145535feb322b4dfaec77",
+   "bytes": 7139
+  },
+  "docs/analyses/bambu-plastico/ficha-ce-bamboozling-2022.md": {
+   "sha256": "2a003e04abe628c71231b0c1ba5942400d564b6c07d0d221d47785d6a95461bf",
+   "bytes": 4972
+  },
+  "docs/analyses/bambu-plastico/ficha-comex-4ncm-2020-2025.md": {
+   "sha256": "58d775c3c9fe613615411acf23ecf85cb48ec5babde0100d967126e0e14dcb8c",
+   "bytes": 4530
+  },
+  "docs/analyses/bambu-plastico/ficha-fcm-wg-note-2020-bambu.md": {
+   "sha256": "454e9f6c5b94c8618db5654b4f394657192205174dc268fd2d3a28e9d685c5c6",
+   "bytes": 4983
+  },
+  "docs/analyses/bambu-plastico/ficha-fsa-uk-2024-bambu-plastico.md": {
+   "sha256": "a316831ef9e25e71fd0e1da1721b1b60c79f0a2ac7843de0473ab8ab9bb3cd43",
+   "bytes": 5025
+  },
+  "docs/analyses/bambu-plastico/ficha-gb-18580-2025.md": {
+   "sha256": "c2a2f2de23b4954b8e3de618b7aabda47c55482461ae2bad218cad084644f564",
+   "bytes": 4261
+  },
+  "docs/analyses/bambu-plastico/ficha-lgl-bayern-2018-bambu.md": {
+   "sha256": "c8968c87531c392948f2c86a2c1fa336032b3c029eaad937edb16b86b760523c",
+   "bytes": 4493
+  },
+  "docs/analyses/bambu-plastico/ficha-liu-2024-toxics-melamina.md": {
+   "sha256": "8548b5bfb4b62e8eb5ccb4e2bbab4eee2c043bcbddb2e24b006fdbd3d55a6ba6",
+   "bytes": 5286
+  },
+  "docs/analyses/bambu-plastico/index.md": {
+   "sha256": "5c1c2e5371591f87500169073a604b1ec8161aea77c3a16856589d4db89d114d",
+   "bytes": 7786
+  }
+ },
+ "custodia_privada": {
+  "diretorio": "_privado/fontes-documentais/bambu-plastico-20261223 (fora do repositorio publico)",
+  "MANIFESTO_SHA256.txt_sha256": "58472f017c4f497258cf00c881f1c4799b068d85ae91a648c4d9a31e7104783f",
+  "REGISTRO_CUSTODIA_P2_20261223.json_sha256": "2051342302cd762d5701997792edb3fc2501053f4f2301c4daa506dc9d8b9b6f",
+  "nota": "26 capturas (11 PDFs, 12 HTML, 3 JSON) + o registro; sha256 26/26 no manifesto privado, conferivel por quem tiver o acervo privado."
+ },
+ "auditoria_interna": {
+  "rodada": "Teco R1 (codex exec read-only, gpt-6-luna, medium) — APROVADO COM RESSALVAS; acatamento em NOTA_TECO_R1_ACATAMENTO.md",
+  "ressalva_nao_acatada": "paginas da RDC 56/2012: medido 17260 p.13 e 25420 p.18 na extracao e no PDF"
+ },
+ "pendencias_declaradas": [
+  "corpo da GB 18580-2025 pago, nao adquirido",
+  "parecer EFSA FCM 96 (EFSA Journal 2019;5902) tentado e bloqueado (403)",
+  "nota do grupo FCM de junho/2019 substituida pela de 2020",
+  "REGISTRO_CUSTODIA_P2.json da frente BAMBU-POLITICA nao localizado; custodia refeita da fonte",
+  "Embambu Politica / frente parlamentar: nenhuma fonte localizada para a alegacao de 'plastico de bambu sustentavel'",
+  "sacolas: nenhuma das fontes nomeia sacola; lacuna declarada"
+ ]
+}

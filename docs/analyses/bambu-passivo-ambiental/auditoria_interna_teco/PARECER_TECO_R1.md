@@ -1,0 +1,21 @@
+## VEREDITO: REPROVADO
+
+- **[ficha-bharat-skills-bamboo-works-curriculo.md](/Users/fabiotakwara/.hermes/cache/scratch/auditoria-teco-bambu-passivo-lote1/gaveta/ficha-bharat-skills-bamboo-works-curriculo.md:9), §1 e §5** — o ano provável de 2019 contradiz a própria extração: `D19_bharat-skills-bamboo-works-cts-3.0.txt`, páginas PDF 1–2, identifica a versão 3.0 como “Revised in August 2025”. Corrigir o ano e a nota de data; a justificativa atual, baseada no calendário de publicação do CTS, não corresponde à versão custodiada.
+
+- **[ficha-bharat-skills-bamboo-works-curriculo.md](/Users/fabiotakwara/.hermes/cache/scratch/auditoria-teco-bambu-passivo-lote1/gaveta/ficha-bharat-skills-bamboo-works-curriculo.md:41), §§1, 5 e 8** — “sem qualquer conteúdo” sobre destino da solução é uma afirmação de ausência mais ampla que as buscas documentadas. A ficha registra buscas por alguns termos, mas não apresenta a lista nem o resultado reproduzível da busca; o currículo também contém critérios gerais de descarte de resíduos. Restringir a frase ao que foi buscado e localizado, ou registrar a busca correspondente. A leitura das citações abaixo não mostrou divergência literal.
+
+- **[ficha-wbo-2026-requirements.md](/Users/fabiotakwara/.hermes/cache/scratch/auditoria-teco-bambu-passivo-lote1/gaveta/ficha-wbo-2026-requirements.md:101), §5** — a afirmação de que não há menção a termos de química ou resíduo é sustentada apenas como busca pelos termos enumerados, conforme a própria ficha; não comprova ausência de qualquer conteúdo relevante. Manter explícito esse limite. As citações verificadas, inclusive o bloco do Código de Ética, correspondem à extração e às páginas indicadas.
+
+- **[ficha-wbo-2026-prospecto-duas-edicoes.md](/Users/fabiotakwara/.hermes/cache/scratch/auditoria-teco-bambu-passivo-lote1/gaveta/ficha-wbo-2026-prospecto-duas-edicoes.md:48), §§2 e 6** — os blocos separados de W04 e W05 são compatíveis com as extrações; os valores de renovação divergentes estão nas páginas PDF 7/6, respectivamente. Sem erro de literalidade ou locator identificado.
+
+- **[ficha-jayanetti-follett-1998-bamboo-in-construction.md](/Users/fabiotakwara/.hermes/cache/scratch/auditoria-teco-bambu-passivo-lote1/gaveta/ficha-jayanetti-follett-1998-bamboo-in-construction.md:64), §2** — os trechos citados sobre efluentes e descarte estão na extração D04, páginas PDF 23–24, com os fólios indicados. A extração mostra que o texto dos apêndices foi reproduzido do TR3, como a ficha declara. Autoria e data de D04 permanecem **inconclusivas** por falta da página de rosto.
+
+- **[estado-da-arte-passivo-bambu.md](/Users/fabiotakwara/.hermes/cache/scratch/auditoria-teco-bambu-passivo-lote1/gaveta/estado-da-arte-passivo-bambu.md:19), § “Como o vazio se distribui”** — a contagem fecha: 17 linhas, agregáveis em 7 T/P, 1 T/O, 2 O/P, 2 A e 5 E. Na matriz, parte de E aparece com qualificadores (`E/P`, `E/I`); convém explicitar que a síntese agrega esses rótulos na categoria ampla E.
+
+- **[CUSTODIA_LOTE0_20261223.json](/Users/fabiotakwara/.hermes/cache/scratch/auditoria-teco-bambu-passivo-lote1/gaveta/CUSTODIA_LOTE0_20261223.json:6)** — os totais declarados (20 itens; 14 novos; 6 reaproveitados) são coerentes com os registros. D27 está identificado como resenha de *Paragons of forest management in Central Africa*, não do *Bamboo Preservation Compendium*. As extrações `_texto/` citadas nas fichas correspondem aos arquivos presentes nesta cópia. O manifesto de hashes da gaveta passou na verificação.
+
+- **Datas inconclusivas por desenho:** D06 e D02 têm atribuição externa indicada nas fichas; esta auditoria não a confirma. Autoria/data de D04 também ficam inconclusivas pela ausência de rosto.
+
+## O que esta rodada não prova
+
+Não prova a fidelidade visual das páginas, pois não há imagens nesta cópia. Também não decide se “a obra permite afirmar” algo como questão de valor; foram considerados apenas contradições internas observáveis. A verificação textual por OCR não valida a imagem original nem sustenta buscas de ausência além dos termos e limites registrados.
