@@ -81,3 +81,25 @@ Aplicadas na mesma branch:
   área. Anúncio do curso de Sumatra (6–11/04/2026) nomeia facilitação de Munir Vahanvati e Gilbert
   Anton Murrer e palestra de Jörg Stamm; a página do workshop confirma edições em 2025 e 2026 e
   anuncia 2027 (19–24/04). Materiais, rubricas e provas de avaliação seguem pendentes.
+
+## 5. Correções do parecer de reavaliação (2026-12-24)
+
+- **Vínculo autoral**: corrigida a frase que atribuía a S. Kaminski e L.-F. Lopez a autoria do caso
+  filipino de 2022 (Kouyoumji, Heisel e Lopez). O elo é só L.-F. Lopez; S. Kaminski é autor da nota
+  técnica da Arup (TGN03, 2018), citada como A5.11. Corrigido na ficha do manual e na LEITURA.
+- **Paginação**: a seção A5.4.2 está na p. 59 impressa (PDF p. 70), não na 60. Corrigido na ficha
+  (texto e tabela).
+
+## 6. WBO — aprofundamento de 2026-12-24
+
+- **Sumatra 2025** (7–12 jul. 2025, Orangutan Haven; Giant Grass e Orangutan Haven): ementa lista
+  «Bamboo Treatment – learn preservation methods for durability and weather resistance»; equipe
+  Munir Vahanvati, Gilbert Anton Murrer e Andi Gurusinga; convidado Jörg Stamm.
+- **Sumatra 2026** (6–11 abr. 2026): a página do Orangutan Haven (17–20/04/2026) registra o
+  reconhecimento oficial como *World Bamboo Certified Training* e descreve o currículo como «Sustainable
+  Sourcing: … application of treatment methods» + «Advanced Engineering: … geometry» + builds; público
+  das Filipinas, Áustria, Alemanha e França; confirma retorno em 2027.
+- **Veneza 2026** (8–12 jul. 2026, Bamboo Architecture Company e VERAS, WBO-certificado): sessões com
+  «bamboo treatment, structural logic, assembly techniques».
+- Nenhum desses anúncios publica ementa detalhada, substância, gestión de resíduo ou critério de avaliação
+  do tratamento; permanece pendente material de curso e rubrica.
