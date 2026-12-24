@@ -1,0 +1,1264 @@
+{
+ "fonte": "https://www.amazonfund.gov.br/pt/projetos/busca/index.html",
+ "capturado_em": "2026-11-29",
+ "total_projetos_na_carteira": 157,
+ "obs": "Carteira completa do Fundo Amazônia (157 itens) extraída da busca oficial. 'valor_apoio' é o apoio do Fundo Amazônia, não o desembolso.",
+ "projetos": [
+  {
+   "projeto_responsavel": "Amazônia Socioambiental Instituto Socioambiental (ISA)",
+   "natureza": "Terceiro Setor",
+   "valor_projeto": "R$ 38.834.744,64",
+   "valor_apoio": "R$ 38.834.744,64",
+   "local": "AM, MT, PA, RR",
+   "situacao": "contratado"
+  },
+  {
+   "projeto_responsavel": "Floresta para o Bem-estar Conservation International do Brasil (CI-Brasil)",
+   "natureza": "Terceiro Setor",
+   "valor_projeto": "R$ 29.452.432,00",
+   "valor_apoio": "R$ 29.452.432,00",
+   "local": "AC, AM, MT, PA",
+   "situacao": "contratado"
+  },
+  {
+   "projeto_responsavel": "Rumo ao Desmatamento Ilegal Zero no Acre Estado do Acre - Secretaria de Estado de Planejamento (SEPLAN)",
+   "natureza": "Estados",
+   "valor_projeto": "R$ 97.814.173,00",
+   "valor_apoio": "R$ 97.814.173,00",
+   "local": "AC",
+   "situacao": "contratado"
+  },
+  {
+   "projeto_responsavel": "Planos Amas – Amazônia: Segurança e Soberania União, por meio do Ministério da Justiça e Segurança Pública (MJSP)",
+   "natureza": "União",
+   "valor_projeto": "R$ 318.523.374,39",
+   "valor_apoio": "R$ 318.523.374,39",
+   "local": "AC, AP, AM, MA, MT, PA, RO, RR, TO",
+   "situacao": "contratado"
+  },
+  {
+   "projeto_responsavel": "Fundação Banco do Brasil – Fundo Amazônia (Fase III) Fundação Banco do Brasil (FBB)",
+   "natureza": "Terceiro Setor",
+   "valor_projeto": "R$ 65.000.000,00",
+   "valor_apoio": "R$ 50.000.000,00",
+   "local": "AC, AP, AM, MA, MT, PA, RO, RR, TO",
+   "situacao": "contratado"
+  },
+  {
+   "projeto_responsavel": "Redes Indígenas da Amazônia The Nature Conservancy do Brasil (TNC Brasil)",
+   "natureza": "Terceiro Setor",
+   "valor_projeto": "R$ 59.964.064,00",
+   "valor_apoio": "R$ 59.964.064,00",
+   "local": "AC, AP, AM, MA, MT, PA, RO, RR, TO",
+   "situacao": "contratado"
+  },
+  {
+   "projeto_responsavel": "Projeto de Prevenção e Combate a Incêndios Florestais e Queimadas Não Autorizadas no Amapá Estado do Amapá - Corpo de Bombeiros Militar do Amapá (CBMAP)",
+   "natureza": "Estados",
+   "valor_projeto": "R$ 45.000.000,00",
+   "valor_apoio": "R$ 45.000.000,00",
+   "local": "AP",
+   "situacao": "contratado"
+  },
+  {
+   "projeto_responsavel": "ProAmazon - Projeto de Combate a Incêndios e Desmatamento no Amazonas Estado do Amazonas - Corpo de Bombeiros Militar do Amazonas (CBMAM)",
+   "natureza": "Estados",
+   "valor_projeto": "R$ 45.000.000,00",
+   "valor_apoio": "R$ 45.000.000,00",
+   "local": "AM",
+   "situacao": "contratado"
+  },
+  {
+   "projeto_responsavel": "Pará Amazônia 2025 Estado do Pará - Corpo de Bombeiros Militar do Pará (CBMPA)",
+   "natureza": "Estados",
+   "valor_projeto": "R$ 44.999.900,00",
+   "valor_apoio": "R$ 44.999.900,00",
+   "local": "PA",
+   "situacao": "contratado"
+  },
+  {
+   "projeto_responsavel": "Roraima Verde Estado de Roraima - Corpo de Bombeiros do Estado de Roraima (CBMRR)",
+   "natureza": "Estados",
+   "valor_projeto": "R$ 44.871.110,00",
+   "valor_apoio": "R$ 44.871.110,00",
+   "local": "RR",
+   "situacao": "contratado"
+  },
+  {
+   "projeto_responsavel": "Produção Sustentável em Comunidades Atingidas da Amazônia Associação de Desenvolvimento Agrícola Interestadual (ADAI)",
+   "natureza": "Terceiro Setor",
+   "valor_projeto": "R$ 32.323.825,00",
+   "valor_apoio": "R$ 32.323.825,00",
+   "local": "AP, MT, PA, RO, TO",
+   "situacao": "contratado"
+  },
+  {
+   "projeto_responsavel": "Juruá: Sustentável e Solidário Associação dos Produtores Rurais de Carauari (ASPROC)",
+   "natureza": "Terceiro Setor",
+   "valor_projeto": "R$ 38.910.887,03",
+   "valor_apoio": "R$ 38.910.887,03",
+   "local": "AM",
+   "situacao": "contratado"
+  },
+  {
+   "projeto_responsavel": "Amazônia Protegida Estado do Maranhão - Corpo de Bombeiros do Estado do Maranhão (CBMMA)",
+   "natureza": "Estados",
+   "valor_projeto": "R$ 45.000.000,00",
+   "valor_apoio": "R$ 45.000.000,00",
+   "local": "MA",
+   "situacao": "contratado"
+  },
+  {
+   "projeto_responsavel": "Redes de Vidas nos Babaçuais Alternativas para a Pequena Agricultura no Tocantins (APA-TO)",
+   "natureza": "Terceiro Setor",
+   "valor_projeto": "R$ 13.108.067,75",
+   "valor_apoio": "R$ 13.108.067,75",
+   "local": "TO",
+   "situacao": "contratado"
+  },
+  {
+   "projeto_responsavel": "Fortalecimento da Fiscalização Ambiental para o Controle do Desmatamento Ilegal na Amazônia (FORTFISC) Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (Ibama)",
+   "natureza": "União",
+   "valor_projeto": "R$ 825.732.461,00",
+   "valor_apoio": "R$ 825.732.461,00",
+   "local": "AC, AP, AM, MA, MT, PA, RO, RR, TO",
+   "situacao": "contratado"
+  },
+  {
+   "projeto_responsavel": "Rede de Manejo da Sociobiodiversidade (REMANSO) Instituto de Desenvolvimento Sustentável Mamirauá (IDSM)",
+   "natureza": "Terceiro Setor",
+   "valor_projeto": "R$ 37.053.237,82",
+   "valor_apoio": "R$ 37.053.237,82",
+   "local": "AM, PA",
+   "situacao": "contratado"
+  },
+  {
+   "projeto_responsavel": "Sanear Amazônia Memorial Chico Mendes (MCM)",
+   "natureza": "Terceiro Setor",
+   "valor_projeto": "R$ 128.479.019,39",
+   "valor_apoio": "R$ 128.479.019,39",
+   "local": "AC, AP, AM, PA, RO",
+   "situacao": "contratado"
+  },
+  {
+   "projeto_responsavel": "Alimenta Saber Associação SOS Amazônia",
+   "natureza": "Terceiro Setor",
+   "valor_projeto": "R$ 24.000.000,00",
+   "valor_apoio": "R$ 24.000.000,00",
+   "local": "AC",
+   "situacao": "contratado"
+  },
+  {
+   "projeto_responsavel": "União com Municípios pela Redução de Desmatamento e Incêndios Florestais Agência Nacional de Assistência Técnica e Extensão Rural (Anater)",
+   "natureza": "Terceiro Setor",
+   "valor_projeto": "R$ 150.000.000,00",
+   "valor_apoio": "R$ 150.000.000,00",
+   "local": "AC, AM, MT, PA, RO, RR",
+   "situacao": "contratado"
+  },
+  {
+   "projeto_responsavel": "Bombeiro Militar Florestal Tocantins Estado do Tocantins - Corpo de Bombeiros Militar do Estado do Tocantins (CBMTO)",
+   "natureza": "Estados",
+   "valor_projeto": "R$ 44.994.287,00",
+   "valor_apoio": "R$ 44.994.287,00",
+   "local": "TO",
+   "situacao": "contratado"
+  },
+  {
+   "projeto_responsavel": "Caminhos de Sabores e Saberes Instituto Internacional de Educação do Brasil (IEB)",
+   "natureza": "Terceiro Setor",
+   "valor_projeto": "R$ 22.346.331,29",
+   "valor_apoio": "R$ 22.346.331,29",
+   "local": "AP",
+   "situacao": "contratado"
+  },
+  {
+   "projeto_responsavel": "Terra Nutre Instituto Centro de Vida (ICV)",
+   "natureza": "Terceiro Setor",
+   "valor_projeto": "R$ 47.976.529,00",
+   "valor_apoio": "R$ 47.976.529,00",
+   "local": "MT",
+   "situacao": "contratado"
+  },
+  {
+   "projeto_responsavel": "Caminhos Verdes Instituto Nacional de Colonização e Reforma Agrária (Incra)",
+   "natureza": "União",
+   "valor_projeto": "R$ 148.700.000,00",
+   "valor_apoio": "R$ 148.700.000,00",
+   "local": "AC, AP, AM, MA, MT, PA, RO, RR, TO",
+   "situacao": "contratado"
+  },
+  {
+   "projeto_responsavel": "Florestas e Comunidades: Amazônia Viva Companhia Nacional de Abastecimento (Conab)",
+   "natureza": "União",
+   "valor_projeto": "R$ 96.590.000,00",
+   "valor_apoio": "R$ 96.590.000,00",
+   "local": "AC, AP, AM, MA, MT, PA, RO, RR, TO",
+   "situacao": "contratado"
+  },
+  {
+   "projeto_responsavel": "Sementes do Portal – Fase III Instituto Ouro Verde (IOV)",
+   "natureza": "Terceiro Setor",
+   "valor_projeto": "R$ 44.674.380,00",
+   "valor_apoio": "R$ 44.674.380,00",
+   "local": "MT",
+   "situacao": "contratado"
+  },
+  {
+   "projeto_responsavel": "Frutificar Instituto de Pesquisa Ambiental da Amazônia (IPAM)",
+   "natureza": "Terceiro Setor",
+   "valor_projeto": "R$ 38.988.636,52",
+   "valor_apoio": "R$ 38.988.636,52",
+   "local": "AP, PA",
+   "situacao": "contratado"
+  },
+  {
+   "projeto_responsavel": "Pará Mais Sustentável Estado do Pará, por meio da Secretaria de Estado de Meio Ambiente, Clima e Sustentabilidade do Pará (Semas-PA)",
+   "natureza": "Estados",
+   "valor_projeto": "R$ 81.243.000,00",
+   "valor_apoio": "R$ 81.243.000,00",
+   "local": "PA",
+   "situacao": "contratado"
+  },
+  {
+   "projeto_responsavel": "Cooperar com a Floresta: Consolidando Cadeias Agroextrativistas no Acre Cooperativa Central de Comercialização Extrativista do Acre (Cooperacre)",
+   "natureza": "Terceiro Setor",
+   "valor_projeto": "R$ 69.000.000,00",
+   "valor_apoio": "R$ 69.000.000,00",
+   "local": "AC",
+   "situacao": "contratado"
+  },
+  {
+   "projeto_responsavel": "Monitoramento da Cobertura Florestal na Amazônia Regional Organização do Tratado de Cooperação Amazônica (OTCA)",
+   "natureza": "Internacionais",
+   "valor_projeto": "R$ 27.670.630,00",
+   "valor_apoio": "R$ 23.693.641,00",
+   "local": "INTL",
+   "situacao": "concluido"
+  },
+  {
+   "projeto_responsavel": "Sementes do Portal Instituto Ouro Verde (IOV)",
+   "natureza": "Terceiro Setor",
+   "valor_projeto": "R$ 5.397.778,87",
+   "valor_apoio": "R$ 5.397.778,87",
+   "local": "MT",
+   "situacao": "concluido"
+  },
+  {
+   "projeto_responsavel": "Uso de Tecnologias Sociais para Redução do Desmatamento Associação de Desenvolvimento Agrícola Interestadual (Adai)",
+   "natureza": "Terceiro Setor",
+   "valor_projeto": "R$ 9.059.718,63",
+   "valor_apoio": "R$ 9.059.718,63",
+   "local": "MT, PA, RO, TO",
+   "situacao": "concluido"
+  },
+  {
+   "projeto_responsavel": "Tapajós Sustentável Conservation International do Brasil (CI-Brasil)",
+   "natureza": "Terceiro Setor",
+   "valor_projeto": "R$ 18.016.613,87",
+   "valor_apoio": "R$ 18.016.613,87",
+   "local": "PA",
+   "situacao": "concluido"
+  },
+  {
+   "projeto_responsavel": "Florestas Comunitárias Instituto Floresta Tropical (IFT)",
+   "natureza": "Terceiro Setor",
+   "valor_projeto": "R$ 8.100.000,00",
+   "valor_apoio": "R$ 8.100.000,00",
+   "local": "PA",
+   "situacao": "concluido"
+  },
+  {
+   "projeto_responsavel": "Florestas de Valor - Novos modelos de Negócio para a Amazônia Instituto de Manejo e Certificação Florestal e Agrícola (Imaflora)",
+   "natureza": "Terceiro Setor",
+   "valor_projeto": "R$ 17.369.442,36",
+   "valor_apoio": "R$ 17.369.442,36",
+   "local": "MT, PA, RO",
+   "situacao": "contratado"
+  },
+  {
+   "projeto_responsavel": "Fortalecimento da Gestão Ambiental na Amazônia Instituto do Homem e Meio Ambiente da Amazônia (Imazon)",
+   "natureza": "Terceiro Setor",
+   "valor_projeto": "R$ 12.104.865,00",
+   "valor_apoio": "R$ 12.104.865,00",
+   "local": "AM, MT, PA, RO",
+   "situacao": "concluido"
+  },
+  {
+   "projeto_responsavel": "Alto Juruá Associação Ashaninka do Rio Amônia (Apiwtxa)",
+   "natureza": "Terceiro Setor",
+   "valor_projeto": "R$ 6.597.581,00",
+   "valor_apoio": "R$ 6.597.581,00",
+   "local": "AC",
+   "situacao": "concluido"
+  },
+  {
+   "projeto_responsavel": "Proteção Etnoambiental de Povos Indígenas Isolados e de Recente Contato na Amazônia Centro de Trabalho Indigenista (CTI)",
+   "natureza": "Terceiro Setor",
+   "valor_projeto": "R$ 19.043.330,00",
+   "valor_apoio": "R$ 19.043.330,00",
+   "local": "AC, AP, AM, MA, MT, PA, RO, RR, TO",
+   "situacao": "concluido"
+  },
+  {
+   "projeto_responsavel": "Capacitar para Conservar Equipe de Conservação da Amazônia (Ecam)",
+   "natureza": "Terceiro Setor",
+   "valor_projeto": "R$ 1.404.360,57",
+   "valor_apoio": "R$ 1.404.360,57",
+   "local": "AP",
+   "situacao": "concluido"
+  },
+  {
+   "projeto_responsavel": "Fundação Banco do Brasil – Fundo Amazônia (Fase II) Fundação Banco do Brasil (FBB)",
+   "natureza": "Terceiro Setor",
+   "valor_projeto": "R$ 20.000.000,00",
+   "valor_apoio": "R$ 12.000.000,00",
+   "local": "AC, AP, AM, MA, MT, PA, RO, RR, TO",
+   "situacao": "contratado"
+  },
+  {
+   "projeto_responsavel": "Virada Verde The Nature Conservancy do Brasil (TNC Brasil)",
+   "natureza": "Terceiro Setor",
+   "valor_projeto": "R$ 19.200.000,00",
+   "valor_apoio": "R$ 16.000.000,00",
+   "local": "MT, PA",
+   "situacao": "concluido"
+  },
+  {
+   "projeto_responsavel": "Gestão Socioambiental de Municípios do Pará Instituto do Homem e Meio Ambiente da Amazônia (Imazon)",
+   "natureza": "Terceiro Setor",
+   "valor_projeto": "R$ 9.736.473,00",
+   "valor_apoio": "R$ 9.736.473,00",
+   "local": "PA",
+   "situacao": "concluido"
+  },
+  {
+   "projeto_responsavel": "Áreas Protegidas da Amazônia (Arpa) - Fase 2 Fundo Brasileiro para a Biodiversidade (Funbio)",
+   "natureza": "Terceiro Setor",
+   "valor_projeto": "R$ 164.294.880,00",
+   "valor_apoio": "R$ 19.949.058,91",
+   "local": "AC, AP, AM, MA, MT, PA, RO, RR, TO",
+   "situacao": "concluido"
+  },
+  {
+   "projeto_responsavel": "Disseminação e Aprimoramento das Técnicas de Manejo Florestal Sustentável Instituto Floresta Tropical (IFT)",
+   "natureza": "Terceiro Setor",
+   "valor_projeto": "R$ 7.449.000,00",
+   "valor_apoio": "R$ 7.449.000,00",
+   "local": "AM, PA, RO",
+   "situacao": "concluido"
+  },
+  {
+   "projeto_responsavel": "Fundo Dema Federação de Órgãos para Assistência Social e Educacional (Fase)",
+   "natureza": "Terceiro Setor",
+   "valor_projeto": "R$ 6.601.699,07",
+   "valor_apoio": "R$ 6.601.699,07",
+   "local": "PA",
+   "situacao": "concluido"
+  },
+  {
+   "projeto_responsavel": "Conhecer para Conservar Museu da Amazônia (Musa)",
+   "natureza": "Terceiro Setor",
+   "valor_projeto": "R$ 9.984.629,00",
+   "valor_apoio": "R$ 9.984.629,00",
+   "local": "AM",
+   "situacao": "concluido"
+  },
+  {
+   "projeto_responsavel": "Fortalecimento da Gestão Territorial e Ambiental de Terras Indígenas na Amazônia The Nature Conservancy do Brasil (TNC Brasil)",
+   "natureza": "Terceiro Setor",
+   "valor_projeto": "R$ 16.308.105,98",
+   "valor_apoio": "R$ 15.487.682,61",
+   "local": "AP, PA",
+   "situacao": "concluido"
+  },
+  {
+   "projeto_responsavel": "Pesca Sustentável WWF-Brasil",
+   "natureza": "Terceiro Setor",
+   "valor_projeto": "R$ 3.205.943,00",
+   "valor_apoio": "R$ 3.205.943,00",
+   "local": "AC",
+   "situacao": "concluido"
+  },
+  {
+   "projeto_responsavel": "Fundo Kayapó de Conservação em Terras Indígenas Fundo Brasileiro para a Biodiversidade (Funbio)",
+   "natureza": "Terceiro Setor",
+   "valor_projeto": "R$ 23.300.000,00",
+   "valor_apoio": "R$ 7.584.410,51",
+   "local": "MT, PA",
+   "situacao": "contratado"
+  },
+  {
+   "projeto_responsavel": "Assentamentos Sustentáveis na Amazônia Instituto de Pesquisa Ambiental da Amazônia (IPAM)",
+   "natureza": "Terceiro Setor",
+   "valor_projeto": "R$ 23.408.189,46",
+   "valor_apoio": "R$ 23.408.189,46",
+   "local": "PA",
+   "situacao": "concluido"
+  },
+  {
+   "projeto_responsavel": "Fundação Banco do Brasil - Fundo Amazônia Fundação Banco do Brasil (FBB)",
+   "natureza": "Terceiro Setor",
+   "valor_projeto": "R$ 14.503.820,38",
+   "valor_apoio": "R$ 14.503.820,38",
+   "local": "AC, AP, AM, MA, MT, PA, RO, RR, TO",
+   "situacao": "concluido"
+  },
+  {
+   "projeto_responsavel": "Sementes do Portal - Fase II Instituto Ouro Verde (IOV)",
+   "natureza": "Terceiro Setor",
+   "valor_projeto": "R$ 16.086.000,00",
+   "valor_apoio": "R$ 16.086.000,00",
+   "local": "MT",
+   "situacao": "concluido"
+  },
+  {
+   "projeto_responsavel": "Quintais Amazônicos Centro de Estudos da Cultura e do Meio Ambiente da Amazônia (Rioterra)",
+   "natureza": "Terceiro Setor",
+   "valor_projeto": "R$ 8.837.852,29",
+   "valor_apoio": "R$ 8.837.852,29",
+   "local": "RO",
+   "situacao": "concluido"
+  },
+  {
+   "projeto_responsavel": "Mamirauá Instituto de Desenvolvimento Sustentável Mamirauá (IDSM)",
+   "natureza": "Terceiro Setor",
+   "valor_projeto": "R$ 8.706.257,00",
+   "valor_apoio": "R$ 8.504.678,54",
+   "local": "AM",
+   "situacao": "concluido"
+  },
+  {
+   "projeto_responsavel": "Pequenos Projetos Ecossociais na Amazônia Instituto Sociedade, População e Natureza (ISPN)",
+   "natureza": "Terceiro Setor",
+   "valor_projeto": "R$ 12.814.691,38",
+   "valor_apoio": "R$ 12.814.691,38",
+   "local": "MA, MT, TO",
+   "situacao": "concluido"
+  },
+  {
+   "projeto_responsavel": "Programa de Qualificação da Gestão Ambiental Instituto Brasileiro de Administração Municipal (Ibam)",
+   "natureza": "Terceiro Setor",
+   "valor_projeto": "R$ 19.620.429,22",
+   "valor_apoio": "R$ 18.853.482,32",
+   "local": "AC, AP, AM, MA, MT, PA, RO, RR, TO",
+   "situacao": "concluido"
+  },
+  {
+   "projeto_responsavel": "Consolidando a Gestão Territorial e Ambiental em Terras Indígenas Centro de Trabalho Indigenista (CTI)",
+   "natureza": "Terceiro Setor",
+   "valor_projeto": "R$ 11.858.546,84",
+   "valor_apoio": "R$ 11.858.546,84",
+   "local": "AM, MA, PA",
+   "situacao": "concluido"
+  },
+  {
+   "projeto_responsavel": "Sociobiodiversidade Produtiva no Xingu Instituto Socioambiental (ISA)",
+   "natureza": "Terceiro Setor",
+   "valor_projeto": "R$ 8.023.856,00",
+   "valor_apoio": "R$ 8.023.856,00",
+   "local": "MT, PA",
+   "situacao": "concluido"
+  },
+  {
+   "projeto_responsavel": "Projeto de Fiscalização Ambiental e Controle do Desmatamento na Amazônia Legal (Profisc I - B) Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (Ibama)",
+   "natureza": "União",
+   "valor_projeto": "R$ 140.262.587,71",
+   "valor_apoio": "R$ 140.262.587,71",
+   "local": "AC, AP, AM, MA, MT, PA, RO, RR, TO",
+   "situacao": "concluido"
+  },
+  {
+   "projeto_responsavel": "Gestão das Terras Indígenas das Bacias do Rio Negro e Xingu Instituto Socioambiental (ISA)",
+   "natureza": "Terceiro Setor",
+   "valor_projeto": "R$ 11.685.843,13",
+   "valor_apoio": "R$ 11.685.843,14",
+   "local": "AM, MT, RR",
+   "situacao": "concluido"
+  },
+  {
+   "projeto_responsavel": "IREHI – Cuidando dos Territórios Operação Amazônia Nativa (OPAN)",
+   "natureza": "Terceiro Setor",
+   "valor_projeto": "R$ 8.144.618,70",
+   "valor_apoio": "R$ 8.144.618,70",
+   "local": "MT",
+   "situacao": "concluido"
+  },
+  {
+   "projeto_responsavel": "Amazônia Indígena Sustentável Associação de Defesa Etnoambiental Kanindé",
+   "natureza": "Terceiro Setor",
+   "valor_projeto": "R$ 7.352.757,03",
+   "valor_apoio": "R$ 7.352.757,03",
+   "local": "MT, RO",
+   "situacao": "concluido"
+  },
+  {
+   "projeto_responsavel": "Bem Viver Sustentável Instituto de Pesquisa e Formação Indígena (Iepé)",
+   "natureza": "Terceiro Setor",
+   "valor_projeto": "R$ 12.404.198,00",
+   "valor_apoio": "R$ 11.858.793,87",
+   "local": "PA",
+   "situacao": "concluido"
+  },
+  {
+   "projeto_responsavel": "Sentinelas da Floresta Cooperativa dos Agricultores do Vale do Amanhecer (Coopavam)",
+   "natureza": "Terceiro Setor",
+   "valor_projeto": "R$ 5.175.522,50",
+   "valor_apoio": "R$ 5.175.522,50",
+   "local": "MT",
+   "situacao": "concluido"
+  },
+  {
+   "projeto_responsavel": "Néctar da Amazônia Instituto Peabiru",
+   "natureza": "Terceiro Setor",
+   "valor_projeto": "R$ 2.072.901,00",
+   "valor_apoio": "R$ 2.030.000,00",
+   "local": "AP, PA",
+   "situacao": "concluido"
+  },
+  {
+   "projeto_responsavel": "Cadeias de Valor em Terras Indígenas no Acre Comissão Pró Índio do Acre (CPI-Acre)",
+   "natureza": "Terceiro Setor",
+   "valor_projeto": "R$ 3.091.111,21",
+   "valor_apoio": "R$ 3.091.111,21",
+   "local": "AC",
+   "situacao": "concluido"
+  },
+  {
+   "projeto_responsavel": "Calha Norte Sustentável Instituto de Manejo e Certificação Florestal e Agrícola (Imaflora)",
+   "natureza": "Terceiro Setor",
+   "valor_projeto": "R$ 3.310.210,47",
+   "valor_apoio": "R$ 3.310.210,47",
+   "local": "PA",
+   "situacao": "concluido"
+  },
+  {
+   "projeto_responsavel": "Cadeias de Valor da Agricultura Familiar no Estado de Mato Grosso Associação do Centro de Tecnologia Alternativa (CTA)",
+   "natureza": "Terceiro Setor",
+   "valor_projeto": "R$ 3.238.032,00",
+   "valor_apoio": "R$ 3.238.032,00",
+   "local": "MT",
+   "situacao": "concluido"
+  },
+  {
+   "projeto_responsavel": "Cadeias de Valor de Produtos Florestais Não Madeireiros Associação SOS Amazônia",
+   "natureza": "Terceiro Setor",
+   "valor_projeto": "R$ 9.938.777,00",
+   "valor_apoio": "R$ 9.938.777,00",
+   "local": "AC, AM",
+   "situacao": "concluido"
+  },
+  {
+   "projeto_responsavel": "APL Babaçu Associação em Áreas de Assentamento no estado do Maranhão (Assema)",
+   "natureza": "Terceiro Setor",
+   "valor_projeto": "R$ 4.897.085,37",
+   "valor_apoio": "R$ 4.897.085,37",
+   "local": "MA",
+   "situacao": "concluido"
+  },
+  {
+   "projeto_responsavel": "Monitoramento Ambiental dos Biomas Brasileiros Fundação de Ciência, Aplicações e Tecnologia Espaciais (Funcate) e Instituto Nacional de Pesquisas Espaciais (Inpe)",
+   "natureza": "União",
+   "valor_projeto": "R$ 49.778.000,00",
+   "valor_apoio": "R$ 49.778.000,00",
+   "local": "AC, AP, AM, MA, MT, PA, RO, RR, , TO",
+   "situacao": "concluido"
+  },
+  {
+   "projeto_responsavel": "Fortalecimento do Controle e do Monitoramento Ambiental para o Combate ao Desmatamento Ilegal na Amazônia Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (Ibama)",
+   "natureza": "União",
+   "valor_projeto": "R$ 56.295.964,63",
+   "valor_apoio": "R$ 56.295.964,63",
+   "local": "AC, AP, AM, MA, MT, PA, RO, RR, TO",
+   "situacao": "concluido"
+  },
+  {
+   "projeto_responsavel": "Projeto Integrado da Amazônia Empresa Brasileira de Pesquisa Agropecuária (Embrapa) e Fundação Eliseu Alves (FEA)",
+   "natureza": "União",
+   "valor_projeto": "R$ 33.691.380,00",
+   "valor_apoio": "R$ 33.691.380,00",
+   "local": "AC, AP, AM, MA, MT, PA, RO, RR, TO",
+   "situacao": "contratado"
+  },
+  {
+   "projeto_responsavel": "Amazônia SAR União Federal - Centro Gestor e Operacional do Sistema de Proteção da Amazônia (Censipam)",
+   "natureza": "União",
+   "valor_projeto": "R$ 47.958.727,94",
+   "valor_apoio": "R$ 47.958.727,94",
+   "local": "AC, AP, AM, MA, MT, PA, RO, RR, TO",
+   "situacao": "contratado"
+  },
+  {
+   "projeto_responsavel": "MapBiomas Instituto Arapyaú de Educação e Desenvolvimento Sustentável",
+   "natureza": "Terceiro Setor",
+   "valor_projeto": "R$ 11.220.000,00",
+   "valor_apoio": "R$ 11.220.000,00",
+   "local": "",
+   "situacao": "contratado"
+  },
+  {
+   "projeto_responsavel": "Monitoramento Ambiental por Satélites no Bioma Amazônia Fundação de Ciência, Aplicações e Tecnologia Espaciais (Funcate) e Instituto Nacional de Pesquisas Espaciais (Inpe)",
+   "natureza": "União",
+   "valor_projeto": "R$ 66.952.436,00",
+   "valor_apoio": "R$ 66.952.436,00",
+   "local": "AC, AP, AM, MA, MT, PA, RO, RR, TO",
+   "situacao": "contratado"
+  },
+  {
+   "projeto_responsavel": "Prevfogo - Fortalecimento do Sistema de Prevenção e Combate aos Incêndios Florestais Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (Ibama)",
+   "natureza": "União",
+   "valor_projeto": "R$ 14.600.323,63",
+   "valor_apoio": "R$ 14.600.323,63",
+   "local": "AC, AP, AM, MA, MT, PA, RO, RR, TO",
+   "situacao": "concluido"
+  },
+  {
+   "projeto_responsavel": "Inventário Florestal Nacional - Amazônia União Federal - Serviço Florestal Brasileiro (SFB)",
+   "natureza": "União",
+   "valor_projeto": "R$ 38.149.718,18",
+   "valor_apoio": "R$ 38.149.718,18",
+   "local": "AC, AP, AM, MA, MT, PA, RO, RR, TO",
+   "situacao": "contratado"
+  },
+  {
+   "projeto_responsavel": "CAR Paraná Instituto Água e Terra (IAT)",
+   "natureza": "Estados",
+   "valor_projeto": "R$ 1.084.473,01",
+   "valor_apoio": "R$ 1.084.473,01",
+   "local": "PR",
+   "situacao": "concluido"
+  },
+  {
+   "projeto_responsavel": "CAR Roraima Fundação Estadual do Meio Ambiente e Recursos Hídricos de Roraima (Femarh)",
+   "natureza": "Estados",
+   "valor_projeto": "R$ 1.414.308,37",
+   "valor_apoio": "R$ 1.414.308,37",
+   "local": "RR",
+   "situacao": "concluido"
+  },
+  {
+   "projeto_responsavel": "CAR Ceará Superintendência Estadual do Meio Ambiente do Estado do Ceará (Semace)",
+   "natureza": "Estados",
+   "valor_projeto": "R$ 18.824.169,83",
+   "valor_apoio": "R$ 18.824.169,83",
+   "local": "CE",
+   "situacao": "contratado"
+  },
+  {
+   "projeto_responsavel": "CAR Mato Grosso do Sul Instituto de Meio Ambiente do Mato Grosso do Sul (Imasul)",
+   "natureza": "Estados",
+   "valor_projeto": "R$ 4.575.359,30",
+   "valor_apoio": "R$ 4.575.359,30",
+   "local": "MS",
+   "situacao": "concluido"
+  },
+  {
+   "projeto_responsavel": "Fortalecendo a Economia de Base Florestal Sustentável Cooperativa Central de Comercialização Extrativista do Estado do Acre (Cooperacre)",
+   "natureza": "Terceiro Setor",
+   "valor_projeto": "R$ 5.190.901,39",
+   "valor_apoio": "R$ 4.981.614,66",
+   "local": "AC",
+   "situacao": "concluido"
+  },
+  {
+   "projeto_responsavel": "Concretizar Associação dos Pequenos Agrossilvicultores do Projeto Reca (Projeto Reca)",
+   "natureza": "Terceiro Setor",
+   "valor_projeto": "R$ 7.126.393,21",
+   "valor_apoio": "R$ 6.422.748,00",
+   "local": "AC, RO",
+   "situacao": "concluido"
+  },
+  {
+   "projeto_responsavel": "CAR Acre Estado do Acre",
+   "natureza": "Estados",
+   "valor_projeto": "R$ 15.411.173,28",
+   "valor_apoio": "R$ 15.411.173,28",
+   "local": "AC",
+   "situacao": "concluido"
+  },
+  {
+   "projeto_responsavel": "CAR Bahia Instituto do Meio Ambiente e dos Recursos Hídricos do Estado da Bahia (Inema) - Estado da Bahia e Secretaria Estadual do Meio Ambiente (Sema)",
+   "natureza": "Estados",
+   "valor_projeto": "R$ 35.053.136,00",
+   "valor_apoio": "R$ 29.298.701,78",
+   "local": "BA",
+   "situacao": "concluido"
+  },
+  {
+   "projeto_responsavel": "ARAPAIMA: Redes Produtivas Operação Amazônia Nativa (OPAN)",
+   "natureza": "Terceiro Setor",
+   "valor_projeto": "R$ 6.364.730,00",
+   "valor_apoio": "R$ 6.364.730,00",
+   "local": "AM",
+   "situacao": "concluido"
+  },
+  {
+   "projeto_responsavel": "Projeto de Desenvolvimento Socioeconômico Ambiental Integrado Estado de Rondônia - Secretaria de Estado de Desenvolvimento Ambiental (Sedam-RO)",
+   "natureza": "Estados",
+   "valor_projeto": "R$ 35.576.602,00",
+   "valor_apoio": "R$ 26.714.756,72",
+   "local": "RO",
+   "situacao": "contratado"
+  },
+  {
+   "projeto_responsavel": "Gestão Territorial Indígena no Sul do Amazonas Instituto Internacional de Educação do Brasil (IEB)",
+   "natureza": "Terceiro Setor",
+   "valor_projeto": "R$ 11.042.796,11",
+   "valor_apoio": "R$ 11.042.796,11",
+   "local": "AM",
+   "situacao": "concluido"
+  },
+  {
+   "projeto_responsavel": "Mato Grosso Sustentável Estado de Mato Grosso",
+   "natureza": "Estados",
+   "valor_projeto": "R$ 32.925.406,46",
+   "valor_apoio": "R$ 32.925.406,46",
+   "local": "MT",
+   "situacao": "contratado"
+  },
+  {
+   "projeto_responsavel": "Programa Municípios Verdes Estado do Pará",
+   "natureza": "Estados",
+   "valor_projeto": "R$ 45.591.647,24",
+   "valor_apoio": "R$ 45.591.647,24",
+   "local": "PA",
+   "situacao": "concluido"
+  },
+  {
+   "projeto_responsavel": "Experiências Indígenas de Gestão Territorial e Ambiental no Acre Comissão Pró-Índio do Acre (CPI-Acre)",
+   "natureza": "Terceiro Setor",
+   "valor_projeto": "R$ 5.823.061,00",
+   "valor_apoio": "R$ 5.823.061,00",
+   "local": "AC",
+   "situacao": "concluido"
+  },
+  {
+   "projeto_responsavel": "Cidades Florestais Instituto de Conservação e Desenvolvimento Sustentável da Amazônia (Idesam)",
+   "natureza": "Terceiro Setor",
+   "valor_projeto": "R$ 11.973.174,92",
+   "valor_apoio": "R$ 11.973.174,92",
+   "local": "AM",
+   "situacao": "concluido"
+  },
+  {
+   "projeto_responsavel": "CAR: Tocantins Legal Estado do Tocantins",
+   "natureza": "Estados",
+   "valor_projeto": "R$ 26.800.000,00",
+   "valor_apoio": "R$ 24.400.219,00",
+   "local": "TO",
+   "situacao": "contratado"
+  },
+  {
+   "projeto_responsavel": "Reflorestamento no Sul do Estado do Amazonas Estado do Amazonas",
+   "natureza": "Estados",
+   "valor_projeto": "R$ 17.575.286,19",
+   "valor_apoio": "R$ 17.575.286,19",
+   "local": "AM",
+   "situacao": "concluido"
+  },
+  {
+   "projeto_responsavel": "Valorização do Ativo Ambiental Florestal Estado do Acre",
+   "natureza": "Estados",
+   "valor_projeto": "R$ 59.630.867,68",
+   "valor_apoio": "R$ 52.930.867,68",
+   "local": "AC",
+   "situacao": "concluido"
+  },
+  {
+   "projeto_responsavel": "Semas Pará Estado do Pará",
+   "natureza": "Estados",
+   "valor_projeto": "R$ 15.923.230,00",
+   "valor_apoio": "R$ 15.923.230,00",
+   "local": "PA",
+   "situacao": "concluido"
+  },
+  {
+   "projeto_responsavel": "Semeando Novos Rumos em Cotriguaçu Município de Cotriguaçu",
+   "natureza": "Municípios",
+   "valor_projeto": "R$ 1.638.897,19",
+   "valor_apoio": "R$ 1.567.845,25",
+   "local": "MT",
+   "situacao": "concluido"
+  },
+  {
+   "projeto_responsavel": "Olhos d`Água da Amazônia - Fase II Município de Alta Floresta",
+   "natureza": "Municípios",
+   "valor_projeto": "R$ 7.597.201,04",
+   "valor_apoio": "R$ 7.146.563,54",
+   "local": "MT",
+   "situacao": "concluido"
+  },
+  {
+   "projeto_responsavel": "Jacundá, Município de Economia Verde Município de Jacundá",
+   "natureza": "Municípios",
+   "valor_projeto": "R$ 193.906,10",
+   "valor_apoio": "R$ 193.906,10",
+   "local": "PA",
+   "situacao": "concluido"
+  },
+  {
+   "projeto_responsavel": "Nascentes do Buriti Município de Carlinda",
+   "natureza": "Municípios",
+   "valor_projeto": "R$ 1.875.500,94",
+   "valor_apoio": "R$ 1.875.500,94",
+   "local": "MT",
+   "situacao": "concluido"
+  },
+  {
+   "projeto_responsavel": "Recupera Marcelândia Município de Marcelândia",
+   "natureza": "Municípios",
+   "valor_projeto": "R$ 551.556,98",
+   "valor_apoio": "R$ 551.556,98",
+   "local": "MT",
+   "situacao": "concluido"
+  },
+  {
+   "projeto_responsavel": "Olhos d`Água da Amazônia Município de Alta Floresta",
+   "natureza": "Municípios",
+   "valor_projeto": "R$ 2.781.340,40",
+   "valor_apoio": "R$ 2.781.340,40",
+   "local": "MT",
+   "situacao": "concluido"
+  },
+  {
+   "projeto_responsavel": "Pará Combatendo os Incêndios Florestais e Queimadas Não Autorizadas Estado do Pará - Corpo de Bombeiros Militar do Estado do Pará (CBMPA)",
+   "natureza": "Estados",
+   "valor_projeto": "R$ 16.830.280,00",
+   "valor_apoio": "R$ 16.830.280,00",
+   "local": "PA",
+   "situacao": "concluido"
+  },
+  {
+   "projeto_responsavel": "Rondônia Mais Verde Estado de Rondônia - Corpo de Bombeiros do Estado de Rondônia (CBMRO)",
+   "natureza": "Estados",
+   "valor_projeto": "R$ 17.357.458,36",
+   "valor_apoio": "R$ 15.040.500,00",
+   "local": "RO",
+   "situacao": "concluido"
+  },
+  {
+   "projeto_responsavel": "Preservar Porto dos Gaúchos Município de Porto dos Gaúchos",
+   "natureza": "Municípios",
+   "valor_projeto": "R$ 120.655,00",
+   "valor_apoio": "R$ 120.655,00",
+   "local": "MT",
+   "situacao": "concluido"
+  },
+  {
+   "projeto_responsavel": "Proteção Florestal Tocantins Estado do Tocantins - Corpo de Bombeiros Militar do Estado do Tocantins (CBMTO)",
+   "natureza": "Estados",
+   "valor_projeto": "R$ 6.697.880,00",
+   "valor_apoio": "R$ 4.958.910,00",
+   "local": "TO",
+   "situacao": "concluido"
+  },
+  {
+   "projeto_responsavel": "Bombeiros Florestais de Mato Grosso Estado de Mato Grosso - Corpo de Bombeiros do Estado de Mato Grosso (CBMMT)",
+   "natureza": "Estados",
+   "valor_projeto": "R$ 16.742.500,00",
+   "valor_apoio": "R$ 12.518.230,09",
+   "local": "MT",
+   "situacao": "concluido"
+  },
+  {
+   "projeto_responsavel": "Acre: Incêndios Florestais Zero Estado do Acre - Corpo de Bombeiros Militar do Estado do Acre (CBMAC)",
+   "natureza": "Estados",
+   "valor_projeto": "R$ 13.337.700,00",
+   "valor_apoio": "R$ 13.280.709,56",
+   "local": "AC",
+   "situacao": "concluido"
+  },
+  {
+   "projeto_responsavel": "Biodiversidade Universidade Federal do Pará (UFPA) e Fundação de Amparo e Desenvolvimento da Pesquisa (Fadesp)",
+   "natureza": "Universidades",
+   "valor_projeto": "R$ 4.639.706,98",
+   "valor_apoio": "R$ 4.639.706,98",
+   "local": "PA",
+   "situacao": "concluido"
+  },
+  {
+   "projeto_responsavel": "Compostos Bioativos da Amazônia Universidade Federal do Pará (UFPA) e Fundação de Amparo e Desenvolvimento da Pesquisa (Fadesp)",
+   "natureza": "Universidades",
+   "valor_projeto": "R$ 1.352.368,48",
+   "valor_apoio": "R$ 1.352.368,48",
+   "local": "PA",
+   "situacao": "concluido"
+  },
+  {
+   "projeto_responsavel": "Florestas de Mangue Universidade Federal do Pará (UFPA) e Fundação de Amparo e Desenvolvimento da Pesquisa (Fadesp)",
+   "natureza": "Universidades",
+   "valor_projeto": "R$ 1.982.143,00",
+   "valor_apoio": "R$ 1.982.143,00",
+   "local": "PA",
+   "situacao": "concluido"
+  },
+  {
+   "projeto_responsavel": "Ilhas de Belém Universidade Federal do Pará (UFPA) e Fundação de Amparo e Desenvolvimento da Pesquisa (Fadesp)",
+   "natureza": "Universidades",
+   "valor_projeto": "R$ 1.060.245,19",
+   "valor_apoio": "R$ 1.060.245,19",
+   "local": "PA",
+   "situacao": "concluido"
+  },
+  {
+   "projeto_responsavel": "Nova Cartografia Social na Amazônia Universidade do Estado do Amazonas (UEA) e Fundação de Apoio Institucional Muraki",
+   "natureza": "Universidades",
+   "valor_projeto": "R$ 4.614.587,03",
+   "valor_apoio": "R$ 4.614.587,03",
+   "local": "AC, AP, AM, MA, MT, PA, RO, RR, TO",
+   "situacao": "concluido"
+  },
+  {
+   "projeto_responsavel": "Incubadora de Políticas Públicas da Amazônia Universidade Federal do Pará (UFPA) e Fundação de Amparo e Desenvolvimento da Pesquisa (Fadesp)",
+   "natureza": "Universidades",
+   "valor_projeto": "R$ 2.660.567,23",
+   "valor_apoio": "R$ 2.660.567,23",
+   "local": "AC, AP, AM, MA, MT, PA, RO, RR, TO",
+   "situacao": "concluido"
+  },
+  {
+   "projeto_responsavel": "Território, Cultura e Autonomia Kayapó Associação Floresta Protegida (AFP)",
+   "natureza": "Terceiro Setor",
+   "valor_projeto": "R$ 9.089.870,67",
+   "valor_apoio": "R$ 9.089.870,67",
+   "local": "PA",
+   "situacao": "contratado"
+  },
+  {
+   "projeto_responsavel": "Valorizando Cadeias Socioprodutivas Amazônicas Instituto Centro de Vida (ICV)",
+   "natureza": "Terceiro Setor",
+   "valor_projeto": "R$ 16.405.000,00",
+   "valor_apoio": "R$ 16.405.000,00",
+   "local": "MT",
+   "situacao": "concluido"
+  },
+  {
+   "projeto_responsavel": "Floresta para Sempre Instituto do Homem e Meio Ambiente da Amazônia (Imazon)",
+   "natureza": "Terceiro Setor",
+   "valor_projeto": "R$ 8.004.487,80",
+   "valor_apoio": "R$ 8.004.487,80",
+   "local": "PA",
+   "situacao": "concluido"
+  },
+  {
+   "projeto_responsavel": "Plantar Rondônia Centro de Estudos da Cultura e do Meio Ambiente da Amazônia (Rioterra)",
+   "natureza": "Terceiro Setor",
+   "valor_projeto": "R$ 25.305.337,00",
+   "valor_apoio": "R$ 25.305.337,00",
+   "local": "RO",
+   "situacao": "concluido"
+  },
+  {
+   "projeto_responsavel": "Floresta de Babaçu em Pé Associação do Movimento Interestadual das Quebradeiras de Coco Babaçu (AMIQCB)",
+   "natureza": "Terceiro Setor",
+   "valor_projeto": "R$ 9.222.739,00",
+   "valor_apoio": "R$ 9.222.739,00",
+   "local": "MA, PA, TO",
+   "situacao": "contratado"
+  },
+  {
+   "projeto_responsavel": "Mais Sustentabilidade no Campo Estado do Maranhão",
+   "natureza": "Estados",
+   "valor_projeto": "R$ 41.212.345,00",
+   "valor_apoio": "R$ 40.476.077,00",
+   "local": "MA",
+   "situacao": "contratado"
+  },
+  {
+   "projeto_responsavel": "Terra a Limpo Estado de Mato Grosso - Gabinete de Articulação e Desenvolvimento Regional (GDR/MT)",
+   "natureza": "Estados",
+   "valor_projeto": "R$ 72.900.000,00",
+   "valor_apoio": "R$ 72.900.000,00",
+   "local": "MT",
+   "situacao": "contratado"
+  },
+  {
+   "projeto_responsavel": "Floresta Ativa Tapajós Centro de Estudos Avançados de Promoção Social e Ambiental – CEAPS (Projeto Saúde e Alegria)",
+   "natureza": "Terceiro Setor",
+   "valor_projeto": "R$ 12.493.011,00",
+   "valor_apoio": "R$ 12.493.011,00",
+   "local": "PA",
+   "situacao": "contratado"
+  },
+  {
+   "projeto_responsavel": "Pacto da Floresta Pacto das Águas - Elaboração e Desenvolvimento de Projetos Socioambientais",
+   "natureza": "Terceiro Setor",
+   "valor_projeto": "R$ 8.607.999,88",
+   "valor_apoio": "R$ 8.607.999,88",
+   "local": "RO",
+   "situacao": "concluido"
+  },
+  {
+   "projeto_responsavel": "Amazônia Agroecológica Federação de Órgãos para Assistência Social e Educacional (Fase)",
+   "natureza": "Terceiro Setor",
+   "valor_projeto": "R$ 16.481.470,31",
+   "valor_apoio": "R$ 16.481.470,31",
+   "local": "MT, PA",
+   "situacao": "contratado"
+  },
+  {
+   "projeto_responsavel": "CAR Espírito Santo Instituto de Defesa Agropecuária e Florestal do Espírito Santo (Idaf)",
+   "natureza": "Estados",
+   "valor_projeto": "R$ 1.673.045,63",
+   "valor_apoio": "R$ 317.152,13",
+   "local": "",
+   "situacao": "concluido"
+  },
+  {
+   "projeto_responsavel": "Pequenos Projetos Ecossociais na Amazônia – Fase II Instituto Sociedade, População e Natureza (ISPN)",
+   "natureza": "Terceiro Setor",
+   "valor_projeto": "R$ 21.209.881,05",
+   "valor_apoio": "R$ 21.209.881,05",
+   "local": "MA, MT, TO",
+   "situacao": "contratado"
+  },
+  {
+   "projeto_responsavel": "CAR Amazonas Estado do Amazonas",
+   "natureza": "Estados",
+   "valor_projeto": "R$ 12.148.072,01",
+   "valor_apoio": "R$ 12.148.072,01",
+   "local": "AM",
+   "situacao": "contratado"
+  },
+  {
+   "projeto_responsavel": "Legado Integrado da Região Amazônica (Lira) Instituto de Pesquisas Ecológicas (IPÊ)",
+   "natureza": "Terceiro Setor",
+   "valor_projeto": "R$ 61.350.000,00",
+   "valor_apoio": "R$ 45.000.000,00",
+   "local": "AC, AM, MT, PA, RO",
+   "situacao": "contratado"
+  },
+  {
+   "projeto_responsavel": "Amazônia - Regularização Ambiental Fundação Brasileira para o Desenvolvimento Sustentável (FBDS)",
+   "natureza": "Terceiro Setor",
+   "valor_projeto": "R$ 9.267.000,00",
+   "valor_apoio": "R$ 9.267.000,00",
+   "local": "AC, AP, AM, MA, MT, PA, RO, RR, TO",
+   "situacao": "concluido"
+  },
+  {
+   "projeto_responsavel": "Babaçu Livre Associação em Áreas de Assentamento no estado do Maranhão (Assema)",
+   "natureza": "Terceiro Setor",
+   "valor_projeto": "R$ 13.058.721,52",
+   "valor_apoio": "R$ 13.058.721,52",
+   "local": "MA",
+   "situacao": "contratado"
+  },
+  {
+   "projeto_responsavel": "Agroecologia em Rede Instituto de Pesquisas Ecológicas (IPÊ)",
+   "natureza": "Terceiro Setor",
+   "valor_projeto": "R$ 20.162.650,00",
+   "valor_apoio": "R$ 20.162.650,00",
+   "local": "AM",
+   "situacao": "contratado"
+  },
+  {
+   "projeto_responsavel": "Rondônia Mais Verde - Fase II Estado de Rondônia - Corpo de Bombeiros do Estado de Rondônia (CBMRO)",
+   "natureza": "Estados",
+   "valor_projeto": "R$ 34.074.785,33",
+   "valor_apoio": "R$ 34.074.785,33",
+   "local": "RO",
+   "situacao": "contratado"
+  },
+  {
+   "projeto_responsavel": "Bolsa Floresta Fundação Amazonas Sustentável (FAS)",
+   "natureza": "Terceiro Setor",
+   "valor_projeto": "R$ 29.934.645,00",
+   "valor_apoio": "R$ 19.107.547,89",
+   "local": "AM",
+   "situacao": "concluido"
+  },
+  {
+   "projeto_responsavel": "Bolsa Floresta+ Fundação Amazonas Sustentável (FAS)",
+   "natureza": "Terceiro Setor",
+   "valor_projeto": "R$ 31.298.300,48",
+   "valor_apoio": "R$ 31.298.300,48",
+   "local": "AM",
+   "situacao": "concluido"
+  },
+  {
+   "projeto_responsavel": "Prospera na Floresta Fundação Amazônia Sustentável (FAS)",
+   "natureza": "Terceiro Setor",
+   "valor_projeto": "R$ 60.597.107,00",
+   "valor_apoio": "R$ 60.597.107,00",
+   "local": "AM",
+   "situacao": "contratado"
+  },
+  {
+   "projeto_responsavel": "Produção Inclusiva: Escola Sustentável em Roraima Serviço de Apoio às Micro e Pequenas Empresas de Roraima (SEBRAE/RR)",
+   "natureza": "Outros",
+   "valor_projeto": "R$ 24.000.000,00",
+   "valor_apoio": "R$ 24.000.000,00",
+   "local": "RR",
+   "situacao": "contratado"
+  },
+  {
+   "projeto_responsavel": "Pirão no Prato Fundação Amazônia Sustentável (FAS)",
+   "natureza": "Terceiro Setor",
+   "valor_projeto": "R$ 47.758.979,00",
+   "valor_apoio": "R$ 47.758.979,00",
+   "local": "AM",
+   "situacao": "contratado"
+  },
+  {
+   "projeto_responsavel": "Gestão Territorial OPIRJ Organização dos Povos Indígenas do Rio Juruá (OPIRJ)",
+   "natureza": "Terceiro Setor",
+   "valor_projeto": "R$ 33.661.383,00",
+   "valor_apoio": "R$ 33.661.383,00",
+   "local": "AC",
+   "situacao": "contratado"
+  },
+  {
+   "projeto_responsavel": "Mato Grosso 2025 Estado de Mato Grosso - Corpo de Bombeiros do Estado do Mato Grosso (CBMT)",
+   "natureza": "Estados",
+   "valor_projeto": "R$ 45.000.000,00",
+   "valor_apoio": "R$ 45.000.000,00",
+   "local": "MT",
+   "situacao": "contratado"
+  },
+  {
+   "projeto_responsavel": "Sanear Amazônia - CEAPS Centro de Estudos Avançados de Promoção Social e Ambiental (CEAPS)",
+   "natureza": "Terceiro Setor",
+   "valor_projeto": "R$ 6.508.322,00",
+   "valor_apoio": "R$ 6.508.322,00",
+   "local": "PA",
+   "situacao": "contratado"
+  },
+  {
+   "projeto_responsavel": "Amazônia Agroecológica II Federação de Órgãos para Assistência Social e Educacional (Fase)",
+   "natureza": "Terceiro Setor",
+   "valor_projeto": "R$ 34.580.852,00",
+   "valor_apoio": "R$ 34.580.852,00",
+   "local": "MT, PA",
+   "situacao": "contratado"
+  },
+  {
+   "projeto_responsavel": "Programa Desafios da Amazônia Fundação Arthur Bernardes (Funarbe)",
+   "natureza": "Terceiro Setor",
+   "valor_projeto": "R$ 149.483.868,00",
+   "valor_apoio": "R$ 149.483.868,00",
+   "local": "AC, AP, AM, MA, MT, PA, RO, RR, TO",
+   "situacao": "contratado"
+  },
+  {
+   "projeto_responsavel": "Amazônia Saudável no Prato Instituto Brasileiro de Desenvolvimento e Sustentabilidade (IABS)",
+   "natureza": "Terceiro Setor",
+   "valor_projeto": "R$ 23.819.576,00",
+   "valor_apoio": "R$ 23.819.576,00",
+   "local": "PA",
+   "situacao": "contratado"
+  },
+  {
+   "projeto_responsavel": "Território e Saúde: Olhares e Estratégias Guarani e Timbira Centro de Trabalho Indigenista (CTI)",
+   "natureza": "Terceiro Setor",
+   "valor_projeto": "R$ 31.714.124,00",
+   "valor_apoio": "R$ 31.714.124,00",
+   "local": "MA, PR, TO",
+   "situacao": "contratado"
+  },
+  {
+   "projeto_responsavel": "Restaura Amazônia MR1 Instituto Brasileiro de Administração Municipal (Ibam)",
+   "natureza": "Terceiro Setor",
+   "valor_projeto": "R$ 150.000.000,00",
+   "valor_apoio": "R$ 150.000.000,00",
+   "local": "AC, AM, RO",
+   "situacao": "contratado"
+  },
+  {
+   "projeto_responsavel": "Programa Paz no Campo - Regularização Fundiária Instituto de Colonização e Terras do Maranhão (ITERMA)",
+   "natureza": "Estados",
+   "valor_projeto": "R$ 52.935.089,00",
+   "valor_apoio": "R$ 52.935.089,00",
+   "local": "MA",
+   "situacao": "contratado"
+  },
+  {
+   "projeto_responsavel": "Restaura Amazônia MR2 Fundação Brasileira para o Desenvolvimento Sustentável (FBDS)",
+   "natureza": "Terceiro Setor",
+   "valor_projeto": "R$ 150.000.000,00",
+   "valor_apoio": "R$ 150.000.000,00",
+   "local": "MT, TO",
+   "situacao": "contratado"
+  },
+  {
+   "projeto_responsavel": "Restaura Amazônia MR3 Conservation International do Brasil (CI-Brasil)",
+   "natureza": "Terceiro Setor",
+   "valor_projeto": "R$ 150.000.000,00",
+   "valor_apoio": "R$ 150.000.000,00",
+   "local": "MA, PA",
+   "situacao": "contratado"
+  },
+  {
+   "projeto_responsavel": "Naturezas Quilombolas Fundação de Ciência, Tecnologia, Inovação e Desenvolvimento Sustentável Guamá",
+   "natureza": "Terceiro Setor",
+   "valor_projeto": "R$ 50.516.883,00",
+   "valor_apoio": "R$ 50.516.883,00",
+   "local": "AC, AP, AM, MA, MT, PA, RO, RR, TO",
+   "situacao": "contratado"
+  },
+  {
+   "projeto_responsavel": "Manejando a Amazônia: bioeconomia, recuperação florestal e informações para o uso sustentável da floresta Serviço Florestal Brasileiro (SFB)",
+   "natureza": "União",
+   "valor_projeto": "R$ 125.900.000,00",
+   "valor_apoio": "R$ 125.900.000,00",
+   "local": "",
+   "situacao": "contratado"
+  },
+  {
+   "projeto_responsavel": "Coopera + Amazônia Serviço de Apoio às Micro e Pequenas Empresas (Sebrae)",
+   "natureza": "Outros",
+   "valor_projeto": "R$ 107.159.431,00",
+   "valor_apoio": "R$ 103.470.639,00",
+   "local": "MA, PA, RO",
+   "situacao": "contratado"
+  },
+  {
+   "projeto_responsavel": "FGV Projetando o Futuro Fundação Getúlio Vargas (FGV)",
+   "natureza": "Terceiro Setor",
+   "valor_projeto": "R$ 17.380.589,87",
+   "valor_apoio": "R$ 17.380.589,87",
+   "local": "AC, AP, AM, MA, MT, PA, RO, RR, TO",
+   "situacao": "contratado"
+  },
+  {
+   "projeto_responsavel": "Quintais Amazônicos II Centro de Estudos da Cultura e do Meio Ambiente da Amazônia (Rioterra)",
+   "natureza": "Terceiro Setor",
+   "valor_projeto": "R$ 55.473.843,62",
+   "valor_apoio": "R$ 55.473.843,62",
+   "local": "RO",
+   "situacao": "contratado"
+  },
+  {
+   "projeto_responsavel": "Cuidar para Preservar: Saúde Integrada e Conservação na Amazônia Associação Expedicionários da Saúde (EDS)",
+   "natureza": "Terceiro Setor",
+   "valor_projeto": "R$ 56.987.873,00",
+   "valor_apoio": "R$ 56.987.873,00",
+   "local": "AM",
+   "situacao": "contratado"
+  },
+  {
+   "projeto_responsavel": "Manejo Integrado do Fogo Ministério da Justiça e Segurança Pública (MJSP)",
+   "natureza": "União",
+   "valor_projeto": "R$ 150.000.000,00",
+   "valor_apoio": "R$ 150.000.000,00",
+   "local": "BA, DF, GO, MS, MT, MG, PA, PI, RO",
+   "situacao": "contratado"
+  },
+  {
+   "projeto_responsavel": "Dabucury: Compartilhando Experiências e Fortalecendo a Gestão Etnoambiental nas Terras Indígenas da Amazônia Coordenadoria Ecumênica de Serviço (CESE)",
+   "natureza": "Terceiro Setor",
+   "valor_projeto": "R$ 53.819.079,00",
+   "valor_apoio": "R$ 53.819.079,00",
+   "local": "AC, AP, AM, MA, MT, PA, RO, RR, TO",
+   "situacao": "contratado"
+  },
+  {
+   "projeto_responsavel": "SustenTO Secretaria Estadual do Meio Ambiente e Recursos Hídricos do Estado do Tocantins (SEMARH/TO)",
+   "natureza": "Estados",
+   "valor_projeto": "R$ 56.002.063,00",
+   "valor_apoio": "R$ 56.002.063,00",
+   "local": "TO",
+   "situacao": "contratado"
+  }
+ ]
+}

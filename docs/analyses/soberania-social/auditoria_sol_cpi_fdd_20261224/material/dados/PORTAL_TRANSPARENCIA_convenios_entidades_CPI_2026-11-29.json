@@ -1,0 +1,827 @@
+{
+ "fonte": "API de dados do Portal da Transparência (CGU) — endpoint /api-de-dados/convenios",
+ "consulta": "filtro 'convenente' por razão social (o filtro é por NOME, não por CNPJ)",
+ "capturado_em": "2026-11-29",
+ "limitacao_declarada": "O endpoint só aceita filtro por nome; CNPJ não funciona como parâmetro. Entidades com razão social diferente da pesquisada podem não ter sido alcançadas.",
+ "por_entidade": {
+  "ISA": {
+   "n": 51,
+   "cnpj": "00.081.906/0001-88",
+   "valor_total": 18479997.4,
+   "valor_liberado": 9431933.22,
+   "situacoes": {
+    "PRESTAÇÃO DE CONTAS APROVADA COM RESSALVAS": 1,
+    "NORMAL": 4,
+    "ARQUIVADO": 2,
+    "PRESTAÇÃO DE CONTAS APROVADA": 8,
+    "ADIMPLENTE": 7,
+    "CONVÊNIO ANULADO": 2,
+    "CONCLUÍDO": 27
+   }
+  },
+  "Imazon": {
+   "n": 3,
+   "cnpj": "34.891.085/0001-67",
+   "valor_total": 717651.88,
+   "valor_liberado": 717651.88,
+   "situacoes": {
+    "CONCLUÍDO": 3
+   }
+  },
+  "IPAM": {
+   "n": 10,
+   "cnpj": "00.627.727/0001-01",
+   "valor_total": 7471715.06,
+   "valor_liberado": 4638522.62,
+   "situacoes": {
+    "NORMAL": 1,
+    "CONCLUÍDO": 7,
+    "ADIMPLENTE": 1,
+    "PRESTAÇÃO DE CONTAS APROVADA": 1
+   }
+  },
+  "IEB": {
+   "n": 5,
+   "cnpj": "03.057.776/0001-36",
+   "valor_total": 5631592.0,
+   "valor_liberado": 5524242.0,
+   "situacoes": {
+    "EM EXECUÇÃO": 2,
+    "NORMAL": 2,
+    "PRESTAÇÃO DE CONTAS EM ANÁLISE": 1
+   }
+  },
+  "CI-Brasil": {
+   "n": 6,
+   "cnpj": "38.737.938/0001-61",
+   "valor_total": 1320486.45,
+   "valor_liberado": 1055002.54,
+   "situacoes": {
+    "NORMAL": 1,
+    "CONCLUÍDO": 5
+   }
+  }
+ },
+ "registros": {
+  "ISA": [
+   {
+    "id": 354681685,
+    "situacao": "ADIMPLENTE",
+    "orgao": "Fundo Nacional de Cultura",
+    "valor": 283726.12,
+    "valorLiberado": 283726.12,
+    "inicio": "2004-12-31",
+    "fim": "2008-10-31",
+    "objeto": "REGISTRO DA CULTURA MUSICAL DOS POVOS INDIGENAS YUDJA E PANARA"
+   },
+   {
+    "id": 354859284,
+    "situacao": "PRESTAÇÃO DE CONTAS APROVADA",
+    "orgao": "Instituto do Patrimônio Histórico e Artístico Nacional",
+    "valor": 170768.0,
+    "valorLiberado": 170768.0,
+    "inicio": "2011-01-04",
+    "fim": "2014-01-01",
+    "objeto": "Criando de condicoes para a iniciativa de registro binacional (Brasil-Colombia) da rota de transformacao dos povos indigenas no Noroeste Amazonico, em Sao Gabriel da Cachoeira"
+   },
+   {
+    "id": 355172182,
+    "situacao": "CONCLUÍDO",
+    "orgao": "Fundo Nacional do Meio Ambiente",
+    "valor": 149815.0,
+    "valorLiberado": 0.0,
+    "inicio": "2005-09-22",
+    "fim": "2007-11-30",
+    "objeto": "CONTRIBUIR PARA A FORMACAO DE AGENTES MULTIPLICADORES SOCIOAMBIENTAIS EM CANARANA, GAUCHA DO NORTE E RIBEIRAO CASCALHEIRA (TODOS EM MATO    GROSSO), PRIORITARIAMENTE AGRICULTORES E PRODUTORES FAMILIARES, QUE   VENHAM REALIZAR OU POTENCIALIZAR INICIATIVAS VOLTADAS AS QUESTOES SO- CIOAMBIENTAIS JUNTO "
+   },
+   {
+    "id": 355172246,
+    "situacao": "CONCLUÍDO",
+    "orgao": "Fundo Nacional do Meio Ambiente",
+    "valor": 22864.5,
+    "valorLiberado": 22864.5,
+    "inicio": "2000-09-22",
+    "fim": "2001-06-29",
+    "objeto": "ELABORAR O PLANO DE NEGOCIOS VISANDO GARANTIR A SUSTENTABILIDADE SOCIOAMBIENTAL DAS COMUNIDADES BANIWA NO BRASIL."
+   },
+   {
+    "id": 355173846,
+    "situacao": "CONCLUÍDO",
+    "orgao": "Fundo Nacional de Desenvolvimento Científico e Tecnológico",
+    "valor": 25443.29,
+    "valorLiberado": 25000.0,
+    "inicio": "2001-12-28",
+    "fim": "2002-06-30",
+    "objeto": "CT-VERDE AMARELO                                                      FNDCT"
+   },
+   {
+    "id": 357517531,
+    "situacao": "CONCLUÍDO",
+    "orgao": "Instituto do Patrimônio Histórico e Artístico Nacional",
+    "valor": 70000.0,
+    "valorLiberado": 70000.0,
+    "inicio": "2007-05-04",
+    "fim": "2008-05-31",
+    "objeto": "Objeto: Execucao das acoes previstas no plano de salvaguarda e treinar agentes capazes de disseminar a politica do patrimonio cultural."
+   },
+   {
+    "id": 357517595,
+    "situacao": "CONCLUÍDO",
+    "orgao": "Fundo de Defesa de Direitos Difusos",
+    "valor": 88634.0,
+    "valorLiberado": 88634.0,
+    "inicio": "2004-03-23",
+    "fim": "2005-09-30",
+    "objeto": "O PRESENTE CONVENIO TEM POR OBJETO A EXECUCAO DO PROJETO DENOMINADO \" BANCO DE DADOS DAS AÇOES CIVIS PUBLICAS SOCIOAMBIENTAIS NA JUSTIÇA FE DERAL\", TENDO POR OBJETIVO CRIAR UM BANCO DE DADOS ABERTO  A SOCIEDADEDAS ACOES CIVIS PUBLICAS SOCIOAMBIENTAIS PROPOSTAS NA JUSTIÇA FEDERAL.O PROJETO VISA ATUAR"
+   },
+   {
+    "id": 357740506,
+    "situacao": "NORMAL",
+    "orgao": "Instituto do Patrimônio Histórico e Artístico Nacional",
+    "valor": 104877.0,
+    "valorLiberado": 104877.0,
+    "inicio": "2013-01-23",
+    "fim": "2014-12-31",
+    "objeto": "Projeto com foco em acoes de fortalecimento da lingua tuyuka, falada por cerca de 500 pessoas no rio Tiquie (fronteira Brasil-Colombia), com enfase na documentacao linguistica, prevendo a analise da lingua tuyuka e a organizacao de um acervo de documentacao da lingua tuyuka em suas comunidades, mant"
+   },
+   {
+    "id": 357833882,
+    "situacao": "PRESTAÇÃO DE CONTAS APROVADA",
+    "orgao": "Fundo Nacional do Meio Ambiente",
+    "valor": 235186.4,
+    "valorLiberado": 235186.4,
+    "inicio": "2010-12-27",
+    "fim": "2012-07-06",
+    "objeto": "O objetivo deste trabalho e desenvolver um instrumento de organizacao e planejamento do territorio junto as comunidades quilombolas de Sao Pedro, municipio de Eldorado/SP e Morro Seco, municipio de Iguape/SP, considerando as premissas do Programa Nacional de Educacao Ambiental - ProNEA. As formas ex"
+   },
+   {
+    "id": 358523225,
+    "situacao": "CONCLUÍDO",
+    "orgao": "Fundo Nacional do Meio Ambiente",
+    "valor": 81658.35,
+    "valorLiberado": 81658.35,
+    "inicio": "2001-06-19",
+    "fim": "2002-11-30",
+    "objeto": "APOIAR A FORMACAO INDIGENA PARA A PROTECAO E GESTAO DE RECURSOS NATU- RAIS DA TERRA INDIGENA, QUE SE CONTRAPONHA AO MODELO ECONOMICO VIGENTENA REGIAO DE SEU ENTORNO, GERANDO SUBSIDIOS PARA A CONSERVACAO DA DI- VERSIDADE BIOLOGICA E PARA A SUSTENTABILIDADE CULTURAL E SOCIOAMBIENTADE ATIVIDADES ECONOM"
+   },
+   {
+    "id": 358819279,
+    "situacao": "ADIMPLENTE",
+    "orgao": "Ministério do Desenvolvimento Agrário e Agricultura Familiar - Unidades com vínculo direto",
+    "valor": 174160.0,
+    "valorLiberado": 174160.0,
+    "inicio": "2005-12-30",
+    "fim": "2007-06-20",
+    "objeto": "TEM POR OBJETO A PROMOçAO DO FORTALECIMENTO INSTITUCIONAL DAS COMUNIDADES QUILOMBOLAS DO VALE DO RIBEIRA, POR MEIO DA FORMAçAO E CAPACITAçAOLIDERANçAS E QUADROS LOCAIS, VISANDO A MAIOR CAPACIDADE DE ARTICULAçAOSOCIAL, AUTONOMIA PARA A ELABORAçAO, NEGOCIAçAO, IMPLEMENTAçAO  E GES-TAO DOS PROJETOS E A"
+   },
+   {
+    "id": 358819343,
+    "situacao": "CONCLUÍDO",
+    "orgao": "Instituto Nacional de Colonização e Reforma Agrária",
+    "valor": 339246.0,
+    "valorLiberado": 0.0,
+    "inicio": "2006-12-22",
+    "fim": "2008-03-31",
+    "objeto": "Objeto: Convênio celebrado entre o INCRA e a _/ISA-Instituto Socioambiental, Objeto: a implantação de 257 módulos experimentais de restauraçã                                                                                    o florestal em áreas de preservação permanente/e de reserva legal e a recup"
+   },
+   {
+    "id": 358924047,
+    "situacao": "CONCLUÍDO",
+    "orgao": "Fundo Nacional do Meio Ambiente",
+    "valor": 263431.0,
+    "valorLiberado": 0.0,
+    "inicio": "2004-12-23",
+    "fim": "2008-05-31",
+    "objeto": "II ETAPA DO PROGRAMA DE FORMACAO DE AGENTES INDIGENAS DE MANEJO DE RECURSOS NATURAIS DO PARQUE DE XINGU."
+   },
+   {
+    "id": 360660109,
+    "situacao": "ARQUIVADO",
+    "orgao": "Fundo Nacional de Desenvolvimento da Educação",
+    "valor": 405200.0,
+    "valorLiberado": 405200.0,
+    "inicio": "2010-12-30",
+    "fim": "2016-12-30",
+    "objeto": "ESTE CONVENIO TEM OBJETO A FORMACAO CONTINUADA DE PROFESSORES E/OU PROFISSIONAIS, NO .MBITO DO PROJETO DE EDUCACAO ESCOLAR INDIGENA."
+   },
+   {
+    "id": 362547082,
+    "situacao": "CONCLUÍDO",
+    "orgao": "Ministério da Agricultura e Pecuária - Unidades com vínculo direto",
+    "valor": 76900.0,
+    "valorLiberado": 76900.0,
+    "inicio": "2005-11-09",
+    "fim": "2006-03-31",
+    "objeto": "APROFUNDAR OS ESTUDOS E O ENTENDIMENTO SOBRE A AGRICULTURA FAMILIAR NABACIA DO XINGU NO MATO GROSSO."
+   },
+   {
+    "id": 362547146,
+    "situacao": "ADIMPLENTE",
+    "orgao": "Fundo Nacional de Desenvolvimento da Educação",
+    "valor": 239520.5,
+    "valorLiberado": 239520.5,
+    "inicio": "2010-12-31",
+    "fim": "2016-12-30",
+    "objeto": "ESTE CONVENIO TEM OBJETO A FORMACAO CONTINUADA DE PROFESSORES E/OU PROFISSIONAIS, NO .MBITO DO PROJETO DE EDUCACAO ESCOLAR INDIGENA."
+   },
+   {
+    "id": 362547210,
+    "situacao": "CONCLUÍDO",
+    "orgao": "Fundo Nacional do Meio Ambiente",
+    "valor": 349411.0,
+    "valorLiberado": 349411.0,
+    "inicio": "2005-12-29",
+    "fim": "2009-02-28",
+    "objeto": "AGENDA NACIONAL QUILOMBOLA DO VALE DO RIBEIRA, PROMOVER O FORTALECIMENTO DA GESTAO AMBIENTAL."
+   },
+   {
+    "id": 362587146,
+    "situacao": "CONCLUÍDO",
+    "orgao": "Fundo Nacional de Desenvolvimento Científico e Tecnológico",
+    "valor": 10000.0,
+    "valorLiberado": 10000.0,
+    "inicio": "1996-11-25",
+    "fim": "1997-02-28",
+    "objeto": "O AMBIENTALISMO BRASILEIRO: PASSADO PRESENTE E FUTURO SAO PAULO/SP."
+   },
+   {
+    "id": 362587210,
+    "situacao": "CONCLUÍDO",
+    "orgao": "Conselho Nacional de Desenvolvimento Científico e Tecnológico",
+    "valor": 512000.0,
+    "valorLiberado": 471139.33,
+    "inicio": "1998-07-28",
+    "fim": "2003-07-27",
+    "objeto": "AVALIACAO E ACOES PRIORITARIAS PARA O BIOMA FLORESTA AMAZONICA."
+   },
+   {
+    "id": 362587274,
+    "situacao": "CONCLUÍDO",
+    "orgao": "Fundo Nacional de Desenvolvimento Científico e Tecnológico",
+    "valor": 30548.01,
+    "valorLiberado": 29780.0,
+    "inicio": "2002-07-25",
+    "fim": "2002-12-30",
+    "objeto": "PRODUTO: ASE/FNDCT                                                    FONTE: FNDCT/CT-HIDRO"
+   },
+   {
+    "id": 363578633,
+    "situacao": "ADIMPLENTE",
+    "orgao": "Fundo Nacional de Desenvolvimento da Educação",
+    "valor": 58656.52,
+    "valorLiberado": 58656.52,
+    "inicio": "2005-11-01",
+    "fim": "2006-10-31",
+    "objeto": "FORMACAO DE PROFESSORES INDIGENAS"
+   },
+   {
+    "id": 363578697,
+    "situacao": "CONCLUÍDO",
+    "orgao": "Ministério do Desenvolvimento Agrário e Agricultura Familiar - Unidades com vínculo direto",
+    "valor": 277372.0,
+    "valorLiberado": 277372.0,
+    "inicio": "2006-10-17",
+    "fim": "2013-12-31",
+    "objeto": "MELHORIA DA QUALIDADE DE VIDA DOS QUILOMBOLAS"
+   },
+   {
+    "id": 365509698,
+    "situacao": "ARQUIVADO",
+    "orgao": "Fundo Nacional de Desenvolvimento da Educação",
+    "valor": 120000.0,
+    "valorLiberado": 120000.0,
+    "inicio": "2006-11-28",
+    "fim": "2007-07-31",
+    "objeto": "Objeto: Apoiar as ações de implantação e implementação do projeto Oficinas de Formação continuada e registro do processo de estruturação das               escolas indigenas do município de são gabriel da cachoeira, de acordo com o plano de trabalhoe o projeto básico."
+   },
+   {
+    "id": 365509762,
+    "situacao": "CONCLUÍDO",
+    "orgao": "Fundo Nacional do Meio Ambiente",
+    "valor": 129450.0,
+    "valorLiberado": 129450.0,
+    "inicio": "1996-10-24",
+    "fim": "1997-09-30",
+    "objeto": "CONVENIO COM O OBJETIVO DE PROMOVER DIAGNOSTICO SOCIOAMBIENTAL DO VALE DA RIBEIRA."
+   },
+   {
+    "id": 365524418,
+    "situacao": "CONCLUÍDO",
+    "orgao": "Ministério do Desenvolvimento Agrário e Agricultura Familiar - Unidades com vínculo direto",
+    "valor": 188931.44,
+    "valorLiberado": 0.0,
+    "inicio": "2008-12-31",
+    "fim": "2013-12-31",
+    "objeto": "Atendimento das demandas da agenda quilombola  relacionada aos arranjos produtivos do turismo  atraves do fomento de um"
+   },
+   {
+    "id": 365842560,
+    "situacao": "CONCLUÍDO",
+    "orgao": "Fundação Nacional dos Povos Indígenas",
+    "valor": 13630.5,
+    "valorLiberado": 13630.5,
+    "inicio": "1997-09-25",
+    "fim": "1997-12-15",
+    "objeto": "APOIAR A REALIZACAO DO SETIMO CURSO DE FORMACAO DE PROFESSORES INDIGE-NAS PARA O MAGISTERIO,A SE REALIZAR NO PERIODO DE 15/10/97 A 15/11/97,ORGANIZADO  COM O FIM DE PROPICIAR A FORMACAO DE 56 PROFESSORES INDIGENAS, INDICADOS DENTRE OS INTEGRANTES DAS ETNIAS XINGUANAS, TORNANDO_OSAPTOS A EXERCEREM AT"
+   },
+   {
+    "id": 365870784,
+    "situacao": "ADIMPLENTE",
+    "orgao": "Fundo Nacional de Desenvolvimento da Educação",
+    "valor": 184720.6,
+    "valorLiberado": 184720.6,
+    "inicio": "2006-11-30",
+    "fim": "2008-06-30",
+    "objeto": "FORMAçãO PROFESSORES INDIGENAS"
+   },
+   {
+    "id": 366976550,
+    "situacao": "CONCLUÍDO",
+    "orgao": "Ministério do Desenvolvimento Agrário e Agricultura Familiar - Unidades com vínculo direto",
+    "valor": 79999.0,
+    "valorLiberado": 79999.0,
+    "inicio": "2002-10-28",
+    "fim": "2005-12-30",
+    "objeto": "CAPACITACAO DE AGRICULTORES FAMILIARES"
+   },
+   {
+    "id": 367003493,
+    "situacao": "CONVÊNIO ANULADO",
+    "orgao": "Ministério da Cultura - Unidades com vínculo direto",
+    "valor": 2491610.0,
+    "valorLiberado": 0.0,
+    "inicio": "2012-04-19",
+    "fim": "2015-04-20",
+    "objeto": "Instalacao de 11 Pontos de Cultura Indigenas na regiao Centro Oeste, sao eles: - 06 PCIs no Parque Indigena Xingu junto aos povos Kamaiura (aldeia Morena), Kawaiwete, Kuikuiro, Mehinako, Kisedje e Yudja- 01 PCI na TI Panara (povo Panara)- 03 PCIs na TI Kayapo (povo Kaiapo)- 01 PCI na TI Mekrangnoti "
+   },
+   {
+    "id": 367122145,
+    "situacao": "CONVÊNIO ANULADO",
+    "orgao": "Ministério da Cultura - Unidades com vínculo direto",
+    "valor": 4975820.0,
+    "valorLiberado": 0.0,
+    "inicio": "2012-04-19",
+    "fim": "2015-04-20",
+    "objeto": "O convenio que se pretende estabelecer com o Minc e expresso nessa proposta diz respeito a implantacao de 22 Pontos de Cultura Indigena na Bacia do Rio Negro, distribuidos da seguinte maneira:TI Yanomami (Yanomami e Yekuana) = 06 PCIsTI Raposa Serra do Sol (Ingariko, Makuxi, Patamona, Taurepang, Wap"
+   },
+   {
+    "id": 369487976,
+    "situacao": "PRESTAÇÃO DE CONTAS APROVADA",
+    "orgao": "Fundo Nacional sobre Mudança no Clima",
+    "valor": 1664406.13,
+    "valorLiberado": 1664406.13,
+    "inicio": "2014-12-29",
+    "fim": "2020-01-05",
+    "objeto": "Gerar referenciais teoricos e praticos para gerar novas estrategias junto aos povos xinguanos, ou mesmo para regiao da bacia, sobre as experiencias implementadas no controle de incendios e os recursos potenciais para recuperacao de ecossistemas, em resposta as alteracoes provocadas na regiao como um"
+   },
+   {
+    "id": 369520171,
+    "situacao": "PRESTAÇÃO DE CONTAS APROVADA",
+    "orgao": "Instituto do Patrimônio Histórico e Artístico Nacional",
+    "valor": 100307.68,
+    "valorLiberado": 100307.68,
+    "inicio": "2012-01-05",
+    "fim": "2013-06-17",
+    "objeto": "Difusao de Bens Culturais Inventariados em Quilombolas do Vale do Ribeira/SP"
+   },
+   {
+    "id": 369525033,
+    "situacao": "PRESTAÇÃO DE CONTAS APROVADA",
+    "orgao": "Instituto do Patrimônio Histórico e Artístico Nacional",
+    "valor": 100772.0,
+    "valorLiberado": 100772.0,
+    "inicio": "2010-01-06",
+    "fim": "2012-05-31",
+    "objeto": "O projeto pretende apoiar 4 expedicoes a sitios de ocupacao ancestral dos povos Yudja, Kaiabi, Kisedje Panara. Espera-se como resultados o registro de sitios sagrados e miticos, historias relacionadas aos locais e um mapeamento historico dos povos na regiao, o intercambio de informacoes dos velhos p"
+   },
+   {
+    "id": 371431548,
+    "situacao": "PRESTAÇÃO DE CONTAS APROVADA",
+    "orgao": "Fundo Nacional do Meio Ambiente",
+    "valor": 749529.63,
+    "valorLiberado": 749529.63,
+    "inicio": "2014-05-19",
+    "fim": "2016-04-28",
+    "objeto": "o projeto visa contribuir para a formacao educacional e politica de agentes locais jovens que promovam o desenvolvimento socioambiental do Vale do Ribeira, por meio de:1. Capacitacao de agentes locais da Agricultura familiar e de populacoes tradicionais para atuarem no fortalecimento das praticas tr"
+   },
+   {
+    "id": 371442044,
+    "situacao": "ADIMPLENTE",
+    "orgao": "Fundo Nacional de Desenvolvimento da Educação",
+    "valor": 88438.0,
+    "valorLiberado": 88438.0,
+    "inicio": "2004-10-25",
+    "fim": "2005-05-22",
+    "objeto": "CAPACITACAO DE PROFESSORES - MATERIAL DIDATICO"
+   },
+   {
+    "id": 371442108,
+    "situacao": "CONCLUÍDO",
+    "orgao": "Instituto do Patrimônio Histórico e Artístico Nacional",
+    "valor": 79679.0,
+    "valorLiberado": 79679.0,
+    "inicio": "2008-01-15",
+    "fim": "2009-09-30",
+    "objeto": "Objeto: Apoio a documentacao necessaria a continuidade do processo do sistema agricola do  rionegro como Patrimonio Cultural Brasileiro a ser                                                                                    inscrito no Livro dos Saberes e Modos de fazerdo IPHAN"
+   },
+   {
+    "id": 372168623,
+    "situacao": "ADIMPLENTE",
+    "orgao": "Ministério do Desenvolvimento Agrário e Agricultura Familiar - Unidades com vínculo direto",
+    "valor": 174503.54,
+    "valorLiberado": 74251.77,
+    "inicio": "2007-12-28",
+    "fim": "2010-12-05",
+    "objeto": "PROMOCAO DO FORTALECIMENTO INSTITUTCIONAL DAS COMUNIDADES QUILOMBOLAS DO VALE DO RIBEIRA, POR MEIO DA FORMACAO E CAPACITACAO DE LIDERANCAS EQUADROS LOCAIS, VISANDO A MAIOR CAPACIDADE DE ARTICULACAO SOCIAL, AUTONOMIA PARA A ELABORACAO, NEGOCIACAO, IMPLEMENTACAO E GESTAO DOS PROJE-TOS E ATIVIDADES LOC"
+   },
+   {
+    "id": 372227695,
+    "situacao": "NORMAL",
+    "orgao": "Ministério do Turismo - Unidades com vínculo direto",
+    "valor": 492150.92,
+    "valorLiberado": 492150.92,
+    "inicio": "2010-07-16",
+    "fim": "2012-06-30",
+    "objeto": "Apoio a iniciativas de Turismo de Base Comunitario em comunidades quilombolas do Vale do Ribeira."
+   },
+   {
+    "id": 372284400,
+    "situacao": "NORMAL",
+    "orgao": "Instituto do Patrimônio Histórico e Artístico Nacional",
+    "valor": 499927.92,
+    "valorLiberado": 499927.92,
+    "inicio": "2015-03-02",
+    "fim": "2018-12-29",
+    "objeto": "Estudo intercultural descrevendo e conhecendo a diversidade linguistica da Terra Indigena Yanomami a partir de perspectivas internas e externas a comunidade linguistica."
+   },
+   {
+    "id": 374512115,
+    "situacao": "PRESTAÇÃO DE CONTAS APROVADA",
+    "orgao": "Fundo de Defesa de Direitos Difusos",
+    "valor": 291981.5,
+    "valorLiberado": 291981.5,
+    "inicio": "2014-12-12",
+    "fim": "2016-12-12",
+    "objeto": "Apoiar o resgate e conservacao da pratica das rocas tradicionais quilombolas para garantir a seguranca alimentar, a cultura e a diversidade agricola."
+   },
+   {
+    "id": 374571566,
+    "situacao": "PRESTAÇÃO DE CONTAS APROVADA",
+    "orgao": "Fundo de Defesa de Direitos Difusos",
+    "valor": 426231.03,
+    "valorLiberado": 426231.03,
+    "inicio": "2011-05-06",
+    "fim": "2013-11-06",
+    "objeto": "O presente projeto visa promover, de forma participativa, salvaguarda e fomento ao patrimonio cultural de comunidades quilombolas do Vale do Ribeira."
+   },
+   {
+    "id": 374583990,
+    "situacao": "CONCLUÍDO",
+    "orgao": "Ministério do Meio Ambiente e Mudança do Clima - Unidades com vínculo direto",
+    "valor": 180832.37,
+    "valorLiberado": 180832.37,
+    "inicio": "2000-10-31",
+    "fim": "2003-07-31",
+    "objeto": "ELABORACAO DE UM BANCO DE DADOS GEOREFERENCIADO DAS POPULACOES EXTRATIISTAS NA AMAZONIA COM BASE NO MAPEAMENTO DA SITUACAO ATUAL DO AGROEXTRATIVISMO"
+   },
+   {
+    "id": 374596980,
+    "situacao": "CONCLUÍDO",
+    "orgao": "Secretaria Especial de Agricultura Familiar e do Desenvolvimento Agrário",
+    "valor": 80530.0,
+    "valorLiberado": 80530.0,
+    "inicio": "2006-07-17",
+    "fim": "2007-06-30",
+    "objeto": "CONTRIBUIR NA FORMACAO DE NOVOS ARRANJOS INSTITUCIONAIS E O FORTALECIMENTO DA ORGANIZACAO DO AGRICULTORES FAMILIARES PARA AMPLIAR O ACESSO AOS MERCADOS, ESPECIALMENTE AOS PRODUTOS NAO GRANELEIROS NA BACIA DO XINGU NO MT"
+   },
+   {
+    "id": 374600885,
+    "situacao": "CONCLUÍDO",
+    "orgao": "Fundo Nacional do Meio Ambiente",
+    "valor": 496887.0,
+    "valorLiberado": 0.0,
+    "inicio": "2006-12-20",
+    "fim": "2012-05-31",
+    "objeto": "Objeto: Contribuir na melhoria da qualidade ambiental em propriedades rurais, por meio de iniciativas, ações e projetos de recuperação de nas                                                                                    centes e matas ciliares com espécies nativas na bacia hidrográfica do Rio X"
+   },
+   {
+    "id": 374609333,
+    "situacao": "CONCLUÍDO",
+    "orgao": "Ministério do Meio Ambiente e Mudança do Clima - Unidades com vínculo direto",
+    "valor": 84932.0,
+    "valorLiberado": 84932.0,
+    "inicio": "2001-07-26",
+    "fim": "2002-02-28",
+    "objeto": "CAPACITAR ONGS DA RMA NO USO DO ARCLINFO E ARCEXPLORER E ESTABELECER UMA REDE DE TROCA DE INFORMACOES E INCREMENTO DA BASE DE DADOS SOBRE A MATA ATLANTICA PROPORCIONANDO A AMPLIACAO DO MONITORAMENTO NO BIOMA, VISANDO O CONTROLE DOS DESMATAMENTOS"
+   },
+   {
+    "id": 374656109,
+    "situacao": "CONCLUÍDO",
+    "orgao": "Financiadora de Estudos e Projetos",
+    "valor": 318879.3,
+    "valorLiberado": 318879.3,
+    "inicio": "1999-12-15",
+    "fim": "2003-03-30",
+    "objeto": "Convenio aguardando detalhamento das informações. Fonte: LC131."
+   },
+   {
+    "id": 374812525,
+    "situacao": "PRESTAÇÃO DE CONTAS APROVADA COM RESSALVAS",
+    "orgao": "Ministério da Igualdade Racial - Unidades com vínculo direto",
+    "valor": 149246.3,
+    "valorLiberado": 149246.3,
+    "inicio": "2010-12-20",
+    "fim": "2012-04-11",
+    "objeto": "Organizacao e realizacao de uma feira de troca de sementes e um seminario de trocas de conhecimento sobre formas de manejo agroecologicos,  em Eldorado/Sao Paulo, nos dias 29 e 30 de novembro/2010; com a participacao de 16 comunidades quilombolas e representantes de entidades governamentais locais."
+   },
+   {
+    "id": 374822328,
+    "situacao": "NORMAL",
+    "orgao": "Instituto do Patrimônio Histórico e Artístico Nacional",
+    "valor": 220000.0,
+    "valorLiberado": 220000.0,
+    "inicio": "2014-01-01",
+    "fim": "2016-02-15",
+    "objeto": "Objetivo GeralDar continuidade a iniciativa de construcao e consolidacao de um programa binacional para documentacao e salvaguarda do sistema de lugares sagrados dos povos indigenas do Noroeste Amazonico, com foco na bacia do rio Negro. O objetivo mais amplo para a implementacao de um programa desta"
+   },
+   {
+    "id": 376010988,
+    "situacao": "CONCLUÍDO",
+    "orgao": "Fundação Nacional dos Povos Indígenas",
+    "valor": 12370.0,
+    "valorLiberado": 12370.0,
+    "inicio": "1999-08-10",
+    "fim": "1999-12-31",
+    "objeto": "APOIAR A REALIZACAO DE ETAPA DE CURSO DE FORMACAO DE PRODESSORES INDI-GENAS PARA O MAGISTERIO, ORGANIZADO COM A FINALIDADE DE PROPORCIONAR AFORMACAO DE 50 PROFESSORES INDIGENAS, INDICADOS ENTRE OS   INTEGRANTESDAS ETNIAS XINGUANAS, TORNANDO-OS APTOS A EXERCEREM ATIVIDADES  DOCEN-TES DOS DOIS PRIMEIR"
+   },
+   {
+    "id": 376171308,
+    "situacao": "CONCLUÍDO",
+    "orgao": "Ministério dos Direitos Humanos e Cidadania - Unidades com vínculo direto",
+    "valor": 89813.85,
+    "valorLiberado": 89813.85,
+    "inicio": "2006-12-20",
+    "fim": "2008-06-30",
+    "objeto": "Objeto: Convênio  a  ser firmado entre a SPDDH/SEDH/PR e o Instituto Sócio Ambiental,  visandoa execução do projeto: \"Cidadania Quilombola no                                                                                    Vale do Ribeira\", conforme Plano de Trabalho."
+   },
+   {
+    "id": 376171372,
+    "situacao": "CONCLUÍDO",
+    "orgao": "Fundo Nacional de Desenvolvimento Científico e Tecnológico",
+    "valor": 25000.0,
+    "valorLiberado": 25000.0,
+    "inicio": "1999-10-21",
+    "fim": "2000-04-30",
+    "objeto": "PRODUTO: ASE/FNDCT-APOIO A SEMINARIO E EVENTOS"
+   }
+  ],
+  "Imazon": [
+   {
+    "id": 367303205,
+    "situacao": "CONCLUÍDO",
+    "orgao": "Ministério da Ciência, Tecnologia e Inovação - Unidades com vínculo direto",
+    "valor": 306108.75,
+    "valorLiberado": 306108.75,
+    "inicio": "1996-07-16",
+    "fim": "2000-02-28",
+    "objeto": "GERACAO DE UMA BASE DE INFORMACOES_PARA UTILIZACAO SUSTENTAVEL DOS    REECURSOS FLORESTAIS NO ESTADO DO PARA."
+   },
+   {
+    "id": 367338918,
+    "situacao": "CONCLUÍDO",
+    "orgao": "Financiadora de Estudos e Projetos",
+    "valor": 257345.13,
+    "valorLiberado": 257345.13,
+    "inicio": "1999-12-15",
+    "fim": "2002-12-30",
+    "objeto": "CCE/PPG7."
+   },
+   {
+    "id": 372376367,
+    "situacao": "CONCLUÍDO",
+    "orgao": "Ministério do Meio Ambiente e Mudança do Clima - Unidades com vínculo direto",
+    "valor": 154198.0,
+    "valorLiberado": 154198.0,
+    "inicio": "2002-08-21",
+    "fim": "2003-12-31",
+    "objeto": "PROJETO DE ESTUDO E PESQUISA SOBRE O MANEJO FLORESTAL SUSTENTAVEL DE MOGNO, UMA INICIATIVA PILOTO NO ESTADO DO ACRE"
+   }
+  ],
+  "IPAM": [
+   {
+    "id": 354549906,
+    "situacao": "CONCLUÍDO",
+    "orgao": "Instituto Nacional de Colonização e Reforma Agrária",
+    "valor": 2722716.0,
+    "valorLiberado": 0.0,
+    "inicio": "2010-01-08",
+    "fim": "2010-10-08",
+    "objeto": "Objeto: Convenio entre o Instituto de PesquisaAmbiental da Amazonia e o INCRA visando a elaboracao  e aprovacao  de Planos de Utilizacao   e               Projetos Basicos de Licenciamento Ambiental pa-ra 18 Projetos de Assentamentos Agro extrativistas de Varzea do Baixo Amazonas, no   municipio    "
+   },
+   {
+    "id": 363772101,
+    "situacao": "CONCLUÍDO",
+    "orgao": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis",
+    "valor": 213572.0,
+    "valorLiberado": 213572.0,
+    "inicio": "2002-08-12",
+    "fim": "2005-02-28",
+    "objeto": "Convenio aguardando detalhamento das informações. Fonte: LC131."
+   },
+   {
+    "id": 363832069,
+    "situacao": "CONCLUÍDO",
+    "orgao": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis",
+    "valor": 101367.0,
+    "valorLiberado": 0.0,
+    "inicio": "2001-07-24",
+    "fim": "2002-05-31",
+    "objeto": "IMPLEMENTACAO DE UM PROGRAMA DE PREVENCAO E CONTROLE DE QUEIMADAS ACI-DENTAIS NAS COMUNIDADES DE FLORESTA NACIONAL DO TAPAJOS E IMPLANTACAO DE UMA LINHA DE PESQUISA COMPLEMENTAR VISANDO DESENVOLVER UMA METODOLOGIA PILOTO DE PREVENCAO PARA POPULACOES RESIDENTES EM AREAS PROTEGIDASDENTRO DAS ACOES DO "
+   },
+   {
+    "id": 363841740,
+    "situacao": "PRESTAÇÃO DE CONTAS APROVADA",
+    "orgao": "Fundo de Defesa de Direitos Difusos",
+    "valor": 434600.0,
+    "valorLiberado": 434600.0,
+    "inicio": "2011-05-27",
+    "fim": "2013-01-31",
+    "objeto": "O projeto objetiva o fortalecimento do Comercio Ribeirinho Solidario por meio da ampliacao da iniciativa da ASPROC de implementacao das Cantinas Comunitarias ou Entrepostos de Comercializacao."
+   },
+   {
+    "id": 364310112,
+    "situacao": "CONCLUÍDO",
+    "orgao": "Ministério do Meio Ambiente e Mudança do Clima - Unidades com vínculo direto",
+    "valor": 157400.0,
+    "valorLiberado": 157400.0,
+    "inicio": "2000-12-19",
+    "fim": "2002-09-30",
+    "objeto": "ELABORACAO DE PROPOSTA TECNICA PARA FORMULACAO DE PROGRAMA DE RECUPERACAO DE AREAS ALTERADAS NA AMAZONIA, TOMANDO POR BASE AS  EXPERICENCIASREGIONAIS E A PARTICIPACAO DO PODER PUBLICO, DE ENTIDADES PRIVADAS   EDE COMUNIDADES LOCAIS."
+   },
+   {
+    "id": 364424928,
+    "situacao": "NORMAL",
+    "orgao": "Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome - Unidades com vínculo direto",
+    "valor": 2865007.66,
+    "valorLiberado": 2865007.66,
+    "inicio": "2012-12-31",
+    "fim": "2017-01-26",
+    "objeto": "O presente projeto visa viabilizar a implementacao de sistemas de captacao, armazenamento e tratamento de agua para 290 familias de pequenos produtores familiares dos Territorios da Cidadania da Transamazonica, BR 163 e Baixo Amazonas, no oeste do Para, regiao Norte. Espera-se, assim, melhorar a sau"
+   },
+   {
+    "id": 370021351,
+    "situacao": "ADIMPLENTE",
+    "orgao": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis",
+    "valor": 9000.0,
+    "valorLiberado": 0.0,
+    "inicio": "2001-12-29",
+    "fim": "2002-02-28",
+    "objeto": "A EXECUCAO DE PROJETO DE PESQUISA COM LEVANTAMENTO E ANALISE DE DADOS SOBRE A SITUACAO DA AMAZONIA."
+   },
+   {
+    "id": 375337581,
+    "situacao": "CONCLUÍDO",
+    "orgao": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis",
+    "valor": 18000.0,
+    "valorLiberado": 18000.0,
+    "inicio": "2001-12-29",
+    "fim": "2002-09-30",
+    "objeto": "VISOES PERSPCTIVAS FUTURAS/DESAFIOS/OPROTUNIDADES PARA A AMAZONIA"
+   },
+   {
+    "id": 376534764,
+    "situacao": "CONCLUÍDO",
+    "orgao": "Ministério do Meio Ambiente e Mudança do Clima - Unidades com vínculo direto",
+    "valor": 500052.4,
+    "valorLiberado": 499942.96,
+    "inicio": "2002-07-04",
+    "fim": "2003-06-30",
+    "objeto": "PROJETO DE CONSOLIDACAO DO PROAMBIENTE"
+   },
+   {
+    "id": 376672620,
+    "situacao": "CONCLUÍDO",
+    "orgao": "Secretaria Especial de Agricultura Familiar e do Desenvolvimento Agrário",
+    "valor": 450000.0,
+    "valorLiberado": 450000.0,
+    "inicio": "2002-09-05",
+    "fim": "2003-11-30",
+    "objeto": "CAPACITACAO EM AGROECOLOGIA E ATER PARTICIPATIVA DOS POLOS  PIONEIROS DO PROAMBIENTE DA AMAZONIA."
+   }
+  ],
+  "IEB": [
+   {
+    "id": 354971287,
+    "situacao": "NORMAL",
+    "orgao": "Fundo Nacional Antidrogas",
+    "valor": 250000.0,
+    "valorLiberado": 250000.0,
+    "inicio": "2024-07-02",
+    "fim": "2025-08-18",
+    "objeto": "O objeto da acao visa ao fortalecimento de redes de juventudes quilombolas no estado do Para. O objetivo geral e contribuir para a atuacao dessas redes em defesa do direito ao territorio tradicional frente aos fatores de vulnerabilidade racial no contexto da Politica Nacional sobre Drogas, tendo em "
+   },
+   {
+    "id": 362541386,
+    "situacao": "NORMAL",
+    "orgao": "Instituto do Patrimônio Histórico e Artístico Nacional",
+    "valor": 455000.0,
+    "valorLiberado": 455000.0,
+    "inicio": "2022-08-16",
+    "fim": "2025-02-28",
+    "objeto": "Processo de instrucao tecnica para o registro do Oficio de Raizeiras e Raizeiros do Cerrado como Patrimonio Cultural Imaterial do Brasil."
+   },
+   {
+    "id": 366994021,
+    "situacao": "EM EXECUÇÃO",
+    "orgao": "Ministério do Meio Ambiente e Mudança do Clima - Unidades com vínculo direto",
+    "valor": 2687050.0,
+    "valorLiberado": 2629700.0,
+    "inicio": "2024-12-26",
+    "fim": "2026-12-26",
+    "objeto": "Apoio a administracao publica federal para a elaboracao do Plano Nacional de Desenvolvimento Sustentavel dos Povos e Comunidades Tradicionais - PDPCT, por meio de Plano de Trabalho a ser coordenado e supervisionado pela Secretaria Nacional dos Povos e Comunidades Tradicionais e Desenvolvimento Rural"
+   },
+   {
+    "id": 367015073,
+    "situacao": "PRESTAÇÃO DE CONTAS EM ANÁLISE",
+    "orgao": "Serviço Florestal Brasileiro",
+    "valor": 372000.0,
+    "valorLiberado": 322000.0,
+    "inicio": "2024-12-12",
+    "fim": "2026-02-28",
+    "objeto": "Objetivo Geral: Desenvolver atividades de levantamento e caracterizacao de iniciativas de bioeconomia florestal, estimativa de potencial da atividade e realizacao de um seminario acerca do fomento ao manejo florestal comunitario e familiar de uso multiplo, incluindo os servicos ambientais na Amazoni"
+   },
+   {
+    "id": 374443443,
+    "situacao": "EM EXECUÇÃO",
+    "orgao": "Ministério do Meio Ambiente e Mudança do Clima - Unidades com vínculo direto",
+    "valor": 1867542.0,
+    "valorLiberado": 1867542.0,
+    "inicio": "2023-12-29",
+    "fim": "2026-12-29",
+    "objeto": "Implementar o Fundo Raizes do Cerrado e Pantanal junto a organizacoes comunitarias visando a inclusao socioprodutiva, a gestao territorial e o fortalecimento institucional dessas organizacoes."
+   }
+  ],
+  "CI-Brasil": [
+   {
+    "id": 355020628,
+    "situacao": "CONCLUÍDO",
+    "orgao": "Conselho Nacional de Desenvolvimento Científico e Tecnológico",
+    "valor": 80000.0,
+    "valorLiberado": 80000.0,
+    "inicio": "2001-12-28",
+    "fim": "2002-10-31",
+    "objeto": "CONSTITUI OBJETO DO PRESENTE CONVÊNIO A EXECUÇÃO DO SUBPROJETO- \"JALAPÃO: O USO DOS RECURSOS NATURAIS\" PARTE INTEGRANTE DO PROJETO DE CONSERVAÇÃO E UTILIZAÇÃO SUSTENTÁVEL DA DIVERSIDADE BIOLÓGICA BRASILEIRA- PROBIO. DE ACORDO COM A DESCRIÇÃO CONTIDA NO ANEXO DO PLANO DE TRABALHO, ELABORADO COM BASE "
+   },
+   {
+    "id": 355228439,
+    "situacao": "NORMAL",
+    "orgao": "Ministério da Pesca e Aquicultura - Unidades com vínculo direto",
+    "valor": 331602.14,
+    "valorLiberado": 155513.52,
+    "inicio": "2009-12-22",
+    "fim": "2012-12-31",
+    "objeto": "Monitoramento Pesqueiro Participativo nas Reservas Extrativistas Marinhas do Corumbau, de Canavieiras e de Cassuruba, e na Zona de Amortecimento do Parque Nacional Marinho dos Abrolhos, Bahia."
+   },
+   {
+    "id": 369934763,
+    "situacao": "CONCLUÍDO",
+    "orgao": "Conselho Nacional de Desenvolvimento Científico e Tecnológico",
+    "valor": 140500.0,
+    "valorLiberado": 140500.0,
+    "inicio": "2001-10-31",
+    "fim": "2003-01-31",
+    "objeto": "REVISãO DA LISTA OFICIAL DAS ESPéCIES DA FAUNA BRASILEIRA AMEAçADAS DE EXTINçãO"
+   },
+   {
+    "id": 369944235,
+    "situacao": "CONCLUÍDO",
+    "orgao": "Conselho Nacional de Desenvolvimento Científico e Tecnológico",
+    "valor": 78863.0,
+    "valorLiberado": 78863.0,
+    "inicio": "2001-12-28",
+    "fim": "2002-09-28",
+    "objeto": "CONSERVAçãO DA BIODIVERSIDADE DO RECIFE DAS TIMBEBAS - PARNAM ABROLHOS"
+   },
+   {
+    "id": 374486001,
+    "situacao": "CONCLUÍDO",
+    "orgao": "Conselho Nacional de Desenvolvimento Científico e Tecnológico",
+    "valor": 385771.31,
+    "valorLiberado": 308779.51,
+    "inicio": "2002-08-26",
+    "fim": "2005-06-30",
+    "objeto": "INVENTÁRIO BIOLÓGICO NOS VALES DOS RIOS JEQUITINHONHA E MUCURI NOS ES-TADOS DE MG E BAHIA - ,PARTE INTEGRANTE  DO PROJETO DE CONSERVAçãO  E UTILIZAçãO SUSTENTáVEL DA DIVERSIDADE BIOLóGICA BRASILEIRA - PROBIO\""
+   },
+   {
+    "id": 374891694,
+    "situacao": "CONCLUÍDO",
+    "orgao": "Conselho Nacional de Desenvolvimento Científico e Tecnológico",
+    "valor": 303750.0,
+    "valorLiberado": 291346.51,
+    "inicio": "1998-07-28",
+    "fim": "2001-12-31",
+    "objeto": "AVALIACAO E IDENTIFICACAO DE ACOES PRIORITARIAS PARA CONSERVACAO DO   BIOMA FLORESTA ATLANTICA E CAMPOS SULINOS."
+   }
+  ]
+ }
+}
