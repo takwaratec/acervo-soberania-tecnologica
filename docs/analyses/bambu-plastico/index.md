@@ -18,7 +18,8 @@ assunto vivia como tópico da peça de orientação ao decreto e como porta `P2`
 > `em-revisao-documental`. O ponto de partida é o que a frente `BAMBU-POLITICA` já publicou — a porta P2
 > ([`../mercado-e-atores/plastico-de-bambu-p2.md`](../mercado-e-atores/plastico-de-bambu-p2.md), revisão de
 > 15/12/2026) e a seção «Plástico de bambu, o que a fonte aberta fecha» da peça de orientação ao decreto
-> (versão 3, 16/12/2026) —, lido como evidência herdada e reconferido contra a fonte primária.
+> (versão 3, 16/12/2026) —, lido como evidência herdada e medido contra as capturas do lote de abertura
+> ([`CUSTODIA_P2_20261223.md`](CUSTODIA_P2_20261223.md)).
 
 ## Fontes custodiadas e fichas (lote de abertura, 23/12/2026)
 
