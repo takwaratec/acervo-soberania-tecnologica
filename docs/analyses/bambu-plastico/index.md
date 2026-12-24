@@ -23,7 +23,7 @@ assunto vivia como tópico da peça de orientação ao decreto e como porta `P2`
 
 ## Fontes custodiadas e fichas (lote de abertura + aprofundamento, 23/12/2026)
 
-Custódia: [`CUSTODIA_P2_20261223.md`](CUSTODIA_P2_20261223.md) — 26 arquivos capturados (15 fontes P2 + 7 de aprofundamento), sha256 26/26 (27 linhas no manifesto, com o registro).
+Custódia: [`CUSTODIA_P2_20261223.md`](CUSTODIA_P2_20261223.md) — 26 arquivos capturados (15 fontes P2 + 7 de aprofundamento), sha256 26/26 (27 linhas no manifesto do diretório de custódia privada, com o registro).
 
 | ficha | fonte | o que fixa |
 |---|---|---|
