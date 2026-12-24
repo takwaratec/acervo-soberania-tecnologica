@@ -75,5 +75,9 @@ Aplicadas na mesma branch:
   as duas seguintes passaram a 10 e 11.
 - **CNPJ do INBAMBU fora da narrativa científica**: removido do estado da arte, da LEITURA, das
   referências e da peça do Almanakê; a informação fica na seção 7 da NOTA_R3 (registro institucional).
-- **WBO**: investigação curricular segue pendente de materiais; nenhum documento novo de avaliação
-  ou rubrica foi localizado nesta rodada.
+- **WBO**: consulta de 23/12/2026 à página pública do certificado (3 categorias de acreditação —
+  facilitador US$ 100, instituição de formação US$ 300, instituição acadêmica US$ 500 — e US$ 5 por
+  certificado de aluno, com número de série verificável); sem currículo ou padrão de competências por
+  área. Anúncio do curso de Sumatra (6–11/04/2026) nomeia facilitação de Munir Vahanvati e Gilbert
+  Anton Murrer e palestra de Jörg Stamm; a página do workshop confirma edições em 2025 e 2026 e
+  anuncia 2027 (19–24/04). Materiais, rubricas e provas de avaliação seguem pendentes.
