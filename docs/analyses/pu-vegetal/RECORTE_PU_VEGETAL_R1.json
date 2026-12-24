@@ -19,7 +19,7 @@
   "artefatos_internos": 6,
   "fichas_com_pdf_custodiado": 36,
   "fichas_sem_pdf_custodiado": 0,
-  "pdf_com_drive": 0,
+  "pdf_com_drive": 36,
   "paginas_de_pdf": 1981,
   "paginas_sem_texto": 28,
   "fichas_sem_ancora_de_pagina": 21,
@@ -30,7 +30,8 @@
   "hash_declarado_confere": 7,
   "hash_declarado_nao_confere": 0,
   "schema_longo": 24,
-  "schema_curto": 12
+  "schema_curto": 12,
+  "pdf_com_drive_nota": "conferido por rclone hashsum sha256 em 2026-12-24: 36 nome presente no Drive; 35 conferem com o pdf_sha256 do recorte e 1 (marinho) era o recorte desatualizado, agora corrigido para o mesmo sha do Drive"
  },
  "reconciliacao": {
   "origem": "Release 1 (frente PU-COMP-BIO-R1 + vertente lignoceluloses e construcao civil); frente reivindicada e renomeada PU-VEGETAL em 2026-12-16 (PR #329, main b0d31faf).",
