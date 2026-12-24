@@ -32,6 +32,9 @@ assistencia_documental: "agente de IA, sujeito a revisao humana"
 > em módulo e resistência) e o painel perde carga em 100 % RH. O achado é sobre o filme de PU e o
 > painel, não sobre colmo natural revestido: a fonte custodiada já está no lote de 254 PDFs do
 > periódico *Advances in Bamboo Science*; a ficha nasce da varredura de 24/12/2026.
+> **Correção de leitura (24/12/2026, auditoria interna Teco):** a versão anterior desta ficha dizia
+> "pele de alumínio de 1,5 mm". O artigo diz **0,4 mm** para as chapas de alumínio 3105-O (p. 2); os
+> 1,5 mm são da camada de adesivo de PU (p. 3). Corrigido na seção 5.
 
 ## 1. Dados gerais
 
@@ -69,7 +72,9 @@ acelera tanto a degradação do bambu quanto a do adesivo, com efeitos distintos
 
 ## 5. Metodologia
 
-- **Painéis:** pele de alumínio 3105-O de 1,5 mm; núcleo de anéis de bambu (*Bambusa tuldoides*)
+- **Painéis:** pele de alumínio 3105-O de 0,4 mm ("The sandwich structures utilised 0.4 mm thick
+  aluminium sheets (3105-O) as facing materials", p. 2); a camada de adesivo de PU de 1,5 mm (`with a
+  thickness of 1.5 mm`, p. 3); núcleo de anéis de bambu (*Bambusa tuldoides*)
   em configuração compactada ou espaçada; adesivo PU de mamona da Imperveg (A:B 1:1,2 em massa);
   cura de 14 dias a 23 °C e 55 % RH; espessura final ~15 mm; 17 anéis (espaçado) e 23 (compactado)
   determinam a área de contato (p. 3 e 10).
