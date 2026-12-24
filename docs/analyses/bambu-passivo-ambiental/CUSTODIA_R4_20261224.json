@@ -1,0 +1,51 @@
+{
+ "lote": "R4_20261224",
+ "frente": "BAMBU-PASSIVO-AMBIENTAL",
+ "data": "2026-12-24",
+ "objetivo": "valorizacao responsavel de residuos de bambu preservado em compositos com PU vegetal — fontes prioritarias P01-P04",
+ "itens": [
+  {
+   "id": "V01",
+   "arquivo": "V01_bertolini-2011-usp-mestrado-ccb-pinus-particulas.pdf",
+   "bytes": 5415612,
+   "sha256": "5c3def2a83f3fb3c074019ba4651727a50b54c7bb58b979d0882945c976273c4",
+   "paginas_pdf": 129,
+   "url_origem": "https://teses.usp.br/teses/disponiveis/88/88131/tde-26042011-121731/publico/MariliaBertolini_final.pdf",
+   "rota": "download direto (portal institucional/revista)",
+   "estado": "custodiado"
+  },
+  {
+   "id": "V02",
+   "arquivo": "V02_bertolini-et-al-2014-rev-arvore-cca-pinus-paineis.pdf",
+   "bytes": 360121,
+   "sha256": "eb2449c1bd1360f097061664bfbf24c7902c5ef53997a0b238eb949b8d1422c1",
+   "paginas_pdf": 8,
+   "url_origem": "https://www.scielo.br/pdf/rarv/v38n2/14.pdf",
+   "rota": "download direto (portal institucional/revista)",
+   "estado": "custodiado"
+  },
+  {
+   "id": "V03",
+   "arquivo": "V03_zaia-et-al-2015-bioresources-bambu-particulas-laminas.pdf",
+   "bytes": 364978,
+   "sha256": "531585d9836a4a453332a33885c7898e39625f7140139e80aa65806a61c8a85f",
+   "paginas_pdf": 10,
+   "url_origem": "https://bioresources.cnr.ncsu.edu/wp-content/uploads/2016/06/BioRes_10_1_1424_Zaia_BMLNA_Prod_Particleboard_Reinf_Bamboo.pdf",
+   "rota": "download direto (portal institucional/revista)",
+   "estado": "custodiado"
+  },
+  {
+   "id": "V04",
+   "arquivo": "V04_lopes-et-al-2021-jmrt-fibra-residuo-osb.pdf",
+   "bytes": 2191843,
+   "sha256": "74634b482f3a439260774d43d62939c3fbc25ffd90152b55e1f0eccc48415f01",
+   "paginas_pdf": 8,
+   "url_origem": "https://bibliotecadigital.udea.edu.co/server/api/core/bitstreams/b42d2eca-d746-43a4-acdc-9032ee9ea729/content",
+   "rota": "download direto (portal institucional/revista)",
+   "estado": "custodiado"
+  }
+ ],
+ "total_registros": 4,
+ "novos": 4,
+ "reaproveitados": 0
+}

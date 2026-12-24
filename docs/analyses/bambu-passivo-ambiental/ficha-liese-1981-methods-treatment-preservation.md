@@ -14,7 +14,7 @@ estado_documental: em-revisao-documental
 homologacao_automatica: false
 versao: 1
 data_revisao: 2026-12-23
-responsavel_curadoria: Fabio F. Resck
+responsavel_curadoria: Fabio Takwara
 assistencia_documental: "agente de IA, sujeito a revisao humana"
 gaveta: bambu-passivo-ambiental
 frente: BAMBU-PASSIVO-AMBIENTAL
@@ -194,7 +194,7 @@ institucional) e O (sem aviso específico de destinação de resíduos).
 
 ## Autoria, assistência e responsabilidade
 
-Curadoria assinada por Fábio F. Resck. A IA localizou a edição custodiada, leu a extração página a página
+Curadoria assinada por Fabio Takwara. A IA localizou a edição custodiada, leu a extração página a página
 (3 páginas do artigo), estruturou a ficha, transcreveu as citações literais e conferiu cada locator contra o
 marcador de página da extração. A seleção interpretativa, a perspectiva e a responsabilidade pela versão
 publicada permanecem com o autor. Nenhuma homologação foi dada.

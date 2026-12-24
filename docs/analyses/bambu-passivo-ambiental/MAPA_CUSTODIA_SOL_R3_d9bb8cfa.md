@@ -6,7 +6,7 @@ titulo: "Mapa de custódia privada para o auditor (Sol) — rodada R3"
 tipo_documental: indice
 estado_documental: em-revisao-documental
 homologacao_automatica: false
-responsavel_curadoria: Fabio F. Resck
+responsavel_curadoria: Fabio Takwara
 assistencia_documental: agente de IA, sujeito a revisao humana
 versao: 1
 data_revisao: 2026-12-24

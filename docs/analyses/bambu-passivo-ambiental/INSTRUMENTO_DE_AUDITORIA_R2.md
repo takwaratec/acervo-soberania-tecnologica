@@ -7,8 +7,8 @@ tipo_documental: instrumento-de-pesquisa
 estado_documental: em-revisao-documental
 manifest_id: BAMBU-PASSIVO-AMBIENTAL-AUDITORIA-EXTERNA-20261223-R2
 auditor_destinatario: Sol (auditor externo)
-responsavel: Fabio F. Resck
-responsavel_curadoria: Fabio F. Resck
+responsavel: Fabio Takwara
+responsavel_curadoria: Fabio Takwara
 assistencia_documental: agente de IA, sujeito a revisao humana
 data_revisao: 2026-12-23
 instrumento_anterior: "INSTRUMENTO_DE_AUDITORIA.md (R1, alvo 1acb0ce2; SUPERSEDIDA por este)"

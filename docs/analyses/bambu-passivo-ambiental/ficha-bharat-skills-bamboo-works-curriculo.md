@@ -15,7 +15,7 @@ estado_documental: em-revisao-documental
 homologacao_automatica: false
 versao: 1
 data_revisao: 2026-12-23
-responsavel_curadoria: Fabio F. Resck
+responsavel_curadoria: Fabio Takwara
 assistencia_documental: "agente de IA, sujeito a revisao humana"
 gaveta: bambu-passivo-ambiental
 frente: BAMBU-PASSIVO-AMBIENTAL
@@ -119,6 +119,6 @@ Entrada **D19** da matriz do lote 0; continuidade E/P. É o exemplo mais claro, 
 
 ## Autoria, assistência e responsabilidade
 
-Curadoria assinada por Fábio F. Resck. A IA leu a extração, estruturou a ficha, transcreveu as citações
+Curadoria assinada por Fabio Takwara. A IA leu a extração, estruturou a ficha, transcreveu as citações
 e conferiu o locator de cada uma contra a extração. A seleção interpretativa, a perspectiva e a
 responsabilidade pela versão publicada permanecem com o autor. Nenhuma homologação foi dada.

@@ -7,7 +7,7 @@ frente: BAMBU-PASSIVO-AMBIENTAL
 estado_documental: em-revisao-documental
 versao: 1
 data_revisao: 2026-12-23
-responsavel_curadoria: Fabio F. Resck
+responsavel_curadoria: Fabio Takwara
 assistencia_documental: "agente de IA, sujeito a revisao humana"
 objeto: "transmissão do conhecimento sobre os passivos químicos da preservação do bambu — resíduos, toxicidade e exposição, perdas, efluentes, beneficiamento, lixiviação, pós-uso, ciclo de vida, recuperação e destinação, infraestrutura, responsabilização, custos, currículos e certificações — de Walter Liese ao presente, com prioridade às obras que influenciam pequenos produtores e comunidades rurais"
 frente_relacionada: BAMBU-TRATAMENTO
@@ -110,3 +110,12 @@ o estado documental de todos os arquivos é em-revisão-documental.
 A matriz desta gaveta distingue formulação, agente, concentração, massa, condições de uso e país;
 trata evidência de ausência em uma página como ausência na página examinada, nunca no curso ou na
 obra inteira; e não converte recomendação histórica de destinação em procedimento contemporâneo.
+
+## Lote de valorização (2026-12-24)
+
+Novo lote R4 (`CUSTODIA_R4_20261224.json`): P01–P04 custodiados e fichados —
+Bertolini (2011, USP/CCB em Pinus), Bertolini et al. (2014, CCA), Zaia et al. (2015, bambu sem
+preservante) e Lopes et al. (2021, fibra residual de bambu/OSB). Quadro comparativo em
+`QUADRO_COMPARATIVO_VALORIZACAO_PU_VEGETAL_20261224.csv`; pendências complementares em
+`PENDENCIAS_VALORIZACAO_20261224.json`. A hipótese de valorização (PU vegetal) entra no estado da
+arte e na LEITURA (seção 11) como hipótese autoral em investigação, não como solução.

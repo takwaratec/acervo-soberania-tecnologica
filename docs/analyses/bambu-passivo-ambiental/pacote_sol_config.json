@@ -1,9 +1,9 @@
 {
  "frente": "bambu-passivo-ambiental",
  "pasta": "docs/analyses/bambu-passivo-ambiental",
- "manifest_id": "BAMBU-PASSIVO-AMBIENTAL-AUDITORIA-EXTERNA-20261223-R3",
+ "manifest_id": "BAMBU-PASSIVO-AMBIENTAL-AUDITORIA-EXTERNA-20261223-R4",
  "autoridade": "FABIO (soberano) — pedido de preparar o pacote de auditoria externa (Sol) em 2026-12-23",
- "alvo_branch": "hermes/bambu-passivo-ambiental-r5-20261224",
+ "alvo_branch": "hermes/bambu-passivo-valorizacao-r1-20261224",
  "aviso_de_leitura": "Este arquivo descreve o alvo_commit e vale apenas para ele; o nome do arquivo carrega o alvo por isso. O manifesto NAO existe dentro do proprio alvo_commit: foi publicado depois, no commit de empacotamento. Localize-o por `git log --all --format=%h -- docs/analyses/bambu-passivo-ambiental/AUDITORIA_SOL_BAMBU-PASSIVO-AMBIENTAL_MANIFEST_R1_<alvo>.json`. Nao ha ponteiro em ops/command-center/auditoria-atual/: a entrada do pacote e este manifesto, ao lado da resposta de hashes e do indice SELOS.md da gaveta.",
  "o_que_esta_auditoria_e": "CONTEUDO e FIDELIDADE A FONTE do estado da arte em prosa, das fichas da frente e da edicao de leitura em HTML. Nao e auditoria de runtime, de codigo, de governanca ou de autoridade. Os PDFs primarios sao de terceiros e nao estao no repositorio publico: estao em custodia privada, com sha256 declarado.",
  "pedido_do_soberano": "O soberano pediu, em 2026-12-23, o pacote de auditoria externa (Sol) da frente BAMBU-PASSIVO-AMBIENTAL, sobre o passivo quimico e a responsabilidade ambiental da preservacao do bambu.",
@@ -285,6 +285,54 @@
    "no_repositorio": false,
    "caminho_privado": "_privado/fontes-documentais/bambu-passivo-ambiental-20261223/R3_20261223/LIESE_2019_A-Glimpse-on-65-Years_MRP11_62-68.pdf",
    "sha256": "9a0f0e9b8f34e8988f22f5b6e38ea7b15f766675d42e6110ac005e27ab866442"
+  },
+  {
+   "path": "docs/analyses/bambu-passivo-ambiental/ficha-bertolini-2011-ccb-pinus-particulas.md",
+   "papel": "ficha — Bertolini (2011), CCB em Pinus com PU de mamona",
+   "no_repositorio": true
+  },
+  {
+   "path": "docs/analyses/bambu-passivo-ambiental/ficha-bertolini-2014-cca-pinus-paineis.md",
+   "papel": "ficha — Bertolini et al. (2014), CCA em paineis com PU de mamona",
+   "no_repositorio": true
+  },
+  {
+   "path": "docs/analyses/bambu-passivo-ambiental/ficha-zaia-2015-bambu-particulas-laminas.md",
+   "papel": "ficha — Zaia et al. (2015), paineis de bambu com PU de mamona",
+   "no_repositorio": true
+  },
+  {
+   "path": "docs/analyses/bambu-passivo-ambiental/ficha-lopes-2021-fibra-residuo-osb.md",
+   "papel": "ficha — Lopes et al. (2021), fibra residual de bambu x OSB",
+   "no_repositorio": true
+  },
+  {
+   "path": "docs/analyses/bambu-passivo-ambiental/ficha-bertolini-2011-ccb-pinus-particulas.md",
+   "papel": "__PDF__",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/bambu-passivo-ambiental-20261223/R4_20261224/V01_bertolini-2011-usp-mestrado-ccb-pinus-particulas.pdf",
+   "sha256": "5c3def2a83f3fb3c074019ba4651727a50b54c7bb58b979d0882945c976273c4"
+  },
+  {
+   "path": "docs/analyses/bambu-passivo-ambiental/ficha-bertolini-2014-cca-pinus-paineis.md",
+   "papel": "__PDF__",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/bambu-passivo-ambiental-20261223/R4_20261224/V02_bertolini-et-al-2014-rev-arvore-cca-pinus-paineis.pdf",
+   "sha256": "eb2449c1bd1360f097061664bfbf24c7902c5ef53997a0b238eb949b8d1422c1"
+  },
+  {
+   "path": "docs/analyses/bambu-passivo-ambiental/ficha-zaia-2015-bambu-particulas-laminas.md",
+   "papel": "__PDF__",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/bambu-passivo-ambiental-20261223/R4_20261224/V03_zaia-et-al-2015-bioresources-bambu-particulas-laminas.pdf",
+   "sha256": "531585d9836a4a453332a33885c7898e39625f7140139e80aa65806a61c8a85f"
+  },
+  {
+   "path": "docs/analyses/bambu-passivo-ambiental/ficha-lopes-2021-fibra-residuo-osb.md",
+   "papel": "__PDF__",
+   "no_repositorio": false,
+   "caminho_privado": "_privado/fontes-documentais/bambu-passivo-ambiental-20261223/R4_20261224/V04_lopes-et-al-2021-jmrt-fibra-residuo-osb.pdf",
+   "sha256": "74634b482f3a439260774d43d62939c3fbc25ffd90152b55e1f0eccc48415f01"
   }
  ],
  "registros": [
@@ -341,6 +389,11 @@
     "id": "F9",
     "status": "corrigido",
     "descricao": "A ficha do manual localizava A5.4.2 na p.60 (impressa); esta na p.59 (PDF p.70 igual a p.59). Corrigido no texto e na tabela da ficha."
+   },
+   {
+    "id": "F10",
+    "status": "corrigido",
+    "descricao": "A curadoria estava atribuida como 'Fabio F. Resck' em fichas e textos; corrigida para Fabio Takwara em toda a gaveta (commit 5f582296)."
    }
   ]
  }

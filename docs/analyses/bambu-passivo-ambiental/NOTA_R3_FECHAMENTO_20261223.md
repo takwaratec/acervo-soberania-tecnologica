@@ -7,7 +7,7 @@ gaveta: bambu-passivo-ambiental
 estado_documental: em-revisao-documental
 homologacao_automatica: false
 data: 2026-12-23
-responsavel_curadoria: Fabio F. Resck
+responsavel_curadoria: Fabio Takwara
 assistencia_documental: "agente de IA, sujeito a revisao humana; passagens lidas nos PDFs custodiados"
 ---
 

@@ -8,7 +8,7 @@ frente: BAMBU-PASSIVO-AMBIENTAL
 estado_documental: em-revisao-documental
 versao: 2
 data_revisao: 2026-12-23
-responsavel_curadoria: Fabio F. Resck
+responsavel_curadoria: Fabio Takwara
 assistencia_documental: "redação candidata com assistência de IA; revisão e conferência documental pendentes"
 base: "PR 471, fichas e matriz dos lotes 0–1, referências históricas e documentos públicos suplementares"
 ---
@@ -153,6 +153,26 @@ A Bamboo U deve ser tratada separadamente: sua ementa online expressamente inclu
 
 A tese a investigar é a eventual transferência dos encargos ambientais quando a técnica é difundida sem a provisão equivalente de meios de controle e gestão. A investigação deve testar essa hipótese com evidência documental e de projetos reais, preservar contraprovas e deixar explícitos os limites. A sustentabilidade da matéria-prima não encerra a avaliação da tecnologia de preservação.
 
+### Valorização responsável de resíduos em compósitos com PU vegetal (hipótese em investigação)
+
+Além da prevenção e da destinação, a agenda científica desta frente passa a incluir uma hipótese
+autoral (titular da pesquisa): incorporar aparas e partículas de bambu quimicamente preservado em
+compósitos de fibra com poliuretano de base vegetal para componentes construtivos não estruturais
+(painéis sanduíche, forros, placas, revestimentos, blocos de vedação). O fundamento experimental
+disponível é indireto: Bertolini (2011, 2014) incorporou resíduo de *Pinus* tratado com CCB e com CCA
+em chapas de PU de mamona, medindo retenção de ativos antes/depois da prensagem (V01) e propriedades
+fisico-mecânicas (V02), sem ensaio de lixiviação do painel; Zaia et al. (2015) fizeram painéis de
+resíduo de laminação de *Dendrocalamus giganteus* com PU de mamona e reforço de lâminas, sem
+preservante químico (V03); Lopes et al. (2021) compararam compósito de fibra residual de bambu com PU
+de mamona a OSB comercial (V04). Nenhum deles testou imobilização de boratos em resíduo de bambu
+tratado. A hipótese exige agenda experimental (E0–E6) e fica registrada como pergunta, não como
+solução: lixiviação, emissão de partículas, exposição ocupacional, envelhecimento, fogo e fim de vida
+precisam ser medidos; soluções residuais e efluentes seguem na trilha de prevenção/destinação.
+As fichas do lote estão em `ficha-bertolini-2011-ccb-pinus-particulas.md`,
+`ficha-bertolini-2014-cca-pinus-paineis.md`, `ficha-zaia-2015-bambu-particulas-laminas.md` e
+`ficha-lopes-2021-fibra-residuo-osb.md`; o quadro comparativo é
+`QUADRO_COMPARATIVO_VALORIZACAO_PU_VEGETAL_20261224.csv`; a custódia é `CUSTODIA_R4_20261224.json`.
+
 ## Referências essenciais e rotas de verificação
 
 - LIESE (2019). *A Glimpse on 65 Years of Passion-driven Work for Bamboo*. [DOI 10.21741/9781644900178-2](https://doi.org/10.21741/9781644900178-2), [PDF](https://mrforum.com/wp-content/uploads/open_access/9781644900178/2.pdf), pp. 62–68.
@@ -169,4 +189,7 @@ A tese a investigar é a eventual transferência dos encargos ambientais quando 
 - ARAÚJO et al. (2025). [DOI 10.14295/bjs.v4i4.719](https://doi.org/10.14295/bjs.v4i4.719), [PDF](https://periodicos.cerradopub.com.br/bjs/article/download/719/574/4412), pp. 18–21.
 - DGT (2025). [Bamboo Works](https://www.bharatskills.gov.in/pdf/Curriculum/CTS/English/Bamboo%20Works_CTS3.0_NSQF.pdf). BAMBOO U. [Bamboo Treatment Online Course](https://www.bamboou.com/bamboo-treatment-online-course-revamp).
 - WBO (2026). [Lançamento](https://www.worldbamboo.net/news-1/wbo-launches-its-official-education-certification-program); [Requirements](https://www.worldbamboo.net/_files/ugd/9191d7_6dfed0c32496412d8768a0810d6c9a05.pdf); [Prospecto A](https://www.worldbamboo.net/_files/ugd/9191d7_245b046b3be345849e638bbe23ad0f9e.pdf); [Prospecto B](https://www.worldbamboo.net/_files/ugd/9191d7_19e4f4249815474b97e46171643a0c51.pdf); [portal](https://www.worldbamboo.net/authenticity-portal); [Sumatra](https://www.worldbamboo.net/news-1/world-bamboo-certified-training-to-be-held-at-orangutan-haven%2C-north-sumatra); [Veneza](https://www.worldbamboo.net/news-1/venice-turns-bamboo-into-collective-action-to-build-a-more-sustainable-future). [WBC Rotterdam 2027](https://wbc2027.org/call-for-papers/).
-
+- BERTOLINI (2011). [DOI 10.11606/D.88.2011.tde-26042011-121731](https://doi.org/10.11606/D.88.2011.tde-26042011-121731), ficha `ficha-bertolini-2011-ccb-pinus-particulas.md`.
+- BERTOLINI et al. (2014). [DOI 10.1590/S0100-67622014000200014](https://doi.org/10.1590/S0100-67622014000200014), ficha `ficha-bertolini-2014-cca-pinus-paineis.md`.
+- ZAIA et al. (2015). [PDF BioResources](https://bioresources.cnr.ncsu.edu/wp-content/uploads/2016/06/BioRes_10_1_1424_Zaia_BMLNA_Prod_Particleboard_Reinf_Bamboo.pdf), ficha `ficha-zaia-2015-bambu-particulas-laminas.md`.
+- LOPES et al. (2021). [DOI 10.1016/j.jmrt.2021.04.023](https://doi.org/10.1016/j.jmrt.2021.04.023), ficha `ficha-lopes-2021-fibra-residuo-osb.md`.
