@@ -1,0 +1,198 @@
+{
+  "schema": "ACERVO_CUSTODIA_R4_R1",
+  "frente": "BAMBU-PLASTICO",
+  "lote": "BAMBU-PLASTICO-NANOCELULOSE-R2_20261225",
+  "historico_r1": "A coorte R1 permanece registrada neste manifesto; a R2 não redownloadou nem recustodiou os cinco originais.",
+  "r2_fontes_novas": "Nenhuma fonte integral nova foi custodiada na R2 ou nesta manutenção R3. Huang permanece P0 central; quatro sementes adicionais estão registradas separadamente, sem leitura ou acesso verificado nesta manutenção.",
+  "data": "2026-12-25",
+  "destino_canonico": "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/BAMBU-PLASTICO-NANOCELULOSE-R1_20261225/",
+  "conta": "Drive pessoal do titular via remoto gdrive-pessoal-rw",
+  "metodo": "rclone copy --checksum; sem sync",
+  "verificacao": {
+    "rclone_lsjson_hash": "5 arquivos; sha256 de provedor igual ao hash local em 5/5; IDs de arquivo retornados",
+    "rclone_check_origem_para_destino": "0 diferenças; 5 arquivos correspondentes",
+    "rclone_check_destino_para_origem": "0 diferenças; 5 arquivos correspondentes",
+    "readback_destino_para_temporario": "5/5 tamanhos e SHA-256 iguais à origem",
+    "conferencia_em": "2026-12-25T10:19:58-03:00",
+    "r2_integridade": "Sem recustódia: os cinco originais R1 permanecem nos mesmos IDs e hashes; o capítulo R2 usa referências cruzadas públicas já fichadas."
+  },
+  "fontes": [
+    {
+      "id": "BORGES2018",
+      "autores": "Borges, F. P.; Colodette, J. L.; Gomes, F. J. B.",
+      "titulo": "Utilização do bambu como matéria-prima na obtenção de polpa celulósica voltada à fabricação de papel de embalagem sackraft",
+      "ano": 2018,
+      "doi": "10.18540/jcecvl4iss4pp0405-0411",
+      "tipo": "artigo científico; PDF integral",
+      "url_origem": "https://periodicos.ufv.br/jcec/article/download/2545/1077/12035",
+      "condicao_acesso": "Acesso aberto; licença CC BY 4.0 declarada pela política editorial jCEC consultada em 2026-12-25",
+      "arquivo": "10.18540-jcecvl4iss4pp0405-0411.pdf",
+      "bytes": 127279,
+      "sha256_local": "0c56272402bec415d3e6d3e9da3eff10de6fabf02c0d18398e294ef1c89665b5",
+      "sha256_provedor": "0c56272402bec415d3e6d3e9da3eff10de6fabf02c0d18398e294ef1c89665b5",
+      "drive_id": "13t6MtritxD6e-Re6kD9V-AvT44kj65gC",
+      "storage_key": "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/BAMBU-PLASTICO-NANOCELULOSE-R1_20261225/10.18540-jcecvl4iss4pp0405-0411.pdf",
+      "leitura_integral": true,
+      "ficha": "ficha-borges-2018-papel-sackraft.md"
+    },
+    {
+      "id": "ZHANG2020",
+      "autores": "Zhang, X.; Huang, H.; Qing, Y.; Wang, H.; Li, X.",
+      "titulo": "A Comparison Study on the Characteristics of Nanofibrils Isolated from Fibers and Parenchyma Cells in Bamboo",
+      "ano": 2020,
+      "doi": "10.3390/ma13010237",
+      "tipo": "artigo científico; XML integral",
+      "url_origem": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6981400/fullTextXML",
+      "condicao_acesso": "Acesso aberto; CC BY 4.0 declarada no artigo",
+      "arquivo": "10.3390-ma13010237.xml",
+      "bytes": 93450,
+      "sha256_local": "ed272d186e609c2ce2446670754ec904f2047773eaf68a7baecbc751dbf6ea01",
+      "sha256_provedor": "ed272d186e609c2ce2446670754ec904f2047773eaf68a7baecbc751dbf6ea01",
+      "drive_id": "1ethmeNCxolik9170dYOYEIrI--u0NRz2",
+      "storage_key": "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/BAMBU-PLASTICO-NANOCELULOSE-R1_20261225/10.3390-ma13010237.xml",
+      "leitura_integral": true,
+      "ficha": "ficha-zhang-2020-nanofibrilas-bambu.md"
+    },
+    {
+      "id": "LIN2022",
+      "autores": "Lin, T.; Wang, Q.; Zheng, X.; Chang, Y.; Cao, H.; Zheng, Y.",
+      "titulo": "Investigation of the Structural, Thermal, and Physicochemical Properties of Nanocelluloses Extracted From Bamboo Shoot Processing Byproducts",
+      "ano": 2022,
+      "doi": "10.3389/fchem.2022.922437",
+      "tipo": "artigo científico; XML integral",
+      "url_origem": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9237254/fullTextXML",
+      "condicao_acesso": "Acesso aberto; CC BY 4.0 declarada no artigo",
+      "arquivo": "10.3389-fchem.2022.922437.xml",
+      "bytes": 90044,
+      "sha256_local": "dfaf486cbe2efe3250ef098e2733c37e457fe15f5373c831d21a6ca1a50b2bd9",
+      "sha256_provedor": "dfaf486cbe2efe3250ef098e2733c37e457fe15f5373c831d21a6ca1a50b2bd9",
+      "drive_id": "1D4u8Fk97saksF4HUQUUsHTgZrKGq0wqt",
+      "storage_key": "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/BAMBU-PLASTICO-NANOCELULOSE-R1_20261225/10.3389-fchem.2022.922437.xml",
+      "leitura_integral": true,
+      "ficha": "ficha-lin-2022-nanocelulose-residuo-broto.md"
+    },
+    {
+      "id": "CASALINI2023",
+      "autores": "Casalini, S.; Baschetti, M. G.; Cappelletti, M.; Guerreiro, A. C.; Gago, C. M.; Nici, S.; Antunes, M. D.",
+      "titulo": "Antimicrobial activity of different nanocellulose films embedded with thyme, cinnamon, and oregano essential oils for active packaging application on raspberries",
+      "ano": 2023,
+      "doi": "10.3389/fsufs.2023.1190979",
+      "tipo": "artigo científico; HTML integral do editor",
+      "url_origem": "https://www.frontiersin.org/journals/sustainable-food-systems/articles/10.3389/fsufs.2023.1190979/full",
+      "condicao_acesso": "Acesso aberto; CC BY 4.0 declarada no artigo",
+      "arquivo": "10.3389-fsufs.2023.1190979.html",
+      "bytes": 1239086,
+      "sha256_local": "588a83987ace7ebc20d1e2147d047dbd825c740620b925a40a5a65f1eb613706",
+      "sha256_provedor": "588a83987ace7ebc20d1e2147d047dbd825c740620b925a40a5a65f1eb613706",
+      "drive_id": "1jMe3ogstq25f5JJwMrlm6kvXEHYaaFsA",
+      "storage_key": "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/BAMBU-PLASTICO-NANOCELULOSE-R1_20261225/10.3389-fsufs.2023.1190979.html",
+      "leitura_integral": true,
+      "ficha": "ficha-casalini-2023-embalagem-ativa-framboesa.md"
+    },
+    {
+      "id": "ZHANG2024",
+      "autores": "Zhang, X.; Li, J.; Bao, G.; Qin, D.; Jin, X.",
+      "titulo": "Comparison of Lignocellulose Nanofibrils Extracted from Bamboo Fibrous and Parenchymal Tissues and the Properties of Resulting Films",
+      "ano": 2024,
+      "doi": "10.3390/polym16131829",
+      "tipo": "artigo científico; XML integral",
+      "url_origem": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11243877/fullTextXML",
+      "condicao_acesso": "Acesso aberto; CC BY 4.0 declarada no artigo",
+      "arquivo": "10.3390-polym16131829.xml",
+      "bytes": 95213,
+      "sha256_local": "b5e984695d59518f6c79d45c20effb8f91a0f57b3cb770d33efc8663df290736",
+      "sha256_provedor": "b5e984695d59518f6c79d45c20effb8f91a0f57b3cb770d33efc8663df290736",
+      "drive_id": "1cD_GTWu3dP8HgoPYdhS_unS5o-ub8o-j",
+      "storage_key": "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/BAMBU-PLASTICO-NANOCELULOSE-R1_20261225/10.3390-polym16131829.xml",
+      "leitura_integral": true,
+      "ficha": "ficha-zhang-2024-lcnf-filmes.md"
+    }
+  ],
+  "pendentes": [
+    {
+      "autores": "Huang et al.",
+      "ano": 2024,
+      "doi": "10.1016/j.ijbiomac.2024.136249",
+      "estado": "integral_pendente",
+      "motivo": "Resumo disponível; texto integral não obtido por via autorizada nesta rodada; valores do resumo não entram na síntese."
+    },
+    {
+      "autores": "Cainglet et al.",
+      "ano": 2025,
+      "doi": "10.1016/j.jcis.2024.09.060",
+      "estado": "integral_pendente",
+      "motivo": "Página bibliográfica/abstract acessível; nenhuma captura integral autorizada obtida."
+    },
+    {
+      "autores": "Chen et al.",
+      "ano": 2023,
+      "doi": "10.1016/j.indcrop.2023.117539",
+      "estado": "integral_pendente",
+      "motivo": "Apenas registro e resumo do editor acessíveis nesta execução."
+    },
+    {
+      "autores": "Chen et al.",
+      "ano": 2024,
+      "doi": "10.1016/j.indcrop.2024.119427",
+      "estado": "integral_pendente",
+      "motivo": "Apenas registro e resumo do editor acessíveis nesta execução."
+    },
+    {
+      "autores": "EFSA CEP Panel",
+      "ano": 2021,
+      "doi": "10.2903/j.efsa.2021.6790",
+      "estado": "integral_pendente",
+      "motivo": "PDF oficial respondeu HTTP 403; o artigo não foi custodiado nem fichado."
+    }
+  ],
+  "sementes_nucleares_fora_coorte_r1": [
+    {
+      "autores": "Wang et al.",
+      "ano": 2015,
+      "doi": "10.1016/j.indcrop.2015.03.086",
+      "prioridade": "P0_genealogia",
+      "identificacao": "identificada_no_handoff",
+      "acesso": "nao_verificado_nesta_manutencao",
+      "custodia": "nao_custodiada",
+      "leitura_integral": false,
+      "ficha": false,
+      "evidencia_disponivel": "Nenhum registro local de tentativa adicional nesta manutenção; DOI nominal preservado."
+    },
+    {
+      "autores": "Ren et al.",
+      "ano": 2022,
+      "doi": "10.1016/j.ijbiomac.2022.04.171",
+      "prioridade": "P0_antecedente",
+      "identificacao": "identificada_no_handoff",
+      "acesso": "nao_verificado_nesta_manutencao",
+      "custodia": "nao_custodiada",
+      "leitura_integral": false,
+      "ficha": false,
+      "evidencia_disponivel": "Nenhum registro local de tentativa adicional nesta manutenção; DOI nominal preservado."
+    },
+    {
+      "autores": "Ejima et al.",
+      "ano": 2013,
+      "doi": "10.1126/science.1237265",
+      "prioridade": "P0_genealogia",
+      "identificacao": "identificada_no_handoff",
+      "acesso": "nao_verificado_nesta_manutencao",
+      "custodia": "nao_custodiada",
+      "leitura_integral": false,
+      "ficha": false,
+      "evidencia_disponivel": "Nenhum registro local de tentativa adicional nesta manutenção; DOI nominal preservado."
+    },
+    {
+      "autores": "Guimarães Jr. et al.",
+      "ano": 2015,
+      "doi": "10.1166/jnn.2015.10854",
+      "prioridade": "P0_genealogia_brasileira",
+      "identificacao": "identificada_no_handoff",
+      "acesso": "nao_verificado_nesta_manutencao",
+      "custodia": "nao_custodiada",
+      "leitura_integral": false,
+      "ficha": false,
+      "evidencia_disponivel": "Nenhum registro local de tentativa adicional nesta manutenção; DOI nominal preservado."
+    }
+  ]
+}
