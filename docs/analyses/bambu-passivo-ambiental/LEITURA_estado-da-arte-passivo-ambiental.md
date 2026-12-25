@@ -4,7 +4,7 @@ tipo_documental: estado-da-arte
 titulo: "Bambu preservado: a história de um problema ambiental que atravessa gerações"
 subtitulo: "Síntese Curatorial Baseada em Evidências — edição de leitura"
 natureza: edicao-de-leitura
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
 responsavel_curadoria: Fabio Takwara
 versao: 2
 data_revisao: 2026-12-23

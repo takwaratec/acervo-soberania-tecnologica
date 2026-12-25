@@ -11,7 +11,7 @@ veiculo: "Directorate General of Training — Craftsmen Training Scheme (CTS), S
 instituicao: "Ministry of Skill Development & Entrepreneurship — DGT, Government of India"
 identificador: "sem-doi-registrado"
 paginas: "35 no PDF"
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
 homologacao_automatica: false
 versao: 1
 data_revisao: 2026-12-23

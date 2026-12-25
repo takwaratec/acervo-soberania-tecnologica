@@ -10,7 +10,7 @@ veiculo: "U.S. EPA, Office of Water — Document Number 822-S-08-003 (Health Adv
 instituicao: "U.S. EPA / Health and Ecological Criteria Division (HECD), Office of Science and Technology (OST), Office of Water (OW)"
 identificador: "sem-doi-registrado"
 paginas: "3 no PDF"
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
 homologacao_automatica: false
 versao: 1
 data_revisao: 2026-12-23

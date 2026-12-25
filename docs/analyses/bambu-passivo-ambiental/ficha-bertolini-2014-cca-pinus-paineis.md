@@ -14,7 +14,7 @@ instituicao: "Universidade de São Paulo (EESC-USP) et al."
 veiculo: "Revista Árvore, 38(2), 339–346"
 identificador: "10.1590/S0100-67622014000200014"
 paginas: "8 páginas no PDF (pp. 339–346)"
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
 homologacao_automatica: false
 versao: 1
 data_revisao: 2026-12-24

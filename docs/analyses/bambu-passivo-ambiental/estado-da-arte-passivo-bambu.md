@@ -5,7 +5,7 @@ titulo: "Passivo químico e responsabilidade ambiental do bambu — genealogia e
 subtitulo: "Síntese Curatorial Baseada em Evidências"
 gaveta: bambu-passivo-ambiental
 frente: BAMBU-PASSIVO-AMBIENTAL
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
 versao: 2
 data_revisao: 2026-12-23
 responsavel_curadoria: Fabio Takwara

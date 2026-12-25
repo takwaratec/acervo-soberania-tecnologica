@@ -13,7 +13,7 @@ instituicao: "BSInnovations — Bamboo Sciences and Innovations Research Centre 
 veiculo: "WSB Workshop 2022 — Building with biosourced material (PDF, 5 p.; veiculo nao impresso no texto)"
 identificador: "sem-doi-registrado"
 paginas: "5 no PDF"
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
 homologacao_automatica: false
 versao: 1
 data_revisao: 2026-12-23

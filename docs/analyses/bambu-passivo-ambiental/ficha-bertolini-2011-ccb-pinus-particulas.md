@@ -11,7 +11,7 @@ instituicao: "Universidade de São Paulo (EESC/IFSC/IQSC), São Carlos; orienta�
 veiculo: "Dissertação de mestrado, 128 f.; PDF de 129 páginas"
 identificador: "10.11606/D.88.2011.tde-26042011-121731"
 paginas: "129 páginas no PDF"
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
 homologacao_automatica: false
 versao: 1
 data_revisao: 2026-12-24

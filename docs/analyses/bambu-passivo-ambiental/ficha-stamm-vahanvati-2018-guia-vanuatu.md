@@ -11,7 +11,7 @@ veiculo: "Department of Industry de Vanuatu / China National Bamboo Research Cen
 instituicao: "Governo de Vanuatu (Department of Industry); China National Bamboo Research Center; UNIDO"
 identificador: "sem-doi-registrado"
 paginas: "32 no PDF"
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
 homologacao_automatica: false
 versao: 1
 data_revisao: 2026-12-23

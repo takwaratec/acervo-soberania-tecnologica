@@ -17,7 +17,7 @@ instituicao: "UENF-LAMAV (Campos dos Goytacazes, RJ) e CCComposites Laboratory, 
 veiculo: "Journal of Materials Research and Technology, 12, 2317–2324"
 identificador: "10.1016/j.jmrt.2021.04.023"
 paginas: "8 páginas no PDF (pp. 2317–2324)"
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
 homologacao_automatica: false
 versao: 1
 data_revisao: 2026-12-24

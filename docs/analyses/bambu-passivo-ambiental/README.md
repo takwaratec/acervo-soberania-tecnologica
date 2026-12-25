@@ -133,3 +133,10 @@ O manifesto do pacote Sol contabiliza 35 objetos documentais: 16 fichas (documen
 PDFs (obras custodiadas). Não são 35 obras distintas — as fichas não contam como fonte primária no
 critério do próprio manifesto. Contagem de obras = 19 custodiadas neste pacote; o acervo da gaveta
 tem mais obras do que as fichadas aqui.
+
+### Homologação (2026-12-24)
+
+O soberano homologou a curadoria da gaveta — 16 fichas, estado da arte e edição de leitura passam a
+`estado_documental: homologado-documentalmente` (ver `ATA_DE_HOMOLOGACAO_20261224.md`). Base: parecer
+Teco R3 (ressalvas BAIXO), parecer Sol R5 (APROVADO COM RESSALVAS; F01–F05 acatados em `ac067bce`),
+selo R6. Homologação documental não é validação experimental nem autoriza publicação ou depósito.

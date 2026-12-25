@@ -12,7 +12,7 @@ instituicao: "TRADA Technology Ltd (Reino Unido) / International Network for Bam
 veiculo: "Bamboo in Construction — manual técnico (117 pp. no PDF; INBAR Technical Report n. 15 / TRADA)"
 identificador: "sem-doi-registrado"
 paginas: "117 no PDF"
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
 homologacao_automatica: false
 versao: 1
 data_revisao: 2026-12-23

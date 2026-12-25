@@ -10,7 +10,7 @@ veiculo: "gate — German Appropriate Technology Exchange, n. 1, 1981; reimpress
 nota_de_edicao: "O texto lido é a reimpressão de 1982 na compilação de Janssen (PDF custodiado, 165 p.); o índice do capítulo 1 atribui o artigo a 'Prof.dr. W. Liese in Gate (1981) no. 1' (PDF p. 6; fólio -4-). A paginação de origem no periódico GATE não foi verificada: os fólios citados são os da compilação (9–11)."
 identificador: "sem-doi-registrado"
 paginas: "3 pp. na compilação (fólios 9–11; PDF pp. 11–13, de 165)"
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
 homologacao_automatica: false
 versao: 1
 data_revisao: 2026-12-23
