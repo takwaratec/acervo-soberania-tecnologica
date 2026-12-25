@@ -1,9 +1,9 @@
 {
   "schema": "TAKWARATEC_R4_HASHES_RESPONSE_R1",
   "manifest_id": "COOPERACAO-BRASIL-CHINA-AUDITORIA-SOL-20261220-R1",
-  "commit_alvo": "2634840b9b7f55cd38183f9330c8d45f60e21488",
-  "manifest_path_lido": "docs/analyses/cooperacao-brasil-china/AUDITORIA_SOL_COOPERACAO-BRASIL-CHINA_MANIFEST_R1_2634840b.json",
-  "sha256_do_manifesto": "1977e204421d3662e827c0e3dea2ebd099724bf0f73b9e4d7cdafd142a701ac5",
+  "commit_alvo": "f0cfed43f894506d12d408dc04a56d810830fc9d",
+  "manifest_path_lido": "docs/analyses/cooperacao-brasil-china/AUDITORIA_SOL_COOPERACAO-BRASIL-CHINA_MANIFEST_R1_f0cfed43.json",
+  "sha256_do_manifesto": "c02fce82e38ee44b6cb2f06d4f25a383676dd500fc465978ec9feb793dd7d3ce",
   "metodo": "Para os 22 itens presentes no repositorio, o sha256 foi calculado sobre os bytes servidos por `git show <commit>:<path>`. Para os 14 itens fora do rastreio, o sha256 vem do arquivo em disco no caminho privado declarado, conferido contra o registro de custodia; `git show` NAO se aplica a eles.",
   "sha256_por_metodo": {
     "registro_custodia_privada": [
@@ -76,15 +76,15 @@
     "registro_custodia_privada:_privado/governanca-operacional/mtcc-cooperacao-brasil-china-20261220/fontes/bambus-no-brasil-2017/original.pdf": "73165684aeaf03640405641e5aa1327de514afa29fa455dd830e5d4f77ddf40b",
     "git_show_no_commit:docs/analyses/cooperacao-brasil-china/ficha-bambus-no-brasil-2017.md": "ba6a10f2615d265a53a71f190c4fc5241a2dc85a9ac65ad312e33b5ad8e355d0",
     "git_show_no_commit:docs/analyses/cooperacao-brasil-china/ficha-resultado-chamada-66-2013.md": "c5a65bc5e6678d81bad40f782378647fc22e4c7b06121832ae98953e10886229",
-    "git_show_no_commit:docs/analyses/cooperacao-brasil-china/estado-da-arte-em-prosa.md": "87e776ed99b9ecf08226764dcfa124452552c67aa319ed620bce1001ba62e137",
-    "git_show_no_commit:docs/analyses/cooperacao-brasil-china/estado-da-arte-em-prosa.html": "81878e30675371cf19fff9d1f581532c6e49c73bff72c26ae11bcb9423461853",
-    "git_show_no_commit:docs/analyses/cooperacao-brasil-china/REGISTRO_CONFERENCIA_ESTADO_DA_ARTE_EM_PROSA.json": "9f5116b795657b092e196c682166c7709d611418593eeaded2f8b27a89ca8f5b",
+    "git_show_no_commit:docs/analyses/cooperacao-brasil-china/estado-da-arte-em-prosa.md": "6224900cfc91f26f46f78e44853fcbea20d32d0992569d4888ef76fac853a5e9",
+    "git_show_no_commit:docs/analyses/cooperacao-brasil-china/estado-da-arte-em-prosa.html": "0f0250b6c688730dbb4aa9506a48c5e2af466cbf1d09209ba1e5d5a5c655383a",
+    "git_show_no_commit:docs/analyses/cooperacao-brasil-china/REGISTRO_CONFERENCIA_ESTADO_DA_ARTE_EM_PROSA.json": "114239a52469a28b11f9bf5d274597cb7450a42776355a5758ad17d1f0e944fd",
     "git_show_no_commit:docs/analyses/cooperacao-brasil-china/conferir_citacoes_prosa.py": "f0be8756f4ed1a8221e921fab4c24d288004ec3e2be2e129b0bcd3cfd707df35",
     "git_show_no_commit:scripts/gera_v5_html_standalone.py": "cfced5e7e440deb30ecaf258acc21c4df703c92ab43f03cce2dde4cf33cc953a",
-    "git_show_no_commit:docs/analyses/cooperacao-brasil-china/index.md": "d1fc9acea6961e75e758e694798bf21d31c0fcc84aa0e2a3de7be786491c3adb",
+    "git_show_no_commit:docs/analyses/cooperacao-brasil-china/index.md": "f6007d21625310c1e760d86681aad5a594e26069a739c469254c158a0d3a6799",
     "registro_custodia_privada:_privado/governanca-operacional/mtcc-cooperacao-brasil-china-20261220/fontes/resultado-chamada-66-2013/original.pdf": "54ea0668ca00d8f82d73403b6d71586f75156bf05f9142deab92f1c148362dee",
-    "git_show_no_commit:docs/analyses/cooperacao-brasil-china/estado-da-arte-em-prosa-ALMANAKE.html": "9540d891d1ab7ee949b8528692426370148a375cf4d665f190ae20a419576642",
+    "git_show_no_commit:docs/analyses/cooperacao-brasil-china/estado-da-arte-em-prosa-ALMANAKE.html": "b97b45dfc923ad8d1a6117b3aceba6300099e79dcd178f2ef58f3a482e77f81e",
     "git_show_no_commit:docs/analyses/cooperacao-brasil-china/gerar_html_almanake.py": "43dd436c9bcb40b8e927b687735d6d49fd4ec1fbae2a723a3e9b2ce589b97fcf"
   },
-  "bytes_do_manifesto": 29215
+  "bytes_do_manifesto": 29475
 }

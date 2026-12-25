@@ -3,12 +3,12 @@
   "versao": "2.0.0",
   "manifest_id": "COOPERACAO-BRASIL-CHINA-AUDITORIA-SOL-20261220-R1",
   "status": "ABERTO",
-  "gerado_utc": "2026-12-24T22:30:19+00:00",
+  "gerado_utc": "2026-12-25T02:39:03+00:00",
   "tipo": "CONTEUDO",
   "frente": "cooperacao-brasil-china",
-  "autoridade": "FABIO (soberano) — DM de 2026-12-20: 'preparar um pacote para a Auditoria Externa Sol'; re-selagem em 2026-12-24 (DM: 'Re selar'), re-selagem da v3 apos acatamento Sol R1 (DM: 'Merge 509 e 508 e te selar') e re-selagem da v4 apos acatamento dos residuos R2 (DM: 'Merge dos dois')",
+  "autoridade": "FABIO (soberano) — DM de 2026-12-20: 'preparar um pacote para a Auditoria Externa Sol'; re-selagem em 2026-12-24 (DM: 'Re selar'), re-selagem da v3 apos acatamento Sol R1 (DM: 'Merge 509 e 508 e te selar') e re-selagem da v4 apos acatamento dos residuos R2 (DM: 'Merge dos dois'); v5 homologada apos 'Acatar e homologar' (ordem do soberano de 2026-12-24) com re-selagem final sobre f0cfed43",
   "alvo_branch": "main",
-  "alvo_commit": "2634840b9b7f55cd38183f9330c8d45f60e21488",
+  "alvo_commit": "f0cfed43f894506d12d408dc04a56d810830fc9d",
   "alvo_nota": "alvo_commit e o ultimo commit que mudou os bytes auditados. O manifesto nao nomeia o proprio commit: um objeto nao pode conter o proprio hash. Quem audita compara alvo_commit ao ultimo commit de CONTEUDO, nunca ao HEAD.",
   "aviso_de_leitura": "Este arquivo descreve o alvo_commit acima e vale apenas para ele; o nome do arquivo carrega o alvo por isso. NÃO leia o manifesto que aparece dentro do próprio alvo_commit: aquele é o da rodada anterior. NÃO há ponteiro em ops/command-center/auditoria-atual/: a entrada do pacote é este arquivo, AUDITORIA_SOL_COOPERACAO-BRASIL-CHINA_MANIFEST_R1_<alvo>.json, ao lado da resposta de hashes.",
   "o_que_esta_auditoria_e": "CONTEÚDO e FIDELIDADE À FONTE do estado da arte em prosa. Não é auditoria de runtime, de código ou de autoridade. A frente não conferiu contra o artigo científico original; é isso que se pede a você.",
@@ -23,7 +23,7 @@
   },
   "estado_declarado": {
     "fichas": "as fichas R4 estao em em-revisao-documental: homologacao interna e ato declarado, nao leitura medida",
-    "estado_da_arte": "estado da arte em prosa v4, 12 secoes de argumento, 14 obras citadas; acata o parecer externo Sol R1 (F01-F09) e os residuos R2-F01–R2-F03 do segundo parecer; escrito sobre as fichas R4 do lote MTCC da frente",
+    "estado_da_arte": "estado da arte em prosa v5, 12 secoes de argumento, 14 obras citadas; acata os pareceres externos Sol R1 (F01-F09), R2 (R2-F01–R2-F03) e as ressalvas R3; homologada-documentalmente por ordem do soberano em 2026-12-24 (estado_documental homologado-documentalmente no front matter); escrito sobre as fichas R4 do lote MTCC da frente",
     "homologacao_automatica": false,
     "o_que_a_homologacao_interna_NAO_e": "Nao e homologacao cientifica por par, nao e homologacao regulatoria e nao substitui esta auditoria. Se voce apontar furo material, o estado reverte para ficha-em-revisao.",
     "tese_declarada_fora_da_pergunta": "A frente afirma que o corpus registra as etapas iniciais da cooperacao (contato, acordo, projeto, valor previsto) com folga e as etapas finais (execucao, resultado) com extrema economia. E uma TESE, declarada aqui para nao contaminar as perguntas."
@@ -305,23 +305,23 @@
     },
     {
       "path": "docs/analyses/cooperacao-brasil-china/estado-da-arte-em-prosa.md",
-      "sha256": "87e776ed99b9ecf08226764dcfa124452552c67aa319ed620bce1001ba62e137",
-      "bytes": 46230,
-      "papel": "OBJETO AUDITADO — estado da arte em prosa v2",
+      "sha256": "6224900cfc91f26f46f78e44853fcbea20d32d0992569d4888ef76fac853a5e9",
+      "bytes": 46562,
+      "papel": "OBJETO AUDITADO — estado da arte em prosa v5 (homologada-documentalmente)",
       "no_repositorio": true,
       "metodo": "git_show_no_commit"
     },
     {
       "path": "docs/analyses/cooperacao-brasil-china/estado-da-arte-em-prosa.html",
-      "sha256": "81878e30675371cf19fff9d1f581532c6e49c73bff72c26ae11bcb9423461853",
-      "bytes": 53375,
+      "sha256": "0f0250b6c688730dbb4aa9506a48c5e2af466cbf1d09209ba1e5d5a5c655383a",
+      "bytes": 53617,
       "papel": "derivado de leitura (gerado de scripts/gera_v5_html_standalone.py, com sha256 do fonte no rodape)",
       "no_repositorio": true,
       "metodo": "git_show_no_commit"
     },
     {
       "path": "docs/analyses/cooperacao-brasil-china/REGISTRO_CONFERENCIA_ESTADO_DA_ARTE_EM_PROSA.json",
-      "sha256": "9f5116b795657b092e196c682166c7709d611418593eeaded2f8b27a89ca8f5b",
+      "sha256": "114239a52469a28b11f9bf5d274597cb7450a42776355a5758ad17d1f0e944fd",
       "bytes": 21082,
       "papel": "registro de conferencia das citacoes da prosa (denominador derivado)",
       "no_repositorio": true,
@@ -345,8 +345,8 @@
     },
     {
       "path": "docs/analyses/cooperacao-brasil-china/index.md",
-      "sha256": "d1fc9acea6961e75e758e694798bf21d31c0fcc84aa0e2a3de7be786491c3adb",
-      "bytes": 7124,
+      "sha256": "f6007d21625310c1e760d86681aad5a594e26069a739c469254c158a0d3a6799",
+      "bytes": 7704,
       "papel": "indice da gaveta",
       "no_repositorio": true,
       "metodo": "git_show_no_commit"
@@ -362,9 +362,9 @@
     },
     {
       "path": "docs/analyses/cooperacao-brasil-china/estado-da-arte-em-prosa-ALMANAKE.html",
-      "sha256": "9540d891d1ab7ee949b8528692426370148a375cf4d665f190ae20a419576642",
-      "bytes": 54103,
-      "papel": "leitura no protocolo do Almanake (E1-E8) — derivada do .md por gerar_html_almanake.py, sha256 do fonte no rodape; previa para revisao, nao homologada",
+      "sha256": "b97b45dfc923ad8d1a6117b3aceba6300099e79dcd178f2ef58f3a482e77f81e",
+      "bytes": 54350,
+      "papel": "leitura no protocolo do Almanake (E1-E8) — derivada do .md por gerar_html_almanake.py, sha256 do fonte no rodape; leitura derivada da v5 homologada",
       "no_repositorio": true,
       "metodo": "git_show_no_commit"
     },
@@ -415,8 +415,8 @@
     "o mérito das políticas citadas"
   ],
   "como_reproduzir": [
-    "1. Os objetos auditados estao no commit de CONTEUDO 2634840b9b7f55cd38183f9330c8d45f60e21488: faca `git checkout 2634840b9b7f55cd38183f9330c8d45f60e21488` para ler o texto, as fichas e os registros.",
-    "2. Este manifesto NAO existe dentro do commit de conteudo — ele foi publicado depois, no commit de EMPACOTAMENTO. Localize-o assim: `git log --all --format=%h -- docs/analyses/cooperacao-brasil-china/AUDITORIA_SOL_COOPERACAO-BRASIL-CHINA_MANIFEST_R1_2634840b.json` e leia o mais recente. Procurar o manifesto em 2634840b encontra a rodada anterior, ou nada.",
+    "1. Os objetos auditados estao no commit de CONTEUDO f0cfed43f894506d12d408dc04a56d810830fc9d: faca `git checkout f0cfed43f894506d12d408dc04a56d810830fc9d` para ler o texto, as fichas e os registros.",
+    "2. Este manifesto NAO existe dentro do commit de conteudo — ele foi publicado depois, no commit de EMPACOTAMENTO. Localize-o assim: `git log --all --format=%h -- docs/analyses/cooperacao-brasil-china/AUDITORIA_SOL_COOPERACAO-BRASIL-CHINA_MANIFEST_R1_f0cfed43.json` e leia o mais recente. Procurar o manifesto em f0cfed43 encontra a rodada anterior, ou nada.",
     "3. git clone https://github.com/takwaratec/acervo-soberania-tecnologica",
     "4. git checkout <alvo_commit> — leia o manifesto nomeado por esse alvo, não o que aparecer dentro dele.",
     "5. Leia docs/analyses/cooperacao-brasil-china/estado-da-arte-em-prosa.md de ponta a ponta.",
@@ -447,7 +447,7 @@
   "registros_de_conferencia": [
     {
       "path": "docs/analyses/cooperacao-brasil-china/REGISTRO_CONFERENCIA_ESTADO_DA_ARTE_EM_PROSA.json",
-      "sha256": "9f5116b795657b092e196c682166c7709d611418593eeaded2f8b27a89ca8f5b",
+      "sha256": "114239a52469a28b11f9bf5d274597cb7450a42776355a5758ad17d1f0e944fd",
       "bytes": 21082,
       "campo_de_veredito": "veredito",
       "total": 106,
@@ -474,8 +474,8 @@
     ]
   },
   "pacote": {
-    "manifest_path": "docs/analyses/cooperacao-brasil-china/AUDITORIA_SOL_COOPERACAO-BRASIL-CHINA_MANIFEST_R1_2634840b.json",
-    "commit_do_conteudo": "2634840b9b7f55cd38183f9330c8d45f60e21488",
+    "manifest_path": "docs/analyses/cooperacao-brasil-china/AUDITORIA_SOL_COOPERACAO-BRASIL-CHINA_MANIFEST_R1_f0cfed43.json",
+    "commit_do_conteudo": "f0cfed43f894506d12d408dc04a56d810830fc9d",
     "commit_do_pacote": null,
     "nota": "commit_do_pacote fica nulo porque o commit nao pode nomear a si mesmo. Quem audita localiza o pacote pelo caminho do manifesto no historico, nunca dentro do commit de conteudo."
   },

@@ -7,7 +7,7 @@ titulo: "BRIEF — auditoria externa (Sol), rodada R1 — Cooperação Brasil–
 responsavel: Fabio Takwara
 responsavel_curadoria: Fabio Takwara
 assistencia_documental: "agente de IA, sujeito a revisao humana"
-versao: 4
+versao: 5
 data_revisao: 2026-12-24
 ---
 
@@ -22,8 +22,8 @@ a minha tese passe.
 
 ## Objeto
 
-`docs/analyses/cooperacao-brasil-china/estado-da-arte-em-prosa.md` — estado da arte em prosa v4,
-12 seções de argumento, 14 obras citadas; sha256 no manifesto. Só ele é objeto.
+`docs/analyses/cooperacao-brasil-china/estado-da-arte-em-prosa.md` — estado da arte em prosa v5
+(homologada-documentalmente, versao 5), 12 seções de argumento, 14 obras citadas; sha256 no manifesto. Só ele é objeto.
 Há duas derivadas de leitura do mesmo `.md`, nenhuma delas objeto: `estado-da-arte-em-prosa.html`,
 gerada por `scripts/gera_v5_html_standalone.py` (rodar dentro do diretório regera o mesmo HTML e
 imprime o sha256 do fonte no rodapé), e a leitura no protocolo do Almanakê (E1–E8)
@@ -31,16 +31,17 @@ imprime o sha256 do fonte no rodapé), e a leitura no protocolo do Almanakê (E1
 
 ## O par vigente (leia este, e só este)
 
-- `AUDITORIA_SOL_COOPERACAO-BRASIL-CHINA_MANIFEST_R1_2634840b.json` (alvo `2634840b`)
-- `AUDITORIA_SOL_COOPERACAO-BRASIL-CHINA_HASHES_RESPONSE_R1_2634840b.json`
+- `AUDITORIA_SOL_COOPERACAO-BRASIL-CHINA_MANIFEST_R1_f0cfed43.json` (alvo `f0cfed43`)
+- `AUDITORIA_SOL_COOPERACAO-BRASIL-CHINA_HASHES_RESPONSE_R1_f0cfed43.json`
 
-Par re-selado em 2026-12-24 depois do acatamento dos resíduos do segundo parecer externo Sol (R2; ver
-`auditoria_sol_r1/ACATAMENTO_SOL_R1.md` e `auditoria_sol_r2/ACATAMENTO_SOL_R2.md`) — a v4 acata
-F01–F09 e R2-F01–R2-F03; 36 fontes (14 PDFs custodiados, 14 fichas R4, a prosa v4 e os derivados e
-instrumentos). Os pares dos alvos `c002d621`, `958807e9`, `c9277983`, `10419004` e `dbb3bd7f` foram
-eliminados em 2026-12-24, com ato registrado em `governanca/ELIMINACOES.json` (sha256 e bytes de cada
-arquivo eliminado). Os commits antigos continuam no histórico. Se um desses arquivos aparecer num
-pacote que você recebeu, ele veio de cópia antiga.
+Par re-selado em 2026-12-24 depois das ressalvas do parecer de homologação (R3; ver
+`auditoria_sol_r1/`, `auditoria_sol_r2/` e `auditoria_sol_r3/`) — a v5 acata F01–F09,
+R2-F01–R2-F03 e R3-01–R3-02, e é homologada-documentalmente por ordem do soberano; 36 fontes
+(14 PDFs custodiados, 14 fichas R4, a prosa v5 e os derivados e instrumentos). Os pares dos alvos
+`c002d621`, `958807e9`, `c9277983`, `10419004`, `dbb3bd7f` e `2634840b` foram eliminados em
+2026-12-24, com ato registrado em `governanca/ELIMINACOES.json` (sha256 e bytes de cada arquivo
+eliminado). Os commits antigos continuam no histórico. Se um desses arquivos aparecer num pacote que
+você recebeu, ele veio de cópia antiga.
 
 ## A tese em quatro frases (é isto que você testa)
 
@@ -85,10 +86,11 @@ pacote que você recebeu, ele veio de cópia antiga.
    a fonte sustenta a afirmação; isso é o que se pede da auditoria.
 3. O texto é de leitura e argumento: não é norma, não é avaliação de impacto e não homologa nada.
 4. O campo `afirmacoes_ancoradas` do front matter é declaração do autor sobre o próprio texto.
-5. Rodada após os pareceres externos R1 (FAIL por consistência das conclusões) e R2 (resíduos de
-   acatamento): F01–F09 foram acatados na v3 e R2-F01–R2-F03 na v4. O que mudou está em
-   `auditoria_sol_r1/ACATAMENTO_SOL_R1.md` e `auditoria_sol_r2/ACATAMENTO_SOL_R2.md`; os defeitos que
-   permanecem são os desta lista.
+5. Rodada após os pareceres externos R1 (FAIL por consistência das conclusões), R2 (resíduos de
+   acatamento) e R3 (homologação com duas ressalvas de manutenção): F01–F09 foram acatados na v3,
+   R2-F01–R2-F03 na v4 e R3-01–R3-02 na v5, homologada por ordem do soberano. O que mudou está em
+   `auditoria_sol_r1/ACATAMENTO_SOL_R1.md`, `auditoria_sol_r2/ACATAMENTO_SOL_R2.md` e
+   `auditoria_sol_r3/ACATAMENTO_SOL_R3.md`; os defeitos que permanecem são os desta lista.
 
 ## Perguntas fechadas
 
