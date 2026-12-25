@@ -7,15 +7,15 @@
  "objeto": {
   "arquivo": "docs/analyses/bambu-exotico-e-nativo/estado-da-arte.md",
   "copia_no_pacote": "material/PUBLICADO_prosa.md",
-  "sha256": "d009d3b76f7d5622e2e2cd8b598c291e0253558f5b6cb9837be81b4240677b9e",
-  "bytes": 44035,
+  "sha256": "bccd92f4af1933b14318eedaf6fc533d1c8c0746439f11ee6ebc0fb3298eb7da",
+  "bytes": 47372,
   "e_o_objeto": true
  },
  "derivado": {
   "arquivo": "docs/analyses/bambu-exotico-e-nativo/estado-da-arte.html",
   "copia_no_pacote": "material/PUBLICADO_leitura.html",
-  "sha256": "9c8fe95333b348042d1fbd614f70d1164e462e8989fb1d107e65e87a7a782636",
-  "bytes": 52930,
+  "sha256": "13c2f8b9cbcac291ee885103f50dcac37b23ebde47685e66b3d7b0cee66699da",
+  "bytes": 56491,
   "e_o_objeto": false
  },
  "material_de_consulta": [
@@ -26,8 +26,8 @@
   },
   {
    "arquivo": "material/LEIA.md",
-   "bytes": 731,
-   "sha256": "4e2e99701562953752ad611802d2f7d6d03d487c45f3065961f2bb369410aeb3"
+   "bytes": 732,
+   "sha256": "368d6a5cd4f00ac4415c79998f2e8702c83c5d10071a3e47acaf9cd4a87cf574"
   },
   {
    "arquivo": "material/MANIFESTO_FONTES_WEB_20261216.json",
@@ -40,14 +40,19 @@
    "sha256": "a6dc9dd2a56f489dd2ac01e004e58849fcdcca3d138a1b4f0a870a8385b9bf03"
   },
   {
+   "arquivo": "material/MANIFESTO_FONTES_WEB_RMC_20261220.json",
+   "bytes": 4843,
+   "sha256": "76dc315e48ba527ec05ea87a5529265e0b7cfd61b8035c5839a83c881234fafc"
+  },
+  {
    "arquivo": "material/PUBLICADO_leitura.html",
-   "bytes": 52930,
-   "sha256": "9c8fe95333b348042d1fbd614f70d1164e462e8989fb1d107e65e87a7a782636"
+   "bytes": 56491,
+   "sha256": "13c2f8b9cbcac291ee885103f50dcac37b23ebde47685e66b3d7b0cee66699da"
   },
   {
    "arquivo": "material/PUBLICADO_prosa.md",
-   "bytes": 44035,
-   "sha256": "d009d3b76f7d5622e2e2cd8b598c291e0253558f5b6cb9837be81b4240677b9e"
+   "bytes": 47372,
+   "sha256": "bccd92f4af1933b14318eedaf6fc533d1c8c0746439f11ee6ebc0fb3298eb7da"
   },
   {
    "arquivo": "material/conferir_pagina_custodiada_20261218.py",
@@ -65,6 +70,16 @@
    "sha256": "f3cad481bef9fa5be6636b2b7f7cb490146682e9f5827280c7cde744841d9be2"
   },
   {
+   "arquivo": "material/fichas/campinas-2023-pnmcg-meio-biotico.md",
+   "bytes": 3563,
+   "sha256": "0972147f39b867eb9da28f9489c7b5fbc017486b15a517b4b1d666b7e1325a08"
+  },
+  {
+   "arquivo": "material/fichas/ceaflor-2026-site-e-mais-expressao-2019.md",
+   "bytes": 3924,
+   "sha256": "a5717ee6591a2c258b0d721227fc4ef663017ded716280a2e39a85fbe13e346d"
+  },
+  {
    "arquivo": "material/fichas/elaine-de-fa-tima-dutra-pereira.md",
    "bytes": 5371,
    "sha256": "c27dde91491f373c17287d68c9087f17cff7ff80931e8306825b4fc03ae98334"
@@ -78,6 +93,11 @@
    "arquivo": "material/fichas/embrapa-2025-arace-bambu-nativo-bioplasticos.md",
    "bytes": 3584,
    "sha256": "a76f9bc623ba20ca3d0c1b3b64a8b9e86ae121ee14591ac8d9537994cba30bac"
+  },
+  {
+   "arquivo": "material/fichas/enciclopedia-biosfera-2021-curitiba.md",
+   "bytes": 2315,
+   "sha256": "ffacd56fe29ec04c85db3579a3b8f7c515a77ab167ff0f321247892dab45a626"
   },
   {
    "arquivo": "material/fichas/exoticas-invasoras.md",
@@ -135,6 +155,16 @@
    "sha256": "535b392a23d6084de79a5223cc081abb513ff9823187f5d6250218b837fd1f07"
   },
   {
+   "arquivo": "material/fichas/institutobotanica-2013-rbasp-plantas-exoticas.md",
+   "bytes": 3537,
+   "sha256": "55d2fc51356b23029794b5d45cece2acb6efc37599f6c3bb56561a2f1263e8a4"
+  },
+  {
+   "arquivo": "material/fichas/itapetininga-2020-parque-manoel-silverio.md",
+   "bytes": 3207,
+   "sha256": "3a029a047438305e4db049344156f36dd642831b6db33a618048d99a02e5628c"
+  },
+  {
    "arquivo": "material/fichas/manejo-exoticas-pnb-icmbio.md",
    "bytes": 4670,
    "sha256": "1f3f9a27ba2ab16d9f5031f9e75a057085389fa2f2cab5c530f88e6a1539bc75"
@@ -170,6 +200,21 @@
    "sha256": "860f5b5edb5948fc80a34481043e30213e9019a67b3639df66dc86bd83578ffb"
   },
   {
+   "arquivo": "material/fichas/trabiju-2024-pindamonhangaba.md",
+   "bytes": 2528,
+   "sha256": "71b569b375b4e109ab4ff0e54a0d1dc914e3f75158b3e0e9d3ca9a2482fae153"
+  },
+  {
+   "arquivo": "material/fichas/ufmg-2016-ferreira-phyllostachys-aurea.md",
+   "bytes": 2931,
+   "sha256": "f43b0c9ce3edbac3d617dadfd8621176ea2625343baebe6127c018ad4cfb67ab"
+  },
+  {
+   "arquivo": "material/fichas/ufpr-2017-dolci-vila-velha.md",
+   "bytes": 2863,
+   "sha256": "1919beac3f78ed88d0f95658a2a912008ae75e08d430af56eba1a089011c3853"
+  },
+  {
    "arquivo": "material/fichas/unesp-2025-ilhabela-bambu-invasor.md",
    "bytes": 4154,
    "sha256": "2191322063a20d0be041886c952a6263a265c71b0bf40eb405f9ec35e080e1fd"
@@ -190,9 +235,25 @@
    "sha256": "3b71dd5085618c4d5511fd9938c0acc0780a3dda024ccbf0009c016de4152e33"
   }
  ],
- "total_material": 34,
+ "total_material": 43,
  "o_que_nao_viaja": "PDFs de terceiros (custodia privada com sha256); a fonte web aberta vai por URL+sha nos manifestos",
  "custodia": {
+  "lotes": [
+   {
+    "data": "2026-12-18",
+    "drive": "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/bambu-exotico-e-nativo-20261218",
+    "arquivos": 17,
+    "manifesto": "MANIFESTO_CUSTODIA_DRIVE.json",
+    "conferencia_de_pagina": "material/CONFERENCIA_PAGINA_CUSTODIADA_20261218.json"
+   },
+   {
+    "data": "2026-12-20",
+    "drive": "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/bambu-exotico-e-nativo-rmc-20261220",
+    "arquivos": 12,
+    "manifesto": "material/MANIFESTO_FONTES_WEB_RMC_20261220.json",
+    "recibo": "_privado/custodia-backup-001/RECIBO_CUSTODIA_BAMBU-EXOTICO-NATIVO_WEB_RMC_20261220.json"
+   }
+  ],
   "drive": "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/bambu-exotico-e-nativo-20261218",
   "arquivos": 17,
   "manifesto": "MANIFESTO_CUSTODIA_DRIVE.json",
@@ -202,5 +263,10 @@
   "quantidade": 4,
   "origem": "triagem de 254 PDFs da colecao Advances in Bamboo Science (2026-12-18)",
   "custodia": "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/bambu-exotico-e-nativo-20261218/bamboo-science-4"
+ },
+ "fichas_rmc_20261220": {
+  "quantidade": 8,
+  "origem": "fontes de terceiros e parques paulistas custodiados em 2026-12-20",
+  "custodia": "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/bambu-exotico-e-nativo-rmc-20261220"
  }
 }
