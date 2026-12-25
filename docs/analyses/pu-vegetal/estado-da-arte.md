@@ -1,7 +1,7 @@
 ---
 tipo_documental: estado-da-arte
 estado_documental: em-revisao-documental
-data_revisao: 2026-09-05
+data_revisao: 2026-12-24
 responsavel_curadoria: Fabio Takwara
 frente_referencia: PU-VEGETAL
 ---
@@ -216,9 +216,11 @@ A literatura de engenharia de materiais da gaveta reúne investigações sobre a
 - **[Carvalho (2023)](carvalho-2023-paineis-casca-mamona-pu.md):** painéis de casca de mamona com adesivo de PU; apenas adesão interna e inchamento atenderam aos requisitos da NBR 14810;
 - **[Cazella (2022)](cazella-2022-paineis-pinus-pet-pu.md) e [Silva Neto (2026)](silvaneto-2026-paineis-pinus-pet-pu.md):** painéis de partículas de Pinus associadas a PET reciclado aglutinados com PU de mamona, evidenciando redução de inchamento e ganho mecânico com prensagem a 100 °C;
 - **[Oliveira (2019)](oliveira-2019-paineis-eucalipto-couro-pu.md):** painéis de eucalipto e resíduos de couro com resina de mamona atendendo a requisitos experimentais de P4 da NBR 14810/2013 em condições secas.
+- **[José & Beraldo (2010)](jose-beraldo-2010-bambusa-vulgaris-pu-ricino.md):** painéis de partículas de *Bambusa vulgaris* com PU bicomponente de óleo de rícino em 5%, 10% e 15%; 10% e 15% estatisticamente equivalentes e superiores a 5% (densidade 690,67 kg/m³; MOR 10,65 MPa; compressão 6,39 MPa; inchamento 24 h 9,04%; absorção 24 h 57,58%), mas **não atingiram os valores mínimos da NBR 14810** — conclusão dos autores: uso restrito a mobiliário e ambientes protegidos da intempérie.
 
 ### 7.3. Interface Bambu–PU e Acústica
 - **[Marinho et al. (2013)](marinho-pu-mamona-bambu-polimeros.md):** partículas de bambu em matriz de PU com redução de absorção de água, mas sem avaliação de resistência mecânica à flexão ou tração;
+- **[Napolitano et al. (2024)](napolitano-2024-paineis-sanduiche-bambu-pu-mamona-umidade.md):** painéis sanduíche de pele de alumínio (0,4 mm), núcleo de anéis de *Bambusa tuldoides* e adesivo de PU de mamona (Imperveg, A:B 1:1,2) expostos em câmara a 100 % RH por 8 e 30 dias: o **PU ganha** (módulo compressivo +261 % e resistência +373 % em 30 dias; tração +38,5 % de módulo, sem mudança de resistência), enquanto os **anéis de bambu perdem** (até 78 % em módulo e resistência) e o painel perde carga; mecanismo atribuído pelos autores à trimerização do isocianato induzida pela água; o efeito é do polímero e do painel de alumínio, não de colmo natural revestido;
 - **[Wei et al. (2022)](wei-et-al-2022-tubos-bambu-espuma-pu.md):** tubos compósitos de lâminas de bambu com epóxi preenchidos com espuma de PU, estudo que não avalia colmos naturais nem espuma vegetal;
 - **[Pereira (2020)](ficha-pibit-lucas-aciole-painel-acustico.md):** relatório PIBITI em que a espuma isolada MAMONEX RD70 obteve NRC 0,21–0,25, inferior às mantas de fibras vegetais puras (0,35–0,67).
 
@@ -238,6 +240,8 @@ A literatura de engenharia de materiais da gaveta reúne investigações sobre a
 2. **Carência de Ensaios Clínicos Robustos:** ausência de ensaios clínicos controlados, randomizados e cegados em seres humanos;
 3. **Bloqueio de Flamabilidade e Desempenho ao Fogo:** o certificado UL 94 V-2 ([LCP100267](certificado-ul94-imperveg-2010.md)) restringe-se à amostra avaliada e não se estende a compósitos bambu–PU ou derivados estruturais;
 4. **Falta de Padronização Analítica:** grande parte dos trabalhos antigos não especifica proporções estequiométricas, pureza de reagentes ou teores exatos de aditivos.
+5. **Durabilidade em Intempérie Não Medida:** o único ensaio de exposição à umidade do corpus (Napolitano et al. 2024) é de câmara a 100 % RH por 8 e 30 dias e envelhecimento natural de 1 a 2 anos entre 62 e 80 % RH, em corpo de prova de PU e painel sanduíche de alumínio; não há exposição prolongada a sol, chuva e ciclagem de molhagem-secagem, nem em colmo natural revestido. O resultado é misto e não autoriza a leitura de que o PU de mamona protege o bambu: o polímero ganha com a umidade (trimerização do isocianato segundo os autores), o bambu perde até 78 % e o painel perde carga; no painel de partículas de *Bambusa vulgaris* de José & Beraldo (2010) o material absorveu 57,6–79,1 % em 24 h e não atingiu a NBR 14810.
+6. **Conformidade Normativa Parcial:** as leituras normativas são dos autores, em condições de bancada; Carvalho (2023) e José & Beraldo (2010) registraram explicitamente que os painéis não atenderam à NBR 14810, e nenhuma obra do corpus tem verificação por laboratório acreditado.
 
 ---
 
@@ -267,6 +271,7 @@ A literatura de engenharia de materiais da gaveta reúne investigações sobre a
 - [Costa (2022) — Propriedades elétricas, dielétricas e piezoelétricas da matriz](costa-2022-propriedades-eletricas-pu-mamona.md)
 - [Dias (2024) — Absorção de água de fibras e compósitos de PU](dias-2024-absorcao-fibras-compostos.md)
 - [IMPERVEG UG 132 A — Ficha documental de produto](ficha-tecnica-imperveg-ug132a.md)
+- [José & Beraldo (2010) — Painéis de partículas de Bambusa vulgaris com PU de óleo de rícino](jose-beraldo-2010-bambusa-vulgaris-pu-ricino.md)
 - [Kamaruddin et al. (2022) — Tratamento alcalino de fibras (referência metodológica)](kamaruddin-et-al-2022-tratamento-alcalino-capim-limao.md)
 - [Leithold Neto (2015) — Biodegradação de bioespumas](leithold-2015-biodegradacao-bioespumas.md)
 - [Lopes (2020) — Compósito de bagaço de cana e PU](lopes-2020-composto-bagaco-cana.md)
@@ -275,6 +280,7 @@ A literatura de engenharia de materiais da gaveta reúne investigações sobre a
 - [Marinho et al. (2013) — Compósito de PU de mamona com partículas de bambu](marinho-pu-mamona-bambu-polimeros.md)
 - [Medeiros (2023) — Compósitos de PU de mamona e quitosana](medeiros-2023-compositos-pu-quitosana.md)
 - [Melo (2023) — Compósito de reparo de madeira](melo-2023-composto-reparo-madeira.md)
+- [Napolitano et al. (2024) — Painéis sanduíche de alumínio e anéis de Bambusa tuldoides com PU de mamona sob envelhecimento por umidade](napolitano-2024-paineis-sanduiche-bambu-pu-mamona-umidade.md)
 - [Naccache (s.d.) — Tratamentos do bambu como reforço em concreto](naccache-tratamentos-bambu-concreto.md)
 - [Oliveira (2019) — Painéis de eucalipto e couro com PU](oliveira-2019-paineis-eucalipto-couro-pu.md)
 - [Pereira (2020) — Painel acústico de materiais vegetais (PIBITI UniCEUB)](ficha-pibit-lucas-aciole-painel-acustico.md)
