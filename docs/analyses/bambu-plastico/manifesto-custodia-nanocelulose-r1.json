@@ -3,7 +3,7 @@
   "frente": "BAMBU-PLASTICO",
   "lote": "BAMBU-PLASTICO-NANOCELULOSE-R2_20261225",
   "historico_r1": "A coorte R1 permanece registrada neste manifesto; a R2 não redownloadou nem recustodiou os cinco originais.",
-  "r2_fontes_novas": "Nenhuma fonte integral nova foi custodiada. Huang et al. (2024) e as demais sementes permanecem pendentes nominais; resumos não entram como evidência.",
+  "r2_fontes_novas": "Nenhuma fonte integral nova foi custodiada na R2 ou nesta manutenção R3. Huang permanece P0 central; quatro sementes adicionais estão registradas separadamente, sem leitura ou acesso verificado nesta manutenção.",
   "data": "2026-12-25",
   "destino_canonico": "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/BAMBU-PLASTICO-NANOCELULOSE-R1_20261225/",
   "conta": "Drive pessoal do titular via remoto gdrive-pessoal-rw",
@@ -143,6 +143,56 @@
       "doi": "10.2903/j.efsa.2021.6790",
       "estado": "integral_pendente",
       "motivo": "PDF oficial respondeu HTTP 403; o artigo não foi custodiado nem fichado."
+    }
+  ],
+  "sementes_nucleares_fora_coorte_r1": [
+    {
+      "autores": "Wang et al.",
+      "ano": 2015,
+      "doi": "10.1016/j.indcrop.2015.03.086",
+      "prioridade": "P0_genealogia",
+      "identificacao": "identificada_no_handoff",
+      "acesso": "nao_verificado_nesta_manutencao",
+      "custodia": "nao_custodiada",
+      "leitura_integral": false,
+      "ficha": false,
+      "evidencia_disponivel": "Nenhum registro local de tentativa adicional nesta manutenção; DOI nominal preservado."
+    },
+    {
+      "autores": "Ren et al.",
+      "ano": 2022,
+      "doi": "10.1016/j.ijbiomac.2022.04.171",
+      "prioridade": "P0_antecedente",
+      "identificacao": "identificada_no_handoff",
+      "acesso": "nao_verificado_nesta_manutencao",
+      "custodia": "nao_custodiada",
+      "leitura_integral": false,
+      "ficha": false,
+      "evidencia_disponivel": "Nenhum registro local de tentativa adicional nesta manutenção; DOI nominal preservado."
+    },
+    {
+      "autores": "Ejima et al.",
+      "ano": 2013,
+      "doi": "10.1126/science.1237265",
+      "prioridade": "P0_genealogia",
+      "identificacao": "identificada_no_handoff",
+      "acesso": "nao_verificado_nesta_manutencao",
+      "custodia": "nao_custodiada",
+      "leitura_integral": false,
+      "ficha": false,
+      "evidencia_disponivel": "Nenhum registro local de tentativa adicional nesta manutenção; DOI nominal preservado."
+    },
+    {
+      "autores": "Guimarães Jr. et al.",
+      "ano": 2015,
+      "doi": "10.1166/jnn.2015.10854",
+      "prioridade": "P0_genealogia_brasileira",
+      "identificacao": "identificada_no_handoff",
+      "acesso": "nao_verificado_nesta_manutencao",
+      "custodia": "nao_custodiada",
+      "leitura_integral": false,
+      "ficha": false,
+      "evidencia_disponivel": "Nenhum registro local de tentativa adicional nesta manutenção; DOI nominal preservado."
     }
   ]
 }

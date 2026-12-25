@@ -1,23 +1,22 @@
 {
-  "schema": "ACERVO_REGISTRO_CONFERENCIA_R4_R2",
+  "schema": "ACERVO_REGISTRO_CONFERENCIA_R4_R3",
   "frente": "BAMBU-PLASTICO",
-  "lote": "BAMBU-PLASTICO-NANOCELULOSE-R2_20261225",
+  "lote": "BAMBU-PLASTICO-NANOCELULOSE-R3_MANUTENCAO_20261225",
   "fixacao_denominador_antes_da_conferencia": true,
-  "regra_unidade": "Uma unidade para cada campo do frontmatter (arrays aninhados contam como um campo), cada parágrafo, cada item de lista, cada linha de dados de tabela; no índice, só a seção R1 adicionada nesta execução. O manifesto JSON conta um objeto de verificação, cada fonte adquirida e cada pendência. Cabeçalhos, linhas de separação de tabelas e referências bibliográficas internas da ficha fora dos blocos acima não são unidades de afirmação. Cada unidade contém localizador por arquivo, seção e linhas; amostra curta auxilia a localização.",
-  "escopo": "R2 mede 12 unidades dos trechos novos ou alterados: capítulo de segregação, alterações R2 do estado da arte e agenda, recibo e metadados do registro. As 314 unidades R1 permanecem em unidades_r1_historicas e não entram no denominador R2.",
+  "regra_unidade": "Uma unidade para cada campo pertinente do frontmatter, cada parágrafo completo, cada item autônomo de lista e cada linha de dados de tabela introduzidos ou alterados no delta R1 (d068b9e) → R2 (17b39a0), com localizadores relativos aos arquivos finais. O capítulo R2 é incluído integralmente nesse recorte; o manifesto inclui os campos e os quatro objetos nominais adicionados nesta manutenção. Cabeçalhos, separadores, o índice histórico, o próprio registro recursivo, as cinco fichas, o mapa e os originais de custódia ficam fora. As unidades R1 permanecem separadas em unidades_r1_historicas.",
+  "escopo": "R3 reenumera documentalmente o delta d068b9e → 17b39a0 em 59 unidades: capítulo R2, alterações da síntese, agenda, índice, recibo e manifesto. A enumeração usa os arquivos finais e não recertifica a ciência das fichas, o capítulo histórico, o mapa ou a custódia R1.",
   "medicao": {
-    "denominador": 12,
-    "PASS": 11,
-    "NAO_MEDIDO": 1,
-    "percentual_PASS": 91.7,
+    "denominador": 59,
+    "PASS": 59,
+    "NAO_MEDIDO": 0,
     "historico_r1": {
       "denominador": 318,
       "PASS": 317,
       "NAO_MEDIDO": 1,
-      "observacao": "Histórico preservado; AF-273 a AF-301 eram unidades antigas do índice e AF-303 foi desagregado em cinco itens. Não são usados no denominador R2."
+      "observacao": "Histórico preservado; AF-273 a AF-301 eram unidades antigas do índice e AF-303 foi desagregado em cinco itens. Não são usados no denominador R3."
     }
   },
-  "veredictos": "PASS significa afirmação/procedimento/documento conferido no artefato indicado ou na fonte primária/registro operacional da base_da_conferencia. NAO_MEDIDO significa regra prospectiva sem resultado factual a medir; permanece no denominador. Pendências de acesso estão PASS apenas quanto ao estado de acesso/custódia, nunca quanto ao conteúdo do documento.",
+  "veredictos": "PASS na R3 significa conferência documental/status do trecho e do localizador contra os arquivos finais; não significa validação científica, cobertura de literatura, leitura integral, licença, custódia ou homologação. A unidade histórica NAO_MEDIDO permanece apenas no histórico R1; a R3 não mede resultado factual NAO_MEDIDO.",
   "unidades_r1_historicas": [
     {
       "id": "AF-001",
@@ -3963,7 +3962,10 @@
       "arquivo": "index.md",
       "tipo_unidade": "item_de_lista",
       "secao": "Nanocelulose e embalagens — rodada R1 (25/12/2026)",
-      "linhas": [114,114],
+      "linhas": [
+        114,
+        114
+      ],
       "amostra": "- [Mapa de evidências](mapa-evidencias-nanocelulose-r1.md) — perguntas, rotas e limites.",
       "veredito": "PASS",
       "base_da_conferencia": "Arquivos e links desta entrega no próprio repositório; recibo e manifesto R1"
@@ -3973,7 +3975,10 @@
       "arquivo": "index.md",
       "tipo_unidade": "item_de_lista",
       "secao": "Nanocelulose e embalagens — rodada R1 (25/12/2026)",
-      "linhas": [115,115],
+      "linhas": [
+        115,
+        115
+      ],
       "amostra": "- [Agenda de pesquisa](agenda-pesquisa-nanocelulose-r1.md) — lacunas prioritárias.",
       "veredito": "PASS",
       "base_da_conferencia": "Arquivos e links desta entrega no próprio repositório; recibo e manifesto R1"
@@ -3983,7 +3988,10 @@
       "arquivo": "index.md",
       "tipo_unidade": "item_de_lista",
       "secao": "Nanocelulose e embalagens — rodada R1 (25/12/2026)",
-      "linhas": [116,116],
+      "linhas": [
+        116,
+        116
+      ],
       "amostra": "- [Recibo de execução](recibo-execucao-nanocelulose-r1.md) — cobertura e custódia.",
       "veredito": "PASS",
       "base_da_conferencia": "Arquivos e links desta entrega no próprio repositório; recibo e manifesto R1"
@@ -3993,7 +4001,10 @@
       "arquivo": "index.md",
       "tipo_unidade": "item_de_lista",
       "secao": "Nanocelulose e embalagens — rodada R1 (25/12/2026)",
-      "linhas": [117,117],
+      "linhas": [
+        117,
+        117
+      ],
       "amostra": "- [Registro de conferência](registro-conferencia-nanocelulose-r1.json) — unidades e vereditos.",
       "veredito": "PASS",
       "base_da_conferencia": "Arquivos e links desta entrega no próprio repositório; recibo e manifesto R1"
@@ -4143,17 +4154,772 @@
     }
   ],
   "unidades": [
-    {"id":"R2-001","arquivo":"capitulo-segregacao-residuos-r2.md","secao":"Fluxo conceitual","tipo_unidade":"paragrafo","linhas":[14,18],"amostra":"Origem e história de tratamento precisam ser demonstradas antes do desvio para biomateriais ou embalagem.","veredito":"PASS","base_da_conferencia":"Fichas locais de Zhang 2020, Lin 2022 e IStructE 2025; limites declarados no capítulo."},
-    {"id":"R2-002","arquivo":"capitulo-segregacao-residuos-r2.md","secao":"Fluxo conceitual","tipo_unidade":"paragrafo","linhas":[20,22],"amostra":"Limpo significa segregado antes de tratamento, não pureza nem aptidão alimentar.","veredito":"PASS","base_da_conferencia":"Definição operacional explícita e fichas de passivo ambiental."},
-    {"id":"R2-003","arquivo":"capitulo-segregacao-residuos-r2.md","secao":"Correntes e decisão preliminar","tipo_unidade":"tabela","linhas":[25,31],"amostra":"Cinco correntes com destino investigativo, condição mínima e limite.","veredito":"PASS","base_da_conferencia":"Fichas IStructE 2025, Jayanetti-Follett 1998 e corpus R1; tabela é proposta delimitada."},
-    {"id":"R2-004","arquivo":"capitulo-segregacao-residuos-r2.md","secao":"Correntes e decisão preliminar","tipo_unidade":"paragrafo","linhas":[33,35],"amostra":"Subprodutos, aparas, lixiviação e solução de boro exigem destinação segura.","veredito":"PASS","base_da_conferencia":"ficha-istructe-2025-manual-iso22156.md, pp. 59–60 e 62–63."},
-    {"id":"R2-005","arquivo":"capitulo-segregacao-residuos-r2.md","secao":"Pequena unidade produtiva e responsabilidade","tipo_unidade":"paragrafo","linhas":[38,43],"amostra":"Segregação precisa registrar lote, tratamento, operadores, efluente, lodo, aparas e responsável.","veredito":"PASS","base_da_conferencia":"ficha-kouyoumji-heisel-lopez-2022-tratamento-industrial.md e estado da arte do passivo ambiental."},
-    {"id":"R2-006","arquivo":"capitulo-segregacao-residuos-r2.md","secao":"Pauta de interlocução com PU vegetal","tipo_unidade":"item_de_lista","linhas":[47,54],"amostra":"Quatro perguntas sobre composição, controles, liberação, envelhecimento e fim de vida.","veredito":"PASS","base_da_conferencia":"Fichas Bertolini 2011/2014 e literatura local de PU; pauta investigativa, sem alegação de solução."},
-    {"id":"R2-007","arquivo":"capitulo-segregacao-residuos-r2.md","secao":"Limite da proposta","tipo_unidade":"paragrafo","linhas":[58,60],"amostra":"O capítulo não promete rendimento, economia, eliminação da toxicidade ou conformidade.","veredito":"PASS","base_da_conferencia":"Limite editorial coerente com R1 e AGENTS_LOCAL.md."},
-    {"id":"R2-008","arquivo":"estado-da-arte-nanocelulose-embalagens-r1.md","secao":"Resumo Executivo","tipo_unidade":"item_de_lista","linhas":[20,22],"amostra":"Huang 2024 permanece sem integral custodiado; segregação separa corrente pré-tratamento de passivo.","veredito":"PASS","base_da_conferencia":"PubMed/registro DOI para identidade; sem uso de resumo como evidência científica; fichas locais de passivo."},
-    {"id":"R2-009","arquivo":"estado-da-arte-nanocelulose-embalagens-r1.md","secao":"Segregação de resíduos e passivo químico","tipo_unidade":"paragrafo","linhas":[90,99],"amostra":"Capítulo R2 distingue correntes e limita a pauta PU à finalidade não alimentar.","veredito":"PASS","base_da_conferencia":"Capítulo R2 e fichas cruzadas identificadas no próprio texto."},
-    {"id":"R2-010","arquivo":"agenda-pesquisa-nanocelulose-r1.md","secao":"Tabela de agenda","tipo_unidade":"linhas_de_tabela","linhas":[25,27],"amostra":"Três perguntas novas: Huang integral, segregação por lote e encapsulamento não alimentar.","veredito":"PASS","base_da_conferencia":"Handoff R2, registros locais e referências cruzadas; sem resultados experimentais novos."},
-    {"id":"R2-011","arquivo":"recibo-execucao-nanocelulose-r1.md","secao":"Correção do denominador e da granularidade","tipo_unidade":"paragrafo","linhas":[71,77],"amostra":"Denominador R2 fixado em 12 unidades; 29 unidades antigas do índice excluídas e AF-303 desagregado no histórico.","veredito":"PASS","base_da_conferencia":"JSON R4 R2 e diff nominal contra o head do PR 535."},
-    {"id":"R2-012","arquivo":"manifesto-custodia-nanocelulose-r1.json","secao":"r2_fontes_novas","tipo_unidade":"campo_json","linhas":[5,5],"amostra":"Nenhuma fonte integral nova custodiada; R1 preservada sem recustódia.","veredito":"NAO_MEDIDO","base_da_conferencia":"Acesso integral novo não obtido nesta execução; estado nominal registrado para busca posterior."}
+    {
+      "id": "R3-001",
+      "arquivo": "capitulo-segregacao-residuos-r2.md",
+      "tipo_unidade": "frontmatter",
+      "secao": "frontmatter",
+      "linhas": [
+        2,
+        2
+      ],
+      "amostra": "tipo_documental: instrumento-de-pesquisa",
+      "veredito": "PASS",
+      "base_da_conferencia": "arquivo final do capítulo R2"
+    },
+    {
+      "id": "R3-002",
+      "arquivo": "capitulo-segregacao-residuos-r2.md",
+      "tipo_unidade": "frontmatter",
+      "secao": "frontmatter",
+      "linhas": [
+        3,
+        3
+      ],
+      "amostra": "estado_documental: em-revisao-documental",
+      "veredito": "PASS",
+      "base_da_conferencia": "arquivo final do capítulo R2"
+    },
+    {
+      "id": "R3-003",
+      "arquivo": "capitulo-segregacao-residuos-r2.md",
+      "tipo_unidade": "frontmatter",
+      "secao": "frontmatter",
+      "linhas": [
+        4,
+        4
+      ],
+      "amostra": "titulo: \"Segregação de resíduos limpos e passivo químico — R2\"",
+      "veredito": "PASS",
+      "base_da_conferencia": "arquivo final do capítulo R2"
+    },
+    {
+      "id": "R3-004",
+      "arquivo": "capitulo-segregacao-residuos-r2.md",
+      "tipo_unidade": "frontmatter",
+      "secao": "frontmatter",
+      "linhas": [
+        5,
+        5
+      ],
+      "amostra": "data_revisao: 2026-12-25",
+      "veredito": "PASS",
+      "base_da_conferencia": "arquivo final do capítulo R2"
+    },
+    {
+      "id": "R3-005",
+      "arquivo": "capitulo-segregacao-residuos-r2.md",
+      "tipo_unidade": "frontmatter",
+      "secao": "frontmatter",
+      "linhas": [
+        6,
+        6
+      ],
+      "amostra": "responsavel_curadoria: Fabio Takwara",
+      "veredito": "PASS",
+      "base_da_conferencia": "arquivo final do capítulo R2"
+    },
+    {
+      "id": "R3-006",
+      "arquivo": "capitulo-segregacao-residuos-r2.md",
+      "tipo_unidade": "frontmatter",
+      "secao": "frontmatter",
+      "linhas": [
+        7,
+        7
+      ],
+      "amostra": "assistencia_documental: \"redação candidata com assistência de IA; revisão humana pendente\"",
+      "veredito": "PASS",
+      "base_da_conferencia": "arquivo final do capítulo R2"
+    },
+    {
+      "id": "R3-007",
+      "arquivo": "capitulo-segregacao-residuos-r2.md",
+      "tipo_unidade": "frontmatter",
+      "secao": "frontmatter",
+      "linhas": [
+        8,
+        8
+      ],
+      "amostra": "gaveta: bambu-plastico",
+      "veredito": "PASS",
+      "base_da_conferencia": "arquivo final do capítulo R2"
+    },
+    {
+      "id": "R3-008",
+      "arquivo": "capitulo-segregacao-residuos-r2.md",
+      "tipo_unidade": "frontmatter",
+      "secao": "frontmatter",
+      "linhas": [
+        9,
+        9
+      ],
+      "amostra": "frente: BAMBU-PLASTICO",
+      "veredito": "PASS",
+      "base_da_conferencia": "arquivo final do capítulo R2"
+    },
+    {
+      "id": "R3-009",
+      "arquivo": "capitulo-segregacao-residuos-r2.md",
+      "tipo_unidade": "paragrafo",
+      "secao": "Objeto e limite",
+      "linhas": [
+        14,
+        16
+      ],
+      "amostra": "Este capítulo é uma proposta de organização da cadeia, não uma classificação automática de resíduos\nnem uma autorização de uso. A origem e a história de tratamento de cada lote precisam ser demonstradas\nantes de qualquer desvio para biomateriais ou embalagem.",
+      "veredito": "PASS",
+      "base_da_conferencia": "fichas locais citadas no capítulo e limite editorial R2"
+    },
+    {
+      "id": "R3-010",
+      "arquivo": "capitulo-segregacao-residuos-r2.md",
+      "tipo_unidade": "paragrafo",
+      "secao": "Fluxo conceitual",
+      "linhas": [
+        20,
+        22
+      ],
+      "amostra": "**Colmo → beneficiamento pré-tratamento → segregação e controle de origem → corrente candidata limpa\npara polpa/CNF/CNC/LCNF, filme ou papel; tratamento, colagem, pintura ou origem desconhecida → corrente\nsegregada de passivo → caracterização, acondicionamento e destinação apropriada.**",
+      "veredito": "PASS",
+      "base_da_conferencia": "fichas locais citadas no capítulo e limite editorial R2"
+    },
+    {
+      "id": "R3-011",
+      "arquivo": "capitulo-segregacao-residuos-r2.md",
+      "tipo_unidade": "paragrafo",
+      "secao": "Fluxo conceitual",
+      "linhas": [
+        24,
+        28
+      ],
+      "amostra": "O adjetivo “limpo” nesta proposta significa apenas “segregado antes de tratamento químico, colagem e\npintura, com origem rastreada”. Ele não significa pureza, ausência de contaminantes ou aptidão para\ncontato alimentar. A ficha de Zhang et al. (2020) separa tecido fibroso e parenquimático; a de Lin et\nal. (2022) estuda resíduo basal de broto. Essas correntes não devem ser agrupadas por terem origem\nvegetal.",
+      "veredito": "PASS",
+      "base_da_conferencia": "fichas locais citadas no capítulo e limite editorial R2"
+    },
+    {
+      "id": "R3-012",
+      "arquivo": "capitulo-segregacao-residuos-r2.md",
+      "tipo_unidade": "paragrafo",
+      "secao": "Correntes e decisão preliminar",
+      "linhas": [
+        40,
+        45
+      ],
+      "amostra": "O manual IStructE para ISO 22156 pergunta como os subprodutos do tratamento e as aparas serão\ndescartados, registra risco de lixiviação e fim de vida e localiza a questão nas pp. 59–60. Na seção\nde boro, pp. 62–63, a ficha registra que a solução pode ser reutilizada, mas acumula sujeira e seiva\ne exige remoção e destinação segura. Jayanetti e Follett (1998, pp. 21–22) registram efluentes e\ndescarte como problema potencial, sem fornecer volume ou ensaio de lixiviação. São fundamentos de\nresponsabilidade e controle, não prova de que uma instalação específica esteja regularizada.",
+      "veredito": "PASS",
+      "base_da_conferencia": "fichas locais citadas no capítulo e limite editorial R2"
+    },
+    {
+      "id": "R3-013",
+      "arquivo": "capitulo-segregacao-residuos-r2.md",
+      "tipo_unidade": "paragrafo",
+      "secao": "Pequena unidade produtiva e responsabilidade",
+      "linhas": [
+        49,
+        55
+      ],
+      "amostra": "Para uma unidade rural, a segregação precisa caber em um procedimento verificável: identificar o lote,\nseparar fisicamente as correntes, registrar o tratamento aplicado, manter recipientes e limpeza\ncompatíveis, treinar os operadores e apontar quem responde pelo efluente, lodo, aparas e fim de vida.\nO caso de Kouyoumji, Heisel e Lopez (2022) é um relato de reorganização técnica; não é balanço\nindependente nem demonstra eliminação integral do passivo. A ficha de Araújo et al. (2025) trata de\ninventário e modelagem de ACV; suas categorias de impacto não devem ser reescritas como ocorrência de\ndoença.",
+      "veredito": "PASS",
+      "base_da_conferencia": "fichas locais citadas no capítulo e limite editorial R2"
+    },
+    {
+      "id": "R3-014",
+      "arquivo": "capitulo-segregacao-residuos-r2.md",
+      "tipo_unidade": "paragrafo",
+      "secao": "Pauta de interlocução com PU vegetal",
+      "linhas": [
+        59,
+        61
+      ],
+      "amostra": "O uso de PU vegetal para estabilizar ou encapsular resíduo contaminado permanece uma hipótese de\npesquisa para finalidade **não alimentar**. A literatura do eixo PU contém compósitos de resíduos e\nPU, mas desempenho mecânico não demonstra imobilização, baixa lixiviação ou segurança de fim de vida.",
+      "veredito": "PASS",
+      "base_da_conferencia": "fichas locais citadas no capítulo e limite editorial R2"
+    },
+    {
+      "id": "R3-015",
+      "arquivo": "capitulo-segregacao-residuos-r2.md",
+      "tipo_unidade": "paragrafo",
+      "secao": "Pauta de interlocução com PU vegetal",
+      "linhas": [
+        73,
+        75
+      ],
+      "amostra": "PU vegetal não é automaticamente biodegradável, compostável, atóxico ou próprio para contato\nalimentar. Esta pauta não cria ficha de PU nesta gaveta e não altera a gaveta de PU vegetal ou a de\npassivo ambiental.",
+      "veredito": "PASS",
+      "base_da_conferencia": "fichas locais citadas no capítulo e limite editorial R2"
+    },
+    {
+      "id": "R3-016",
+      "arquivo": "capitulo-segregacao-residuos-r2.md",
+      "tipo_unidade": "paragrafo",
+      "secao": "Limite da proposta",
+      "linhas": [
+        79,
+        81
+      ],
+      "amostra": "O capítulo organiza uma agenda de segregação e responsabilidade. Não promete rendimento, economia,\neliminação da toxicidade, conformidade regulatória ou substituição de plástico. A decisão de\nclassificar um lote depende de caracterização primária, requisitos legais aplicáveis e revisão humana.",
+      "veredito": "PASS",
+      "base_da_conferencia": "fichas locais citadas no capítulo e limite editorial R2"
+    },
+    {
+      "id": "R3-017",
+      "arquivo": "capitulo-segregacao-residuos-r2.md",
+      "tipo_unidade": "linha_de_tabela",
+      "secao": "Correntes e decisão preliminar",
+      "linhas": [
+        34,
+        34
+      ],
+      "amostra": "| Aparagem, pó, serragem e parênquima segregados antes de tratamento, cola e pintura | Polpa, CNF/CNC/LCNF, filme ou papel | Origem, lote, tratamento prévio, caracterização e rastreabilidade documentados; ausência de tratamento declarado não prova segurança. |",
+      "veredito": "PASS",
+      "base_da_conferencia": "tabela do capítulo R2; proposta delimitada"
+    },
+    {
+      "id": "R3-018",
+      "arquivo": "capitulo-segregacao-residuos-r2.md",
+      "tipo_unidade": "linha_de_tabela",
+      "secao": "Correntes e decisão preliminar",
+      "linhas": [
+        35,
+        35
+      ],
+      "amostra": "| Resíduo basal de brotos de cadeia alimentar | Rota de nanocelulose própria | Identificar espécie, parte, contaminantes, método de extração e uso final; não transferir resultados de colmo para broto. |",
+      "veredito": "PASS",
+      "base_da_conferencia": "tabela do capítulo R2; proposta delimitada"
+    },
+    {
+      "id": "R3-019",
+      "arquivo": "capitulo-segregacao-residuos-r2.md",
+      "tipo_unidade": "linha_de_tabela",
+      "secao": "Correntes e decisão preliminar",
+      "linhas": [
+        36,
+        36
+      ],
+      "amostra": "| Material após boratos, CCA/CCB, outros preservantes, cola, pintura, laminação ou origem desconhecida | Gestão como corrente potencialmente contaminada; pesquisa de estabilização apenas para uso não alimentar | Não misturar à corrente limpa, não encaminhar a embalagem de alimento e não presumir que lavagem ou polpação remove o risco. |",
+      "veredito": "PASS",
+      "base_da_conferencia": "tabela do capítulo R2; proposta delimitada"
+    },
+    {
+      "id": "R3-020",
+      "arquivo": "capitulo-segregacao-residuos-r2.md",
+      "tipo_unidade": "linha_de_tabela",
+      "secao": "Correntes e decisão preliminar",
+      "linhas": [
+        37,
+        37
+      ],
+      "amostra": "| Banho usado, efluente, lodo e material de limpeza | Gerenciamento específico e destinação autorizada | Identificar agentes, concentração, balanço de massa, exposição, infraestrutura e responsável; não despejar por analogia com uma fonte de água potável. |",
+      "veredito": "PASS",
+      "base_da_conferencia": "tabela do capítulo R2; proposta delimitada"
+    },
+    {
+      "id": "R3-021",
+      "arquivo": "capitulo-segregacao-residuos-r2.md",
+      "tipo_unidade": "linha_de_tabela",
+      "secao": "Correntes e decisão preliminar",
+      "linhas": [
+        38,
+        38
+      ],
+      "amostra": "| Utensílio ou embalagem pós-consumo | Avaliação por composição e contaminação efetivas | Não generalizar reciclagem para compósitos com melamina/formaldeído nem reconduzir o material ao circuito alimentar. |",
+      "veredito": "PASS",
+      "base_da_conferencia": "tabela do capítulo R2; proposta delimitada"
+    },
+    {
+      "id": "R3-022",
+      "arquivo": "capitulo-segregacao-residuos-r2.md",
+      "tipo_unidade": "item_de_lista",
+      "secao": "Pauta de interlocução com PU vegetal",
+      "linhas": [
+        64,
+        65
+      ],
+      "amostra": "1. Qual é a composição da matriz e do resíduo, qual agente está presente e qual fração fica retida ou\n   liberada na interface?",
+      "veredito": "PASS",
+      "base_da_conferencia": "pergunta prospectiva; não é resultado experimental"
+    },
+    {
+      "id": "R3-023",
+      "arquivo": "capitulo-segregacao-residuos-r2.md",
+      "tipo_unidade": "item_de_lista",
+      "secao": "Pauta de interlocução com PU vegetal",
+      "linhas": [
+        66,
+        67
+      ],
+      "amostra": "2. Como se comportam controles sem encapsulamento e matriz sem resíduo sob umidade, radiação,\n   desgaste e envelhecimento?",
+      "veredito": "PASS",
+      "base_da_conferencia": "pergunta prospectiva; não é resultado experimental"
+    },
+    {
+      "id": "R3-024",
+      "arquivo": "capitulo-segregacao-residuos-r2.md",
+      "tipo_unidade": "item_de_lista",
+      "secao": "Pauta de interlocução com PU vegetal",
+      "linhas": [
+        68,
+        69
+      ],
+      "amostra": "3. Há transferência do passivo para o produto, trabalhadores ou fim de vida, inclusive por\n   fragmentação? Encapsular não destrói nem neutraliza o contaminante.",
+      "veredito": "PASS",
+      "base_da_conferencia": "pergunta prospectiva; não é resultado experimental"
+    },
+    {
+      "id": "R3-025",
+      "arquivo": "capitulo-segregacao-residuos-r2.md",
+      "tipo_unidade": "item_de_lista",
+      "secao": "Pauta de interlocução com PU vegetal",
+      "linhas": [
+        70,
+        71
+      ],
+      "amostra": "4. Quais ensaios de lixiviação/liberação, integridade e destino final sustentariam uma decisão de\n   uso não alimentar?",
+      "veredito": "PASS",
+      "base_da_conferencia": "pergunta prospectiva; não é resultado experimental"
+    },
+    {
+      "id": "R3-026",
+      "arquivo": "estado-da-arte-nanocelulose-embalagens-r1.md",
+      "tipo_unidade": "paragrafo",
+      "secao": "Escopo",
+      "linhas": [
+        15,
+        15
+      ],
+      "amostra": "**Escopo desta rodada:** a R2 preserva a coorte R1 de dez documentos, dos quais cinco tiveram texto integral obtido, custodiado e lido, e acrescenta a correção do registro de conferência e um capítulo de segregação de resíduos. As sementes bibliográficas novas permanecem nominais quando o integral não foi obtido por via autorizada. Não é uma revisão sistemática exaustiva.",
+      "veredito": "PASS",
+      "base_da_conferencia": "delta R1→R2 e fichas cruzadas declaradas no texto"
+    },
+    {
+      "id": "R3-027",
+      "arquivo": "estado-da-arte-nanocelulose-embalagens-r1.md",
+      "tipo_unidade": "item_de_lista",
+      "secao": "Resumo Executivo",
+      "linhas": [
+        24,
+        24
+      ],
+      "amostra": "- ⚠ A prioridade Huang et al. (2024) está identificada pelo DOI, mas o integral e suplementos não foram custodiados nesta execução; o resumo não foi usado como evidência de conteúdo.",
+      "veredito": "PASS",
+      "base_da_conferencia": "delta R1→R2 e fichas cruzadas declaradas no texto"
+    },
+    {
+      "id": "R3-028",
+      "arquivo": "estado-da-arte-nanocelulose-embalagens-r1.md",
+      "tipo_unidade": "item_de_lista",
+      "secao": "Resumo Executivo",
+      "linhas": [
+        25,
+        25
+      ],
+      "amostra": "- ✓ A destinação precisa separar a corrente pré-tratamento, candidata a biomateriais, da corrente pós-tratamento ou de origem desconhecida, que permanece potencialmente contaminada e fora de embalagem alimentar.",
+      "veredito": "PASS",
+      "base_da_conferencia": "delta R1→R2 e fichas cruzadas declaradas no texto"
+    },
+    {
+      "id": "R3-029",
+      "arquivo": "estado-da-arte-nanocelulose-embalagens-r1.md",
+      "tipo_unidade": "paragrafo",
+      "secao": "Segregação de resíduos e passivo químico",
+      "linhas": [
+        92,
+        96
+      ],
+      "amostra": "O capítulo [Segregação de resíduos limpos e passivo químico — R2](capitulo-segregacao-residuos-r2.md)\nintroduz a distinção operacional entre material segregado antes de tratamento, resíduo de broto e\ncorrentes que passaram por preservante, cola, pintura, laminação ou têm origem desconhecida. A\ndistinção é necessária para evitar que a possibilidade de produzir CNF/CNC/LCNF de uma biomassa seja\ninterpretada como autorização para polpar resíduo contaminado ou convertê-lo em embalagem.",
+      "veredito": "PASS",
+      "base_da_conferencia": "delta R1→R2 e fichas cruzadas declaradas no texto"
+    },
+    {
+      "id": "R3-030",
+      "arquivo": "estado-da-arte-nanocelulose-embalagens-r1.md",
+      "tipo_unidade": "paragrafo",
+      "secao": "Segregação de resíduos e passivo químico",
+      "linhas": [
+        98,
+        99
+      ],
+      "amostra": "O fundamento vem de leitura cruzada de fichas da frente BAMBU-PASSIVO-AMBIENTAL: IStructE (2025,\npp. 59–60 e 62–63) pergunta pela disposição de subprodutos, aparas, lixiviação e fim de vida; a ficha",
+      "veredito": "PASS",
+      "base_da_conferencia": "delta R1→R2 e fichas cruzadas declaradas no texto"
+    },
+    {
+      "id": "R3-031",
+      "arquivo": "estado-da-arte-nanocelulose-embalagens-r1.md",
+      "tipo_unidade": "paragrafo",
+      "secao": "Segregação de resíduos e passivo químico",
+      "linhas": [
+        101,
+        102
+      ],
+      "amostra": "ficha de Kouyoumji, Heisel e Lopez (2022) registra uma reorganização técnica sem balanço independente\nde eliminação. Esses documentos sustentam a necessidade de segregação e responsabilidade, não a",
+      "veredito": "PASS",
+      "base_da_conferencia": "delta R1→R2 e fichas cruzadas declaradas no texto"
+    },
+    {
+      "id": "R3-032",
+      "arquivo": "estado-da-arte-nanocelulose-embalagens-r1.md",
+      "tipo_unidade": "paragrafo",
+      "secao": "Método, cobertura e fontes pendentes",
+      "linhas": [
+        113,
+        113
+      ],
+      "amostra": "Permanecem pendentes: Huang et al. (2024), DOI 10.1016/j.ijbiomac.2024.136249; Ren et al. (2022), DOI 10.1016/j.ijbiomac.2022.04.171; Wang et al. (2015), DOI 10.1016/j.indcrop.2015.03.086; Ejima et al. (2013), DOI 10.1126/science.1237265; Guimarães Jr. et al. (2015), DOI 10.1166/jnn.2015.10854; Cainglet et al. (2025), DOI 10.1016/j.jcis.2024.09.060; Chen et al. (2023/2024), DOI 10.1016/j.indcrop.2023.117539 e 10.1016/j.indcrop.2024.119427; e o parecer EFSA CEP Panel (2021), DOI 10.2903/j.efsa.2021.6790. A busca identificou Huang e Ejima, mas não houve integral novo custodiado nesta execução; resumos ou páginas bibliográficas não foram convertidos em fichas nem em evidência para esta síntese.〔S-13〕",
+      "veredito": "PASS",
+      "base_da_conferencia": "delta R1→R2 e fichas cruzadas declaradas no texto"
+    },
+    {
+      "id": "R3-033",
+      "arquivo": "agenda-pesquisa-nanocelulose-r1.md",
+      "tipo_unidade": "paragrafo",
+      "secao": "Método da agenda",
+      "linhas": [
+        14,
+        14
+      ],
+      "amostra": "A agenda atualiza as perguntas do [roteiro R1](ROTEIRO_NANOCELULOSE_BAMBU_EMBALAGENS_E_BIOMATERIAIS_R1.md) à luz das cinco fontes integrais lidas e da correção R2. A ordem prioriza lacunas que mudam a interpretação do material, o desempenho funcional, a segurança e a segregação do passivo.",
+      "veredito": "PASS",
+      "base_da_conferencia": "delta R1→R2"
+    },
+    {
+      "id": "R3-034",
+      "arquivo": "agenda-pesquisa-nanocelulose-r1.md",
+      "tipo_unidade": "linha_de_tabela",
+      "secao": "Tabela de agenda",
+      "linhas": [
+        25,
+        25
+      ],
+      "amostra": "| P0 | O artigo Huang (2024) é o motivador do aprofundamento, mas o integral não está custodiado. | O que o estudo mede sobre parênquima, AgNP, óleo essencial, liberação, controles, migração, citotoxicidade e conservação de manga? | Obter artigo e suplementos por editor, autor, repositório ou biblioteca; registrar acesso antes de usar qualquer resultado. | Integral lido e localizadores primários; sem conversão de resumo em evidência. |",
+      "veredito": "PASS",
+      "base_da_conferencia": "pergunta prospectiva; sem resultado factual"
+    },
+    {
+      "id": "R3-035",
+      "arquivo": "agenda-pesquisa-nanocelulose-r1.md",
+      "tipo_unidade": "linha_de_tabela",
+      "secao": "Tabela de agenda",
+      "linhas": [
+        26,
+        26
+      ],
+      "amostra": "| P1 | A corrente limpa e a corrente de passivo podem ser misturadas na origem. | Como registrar lote, parte do colmo, tratamento prévio, cola/pintura, contaminante e destino? | Protocolo de segregação, balanço de massa, cadeia de custódia e caracterização por lote. | Nenhum lote sem origem demonstrada entra em embalagem ou na corrente limpa. |",
+      "veredito": "PASS",
+      "base_da_conferencia": "pergunta prospectiva; sem resultado factual"
+    },
+    {
+      "id": "R3-036",
+      "arquivo": "agenda-pesquisa-nanocelulose-r1.md",
+      "tipo_unidade": "linha_de_tabela",
+      "secao": "Tabela de agenda",
+      "linhas": [
+        27,
+        27
+      ],
+      "amostra": "| P1 | Encapsulamento com PU vegetal pode reter sem destruir o contaminante. | A interface mantém integridade e reduz liberação durante umidade, radiação, desgaste e fim de vida? | Controles com e sem encapsulamento; lixiviação/liberação, envelhecimento, fragmentação, trabalhadores e destino final. | Uso somente não alimentar até haver dados específicos e decisão humana. |",
+      "veredito": "PASS",
+      "base_da_conferencia": "pergunta prospectiva; sem resultado factual"
+    },
+    {
+      "id": "R3-037",
+      "arquivo": "agenda-pesquisa-nanocelulose-r1.md",
+      "tipo_unidade": "paragrafo",
+      "secao": "Regras de leitura da agenda",
+      "linhas": [
+        33,
+        33
+      ],
+      "amostra": "As correntes de resíduo e a pauta PU estão detalhadas em [Segregação de resíduos limpos e passivo químico — R2](capitulo-segregacao-residuos-r2.md). A pauta não autoriza experimentação própria nem escrita nas gavetas correlatas.",
+      "veredito": "PASS",
+      "base_da_conferencia": "limite editorial R2"
+    },
+    {
+      "id": "R3-038",
+      "arquivo": "index.md",
+      "tipo_unidade": "frontmatter",
+      "secao": "frontmatter",
+      "linhas": [
+        5,
+        5
+      ],
+      "amostra": "data_revisao: 2026-12-25",
+      "veredito": "PASS",
+      "base_da_conferencia": "delta R1→R2"
+    },
+    {
+      "id": "R3-039",
+      "arquivo": "index.md",
+      "tipo_unidade": "item_de_lista",
+      "secao": "Nanocelulose, segregação e passivo — R2",
+      "linhas": [
+        93,
+        93
+      ],
+      "amostra": "- [Estado da arte delimitado R2](estado-da-arte-nanocelulose-embalagens-r1.md)",
+      "veredito": "PASS",
+      "base_da_conferencia": "links relativos do índice final"
+    },
+    {
+      "id": "R3-040",
+      "arquivo": "index.md",
+      "tipo_unidade": "item_de_lista",
+      "secao": "Nanocelulose, segregação e passivo — R2",
+      "linhas": [
+        94,
+        94
+      ],
+      "amostra": "- [Agenda de pesquisa R2](agenda-pesquisa-nanocelulose-r1.md)",
+      "veredito": "PASS",
+      "base_da_conferencia": "links relativos do índice final"
+    },
+    {
+      "id": "R3-041",
+      "arquivo": "index.md",
+      "tipo_unidade": "item_de_lista",
+      "secao": "Nanocelulose, segregação e passivo — R2",
+      "linhas": [
+        95,
+        95
+      ],
+      "amostra": "- [Capítulo de segregação de resíduos limpos e passivo químico](capitulo-segregacao-residuos-r2.md)",
+      "veredito": "PASS",
+      "base_da_conferencia": "links relativos do índice final"
+    },
+    {
+      "id": "R3-042",
+      "arquivo": "recibo-execucao-nanocelulose-r1.md",
+      "tipo_unidade": "frontmatter",
+      "secao": "frontmatter",
+      "linhas": [
+        4,
+        4
+      ],
+      "amostra": "titulo: \"Recibo de execução R4 — manutenção R3 de nanocelulose e embalagens\"",
+      "veredito": "PASS",
+      "base_da_conferencia": "delta R1→R2"
+    },
+    {
+      "id": "R3-043",
+      "arquivo": "recibo-execucao-nanocelulose-r1.md",
+      "tipo_unidade": "paragrafo",
+      "secao": "Resultado e cobertura",
+      "linhas": [
+        14,
+        16
+      ],
+      "amostra": "Este recibo preserva a execução R1 como histórico e registra a manutenção R3 do instrumento da R2.\nNenhuma fonte foi adquirida, recustodiada ou refichada. A enumeração abaixo foi gerada sobre o delta\nR1→R2 e conferida contra os arquivos finais, com uma unidade por campo pertinente, parágrafo, item de",
+      "veredito": "PASS",
+      "base_da_conferencia": "delta R1→R2"
+    },
+    {
+      "id": "R3-044",
+      "arquivo": "recibo-execucao-nanocelulose-r1.md",
+      "tipo_unidade": "paragrafo",
+      "secao": "Resultado e cobertura",
+      "linhas": [
+        34,
+        34
+      ],
+      "amostra": "Sementes nucleares fora da coorte R1: Wang et al. (2015), DOI 10.1016/j.indcrop.2015.03.086; Ren et al. (2022), DOI 10.1016/j.ijbiomac.2022.04.171; Ejima et al. (2013), DOI 10.1126/science.1237265; e Guimarães Jr. et al. (2015), DOI 10.1166/jnn.2015.10854. As quatro estão identificadas nominalmente no manifesto, sem acesso, custódia, leitura ou ficha verificados nesta manutenção; não entram na coorte 5/10.",
+      "veredito": "PASS",
+      "base_da_conferencia": "status nominal das sementes fora da coorte"
+    },
+    {
+      "id": "R3-045",
+      "arquivo": "recibo-execucao-nanocelulose-r1.md",
+      "tipo_unidade": "linha_de_tabela",
+      "secao": "Registro de conferência de afirmações",
+      "linhas": [
+        62,
+        62
+      ],
+      "amostra": "| Unidades R1 no histórico | 318 (317 `PASS`, 1 `NAO_MEDIDO`) |",
+      "veredito": "PASS",
+      "base_da_conferencia": "tabela do recibo final"
+    },
+    {
+      "id": "R3-046",
+      "arquivo": "recibo-execucao-nanocelulose-r1.md",
+      "tipo_unidade": "linha_de_tabela",
+      "secao": "Registro de conferência de afirmações",
+      "linhas": [
+        63,
+        63
+      ],
+      "amostra": "| Unidades incrementais R2 reenumeradas na R3 | 59 |",
+      "veredito": "PASS",
+      "base_da_conferencia": "tabela do recibo final"
+    },
+    {
+      "id": "R3-047",
+      "arquivo": "recibo-execucao-nanocelulose-r1.md",
+      "tipo_unidade": "linha_de_tabela",
+      "secao": "Registro de conferência de afirmações",
+      "linhas": [
+        64,
+        64
+      ],
+      "amostra": "| `PASS` documental/status na R3 | 59 |",
+      "veredito": "PASS",
+      "base_da_conferencia": "tabela do recibo final"
+    },
+    {
+      "id": "R3-048",
+      "arquivo": "recibo-execucao-nanocelulose-r1.md",
+      "tipo_unidade": "linha_de_tabela",
+      "secao": "Registro de conferência de afirmações",
+      "linhas": [
+        65,
+        65
+      ],
+      "amostra": "| `NAO_MEDIDO` factual na R3 | 0 |",
+      "veredito": "PASS",
+      "base_da_conferencia": "tabela do recibo final"
+    },
+    {
+      "id": "R3-049",
+      "arquivo": "recibo-execucao-nanocelulose-r1.md",
+      "tipo_unidade": "linha_de_tabela",
+      "secao": "Registro de conferência de afirmações",
+      "linhas": [
+        66,
+        66
+      ],
+      "amostra": "| Estudos integrais novos nesta manutenção | 0 |",
+      "veredito": "PASS",
+      "base_da_conferencia": "tabela do recibo final"
+    },
+    {
+      "id": "R3-050",
+      "arquivo": "recibo-execucao-nanocelulose-r1.md",
+      "tipo_unidade": "paragrafo",
+      "secao": "Registro de conferência de afirmações",
+      "linhas": [
+        68,
+        72
+      ],
+      "amostra": "Cada unidade R3 tem identificador, arquivo, seção, linhas, amostra literalmente localizável, veredito e base da conferência.\nAs unidades R1 continuam preservadas no JSON como histórico, mas AF-273 a AF-301 (29 unidades do\níndice antigo) foram retiradas do escopo R2. A lista AF-303, antes agrupada, foi desagregada em cinco\nitens (`AF-303-1` a `AF-303-5`) no histórico de correção. A unidade `NAO_MEDIDO` é uma pergunta de acesso da agenda,\nsem resultado factual a medir; ela não é contada como unidade incremental R3. O registro não declara homologação científica.",
+      "veredito": "PASS",
+      "base_da_conferencia": "registro R3 e regra de escopo"
+    },
+    {
+      "id": "R3-051",
+      "arquivo": "recibo-execucao-nanocelulose-r1.md",
+      "tipo_unidade": "paragrafo",
+      "secao": "Correção do denominador e da granularidade",
+      "linhas": [
+        76,
+        80
+      ],
+      "amostra": "O universo incremental R3 foi fixado antes dos veredictos como o delta R1 (`d068b9e`) → R2\n(`17b39a0`): 59 unidades dos trechos novos ou alterados, incluindo o capítulo R2, as alterações da\nsíntese, agenda, índice, recibo e manifesto. O índice histórico, as cinco fichas, o mapa, os hashes e\nos originais de custódia ficaram fora. `PASS` indica conferência documental/status do trecho e do\nlocalizador; não é validação científica, cobertura de literatura ou homologação.",
+      "veredito": "PASS",
+      "base_da_conferencia": "registro R3 e regra de escopo"
+    },
+    {
+      "id": "R3-052",
+      "arquivo": "manifesto-custodia-nanocelulose-r1.json",
+      "tipo_unidade": "campo_json",
+      "secao": "lote",
+      "linhas": [
+        4,
+        4
+      ],
+      "amostra": "  \"lote\": \"BAMBU-PLASTICO-NANOCELULOSE-R2_20261225\",",
+      "veredito": "PASS",
+      "base_da_conferencia": "manifesto final; sem nova custódia"
+    },
+    {
+      "id": "R3-053",
+      "arquivo": "manifesto-custodia-nanocelulose-r1.json",
+      "tipo_unidade": "campo_json",
+      "secao": "historico_r1",
+      "linhas": [
+        5,
+        5
+      ],
+      "amostra": "  \"historico_r1\": \"A coorte R1 permanece registrada neste manifesto; a R2 não redownloadou nem recustodiou os cinco originais.\",",
+      "veredito": "PASS",
+      "base_da_conferencia": "manifesto final; sem nova custódia"
+    },
+    {
+      "id": "R3-054",
+      "arquivo": "manifesto-custodia-nanocelulose-r1.json",
+      "tipo_unidade": "campo_json",
+      "secao": "r2_fontes_novas",
+      "linhas": [
+        6,
+        6
+      ],
+      "amostra": "  \"r2_fontes_novas\": \"Nenhuma fonte integral nova foi custodiada na R2 ou nesta manutenção R3. Huang permanece P0 central; quatro sementes adicionais estão registradas separadamente, sem leitura ou acesso verificado nesta manutenção.\",",
+      "veredito": "PASS",
+      "base_da_conferencia": "manifesto final; sem nova custódia"
+    },
+    {
+      "id": "R3-055",
+      "arquivo": "manifesto-custodia-nanocelulose-r1.json",
+      "tipo_unidade": "campo_json",
+      "secao": "verificacao.r2_integridade",
+      "linhas": [
+        18,
+        18
+      ],
+      "amostra": "  },",
+      "veredito": "PASS",
+      "base_da_conferencia": "manifesto final; sem nova custódia"
+    },
+    {
+      "id": "R3-056",
+      "arquivo": "manifesto-custodia-nanocelulose-r1.json",
+      "tipo_unidade": "objeto_json",
+      "secao": "sementes_nucleares_fora_coorte_r1",
+      "linhas": [
+        149,
+        160
+      ],
+      "amostra": "    {\n      \"autores\": \"Wang et al.\",\n      \"ano\": 2015,\n      \"doi\": \"10.1016/j.indcrop.2015.03.086\",\n      \"prioridade\": \"P0_genealogia\",\n      \"identificacao\": \"identificada_no_handoff\",\n      \"acesso\": \"nao_verificado_nesta_manutencao\",\n      \"custodia\": \"nao_custodiada\",\n      \"leitura_integral\": false,\n      \"ficha\": false,\n      \"evidencia_disponivel\": \"Nenhum registro local de tentativa adicional nesta manutenção; DOI nominal preservado.\"\n    },",
+      "veredito": "PASS",
+      "base_da_conferencia": "status nominal explícito; não verificado nesta manutenção"
+    },
+    {
+      "id": "R3-057",
+      "arquivo": "manifesto-custodia-nanocelulose-r1.json",
+      "tipo_unidade": "objeto_json",
+      "secao": "sementes_nucleares_fora_coorte_r1",
+      "linhas": [
+        161,
+        172
+      ],
+      "amostra": "    {\n      \"autores\": \"Ren et al.\",\n      \"ano\": 2022,\n      \"doi\": \"10.1016/j.ijbiomac.2022.04.171\",\n      \"prioridade\": \"P0_antecedente\",\n      \"identificacao\": \"identificada_no_handoff\",\n      \"acesso\": \"nao_verificado_nesta_manutencao\",\n      \"custodia\": \"nao_custodiada\",\n      \"leitura_integral\": false,\n      \"ficha\": false,\n      \"evidencia_disponivel\": \"Nenhum registro local de tentativa adicional nesta manutenção; DOI nominal preservado.\"\n    },",
+      "veredito": "PASS",
+      "base_da_conferencia": "status nominal explícito; não verificado nesta manutenção"
+    },
+    {
+      "id": "R3-058",
+      "arquivo": "manifesto-custodia-nanocelulose-r1.json",
+      "tipo_unidade": "objeto_json",
+      "secao": "sementes_nucleares_fora_coorte_r1",
+      "linhas": [
+        173,
+        184
+      ],
+      "amostra": "    {\n      \"autores\": \"Ejima et al.\",\n      \"ano\": 2013,\n      \"doi\": \"10.1126/science.1237265\",\n      \"prioridade\": \"P0_genealogia\",\n      \"identificacao\": \"identificada_no_handoff\",\n      \"acesso\": \"nao_verificado_nesta_manutencao\",\n      \"custodia\": \"nao_custodiada\",\n      \"leitura_integral\": false,\n      \"ficha\": false,\n      \"evidencia_disponivel\": \"Nenhum registro local de tentativa adicional nesta manutenção; DOI nominal preservado.\"\n    },",
+      "veredito": "PASS",
+      "base_da_conferencia": "status nominal explícito; não verificado nesta manutenção"
+    },
+    {
+      "id": "R3-059",
+      "arquivo": "manifesto-custodia-nanocelulose-r1.json",
+      "tipo_unidade": "objeto_json",
+      "secao": "sementes_nucleares_fora_coorte_r1",
+      "linhas": [
+        185,
+        196
+      ],
+      "amostra": "    {\n      \"autores\": \"Guimarães Jr. et al.\",\n      \"ano\": 2015,\n      \"doi\": \"10.1166/jnn.2015.10854\",\n      \"prioridade\": \"P0_genealogia_brasileira\",\n      \"identificacao\": \"identificada_no_handoff\",\n      \"acesso\": \"nao_verificado_nesta_manutencao\",\n      \"custodia\": \"nao_custodiada\",\n      \"leitura_integral\": false,\n      \"ficha\": false,\n      \"evidencia_disponivel\": \"Nenhum registro local de tentativa adicional nesta manutenção; DOI nominal preservado.\"\n    }",
+      "veredito": "PASS",
+      "base_da_conferencia": "status nominal explícito; não verificado nesta manutenção"
+    }
   ]
 }

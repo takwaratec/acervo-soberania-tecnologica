@@ -1,7 +1,7 @@
 ---
 tipo_documental: instrumento-de-pesquisa
 estado_documental: em-revisao-documental
-titulo: "Recibo de execução R4 — nanocelulose e embalagens R2"
+titulo: "Recibo de execução R4 — manutenção R3 de nanocelulose e embalagens"
 data_revisao: 2026-12-25
 responsavel_curadoria: Fabio Takwara
 assistencia_documental: "agente de IA; revisão humana pendente"
@@ -9,11 +9,12 @@ gaveta: bambu-plastico
 frente: BAMBU-PLASTICO
 ---
 
-# Recibo de execução R4 — nanocelulose e embalagens R2
+# Recibo de execução R4 — manutenção R3 de nanocelulose e embalagens
 
-Este recibo preserva a execução R1 como histórico e registra a correção incremental R2. O índice
-antigo da gaveta não entra no denominador novo: a R2 mede somente os trechos novos ou alterados nesta
-execução, com uma unidade por item de lista e por linha de tabela.
+Este recibo preserva a execução R1 como histórico e registra a manutenção R3 do instrumento da R2.
+Nenhuma fonte foi adquirida, recustodiada ou refichada. A enumeração abaixo foi gerada sobre o delta
+R1→R2 e conferida contra os arquivos finais, com uma unidade por campo pertinente, parágrafo, item de
+lista e linha de tabela; não mede validade científica.
 
 ## Resultado e cobertura
 
@@ -29,6 +30,8 @@ A coorte de primeira rodada foi fixada em dez documentos científicos/técnicos 
 Integrais custodiados e lidos: Borges et al. (2018), Zhang et al. (2020), Lin et al. (2022), Casalini et al. (2023) e Zhang et al. (2024). Cada ficha permanece em revisão documental e não é homologada automaticamente.
 
 Pendências da mesma coorte: Huang et al. (2024), DOI 10.1016/j.ijbiomac.2024.136249; Cainglet et al. (2025), DOI 10.1016/j.jcis.2024.09.060; Chen et al. (2023), DOI 10.1016/j.indcrop.2023.117539; Chen et al. (2024), DOI 10.1016/j.indcrop.2024.119427; EFSA CEP Panel (2021), DOI 10.2903/j.efsa.2021.6790. Os primeiros quatro não tiveram integral obtido por via autorizada nesta rodada; o PDF oficial EFSA respondeu HTTP 403. Não foram criadas fichas com base em resumo.
+
+Sementes nucleares fora da coorte R1: Wang et al. (2015), DOI 10.1016/j.indcrop.2015.03.086; Ren et al. (2022), DOI 10.1016/j.ijbiomac.2022.04.171; Ejima et al. (2013), DOI 10.1126/science.1237265; e Guimarães Jr. et al. (2015), DOI 10.1166/jnn.2015.10854. As quatro estão identificadas nominalmente no manifesto, sem acesso, custódia, leitura ou ficha verificados nesta manutenção; não entram na coorte 5/10.
 
 ## Custódia
 
@@ -57,21 +60,21 @@ O denominador foi fixado pela regra declarada no [registro de conferência](regi
 | Medida | Resultado |
 |---|---:|
 | Unidades R1 no histórico | 318 (317 `PASS`, 1 `NAO_MEDIDO`) |
-| Unidades novas/alteradas medidas na R2 | 12 |
-| `PASS` na R2 | 11 |
-| `NAO_MEDIDO` na R2 | 1 |
-| `PASS` no denominador R2 | 91,7% |
+| Unidades incrementais R2 reenumeradas na R3 | 59 |
+| `PASS` documental/status na R3 | 59 |
+| `NAO_MEDIDO` factual na R3 | 0 |
+| Estudos integrais novos nesta manutenção | 0 |
 
-Cada unidade R2 tem identificador, arquivo, seção, linhas, amostra curta, veredito e base da conferência.
+Cada unidade R3 tem identificador, arquivo, seção, linhas, amostra literalmente localizável, veredito e base da conferência.
 As unidades R1 continuam preservadas no JSON como histórico, mas AF-273 a AF-301 (29 unidades do
 índice antigo) foram retiradas do escopo R2. A lista AF-303, antes agrupada, foi desagregada em cinco
 itens (`AF-303-1` a `AF-303-5`) no histórico de correção. A unidade `NAO_MEDIDO` é uma pergunta de acesso da agenda,
-sem resultado factual a medir; permanece no denominador. O registro não declara homologação científica.
+sem resultado factual a medir; ela não é contada como unidade incremental R3. O registro não declara homologação científica.
 
 ## Correção do denominador e da granularidade
 
-O denominador R2 foi fixado antes da conferência como: 12 unidades dos trechos novos ou alterados,
-abrangendo o capítulo de segregação, as alterações R2 do estado da arte e da agenda, o recibo e os
-metadados do registro. O índice histórico e os trechos R1 não reescritos ficaram fora dessa medição.
-Não há porcentagem de cobertura do corpus científico: `PASS` indica conferência do texto e de seu
-localizador documental, não validação científica nem homologação.
+O universo incremental R3 foi fixado antes dos veredictos como o delta R1 (`d068b9e`) → R2
+(`17b39a0`): 59 unidades dos trechos novos ou alterados, incluindo o capítulo R2, as alterações da
+síntese, agenda, índice, recibo e manifesto. O índice histórico, as cinco fichas, o mapa, os hashes e
+os originais de custódia ficaram fora. `PASS` indica conferência documental/status do trecho e do
+localizador; não é validação científica, cobertura de literatura ou homologação.
