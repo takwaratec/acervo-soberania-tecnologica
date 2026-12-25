@@ -7,7 +7,7 @@ estado_documental: em-revisao-documental
 homologacao_automatica: false
 gaveta: soberania-social
 frente: SOBERANIA-SOCIAL
-versao: 2
+versao: 3
 data_revisao: 2026-12-24
 responsavel_curadoria: Fabio Takwara
 assistencia_documental: "agente de IA, sujeito a revisao humana"
@@ -218,8 +218,8 @@ projetos contratados em 2024–2025**: desembolso baixo por cronograma, não por
 mostrar **velocidade de execução do fundo**, não desvio das entidades.
 
 **Convênios federais — 75 registros, R$ 33,6 milhões pactuados.** Somando os convênios federais localizados
-por CNPJ, são **75 registros**, **R$ 33.621.442,79 pactuados** e **R$ 21.367.352,26 liberados**, entre 1996 e
-2024. A maior entidade é o ISA (51 convênios, R$ 18,5 mi pactuados, 1996–2015); seguem o IPAM (10 convênios,
+por nome da razão social — o filtro da API —, são **75 registros**, **R$ 33.621.442,79 pactuados** e
+**R$ 21.367.352,26 liberados**, entre 1996 e 2024. A maior entidade é o ISA (51 convênios, R$ 18,5 mi pactuados, 1996–2015); seguem o IPAM (10 convênios,
 R$ 7,5 mi), o IEB (5 convênios, R$ 5,6 mi) e o CI-Brasil (6 convênios, R$ 1,3 mi). Sem convênio federal
 localizado: IPÊ, Imaflora, FAS, Iepé, TNC Brasil, ICS e Arapyaú.
 
@@ -235,9 +235,10 @@ os recursos privados não têm o mesmo regime jurídico dos valores arrecadados 
 relatório afirma (p. 124) que doadores estrangeiros "comandam" a atuação das ONGs; é afirmação da CPI, e a
 formulação anterior é interpretação deste dossiê, não citação.
 
-**O dado que o texto precisa declarar.** Dos 75 convênios, **51 (68%) estão concluídos ou com contas
-aprovadas**. **Nenhuma prestação de contas rejeitada, nenhum inadimplente, nenhuma tomada de contas
-especial.** Omitir isso enfraquece o texto inteiro quando o adversário checar.
+**O dado que o texto precisa declarar.** Dos 75 convênios: **42 concluídos**, **9 com prestação de contas
+aprovada** e **1 com prestação de contas aprovada com ressalvas** — 51 (68%) somando concluídos e aprovados sem
+ressalvas; 52 (69%) incluindo o com ressalvas. **Nenhuma prestação de contas rejeitada, nenhum inadimplente,
+nenhuma tomada de contas especial.** Omitir isso enfraquece o texto inteiro quando o adversário checar.
 
 *Armadilha técnica, que custou duas rodadas:* o filtro da API de convênios é por **nome da razão social**, não
 por CNPJ. Quem consultar por CNPJ obtém zero e conclui erradamente que não há repasse.
@@ -287,11 +288,12 @@ Estas são grandezas de espécie diferente do superávit acumulado que a ata do 
 não se compara um com o outro, e não há demonstração de que os R$ 180,3 mi sejam parcela contábil daquele
 estoque.
 A fonte é o **RIC 1772/2026** (Câmara dos Deputados, Dep. Zé Vitor, 10/06/2026) — requerimento parlamentar de
-informações; a resposta que o acompanha registra que as portarias destinaram "25% do superávit" de cada fundo
-ao Plano Nacional sobre Mudança do Clima. Não é resposta do Ministério da Fazenda nem comprovante de
-transferência financeira. *Nota de precisão:* a resposta ao RIC não explicita sobre qual base incide o
-percentual de 25% — se superávit do exercício de 2025 ou acumulado —, e esse detalhe depende da Portaria
-1.464/2026, ainda não obtida na íntegra; não inferir base sem a portaria.
+informações; a **justificação do próprio requerimento** (pp. 4–5) registra que as portarias destinaram "25% do
+superávit" de cada fundo ao Plano Nacional sobre Mudança do Clima. Não há resposta anexa no documento
+disponibilizado; não é resposta do Ministério da Fazenda nem comprovante de transferência financeira. *Nota de
+precisão:* a justificação não explicita sobre qual base incide o percentual de 25% — se superávit do exercício
+de 2025 ou acumulado —, e esse detalhe depende da Portaria 1.464/2026, ainda não obtida na íntegra; não inferir
+base sem a portaria.
 
 **A precisão que protege o texto.** A Portaria 1.464/2026 não abate dívida diretamente. Destina ao
 Ministério da Fazenda (UG 170639) para **financiamento reembolsável**, com o BNDES como agente financeiro, e
@@ -309,9 +311,10 @@ empenhados sobre R$ 715,2 mi de LOA; 91,1% da atualizada); 2020 — **11,0%** (R
 a atualizada de R$ 323,6 mi — a divergência entre as duas dotações é o que muda a leitura de 2025); 2026, ano
 em curso — **11,3%** (R$ 72,7 mi sobre R$ 646,5 mi de LOA; 10,4% da atualizada de R$ 701,5 mi). **O dado que
 se sustenta:** entre 2020 e 2026, o empenho anual do FDD ficou entre ~10% e ~26% da dotação inicial — e, em
-2025, em 49,1% da atualizada. **Empenho não é pagamento:** o campo de valor executado da mesma API — o pago —
-fica entre 2% e 8% da LOA em toda a série (8,0% em 2025, R$ 49,5 mi). A baixa execução do fundo aparece nas
-duas medidas; a mais dura é a do pagamento, e é a que deve ser citada quando se disser "execução".
+2025, em 49,1% da atualizada. **Empenho não é pagamento:** o campo `valExecutado` ("valor executado") da mesma API fica entre 2% e 8% da LOA
+em toda a série (8,0% em 2025, R$ 49,5 mi). A API o nomeia "valor executado"; tratá-lo como pagamento exigiria
+fundamento documental que este corpus não traz — o que se afirma é o que o campo mede, e ele é menor que o
+empenhado em todos os anos.
 
 **Divergência de método, declarada.** A declaração da Senacon na CT-CGE (28/10/2025) fala em R$ 103 mi
 empenhados em 2025; a execução orçamentária registra **R$ 159,0 mi**. A diferença é de método e de data de
@@ -326,9 +329,10 @@ a distinção é essencial: (1) **contingenciamento crônico (até 2020)** — o
 oficial do Ministério da Justiça, diz que "o orçamento disponível equivale a 3% do que foi arrecadado pelo
 CFDD no exercício de 2014" (fólio 22, PDF p. 25); em 14 anos, de R$ 4,65 bi arrecadados, apenas **R$ 789,4 milhões** foram
 empenhados, menos de 20% (Lacerda Junior, UFPA/NAEA, 2023); (2) **EC 109/2021**, que abriu a desvinculação do
-superávit de fundos públicos para amortização de dívida (2021–2022), e cuja representação foi julgada
-**improcedente** pelo TCU no Acórdão 4113/2023, 1ª Câmara, que classificou o FDD como fundo público do Poder
-Executivo; (3) **EC 127/2022**, que redirecionou o superávit dos fundos, entre 2023 e 2027, ao piso salarial da
+superávit de fundos públicos para amortização de dívida (2021–2022) — e, segundo informação não verificada
+nesta investigação, sem fonte intermediária localizada no corpus, a representação contra ela foi julgada
+improcedente pelo TCU (Acórdão 4113/2023, 1ª Câmara), que teria classificado o FDD como fundo público do
+Poder Executivo; (3) **EC 127/2022**, que redirecionou o superávit dos fundos, entre 2023 e 2027, ao piso salarial da
 enfermagem; (4) **LC 211/2024**, que nomeia expressamente o FDD entre os fundos cujo superávit pode amortizar
 dívida, de 2025 a 2030; (5) **EC 136/2025**, invocada pelas portarias de maio de 2026 como fundamento da
 destinação excepcional e temporária de recursos de fundos públicos — é o instrumento constitucional que
@@ -358,8 +362,8 @@ geral no período é lacuna declarada, não fato medido.
 Na Ata da 286ª Reunião do CFDD (26/06/2025), o diretor do DPPDD informa ao Conselho que o Departamento
 "também está sendo demandado para viabilizar lançamento de editais de chamamento público" e lista quatro
 propostas sugeridas — ou seja: em junho de 2025, o edital ainda era intenção. **O paradoxo:** o fundo arrecada
-recorde, acumula R$ 7,3 bi de superávit, não abre chamamento geral — e o superávit tem destino legal definido
-fora da reparação.
+recorde, acumula R$ 7,3 bi de superávit e não abriu chamamento geral no período localizado (o último é de
+2020) — e o superávit tem destino legal definido fora da reparação.
 
 ### Os oito projetos de lei, e o que o Congresso fez com o principal
 
@@ -379,7 +383,7 @@ relator designado**.
 incluem proposições acrescidas por aditamento ao relatório. Citar as duas contagens com a explicação evita a
 leitura de número inflado.
 
-### O caso PEAC 60224: onde a proposta esbarra no fundo que não executa
+### O caso PEAC 60224: onde a proposta esbarra no fundo de execução baixa
 
 **Declaração de interesse:** o autor deste dossiê integrou o projeto como instrutor, sob coordenação da Profa.
 Dra. Tânia Cristina da Silva Cruz. O caso é apresentado como observação participante declarada, não como
@@ -405,8 +409,8 @@ proponente.** O caso entra como **proposta apresentada, sem desfecho documentado
 
 **O que o caso ilustra:** um projeto de soberania tecnológica — bambu como cadeia produtiva, tratamento de
 água, saneamento, habitação, formação de 500 famílias em vulnerabilidade — apresentado a um fundo cuja
-finalidade legal é exatamente essa, num momento em que o fundo arrecadava e não executava. **O que não
-ilustra:** que a retirada de R$ 180 milhões em 2026 tenha causado a não execução deste projeto. O problema é
+finalidade legal é exatamente essa, num momento em que o fundo arrecadava e empenhava entre ~10% e ~26% da
+dotação inicial (2020–2026). **O que não ilustra:** que a retirada de R$ 180 milhões em 2026 tenha causado a não execução deste projeto. O problema é
 anterior e estrutural — a série orçamentária em custódia (2019–2026) mostra 88,3% de empenho em 2019 e uma
 queda para 11,0% em 2020, que se repete em 2021; a série de 2018 não está em disco e não se afirma aquele
 exercício.
@@ -414,9 +418,11 @@ exercício.
 
 ### O limite do conjunto, e o que a legislação 2027 pode fazer
 
-**Não se afirma crime.** O TCU julgou improcedente; o TRF-3 validou a incorporação de R$ 3.198.177.688,74 do FDD
-ao Tesouro (o MPF tentou reverter; a AGU venceu). O enquadramento defensável é **esvaziamento da função legal do
-fundo**, com apoio doutrinário — não condenação judicial. **Os números da CT-CGE são declaração em ata**, não
+**Não se afirma crime.** O enquadramento defensável é **esvaziamento da função legal do fundo**, com apoio
+doutrinário — não condenação judicial. *Informação não verificada nesta investigação:* que o TCU tenha julgado
+improcedente a representação e que o TRF-3 tenha validado a incorporação de R$ 3.198.177.688,74 do FDD ao
+Tesouro (com o MPF tentando reverter e a AGU vencendo) não tem fonte intermediária localizada no corpus nem
+inteiro teor em custódia. **Os números da CT-CGE são declaração em ata**, não
 execução orçamentária certificada. **A ausência de chamamento em andamento** é o estado da página em 08/07/2026; não
 prova inexistência de chamamento em todo o período (houve dois, temáticos, em 2023). **O Caderno 2 está incompleto**: falta a consolidação financeira por entidade.
 Hash de cada artefato no inventário; hash não homologa conteúdo.
@@ -453,15 +459,16 @@ no mundo**: busca em sistema não é inventário exaustivo do Legislativo.
 
 ### O que estas obras juntas revelam
 
-Um só mecanismo descreve os dois corpos deste texto, e ele é de controle, não de substância: **o recurso sai
-de onde foi carimbado para outro destino, e — nos documentos lidos — não se localizou registro de
-responsabilização pelo trajeto.** No FDD, o não-aplicar virou autorização legal no art. 2º da LC 211/2024 — o
-dinheiro arrecadado por condenações tem, por lei, destino fora da reparação, e a série orçamentária mostra
-empenho entre ~10% e ~26% da dotação inicial entre 2020 e 2026 (49,1% da atualizada em 2025; pagamento entre 2%
-e 8% da LOA). Nas entidades, a comissão mediu **fluxo e transparência** — quatro entidades receberam, em
-2021-2022, entre R$ 17,7 e R$ 69,5 milhões por ano, com predominância estrangeira medida, e uma em cada três
-não publicou nem relatório nem demonstrações num dos dois anos —, mas **não calculou desvio nem deixou de
-aplicar** em nenhuma.
+Os dois corpos deste texto têm em comum um problema de **controle**, não de substância: **o recurso sai de
+onde foi carimbado para outro destino, e — nos documentos lidos — não se localizou registro de
+responsabilização pelo trajeto.** Os regimes são distintos — o FDD arrecada por condenação e multa; as
+entidades, por financiamento privado e convênios — e este texto não demonstra equivalência entre eles. No
+FDD, o não-aplicar virou autorização legal no art. 2º da LC 211/2024 — o dinheiro arrecadado por condenações
+tem, por lei, destino fora da reparação, e a série orçamentária mostra empenho entre ~10% e ~26% da dotação
+inicial entre 2020 e 2026 (49,1% da atualizada em 2025; o campo "valor executado" da API, entre 2% e 8% da LOA).
+Nas entidades, a comissão mediu **fluxo e transparência** — quatro entidades receberam, em 2021-2022, entre
+R$ 17,7 e R$ 69,5 milhões por ano, com predominância estrangeira medida, e uma em cada três não publicou nem
+relatório nem demonstrações num dos dois anos —, mas **não calculou desvio nem deixou de aplicar** em nenhuma.
 
 O que a CPI sustenta e este texto usa: **existe fluxo bilionário para a região, com controle frágil, e a
 pobreza sobre a qual ele opera é medida por instituto de pesquisa citado em nota (p. 210)**. O que ela não
@@ -477,8 +484,9 @@ que separa uma lista de referências de um índice de intenções.
 A **Portaria STN/MF nº 1.464/2026** na íntegra é o primeiro deles: é o ato que destina R$ 118,5 mi do FDD a
 financiamento reembolsável (21/05/2026), a URL do DOU retorna 404, e o valor está confirmado pelo RIC
 1772/2026; o ato deve ser baixado antes de citar, porque é ele que fixa a base do percentual de 25%. O
-**Acórdão 4113/2023 do TCU** (1ª Câmara), que julgou improcedente a representação, fundamenta o enquadramento
-e deve ser lido na íntegra antes de citar. Os **relatórios de gestão do FDD 2021–2025**, documentos oficiais do
+**Acórdão 4113/2023 do TCU** (1ª Câmara) — cuja menção é informação não verificada nesta investigação, sem
+fonte intermediária localizada no corpus — fundamenta o enquadramento e deve ser lido na íntegra antes de
+citar. Os **relatórios de gestão do FDD 2021–2025**, documentos oficiais do
 Ministério da Justiça, dariam a execução por ação 00YA e o comparativo com os exercícios anteriores. E as
 **atas do CFDD de 2024–2026** mostrariam quantos projetos foram deliberados por reunião — quatro de cerca de
 trinta estão em custódia.
@@ -499,9 +507,9 @@ traz também a **dotação atualizada**, e todo percentual de empenho tem de dec
 R$ 323,6 mi. A dotação pode ser muito maior do que o arrecadado no ano e muito maior do que o empenhado.
 
 **Empenho.** Ato que reserva a dotação para um compromisso — é o primeiro estágio da despesa. **Empenho não é
-pagamento** (o valor executado/pago é estágio posterior e menor). No FDD 2021: **R$ 31,5 mi empenhados sobre
-R$ 312 mi de dotação inicial (10,1%)**. Na série 2019–2026, o pago ficou entre 2% e 8% da dotação inicial — a
-medida mais dura da baixa execução é a do pagamento.
+pagamento** (o campo `valExecutado`, "valor executado", é estágio posterior e menor; sua equivalência a
+pagamento não tem fundamento documental neste corpus). No FDD 2021: **R$ 31,5 mi empenhados sobre R$ 312 mi de
+dotação inicial (10,1%)**. Na série 2019–2026, o valor executado ficou entre 2% e 8% da dotação inicial.
 
 **Superávit financeiro.** Saldo acumulado entre a arrecadação de todos os exercícios e a despesa executada;
 **estoque**, não sobra do exercício. No FDD: **R$ 7,3 bi entre 2008 e 2025** (declaração da Senacon na
@@ -548,9 +556,9 @@ parte da baixa destinação em outras áreas.
 pública o superávit financeiro de cinco fundos, entre eles o **FDD (inciso I)**. É a norma que converte a
 prática de esvaziamento em autorização expressa.
 
-**RIC 1772/2026.** Requerimento de Informação da Câmara (Dep. Zé Vitor, 10/06/2026) cuja resposta tabula as
-portarias STN de maio de 2026 — fonte formal dos **R$ 180,3 mi** do FDD e dos **17 fundos**; é requerimento
-parlamentar, não comprovante de transferência financeira.
+**RIC 1772/2026.** Requerimento de Informação da Câmara (Dep. Zé Vitor, 10/06/2026) cuja justificação (pp. 4–5)
+tabula as portarias STN de maio de 2026 — fonte formal dos **R$ 180,3 mi** do FDD e dos **17 fundos**; é
+requerimento parlamentar, não comprovante de transferência financeira; não há resposta anexa no documento.
 
 **RQS 292/2023.** Requerimento do Senado sobre o tema da CPI; a consulta mostra a tramitação encerrada em
 13/03/2024.
@@ -565,7 +573,7 @@ mi desembolsados (57,8%)**.
 que foi consultado naquela data, **não prova ausência no mundo**.
 
 **Prestação de contas.** Documento pelo qual o convenente demonstra a aplicação dos recursos. No levantamento:
-**75 convênios federais localizados, 51 concluídos ou com contas aprovadas, nenhuma prestação rejeitada**.
+**75 convênios federais localizados: 42 concluídos, 9 com contas aprovadas e 1 aprovado com ressalvas; nenhuma prestação rejeitada**.
 
 **Portal da Transparência (CGU).** Fonte oficial dos convênios federais, consultada pela API. **Armadilha:**
 o parâmetro `convenente` aceita nome da razão social, não CNPJ; consulta por CNPJ retorna zero.
@@ -613,8 +621,9 @@ CÂMARA DOS DEPUTADOS. **PL nº 1.398/2024**: consulta à tramitação. Brasíli
 [PASS · snapshot `camara_PL-1398-2024.html`]
 
 CÂMARA DOS DEPUTADOS. **Requerimento de Informação nº 1772/2026**, de 10 de junho de 2026, Dep. Zé Vitor.
-Brasília: Câmara dos Deputados, 2026. Requerimento parlamentar de informações; a resposta que o acompanha tabula
-as Portarias STN/MF 1.260/2026 e 1.464/2026. [PASS · `RIC-1772-2026_Camara_ZéVitor.pdf`]
+Brasília: Câmara dos Deputados, 2026. Requerimento parlamentar de informações; a justificação (pp. 4–5) tabula
+as Portarias STN/MF 1.260/2026 e 1.464/2026 — não há resposta anexa no documento.
+[PASS · `RIC-1772-2026_Camara_ZéVitor.pdf`]
 
 FUNDAÇÃO UNIVERSIDADE DE BRASÍLIA. **Anexo II — Formulário 'Proposta de Trabalho 2019/2020'**, de 15 de outubro
 de 2018, da proposta PEAC 60224 ao FDD. Brasília, 2018. [PASS · arquivado com o autor; ver inventário do FDD]
@@ -719,8 +728,9 @@ liberação de verbas'; é relato do proponente, não fonte independente]
 
 1. **Portaria STN/MF nº 1.464/2026 (íntegra):** a URL do DOU retorna 404; o valor é do RIC 1772/2026. É o ato que
    fixa a base do percentual de 25% — sem ele, não se afirma a base.
-2. **Acórdão 4113/2023 do TCU:** citado pelo que o próprio relatório descreve; o inteiro teor não está em
-   custódia.
+2. **Acórdão 4113/2023 do TCU e decisão do TRF-3:** informação não verificada nesta investigação — fonte
+   intermediária não localizada no corpus; o termo "4113" não ocorre no extrato do relatório da CPI, e o
+   inteiro teor não está em custódia.
 3. **Relatórios de gestão do FDD 2021–2025:** dariam a execução por ação 00YA, não levantada por unidade
    orçamentária.
 4. **Atas do CFDD de 2024–2026:** quatro de ~30 em custódia.
