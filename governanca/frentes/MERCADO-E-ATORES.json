@@ -1,0 +1,106 @@
+{
+ "front": "MERCADO-E-ATORES",
+ "repo": "takwaratec/acervo-soberania-tecnologica",
+ "write_scope": [
+  "docs/analyses/mercado-e-atores/**"
+ ],
+ "nome_humano": "Mercado e atores do bambu \u2014 quem produz, quem compra, quem financia e quanto vale",
+ "aberta_por": "FABIO_SOBERANO",
+ "aberta_em": "2026-12-25",
+ "topico": "Eixo mercado e atores do bambu no Brasil: quem produz, quem compra, quem financia e quanto vale \u2014 com\u00e9rcio exterior por NCM (Comex Stat 2020-2025), panorama nacional de iniciativas (Lima 2019, dado de campo 2014-2016), as duas f\u00e1bricas de celulose e papel do Nordeste, raio-x das entidades e o dinheiro p\u00fablico dos editais federais.",
+ "nota": "Frente assumida em 2026-12-25 por ordem do soberano em DM: 'Assuma a frente mercado e atores. Registro cust\u00f3dia e status.' O eixo existe desde 2026-12-13: a frente nasceu no espelho derivado (acervo, commit d1c2d641), foi absorvida por BAMBU-POLITICA em 2026-12-15 (PR #304, escopo zerado) na esteira do FAIL A9.2 da PR #301, e em 2026-12-23 a sincronizacao do espelho com o registro vivo removeu governanca/frentes/MERCADO-E-ATORES.json como legado (ELIMINACOES.json, slug espelho-legado-mercado-e-atores, sha256 9e9f49c7...), porque ela nunca tinha entrado em r4-claims. Nesta data a frente entra no registro vivo com escopo proprio docs/analyses/mercado-e-atores/**; a gaveta ja publicada (28 arquivos em origin/main, 25 .md com front matter valido em --strict) passa a ter dono registrado. Nenhum caminho de outra frente e reivindicado: o write_scope de BAMBU-POLITICA no ledger e so docs/analyses/regulamentacao-lei-bambu/** e nunca incluiu mercado-e-atores; as notas de fronteira de BAMBU-PLASTICO e COOPERACAO-BRASIL-CHINA que chamam mercado-e-atores de escopo de BAMBU-POLITICA estao vencidas e ficam para emenda da REGENCIA em ato proprio.",
+ "origem": "ATO_DO_SOBERANO_20261225_ASSUME_FRENTE",
+ "nao_e_map": true,
+ "aviso": "frente aberta no ledger; o MAPA_DE_FRENTES_R4 permanece o catalogo das herdadas",
+ "estado": "ABERTA",
+ "regente_e_executor": "HERMES_OPENCODE (hermes-agent + opencode-go/deepseek-v4.1-flash), regente e executor local declarado pelo soberano em 2026-12-25; executa o que o contrato admitir, sob o write_scope desta frente",
+ "historia": [
+  {
+   "data": "2026-12-13",
+   "ato": "REGENCIA",
+   "evento": "frente aberta no espelho derivado do acervo (commit d1c2d641), sem entrada em r4-claims"
+  },
+  {
+   "data": "2026-12-15",
+   "ato": "FABIO_SOBERANO",
+   "evento": "absorvida por BAMBU-POLITICA, escopo zerado (PR #304, commits 41c4300b e 57abb21c); BAMBU-POLITICA recebeu o caminho no espelho (PR #303, dca385c6), nao no ledger"
+  },
+  {
+   "data": "2026-12-23",
+   "ato": "REGENCIA",
+   "evento": "sincronizacao do espelho com r4-claims 8df25948 removeu governanca/frentes/MERCADO-E-ATORES.json como legado de espelho (ELIMINACOES.json, sha256 9e9f49c7...); conteudo preservado no historico do acervo"
+  },
+  {
+   "data": "2026-12-25",
+   "ato": "FABIO_SOBERANO",
+   "evento": "assume a frente; entrada no registro vivo r4-claims com write_scope docs/analyses/mercado-e-atores/**"
+  }
+ ],
+ "custodia": {
+  "canonico": {
+   "remoto": "gdrive-pessoal-rw",
+   "pasta": "TakwaraTec_Acervo/00_CUSTODIA_R4/comex-bambu-2020-2025",
+   "objetos": 14,
+   "bytes": 1536414674,
+   "nota": "12 arquivos EXP/IMP 2020-2025 + NCM.csv + BAMBU_POR_NCM_2020_2025.csv; bytes conferidos por listagem do remoto em 2026-12-25; sha256 dos 15 objetos do registro conferido no disco local em 2026-12-25"
+  },
+  "alterno": {
+   "remoto": "gdrive-custodia",
+   "pasta": "CustodiaAcervo/mercado-e-atores-sol-20261214",
+   "objetos": 12,
+   "bytes": 4468170,
+   "manifesto": "MANIFESTO_CUSTODIA.json (na propria pasta)",
+   "nota": "lote do pacote de auditoria externa (editais CNPq/Finep/Acre/Embrapii, PRO-GRUPOS, recortes Comex), montado em 2026-12-14 no remoto alterno porque o canonico estava sem token; envio ao canonico pendente"
+  },
+  "registro_comex": {
+   "arquivo": "CUSTODIA_COMEX/REGISTRO_CUSTODIA.json",
+   "objetos": 15,
+   "bytes": 1536424719,
+   "sha256_conferidos_localmente": "15/15 em 2026-12-25"
+  },
+  "local_sem_custodia": {
+   "arquivo": "SERIE_BAMBU_2020_2025.json",
+   "bytes": 10045,
+   "nota": "consta do REGISTRO_CUSTODIA.json mas nao existe no remoto canonico nem no alterno; so em disco local"
+  },
+  "no_repositorio": "nenhum PDF ou binario versionado; docs/analyses/mercado-e-atores/ so tem texto e HTML"
+ },
+ "status": {
+  "medido_em": "2026-12-25",
+  "commit_da_gaveta_medido": "origin/main (acervo) \u2014 ultimo commit que mudou a gaveta: 58df1be1, 2026-12-15",
+  "gaveta": {
+   "arquivos": 28,
+   "md_com_front_matter": 25,
+   "tipos_documentais": {
+    "instrumento-de-pesquisa": 12,
+    "sintese-critica": 3,
+    "estado-da-arte": 5,
+    "ficha-cientifica": 4,
+    "indice": 1
+   },
+   "estado_documental": {
+    "em-revisao-documental": 25
+   },
+   "validacao_frontmatter_strict": "25 arquivos, 0 erros, 0 avisos (2026-12-25)",
+   "homologadas": 0,
+   "nota": "3 arquivos sem front matter: DOSSIE_MERCADO_E_ATORES_20261214.html e os dois JSON de auditoria (manifesto e resposta de hashes)"
+  },
+  "auditoria_interna": "conselho interno com 11 pareceres + PARECER_CONSELHO_R12 + PARECER_FINAL_CONSELHO (2026-12-14), guardado fora do repositorio; aponta contradicoes internas e metadados desatualizados (16 x 18 codigos; 3/4/5 entidades)",
+  "auditoria_externa": "pacote v1 selado em 2026-12-15 (alvo 117c84a5, PR #301), manifesto BAMBU-POLITICA-AUDITORIA-EXTERNA-20261214-R1 com status ABERTO; sem parecer externo registrado ate 2026-12-25",
+  "portas_complementares": "P1 (patentes), P2 (plastico), P4 (tabocal) e P5 (broto) publicadas em 2026-12-15 sob BAMBU-POLITICA (PRs #306 e #308); fora do index.md e do nav",
+  "nav": "mkdocs.yml tem 19 entradas do eixo; P1/P2/P4/P5, o dossie HTML e os dois JSON de auditoria nao estao no nav",
+  "contrato": "nenhum contrato de execucao admitido ate 2026-12-25"
+ },
+ "pendencia_declarada": {
+  "em": "2026-12-25",
+  "resumo": "registro, custodia e status medidos; frente sem contrato admitido e sem homologacao",
+  "pendencias": [
+   "SERIE_BAMBU_2020_2025.json (10045 B do registro CUSTODIA_COMEX) so existe em disco local: ausente do remoto canonico e do alterno",
+   "os 12 objetos do lote de auditoria externa estao so no remoto alterno gdrive-custodia; envio ao canonico pendente",
+   "25 .md sem hash_sha256 no front matter (0/25): regularizacao R4 pendente",
+   "P1/P2/P4/P5, dossie HTML e os dois JSON de auditoria fora do index.md e do nav do mkdocs",
+   "pacote de auditoria externa v1 com manifesto ABERTO (alvo 117c84a5, 2026-12-14) e sem parecer externo registrado",
+   "sem contrato de execucao admitido"
+  ]
+ }
+}
