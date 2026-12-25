@@ -1,0 +1,276 @@
+{
+ "schema": "TAKWARATEC_CUSTODY_POINTERS_R4_R1",
+ "lote_id": "BAMBU-TRATAMENTO-BOOMES-BAMBU-20261219-R1",
+ "frente": "BAMBU-TRATAMENTO",
+ "classe": "S2",
+ "remote": "gdrive-pessoal-rw",
+ "base_path": "TakwaraTec_Acervo/00_CUSTODIA_R4/boomes-bambu-20261219",
+ "base_drive_id": "1XYfvVagO6mhXsnnrqFFE8yFv9LJ8tV-m",
+ "base_url": "https://drive.google.com/drive/folders/1XYfvVagO6mhXsnnrqFFE8yFv9LJ8tV-m",
+ "medido_em": "2026-12-24",
+ "metodo": "rclone lsjson --hash contra gdrive-pessoal-rw; o provedor devolveu md5 e sha256 de cada objeto; o sha256 do provedor e o que se registra aqui",
+ "verificacao": {
+  "itens": 21,
+  "bytes": 23651217,
+  "itens_com_ficha": 10
+ },
+ "itens": [
+  {
+   "nome": "1987 - Carvão Vegetal de Spp e Variedades de Bambu - A Salgado - 10pg.pdf",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/boomes-bambu-20261219/1987 - Carvão Vegetal de Spp e Variedades de Bambu - A Salgado - 10pg.pdf",
+   "drive_id": "1W48_Pp9dr4YPRO_X2Wd6FkMLbx1Lt6LD",
+   "drive_url": "https://drive.google.com/file/d/1W48_Pp9dr4YPRO_X2Wd6FkMLbx1Lt6LD/view",
+   "bytes": 4429352,
+   "md5_drive": "2185f245b93553c2777d36daddd0ac1a",
+   "sha256": "a45a05b524bc2662a07681e18813390ca7ad6a9bb8d40152c357573cc95849c4",
+   "ficha": null,
+   "ficha_paths": []
+  },
+  {
+   "nome": "1994 - Conservação do bambu - O Agronômico - 4pg.pdf",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/boomes-bambu-20261219/1994 - Conservação do bambu - O Agronômico - 4pg.pdf",
+   "drive_id": "1TkiqtI9qXw_nSPkL6YZP6khid21Y3va3",
+   "drive_url": "https://drive.google.com/file/d/1TkiqtI9qXw_nSPkL6YZP6khid21Y3va3/view",
+   "bytes": 324810,
+   "md5_drive": "338061e81a4e2b22728c8070bd934b7a",
+   "sha256": "6fde2b03d69d1e65f5b8ee4618ab223ce536e3622b51d334124e43667779b133",
+   "ficha": null,
+   "ficha_paths": []
+  },
+  {
+   "nome": "1994 - Immunización de la Guada - Jaime Contreras - 7pg.pdf",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/boomes-bambu-20261219/1994 - Immunización de la Guada - Jaime Contreras - 7pg.pdf",
+   "drive_id": "1UEibuwslfvWoUHcdvOdfb9ep4JnEEClF",
+   "drive_url": "https://drive.google.com/file/d/1UEibuwslfvWoUHcdvOdfb9ep4JnEEClF/view",
+   "bytes": 31606,
+   "md5_drive": "1cbfc9925b1014063d2686292546a037",
+   "sha256": "0bc6dd97fdb97d5e0ee2cd5e517b72ee8003731a15b3398dfff7e9f47c592f46",
+   "ficha": null,
+   "ficha_paths": []
+  },
+  {
+   "nome": "1994 - Inmunización de la Guadua - J Contreras - 17pg.pdf",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/boomes-bambu-20261219/1994 - Inmunización de la Guadua - J Contreras - 17pg.pdf",
+   "drive_id": "1Rod2lmAbt1UQBSK12w2Xc9WcM_VWyRF9",
+   "drive_url": "https://drive.google.com/file/d/1Rod2lmAbt1UQBSK12w2Xc9WcM_VWyRF9/view",
+   "bytes": 213671,
+   "md5_drive": "4be2f0816c1fe58f33b6d2157f14f98b",
+   "sha256": "eb57396ff421c49180a7c4b711c620590d14a2a34ec17754521b7b592c33499f",
+   "ficha": "ficha-contreras-1994-inmunizacion-guadua.md",
+   "ficha_paths": [
+    "docs/analyses/bambu-tratamento/ficha-contreras-1994-inmunizacion-guadua.md"
+   ]
+  },
+  {
+   "nome": "2000 - Influência Lua-época-spp ataque Dinoderus minutus - H Sarlo - 63pg.pdf",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/boomes-bambu-20261219/2000 - Influência Lua-época-spp ataque Dinoderus minutus - H Sarlo - 63pg.pdf",
+   "drive_id": "12nHHu-VAadL1CgpKuD7oA5p3lzIJfWOV",
+   "drive_url": "https://drive.google.com/file/d/12nHHu-VAadL1CgpKuD7oA5p3lzIJfWOV/view",
+   "bytes": 712355,
+   "md5_drive": "9d6e37e0ba1d87750c05abbb0e18e17f",
+   "sha256": "5e5e2d7fc804921a2b71cae3ea05ca12d97a1a0a43bf9e1a4bea76ad788bd34a",
+   "ficha": "ficha-sarlo-2000-dinoderus-minutus.md",
+   "ficha_paths": [
+    "docs/analyses/bambu-tratamento/ficha-sarlo-2000-dinoderus-minutus.md"
+   ]
+  },
+  {
+   "nome": "2002 - Parasitismo sobre Dinoderus minutus - L Faroni - 4pg.pdf",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/boomes-bambu-20261219/2002 - Parasitismo sobre Dinoderus minutus - L Faroni - 4pg.pdf",
+   "drive_id": "1X0U3XZvergJQ6RYPEj6d2y4-0UmQf9q3",
+   "drive_url": "https://drive.google.com/file/d/1X0U3XZvergJQ6RYPEj6d2y4-0UmQf9q3/view",
+   "bytes": 563426,
+   "md5_drive": "9f70a4346e3748812c790c36ba174a34",
+   "sha256": "f466c05dc9e18aa12277710b2a4846894787df1aab8d7d5f77a24ab196e843cb",
+   "ficha": "ficha-faroni-2002-parasitismo-dinoderus.md",
+   "ficha_paths": [
+    "docs/analyses/bambu-tratamento/ficha-faroni-2002-parasitismo-dinoderus.md"
+   ]
+  },
+  {
+   "nome": "2003 - Carvão Vegetal de Bambusa vulgaris - T Costa - 32pg.pdf",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/boomes-bambu-20261219/2003 - Carvão Vegetal de Bambusa vulgaris - T Costa - 32pg.pdf",
+   "drive_id": "1m80kaoB9Pg-JlXTO1FJOscXwqH0AP8qA",
+   "drive_url": "https://drive.google.com/file/d/1m80kaoB9Pg-JlXTO1FJOscXwqH0AP8qA/view",
+   "bytes": 1100312,
+   "md5_drive": "344fa67d1bb1391ea8cff67324c1aa0c",
+   "sha256": "3b5bed23805059dd02da1442d674e184d643baf6c1c475a1a8a18aaf4c6c25e5",
+   "ficha": null,
+   "ficha_paths": []
+  },
+  {
+   "nome": "2003 - Difusão por Encharcamento Vertical preservação Bambu - L Garland - 15pg.pdf",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/boomes-bambu-20261219/2003 - Difusão por Encharcamento Vertical preservação Bambu - L Garland - 15pg.pdf",
+   "drive_id": "1x7aa2Y1-WQNflLacN_5DL1ws1_wbWN2F",
+   "drive_url": "https://drive.google.com/file/d/1x7aa2Y1-WQNflLacN_5DL1ws1_wbWN2F/view",
+   "bytes": 1669495,
+   "md5_drive": "9136b58de8a28e5e3bd16f0cb66933b9",
+   "sha256": "2e57ab773c2490966f2f449bb67f9796f8161e055e74179d9573ab03274b3d51",
+   "ficha": "ficha-garland-2003-difusao-encharcamento-vertical.md",
+   "ficha_paths": [
+    "docs/analyses/bambu-tratamento/ficha-garland-2003-difusao-encharcamento-vertical.md"
+   ]
+  },
+  {
+   "nome": "2003 - Preservación de la Guadua - R García - 10pg.pdf",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/boomes-bambu-20261219/2003 - Preservación de la Guadua - R García - 10pg.pdf",
+   "drive_id": "10hyWz4RUIoYooH46ZSMuRqGANmodm-zg",
+   "drive_url": "https://drive.google.com/file/d/10hyWz4RUIoYooH46ZSMuRqGANmodm-zg/view",
+   "bytes": 651081,
+   "md5_drive": "5861d2f7ca04e0e6a31fae1924cf4639",
+   "sha256": "018559676a81312ea93370cedb2590406bc691d05eea21988f18187c4a9f8148",
+   "ficha": "ficha-garcia-2003-preservacion-guadua.md",
+   "ficha_paths": [
+    "docs/analyses/bambu-tratamento/ficha-garcia-2003-preservacion-guadua.md"
+   ]
+  },
+  {
+   "nome": "2004 - Apresentação Preservação Bambu - P Cano - 59pg.pdf",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/boomes-bambu-20261219/2004 - Apresentação Preservação Bambu - P Cano - 59pg.pdf",
+   "drive_id": "1qWxsRJR-q9Cu3gqdJGnES_EAxJ4w822T",
+   "drive_url": "https://drive.google.com/file/d/1qWxsRJR-q9Cu3gqdJGnES_EAxJ4w822T/view",
+   "bytes": 4184439,
+   "md5_drive": "db63768ce34a37c862c878cbf7aa000e",
+   "sha256": "09bf7c71c496b1fc90ae68564d1aca5ce6b972db062ab4b0924e6b8cb1c6f8cf",
+   "ficha": "ficha-cano-2004-preservacao-bambu.md",
+   "ficha_paths": [
+    "docs/analyses/bambu-tratamento/ficha-cano-2004-preservacao-bambu.md"
+   ]
+  },
+  {
+   "nome": "2004- - Inmunización de la Guadua - J Contreras - 14pg.pdf",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/boomes-bambu-20261219/2004- - Inmunización de la Guadua - J Contreras - 14pg.pdf",
+   "drive_id": "1tdD_ak_QHjzrW0IkEq3X2pUD1exrDzLB",
+   "drive_url": "https://drive.google.com/file/d/1tdD_ak_QHjzrW0IkEq3X2pUD1exrDzLB/view",
+   "bytes": 162040,
+   "md5_drive": "7f32d6437835f87ff7baf93c304a5e52",
+   "sha256": "0601705ea2ce44100005825a83fd4c65d742c4e56f3e14d192b4433bb83edf80",
+   "ficha": "ficha-contreras-2004-inmunizacion-guadua.md",
+   "ficha_paths": [
+    "docs/analyses/bambu-tratamento/ficha-contreras-2004-inmunizacion-guadua.md"
+   ]
+  },
+  {
+   "nome": "2005 - Informações Tanino de Barbatimão e Acácia - 1pg.doc",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/boomes-bambu-20261219/2005 - Informações Tanino de Barbatimão e Acácia - 1pg.doc",
+   "drive_id": "16itfuSmaSOkYEoq3AjAELECzOVK4nvQR",
+   "drive_url": "https://drive.google.com/file/d/16itfuSmaSOkYEoq3AjAELECzOVK4nvQR/view",
+   "bytes": 26624,
+   "md5_drive": "177404dbdda4a70a1791700b7dec475e",
+   "sha256": "5934c0d04faf0650df4c8ff06545a1ff5e7a9bbff5d2193c1dd4a851e47ab410",
+   "ficha": null,
+   "ficha_paths": []
+  },
+  {
+   "nome": "2008 - Caracterização energética taquaruçu Guada magna - M Arruda - 5pg.pdf",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/boomes-bambu-20261219/2008 - Caracterização energética taquaruçu Guada magna - M Arruda - 5pg.pdf",
+   "drive_id": "19p2EOGESQKtsqA0ZNI8hWdLy4-Zlha3J",
+   "drive_url": "https://drive.google.com/file/d/19p2EOGESQKtsqA0ZNI8hWdLy4-Zlha3J/view",
+   "bytes": 304137,
+   "md5_drive": "0e290cff17c6316db8e9ac0a69361cba",
+   "sha256": "c48e73c0de8478c24302ca3d5e161cd8d7e9a78793e5d43bf65a56f637ad8a25",
+   "ficha": null,
+   "ficha_paths": []
+  },
+  {
+   "nome": "RECIBO_CUSTODIA_BOOMES_BAMBU_20261219.json",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/boomes-bambu-20261219/RECIBO_CUSTODIA_BOOMES_BAMBU_20261219.json",
+   "drive_id": "1od_uJ-hG4NRX6HEyJy4DobMr07hdmoME",
+   "drive_url": "https://drive.google.com/file/d/1od_uJ-hG4NRX6HEyJy4DobMr07hdmoME/view",
+   "bytes": 8300,
+   "md5_drive": "d3a38298235761b7522e77e176debebf",
+   "sha256": "a3021fe3380e29d9cb074b26a3f34cdaeab742169f73e17109b8056ad9bb1da4",
+   "ficha": null,
+   "ficha_paths": []
+  },
+  {
+   "nome": "VEGETABLE IMPERVEG POLYURETHANE.pdf",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/boomes-bambu-20261219/VEGETABLE IMPERVEG POLYURETHANE.pdf",
+   "drive_id": "1_zvNNx9hZNyi-mJd_WM2unIIdhoG21M5",
+   "drive_url": "https://drive.google.com/file/d/1_zvNNx9hZNyi-mJd_WM2unIIdhoG21M5/view",
+   "bytes": 107446,
+   "md5_drive": "8d38a1b92c2f753c912d1a71b3545d26",
+   "sha256": "4114140e1cdc6e6e1fd14408a7a4462a72e65c6c72bfa5134aa0d4c3eacb2289",
+   "ficha": null,
+   "ficha_paths": []
+  },
+  {
+   "nome": "Vertical Soak Diffusion_Manual.pdf",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/boomes-bambu-20261219/Vertical Soak Diffusion_Manual.pdf",
+   "drive_id": "1KNsTichCzUTOMTk_HegKHGc7FrUvJnv8",
+   "drive_url": "https://drive.google.com/file/d/1KNsTichCzUTOMTk_HegKHGc7FrUvJnv8/view",
+   "bytes": 1063338,
+   "md5_drive": "6c28a4d470b67fe2ba1768bc4d886aa1",
+   "sha256": "b0dc72dcbbf4f9390415c259e77201662774515f3f26e41987cb817c3f8ccc6a",
+   "ficha": "ficha-ebf-vertical-soak-diffusion-manual.md",
+   "ficha_paths": [
+    "docs/analyses/bambu-tratamento/ficha-ebf-vertical-soak-diffusion-manual.md"
+   ]
+  },
+  {
+   "nome": "bamboo finishing manual.pdf",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/boomes-bambu-20261219/bamboo finishing manual.pdf",
+   "drive_id": "1_7ft1Vq7miS2mLyXzks5qb894m1M-qmL",
+   "drive_url": "https://drive.google.com/file/d/1_7ft1Vq7miS2mLyXzks5qb894m1M-qmL/view",
+   "bytes": 2903373,
+   "md5_drive": "337afc2d00849844836bc2dde5f75c65",
+   "sha256": "d8cabb4d0c4f4e914e550cabc292fec2c9c389278ad011ee70b892823faec8e6",
+   "ficha": "ficha-unido-2012-finishing-manual.md",
+   "ficha_paths": [
+    "docs/analyses/bambu-tratamento/ficha-unido-2012-finishing-manual.md"
+   ]
+  },
+  {
+   "nome": "bamboo harvesting and preservation manual.pdf",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/boomes-bambu-20261219/bamboo harvesting and preservation manual.pdf",
+   "drive_id": "1IIqDCZ5Q597j-8BG5LBQbDnaQEGChFni",
+   "drive_url": "https://drive.google.com/file/d/1IIqDCZ5Q597j-8BG5LBQbDnaQEGChFni/view",
+   "bytes": 3650219,
+   "md5_drive": "9b868ad2f836b77f52bf2e36fd9a1b7f",
+   "sha256": "17478dbbeb0990bb4d0f07e0be2be413c94e791c788a8f7fc1823d5c28c350ca",
+   "ficha": "ficha-unido-2012-harvesting-preservation-manual.md",
+   "ficha_paths": [
+    "docs/analyses/bambu-tratamento/ficha-unido-2012-harvesting-preservation-manual.md"
+   ]
+  },
+  {
+   "nome": "bamboo_charcoal_training_manual.pdf",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/boomes-bambu-20261219/bamboo_charcoal_training_manual.pdf",
+   "drive_id": "1r4x9UvTDt8hVWGUalE0K6CVV9lmuwjik",
+   "drive_url": "https://drive.google.com/file/d/1r4x9UvTDt8hVWGUalE0K6CVV9lmuwjik/view",
+   "bytes": 594801,
+   "md5_drive": "ff36f020ccf11fd3bf9773702a4483ac",
+   "sha256": "fc71bafca6879e24c9a80ca4631ec34b27747572c4de3d96cd5966f5408bff61",
+   "ficha": null,
+   "ficha_paths": []
+  },
+  {
+   "nome": "rotulo Espuma Imperveg_Low.pdf",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/boomes-bambu-20261219/rotulo Espuma Imperveg_Low.pdf",
+   "drive_id": "1mAcOwxOD_j6fnp056CA5qctCX9sLpe9g",
+   "drive_url": "https://drive.google.com/file/d/1mAcOwxOD_j6fnp056CA5qctCX9sLpe9g/view",
+   "bytes": 541642,
+   "md5_drive": "e20fd967b9a6fda91627e219b5d9e81e",
+   "sha256": "e55f04e0af329f56bb08dfaa8b33e344d84c84d3ab00d6004fa44d06a3a7ada4",
+   "ficha": null,
+   "ficha_paths": []
+  },
+  {
+   "nome": "rotulo Resina_Low.pdf",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/boomes-bambu-20261219/rotulo Resina_Low.pdf",
+   "drive_id": "1HDI9ca08hzqWC7cDkEP0UQssHVCTzBJ7",
+   "drive_url": "https://drive.google.com/file/d/1HDI9ca08hzqWC7cDkEP0UQssHVCTzBJ7/view",
+   "bytes": 408750,
+   "md5_drive": "8c1fdad56e502fc681fcab2b91909d72",
+   "sha256": "85beb3b86d1049d3d0c794b70f57641b5f8bf560fae8ced4cdc510868f300e42",
+   "ficha": null,
+   "ficha_paths": []
+  }
+ ],
+ "o_que_NAO_esta_custodiado": [
+  "extracao de texto (vive em _privado/governanca-operacional/extracoes ou em docs/fichas)",
+  "fichas e instrumentos de pesquisa (docs/analyses/bambu-tratamento)",
+  "27 fichas de boro e cobre com hash declarado fora das duas pastas principais do Drive (ver MEDICAO_CUSTODIA_20261224.json)"
+ ],
+ "reversao": "rclone copy gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/boomes-bambu-20261219 <destino-local>"
+}
