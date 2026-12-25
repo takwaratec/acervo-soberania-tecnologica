@@ -100,6 +100,13 @@ citação com localizador são permitidas e esperadas; escrita nessas gavetas é
 - Não reabre o que a frente `BAMBU-POLITICA` já fechou sem fonte nova: onde apenas se repete a evidência
   herdada, a referência é a peça publicada.
 
+## Texto final para leitor leigo (24/12/2026)
+
+[`LEITURA_almanake_artigo_20261224.html`](LEITURA_almanake_artigo_20261224.html) — artigo público
+em HTML, com a seção nova sobre o resíduo de bambu (hipótese de valorização em PU vegetal, os quatro
+estudos e o que falta medir). Os números e as fontes do artigo estão nas fichas desta gaveta e nas das
+gavetas irmãs, por referência.
+
 ## Agenda de pesquisa
 
 1. **Definição operacional** — o que esta frente chama de «plástico de bambu», separando composição,
