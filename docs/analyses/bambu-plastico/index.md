@@ -105,3 +105,13 @@ citação com localizador são permitidas e esperadas; escrita nessas gavetas é
 
 Fato da fonte, interpretação curatorial, hipótese e lacuna andam separados em cada seção; a citação é literal
 e com localizador; fonte ausente ou não conferida aparece como pendência explícita.
+
+## Nanocelulose e embalagens — rodada R1 (25/12/2026)
+
+Este aprofundamento distingue a resina com carga de bambu dos produtos de polpa, CNF/NFC, CNC, LCNF e celulose regenerada. As cinco fontes integrais do lote foram lidas e fichadas; a cobertura e as fontes pendentes estão no [recibo de execução](recibo-execucao-nanocelulose-r1.md) e no [manifesto de custódia](manifesto-custodia-nanocelulose-r1.json).
+
+- [Estado da arte delimitado R1](estado-da-arte-nanocelulose-embalagens-r1.md) — Síntese Curatorial Baseada em Evidências, mapa de desempenho e lacunas.
+- [Mapa de evidências](mapa-evidencias-nanocelulose-r1.md) — pergunta, número de estudos e confiança curatorial.
+- [Agenda de pesquisa R1](agenda-pesquisa-nanocelulose-r1.md) — lacunas priorizadas para fontes, desempenho, segurança e escala.
+- Fichas: [Borges et al. (2018)](ficha-borges-2018-papel-sackraft.md), [Zhang et al. (2020)](ficha-zhang-2020-nanofibrilas-bambu.md), [Lin et al. (2022)](ficha-lin-2022-nanocelulose-residuo-broto.md), [Casalini et al. (2023)](ficha-casalini-2023-embalagem-ativa-framboesa.md) e [Zhang et al. (2024)](ficha-zhang-2024-lcnf-filmes.md).
+- Fichas e síntese permanecem em revisão documental, sem homologação. A crítica ao utensílio de resina com carga vegetal permanece circunscrita à composição e às fontes da P2 já documentada.
