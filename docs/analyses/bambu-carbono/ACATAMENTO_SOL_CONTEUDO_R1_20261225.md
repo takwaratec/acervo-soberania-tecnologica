@@ -58,7 +58,16 @@ EBC e crédito de carbono; registro de divergências internas das fontes.
 - O pacote R1 selado (PR #500, alvo `5b9dad40`) **não foi reescrito**: esta correção é um diff novo na `main`.
   Se o auditor quiser reauditar conteúdo, o alvo é o commit desta PR.
 
-## 4. Limite
+## 4. Rodada interna (Teco, leitura apenas)
+
+O parecer interno, lido depois desta correção, achou nove resíduos; todos acatados no mesmo diff:
+6.556 Mg sem comparação com a média global (F07); 204.400 t como «carbono fixo projetado», não «removidas e estocadas» (F10);
+p-valor explicitamente condicional ao teste e a H₀ (F14); «uma única obra» marcado como estado antes do recorte R4 (F13);
+ficha GS com 0,5–0,7 só por petrografia na síntese (F09); ficha 100029 com «t C/ha ÷ t/ha de biomassa seca» (F06);
+«só por ser íngreme» retirado (a queda é associada à inclinação); «lote único» relativizado (Técnica §9); rótulo
+«nenhuma obra com 'cinza' no título» (F12).
+
+## 5. Limite
 
 Não houve nova busca bibliográfica nem reconstrução da gaveta, por instrução do parecer. A ficha de GS precisa de
 conferência humana na página 104 (anexo fora do corpo principal); foi transcrita da extração `_texto` do PDF

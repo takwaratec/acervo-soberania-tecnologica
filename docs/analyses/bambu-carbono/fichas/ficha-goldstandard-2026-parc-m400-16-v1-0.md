@@ -82,7 +82,7 @@ A obra alimenta a sublinha `credito, norma e certificação` da gaveta `bambu-ca
 
 ## 8. O que permite e o que não permite afirmar
 
-- **Permite:** afirmar que o Gold Standard tem metodologia própria para remoção por biochar (PARC, v1.0, 02/11/2026), com crédito só de remoção durável de 200 anos, NCER ≥ 5, buffer mínimo de 2,5 %, H:Corg ≤ 0,4–0,5 e exclusão de carvão ativado de alto iodo.
+- **Permite:** afirmar que o Gold Standard tem metodologia própria para remoção por biochar (PARC, v1.0, 02/11/2026), com crédito só de remoção durável de 200 anos, NCER ≥ 5, buffer mínimo de 2,5 %, H:Corg ≤ 0,4 (Track 1) e ≤ 0,5 (Tracks 2 e 3), com 0,5–0,7 creditável só por petrografia (R_o ≥ 2 %), e exclusão de carvão ativado de alto iodo.
 - **Não permite:** afirmar que o bambu é elegível automaticamente — ele é citado expressamente no módulo F5 (cultivo dedicado, só Track 3, com salvaguardas de espécie nativa e terra degradada) e entra como biomassa residual (F1/F2) nos outros módulos; afirmar preço, volume de créditos ou aprovação ICVCM; substituir a leitura da metodologia.
 
 ## 9. Controle de revisão
