@@ -1,0 +1,130 @@
+{
+ "schema": "ACERVO_MEDICAO_CUSTODIA_R1",
+ "frente": "BAMBU-TRATAMENTO",
+ "gavetas": [
+  "bambu-tratamento",
+  "bambu-tratamento-sustentavel",
+  "boro",
+  "cobre"
+ ],
+ "medido_em_commit": "cc267cc725523cf7a3111f26fe40a4cdba1cf9ed",
+ "data": "2026-12-24",
+ "metodo": "git ls-tree + git show no commit; rclone lsjson --hash contra gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4; sha256 do provedor comparado ao hash_sha256 do front matter",
+ "arquivos_por_gaveta": {
+  "bambu-tratamento": 176,
+  "bambu-tratamento-sustentavel": 17,
+  "boro": 38,
+  "cobre": 149
+ },
+ "md_por_tipo_por_gaveta": {
+  "bambu-tratamento": {
+   "sintese-critica": 12,
+   "instrumento-de-pesquisa": 43,
+   "estado-da-arte": 5,
+   "laudo-ou-certificado-de-ensaio": 3,
+   "indice": 1,
+   "ficha-academica": 55,
+   "ficha-tecnica-de-produto": 6,
+   "manual-tecnico": 3,
+   "norma-ou-regulamento": 18
+  },
+  "bambu-tratamento-sustentavel": {
+   "instrumento-de-pesquisa": 4,
+   "estado-da-arte": 2,
+   "laudo-ou-certificado-de-ensaio": 3,
+   "indice": 1,
+   "ficha-academica": 4
+  },
+  "boro": {
+   "estado-da-arte-com-agenda-experimental": 2,
+   "instrumento-de-pesquisa": 3,
+   "indice": 1,
+   "material-didatico-institucional": 2,
+   "norma-ou-regulamento": 11,
+   "ficha-academica": 7,
+   "ficha-tecnica-de-produto": 6,
+   "manual-tecnico": 1,
+   "ficha-cientifica": 1,
+   "SEM_TIPO": 1
+  },
+  "cobre": {
+   "ensaio-tecnico": 1,
+   "indice-tematico": 1,
+   "instrumento-de-pesquisa": 24,
+   "sintese-critica": 11,
+   "indice": 1,
+   "norma-ou-regulamento": 5,
+   "manual-tecnico": 5,
+   "ficha-academica": 1,
+   "ficha-cientifica": 1,
+   "fonte-primaria-privada": 20,
+   "SEM_TIPO": 1
+  }
+ },
+ "md_com_hash_sha256_no_front_matter": {
+  "bambu-tratamento": 58,
+  "bambu-tratamento-sustentavel": 4,
+  "boro": 26,
+  "cobre": 12
+ },
+ "md_sem_hash_sha256_por_tipo": {
+  "instrumento-de-pesquisa": 74,
+  "estado-da-arte": 7,
+  "laudo-ou-certificado-de-ensaio": 6,
+  "indice": 4,
+  "sintese-critica": 23,
+  "ficha-tecnica-de-produto": 6,
+  "norma-ou-regulamento": 18,
+  "estado-da-arte-com-agenda-experimental": 2,
+  "material-didatico-institucional": 2,
+  "SEM_TIPO": 2,
+  "ensaio-tecnico": 1,
+  "indice-tematico": 1,
+  "fonte-primaria-privada": 20
+ },
+ "drive": {
+  "tratamentos-bambu": {
+   "objetos": 80,
+   "bytes": 165555020,
+   "manifesto_objetos": 52,
+   "manifesto_hash_igual_provedor": 52
+  },
+  "boomes-bambu-20261219": {
+   "objetos": 21
+  }
+ },
+ "hash_no_drive": {
+  "tratamentos-bambu": 63,
+  "boomes-bambu-20261219": 10,
+  "fora_das_duas_pastas": 27
+ },
+ "hash_fora_das_duas_pastas_lista": [
+  "australia-victoria-2026-descarte-madeira-tratada.md",
+  "china-2021-gbt40245-residuo-madeira-preservada.md",
+  "ferrarini-2012-residuo-cca-boro-fluor-nbr10004.md",
+  "aga-khan-2010-green-school-manutencao.md",
+  "anvisa-2006-agua-boricada-3.md",
+  "atsdr-2026-boro-perfil-toxicologico.md",
+  "ema-2021-boro-excipientes-pde.md",
+  "hongkong-2025-andaime-bambu-nao-tratado.md",
+  "inbar-2019-bambu-economia-circular.md",
+  "lei-12305-2010-pnrs-residuo-bambu.md",
+  "lei-12484-2011-pnmcb-bambu-sem-residuo.md",
+  "liu-2023-bambu-acido-borico-borax.md",
+  "mee-2023-inspecao-qaidam-salares-china.md",
+  "nih-ods-2026-boro-suplemento.md",
+  "niosh-2026-boratos-limites-forma.md",
+  "niosh-mheta-80-109-borax-boron-california-1983.md",
+  "rusch-2023-ccb-bambu-5-anos-campo.md",
+  "turker-2016-kirka-arsenio-efluente-mina.md",
+  "ue-2023-clp-repr-1b-h360fd.md",
+  "usgs-2026-boro-commodity-summary.md",
+  "ficha-abpm-fg4mad-destinacao-residuo-madeira-tratada.md",
+  "ficha-blog-tsc-como-tratar-bambu.md",
+  "ficha-espaconaturalmente-bambu.md",
+  "ficha-in05-92-ibama-destinacao-final-residuos.md",
+  "ficha-pi292-89-registro-preservativos-madeira.md",
+  "ficha-pn151-97-ibama-risco-ambiental.md",
+  "ficha-ufmg-mom-tratamento-com-borax.md"
+ ]
+}
