@@ -17,18 +17,18 @@
  "peca": {
   "markdown": {
    "arquivo": "docs/analyses/athis/estado-da-arte.md",
-   "bytes": 78070,
-   "sha256": "29e7b5333b49b0df25ef0c26d7180fd7341743d2a5c23603405d96270bcc250c"
+   "bytes": 78327,
+   "sha256": "56c2fe63cadbd9b30e561ca2abd4a7ec398ac1f4af62c9400396f15ac5f65f2a"
   },
   "pdf": {
    "arquivo": "estado-da-arte.pdf",
-   "sha256": "b2147d282b922fb52260eab456e364d55662ba0c459d7d1ac7fce90c3858e7ce",
-   "bytes": 118987,
+   "sha256": "83ece46b27c5e8103f2fce0bdb85815947f5447655f77b80e3d63be60ceaa97e",
+   "bytes": 118456,
    "caminho_no_drive": "TakwaraTec_Acervo/00_CUSTODIA_R4/his-athis-gaveta-r4-20261210/peca/estado-da-arte.pdf",
    "drive_id": "1BJzkWvM_2gYA8eB9llHCGUq7qF3Aj6Fk",
-   "nota": "edicao de 20/12/2026, acata o parecer externo Sol R2 (F01 a F06): 18 por cento sem 176, leitura integral declarada sem contradicao, denominadores de Bastos, normas ABNT de bambu, curriculo pela LDB e sem a nota de custodia na peca (e T2 do Teco R2.2: 'as tres ja estao medidas' qualificado)",
+   "nota": "edicao de 25/12/2026, R2.5: fecha os tres residuos do parecer externo Sol pos-459 (temporalidade 2007-2011, hipotese economica e denominadores/50 de Bastos); Teco APTO",
    "paginas": 22,
-   "data": "2026-12-20"
+   "data": "2026-12-25"
   },
   "edicoes_anteriores": [
    {
@@ -83,6 +83,12 @@
     "data": "2026-12-17",
     "bytes": 119920,
     "sha256": "746dab3a0375c836ff420a1e600677c3a1e68acf1b7bf342d6887b66d14f8dab",
+    "estado": "substituida"
+   },
+   {
+    "data": "2026-12-20",
+    "bytes": 118987,
+    "sha256": "b2147d282b922fb52260eab456e364d55662ba0c459d7d1ac7fce90c3858e7ce",
     "estado": "substituida"
    }
   ]
