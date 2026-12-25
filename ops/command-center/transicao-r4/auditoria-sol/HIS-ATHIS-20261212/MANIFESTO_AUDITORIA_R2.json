@@ -13,13 +13,13 @@
  "alvo": {
   "repository": "takwaratec/acervo-soberania-tecnologica",
   "branch": "main",
-  "commit_do_conteudo": "f78836e5f860fb0677e61befa72a6bfce618dd06",
+  "commit_do_conteudo": "9f694762e46edc5b25261f1cc786382a4b57c5c4",
   "caminho_do_objeto": "docs/analyses/athis/estado-da-arte.md",
-  "objeto_sha256": "29e7b5333b49b0df25ef0c26d7180fd7341743d2a5c23603405d96270bcc250c",
-  "objeto_bytes": 78070,
+  "objeto_sha256": "56c2fe63cadbd9b30e561ca2abd4a7ec398ac1f4af62c9400396f15ac5f65f2a",
+  "objeto_bytes": 78327,
   "ancora": "O manifesto nao nomeia o proprio commit (campo que nomeia o proprio commit nao consegue ser verdadeiro): a ancora e o sha256 do manifesto, publicado no ponteiro; o auditor confere esse hash contra o arquivo que abriu e resolve cada fonte no commit_do_conteudo. Objetos se autenticam pelo sha256 de cada fonte e pela custodia.",
   "como_o_auditor_confere": "1) abre o manifesto no branch; 2) confere sha256 declarado de cada fonte; 3) para cada chamada, a pagina do PDF da custodia corresponde ao CONFERENCIA_PAGINAS.json",
-  "nota": "Edicao R2.4 (20/12/2026): acata o parecer externo Sol R2 (REPROVADO, F01 a F06). R2.1 havia acatado T6a e T7 do Teco. Corrigidos nesta edicao: F01 (18 por cento sem o numero 176 nem a 'cada grupo de cinco'), F02 (causalidade e conta das tres reformas como leitura, nao resultado), F03 (denominadores de Bastos e nota 42 da exclusao de oito familias), F04 (normas ABNT de bambu existem; falta regulamentacao e especificacao de uso em habitacao), F05 (curriculo pela LDB e ausencia de levantamento exaustivo), F06 (declaracao_ia coerente com 'a leitura integral nao foi feita'); mais a inversao de campos sha256/bytes do proprio alvo neste manifesto. T2 do Teco R2.2 acatado: 'as tres ja estao medidas' qualificado. T3 do Teco R2.3 acatado: custodia_privada.pdf_da_peca atualizada."
+  "nota": "Edicao R2.5 (25/12/2026): acata o parecer externo pos-#459 (APROVADO COM RESSALVAS) e fecha os tres residuos. F01 temporal: a acao federal de 2007-2011 antecede a lei de 2008; sai 'produziu em quatro anos' e 'num ano'. F02: a economia do projeto e a conta das reformas ficam como hipotese deste texto. F03: os denominadores de Bastos (12 de 31 e 9 de 13) sao registrados como divergencia da fonte nao arbitrada, e o 5,84 por cento e calculado sobre 50 das 58 familias atendidas. Edicao R2.4 (20/12) havia acatado F01-F06 do parecer Sol R2.1; R2.1 acatou T6a e T7 do Teco."
  },
  "pergunta": "O texto publicado (23 secoes, 27 referencias, 26 obras custodiadas) sustenta, nas 150 chamadas de citacao, cada afirmacao que faz sobre o conteudo dessas obras, e as lacunas que declara sao da literatura e nao da leitura do autor?",
  "fora_de_escopo": [
@@ -31,26 +31,26 @@
  "fontes": [
   {
    "path": "docs/analyses/athis/estado-da-arte.md",
-   "bytes": 78070,
-   "sha256": "29e7b5333b49b0df25ef0c26d7180fd7341743d2a5c23603405d96270bcc250c",
+   "bytes": 78327,
+   "sha256": "56c2fe63cadbd9b30e561ca2abd4a7ec398ac1f4af62c9400396f15ac5f65f2a",
    "papel": "OBJETO AUDITADO (texto-fonte, 23 secoes)"
   },
   {
    "path": "docs/analyses/athis/estado-da-arte.html",
-   "bytes": 95637,
-   "sha256": "0760562357c56ab2004c21754999bd4f3cfee3809b37eb232d0099c5f53697e0",
+   "bytes": 95894,
+   "sha256": "2b83179c5b44492ee00a055cb9d91b5032b11e40d4ddce07163e8e965c3119db",
    "papel": "leitura derivada do md (HTML unico, 23 secoes, mesmo conteudo)"
   },
   {
    "path": "docs/analyses/athis/CONFERENCIA_PAGINAS.json",
    "bytes": 51767,
-   "sha256": "decd855cc59ab2eba143864d2e5f54371603f45c101d9848b1e8fabd7bc3e845",
+   "sha256": "e4d3fc4e9ad644aa2ccf094e2c05ec2233ce4f1a20a51ef3885ca35dc5d27a65",
    "papel": "registro chamada-a-chamada: 150 chamadas (147 pagina_pdf + 3 artigo de lei), 26 obras, 28 rotulos, 1 fonte legal"
   },
   {
    "path": "docs/analyses/athis/MANIFESTO_CUSTODIA.json",
-   "bytes": 40493,
-   "sha256": "44e4fcab9fa2df65a979c7814907e9e2cc64785b10c4352913ce2fa6bf4f05fe",
+   "bytes": 40538,
+   "sha256": "90a654ef34fa440289900a6829d875ded65e678478448faf0c2febc636fbaf2e",
    "papel": "custodia declarada: 116 objetos, 1.513.864.907 bytes, sha256+drive_id, e o peca.markdown = md de hoje"
   },
   {
@@ -71,10 +71,10 @@
   },
   "pdf_da_peca": {
    "caminho": "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/his-athis-gaveta-r4-20261210/peca/estado-da-arte.pdf",
-   "bytes": 118987,
-   "sha256": "b2147d282b922fb52260eab456e364d55662ba0c459d7d1ac7fce90c3858e7ce",
+   "bytes": 118456,
+   "sha256": "83ece46b27c5e8103f2fce0bdb85815947f5447655f77b80e3d63be60ceaa97e",
    "paginas": 22,
-   "nota": "edicao de 20/12/2026 (R2.3), a mesma que docs/analyses/athis/MANIFESTO_CUSTODIA.json declara; a de 20/12 anterior (118.989 b, 051a138e) e a de 17/12 (119.920 b, 746dab3a) ficaram registradas como anteriores"
+   "nota": "edicao de 25/12/2026 (R2.5), a mesma que docs/analyses/athis/MANIFESTO_CUSTODIA.json declara"
   },
   "nao_esta_no_repositorio": "o PDF não entra no repositório por regra de governança que recusa binário rastreado; o texto-fonte versionado é o mesmo conteúdo",
   "nota_de_localizacao": "a custódia declarada acompanha a obra e mora em docs/analyses/athis/, não em governanca/athis/"
@@ -166,7 +166,7 @@
   "a leitura integral das 116 obras nao foi feita; a conferencia de pagina e chamada-a-chamada",
   "o hash prova integridade do arquivo, nao que o arquivo e a obra citada"
  ],
- "entrada_em_vigor": "edicao R2.4; o commit do conteudo e o que contem estado-da-arte.md com sha256 29e7b5333b49",
+ "entrada_em_vigor": "edicao R2.5; o commit do conteudo e o que contem estado-da-arte.md com sha256 56c2fe63cadb",
  "resposta_ao_parecer_externo": {
   "auditor": "Sol (externo)",
   "rodada": "R2.1",
@@ -182,5 +182,18 @@
   ],
   "acatamento": "ACATAMENTO_SOL_R2.md",
   "resultado": "todos os seis acatados na edicao R2.2; commit do conteudo e o que contem os bytes de estado-da-arte.md com sha256 33b2bd832939ac42c0fdc3d9b1bce682c8669d9f5b94d120a3e817c6ea2a4f98"
+ },
+ "parecer_externo_pos_459": {
+  "auditor": "Sol (externo)",
+  "data": "2026-12-20",
+  "parecer": "PARECER_SOL_R2.5.md",
+  "veredito": "APROVADO COM RESSALVAS — ACATAMENTO SUBSTANCIAL, COM CORRECOES TERMINAIS LOCALIZADAS",
+  "furos": [
+   "F01 temporalidade 2007-2011 x lei de 2008 x 'num ano'",
+   "F02 'o pais economizou o projeto' como resultado",
+   "F03 denominadores de Bastos e 50 de 58 familias"
+  ],
+  "acatamento": "ACATAMENTO_SOL_R2.5.md",
+  "resultado": "tres residuos fechados na edicao R2.5"
  }
 }
