@@ -2,7 +2,7 @@
 tipo_documental: indice
 estado_documental: em-revisao-documental
 responsavel_curadoria: Fabio Takwara
-data_revisao: 2026-12-23
+data_revisao: 2026-12-25
 gaveta: bambu-plastico
 frente: BAMBU-PLASTICO
 ---
@@ -87,6 +87,12 @@ citação com localizador são permitidas e esperadas; escrita nessas gavetas é
   herdada, a referência é a peça publicada.
 
 ## Agenda de pesquisa
+
+### Nanocelulose, segregação e passivo — R2
+
+- [Estado da arte delimitado R2](estado-da-arte-nanocelulose-embalagens-r1.md)
+- [Agenda de pesquisa R2](agenda-pesquisa-nanocelulose-r1.md)
+- [Capítulo de segregação de resíduos limpos e passivo químico](capitulo-segregacao-residuos-r2.md)
 
 1. **Definição operacional** — o que esta frente chama de «plástico de bambu», separando composição,
    matéria-prima, aditivo, alegação comercial e uso.

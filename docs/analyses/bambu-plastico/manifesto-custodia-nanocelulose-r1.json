@@ -1,7 +1,9 @@
 {
   "schema": "ACERVO_CUSTODIA_R4_R1",
   "frente": "BAMBU-PLASTICO",
-  "lote": "BAMBU-PLASTICO-NANOCELULOSE-R1_20261225",
+  "lote": "BAMBU-PLASTICO-NANOCELULOSE-R2_20261225",
+  "historico_r1": "A coorte R1 permanece registrada neste manifesto; a R2 não redownloadou nem recustodiou os cinco originais.",
+  "r2_fontes_novas": "Nenhuma fonte integral nova foi custodiada. Huang et al. (2024) e as demais sementes permanecem pendentes nominais; resumos não entram como evidência.",
   "data": "2026-12-25",
   "destino_canonico": "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/BAMBU-PLASTICO-NANOCELULOSE-R1_20261225/",
   "conta": "Drive pessoal do titular via remoto gdrive-pessoal-rw",
@@ -11,7 +13,8 @@
     "rclone_check_origem_para_destino": "0 diferenças; 5 arquivos correspondentes",
     "rclone_check_destino_para_origem": "0 diferenças; 5 arquivos correspondentes",
     "readback_destino_para_temporario": "5/5 tamanhos e SHA-256 iguais à origem",
-    "conferencia_em": "2026-12-25T10:19:58-03:00"
+    "conferencia_em": "2026-12-25T10:19:58-03:00",
+    "r2_integridade": "Sem recustódia: os cinco originais R1 permanecem nos mesmos IDs e hashes; o capítulo R2 usa referências cruzadas públicas já fichadas."
   },
   "fontes": [
     {

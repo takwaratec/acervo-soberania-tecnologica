@@ -10,9 +10,9 @@ frente: BAMBU-PLASTICO
 declaracao_ia: "Síntese produzida com assistência de IA a partir de cinco fontes integrais custodiadas e lidas; não homologada"
 ---
 
-# Nanocelulose de bambu e embalagens — estado da arte delimitado R1
+# Nanocelulose de bambu e embalagens — estado da arte delimitado R2
 
-**Escopo desta rodada:** dez documentos científicos ou técnicos identificados no conjunto inicial R1; cinco tiveram texto integral obtido, custodiado e lido. A síntese descreve o que esse conjunto sustenta e registra as demais fontes como pendência. Não é uma revisão sistemática exaustiva.
+**Escopo desta rodada:** a R2 preserva a coorte R1 de dez documentos, dos quais cinco tiveram texto integral obtido, custodiado e lido, e acrescenta a correção do registro de conferência e um capítulo de segregação de resíduos. As sementes bibliográficas novas permanecem nominais quando o integral não foi obtido por via autorizada. Não é uma revisão sistemática exaustiva.
 
 ## Resumo Executivo
 
@@ -21,6 +21,8 @@ declaracao_ia: "Síntese produzida com assistência de IA a partir de cinco font
 - ⚠ Propriedades mecânicas, hidrofobicidade, número de ciclos de homogeneização e estabilidade térmica foram medidos em protocolos laboratoriais distintos; não são medidas comparáveis de uma embalagem funcional.
 - ⚠ O ensaio de framboesas usa NFC de polpa de eucalipto, não bambu. É evidência comparativa de filme ativo e também contém divergência interna de temperatura entre método/resumo e legendas.
 - ✗ Este corpus não demonstra segurança de contato alimentar de nanocelulose de bambu, substituição de sacolas ou filmes de supermercado, escala industrial, vantagem econômica, ACV ou desempenho de produto completo.
+- ⚠ A prioridade Huang et al. (2024) está identificada pelo DOI, mas o integral e suplementos não foram custodiados nesta execução; o resumo não foi usado como evidência de conteúdo.
+- ✓ A destinação precisa separar a corrente pré-tratamento, candidata a biomateriais, da corrente pós-tratamento ou de origem desconhecida, que permanece potencialmente contaminada e fora de embalagem alimentar.
 - ⚠ “Nanocelulose”, “celulose regenerada”, “polpa kraft”, “CNF/NFC”, “CNC” e “LCNF” designam rotas e produtos diferentes. Nenhuma conclusão migra automaticamente entre eles.
 
 ## Síntese Curatorial Baseada em Evidências
@@ -85,11 +87,30 @@ A divergência de 1 °C no resumo/método e 0,5 °C nas legendas de figuras do a
 
 Não é possível concluir que um desses materiais substitui um produto de supermercado, que seja seguro para contato com alimentos, que seja biodegradável ou compostável no destino real, que tenha custo competitivo ou que seja ambientalmente superior. Essas afirmações exigem evidência específica do produto e da função.〔S-11〕
 
+## Segregação de resíduos e passivo químico
+
+O capítulo [Segregação de resíduos limpos e passivo químico — R2](capitulo-segregacao-residuos-r2.md)
+introduz a distinção operacional entre material segregado antes de tratamento, resíduo de broto e
+correntes que passaram por preservante, cola, pintura, laminação ou têm origem desconhecida. A
+distinção é necessária para evitar que a possibilidade de produzir CNF/CNC/LCNF de uma biomassa seja
+interpretada como autorização para polpar resíduo contaminado ou convertê-lo em embalagem.
+
+O fundamento vem de leitura cruzada de fichas da frente BAMBU-PASSIVO-AMBIENTAL: IStructE (2025,
+pp. 59–60 e 62–63) pergunta pela disposição de subprodutos, aparas, lixiviação e fim de vida; a ficha
+de Jayanetti e Follett (1998, pp. 21–22) registra efluente e descarte como problema potencial; e a
+ficha de Kouyoumji, Heisel e Lopez (2022) registra uma reorganização técnica sem balanço independente
+de eliminação. Esses documentos sustentam a necessidade de segregação e responsabilidade, não a
+regularidade de uma instalação.
+
+O capítulo também encaminha uma pauta limitada ao regente de PU vegetal: testar retenção, liberação,
+envelhecimento, fragmentação e fim de vida em finalidade não alimentar. PU vegetal não é tratado como
+sinônimo de biodegradável, atóxico, compostável ou seguro.
+
 ## Método, cobertura e fontes pendentes
 
 As cinco fontes integrais desta rodada foram lidas e fichadas. A coorte R1 foi definida como dez documentos nomeados antes do fechamento da cobertura: cinco custodiados/lidos e cinco pendentes. Os denominadores, motivos de acesso, hashes e IDs de custódia estão em [recibo de execução](recibo-execucao-nanocelulose-r1.md) e [manifesto de custódia](manifesto-custodia-nanocelulose-r1.json).〔S-12〕
 
-Permanecem pendentes: Huang et al. (2024), DOI 10.1016/j.ijbiomac.2024.136249; Cainglet et al. (2025), DOI 10.1016/j.jcis.2024.09.060; Chen et al. (2023), DOI 10.1016/j.indcrop.2023.117539; Chen et al. (2024), DOI 10.1016/j.indcrop.2024.119427; e o parecer EFSA CEP Panel (2021), DOI 10.2903/j.efsa.2021.6790. Resumos ou páginas bibliográficas não foram convertidos em fichas nem em evidência para esta síntese.〔S-13〕
+Permanecem pendentes: Huang et al. (2024), DOI 10.1016/j.ijbiomac.2024.136249; Ren et al. (2022), DOI 10.1016/j.ijbiomac.2022.04.171; Wang et al. (2015), DOI 10.1016/j.indcrop.2015.03.086; Ejima et al. (2013), DOI 10.1126/science.1237265; Guimarães Jr. et al. (2015), DOI 10.1166/jnn.2015.10854; Cainglet et al. (2025), DOI 10.1016/j.jcis.2024.09.060; Chen et al. (2023/2024), DOI 10.1016/j.indcrop.2023.117539 e 10.1016/j.indcrop.2024.119427; e o parecer EFSA CEP Panel (2021), DOI 10.2903/j.efsa.2021.6790. A busca identificou Huang e Ejima, mas não houve integral novo custodiado nesta execução; resumos ou páginas bibliográficas não foram convertidos em fichas nem em evidência para esta síntese.〔S-13〕
 
 ## Referências integrais fichadas
 

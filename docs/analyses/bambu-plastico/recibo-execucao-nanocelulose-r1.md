@@ -1,7 +1,7 @@
 ---
 tipo_documental: instrumento-de-pesquisa
 estado_documental: em-revisao-documental
-titulo: "Recibo de execução R4 — nanocelulose e embalagens R1"
+titulo: "Recibo de execução R4 — nanocelulose e embalagens R2"
 data_revisao: 2026-12-25
 responsavel_curadoria: Fabio Takwara
 assistencia_documental: "agente de IA; revisão humana pendente"
@@ -9,7 +9,11 @@ gaveta: bambu-plastico
 frente: BAMBU-PLASTICO
 ---
 
-# Recibo de execução R4 — nanocelulose e embalagens R1
+# Recibo de execução R4 — nanocelulose e embalagens R2
+
+Este recibo preserva a execução R1 como histórico e registra a correção incremental R2. O índice
+antigo da gaveta não entra no denominador novo: a R2 mede somente os trechos novos ou alterados nesta
+execução, com uma unidade por item de lista e por linha de tabela.
 
 ## Resultado e cobertura
 
@@ -52,9 +56,22 @@ O denominador foi fixado pela regra declarada no [registro de conferência](regi
 
 | Medida | Resultado |
 |---|---:|
-| Unidades no denominador | 314 |
-| `PASS` | 313 |
-| `NAO_MEDIDO` | 1 |
-| `PASS` no denominador | 99,7% |
+| Unidades R1 no histórico | 318 (317 `PASS`, 1 `NAO_MEDIDO`) |
+| Unidades novas/alteradas medidas na R2 | 12 |
+| `PASS` na R2 | 11 |
+| `NAO_MEDIDO` na R2 | 1 |
+| `PASS` no denominador R2 | 91,7% |
 
-Cada unidade tem identificador, arquivo, seção, linhas, amostra curta, veredito e base da conferência. A unidade `NAO_MEDIDO` é uma regra editorial prospectiva da agenda, sem resultado factual a medir; permanece no denominador. O registro não declara homologação científica.
+Cada unidade R2 tem identificador, arquivo, seção, linhas, amostra curta, veredito e base da conferência.
+As unidades R1 continuam preservadas no JSON como histórico, mas AF-273 a AF-301 (29 unidades do
+índice antigo) foram retiradas do escopo R2. A lista AF-303, antes agrupada, foi desagregada em cinco
+itens (`AF-303-1` a `AF-303-5`) no histórico de correção. A unidade `NAO_MEDIDO` é uma pergunta de acesso da agenda,
+sem resultado factual a medir; permanece no denominador. O registro não declara homologação científica.
+
+## Correção do denominador e da granularidade
+
+O denominador R2 foi fixado antes da conferência como: 12 unidades dos trechos novos ou alterados,
+abrangendo o capítulo de segregação, as alterações R2 do estado da arte e da agenda, o recibo e os
+metadados do registro. O índice histórico e os trechos R1 não reescritos ficaram fora dessa medição.
+Não há porcentagem de cobertura do corpus científico: `PASS` indica conferência do texto e de seu
+localizador documental, não validação científica nem homologação.
