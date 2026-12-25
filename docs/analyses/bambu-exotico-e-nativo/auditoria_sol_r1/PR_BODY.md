@@ -15,8 +15,9 @@ FRENTE=BAMBU-EXOTICO-NATIVO
 
 # Bambu exótico e nativo — pacote da auditoria externa (Sol), rodada R1
 
-PR de encaminhamento ao Sol. O texto está na PR 326; o que esta PR publica é o pacote que o auditor
-consome — brief, manifesto, fichas e manifestos das fontes web.
+PR de encaminhamento ao Sol. O texto (o objeto) está em `docs/analyses/bambu-exotico-e-nativo/estado-da-arte.md`;
+o pacote que o auditor consome é `docs/analyses/bambu-exotico-e-nativo/auditoria_sol_r1/` — brief, manifesto,
+fichas e manifestos das fontes web.
 
 ## Objeto
 
@@ -24,9 +25,9 @@ consome — brief, manifesto, fichas e manifestos das fontes web.
 |---|---|
 | arquivo | `docs/analyses/bambu-exotico-e-nativo/estado-da-arte.md` |
 | cópia no pacote | `auditoria_sol_r1/material/PUBLICADO_prosa.md` |
-| sha256 | `d009d3b76f7d5622…` |
-| bytes | 44.035 |
-| escopo | 11 seções, 33 entradas de bibliografia, 7.208 palavras |
+| sha256 | `bccd92f4af1933b1…` |
+| bytes | 47.372 |
+| escopo | 11 seções, 42 entradas de bibliografia, 7.694 palavras |
 
 ## O que o Sol tem de testar
 
@@ -41,7 +42,7 @@ As cinco frases da tese, no `BRIEF_SOL_R1.md`:
 
 ## O que esta rodada não prova — declarado no manifesto
 
-- as ~20 fontes de web aberta: 17 arquivos custodiados no Drive (17/17 sha256); conferência de página contra o arquivo custodiado em `material/CONFERENCIA_PAGINA_CUSTODIADA_20261218.json` (29 checagens, 0 divergências); os PDFs não viajam;
+- as 27 fontes de web aberta (18 de 16/12/2026 e 9 de 20/12/2026): 29 arquivos custodiados no Drive em dois lotes (17/17 e 12/12 sha256); conferência de página das citações de 16/12/2026 em `material/CONFERENCIA_PAGINA_CUSTODIADA_20261218.json` (29 checagens, 0 divergências); os PDFs não viajam;
 - as fichas do eixo têm âncora, trecho e página, não o PDF;
 - "cerca de 3 ha" e "cerca de 1 ha" da ESECAE vêm de projeto de extensão, sem método declarado;
 - a divergência da planilha federal sobre *P. reticulata* segue declarada e não resolvida.
@@ -49,7 +50,7 @@ As cinco frases da tese, no `BRIEF_SOL_R1.md`:
 ## Verificação desta PR
 
 - `python3 scripts/validate_frontmatter.py --docs docs/analyses/bambu-exotico-e-nativo` → `Erros: 0`;
-- hashes do manifesto reconferidos contra os arquivos do pacote: 30 de 30;
+- hashes do manifesto reconferidos contra os arquivos do pacote: 43 de 43;
 - conferência de página contra os 17 arquivos custodiados: 29 checagens, 28 achadas, 0 divergências (1 ausência esperada) — `material/CONFERENCIA_PAGINA_CUSTODIADA_20261218.json`;
 - `objeto_sha256` dentro do manifesto igual ao sha de `PUBLICADO_prosa.md`;
 - scope check: medido no commit (ver CI).

@@ -14,5 +14,5 @@ data_revisao: 2026-12-16
 # Material de consulta — rodada Sol R1
 
 Este diretório já contém: `PUBLICADO_prosa.md` (o objeto), `PUBLICADO_leitura.html` (derivado), o gerador,
-`mapa-de-lacunas.md`, `politica-de-alcance.md`, os dois manifestos de fontes web e `fichas/` (19 fichas do eixo).
+`mapa-de-lacunas.md`, `politica-de-alcance.md`, os três manifestos de fontes web e `fichas/` (31 fichas do eixo).
 `BRIEF_SOL_R1.md`, `MANIFESTO_AUDITORIA_SOL_R1.json` e `MANIFESTO_SHA256.txt` ficam um nível acima.

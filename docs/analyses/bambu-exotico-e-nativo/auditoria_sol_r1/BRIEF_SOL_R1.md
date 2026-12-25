@@ -20,11 +20,11 @@ antes de qualquer outra coisa. O que se pede é que esteja certo o que se public
 
 ## Objeto
 
-`material/PUBLICADO_prosa.md` — **44.035 bytes**, sha256 `d009d3b76f7d5622…`. Só ele é objeto.
-A versão de leitura é derivada: `material/PUBLICADO_leitura.html`, sha256 `9c8fe95333b34804…`,
+`material/PUBLICADO_prosa.md` — **47.372 bytes**, sha256 `bccd92f4af1933b1…`. Só ele é objeto.
+A versão de leitura é derivada: `material/PUBLICADO_leitura.html`, sha256 `13c2f8b9cbcac291…`,
 gerada de `material/gerar_html_estado_da_arte.py` (rodar dentro do diretório: regera o mesmo html e
-confere o sha do fonte). Conferência de fidelidade entre `.md` e `.html`: 77 de 77 blocos com
-recuperação de vocabulário ≥ 0,98; um `<h1>`, 11 `<h2>`, 119 `<strong>`, 57 `<em>`, 12 âncoras de
+confere o sha do fonte). Conferência de fidelidade entre `.md` e `.html`: 95 de 95 blocos com
+recuperação de vocabulário ≥ 0,98; um `<h1>`, 11 `<h2>`, 145 `<strong>`, 73 `<em>`, 12 âncoras de
 índice que resolvem; `scrollWidth == clientWidth` em 1280 e 390 px.
 
 | arquivo | o que é |
@@ -34,11 +34,12 @@ recuperação de vocabulário ≥ 0,98; um `<h1>`, 11 `<h2>`, 119 `<strong>`, 57
 | `material/gerar_html_estado_da_arte.py` | gerador determinístico (md → html) |
 | `material/mapa-de-lacunas.md` | as lacunas declaradas, item por item |
 | `material/politica-de-alcance.md` | o que a frente é e o que não é |
-| `material/fichas/*.md` | as 23 fichas do eixo: as 19 usadas no texto + as 4 da triagem de Advances in Bamboo Science (2026-12-18) |
+| `material/fichas/*.md` | as 31 fichas do eixo: as 19 usadas no texto, as 4 da triagem de Advances in Bamboo Science (2026-12-18) e as 8 das fontes custodiadas em 2026-12-20 |
 | `material/CONFERENCIA_PAGINA_CUSTODIADA_20261218.json` | conferência de página das 29 citações de web aberta contra os 17 arquivos custodiados |
 | `material/conferir_pagina_custodiada_20261218.py` | o script que faz a conferência (roda com os arquivos custodiados; os arquivos não viajam) |
 | `material/MANIFESTO_FONTES_WEB_20261216.json` | 8 fontes web da primeira rodada (URL + sha256) |
 | `material/MANIFESTO_FONTES_WEB_20261216_RODADA2.json` | 9 fontes web da segunda rodada (URL + sha256) |
+| `material/MANIFESTO_FONTES_WEB_RMC_20261220.json` | 12 fontes web da terceira rodada, custodiadas em 2026-12-20 (URL + sha256) |
 
 ## A tese em cinco frases (é isto que você testa)
 
@@ -75,9 +76,12 @@ recuperação de vocabulário ≥ 0,98; um `<h1>`, 11 `<h2>`, 119 `<strong>`, 57
    24 UCs; quatro deles são *Arundo donax*, outra Poaceae (cana-de-sete-metros), agrupada no grupo pela planilha.
    A prosa agora declara isso: são 24 registros de bambu e 4 de uma parente que só se parece com ele. A ficha da
    lista tem a mesma advertência.
-1. **Cerca de 20 das 33 entradas da bibliografia são fontes da web aberta lidas em 16/12/2026.** Os 17
-   arquivos estão custodiados (Drive `00_CUSTODIA_R4/bambu-exotico-e-nativo-20261218`, `MANIFESTO_CUSTODIA_DRIVE.json`,
-   17/17 sha256 conferidos) e cada citação de página foi conferida contra o arquivo custodiado
+1. **27 das 42 entradas da bibliografia são fontes da web aberta: 18 lidas em 16/12/2026 e 9 em 20/12/2026.**
+   As de 16/12/2026 têm 17 arquivos custodiados (Drive `00_CUSTODIA_R4/bambu-exotico-e-nativo-20261218`,
+   `MANIFESTO_CUSTODIA_DRIVE.json`, 17/17 sha256 conferidos); as de 20/12/2026 têm 12 arquivos custodiados
+   (Drive `00_CUSTODIA_R4/bambu-exotico-e-nativo-rmc-20261220`, `material/MANIFESTO_FONTES_WEB_RMC_20261220.json`,
+   12/12 sha256 conferidos; um deles, a dissertação da UFPR, obtido pelo Wayback porque o endereço do IAP dá 404).
+   Cada citação de página das fontes de 16/12/2026 foi conferida contra o arquivo custodiado
    (`material/CONFERENCIA_PAGINA_CUSTODIADA_20261218.json`: 29 checagens, 28 achadas, 1 ausência esperada,
    12 páginas conferidas, 0 divergências). O auditor não recebe os PDFs (direito de terceiro); recebe o
    JSON da conferência e o par URL + sha. Quatro citações de página foram corrigidas nesta rodada porque
