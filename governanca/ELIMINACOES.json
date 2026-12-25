@@ -163,6 +163,28 @@
    "autorizacao": "Acatamento dos residuos R2-F01–R2-F03 do segundo parecer Sol e re-selagem da frente, 2026-12-24",
    "por": "FABIO_SOBERANO",
    "substituto": "docs/analyses/cooperacao-brasil-china/AUDITORIA_SOL_COOPERACAO-BRASIL-CHINA_MANIFEST_R1_2634840b.json"
+  },
+  {
+   "slug": "auditoria-sol-coop-2634840b-manifest",
+   "caminho": "docs/analyses/cooperacao-brasil-china/AUDITORIA_SOL_COOPERACAO-BRASIL-CHINA_MANIFEST_R1_2634840b.json",
+   "sha256": "1977e204421d3662e827c0e3dea2ebd099724bf0f73b9e4d7cdafd142a701ac5",
+   "bytes": 29215,
+   "data": "2026-12-24",
+   "motivo": "par de selos SUPERADO: a v5 acata as ressalvas R3-01/R3-02 do parecer de homologacao Sol e e homologada por ordem do soberano; par novo sobre f0cfed43.",
+   "autorizacao": "Ordem do soberano de 2026-12-24 (DM: 'Acatar e homologar') — acatamento das ressalvas R3 e homologacao da v5",
+   "por": "FABIO_SOBERANO",
+   "substituto": "docs/analyses/cooperacao-brasil-china/AUDITORIA_SOL_COOPERACAO-BRASIL-CHINA_MANIFEST_R1_f0cfed43.json"
+  },
+  {
+   "slug": "auditoria-sol-coop-2634840b-hashes",
+   "caminho": "docs/analyses/cooperacao-brasil-china/AUDITORIA_SOL_COOPERACAO-BRASIL-CHINA_HASHES_RESPONSE_R1_2634840b.json",
+   "sha256": "0fc66b6d5e63ed3f3251807a5c821c4ea9d32450ee7a3cf08686364fb2251dba",
+   "bytes": 10401,
+   "data": "2026-12-24",
+   "motivo": "resposta de hashes do par de selos SUPERADO (alvo 2634840b): a v5 homologada tem par novo sobre f0cfed43.",
+   "autorizacao": "Ordem do soberano de 2026-12-24 (DM: 'Acatar e homologar') — acatamento das ressalvas R3 e homologacao da v5",
+   "por": "FABIO_SOBERANO",
+   "substituto": "docs/analyses/cooperacao-brasil-china/AUDITORIA_SOL_COOPERACAO-BRASIL-CHINA_MANIFEST_R1_f0cfed43.json"
   }
  ]
 }
