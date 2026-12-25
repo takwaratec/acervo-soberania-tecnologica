@@ -50,9 +50,9 @@ carbonização, pirólise — **ou** ≥10 de alometria **ou** ≥10 de crédito
 essas duas, mais `fichada-25`, `fora` e `sem-extracao-custodiada`: "triada sem ficha" **não** é uma classe do
 script, é decisão editorial tomada depois, na leitura do corpo.
 
-Contagem do script: **10 forte + 13 média = 23 candidatas novas**. Delas, **19 foram fichadas** (todas as 10
-fortes e 9 das médias) e **4 ficaram triadas sem ficha** (médias, uma delas contada como forte pelo script e
-descartada na leitura). Ou seja: a entrada em ficha **não** é o limiar do script — o limiar só ordena a fila;
+Contagem do script: **10 forte + 13 média = 23 candidatas novas**. Delas, **19 foram fichadas** (9 das 10
+fortes e 10 das 13 médias) e **4 ficaram triadas sem ficha** (3 de entrada média e 1 de entrada forte — a
+100024, descartada na leitura). Ou seja: a entrada em ficha **não** é o limiar do script — o limiar só ordena a fila;
 o que decide é a leitura do corpo. As 4 sem ficha ficaram pelo limite da evidência: 100024 (carvão *ativado*
 em meio de cultura in vitro — é o insumo laboratorial, não o carbono), 100032 (revisão de potencial
 ecológico, carbono em segundo plano), 100047 (governança e mercado, carbono marginal) e 100063 (composição de
