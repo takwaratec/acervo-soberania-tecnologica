@@ -1,0 +1,121 @@
+{
+ "schema": "TAKWARATEC_R4_AUDIT_MANIFEST_R1",
+ "manifest_id": "BAMBU-TRATAMENTO-AUDITORIA-EXTERNA-R1-20261224",
+ "frente": "BAMBU-TRATAMENTO",
+ "gaveta": "bambu-tratamento",
+ "rodada": "R1-registro-e-custodia",
+ "repositorio": "takwaratec/acervo-soberania-tecnologica",
+ "alvo_commit": "94c67724a53e88a2f6f948d0097ed2895a7ba949",
+ "alvo_branch": "hermes/bambu-tratamento-registro-auditoria-20261224",
+ "base": "origin/main",
+ "o_que_esta_auditoria_e": "registro da assuncao do executor (24/12/2026), conferencia de custodia da frente e pedido de auditoria externa; NAO julga a ciencia das fichas",
+ "instrumento_path": "docs/analyses/bambu-tratamento/INSTRUMENTO_DE_AUDITORIA_20261224.md",
+ "instrumento_sha256": "e34f1ebac32e809fa7e517e79ab892afc081ee9b54f2dae53a3ed1a86e901674",
+ "custodia_declarada": {
+  "drive_remote": "gdrive-pessoal-rw",
+  "drive_base": "TakwaraTec_Acervo/00_CUSTODIA_R4/",
+  "pastas": [
+   "tratamentos-bambu",
+   "boomes-bambu-20261219",
+   "tratamentos-bambu-20261208",
+   "tratamentos-liese-20261207",
+   "boro-20261218"
+  ],
+  "privado_local": [
+   "_privado/fontes-documentais/",
+   "_privado/governanca-operacional/extracoes/boro/",
+   "_privado/governanca-operacional/extracoes/cobre/"
+  ],
+  "medicao": "docs/analyses/bambu-tratamento/MEDICAO_CUSTODIA_20261224.json"
+ },
+ "objetos": [
+  {
+   "path": "docs/analyses/bambu-tratamento/NOTA_REGISTRO_R4_E_CUSTODIA_20261224.md",
+   "bytes": 6471,
+   "sha256": "3370f94a0ea3edec453426cea860f69882198118b0e393fad1c2ee072b0639db"
+  },
+  {
+   "path": "docs/analyses/bambu-tratamento/MEDICAO_CUSTODIA_20261224.json",
+   "bytes": 16015,
+   "sha256": "323e30e98da3d2c9cd47ba03361452fae3ac3007258da9e17b190c0aeb84a2b4"
+  },
+  {
+   "path": "docs/analyses/bambu-tratamento/INSTRUMENTO_DE_AUDITORIA_20261224.md",
+   "bytes": 3130,
+   "sha256": "e34f1ebac32e809fa7e517e79ab892afc081ee9b54f2dae53a3ed1a86e901674"
+  },
+  {
+   "path": "docs/analyses/bambu-tratamento/README.md",
+   "bytes": 15633,
+   "sha256": "f69ba5154e224f3e55e4c79912ca77f7b4fdaa2b2ac5bf55bb430ca6661c8ed7"
+  },
+  {
+   "path": "docs/analyses/bambu-tratamento/estado-da-arte-tratamento-bambu.md",
+   "bytes": 131555,
+   "sha256": "629e39a8ecbafb2ec3c7884c7c28a39a054b25e8c81d0b9185257d6e5aa72778"
+  },
+  {
+   "path": "docs/analyses/bambu-tratamento/LEITURA_estado-da-arte-tratamento-bambu.md",
+   "bytes": 130699,
+   "sha256": "b07587627503f0bb61c2af21f42b7a4c56667c6bde1e102ef5767f8e36b6f3ca"
+  },
+  {
+   "path": "docs/analyses/bambu-tratamento/LEITURA_tratamento-bambu-peca-e-apendices.html",
+   "bytes": 224188,
+   "sha256": "5153f3c090c49dfcb668531b32f61eb8ecbf2c41d65f77494e2fc30eaebdf8ce"
+  },
+  {
+   "path": "docs/analyses/bambu-tratamento/LEITURA_apendice-cadeia-e-risco.md",
+   "bytes": 21448,
+   "sha256": "9ff7e2eb68516c8ee975071475f2ade943cf07966d718cb4066fb9151d5351d3"
+  },
+  {
+   "path": "docs/analyses/bambu-tratamento/LEITURA_apendice-acabamentos.md",
+   "bytes": 21616,
+   "sha256": "9b3d1e7108bda7531a5d8595613895aeda367dd56f9bfff3729358573c561f93"
+  },
+  {
+   "path": "docs/analyses/bambu-tratamento/LEITURA_apendice-camada3-camada4-ipbc.md",
+   "bytes": 12402,
+   "sha256": "daa5648078f2d89c340fd97a6134d9aecd28dab07e4511df1d3c95f4b110636e"
+  },
+  {
+   "path": "docs/analyses/bambu-tratamento/CONFERENCIA_CUSTODIA_FRENTES_20261218.md",
+   "bytes": 4212,
+   "sha256": "1d0b056c929d8ac149a120e8cde2b394517dfa11cd018c73a7bed75f79f6950d"
+  },
+  {
+   "path": "docs/analyses/bambu-tratamento/PACOTE_AUDITORIA_SOL_v14.md",
+   "bytes": 9584,
+   "sha256": "597c4ccc1ac15dd7c6f622e51fa875ad4a888795c8a1afbe09f79a8358b48839"
+  },
+  {
+   "path": "docs/analyses/bambu-tratamento/HANDOFF_EXECUTOR_20261223.md",
+   "bytes": 8181,
+   "sha256": "a080ae809c44b76278801c6ff3f87731addfcc5b433ee9e993717a422519ded0"
+  },
+  {
+   "path": "docs/analyses/bambu-tratamento/auditoria_interna_teco/BRIEF_R1_20261224.md",
+   "bytes": 2729,
+   "sha256": "ef5d02de6c76fc45fc989213e3c50dfe891d7b202847e02295dc8ea6dd20de92"
+  },
+  {
+   "path": "docs/analyses/bambu-tratamento/auditoria_interna_teco/PARECER_R1_20261224.md",
+   "bytes": 14346,
+   "sha256": "1362364b82ffa1faae138397fcd972c92b68535a664200b11a3ff72512e96899"
+  },
+  {
+   "path": "docs/analyses/bambu-tratamento/auditoria_interna_teco/ACATAMENTO_R1_20261224.md",
+   "bytes": 3015,
+   "sha256": "c33cd45d2693b623afc86e725356943ef9f5b59c2ff279d5312c19d424538689"
+  }
+ ],
+ "nao_julga": [
+  "a ciencia das fichas",
+  "homologacao",
+  "merge",
+  "estado_documental"
+ ],
+ "nota": "os hashes foram medidos no alvo_commit por script; o manifesto vive no commit seguinte, e o ponteiro da frente em ops/command-center/auditoria-atual/BAMBU-TRATAMENTO.json fixa o sha256 deste arquivo",
+ "updated_utc": "2026-12-25T03:32:09Z"
+}

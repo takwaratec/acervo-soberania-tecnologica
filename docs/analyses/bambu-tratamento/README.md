@@ -66,6 +66,9 @@ para serem atacados primeiro.
 
 Medição de 19 de dezembro de 2026, sobre esta gaveta. Números anteriores a esta data descrevem outra
 gaveta, e não devem ser usados.
+A medição corrente de custódia e de árvore é [`MEDICAO_CUSTODIA_20261224.json`](MEDICAO_CUSTODIA_20261224.json),
+feita por script em 24/12/2026; onde esta seção divergir dela, vale o JSON
+(achado M1 de `auditoria_interna_teco/ACATAMENTO_R1_20261224.md`).
 
 - **175 arquivos** versionados nesta gaveta, este índice e o verificador incluídos: 79 fichas (a que o
   critério de `tipo_documental` conta), 3 manuais técnicos, a peça, a prévia, o gerador, o pacote de

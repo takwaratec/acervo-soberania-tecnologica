@@ -1,0 +1,365 @@
+{
+ "schema": "ACERVO_MEDICAO_CUSTODIA_R1",
+ "frente": "BAMBU-TRATAMENTO",
+ "gavetas": [
+  "bambu-tratamento",
+  "bambu-tratamento-sustentavel",
+  "boro",
+  "cobre"
+ ],
+ "medido_em_commit": "cc267cc725523cf7a3111f26fe40a4cdba1cf9ed",
+ "data": "2026-12-24",
+ "metodo": "git ls-tree + git show no commit; rclone lsjson --hash contra gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4; sha256 do provedor comparado ao hash_sha256 do front matter",
+ "arquivos_por_gaveta": {
+  "bambu-tratamento": 176,
+  "bambu-tratamento-sustentavel": 17,
+  "boro": 38,
+  "cobre": 149
+ },
+ "md_por_tipo_por_gaveta": {
+  "bambu-tratamento": {
+   "sintese-critica": 12,
+   "instrumento-de-pesquisa": 43,
+   "estado-da-arte": 5,
+   "laudo-ou-certificado-de-ensaio": 3,
+   "indice": 1,
+   "ficha-academica": 55,
+   "ficha-tecnica-de-produto": 6,
+   "manual-tecnico": 3,
+   "norma-ou-regulamento": 18
+  },
+  "bambu-tratamento-sustentavel": {
+   "instrumento-de-pesquisa": 4,
+   "estado-da-arte": 2,
+   "laudo-ou-certificado-de-ensaio": 3,
+   "indice": 1,
+   "ficha-academica": 4
+  },
+  "boro": {
+   "estado-da-arte-com-agenda-experimental": 2,
+   "instrumento-de-pesquisa": 3,
+   "indice": 1,
+   "material-didatico-institucional": 2,
+   "norma-ou-regulamento": 11,
+   "ficha-academica": 7,
+   "ficha-tecnica-de-produto": 6,
+   "manual-tecnico": 1,
+   "ficha-cientifica": 1,
+   "SEM_TIPO": 1
+  },
+  "cobre": {
+   "ensaio-tecnico": 1,
+   "indice-tematico": 1,
+   "instrumento-de-pesquisa": 24,
+   "sintese-critica": 11,
+   "indice": 1,
+   "norma-ou-regulamento": 5,
+   "manual-tecnico": 5,
+   "ficha-academica": 1,
+   "ficha-cientifica": 1,
+   "fonte-primaria-privada": 20,
+   "SEM_TIPO": 1
+  }
+ },
+ "md_com_hash_sha256_no_front_matter": {
+  "bambu-tratamento": 58,
+  "bambu-tratamento-sustentavel": 4,
+  "boro": 26,
+  "cobre": 12
+ },
+ "md_sem_hash_sha256_por_tipo": {
+  "instrumento-de-pesquisa": 74,
+  "estado-da-arte": 7,
+  "laudo-ou-certificado-de-ensaio": 6,
+  "indice": 4,
+  "sintese-critica": 23,
+  "ficha-tecnica-de-produto": 6,
+  "norma-ou-regulamento": 18,
+  "estado-da-arte-com-agenda-experimental": 2,
+  "material-didatico-institucional": 2,
+  "SEM_TIPO": 2,
+  "ensaio-tecnico": 1,
+  "indice-tematico": 1,
+  "fonte-primaria-privada": 20
+ },
+ "drive": {
+  "tratamentos-bambu": {
+   "objetos": 80,
+   "bytes": 165555020,
+   "manifesto_objetos": 52,
+   "manifesto_hash_igual_provedor": 52
+  },
+  "boomes-bambu-20261219": {
+   "objetos": 21
+  },
+  "tratamentos-bambu-20261208": {
+   "objetos": 307,
+   "bytes": 619011225,
+   "contagem": "recursiva"
+  },
+  "tratamentos-liese-20261207": {
+   "objetos": 10,
+   "bytes": 10863259
+  },
+  "boro-20261218": {
+   "objetos": 21,
+   "bytes": 50646999
+  },
+  "nota": "contagens por rclone lsjson em 24/12/2026; os lotes historicos sao de frentes anteriores a cisao"
+ },
+ "hash_no_drive": {
+  "tratamentos-bambu": 63,
+  "boomes-bambu-20261219": 10,
+  "fora_das_duas_pastas": 27
+ },
+ "hash_fora_das_duas_pastas_lista": [
+  "aga-khan-2010-green-school-manutencao.md",
+  "anvisa-2006-agua-boricada-3.md",
+  "atsdr-2026-boro-perfil-toxicologico.md",
+  "australia-victoria-2026-descarte-madeira-tratada.md",
+  "china-2021-gbt40245-residuo-madeira-preservada.md",
+  "ema-2021-boro-excipientes-pde.md",
+  "ferrarini-2012-residuo-cca-boro-fluor-nbr10004.md",
+  "ficha-abpm-fg4mad-destinacao-residuo-madeira-tratada.md",
+  "ficha-blog-tsc-como-tratar-bambu.md",
+  "ficha-espaconaturalmente-bambu.md",
+  "ficha-in05-92-ibama-destinacao-final-residuos.md",
+  "ficha-pi292-89-registro-preservativos-madeira.md",
+  "ficha-pn151-97-ibama-risco-ambiental.md",
+  "ficha-ufmg-mom-tratamento-com-borax.md",
+  "hongkong-2025-andaime-bambu-nao-tratado.md",
+  "inbar-2019-bambu-economia-circular.md",
+  "lei-12305-2010-pnrs-residuo-bambu.md",
+  "lei-12484-2011-pnmcb-bambu-sem-residuo.md",
+  "liu-2023-bambu-acido-borico-borax.md",
+  "mee-2023-inspecao-qaidam-salares-china.md",
+  "nih-ods-2026-boro-suplemento.md",
+  "niosh-2026-boratos-limites-forma.md",
+  "niosh-mheta-80-109-borax-boron-california-1983.md",
+  "rusch-2023-ccb-bambu-5-anos-campo.md",
+  "turker-2016-kirka-arsenio-efluente-mina.md",
+  "ue-2023-clp-repr-1b-h360fd.md",
+  "usgs-2026-boro-commodity-summary.md"
+ ],
+ "hash_fora_das_duas_pastas_detalhe": [
+  {
+   "arquivo": "australia-victoria-2026-descarte-madeira-tratada.md",
+   "gaveta": "boro",
+   "hash_sha256": "839f3f198b8d72ab453c4fba7daff97f453cbdaf379c46a941d081700bfb48b8",
+   "fonte_declarada": "_privado/fontes-documentais/gaveta_preservantes_metalicos/html/EPA_Victoria_manage_dispose_treated_timber.html",
+   "pacote_fonte_privado": "fontes-documentais/gaveta_preservantes_metalicos/html"
+  },
+  {
+   "arquivo": "china-2021-gbt40245-residuo-madeira-preservada.md",
+   "gaveta": "boro",
+   "hash_sha256": "a8def07d12bd8bfa027d0309144d12952b3815dd6d37141aba678635984b499d",
+   "fonte_declarada": "_privado/fontes-documentais/gaveta_preservantes_metalicos/html/China_GBT_40245_2021_recovery_waste_preservative_wood.html",
+   "pacote_fonte_privado": "fontes-documentais/gaveta_preservantes_metalicos/html"
+  },
+  {
+   "arquivo": "ferrarini-2012-residuo-cca-boro-fluor-nbr10004.md",
+   "gaveta": "boro",
+   "hash_sha256": "5b9e9042871d1cfe27044650ac60e36bd75274533540abb065fe214ded58058a",
+   "fonte_declarada": "_privado/fontes-documentais/gaveta_preservantes_metalicos/pdf/QuimNova_2012_ResiduoMadeiraTratada_CCA_BoroFluor.pdf",
+   "pacote_fonte_privado": "fontes-documentais/gaveta_preservantes_metalicos/pdf"
+  },
+  {
+   "arquivo": "aga-khan-2010-green-school-manutencao.md",
+   "gaveta": "boro",
+   "hash_sha256": "840fb6d0e3362bd489a9e56bf7e9a7b508b8ffdf25052edb44c21277042e1511",
+   "fonte_declarada": "_privado/governanca-operacional/extracoes/boro/fontes_novas/r5_residuos/AgaKhan_2010_GreenSchool_alt.pdf",
+   "pacote_fonte_privado": "_privado/governanca-operacional/extracoes/boro/fontes_novas/r5_residuos"
+  },
+  {
+   "arquivo": "anvisa-2006-agua-boricada-3.md",
+   "gaveta": "boro",
+   "hash_sha256": "da15f9033ae2de418237467bd0a33b69e732f80dcf94b6f7014a406ba899adfb",
+   "fonte_declarada": "_privado/governanca-operacional/extracoes/boro/fontes_novas/BVS_ANVISA_RDC199_2006.extracao.md",
+   "pacote_fonte_privado": null
+  },
+  {
+   "arquivo": "atsdr-2026-boro-perfil-toxicologico.md",
+   "gaveta": "boro",
+   "hash_sha256": "610471bd837eeb2c99f5ed2ea1cec94b56ef9696efaf19fbaa1023e6f646800a",
+   "fonte_declarada": "_privado/governanca-operacional/extracoes/boro/fontes_novas/atsdr_tp26/ATSDR_tp26_BORON.extracao.md",
+   "pacote_fonte_privado": null
+  },
+  {
+   "arquivo": "ema-2021-boro-excipientes-pde.md",
+   "gaveta": "boro",
+   "hash_sha256": "0bdd9aaa3fb35df2effaadc98f9dfeac76f5a51b70d14c856f746faa67e26982",
+   "fonte_declarada": "_privado/governanca-operacional/extracoes/boro/fontes_novas/EMA_BoricAcid_Borates_Excipients.pdf",
+   "pacote_fonte_privado": null
+  },
+  {
+   "arquivo": "hongkong-2025-andaime-bambu-nao-tratado.md",
+   "gaveta": "boro",
+   "hash_sha256": "55a0b1d10d810705147baa026d28917f9122b9dfd4a390a35c4745744e32fe9b",
+   "fonte_declarada": "_privado/governanca-operacional/extracoes/boro/fontes_novas/r5_residuos/asia/HK_BD_Guidelines_Design_Construction_Bamboo_Scaffolds.pdf",
+   "pacote_fonte_privado": null
+  },
+  {
+   "arquivo": "inbar-2019-bambu-economia-circular.md",
+   "gaveta": "boro",
+   "hash_sha256": "45d21f85d75ac352d1ad5e2c2c3f263beb1196b34247e88b64e494c1f6d9a3bc",
+   "fonte_declarada": "_privado/governanca-operacional/extracoes/boro/fontes_novas/r5_residuos/asia/INBAR_2019_Bamboo_Circular_Economy.pdf",
+   "pacote_fonte_privado": "_privado/governanca-operacional/extracoes/boro/fontes_novas/r5_residuos/asia"
+  },
+  {
+   "arquivo": "lei-12305-2010-pnrs-residuo-bambu.md",
+   "gaveta": "boro",
+   "hash_sha256": "e2b7bff3b974f746caddd9544f8eac2c8287c0804eb0752484c434ffca51b378",
+   "fonte_declarada": "_privado/governanca-operacional/extracoes/boro/fontes_novas/br_limbo/Lei_12305_2010_PNRS.html",
+   "pacote_fonte_privado": null
+  },
+  {
+   "arquivo": "lei-12484-2011-pnmcb-bambu-sem-residuo.md",
+   "gaveta": "boro",
+   "hash_sha256": "68dddf6c6a83348ca1d1a26a3a450d7c6e1767ab5168eb784a82dc49471cccba",
+   "fonte_declarada": "_privado/governanca-operacional/extracoes/boro/fontes_novas/br_limbo/Lei_12484_2011_Bambu.html",
+   "pacote_fonte_privado": null
+  },
+  {
+   "arquivo": "liu-2023-bambu-acido-borico-borax.md",
+   "gaveta": "boro",
+   "hash_sha256": "c26f8912697d117a34f3c7de011162a2f68c5a5c4ae8135076472d1805115eaf",
+   "fonte_declarada": "_privado/governanca-operacional/extracoes/boro/herdado/ago_28_Boratos_Cobre/pdf/Liu_2023_Bamboo_Boric-Acid_Borax.pdf",
+   "pacote_fonte_privado": "_privado/governanca-operacional/extracoes/boro/herdado/ago_28_Boratos_Cobre/pdf"
+  },
+  {
+   "arquivo": "mee-2023-inspecao-qaidam-salares-china.md",
+   "gaveta": "boro",
+   "hash_sha256": "29f9038e2d7f837ed12276f1b9dd3784a65a9871149f4161a3c30188d4976945",
+   "fonte_declarada": "_privado/governanca-operacional/extracoes/boro/fontes_novas/andes_mineracao/original/MEE_2023_12_01_Qaidam_salares_inspecao.html",
+   "pacote_fonte_privado": null
+  },
+  {
+   "arquivo": "nih-ods-2026-boro-suplemento.md",
+   "gaveta": "boro",
+   "hash_sha256": "afe03e11f7f5c27547514472c3e23d0416bcca190f591e19e32b5d0cec7bb7f0",
+   "fonte_declarada": "_privado/governanca-operacional/extracoes/boro/fontes_novas/nih_ods/NIH_ODS_Boron_HealthProfessional_20261116.extracao.md",
+   "pacote_fonte_privado": "_privado/governanca-operacional/extracoes/boro/fontes_novas/nih_ods"
+  },
+  {
+   "arquivo": "niosh-2026-boratos-limites-forma.md",
+   "gaveta": "boro",
+   "hash_sha256": "e861992b228b2fd66e0ccd675232d8fdb8fb7c3ab006dd9272f9901c2059d970",
+   "fonte_declarada": "_privado/governanca-operacional/extracoes/boro/fontes_novas/r4_indicadas/NIOSH_npgd0057_tetraborato_anidro.html",
+   "pacote_fonte_privado": null
+  },
+  {
+   "arquivo": "niosh-mheta-80-109-borax-boron-california-1983.md",
+   "gaveta": "boro",
+   "hash_sha256": "0c4144968e22db0f0a8a8f9f02361d0aebe94aa8c32922e88afc351843ef2c22",
+   "fonte_declarada": "_privado/governanca-operacional/extracoes/boro/fontes_novas/andes_mineracao/original/NIOSH_1983_MHETA-80-109_US_Borax_California.pdf",
+   "pacote_fonte_privado": null
+  },
+  {
+   "arquivo": "rusch-2023-ccb-bambu-5-anos-campo.md",
+   "gaveta": "boro",
+   "hash_sha256": "6fa0f1177b96b39873274c693c0a894c366da31ae2dc43bc0014ebde84fa6942",
+   "fonte_declarada": "_privado/governanca-operacional/extracoes/boro/herdado/ago_28_CCA_CCB/canonical/Rusch_2023_CCB_Bambu.canonical.txt",
+   "pacote_fonte_privado": "_privado/governanca-operacional/extracoes/boro/herdado/ago_28_CCA_CCB/canonical"
+  },
+  {
+   "arquivo": "turker-2016-kirka-arsenio-efluente-mina.md",
+   "gaveta": "boro",
+   "hash_sha256": "51c9c93e6e253402dc1a755732f0f4e2837a473c5a5c2f337a9560bb08489350",
+   "fonte_declarada": "_privado/governanca-operacional/extracoes/boro/fontes_novas/andes_mineracao/original/Turker_2016_Kirka_wetland_arsenic_mine_effluent.pdf",
+   "pacote_fonte_privado": "_privado/governanca-operacional/extracoes/boro/fontes_novas/andes_mineracao/original"
+  },
+  {
+   "arquivo": "ue-2023-clp-repr-1b-h360fd.md",
+   "gaveta": "boro",
+   "hash_sha256": "0dfd512002943e5f8c575b91922caebbc96f5d0afc31f19a095ffadc23772943",
+   "fonte_declarada": "_privado/governanca-operacional/extracoes/boro/fontes_novas/r4_indicadas/EU_2023_1435_CLP_regulamento.html",
+   "pacote_fonte_privado": null
+  },
+  {
+   "arquivo": "usgs-2026-boro-commodity-summary.md",
+   "gaveta": "boro",
+   "hash_sha256": "a7606ad4a3c2b0b24d3fd7f3092fdd71f6256b196875137d9b9dfb1c591d2ec9",
+   "fonte_declarada": "_privado/governanca-operacional/extracoes/boro/fontes_novas/USGS_MCS2026_Boron.pdf",
+   "pacote_fonte_privado": "_privado/governanca-operacional/extracoes/boro/fontes_novas"
+  },
+  {
+   "arquivo": "ficha-abpm-fg4mad-destinacao-residuo-madeira-tratada.md",
+   "gaveta": "cobre",
+   "hash_sha256": "ec643f7b088711aa4a815d7a4efd78df8a2a57ab01f7e9d6470dbcec97b9de2e",
+   "fonte_declarada": "_privado/fontes-documentais/ago_28_Madeira_Tratada_S11c/2016_abpm_fg4mad_destinacao_residuos_madeira_tratada.pdf",
+   "pacote_fonte_privado": null
+  },
+  {
+   "arquivo": "ficha-blog-tsc-como-tratar-bambu.md",
+   "gaveta": "cobre",
+   "hash_sha256": "44052758f84aae4bcbf504e48cbb64aef8690c0f1b5f1a8b44bdb06bb685ab2d",
+   "fonte_declarada": "_privado/fontes-documentais/cobre-web/2020__blog-tecnicas-construcao-sustentavel-como-tratar-bambu.md",
+   "pacote_fonte_privado": null
+  },
+  {
+   "arquivo": "ficha-espaconaturalmente-bambu.md",
+   "gaveta": "cobre",
+   "hash_sha256": "c69661b808259826f23fb3d678797b7db8732b5f3d56786977d704ad9272c11f",
+   "fonte_declarada": "_privado/fontes-documentais/cobre-web/espaconaturalmente-bambu.md",
+   "pacote_fonte_privado": null
+  },
+  {
+   "arquivo": "ficha-in05-92-ibama-destinacao-final-residuos.md",
+   "gaveta": "cobre",
+   "hash_sha256": "69f340be735b31b557d554896b8995a8d8adae6f7daafd3e389081c5f5df5265",
+   "fonte_declarada": "_privado/fontes-documentais/ago_28_Madeira_Tratada_S11d/1992_in05_ibama_destinacao_final_residuos.pdf",
+   "pacote_fonte_privado": null
+  },
+  {
+   "arquivo": "ficha-pi292-89-registro-preservativos-madeira.md",
+   "gaveta": "cobre",
+   "hash_sha256": "a7d085cd9bd0bdd85d17a72ccc4c2bf17bdf18c7858b4b1ffb8bfc1c2cbd23cb",
+   "fonte_declarada": "_privado/fontes-documentais/ago_28_Madeira_Tratada_S11c/1989_pi292_preservativos_registro.pdf",
+   "pacote_fonte_privado": null
+  },
+  {
+   "arquivo": "ficha-pn151-97-ibama-risco-ambiental.md",
+   "gaveta": "cobre",
+   "hash_sha256": "372e9324d178cb9442ced3d5b9f5cc0f04b799d0362810035d9c616d56bea20a",
+   "fonte_declarada": "_privado/fontes-documentais/ago_28_Madeira_Tratada_S11c/1997_pn151_ibama_registro_risco_ambiental.pdf",
+   "pacote_fonte_privado": null
+  },
+  {
+   "arquivo": "ficha-ufmg-mom-tratamento-com-borax.md",
+   "gaveta": "cobre",
+   "hash_sha256": "da530b55b9a21947111379e8bf3a74e4e2f472aa3c4ed670d65834a952c71a8e",
+   "fonte_declarada": "_privado/fontes-documentais/cobre-web/ufmg-mom-tratamento-borax.md",
+   "pacote_fonte_privado": "fontes-documentais/cobre-web"
+  }
+ ],
+ "hash_fora_das_duas_pastas_nota": "fonte_declarada e pacote_fonte_privado sao os campos da propria ficha, lidos no mesmo commit; nao foram conferidos contra o Drive nesta rodada",
+ "hash_fora_das_duas_pastas_lista_caminhos": [
+  "docs/analyses/boro/aga-khan-2010-green-school-manutencao.md",
+  "docs/analyses/boro/anvisa-2006-agua-boricada-3.md",
+  "docs/analyses/boro/atsdr-2026-boro-perfil-toxicologico.md",
+  "docs/analyses/boro/australia-victoria-2026-descarte-madeira-tratada.md",
+  "docs/analyses/boro/china-2021-gbt40245-residuo-madeira-preservada.md",
+  "docs/analyses/boro/ema-2021-boro-excipientes-pde.md",
+  "docs/analyses/boro/ferrarini-2012-residuo-cca-boro-fluor-nbr10004.md",
+  "docs/analyses/boro/hongkong-2025-andaime-bambu-nao-tratado.md",
+  "docs/analyses/boro/inbar-2019-bambu-economia-circular.md",
+  "docs/analyses/boro/lei-12305-2010-pnrs-residuo-bambu.md",
+  "docs/analyses/boro/lei-12484-2011-pnmcb-bambu-sem-residuo.md",
+  "docs/analyses/boro/liu-2023-bambu-acido-borico-borax.md",
+  "docs/analyses/boro/mee-2023-inspecao-qaidam-salares-china.md",
+  "docs/analyses/boro/nih-ods-2026-boro-suplemento.md",
+  "docs/analyses/boro/niosh-2026-boratos-limites-forma.md",
+  "docs/analyses/boro/niosh-mheta-80-109-borax-boron-california-1983.md",
+  "docs/analyses/boro/rusch-2023-ccb-bambu-5-anos-campo.md",
+  "docs/analyses/boro/turker-2016-kirka-arsenio-efluente-mina.md",
+  "docs/analyses/boro/ue-2023-clp-repr-1b-h360fd.md",
+  "docs/analyses/boro/usgs-2026-boro-commodity-summary.md",
+  "docs/analyses/cobre/ficha-abpm-fg4mad-destinacao-residuo-madeira-tratada.md",
+  "docs/analyses/cobre/ficha-blog-tsc-como-tratar-bambu.md",
+  "docs/analyses/cobre/ficha-espaconaturalmente-bambu.md",
+  "docs/analyses/cobre/ficha-in05-92-ibama-destinacao-final-residuos.md",
+  "docs/analyses/cobre/ficha-pi292-89-registro-preservativos-madeira.md",
+  "docs/analyses/cobre/ficha-pn151-97-ibama-risco-ambiental.md",
+  "docs/analyses/cobre/ficha-ufmg-mom-tratamento-com-borax.md"
+ ]
+}

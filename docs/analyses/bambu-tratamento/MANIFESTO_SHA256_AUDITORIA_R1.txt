@@ -1,0 +1,1 @@
+d6e5c607ec7543acd940e28ad812c757187d8debcb2201f3df3e27164a3a0092  docs/analyses/bambu-tratamento/AUDITORIA_SOL_BAMBU-TRATAMENTO_MANIFEST_R1.json
