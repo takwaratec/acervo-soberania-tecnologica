@@ -1,13 +1,14 @@
 ---
 tipo_documental: estado-da-arte
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
 titulo: "Cooperação Brasil–China: o que a evidência sustenta, o que não foi medido, o que o acesso não deixa ver"
 gaveta: cooperacao-brasil-china
 frente: COOPERACAO-BRASIL-CHINA
 ano: 2026
-versao: 4
+versao: 5
 data_revisao: 2026-12-24
 responsavel_curadoria: Fabio Takwara
+autorizacao_homologacao: "FABIO_SOBERANO - DM de 2026-12-24: «Acatar e homologar»"
 publico_alvo: "leitor que precisa da fronteira entre o que a evidência sustenta e o que o desenho institucional apenas promete"
 escopo: "cooperação científica e tecnológica Brasil-China documentada no corpus AGO27 mais a coletânea Bambus no Brasil (2017) (14 documentos, 1974-2021), com foco em 2011-2013 (bambu)"
 fontes_no_eixo: 14
@@ -500,15 +501,18 @@ mostra os resultados, mas o número de casos é três, e nenhum deles testou o q
 
 O que o acervo acrescenta ao que se publica sobre o tema não é uma tese nova sobre a relação
 bilateral. É um inventário de etapas observáveis e a fronteira entre elas. Quem for escrever o
-artigo desta frente pode dizer, com página, que existe um padrão de desenho que precede o resultado
-tecnológico e um padrão de protocolo que não o produz; pode dizer que a mesma empresa que tem vinte e dois
-memorandos em negociação registra, no mesmo ano, seis missões da China e nenhum projeto; pode dizer
-que a nanotecnologia, com centro binacional, chegou a artigos e a protótipo em laboratório, e que o
-bambu, com memorando, chamada e a coletânea que o próprio projeto declara como sua, ainda não tem
-um documento de execução financeira nem de avaliação de resultado. A tese que o corpus entrega,
-e não mais que isso, é esta: a diferença entre a cooperação que produz resultado tecnológico e a que
-produz protocolo não está documentada na vontade, está documentada no desenho; e o desenho do bambu,
-até onde o acervo alcança, é o primeiro, sem a parte que faz o segundo.
+artigo desta frente pode dizer, com página, que existe um padrão de desenho associado ao resultado
+tecnológico verificado e um padrão de protocolo em que o resultado não chega a ser medido; pode
+dizer que a mesma empresa que tem vinte e dois memorandos em negociação registra, no mesmo ano,
+seis missões da China e nenhum projeto; pode dizer que a nanotecnologia, com centro binacional,
+chegou a artigos e a protótipo em laboratório, e que o bambu, com memorando, chamada e a coletânea
+que o próprio projeto declara como sua, ainda não tem um documento de execução financeira nem de
+avaliação de resultado. A tese que o corpus entrega, e não mais que isso, é esta: a diferença entre
+a cooperação cujo resultado está medido e a que ainda não tem resultado medido não está documentada
+na vontade, está documentada no desenho; e o desenho do bambu, até onde o acervo alcança, reúne os
+elementos do primeiro, sem a parte que faz o resultado aparecer. Ausência de avaliação não é prova
+de ausência de resultado: o corpus não mediu o resultado tecnológico do bambu, e isso não autoriza
+dizer que ele não exista.
 
 
 ## Referências
