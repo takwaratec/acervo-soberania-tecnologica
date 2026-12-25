@@ -27,7 +27,6 @@
   "VARREDURA-EDITAIS": 3,
   "VARREDURA-ATORES": 4
  },
- "md_sem_frente_declarada_ou_legada": "20 dos 25 .md declaram frente que nao esta no registro vivo: VARREDURA-ATORES (4), VARREDURA-EDITAIS (3), BAMBU-POLITICA (5); 13 declaram MERCADO-E-ATORES",
  "md_com_proveniencia": 17,
  "md_com_hash_sha256_no_front_matter": 0,
  "validacao_frontmatter_strict": {
@@ -289,5 +288,15 @@
    "estado_documental": "em-revisao-documental",
    "frente": "VARREDURA-EDITAIS"
   }
- ]
+ ],
+ "frentes_no_registro_vivo": {
+  "MERCADO-E-ATORES": 13,
+  "BAMBU-POLITICA": 5
+ },
+ "frentes_fora_do_registro_vivo": {
+  "VARREDURA-ATORES": 4,
+  "VARREDURA-EDITAIS": 3,
+  "total": 7
+ },
+ "nota_frentes_declaradas": "13 .md declaram MERCADO-E-ATORES; 5 declaram BAMBU-POLITICA, que esta no registro vivo mas cujo write_scope nao inclui docs/analyses/mercado-e-atores/**; 7 declaram frentes que nao constam do registro vivo (VARREDURA-ATORES 4, VARREDURA-EDITAIS 3)"
 }

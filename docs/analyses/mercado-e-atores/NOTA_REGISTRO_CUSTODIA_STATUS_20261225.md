@@ -23,7 +23,9 @@ ficha, não altera `estado_documental` de nada e não autoriza merge.
 
 Em 25/12/2026 o soberano ordenou: "Assuma a frente mercado e atores. Registro
 custódia e status." Nesta data a frente entra no registro vivo `r4-claims` —
-`frentes_abertas/MERCADO-E-ATORES.json` (commit `99109779`, 42 → 43 frentes), com
+`frentes_abertas/MERCADO-E-ATORES.json` (commit `99109779`, 42 → 43 frentes; blob
+com sha256 `b767ea1d334aeab46e37fb8e76cd1c0f6bb6b34930ecf99414418ab90b7824fc`, o mesmo
+do espelho), com
 `write_scope: ["docs/analyses/mercado-e-atores/**"]`, `aberta_por: FABIO_SOBERANO`,
 `estado: ABERTA` e executor `HERMES_OPENCODE` (hermes-agent +
 opencode-go/deepseek-v4.1-flash). O espelho derivado
@@ -55,10 +57,11 @@ medido por script contra o commit `9a323e09` de `origin/main`.
 - por `tipo_documental` das 25: instrumento-de-pesquisa 12, estado-da-arte 5,
   ficha-cientifica 4, sintese-critica 3, indice 1;
 - **a regularização R4 está pendente em dois metadados**: nenhuma das 25 `.md` tem
-  `hash_sha256` no front matter (0/25), e 20 delas declaram frente que não está no
-  registro vivo — VARREDURA-ATORES (4), VARREDURA-EDITAIS (3), BAMBU-POLITICA (5);
-  13 declaram MERCADO-E-ATORES. São fichas anteriores ao registro vivo desta frente;
-  a nota aponta, não reescreve;
+  `hash_sha256` no front matter (0/25); 13 declararam `frente: MERCADO-E-ATORES`;
+  5 declararam `BAMBU-POLITICA` (que está no registro vivo, mas cujo `write_scope` não
+  inclui esta gaveta); e 7 declaram frentes que não constam do registro vivo —
+  VARREDURA-ATORES (4) e VARREDURA-EDITAIS (3). São fichas de rodadas anteriores ao
+  registro vivo desta frente; a nota aponta, não reescreve;
 - o `index.md` lista 17 entradas e o nav do `mkdocs.yml` tem 19 entradas do eixo.
   Ficam fora dos dois: P1 (`patentes-de-bambu-p1`), P2 (`plastico-de-bambu-p2`), P4
   (`tabocal-em-concessao-florestal-p4`), P5 (`broto-de-bambu-p5`), o dossiê HTML e os
@@ -99,8 +102,9 @@ com 15 objetos e 1.536.424.719 bytes; os 15 sha256 conferem no disco local em
 
 1. `SERIE_BAMBU_2020_2025.json` existe só em disco local (fora do canônico e do alterno).
 2. O lote de 12 objetos do pacote externo está só no remoto alterno, não no canônico.
-3. Nenhuma `.md` tem `hash_sha256` no front matter (0/25); 20 declaram frente que não
-   está no registro vivo — regularização de metadados pendente.
+3. Nenhuma `.md` tem `hash_sha256` no front matter (0/25); 7 declaram frente fora do
+   registro vivo (VARREDURA-ATORES 4, VARREDURA-EDITAIS 3) e 5 declaram BAMBU-POLITICA,
+   cujo `write_scope` não inclui esta gaveta — regularização de metadados pendente.
 4. P1/P2/P4/P5, o dossiê e os dois JSON de auditoria estão fora do `index.md` e do nav.
 5. O pacote de auditoria externa está aberto (alvo `117c84a5`, 15/12/2026) e sem parecer.
 6. Sem contrato de execução admitido.
