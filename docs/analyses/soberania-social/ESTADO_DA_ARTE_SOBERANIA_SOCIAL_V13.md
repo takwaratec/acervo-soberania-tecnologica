@@ -1,11 +1,12 @@
 ---
 tipo_documental: estado-da-arte
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
+homologacao_automatica: false
 titulo: "Soberania social: a desigualdade como problema de formação, de território e de política"
 subtitulo: "estado da arte do eixo, com autores, bibliografia e o que o corpus mede"
-data_revisao: 2026-12-20
+data_revisao: 2026-12-25
 responsavel_curadoria: Fabio Takwara
-parecer: "auditoria interna Teco/Luna da v13 em 18 rodadas (R1–R17 CORRIGIR_ANTES; R18 OK, 2026-12-20); parecer externo Sol R4 (APROVADO COM RESSALVAS, 20/12/2026) acatado em F01–F04 (auditoria_sol_r4/); auditorias anteriores: Teco/Luna v12 (R4 APTO_PARA_LEITURA, 2026-12-16) e Sol R1/R3 (2026-12-16/18)"
+parecer: "auditoria interna Teco/Luna da v13 em 18 rodadas (R1–R17 CORRIGIR_ANTES; R18 OK, 2026-12-20); parecer externo Sol R4 (APROVADO COM RESSALVAS, 20/12/2026) acatado em F01–F04 (auditoria_sol_r4/); auditorias anteriores: Teco/Luna v12 (R4 APTO_PARA_LEITURA, 2026-12-16) e Sol R1/R3 (2026-12-16/18); homologado pelo soberano em 25/12/2026 (ATA_DE_HOMOLOGACAO_20261225.md)"
 gaveta: soberania-social
 frente: SOBERANIA-SOCIAL
 recorte: "o corpus citável do eixo lido em prosa, das origens da crítica da desigualdade ao enfrentamento socioambiental contemporâneo"
