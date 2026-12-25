@@ -1,0 +1,1023 @@
+{
+ "schema": "TAKWARATEC_CUSTODY_POINTERS_R4_R1",
+ "lote_id": "BAMBU-TRATAMENTO-TRATAMENTOS-BAMBU-R1",
+ "frente": "BAMBU-TRATAMENTO",
+ "classe": "S2",
+ "remote": "gdrive-pessoal-rw",
+ "base_path": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-bambu",
+ "base_drive_id": "1MUnDQzG4d5E8lufcPBrk0iYWot3UkEOE",
+ "base_url": "https://drive.google.com/drive/folders/1MUnDQzG4d5E8lufcPBrk0iYWot3UkEOE",
+ "medido_em": "2026-12-24",
+ "metodo": "rclone lsjson --hash contra gdrive-pessoal-rw; o provedor devolveu md5 e sha256 de cada objeto; o sha256 do provedor e o que se registra aqui",
+ "verificacao": {
+  "itens": 80,
+  "bytes": 165555020,
+  "itens_com_ficha": 52
+ },
+ "itens": [
+  {
+   "nome": "01_LIESE_1986_preservation_of_bamboo_in_service_IUFRO_Ljubljana.pdf",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-bambu/01_LIESE_1986_preservation_of_bamboo_in_service_IUFRO_Ljubljana.pdf",
+   "drive_id": "1_dF46JN6ZdN_CrJt7RiRK5k7bC_Al7rH",
+   "drive_url": "https://drive.google.com/file/d/1_dF46JN6ZdN_CrJt7RiRK5k7bC_Al7rH/view",
+   "bytes": 85659,
+   "md5_drive": "8bfb090fcef1a2c6a5b1191e1095b1da",
+   "sha256": "46bc421878d69ab468224c01335cf431446e292b040d2a5b2d9f375d4709841c",
+   "ficha": "ficha-liese-1986-preservation-bamboo-service.md",
+   "ficha_paths": [
+    "docs/analyses/bambu-tratamento/ficha-liese-1986-preservation-bamboo-service.md",
+    "docs/analyses/bambu-tratamento/liese-1986-preservation-bamboo-service.md",
+    "docs/analyses/boro/fichas/liese-preservacao-bambu-em-servico.md"
+   ]
+  },
+  {
+   "nome": "02_KUMAR_SHUKLA_DEV_DOBRIYAL_1994_INBAR_ICFRE_TR3.pdf",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-bambu/02_KUMAR_SHUKLA_DEV_DOBRIYAL_1994_INBAR_ICFRE_TR3.pdf",
+   "drive_id": "1N2GB1Hvppawe-lKEW7ie-ngTkOgCPL7R",
+   "drive_url": "https://drive.google.com/file/d/1N2GB1Hvppawe-lKEW7ie-ngTkOgCPL7R/view",
+   "bytes": 801960,
+   "md5_drive": "5f68476a82442db0905b2f08170672a7",
+   "sha256": "f7d073e77a746f19c0ee970154777409277129aadae9fb6a49ce806d30e05ad5",
+   "ficha": "ficha-kumar-1994-preservation-techniques.md",
+   "ficha_paths": [
+    "docs/analyses/bambu-tratamento/ficha-kumar-1994-preservation-techniques.md"
+   ]
+  },
+  {
+   "nome": "03_BAMBOO_AS_A_BUILDING_MATERIAL_INBAR_sem_pagina_de_rosto.pdf",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-bambu/03_BAMBOO_AS_A_BUILDING_MATERIAL_INBAR_sem_pagina_de_rosto.pdf",
+   "drive_id": "1Xv4mRIwD876GzoDNF71C0E4OONY9vOgj",
+   "drive_url": "https://drive.google.com/file/d/1Xv4mRIwD876GzoDNF71C0E4OONY9vOgj/view",
+   "bytes": 1872909,
+   "md5_drive": "27d07afb24f505d1178900d38cfb0dd3",
+   "sha256": "86adc39a06516a7e77ee3c02685437e046f01def12e56db484e5760a2056423f",
+   "ficha": "ficha-inbar-bamboo-building-material.md",
+   "ficha_paths": [
+    "docs/analyses/bambu-tratamento/ficha-inbar-bamboo-building-material.md"
+   ]
+  },
+  {
+   "nome": "2023_iema_es_nt01_preservacao_madeira.pdf",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-bambu/2023_iema_es_nt01_preservacao_madeira.pdf",
+   "drive_id": "1yXjTMnY4WkuzTb7ziJXIzlA6nD9lg2WB",
+   "drive_url": "https://drive.google.com/file/d/1yXjTMnY4WkuzTb7ziJXIzlA6nD9lg2WB/view",
+   "bytes": 1258007,
+   "md5_drive": "8b3d1c4eaf46d17fb801991a49a6c60d",
+   "sha256": "57576709749df7d43d5293080aa8ea160ef5a66df922abbf46dd0770151f4c22",
+   "ficha": "ficha-iema-es-2023-nt01-preservacao-madeira.md",
+   "ficha_paths": [
+    "docs/analyses/bambu-tratamento/ficha-iema-es-2023-nt01-preservacao-madeira.md",
+    "docs/analyses/cobre/fichas/ficha-iema-es-nt01-2023-preservacao-madeira.md"
+   ]
+  },
+  {
+   "nome": "2024_REGISTRO_DE_BUSCA_20261213.json",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-bambu/2024_REGISTRO_DE_BUSCA_20261213.json",
+   "drive_id": "17FOJg3rCP24xuKfgr9w-bWJ-bpOlyMSt",
+   "drive_url": "https://drive.google.com/file/d/17FOJg3rCP24xuKfgr9w-bWJ-bpOlyMSt/view",
+   "bytes": 2440,
+   "md5_drive": "73773c2473e82ef3264987bf59cc6431",
+   "sha256": "1ef4615597b2213f345680f6e7171b575c5e9a1757ba6ee6b0e8385abd9dcfc2",
+   "ficha": null,
+   "ficha_paths": []
+  },
+  {
+   "nome": "2025_csb-2011-final-report-2008-08-I-WV.pdf",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-bambu/2025_csb-2011-final-report-2008-08-I-WV.pdf",
+   "drive_id": "1tXOXB2MqEYAUASm1fmU7Xg-WiIXOLTe1",
+   "drive_url": "https://drive.google.com/file/d/1tXOXB2MqEYAUASm1fmU7Xg-WiIXOLTe1/view",
+   "bytes": 2744968,
+   "md5_drive": "92e03e1b6c2c6d4ddd5a01b6da6782c8",
+   "sha256": "dcf96652d1f9b837d00c7f3b5d3a1ec2e66314add6d5c5744c6c7445198bd31c",
+   "ficha": null,
+   "ficha_paths": []
+  },
+  {
+   "nome": "2026_g1-20261124-tucuma-ero-brasil.txt",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-bambu/2026_g1-20261124-tucuma-ero-brasil.txt",
+   "drive_id": "1LueINJ6nrhIuLVAumz3VAv1ePRqky4pM",
+   "drive_url": "https://drive.google.com/file/d/1LueINJ6nrhIuLVAumz3VAv1ePRqky4pM/view",
+   "bytes": 10728,
+   "md5_drive": "46fb1ade95b421afb3df5541eef03ab7",
+   "sha256": "32bb9e5c7baffd2c9f1b1dd97708a6a56fecc9e7f10766797541d3df8d9e5038",
+   "ficha": null,
+   "ficha_paths": []
+  },
+  {
+   "nome": "2027_smi-chile-2025-el-soldado-60-anos.txt",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-bambu/2027_smi-chile-2025-el-soldado-60-anos.txt",
+   "drive_id": "1WtXZwYUgEe2hkrUFV8h-NUwdigJa5fyZ",
+   "drive_url": "https://drive.google.com/file/d/1WtXZwYUgEe2hkrUFV8h-NUwdigJa5fyZ/view",
+   "bytes": 11084,
+   "md5_drive": "a0710d7a31d1957fed2c957cf2075ad3",
+   "sha256": "9a83467aabb12377258c199894375e77bc2ee8cc4bab8d92f544675eddce41e4",
+   "ficha": null,
+   "ficha_paths": []
+  },
+  {
+   "nome": "2028_leil5441-2026-planalto.html",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-bambu/2028_leil5441-2026-planalto.html",
+   "drive_id": "1y7pv5dSr6vUrP4pq6_Tch0giHK3UIlTZ",
+   "drive_url": "https://drive.google.com/file/d/1y7pv5dSr6vUrP4pq6_Tch0giHK3UIlTZ/view",
+   "bytes": 18873,
+   "md5_drive": "5348d1f1231d835cb29a9890a683026a",
+   "sha256": "2f4a2f03372c911f2ba55d10c7b504e780f7b57ae14baf17ce83268c30569e53",
+   "ficha": null,
+   "ficha_paths": []
+  },
+  {
+   "nome": "2028_niosh-idlh-1994-mic-cdc-archive.txt",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-bambu/2028_niosh-idlh-1994-mic-cdc-archive.txt",
+   "drive_id": "11mzYm77jgEavc0wDBFzvrUbscOgyBX8v",
+   "drive_url": "https://drive.google.com/file/d/11mzYm77jgEavc0wDBFzvrUbscOgyBX8v/view",
+   "bytes": 3350,
+   "md5_drive": "2f175886adfd835c939df2750630e492",
+   "sha256": "9f2c36e0d40e7b249a9d9a0cd73cc12ca83b8b1f12b7c6a0924cc5534191b69b",
+   "ficha": null,
+   "ficha_paths": []
+  },
+  {
+   "nome": "2029_atsdr-mmg-mic-wwwn.txt",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-bambu/2029_atsdr-mmg-mic-wwwn.txt",
+   "drive_id": "1nD2LT8FoxY2-4lfGcrkVmC2yRoBmD02e",
+   "drive_url": "https://drive.google.com/file/d/1nD2LT8FoxY2-4lfGcrkVmC2yRoBmD02e/view",
+   "bytes": 36618,
+   "md5_drive": "9a7cebac7cd6928e9f8c1addf0a44b88",
+   "sha256": "bfa9fff1c8ac34861670801a11d6edd909e1cad282d011df58a7259e6287ee83",
+   "ficha": null,
+   "ficha_paths": []
+  },
+  {
+   "nome": "2029_lei11762-2008-planalto.html",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-bambu/2029_lei11762-2008-planalto.html",
+   "drive_id": "1x5K6JRUIioMemrX4p5RD9nnwLUth-BB-",
+   "drive_url": "https://drive.google.com/file/d/1x5K6JRUIioMemrX4p5RD9nnwLUth-BB-/view",
+   "bytes": 13129,
+   "md5_drive": "b14393e474c5a9d1ac6ebe070b1ed58c",
+   "sha256": "e35dd021d2f8e41b8bfa441c15d1e78ec9c05ae8a7b996fa1228c11f69ccebdf",
+   "ficha": null,
+   "ficha_paths": []
+  },
+  {
+   "nome": "2030_dec9315-2018-planalto.html",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-bambu/2030_dec9315-2018-planalto.html",
+   "drive_id": "14saFR8TanxuAZtfbdHj9n-9bLuwt1bgR",
+   "drive_url": "https://drive.google.com/file/d/14saFR8TanxuAZtfbdHj9n-9bLuwt1bgR/view",
+   "bytes": 26290,
+   "md5_drive": "53dc02669c1a86d920601a55d738d16c",
+   "sha256": "98f6f58e373bda6d6ca07da163caf0e7b62dc6b906a64631f4d56c90eddf6947",
+   "ficha": null,
+   "ficha_paths": []
+  },
+  {
+   "nome": "2031_cfr16-1303-1-ecfr-govinfo.html",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-bambu/2031_cfr16-1303-1-ecfr-govinfo.html",
+   "drive_id": "1g-xfHJbtnCBmurnGty16WmVE_2IKL7eX",
+   "drive_url": "https://drive.google.com/file/d/1g-xfHJbtnCBmurnGty16WmVE_2IKL7eX/view",
+   "bytes": 31837,
+   "md5_drive": "82d6e4e4f60741f83f6f2c97eb1fa18f",
+   "sha256": "ec43d0a7e8b1996c6518b492fc2cde3506afab2ce19765937d8398a8a4c84918",
+   "ficha": null,
+   "ficha_paths": []
+  },
+  {
+   "nome": "2032_osmocolor-ibama-0186-20210201.pdf",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-bambu/2032_osmocolor-ibama-0186-20210201.pdf",
+   "drive_id": "1N40EoGFYMGjm2bF8ROr-MHIyGNRUhaXE",
+   "drive_url": "https://drive.google.com/file/d/1N40EoGFYMGjm2bF8ROr-MHIyGNRUhaXE/view",
+   "bytes": 754304,
+   "md5_drive": "c39121c3ba81bf4c6b711b7fa6fa2dde",
+   "sha256": "3ec502cec6bb6f1e6f161e259e9df761efc0ce8980338196df572ce61c1922d0",
+   "ficha": null,
+   "ficha_paths": []
+  },
+  {
+   "nome": "2033_osmocolor-fispq-rev02-20221207.pdf",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-bambu/2033_osmocolor-fispq-rev02-20221207.pdf",
+   "drive_id": "1hxIdhdcPaizHs5VcfGa7RxyA_rkMbJfE",
+   "drive_url": "https://drive.google.com/file/d/1hxIdhdcPaizHs5VcfGa7RxyA_rkMbJfE/view",
+   "bytes": 419958,
+   "md5_drive": "89a519a604251cc74502e04241363b06",
+   "sha256": "302d26fa25b9611e9d732f66568d04864c59bd4d176666e678d013f6d268f5ae",
+   "ficha": null,
+   "ficha_paths": []
+  },
+  {
+   "nome": "2034_cetol-classic-balance-fds-br-20240712.pdf",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-bambu/2034_cetol-classic-balance-fds-br-20240712.pdf",
+   "drive_id": "1KhM0FBANIS2SMclVBwk12FxZ9YSFL8np",
+   "drive_url": "https://drive.google.com/file/d/1KhM0FBANIS2SMclVBwk12FxZ9YSFL8np/view",
+   "bytes": 167513,
+   "md5_drive": "fcac040ded375cc6630c87deb1d1ae87",
+   "sha256": "0e01a048b165e75a4f1dec5d59c944443f1038744aae5e834ad44e346de09317",
+   "ficha": null,
+   "ficha_paths": []
+  },
+  {
+   "nome": "2035_cetol-classic-fds-ar-akzonobel-argentina.pdf",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-bambu/2035_cetol-classic-fds-ar-akzonobel-argentina.pdf",
+   "drive_id": "1G3M2DCNPyl_YWG9dw-nk6LbfgrQPa1em",
+   "drive_url": "https://drive.google.com/file/d/1G3M2DCNPyl_YWG9dw-nk6LbfgrQPa1em/view",
+   "bytes": 162133,
+   "md5_drive": "cf536b0b0c8f4612888a31282bd2b07d",
+   "sha256": "cfccf2f3e4f71e6e43a4e6754daa7bf49480af6263ad4d68a1f4f0809ded7ba3",
+   "ficha": null,
+   "ficha_paths": []
+  },
+  {
+   "nome": "2036_sayermar-sb2328-ficha-tecnica-2023.pdf",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-bambu/2036_sayermar-sb2328-ficha-tecnica-2023.pdf",
+   "drive_id": "1uiRSCMoRzcxi3HSo2_ZHAKJ_VNrmZUHX",
+   "drive_url": "https://drive.google.com/file/d/1uiRSCMoRzcxi3HSo2_ZHAKJ_VNrmZUHX/view",
+   "bytes": 337741,
+   "md5_drive": "7c55014a00817d5887641016d6eda70a",
+   "sha256": "a2cc11dba6eaae21be6b64d331e5b6765218877f6cda92e98c3b6a3838764166",
+   "ficha": null,
+   "ficha_paths": []
+  },
+  {
+   "nome": "2037_sikaflex-221-ficha-tecnica-br.pdf",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-bambu/2037_sikaflex-221-ficha-tecnica-br.pdf",
+   "drive_id": "1_1ktZ_wSbPN-qmKL2B5ALtl9QwCh2Z3y",
+   "drive_url": "https://drive.google.com/file/d/1_1ktZ_wSbPN-qmKL2B5ALtl9QwCh2Z3y/view",
+   "bytes": 560623,
+   "md5_drive": "4a7649770a8ae788486751ff91b03cb3",
+   "sha256": "3d4bb170d6e5c68eeea9b333c3ae8c8427b6531a595f21f01ad0af50071fbe66",
+   "ficha": null,
+   "ficha_paths": []
+  },
+  {
+   "nome": "2038_anvisa-monografia-i23-ipbc.pdf",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-bambu/2038_anvisa-monografia-i23-ipbc.pdf",
+   "drive_id": "1kwi1SOA1JDZrkVT289GmMi6EyTGiOR1k",
+   "drive_url": "https://drive.google.com/file/d/1kwi1SOA1JDZrkVT289GmMi6EyTGiOR1k/view",
+   "bytes": 40829,
+   "md5_drive": "3918d4a0cb679e3fbc16e0bc1b0873cd",
+   "sha256": "b9f59635f7200d85275ea5d9fc31baa18cb77fe0dfc1b5623cb1a021eaf18b23",
+   "ficha": null,
+   "ficha_paths": []
+  },
+  {
+   "nome": "2039_be-spc-tp08-ipbc-20231003.pdf",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-bambu/2039_be-spc-tp08-ipbc-20231003.pdf",
+   "drive_id": "1wxEl-AvoIgCGb4y9WmUIE8y1JAL83g3G",
+   "drive_url": "https://drive.google.com/file/d/1wxEl-AvoIgCGb4y9WmUIE8y1JAL83g3G/view",
+   "bytes": 114017,
+   "md5_drive": "a870478b72cfc030ea9b3b09b5d3a544",
+   "sha256": "b5d32c69a78b86d46305649aa6df4ac18c1884138b96c082de5433f8cca18320",
+   "ficha": null,
+   "ficha_paths": []
+  },
+  {
+   "nome": "2040_boe-doue-l-2026-80747.html",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-bambu/2040_boe-doue-l-2026-80747.html",
+   "drive_id": "1lXmPIOymBpuMsDq7CkH7YhErWIQ1ekL4",
+   "drive_url": "https://drive.google.com/file/d/1lXmPIOymBpuMsDq7CkH7YhErWIQ1ekL4/view",
+   "bytes": 28814,
+   "md5_drive": "f5cb6c02c97aa39e3f7cce1534997b07",
+   "sha256": "ec0d0a99fbbe18c65aaf07b4241920b8f22f56fd4b9b3e506c1ca192966ff822",
+   "ficha": null,
+   "ficha_paths": []
+  },
+  {
+   "nome": "2041_us3923870-patente-ipbc.html",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-bambu/2041_us3923870-patente-ipbc.html",
+   "drive_id": "1h9NO_4uvVS2M0cdbCufNTDs9L7nZ5hGx",
+   "drive_url": "https://drive.google.com/file/d/1h9NO_4uvVS2M0cdbCufNTDs9L7nZ5hGx/view",
+   "bytes": 225065,
+   "md5_drive": "0baad320a468b95060ad65a5adc9575c",
+   "sha256": "671380e477a805180c6740f0285307aaaa894dafe5657bfef8dfdc788318d766",
+   "ficha": null,
+   "ficha_paths": []
+  },
+  {
+   "nome": "2042_troy-ipbc-troyguard-ip99.html",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-bambu/2042_troy-ipbc-troyguard-ip99.html",
+   "drive_id": "1o7QBQg7PpGZ_C70pRFlYcbHHLvdyXKkJ",
+   "drive_url": "https://drive.google.com/file/d/1o7QBQg7PpGZ_C70pRFlYcbHHLvdyXKkJ/view",
+   "bytes": 81823,
+   "md5_drive": "9677655ba2d619d9ff21e64e112bca1f",
+   "sha256": "4ac0bd163599d40bd1f5dbe8057c61d6f15602dda78323c9975225d9eaa8f8ef",
+   "ficha": null,
+   "ficha_paths": []
+  },
+  {
+   "nome": "2043_diretiva-2004-42-ce-doue-l143-2004.pdf",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-bambu/2043_diretiva-2004-42-ce-doue-l143-2004.pdf",
+   "drive_id": "10ZTEwi5PRr0Eoo4KbufMDXTOwsNSBe2t",
+   "drive_url": "https://drive.google.com/file/d/10ZTEwi5PRr0Eoo4KbufMDXTOwsNSBe2t/view",
+   "bytes": 143716,
+   "md5_drive": "4733a80bb1e2ba6f0775e40d629020f1",
+   "sha256": "b1710937fe87de9ba944f9384b3367ab984a24d814fe300c22521c0d75249e04",
+   "ficha": null,
+   "ficha_paths": []
+  },
+  {
+   "nome": "2044_diretiva-2008-79-ce-boe.html",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-bambu/2044_diretiva-2008-79-ce-boe.html",
+   "drive_id": "1MKhfYm2uMCoiw3YQaLeeApHuU4dgnKU8",
+   "drive_url": "https://drive.google.com/file/d/1MKhfYm2uMCoiw3YQaLeeApHuU4dgnKU8/view",
+   "bytes": 24340,
+   "md5_drive": "c01467c942ad2b4eba762e17cfbd5997",
+   "sha256": "fedd80a114b8d403ebccccd457c630c9f499b0bd02d8d67e5debaa9851b82cf2",
+   "ficha": null,
+   "ficha_paths": []
+  },
+  {
+   "nome": "ATSDR_tp26_BORON.pdf",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-bambu/ATSDR_tp26_BORON.pdf",
+   "drive_id": "1qpjdd7pjq7sLciLf-q6_JO28yyo7RpCV",
+   "drive_url": "https://drive.google.com/file/d/1qpjdd7pjq7sLciLf-q6_JO28yyo7RpCV/view",
+   "bytes": 10520081,
+   "md5_drive": "d14ac5cc9f6572a3f926a0d54af47ae5",
+   "sha256": "73fe514940090d688cf9c5cb7a0c1928e3afa4eecd97fb24312674fa990f4244",
+   "ficha": "ficha-atsdr-2010-perfil-toxicologico-boro.md",
+   "ficha_paths": [
+    "docs/analyses/bambu-tratamento/ficha-atsdr-2010-perfil-toxicologico-boro.md"
+   ]
+  },
+  {
+   "nome": "BR_CONAMA_357_2005_Qualidade_Aguas.pdf",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-bambu/BR_CONAMA_357_2005_Qualidade_Aguas.pdf",
+   "drive_id": "1FIn4n_TBMLBN4rBQa6eTkCKN6DunCtkh",
+   "drive_url": "https://drive.google.com/file/d/1FIn4n_TBMLBN4rBQa6eTkCKN6DunCtkh/view",
+   "bytes": 205937,
+   "md5_drive": "9c9722f01e56d5939d0f94403f34188b",
+   "sha256": "7ec713c45154ba60ee9e43535580548b98c0bcce4abddef1a9543c46db29e21f",
+   "ficha": "ficha-conama-357-2005-aguas.md",
+   "ficha_paths": [
+    "docs/analyses/bambu-tratamento/ficha-conama-357-2005-aguas.md"
+   ]
+  },
+  {
+   "nome": "Bambusicolous-endophytic-fungi--A-systematic-review-wi_2024_Advances-in-Bamb.pdf",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-bambu/Bambusicolous-endophytic-fungi--A-systematic-review-wi_2024_Advances-in-Bamb.pdf",
+   "drive_id": "1U_JNILFX1Qv3HOOiEGq5svNVXIJEniXi",
+   "drive_url": "https://drive.google.com/file/d/1U_JNILFX1Qv3HOOiEGq5svNVXIJEniXi/view",
+   "bytes": 729871,
+   "md5_drive": "6ff48c49d2ef38d1203e4bb5c69f676b",
+   "sha256": "b2f1df13a795e66cbdbb22a991f5cfdd982752c67d00dc9491956f0d75690249",
+   "ficha": "ficha-thapa-2024-fungos-endofiticos.md",
+   "ficha_paths": [
+    "docs/analyses/bambu-tratamento/ficha-thapa-2024-fungos-endofiticos.md"
+   ]
+  },
+  {
+   "nome": "Chemical-composition-and-solubility-properties-of-Bambus_2024_Advances-in-Ba.pdf",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-bambu/Chemical-composition-and-solubility-properties-of-Bambus_2024_Advances-in-Ba.pdf",
+   "drive_id": "1D-acWYCk9heXWw1RjyNa2vkyIe56NAAy",
+   "drive_url": "https://drive.google.com/file/d/1D-acWYCk9heXWw1RjyNa2vkyIe56NAAy/view",
+   "bytes": 793981,
+   "md5_drive": "72df2c2cab8a2f174af428885df361b4",
+   "sha256": "7534aca6783e67d24b6099c8566787aff7517b657f29883b4c248729cfb54f5a",
+   "ficha": "ficha-hossain-2024-composicao-idade.md",
+   "ficha_paths": [
+    "docs/analyses/bambu-tratamento/ficha-hossain-2024-composicao-idade.md"
+   ]
+  },
+  {
+   "nome": "Dimensional-stability-and-mechanical-strength-of-thermally-_2024_Advances-in.pdf",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-bambu/Dimensional-stability-and-mechanical-strength-of-thermally-_2024_Advances-in.pdf",
+   "drive_id": "15iV503ORNyQCCj3fXLdBFakNiGpT7LXp",
+   "drive_url": "https://drive.google.com/file/d/15iV503ORNyQCCj3fXLdBFakNiGpT7LXp/view",
+   "bytes": 7005484,
+   "md5_drive": "7e4629838e5ab034732c599b83d11b3a",
+   "sha256": "0104660477134d3ed744eee994801cb05ca2cd8e28084b3caa5a8e661483195d",
+   "ficha": "ficha-jimenez-2024-termico-dendrocalamus.md",
+   "ficha_paths": [
+    "docs/analyses/bambu-tratamento/ficha-jimenez-2024-termico-dendrocalamus.md"
+   ]
+  },
+  {
+   "nome": "EPA_2009_RED_Coppers.pdf",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-bambu/EPA_2009_RED_Coppers.pdf",
+   "drive_id": "1kISrlutqirLCDVpUUpRcXN37Ok8xPRl_",
+   "drive_url": "https://drive.google.com/file/d/1kISrlutqirLCDVpUUpRcXN37Ok8xPRl_/view",
+   "bytes": 1287921,
+   "md5_drive": "73b946d7ef0c7fedd76dcbe7b827022b",
+   "sha256": "2b643fdb2b54b60f7379957862f0d68915e572b9fa2352fdb6460e4540530771",
+   "ficha": "ficha-epa-2009-red-cobre.md",
+   "ficha_paths": [
+    "docs/analyses/bambu-tratamento/ficha-epa-2009-red-cobre.md"
+   ]
+  },
+  {
+   "nome": "Effect-of-tung-oil-and-zirconia-powder-surface-treatmen_2025_Advances-in-Bam.pdf",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-bambu/Effect-of-tung-oil-and-zirconia-powder-surface-treatmen_2025_Advances-in-Bam.pdf",
+   "drive_id": "1mHwaInOUiw6OXbLy-BMOd5jN8n_MJkhl",
+   "drive_url": "https://drive.google.com/file/d/1mHwaInOUiw6OXbLy-BMOd5jN8n_MJkhl/view",
+   "bytes": 10096211,
+   "md5_drive": "57b3fd6532b3dfcd6de1cc333e8581af",
+   "sha256": "55fffa74b0bc226867d9ce50e9b251c4607bdd936b1f89f670844a54f402c4c0",
+   "ficha": "ficha-moy-2025-tungue-zirconia.md",
+   "ficha_paths": [
+    "docs/analyses/bambu-tratamento/ficha-moy-2025-tungue-zirconia.md"
+   ]
+  },
+  {
+   "nome": "Efficacy-of-Pongamia-pinnata-seed-oil-as-a-fumigant-in-red_2024_Advances-in-.pdf",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-bambu/Efficacy-of-Pongamia-pinnata-seed-oil-as-a-fumigant-in-red_2024_Advances-in-.pdf",
+   "drive_id": "1Sy69umhO_CqHBhRUEmG5iZmirZiswr3m",
+   "drive_url": "https://drive.google.com/file/d/1Sy69umhO_CqHBhRUEmG5iZmirZiswr3m/view",
+   "bytes": 5303010,
+   "md5_drive": "7adf28919c3ccae49e883219762979af",
+   "sha256": "99ee85815de6febb04fe65fcb8e297eefcaa1de9fdc1bca1a99ae3da3da21dd7",
+   "ficha": "ficha-BAM-196-oleo-pongamia.md",
+   "ficha_paths": [
+    "docs/analyses/bambu-tratamento/ficha-BAM-196-oleo-pongamia.md"
+   ]
+  },
+  {
+   "nome": "Eloy_2025_CCA_Moiroes_Solo.pdf",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-bambu/Eloy_2025_CCA_Moiroes_Solo.pdf",
+   "drive_id": "1tDt3hV33WGW-_JzXzfwWYoTGo33MFicG",
+   "drive_url": "https://drive.google.com/file/d/1tDt3hV33WGW-_JzXzfwWYoTGo33MFicG/view",
+   "bytes": 1116265,
+   "md5_drive": "0d6071ec343235bef9b56b8a44d6e8e5",
+   "sha256": "e8a6467d6f1b286da71ffc0d91b75211b1efa9df0879793047a291764cae9f7a",
+   "ficha": "ficha-eloy-2025-cca-moiroes-solo.md",
+   "ficha_paths": [
+    "docs/analyses/bambu-tratamento/ficha-eloy-2025-cca-moiroes-solo.md",
+    "docs/analyses/cobre/fichas/ficha-ufsm-2025-cca-moiroes-contaminacao-solo.md"
+   ]
+  },
+  {
+   "nome": "Evaluating-maternal-toxicity-induced-by-aqueous-extract-of-Ba_2024_Advances-.pdf",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-bambu/Evaluating-maternal-toxicity-induced-by-aqueous-extract-of-Ba_2024_Advances-.pdf",
+   "drive_id": "1GYS70K3bTUebaJTVpAf8ALuntNq4bAgq",
+   "drive_url": "https://drive.google.com/file/d/1GYS70K3bTUebaJTVpAf8ALuntNq4bAgq/view",
+   "bytes": 8134552,
+   "md5_drive": "84d9a5d7721b8852af397de63db2e04c",
+   "sha256": "b18744396e0b754dc8a9757a37a6ba13d96ed3fcca94f06226d858bd9fb3beca",
+   "ficha": "ficha-BAM-197-toxicologia-extrato.md",
+   "ficha_paths": [
+    "docs/analyses/bambu-tratamento/ficha-BAM-197-toxicologia-extrato.md"
+   ]
+  },
+  {
+   "nome": "Ferrarini_2012_CCA_Boro_Fluor.pdf",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-bambu/Ferrarini_2012_CCA_Boro_Fluor.pdf",
+   "drive_id": "11Y8Rlmxlm0M3_853Pvhy2V4bKmXHrYIy",
+   "drive_url": "https://drive.google.com/file/d/11Y8Rlmxlm0M3_853Pvhy2V4bKmXHrYIy/view",
+   "bytes": 233144,
+   "md5_drive": "0c18783954a394fea572ae64da6949d6",
+   "sha256": "a01db1821495a5d48795a57b9de8aa46b895f974c2c159e149cff797e57aeb47",
+   "ficha": "ficha-ferrarini-2012-cca-boro-fluor.md",
+   "ficha_paths": [
+    "docs/analyses/bambu-tratamento/ficha-ferrarini-2012-cca-boro-fluor.md"
+   ]
+  },
+  {
+   "nome": "Fungal-degradation-of-bamboo-treated-with-crude-lake-sa_2024_Advances-in-Bam.pdf",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-bambu/Fungal-degradation-of-bamboo-treated-with-crude-lake-sa_2024_Advances-in-Bam.pdf",
+   "drive_id": "1v0jLTnYKiL1XmzoLRizKZ4Va3ZA1CEqg",
+   "drive_url": "https://drive.google.com/file/d/1v0jLTnYKiL1XmzoLRizKZ4Va3ZA1CEqg/view",
+   "bytes": 3791301,
+   "md5_drive": "a80cc40611be9fada58ccdeb4d24ed71",
+   "sha256": "bcd65cb638348bb88016154735dc435f035a789df466e81f1aa4b359ef2d898e",
+   "ficha": "ficha-mwanja-2024-sal-lago-borato-fungos.md",
+   "ficha_paths": [
+    "docs/analyses/bambu-tratamento/ficha-mwanja-2024-sal-lago-borato-fungos.md"
+   ]
+  },
+  {
+   "nome": "Ibama_2024_Tanalith_CCA_C.pdf",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-bambu/Ibama_2024_Tanalith_CCA_C.pdf",
+   "drive_id": "1nQw0eLxbGXFcGvCQQnBc0tHd88JJ6u5a",
+   "drive_url": "https://drive.google.com/file/d/1nQw0eLxbGXFcGvCQQnBc0tHd88JJ6u5a/view",
+   "bytes": 640911,
+   "md5_drive": "444d0615ccd4e7b17003836de6e70c32",
+   "sha256": "6a001a466477781056561ee02e944cc90860d332e9cdc50d71ba4c7b69e88b22",
+   "ficha": "ficha-ibama-2024-tanalith-cca-c.md",
+   "ficha_paths": [
+    "docs/analyses/bambu-tratamento/ficha-ibama-2024-tanalith-cca-c.md"
+   ]
+  },
+  {
+   "nome": "Kaminski_2016_Structural_use_of_bamboo_Part2_durability.pdf",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-bambu/Kaminski_2016_Structural_use_of_bamboo_Part2_durability.pdf",
+   "drive_id": "1M8dtEA62mem1wOZyhHbdpZyhcDkshCCO",
+   "drive_url": "https://drive.google.com/file/d/1M8dtEA62mem1wOZyhHbdpZyhcDkshCCO/view",
+   "bytes": 1350245,
+   "md5_drive": "6538c1353edb380f2809ee105db37c84",
+   "sha256": "bebddb3c37705a43783c52584cd3342ad7b01a36e4b159120a55246c1e8df76d",
+   "ficha": "ficha-kaminski-2016-durabilidade.md",
+   "ficha_paths": [
+    "docs/analyses/bambu-tratamento/ficha-kaminski-2016-durabilidade.md",
+    "docs/analyses/boro/fichas/kaminski-2016-durabilidade-bambu-tabela.md"
+   ]
+  },
+  {
+   "nome": "Liese_Preservation_of_Bamboo_in_Service.pdf",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-bambu/Liese_Preservation_of_Bamboo_in_Service.pdf",
+   "drive_id": "109oWAsBgDG5yiiokzC4_GoLE_iHEurpt",
+   "drive_url": "https://drive.google.com/file/d/109oWAsBgDG5yiiokzC4_GoLE_iHEurpt/view",
+   "bytes": 85659,
+   "md5_drive": "8bfb090fcef1a2c6a5b1191e1095b1da",
+   "sha256": "46bc421878d69ab468224c01335cf431446e292b040d2a5b2d9f375d4709841c",
+   "ficha": "liese-1986-preservation-bamboo-service.md",
+   "ficha_paths": [
+    "docs/analyses/bambu-tratamento/ficha-liese-1986-preservation-bamboo-service.md",
+    "docs/analyses/bambu-tratamento/liese-1986-preservation-bamboo-service.md",
+    "docs/analyses/boro/fichas/liese-preservacao-bambu-em-servico.md"
+   ]
+  },
+  {
+   "nome": "MANIFESTO.json",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-bambu/MANIFESTO.json",
+   "drive_id": "1_Eu5QRh_lZpPbZgqIZYNPb8VNAkj597N",
+   "drive_url": "https://drive.google.com/file/d/1_Eu5QRh_lZpPbZgqIZYNPb8VNAkj597N/view",
+   "bytes": 30304,
+   "md5_drive": "4e6fc7db67453ab88a546793cff2f89a",
+   "sha256": "e2d74616d7f700d9f4dec9c54040b3dcc2f1c47c980a63c56233f834d90a2bcb",
+   "ficha": null,
+   "ficha_paths": []
+  },
+  {
+   "nome": "MANIFESTO_EMENDA_20261213.json",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-bambu/MANIFESTO_EMENDA_20261213.json",
+   "drive_id": "1Lg1niqZ9kWTkbCKTI-NSo0z9COKP5uIl",
+   "drive_url": "https://drive.google.com/file/d/1Lg1niqZ9kWTkbCKTI-NSo0z9COKP5uIl/view",
+   "bytes": 1309,
+   "md5_drive": "d723a627e33b670452771e85d46e93e3",
+   "sha256": "89107ea12cf009ba013e92cc6a894c38514c3aaa18c3ffe7a84591360de3d98b",
+   "ficha": null,
+   "ficha_paths": []
+  },
+  {
+   "nome": "MANIFESTO_EMENDA_2_20261213.json",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-bambu/MANIFESTO_EMENDA_2_20261213.json",
+   "drive_id": "1SbHZNH4T1CQxe4pgSNHAN8KX53cOBJG_",
+   "drive_url": "https://drive.google.com/file/d/1SbHZNH4T1CQxe4pgSNHAN8KX53cOBJG_/view",
+   "bytes": 889,
+   "md5_drive": "15ce90faed561178ed01b285388f7069",
+   "sha256": "50febc0f00eee1a9b8ce7ef7f1d0070655a5fe00a5655a0ef3a12c57b5a48a85",
+   "ficha": null,
+   "ficha_paths": []
+  },
+  {
+   "nome": "MANIFESTO_EMENDA_3_20261218.json",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-bambu/MANIFESTO_EMENDA_3_20261218.json",
+   "drive_id": "14RwU2ao6vFaPakSKa8dZOX8JV5ta8nFb",
+   "drive_url": "https://drive.google.com/file/d/14RwU2ao6vFaPakSKa8dZOX8JV5ta8nFb/view",
+   "bytes": 1486,
+   "md5_drive": "2e146cf444bace72b469668cd4424323",
+   "sha256": "b9636b6f7fae9ab37f5fb1fd93ecfebc0a11d8168bc7d7b74dd508cbc75e2940",
+   "ficha": null,
+   "ficha_paths": []
+  },
+  {
+   "nome": "MANIFESTO_SHA256.txt",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-bambu/MANIFESTO_SHA256.txt",
+   "drive_id": "1AN1bSudpVImyDgtxCaoaL7bSKkyLpPKE",
+   "drive_url": "https://drive.google.com/file/d/1AN1bSudpVImyDgtxCaoaL7bSKkyLpPKE/view",
+   "bytes": 6255,
+   "md5_drive": "8c68bc694a37fc4ea5a0ee02fbc7854c",
+   "sha256": "08ee113dc09df12af1bcc15d87282c0ece36ae55a3576163837d8d313b6c4bdb",
+   "ficha": null,
+   "ficha_paths": []
+  },
+  {
+   "nome": "Microwave-vacuum-and-conventional-drying-characteristi_2024_Advances-in-Bamb.pdf",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-bambu/Microwave-vacuum-and-conventional-drying-characteristi_2024_Advances-in-Bamb.pdf",
+   "drive_id": "1k5S4kEk7M1LgXnqK8I-PLSycmnQ-tNG2",
+   "drive_url": "https://drive.google.com/file/d/1k5S4kEk7M1LgXnqK8I-PLSycmnQ-tNG2/view",
+   "bytes": 3879833,
+   "md5_drive": "7bfe651d8f756e6697b47bbd359cc28b",
+   "sha256": "bba70b6d159bb35e84f9189f4dddd9385a8d510c489c9cc8d6caf53e1e921063",
+   "ficha": "ficha-kumar-2024-secagem-microondas.md",
+   "ficha_paths": [
+    "docs/analyses/bambu-tratamento/ficha-kumar-2024-secagem-microondas.md"
+   ]
+  },
+  {
+   "nome": "Perception-of-artisans-towards-bamboo-preservation-for-_2023_Advances-in-Bam.pdf",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-bambu/Perception-of-artisans-towards-bamboo-preservation-for-_2023_Advances-in-Bam.pdf",
+   "drive_id": "10ZBFqnMDOiCz2xFOWzBl-NsPvypEb0yT",
+   "drive_url": "https://drive.google.com/file/d/10ZBFqnMDOiCz2xFOWzBl-NsPvypEb0yT/view",
+   "bytes": 2965945,
+   "md5_drive": "e6c3d200a6a4be5fec2f1e39a615ee74",
+   "sha256": "067c191047d7a12f3d81e109f83f7dd0573b58488d0b45b86fbea333ccb50ce1",
+   "ficha": "mwanja-2023-percepcao-artesaos-preservacao-bambu.md",
+   "ficha_paths": [
+    "docs/analyses/bambu-tratamento/mwanja-2023-percepcao-artesaos-preservacao-bambu.md"
+   ]
+  },
+  {
+   "nome": "Physical--mechanical--chemical--and-durability-assessme_2023_Advances-in-Bam.pdf",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-bambu/Physical--mechanical--chemical--and-durability-assessme_2023_Advances-in-Bam.pdf",
+   "drive_id": "1TJsX_bm_GvPep6jl-p144APb993ioex_",
+   "drive_url": "https://drive.google.com/file/d/1TJsX_bm_GvPep6jl-p144APb993ioex_/view",
+   "bytes": 8565987,
+   "md5_drive": "a93a1652e930a38fe3ff8b587c4c6127",
+   "sha256": "bbbcf6b5c60d63cf5d2defe72601698fc4a1690eb9f7e6e97908b838cf3fbaa0",
+   "ficha": "ficha-amaral-2023-lixiviacao-durabilidade.md",
+   "ficha_paths": [
+    "docs/analyses/bambu-tratamento/ficha-amaral-2023-lixiviacao-durabilidade.md"
+   ]
+  },
+  {
+   "nome": "Physico-mechanical-properties-and-decay-fungi-resistance-of-_2024_Advances-i.pdf",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-bambu/Physico-mechanical-properties-and-decay-fungi-resistance-of-_2024_Advances-i.pdf",
+   "drive_id": "1mJc8cbYc4225qZn8ZEyLZy1OgUVluyXN",
+   "drive_url": "https://drive.google.com/file/d/1mJc8cbYc4225qZn8ZEyLZy1OgUVluyXN/view",
+   "bytes": 4659937,
+   "md5_drive": "caec288f4ff4079206160aea79376842",
+   "sha256": "ae614fd058e6541d1190431fb019764d21fcbb5fc67116b1a63c9773ebb6e4ec",
+   "ficha": "ficha-jimenez-2024-termico-fungos.md",
+   "ficha_paths": [
+    "docs/analyses/bambu-tratamento/ficha-jimenez-2024-termico-fungos.md"
+   ]
+  },
+  {
+   "nome": "Preservative-treatment-of-the-bamboos-Dendrocalamus-gigan_2025_Advances-in-B.pdf",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-bambu/Preservative-treatment-of-the-bamboos-Dendrocalamus-gigan_2025_Advances-in-B.pdf",
+   "drive_id": "1x9v8jDnjcNrXVCoe68hdL-cbBW6F7rAr",
+   "drive_url": "https://drive.google.com/file/d/1x9v8jDnjcNrXVCoe68hdL-cbBW6F7rAr/view",
+   "bytes": 4191869,
+   "md5_drive": "56453da9588d7ef6e9b23ab9a9b2906d",
+   "sha256": "242901c66785200b165dc0c04f0307d4df796879a855de6b8a6e32fc304276d5",
+   "ficha": "ficha-khatun-2025-preservativo-tres-especies.md",
+   "ficha_paths": [
+    "docs/analyses/bambu-tratamento/ficha-khatun-2025-preservativo-tres-especies.md"
+   ]
+  },
+  {
+   "nome": "RETRACTED--Thermal-treatment-of-bamboo-with-flame--infl_2023_Advances-in-Bam.pdf",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-bambu/RETRACTED--Thermal-treatment-of-bamboo-with-flame--infl_2023_Advances-in-Bam.pdf",
+   "drive_id": "1Fyii6uI5tNlXm4vyYGkslOZ-CRCzG2xC",
+   "drive_url": "https://drive.google.com/file/d/1Fyii6uI5tNlXm4vyYGkslOZ-CRCzG2xC/view",
+   "bytes": 8194636,
+   "md5_drive": "39bbdc7034451c7e6cda2de6c20f1b28",
+   "sha256": "4a864e17877b619381f5d3f9143fb488b9bf1519c6c9dd1085803c7b7043f510",
+   "ficha": "ficha-advances-2023-chama-bambu-retratado.md",
+   "ficha_paths": [
+    "docs/analyses/bambu-tratamento/ficha-advances-2023-chama-bambu-retratado.md"
+   ]
+  },
+  {
+   "nome": "Scussel_2020_CCA_Cinzas_Lixiviado.pdf",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-bambu/Scussel_2020_CCA_Cinzas_Lixiviado.pdf",
+   "drive_id": "1qoSpNnfWQZisydnoyCXbSgMPGfn8xXjJ",
+   "drive_url": "https://drive.google.com/file/d/1qoSpNnfWQZisydnoyCXbSgMPGfn8xXjJ/view",
+   "bytes": 3750735,
+   "md5_drive": "0346634bd903cf9912a5c933b24e8225",
+   "sha256": "4fb6507e2a964a0a7fa908bc4b3b1876c25bdc7e5dc06542ebf6bff7516f13ec",
+   "ficha": "ficha-scussel-2020-cca-cinzas-lixiviado.md",
+   "ficha_paths": [
+    "docs/analyses/bambu-tratamento/ficha-scussel-2020-cca-cinzas-lixiviado.md"
+   ]
+  },
+  {
+   "nome": "Souza_Demenighi_Preservantes_Naturais.pdf",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-bambu/Souza_Demenighi_Preservantes_Naturais.pdf",
+   "drive_id": "1eatVdakMF6lAdc8JnQ0KuAb9TDQ1UApr",
+   "drive_url": "https://drive.google.com/file/d/1eatVdakMF6lAdc8JnQ0KuAb9TDQ1UApr/view",
+   "bytes": 981853,
+   "md5_drive": "c38f77afb98c9416a59536053457ee58",
+   "sha256": "b0217246d683531e12030c5bf95ff3c39123a06ad1a8a50a40931757a1287df6",
+   "ficha": "ficha-souza-2016-preservantes-naturais.md",
+   "ficha_paths": [
+    "docs/analyses/bambu-tratamento/ficha-souza-2016-preservantes-naturais.md"
+   ]
+  },
+  {
+   "nome": "Sustainable-bamboo--Technological-innovations-and-pate_2025_Advances-in-Bamb.pdf",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-bambu/Sustainable-bamboo--Technological-innovations-and-pate_2025_Advances-in-Bamb.pdf",
+   "drive_id": "1qzpktb-RnKVATIgNAWBqRMZJQ3Z673Tt",
+   "drive_url": "https://drive.google.com/file/d/1qzpktb-RnKVATIgNAWBqRMZJQ3Z673Tt/view",
+   "bytes": 12775071,
+   "md5_drive": "fdf02a563d316b2bfad9a20f92fa584e",
+   "sha256": "bdce62aae8a6474a42ee8524e623b1069f26ec4377521c4faebd83bae73962c9",
+   "ficha": "ficha-patrocinio-2025-revisao-patentes.md",
+   "ficha_paths": [
+    "docs/analyses/bambu-tratamento/ficha-patrocinio-2025-revisao-patentes.md"
+   ]
+  },
+  {
+   "nome": "T02-E06-Arsyad-2020-woodj.pdf",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-bambu/T02-E06-Arsyad-2020-woodj.pdf",
+   "drive_id": "1b0wrdVHw-dOy2aMSBYtLcW4mcZH10mQY",
+   "drive_url": "https://drive.google.com/file/d/1b0wrdVHw-dOy2aMSBYtLcW4mcZH10mQY/view",
+   "bytes": 285751,
+   "md5_drive": "3be243af09bdc41904eb8e658f241106",
+   "sha256": "a07799da5994f07ce244f1ec7a9feba900643a24fa9ef844bb192f9ee93c67db",
+   "ficha": "ficha-arsyad-2020-vinagre-cupim.md",
+   "ficha_paths": [
+    "docs/analyses/bambu-tratamento-sustentavel/ficha-arsyad-2020-vinagre-cupim.md"
+   ]
+  },
+  {
+   "nome": "T02-E08-Acosta-UTP-tratamento-termico-guadua.pdf",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-bambu/T02-E08-Acosta-UTP-tratamento-termico-guadua.pdf",
+   "drive_id": "1eGHunjmGcy4N0AhHyKH6eSrVjwgFDhyr",
+   "drive_url": "https://drive.google.com/file/d/1eGHunjmGcy4N0AhHyKH6eSrVjwgFDhyr/view",
+   "bytes": 2617353,
+   "md5_drive": "d48d7ad422478b7164c434bd816f6549",
+   "sha256": "5cdff8f03b52541d9afa7fa031d06cfded7e6aee5eaa2efc831a31691085b13a",
+   "ficha": "ficha-acosta-2021-tratamento-termico-guadua.md",
+   "ficha_paths": [
+    "docs/analyses/bambu-tratamento/ficha-acosta-2021-tratamento-termico-guadua.md"
+   ]
+  },
+  {
+   "nome": "USDA_AMS_soluble_boron_products_TR2022.pdf",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-bambu/USDA_AMS_soluble_boron_products_TR2022.pdf",
+   "drive_id": "1Tl37wVKpkQorN8F61HpMwPdSE56tqGsa",
+   "drive_url": "https://drive.google.com/file/d/1Tl37wVKpkQorN8F61HpMwPdSE56tqGsa/view",
+   "bytes": 658425,
+   "md5_drive": "7cf7ebb38eff4756ba288d7c91be0e92",
+   "sha256": "997faa1483bb175e4cad04234c7a6116ed130ab8c6ca9d33460048b0e656605f",
+   "ficha": "ficha-usda-2022-boron-products.md",
+   "ficha_paths": [
+    "docs/analyses/bambu-tratamento/ficha-usda-2022-boron-products.md"
+   ]
+  },
+  {
+   "nome": "WHO_2004_Copper-in-Drinking-Water_Background.pdf",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-bambu/WHO_2004_Copper-in-Drinking-Water_Background.pdf",
+   "drive_id": "12UhBsET9XIxTq6A_mUpOxMwEqZobo_02",
+   "drive_url": "https://drive.google.com/file/d/12UhBsET9XIxTq6A_mUpOxMwEqZobo_02/view",
+   "bytes": 278146,
+   "md5_drive": "8be711ef91c1a6c122503944edad59ef",
+   "sha256": "ea53cf69135516258e79fc3c705fa344106f3dca05c7bce4fee16e6515c14fc6",
+   "ficha": "ficha-oms-2004-cobre-agua.md",
+   "ficha_paths": [
+    "docs/analyses/bambu-tratamento/ficha-oms-2004-cobre-agua.md"
+   ]
+  },
+  {
+   "nome": "WHO_2009_Boron-in-Drinking-Water_Background.pdf",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-bambu/WHO_2009_Boron-in-Drinking-Water_Background.pdf",
+   "drive_id": "14yXeCkGYVXjUFbSsOg3A7dUih1_x83hL",
+   "drive_url": "https://drive.google.com/file/d/14yXeCkGYVXjUFbSsOg3A7dUih1_x83hL/view",
+   "bytes": 220976,
+   "md5_drive": "ffcae65a4729507ee9ba9fddf9371426",
+   "sha256": "67228568b04741638cf5c5c31ecb2515d4237a35c013969392cc038c42b72b51",
+   "ficha": "ficha-oms-2009-boro-agua.md",
+   "ficha_paths": [
+    "docs/analyses/bambu-tratamento/ficha-oms-2009-boro-agua.md",
+    "docs/analyses/boro/fichas/who-2009-boro-agua-consumo.md"
+   ]
+  },
+  {
+   "nome": "WHO_2022_Boron_Chemical-Fact-Sheet.pdf",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-bambu/WHO_2022_Boron_Chemical-Fact-Sheet.pdf",
+   "drive_id": "1v3ueBDflx5fM7kZ_o5JFmvkeVMpSiX9T",
+   "drive_url": "https://drive.google.com/file/d/1v3ueBDflx5fM7kZ_o5JFmvkeVMpSiX9T/view",
+   "bytes": 59665,
+   "md5_drive": "d303bc24e6e8f675fc5b78ed3dd0341a",
+   "sha256": "b068328cc2aa7b2dc0b94bf8f62a47784f28eec7c9f0105c7ccc2412dd933ad3",
+   "ficha": "ficha-oms-2022-diretrizes-agua.md",
+   "ficha_paths": [
+    "docs/analyses/bambu-tratamento/ficha-oms-2022-diretrizes-agua.md",
+    "docs/analyses/boro/fichas/who-2022-boro-ficha-quimica.md"
+   ]
+  },
+  {
+   "nome": "WHO_2022_Copper_Chemical-Fact-Sheet.pdf",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-bambu/WHO_2022_Copper_Chemical-Fact-Sheet.pdf",
+   "drive_id": "1G9PBtUhURUYFi2RZjS4tUVYvM__-MarR",
+   "drive_url": "https://drive.google.com/file/d/1G9PBtUhURUYFi2RZjS4tUVYvM__-MarR/view",
+   "bytes": 59807,
+   "md5_drive": "9b30a187c151b42099230c7b105d97d6",
+   "sha256": "583df9ac1be9908eda6b2c47af71aaada3a544fe81c8abc56223c89c8b14df9f",
+   "ficha": "ficha-oms-2022-ficha-cobre.md",
+   "ficha_paths": [
+    "docs/analyses/bambu-tratamento/ficha-oms-2022-ficha-cobre.md"
+   ]
+  },
+  {
+   "nome": "embrapa-cot110-tratamento-madeira-propriedade-rural.pdf",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-bambu/embrapa-cot110-tratamento-madeira-propriedade-rural.pdf",
+   "drive_id": "1rwNJ2CK9f2Vw-xw_Vdqoi_5yChnfG4kt",
+   "drive_url": "https://drive.google.com/file/d/1rwNJ2CK9f2Vw-xw_Vdqoi_5yChnfG4kt/view",
+   "bytes": 5087230,
+   "md5_drive": "dc7a71a895973c9ceaa8f906f9452574",
+   "sha256": "86de88b29be0fef34554121dc7a670f71975cf91ddf3664a422525d6b0fd1485",
+   "ficha": "ficha-embrapa-cot110-tratamento-madeira-rural.md",
+   "ficha_paths": [
+    "docs/analyses/bambu-tratamento/ficha-embrapa-cot110-tratamento-madeira-rural.md",
+    "docs/analyses/cobre/fichas/ficha-embrapa-cot110-tratamento-madeira-propriedade-rural.md"
+   ]
+  },
+  {
+   "nome": "embrapa-pfb-2023-rusch.pdf",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-bambu/embrapa-pfb-2023-rusch.pdf",
+   "drive_id": "17dWKy9-33sxX-9_NPVB_Gim0HrXnc-lC",
+   "drive_url": "https://drive.google.com/file/d/17dWKy9-33sxX-9_NPVB_Gim0HrXnc-lC/view",
+   "bytes": 2251942,
+   "md5_drive": "547a792b7a533cdfc24c20e1da36eb97",
+   "sha256": "c394489567bc801af4bb1fa983e397322324f63478aacb035266da8a77264db1",
+   "ficha": "ficha-pfb-2023-rusch-ccb-dendrocalamus.md",
+   "ficha_paths": [
+    "docs/analyses/bambu-tratamento/ficha-pfb-2023-rusch-ccb-dendrocalamus.md",
+    "docs/analyses/boro/fichas-relacionadas/rusch-2023-ccb-bambu-5-anos-campo.md"
+   ]
+  },
+  {
+   "nome": "ficha-araujo-2025-acv-acre__original.pdf",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-bambu/ficha-araujo-2025-acv-acre__original.pdf",
+   "drive_id": "1_CQvNp2Wu8BUmAYUaaFaYl3S-da8sryj",
+   "drive_url": "https://drive.google.com/file/d/1_CQvNp2Wu8BUmAYUaaFaYl3S-da8sryj/view",
+   "bytes": 427717,
+   "md5_drive": "16354521cea4ec5dd003f2b263daeada",
+   "sha256": "0c0037760870a02e465492b2a9ba142b58adf61aaef80b99662735a2cf28c68d",
+   "ficha": "ficha-araujo-2025-acv-acre.md",
+   "ficha_paths": [
+    "docs/analyses/bambu-tratamento/ficha-araujo-2025-acv-acre.md",
+    "docs/analyses/boro/fichas/araujo-2025-acv-bambu-acre-93-hct.md"
+   ]
+  },
+  {
+   "nome": "ficha-beraldo-2014-pirolenhoso__original.pdf",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-bambu/ficha-beraldo-2014-pirolenhoso__original.pdf",
+   "drive_id": "1DeaPQD4ZCzw4T9qFA_ZlVGFASS5SgzbK",
+   "drive_url": "https://drive.google.com/file/d/1DeaPQD4ZCzw4T9qFA_ZlVGFASS5SgzbK/view",
+   "bytes": 305177,
+   "md5_drive": "4a0e2bd2b3743bbed4f99ba913816a9f",
+   "sha256": "104c80306b380b155630b45bc96428a02b3493a32c9e3feaa939cabac2772cb9",
+   "ficha": "ficha-beraldo-2014-pirolenhoso.md",
+   "ficha_paths": [
+    "docs/analyses/bambu-tratamento-sustentavel/ficha-beraldo-2014-pirolenhoso.md"
+   ]
+  },
+  {
+   "nome": "ficha-coleobrocas-2023-bjb__original.pdf",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-bambu/ficha-coleobrocas-2023-bjb__original.pdf",
+   "drive_id": "1JinzGxVVg_I9DojW2pZLNFenEdtdAQJD",
+   "drive_url": "https://drive.google.com/file/d/1JinzGxVVg_I9DojW2pZLNFenEdtdAQJD/view",
+   "bytes": 395210,
+   "md5_drive": "1e4aeee61171b142792266c5a93f71ee",
+   "sha256": "c93bd69bf0496fbdc30a451c23752c5252d927813a11c73122faad91900814b6",
+   "ficha": "ficha-coleobrocas-2023-bjb.md",
+   "ficha_paths": [
+    "docs/analyses/bambu-tratamento/ficha-coleobrocas-2023-bjb.md"
+   ]
+  },
+  {
+   "nome": "ficha-gauss-2020-tese-tratamentos__original.pdf",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-bambu/ficha-gauss-2020-tese-tratamentos__original.pdf",
+   "drive_id": "1jR7lCq3g9FL0D0zcZCivOpAJ4zg2UTbs",
+   "drive_url": "https://drive.google.com/file/d/1jR7lCq3g9FL0D0zcZCivOpAJ4zg2UTbs/view",
+   "bytes": 15291496,
+   "md5_drive": "16d27dbed627da383412e9f750220cff",
+   "sha256": "dfc13c3cfcb9662f75f0704d722258f8e78e07435f0ad70d71e8331ab9d89a1a",
+   "ficha": "ficha-gauss-2020-tese-tratamentos.md",
+   "ficha_paths": [
+    "docs/analyses/bambu-tratamento/ficha-gauss-2020-tese-tratamentos.md"
+   ]
+  },
+  {
+   "nome": "ficha-gnanaharan-2000-kfri-177__original.pdf",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-bambu/ficha-gnanaharan-2000-kfri-177__original.pdf",
+   "drive_id": "18NK6WisYbSDrszXlcszCVcRorHdxqaTW",
+   "drive_url": "https://drive.google.com/file/d/18NK6WisYbSDrszXlcszCVcRorHdxqaTW/view",
+   "bytes": 131290,
+   "md5_drive": "38c3f385cb272fb62104d83c59268144",
+   "sha256": "dd3fdb4adcc56e552fca9885c2512c11834d1470ba29ebfb6dfa0017535598c3",
+   "ficha": "ficha-gnanaharan-2000-kfri-177.md",
+   "ficha_paths": [
+    "docs/analyses/bambu-tratamento/ficha-gnanaharan-2000-kfri-177.md"
+   ]
+  },
+  {
+   "nome": "ficha-liu-2015-cobre-fitotoxicidade__original.pdf",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-bambu/ficha-liu-2015-cobre-fitotoxicidade__original.pdf",
+   "drive_id": "1bQWqTw8LnN_XATDFZkmn7yQMY3Kf5qAH",
+   "drive_url": "https://drive.google.com/file/d/1bQWqTw8LnN_XATDFZkmn7yQMY3Kf5qAH/view",
+   "bytes": 1349915,
+   "md5_drive": "e1887d45ac22798d4ea401b6554b2cc7",
+   "sha256": "7fb48631cee95391acc31f2b0f2c6673cbf2a33b4ea3901c3b2a1ff4f44e0d1a",
+   "ficha": "ficha-liu-2015-cobre-fitotoxicidade.md",
+   "ficha_paths": [
+    "docs/analyses/bambu-tratamento/ficha-liu-2015-cobre-fitotoxicidade.md"
+   ]
+  },
+  {
+   "nome": "ficha-naccache-2024-tratamentos-concreto__original.pdf",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-bambu/ficha-naccache-2024-tratamentos-concreto__original.pdf",
+   "drive_id": "1CR13Rcdf8C45XgTpkt6foAVt4VtQA23l",
+   "drive_url": "https://drive.google.com/file/d/1CR13Rcdf8C45XgTpkt6foAVt4VtQA23l/view",
+   "bytes": 678469,
+   "md5_drive": "08373571e010ba51dd8bc1c5d94ed6b3",
+   "sha256": "cba05d20ee494e5ee2e9b8774c6cffb5b85fc6f4dab02eb9a935f91cb4ab36d7",
+   "ficha": "ficha-naccache-2024-tratamentos-concreto.md",
+   "ficha_paths": [
+    "docs/analyses/bambu-tratamento/ficha-naccache-2024-tratamentos-concreto.md"
+   ]
+  },
+  {
+   "nome": "ficha-pimentel-bio-oleo__original.pdf",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-bambu/ficha-pimentel-bio-oleo__original.pdf",
+   "drive_id": "1zVMbAMxisn0iDCliK52SrJs9C_029aXC",
+   "drive_url": "https://drive.google.com/file/d/1zVMbAMxisn0iDCliK52SrJs9C_029aXC/view",
+   "bytes": 327793,
+   "md5_drive": "59d79e7f2572e2b574f9324186fbd28c",
+   "sha256": "fbcda1e6be2e29c6e2b216a331ff1f6585442cc75c8b83408ab90c6f35a5ed35",
+   "ficha": "ficha-pimentel-bio-oleo.md",
+   "ficha_paths": [
+    "docs/analyses/bambu-tratamento-sustentavel/ficha-pimentel-bio-oleo.md"
+   ]
+  },
+  {
+   "nome": "ficha-silva-2011-pirolenhoso-brocas__original.pdf",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-bambu/ficha-silva-2011-pirolenhoso-brocas__original.pdf",
+   "drive_id": "1PwfO6XJFMO3Vt9lVX667aGHVwI_jg2Od",
+   "drive_url": "https://drive.google.com/file/d/1PwfO6XJFMO3Vt9lVX667aGHVwI_jg2Od/view",
+   "bytes": 6103773,
+   "md5_drive": "67c3dbb9306dc2536b81c5cacff6876c",
+   "sha256": "df576d0b619397a709edafd7b28af3effadf298dbac2329dace0f0ba68f8486c",
+   "ficha": "ficha-silva-2011-pirolenhoso-brocas.md",
+   "ficha_paths": [
+    "docs/analyses/bambu-tratamento-sustentavel/ficha-silva-2011-pirolenhoso-brocas.md"
+   ]
+  },
+  {
+   "nome": "inbar-bamboo-treatment.pdf",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-bambu/inbar-bamboo-treatment.pdf",
+   "drive_id": "1jZdeunk0LQ48YcYzrrNvTusquHXyMX4j",
+   "drive_url": "https://drive.google.com/file/d/1jZdeunk0LQ48YcYzrrNvTusquHXyMX4j/view",
+   "bytes": 96443,
+   "md5_drive": "0dde58531c1e74b17f78f375d2cf1032",
+   "sha256": "ebe50ccc46358101b7db7cc8a175c2216fb32c4a70065f0784d22eec756b428e",
+   "ficha": "ficha-inbar-bamboo-treatment.md",
+   "ficha_paths": [
+    "docs/analyses/bambu-tratamento/ficha-inbar-bamboo-treatment.md"
+   ]
+  },
+  {
+   "nome": "liese-1994-palestra-perkitny-bambu-rattan-impregnacao-polimeros.pdf",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-bambu/liese-1994-palestra-perkitny-bambu-rattan-impregnacao-polimeros.pdf",
+   "drive_id": "13SaHYkfQsfRF3qudisCWIyUnV9EyWbeT",
+   "drive_url": "https://drive.google.com/file/d/13SaHYkfQsfRF3qudisCWIyUnV9EyWbeT/view",
+   "bytes": 4105971,
+   "md5_drive": "81bc77a49feac5a9110fef725fc3ff9f",
+   "sha256": "5eda503ce56df93a6cda64d22bfdd0229b561f760d74b2c3ffa09261f4878868",
+   "ficha": "ficha-liese-1994-impregnacao-polimeros.md",
+   "ficha_paths": [
+    "docs/analyses/bambu-tratamento/ficha-liese-1994-impregnacao-polimeros.md"
+   ]
+  },
+  {
+   "nome": "nmba-2006-preservation-bamboo-manual.pdf",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-bambu/nmba-2006-preservation-bamboo-manual.pdf",
+   "drive_id": "17cN689tDcMjWU_2CQsZb1KYCQu-lty23",
+   "drive_url": "https://drive.google.com/file/d/17cN689tDcMjWU_2CQsZb1KYCQu-lty23/view",
+   "bytes": 744646,
+   "md5_drive": "add4c2081fa7cd4d6a8b0b0487d8d3b6",
+   "sha256": "1015b54bd0053f365efa4281d9f8c8fde35f80d12e6a9e05d3327892a486fd41",
+   "ficha": "ficha-nmba-2006-manual-preservacao.md",
+   "ficha_paths": [
+    "docs/analyses/bambu-tratamento/ficha-nmba-2006-manual-preservacao.md",
+    "docs/analyses/cobre/fichas/ficha-nmba-2006-preservation-of-bamboo-manual.md"
+   ]
+  },
+  {
+   "nome": "original.pdf",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-bambu/original.pdf",
+   "drive_id": "1Bo6odRUoA7qkMMelUPUEhwAv2qpWpCr1",
+   "drive_url": "https://drive.google.com/file/d/1Bo6odRUoA7qkMMelUPUEhwAv2qpWpCr1/view",
+   "bytes": 9738973,
+   "md5_drive": "127d1ded6c2bfcc47eddbdd0a38f3b73",
+   "sha256": "eb4d6d2c9d9a847a6d8ecbc998b7ebe6122e95012f625b39b58d05e9ae2e1127",
+   "ficha": "ficha-adier-2023-revisao-tratamentos.md",
+   "ficha_paths": [
+    "docs/analyses/bambu-tratamento/ficha-adier-2023-revisao-tratamentos.md"
+   ]
+  },
+  {
+   "nome": "ufes-tcc-tratamento-bambu.pdf",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-bambu/ufes-tcc-tratamento-bambu.pdf",
+   "drive_id": "1dONx_NtoHQFEunzR0S8-Es6jnvV50tYg",
+   "drive_url": "https://drive.google.com/file/d/1dONx_NtoHQFEunzR0S8-Es6jnvV50tYg/view",
+   "bytes": 703401,
+   "md5_drive": "79b36aff0028eeecefbb8987171d7d12",
+   "sha256": "cad731f98300d50a0233da49efb08247f9115e57e6bf31b4400e9903a1c1f292",
+   "ficha": "ficha-ufes-tcc-tratamento-bambu.md",
+   "ficha_paths": [
+    "docs/analyses/bambu-tratamento/ficha-ufes-tcc-tratamento-bambu.md"
+   ]
+  },
+  {
+   "nome": "uftm-scharfenberg-cb-cobre-boro.pdf",
+   "storage_key": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-bambu/uftm-scharfenberg-cb-cobre-boro.pdf",
+   "drive_id": "1SPJ8aEQWEhKxZRRds7N57yhkIbDFIjr-",
+   "drive_url": "https://drive.google.com/file/d/1SPJ8aEQWEhKxZRRds7N57yhkIbDFIjr-/view",
+   "bytes": 2356041,
+   "md5_drive": "9e775926c064d60c5b35956238efd89e",
+   "sha256": "f18d888a0db47449e0d20abef91688f19c90adc3a473987f696f0d5d73f982d8",
+   "ficha": "ficha-scharfenberg-2020-cobre-boro.md",
+   "ficha_paths": [
+    "docs/analyses/bambu-tratamento/ficha-scharfenberg-2020-cobre-boro.md",
+    "docs/analyses/cobre/fichas/ficha-scharfenberg-2020-bambu-cb-fitotoxicidade.md"
+   ]
+  }
+ ],
+ "o_que_NAO_esta_custodiado": [
+  "extracao de texto (vive em _privado/governanca-operacional/extracoes ou em docs/fichas)",
+  "fichas e instrumentos de pesquisa (docs/analyses/bambu-tratamento)",
+  "27 fichas de boro e cobre com hash declarado fora das duas pastas principais do Drive (ver MEDICAO_CUSTODIA_20261224.json)"
+ ],
+ "reversao": "rclone copy gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-bambu <destino-local>"
+}
