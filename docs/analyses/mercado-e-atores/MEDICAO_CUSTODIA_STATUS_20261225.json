@@ -1,0 +1,302 @@
+{
+ "schema": "ACERVO_MEDICAO_CUSTODIA_STATUS_R1",
+ "frente": "MERCADO-E-ATORES",
+ "gaveta": "docs/analyses/mercado-e-atores",
+ "data": "2026-12-25",
+ "medido_em_commit": "9a323e0993987e77e7f20bbdbdc647ddd5896527",
+ "metodo": "git ls-tree + git show no commit para a gaveta; rclone lsjson/hashsum sha256 em 2026-12-25 para o Drive; sha256 local de CUSTODIA_COMEX conferido contra o REGISTRO_CUSTODIA.json",
+ "arquivos": {
+  "total": 28,
+  "md": 25,
+  "html": 1,
+  "json": 2
+ },
+ "md_por_tipo": {
+  "instrumento-de-pesquisa": 12,
+  "sintese-critica": 3,
+  "estado-da-arte": 5,
+  "ficha-cientifica": 4,
+  "indice": 1
+ },
+ "md_por_estado_documental": {
+  "em-revisao-documental": 25
+ },
+ "md_por_frente_declarada": {
+  "MERCADO-E-ATORES": 13,
+  "BAMBU-POLITICA": 5,
+  "VARREDURA-EDITAIS": 3,
+  "VARREDURA-ATORES": 4
+ },
+ "md_com_proveniencia": 17,
+ "md_com_hash_sha256_no_front_matter": 0,
+ "validacao_frontmatter_strict": {
+  "arquivos": 25,
+  "erros": 0,
+  "avisos": 0,
+  "comando": "python3 scripts/validate_frontmatter.py --docs docs/analyses/mercado-e-atores --strict"
+ },
+ "indice_links": 17,
+ "nav_entradas_mkdocs": 19,
+ "drive": {
+  "canonico": {
+   "remoto": "gdrive-pessoal-rw",
+   "pasta": "TakwaraTec_Acervo/00_CUSTODIA_R4/comex-bambu-2020-2025",
+   "objetos": 14,
+   "bytes": 1536414674,
+   "ausentes_do_registro": [
+    "SERIE_BAMBU_2020_2025.json"
+   ],
+   "sha_conferido": "2/2 arquivos pequenos conferidos por hashsum contra o REGISTRO_CUSTODIA.json (NCM.csv, BAMBU_POR_NCM_2020_2025.csv); os 12 grandes tiveram tamanho conferido pela listagem de 2026-12-25, sem baixar para hash"
+  },
+  "alterno": {
+   "remoto": "gdrive-custodia",
+   "pasta": "CustodiaAcervo/mercado-e-atores-sol-20261214",
+   "objetos": 12,
+   "bytes": 4468170,
+   "manifesto": "MANIFESTO_CUSTODIA.json",
+   "sha_conferido": "12/12 iguais ao MANIFESTO_CUSTODIA.json por rclone hashsum sha256 (2026-12-25)"
+  }
+ },
+ "comex_registro_local": {
+  "arquivo": "CUSTODIA_COMEX/REGISTRO_CUSTODIA.json",
+  "objetos": 15,
+  "bytes": 1536424719,
+  "sha_conferido": "15/15 iguais no disco local (2026-12-25)"
+ },
+ "arquivos_lista": [
+  {
+   "path": "docs/analyses/mercado-e-atores/AUDITORIA_SOL_BAMBU-POLITICA_HASHES_RESPONSE_R1_117c84a5.json",
+   "bytes": 5376,
+   "sha256": "69ce6b364d8c87ec177d7d90d57fa05327aac8483b0250600f9750a0a4e1a4cb",
+   "tipo_documental": null,
+   "estado_documental": null,
+   "frente": null
+  },
+  {
+   "path": "docs/analyses/mercado-e-atores/AUDITORIA_SOL_BAMBU-POLITICA_MANIFEST_R1_117c84a5.json",
+   "bytes": 18069,
+   "sha256": "5eacd0c3b442d6b54c60a659e74071dde1950f736d48ec492c01187fcb043525",
+   "tipo_documental": null,
+   "estado_documental": null,
+   "frente": null
+  },
+  {
+   "path": "docs/analyses/mercado-e-atores/DOSSIE_MERCADO_E_ATORES_20261214.html",
+   "bytes": 210083,
+   "sha256": "7aadd3650e2ffc51fbfe153aa808200995a9c2bf21f3d7e5c0c6c192d6c1102b",
+   "tipo_documental": null,
+   "estado_documental": null,
+   "frente": null
+  },
+  {
+   "path": "docs/analyses/mercado-e-atores/MAPA_DE_CUSTODIA_PARA_O_SOL.md",
+   "bytes": 4629,
+   "sha256": "817e7057270644937996515b431e43943c5d42dbfa4fd0f952dca87b98e23a59",
+   "tipo_documental": "instrumento-de-pesquisa",
+   "estado_documental": "em-revisao-documental",
+   "frente": "MERCADO-E-ATORES"
+  },
+  {
+   "path": "docs/analyses/mercado-e-atores/PACOTE_AUDITORIA_SOL_MERCADO_E_ATORES_v1.md",
+   "bytes": 8233,
+   "sha256": "09927c4ea2065819f2347252bf613c8eaa7f0d844ec9badda78b0f913a36a5b8",
+   "tipo_documental": "instrumento-de-pesquisa",
+   "estado_documental": "em-revisao-documental",
+   "frente": "BAMBU-POLITICA"
+  },
+  {
+   "path": "docs/analyses/mercado-e-atores/abertura-executiva.md",
+   "bytes": 8110,
+   "sha256": "dbd197b4d5958bf71cdf8d63737050a64c260d64747864c86a0d33c78c6cbb8a",
+   "tipo_documental": "sintese-critica",
+   "estado_documental": "em-revisao-documental",
+   "frente": "MERCADO-E-ATORES"
+  },
+  {
+   "path": "docs/analyses/mercado-e-atores/broto-de-bambu-p5.md",
+   "bytes": 4130,
+   "sha256": "ecec73af555c7fa77e3ad3fcda1d92a990284f2a658e9d5a449312556dae05e3",
+   "tipo_documental": "estado-da-arte",
+   "estado_documental": "em-revisao-documental",
+   "frente": "BAMBU-POLITICA"
+  },
+  {
+   "path": "docs/analyses/mercado-e-atores/celulose-e-papel-de-bambu-nordeste.md",
+   "bytes": 9025,
+   "sha256": "023645e1e77b08213ae27394540162cc11e05c4f6278a72af3acd536b15e2395",
+   "tipo_documental": "ficha-cientifica",
+   "estado_documental": "em-revisao-documental",
+   "frente": "MERCADO-E-ATORES"
+  },
+  {
+   "path": "docs/analyses/mercado-e-atores/ciprandi-e-credito-rural.md",
+   "bytes": 5884,
+   "sha256": "f7883d28a89bbdfb515acae9d5f34a10dc00c8b587e15bca3d6b631186a31daa",
+   "tipo_documental": "instrumento-de-pesquisa",
+   "estado_documental": "em-revisao-documental",
+   "frente": "VARREDURA-EDITAIS"
+  },
+  {
+   "path": "docs/analyses/mercado-e-atores/comex-2020-2025-bambu-por-ncm.md",
+   "bytes": 6664,
+   "sha256": "9c85296924a36c3c49187f8e62efd54a863b1d7f4f3584b78d9232027712b80e",
+   "tipo_documental": "ficha-cientifica",
+   "estado_documental": "em-revisao-documental",
+   "frente": "MERCADO-E-ATORES"
+  },
+  {
+   "path": "docs/analyses/mercado-e-atores/dano-comercial-e-ambiental.md",
+   "bytes": 9127,
+   "sha256": "2642a9d57e32fa13e572507c47fdf61fb6450ce6aebc8916e8ecdfe3e69bb10e",
+   "tipo_documental": "sintese-critica",
+   "estado_documental": "em-revisao-documental",
+   "frente": "MERCADO-E-ATORES"
+  },
+  {
+   "path": "docs/analyses/mercado-e-atores/ecossistema-do-bambu-relatorio-takwara-2025.md",
+   "bytes": 8793,
+   "sha256": "44bd83ec8fe16e02cc2a5c2698f3cd84f16da28396382c82255b8f05bc77b0f7",
+   "tipo_documental": "ficha-cientifica",
+   "estado_documental": "em-revisao-documental",
+   "frente": "VARREDURA-ATORES"
+  },
+  {
+   "path": "docs/analyses/mercado-e-atores/editais-federais-do-bambu.md",
+   "bytes": 11079,
+   "sha256": "a2ce2a013c1ee1dd653eadbdb924719a666b0a60a0c3b681fbdcfc59d0cdde00",
+   "tipo_documental": "instrumento-de-pesquisa",
+   "estado_documental": "em-revisao-documental",
+   "frente": "VARREDURA-EDITAIS"
+  },
+  {
+   "path": "docs/analyses/mercado-e-atores/escopo-do-eixo.md",
+   "bytes": 5959,
+   "sha256": "af29d5b7b7163e19f4e0399934bcd4a30d096163f8d830b5071a644ffb19f6b4",
+   "tipo_documental": "instrumento-de-pesquisa",
+   "estado_documental": "em-revisao-documental",
+   "frente": "MERCADO-E-ATORES"
+  },
+  {
+   "path": "docs/analyses/mercado-e-atores/estado-da-arte-mercado-e-atores.md",
+   "bytes": 19123,
+   "sha256": "2eefc2dec3f048455c62bf0b1e0bf21b252aeaee9ec476a6630ccbef4bb62477",
+   "tipo_documental": "estado-da-arte",
+   "estado_documental": "em-revisao-documental",
+   "frente": "MERCADO-E-ATORES"
+  },
+  {
+   "path": "docs/analyses/mercado-e-atores/index.md",
+   "bytes": 6823,
+   "sha256": "ed69c0d7d0b5627cd3193bb59769e08134dbdd766156aab2dbdb7dd0e074c9c4",
+   "tipo_documental": "indice",
+   "estado_documental": "em-revisao-documental",
+   "frente": "MERCADO-E-ATORES"
+  },
+  {
+   "path": "docs/analyses/mercado-e-atores/instituicoes-e-empresas-com-bambu.md",
+   "bytes": 8251,
+   "sha256": "86c43bb92f61aeb78712ea2a5fc26cd0daf00f0d80e30a217b4a288f58c738b6",
+   "tipo_documental": "instrumento-de-pesquisa",
+   "estado_documental": "em-revisao-documental",
+   "frente": "MERCADO-E-ATORES"
+  },
+  {
+   "path": "docs/analyses/mercado-e-atores/lima-2019-panorama-iniciativas-bambu.md",
+   "bytes": 7824,
+   "sha256": "d65cff3a649409e3a16c7a48d8fb27694612dcd59f82ebcb3360eff1b597e9e0",
+   "tipo_documental": "ficha-cientifica",
+   "estado_documental": "em-revisao-documental",
+   "frente": "MERCADO-E-ATORES"
+  },
+  {
+   "path": "docs/analyses/mercado-e-atores/mapa-de-lacunas.md",
+   "bytes": 3955,
+   "sha256": "a29b672a7044ba8167248000d71b2780dd2c0536be481a9d6415b1b333a72d93",
+   "tipo_documental": "instrumento-de-pesquisa",
+   "estado_documental": "em-revisao-documental",
+   "frente": "MERCADO-E-ATORES"
+  },
+  {
+   "path": "docs/analyses/mercado-e-atores/obras-em-bambu-area-divulgada.md",
+   "bytes": 8479,
+   "sha256": "41263d50d443f612656ce575f86e52924315f1acde5a51936e088bec01ece51d",
+   "tipo_documental": "instrumento-de-pesquisa",
+   "estado_documental": "em-revisao-documental",
+   "frente": "VARREDURA-ATORES"
+  },
+  {
+   "path": "docs/analyses/mercado-e-atores/patentes-de-bambu-p1.md",
+   "bytes": 5351,
+   "sha256": "7e023031c4ff53bfc458a731eedf3907eeebc261f3a2cdcde5e23bacdcd90e11",
+   "tipo_documental": "estado-da-arte",
+   "estado_documental": "em-revisao-documental",
+   "frente": "BAMBU-POLITICA"
+  },
+  {
+   "path": "docs/analyses/mercado-e-atores/plano-da-varredura.md",
+   "bytes": 7173,
+   "sha256": "e1e734f45336c376ec4ee1d816bd783c29c167af701a07298aa98d5e79a04262",
+   "tipo_documental": "instrumento-de-pesquisa",
+   "estado_documental": "em-revisao-documental",
+   "frente": "VARREDURA-ATORES"
+  },
+  {
+   "path": "docs/analyses/mercado-e-atores/plastico-de-bambu-p2.md",
+   "bytes": 9091,
+   "sha256": "8c104213d5a01a382a822b3d8a60ac99ed101053a52dfe576e7ce39f600d6715",
+   "tipo_documental": "estado-da-arte",
+   "estado_documental": "em-revisao-documental",
+   "frente": "BAMBU-POLITICA"
+  },
+  {
+   "path": "docs/analyses/mercado-e-atores/raio-x-entidades-bambusc-bambubr-rbb.md",
+   "bytes": 11686,
+   "sha256": "a206ab94f95f4e2d1e242e5fb6b1bead5979ab42ef08a867343ac107f0c65571",
+   "tipo_documental": "instrumento-de-pesquisa",
+   "estado_documental": "em-revisao-documental",
+   "frente": "MERCADO-E-ATORES"
+  },
+  {
+   "path": "docs/analyses/mercado-e-atores/registro-publico-entidades-cnpj-cnae.md",
+   "bytes": 11196,
+   "sha256": "a8bca5e1c2545172f86ded1bd1966867ac5fdbac402828bea6bde963e10120da",
+   "tipo_documental": "instrumento-de-pesquisa",
+   "estado_documental": "em-revisao-documental",
+   "frente": "VARREDURA-ATORES"
+  },
+  {
+   "path": "docs/analyses/mercado-e-atores/sintese-achados-mercado-e-atores.md",
+   "bytes": 7683,
+   "sha256": "2036aecb578a0930dc8bd6aff2f6b31790d36c37daccdc8a33b95f5bc0cea33b",
+   "tipo_documental": "sintese-critica",
+   "estado_documental": "em-revisao-documental",
+   "frente": "MERCADO-E-ATORES"
+  },
+  {
+   "path": "docs/analyses/mercado-e-atores/tabocal-em-concessao-florestal-p4.md",
+   "bytes": 3819,
+   "sha256": "774b22796599a7d6d9088ebdbd8efdbba1327955c72ea3d69c18d6bed0c8a4e9",
+   "tipo_documental": "estado-da-arte",
+   "estado_documental": "em-revisao-documental",
+   "frente": "BAMBU-POLITICA"
+  },
+  {
+   "path": "docs/analyses/mercado-e-atores/verbas-progrupos-ifb-unb.md",
+   "bytes": 10977,
+   "sha256": "e9106b37a66c61a3e8f9d7573e55c8700f1f5ef51bf888868b16ea0e1477d280",
+   "tipo_documental": "instrumento-de-pesquisa",
+   "estado_documental": "em-revisao-documental",
+   "frente": "VARREDURA-EDITAIS"
+  }
+ ],
+ "frentes_no_registro_vivo": {
+  "MERCADO-E-ATORES": 13,
+  "BAMBU-POLITICA": 5
+ },
+ "frentes_fora_do_registro_vivo": {
+  "VARREDURA-ATORES": 4,
+  "VARREDURA-EDITAIS": 3,
+  "total": 7
+ },
+ "nota_frentes_declaradas": "13 .md declaram MERCADO-E-ATORES; 5 declaram BAMBU-POLITICA, que esta no registro vivo mas cujo write_scope nao inclui docs/analyses/mercado-e-atores/**; 7 declaram frentes que nao constam do registro vivo (VARREDURA-ATORES 4, VARREDURA-EDITAIS 3)"
+}
