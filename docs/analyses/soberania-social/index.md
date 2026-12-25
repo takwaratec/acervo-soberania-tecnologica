@@ -18,7 +18,7 @@ Esta gaveta **absorve a gaveta `fundamentos`** (ato do soberano de 2026-12-17; a
 
 ## Estado da arte
 
-- [Estado da arte — Soberania Social, v13](ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V13.md) — a versão corrente, em prosa (53 obras), abre o informativo Almanakê Aquara e responde à regulamentação da Lei do Bambu; Darcy Ribeiro fundador da UnB e Edgar Morin na abertura, com leitura direta em [HTML](ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V13.html).
+- [Estado da arte — Soberania Social, v13](ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V13.md) — a versão corrente, em prosa (53 obras), abre o informativo Almanakê Takwara e responde à regulamentação da Lei do Bambu; Darcy Ribeiro fundador da UnB e Edgar Morin na abertura, com leitura direta em [HTML](ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V13.html).
 - [Estado da arte — Soberania Social, v12](ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V12.md) — versão de 16/12/2026 (53 obras, bibliografia conferida nas duas direções), com leitura direta em [HTML](ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V12.html).
 - Versões anteriores, com o HTML ao lado: [v11](ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V11.md), [v10](ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V10.md), [v9](ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V9.md) e [a primeira versão](ESTADO_DA_ARTE_SOBERANIA_SOCIAL.md).
 
