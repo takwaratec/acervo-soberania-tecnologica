@@ -11,7 +11,7 @@ instituicao: "World Bamboo Organization"
 identificador: "sem-doi-registrado"
 paginas: "13 (W04) e 12 (W05) no PDF"
 nota_de_edicao: "Ficha de duas edicoes do mesmo prospecto, porque medem a mesma coisa e divergem nos valores de renovacao: W04 (13 pp., sha bcd6730a) traz $50/$120/$200 e W05 (12 pp., sha 15b34848) traz $25/$60/$100. As duas foram custodiadas no lote 0; os dois hashes estao no front matter; nao se escolhe uma 'correta' sem fonte datada."
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
 homologacao_automatica: false
 versao: 1
 data_revisao: 2026-12-23

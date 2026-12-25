@@ -10,7 +10,7 @@ veiculo: "WBO Official Education Certification Program 2026 — Requirements (10
 instituicao: "World Bamboo Organization"
 identificador: "sem-doi-registrado"
 paginas: "10 no PDF"
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
 homologacao_automatica: false
 versao: 1
 data_revisao: 2026-12-23

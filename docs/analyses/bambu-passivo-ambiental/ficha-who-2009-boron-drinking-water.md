@@ -10,7 +10,7 @@ veiculo: "WHO — Guidelines for Drinking-water Quality, capítulo 12 (Chemical 
 instituicao: "World Health Organization"
 identificador: "sem-doi-registrado"
 paginas: "2 no PDF (pp. 323-324)"
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
 homologacao_automatica: false
 versao: 1
 data_revisao: 2026-12-23

@@ -10,7 +10,7 @@ veiculo: "FODER (Forêts et Développement Rural), Camarões — Inter-Africa Ba
 instituicao: "FODER — Forêts et Développement Rural (Camarões); supervisão de Justin Kamga; revisão de Rene Kaam (INBAR)"
 identificador: "sem-doi-registrado"
 paginas: "20 no PDF"
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
 homologacao_automatica: false
 versao: 1
 data_revisao: 2026-12-23

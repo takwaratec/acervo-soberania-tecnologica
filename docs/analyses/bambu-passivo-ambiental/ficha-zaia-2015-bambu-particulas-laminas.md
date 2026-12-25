@@ -16,7 +16,7 @@ instituicao: "UNESP-Itapeva, EESC-USP, LIGNO-UNESP e THN Auto Brasil"
 veiculo: "BioResources, 10(1), 1424–1433"
 identificador: "sem-doi-registrado"
 paginas: "10 páginas no PDF (pp. 1424–1433)"
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
 homologacao_automatica: false
 versao: 1
 data_revisao: 2026-12-24

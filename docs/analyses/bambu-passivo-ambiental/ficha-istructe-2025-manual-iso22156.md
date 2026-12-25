@@ -14,7 +14,7 @@ instituicao: "The Institution of Structural Engineers (IStructE), Londres; patro
 veiculo: "Manual técnico (PDF, 188 p., distribuição digital gratuita)"
 identificador: "ISBN 978-1-906335-97-7 (impresso); 978-1-906335-82-3 (pdf)"
 paginas: "188 no PDF"
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
 homologacao_automatica: false
 versao: 1
 data_revisao: 2026-12-23

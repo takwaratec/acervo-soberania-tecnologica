@@ -10,7 +10,7 @@ veiculo: "ECHO Asia Notes — A Regional Supplement to ECHO Development Notes, i
 instituicao: "Rain Tree Foundation / Meribah Ram Pump, Chiang Mai, Tailândia"
 identificador: "sem-doi-registrado"
 paginas: "6 no PDF"
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
 homologacao_automatica: false
 versao: 1
 data_revisao: 2026-12-23
