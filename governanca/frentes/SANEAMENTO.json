@@ -195,5 +195,31 @@
    "merge": "fecd61c29c2f",
    "emenda_reaplicada": "a emenda 4e140b435 foi sobrescrita pela reescrita da r4-claims (d4b40dc8b/d67e09f58) e reaplicada em 458514675; espelho byte-identico (blob 8ea137f71); MANIFESTO origem_commit 458514675"
   }
+ },
+ "homologacao_20261225": {
+  "data": "2026-12-25",
+  "autoridade": "soberano Fabio Takwara",
+  "ato": "Homologar",
+  "objeto": "ESTADO_DA_ARTE_SANEAMENTO_20261205 (md e html) da frente SANEAMENTO",
+  "objeto_bytes_sha256": {
+   "md": {
+    "bytes": 76687,
+    "sha256": "d3c336a87b6620d4fad4cd2a58a45c7e109a85291e4632763f262e527db1aa6f"
+   },
+   "html": {
+    "bytes": 88340,
+    "sha256": "61fb5ab7fca1dffcdea8c8dbfa9902f0a7b71487defbf830209d9854bbd600ef"
+   }
+  },
+  "lab_commit": "2c82b0a95af46fd12c1c518cd651c3bd04dfa63c",
+  "base": "parecer Sol da rodada 4 (2026-12-24, NAO HOMOLOGAR AINDA) e reconferencia do acatamento (2026-12-24, ACATAMENTO SUBSTANCIALMENTE APROVADO, homologacao condicionada a ajustes terminais); ajustes terminais R4-F03/F05/F06 e manutencao L396/L636 aplicados no commit 2c82b0a9",
+  "registro": "TakwaraTec-Laboratorio-Editorial ops/command-center/auditoria-sol/saneamento-20261214-parecer/ATA_DE_HOMOLOGACAO_SANEAMENTO_20261225.md",
+  "ressalvas": [
+   "laudo do Barro Branco: relato documental do autor, sem copia no pacote de custodia e nao verificado por auditor externo",
+   "F08 (contagens bibliograficas e divergencia entre registros de hash): manutencao",
+   "banheiro seco: aceito como proposicao, nao como tecnologia validada",
+   "sem quinta rodada de auditoria externa (recomendacao do auditor)"
+  ],
+  "nao_autoriza": "publicacao, deposito ou substituicao de corpus — atos separados"
  }
 }
