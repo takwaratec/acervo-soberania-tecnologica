@@ -72,7 +72,7 @@ de tratamento. Quando uma fonte servir a dois objetos, a ficha mora em uma só e
 - [Recorte pela leitura do corpo — 254 PDFs](RECORTE_BAMBU-CARBONO_R4.md) e o JSON
   [`RECORTE_BAMBU-CARBONO_R4.json`](RECORTE_BAMBU-CARBONO_R4.json), gerados por
   [`registro/triagem_carbono_corpo_20261224.py`](registro/triagem_carbono_corpo_20261224.py): 25 do recorte R1
-  + 23 candidatas do script (10 forte + 13 média) → 19 fichadas (10 fortes + 9 médias) e 4 descartadas na leitura + 201 fora
+  + 23 candidatas do script (10 forte + 13 média) → 19 fichadas (9 fortes + 10 médias) e 4 descartadas na leitura + 201 fora
   + 5 PDFs sem extração custodiada.
 - 19 fichas novas em `fichas/` (100009, 100012, 100005, 100054, 100055, 100067, 100173, 100205, 100253,
   100256, 100259, 100029, 100049, 100060, 100105, 100126, 100209, 100219, 100250), ficha R4 de leitura

@@ -53,6 +53,8 @@ Metodologia *GS4GG PAA M400-16 — Production and Application for the Removal of
 
 > "Activities producing commercial high-value carbon products such as Activated Carbon (Iodine Number > 500 mg/g, ASTM D4607) or Metallurgical Coke are fundamentally incompatible with the durable storage requirements of this methodology." (p. 18)
 
+> "Crops cultivated specifically for biochar production (e.g., Miscanthus, Bamboo, Short Rotation Coppice)." (Anexo 1, seção A 1.3.5 — Module F5: Purpose-Grown Biomass (Track 3 Only), p. 104)
+
 ## 3. Escopo e método normativo
 
 A metodologia cobre conversão térmica (pirólise ou gaseificação) de biomassa sustentável em biochar e sua colocação em sumidouro durável: solo agrícola ou florestal, materiais de engenharia (concreto, asfalto, compósitos) ou vaults anóxicos dedicados; aterros sanitários ativos ou encerrados são proibidos (p. 2). A linha de base de crédito é zero (p. 75). As atividades são classificadas em três faixas (Track 1: unidades manuais/semimanuais abaixo de 1 t de biomassa seca/dia por unidade, em rede sob agregador; Track 2: 1 a 15 t/dia; Track 3: acima de 15 t/dia) (p. 1). O insumo é admitido por seis módulos (F1 resíduo de campo, F2 resíduo de processamento, F3 biomassa de remoção de invasora, F4 desastre/sanitário, F5 cultivo dedicado só Track 3, F6 resíduo orgânico só Track 3) e o fim por três módulos (A1 solo, A2 materiais, A3 vault anóxico) (pp. 1–2).
@@ -63,7 +65,7 @@ A metodologia cobre conversão térmica (pirólise ou gaseificação) de biomass
 - **Eficiência:** NCER ≥ 5 (carbono estocado dividido pelas emissões da atividade) em cada período de monitoramento (p. 18).
 - **Reversão:** depósito em buffer ou cancelamento, com taxa mínima de 2,5 % (p. 54).
 - **Exclusões:** carvão ativado com iodo > 500 mg/g e coke metalúrgico não são elegíveis; emissões de produtos inelegíveis não podem ser alocadas por massa ou economia (p. 18).
-- **Biomassa:** resíduos de campo e de processamento, biomassa de invasoras ou sanitária; cultivo dedicado a biochar só em terra degradada ou marginal e só na Track 3 (pp. 1–2).
+- **Biomassa:** seis módulos (F1–F6); o F5 — Purpose-Grown Biomass (Track 3 only) — nomeia expressamente o bambu: «Crops cultivated specifically for biochar production (e.g., Miscanthus, Bamboo, Short Rotation Coppice)», com espécie nativa da região ou esterilidade confirmada e só em terra degradada (Anexo 1, A 1.3.5, p. 104; salvaguarda de terra degradada p. 105).
 
 ## 5. Limites declarados e limites da ficha
 
@@ -72,7 +74,7 @@ A metodologia cobre conversão térmica (pirólise ou gaseificação) de biomass
 
 ## 6. Verificação de página
 
-As citações literais do §2 foram conferidas contra a extração, nos marcadores PAGE 1, PAGE 2, PAGE 11 e PAGE 18, por busca de substring após normalização de espaços e quebras de linha. `hash_sha256` do PDF: `97372d2a5e65` (páginas conferidas: 1, 2, 11, 18, 46, 54, 75).
+As citações literais do §2 foram conferidas contra a extração, nos marcadores PAGE 1, PAGE 2, PAGE 11 e PAGE 18, por busca de substring após normalização de espaços e quebras de linha. `hash_sha256` do PDF: `97372d2a5e65` (páginas conferidas: 1, 2, 11, 18, 46, 54, 75, 104, 105).
 
 ## 7. Relação com a gaveta
 
@@ -80,8 +82,8 @@ A obra alimenta a sublinha `credito, norma e certificação` da gaveta `bambu-ca
 
 ## 8. O que permite e o que não permite afirmar
 
-- **Permite:** afirmar que o Gold Standard tem metodologia própria para remoção por biochar (PARC, v1.0, 02/11/2026), com crédito só de remoção durável de 200 anos, NCER ≥ 5, buffer mínimo de 2,5 %, H:Corg ≤ 0,4–0,5 e exclusão de carvão ativado de alto iodo.
-- **Não permite:** afirmar que o bambu está expressamente citado (a metodologia fala de biomassa em geral); afirmar elegibilidade automática de resíduo de bambu; afirmar preço, volume de créditos ou aprovação ICVCM; substituir a leitura da metodologia.
+- **Permite:** afirmar que o Gold Standard tem metodologia própria para remoção por biochar (PARC, v1.0, 02/11/2026), com crédito só de remoção durável de 200 anos, NCER ≥ 5, buffer mínimo de 2,5 %, H:Corg ≤ 0,4 (Track 1) e ≤ 0,5 (Tracks 2 e 3), com 0,5–0,7 creditável só por petrografia (R_o ≥ 2 %), e exclusão de carvão ativado de alto iodo.
+- **Não permite:** afirmar que o bambu é elegível automaticamente — ele é citado expressamente no módulo F5 (cultivo dedicado, só Track 3, com salvaguardas de espécie nativa e terra degradada) e entra como biomassa residual (F1/F2) nos outros módulos; afirmar preço, volume de créditos ou aprovação ICVCM; substituir a leitura da metodologia.
 
 ## 9. Controle de revisão
 
