@@ -1,12 +1,12 @@
 {
  "frente": "bambu-passivo-ambiental",
  "pasta": "docs/analyses/bambu-passivo-ambiental",
- "manifest_id": "BAMBU-PASSIVO-AMBIENTAL-AUDITORIA-EXTERNA-20261224-R5-FINAL",
- "autoridade": "FABIO (soberano) — pedido de preparar o pacote final de auditoria externa (Sol) em 2026-12-24, encerrando a curadoria da frente",
- "alvo_branch": "hermes/bambu-passivo-valorizacao-r1-20261224",
+ "manifest_id": "BAMBU-PASSIVO-AMBIENTAL-AUDITORIA-EXTERNA-20261224-R6",
+ "autoridade": "FABIO (soberano) — pedido de fechar a rodada R6 (selo sobre o acatamento do parecer Sol R5, commit ac067bce), 2026-12-24",
+ "alvo_branch": "hermes/bambu-passivo-selo-r6-20261224",
  "aviso_de_leitura": "Este arquivo descreve o alvo_commit e vale apenas para ele; o nome do arquivo carrega o alvo por isso. O manifesto NAO existe dentro do proprio alvo_commit: foi publicado depois, no commit de empacotamento. Localize-o por `git log --all --format=%h -- docs/analyses/bambu-passivo-ambiental/AUDITORIA_SOL_BAMBU-PASSIVO-AMBIENTAL_MANIFEST_R1_<alvo>.json`. Nao ha ponteiro em ops/command-center/auditoria-atual/: a entrada do pacote e este manifesto, ao lado da resposta de hashes e do indice SELOS.md da gaveta.",
  "o_que_esta_auditoria_e": "CONTEUDO e FIDELIDADE A FONTE do estado da arte em prosa, das fichas da frente e da edicao de leitura em HTML. Nao e auditoria de runtime, de codigo, de governanca ou de autoridade. Os PDFs primarios sao de terceiros e nao estao no repositorio publico: estao em custodia privada, com sha256 declarado.",
- "pedido_do_soberano": "O soberano pediu, em 2026-12-24, o pacote final de auditoria externa (Sol) da frente BAMBU-PASSIVO-AMBIENTAL — o estado da arte, as 16 fichas e a edicao de leitura sobre o passivo quimico e a responsabilidade ambiental da preservacao do bambu, incluindo o lote de valorizacao de residuos em compostos com PU vegetal — para finalizar a frente.",
+ "pedido_do_soberano": "O soberano pediu, em 2026-12-24, fechar a rodada R6 da frente BAMBU-PASSIVO-AMBIENTAL: selar o commit de acatamento pontual do parecer Sol R5 (F01–F05) — a correção da ficha de Bertolini (2011), a cronologia WBO, a terminologia e a nota de contagem.",
  "objeto": {
   "estado_da_arte": "docs/analyses/bambu-passivo-ambiental/estado-da-arte-passivo-bambu.md",
   "edicao_de_leitura_md": "docs/analyses/bambu-passivo-ambiental/LEITURA_estado-da-arte-passivo-ambiental.md",
@@ -23,7 +23,8 @@
   "estado_da_arte": "em prosa: uma versao de trabalho e uma edicao de leitor; ambas em em-revisao-documental",
   "homologacao_automatica": false,
   "auditoria_interna": "houve auditoria interna adversarial (Teco, leitura apenas), em tres rodadas: a primeira reprovou por defeitos de conferencia, corrigidos; a segunda aprovou com uma ressalva, acatada; a terceira (R3, 2026-12-24) aprovou com ressalvas de nivel BAIXO (notas, sem defeito de conteudo). O lote de valorizacao (V01-V04) e posterior e nao teve rodada Teco propria. O parecer interno nao homologa conteudo.",
-  "o_que_a_homologacao_interna_NAO_e": "Nao e homologacao cientifica por par, nao e homologacao regulatoria e nao substitui esta auditoria."
+  "o_que_a_homologacao_interna_NAO_e": "Nao e homologacao cientifica por par, nao e homologacao regulatoria e nao substitui esta auditoria.",
+  "auditoria_externa": "rodada R5 (alvo 74ad64b7) — parecer Sol em auditoria_sol_r5/PARECER_SOL_R5.md: APROVADO COM RESSALVAS, com F01 (ALTO, bloqueava homologacao), F02 e F03 (MEDIO) e F04, F05 (BAIXO). Todos os cinco acatados no commit ac067bce, objeto desta rodada; a homologacao definitiva permanece ato do soberano."
  },
  "pergunta": "As afirmacoes do estado da arte, das 16 fichas e da edicao de leitura sao fielmente sustentadas pelas fontes custodiadas neste pacote (35 fontes: 16 fichas no repositorio e 19 PDFs em custodia privada), e o que nao esta medido esta declarado como tal?",
  "parte_1_perguntas": [
@@ -86,8 +87,8 @@
   "Os PDFs primarios sao de terceiros e nao estao no repositorio publico: estao em custodia privada, com sha256 declarado. A ausencia do PDF no repositorio deve ser lida como ausencia de acesso, nao como ausencia de pesquisa.",
   "Nenhuma ficha esta homologada. Sua aprovacao nao homologa: ela confirma ou refuta fidelidade a fonte.",
   "A edicao de leitura omite de proposito o vocabulario de custodia e de governanca; a verificacao dela se faz contra as fichas e as obras, nao contra o vocabulario.",
-  "O lote de valorizacao de residuos (V01-V04) entrou depois das rodadas Teco; o parecer Teco R3 cobre o objeto d9bb8cfa (F1-F9). Nao ha parecer interno proprio para V01-V04.",
-  "Os curtos-textos publicos da WBO (anuncios de Sumatra e Veneza) nao estao nas extracoes custodiadas; a verificacao deles e contra pagina publica, nao contra PDF."
+  "Os curtos-textos publicos da WBO (anuncios de Sumatra e Veneza) nao estao nas extracoes custodiadas; a verificacao deles e contra pagina publica, nao contra PDF.",
+  "O lote de valorizacao (V01–V04) nao teve rodada Teco propria; o parecer Sol R5 examinou os quatro originais e o acatamento F01–F05 foi corrigido no commit ac067bce."
  ],
  "nao_homologa": [
   "a correcao cientifica das fichas",
@@ -114,7 +115,7 @@
   "obras_de_outra_gaveta": "Obras do mesmo tema custodiadas em docs/analyses/bambu-tratamento e docs/analyses/pu-vegetal nao entram neste pacote; a sobreposicao com pu-vegetal esta em HANDOFF_PU-VEGETAL_20261224.md.",
   "data_atribuida": "O relato filipino (Kouyoumji, Heisel e Lopez, 2022) e o curriculo indiano (2025) tem data atribuida por metadado ou por revisao impressa, nao por pagina de rosto."
  },
- "como_ler": "Este arquivo descreve o alvo_commit acima e vale apenas para ele. A entrada do pacote e este manifesto, ao lado da resposta de hashes (AUDITORIA_SOL_BAMBU-PASSIVO-AMBIENTAL_HASHES_RESPONSE_R1_<alvo>.json, do pacote final) e do indice SELOS.md da gaveta.",
+ "como_ler": "Este arquivo descreve o alvo_commit acima e vale apenas para ele. A entrada do pacote e este manifesto, ao lado da resposta de hashes (AUDITORIA_SOL_BAMBU-PASSIVO-AMBIENTAL_HASHES_RESPONSE_R1_<alvo>.json, do pacote final) e do indice SELOS.md da gaveta. O parecer Sol R5 esta em auditoria_sol_r5/PARECER_SOL_R5.md; o acatamento, em NOTA_R6_CORRECAO_SOL_20261224.md.",
  "o_que_conta_como_fonte": "obra cientifica, normativa ou tecnica referenciada pelo texto do estado da arte, pelas fichas ou pela edicao de leitura",
  "o_que_nao_conta": [
   "extrato textual (derivado da obra)",
@@ -397,6 +398,31 @@
     "id": "F10",
     "status": "corrigido",
     "descricao": "A curadoria estava atribuida como 'Fabio F. Resck' em fichas e textos; corrigida para Fabio Takwara em toda a gaveta (commit 5f582296)."
+   },
+   {
+    "id": "F11",
+    "status": "corrigido",
+    "descricao": "F01 do parecer Sol R5: a ficha de Bertolini (2011) omitia os valores da Tabela 31 (p. 91 impressa; PDF p. 94) e a divergencia 19% declarada x 42,9% calculada para o boro. Corrigido em ac067bce: valores transcritos, duas informacoes registradas sem escolha, sem tratar como balanco de massa fechado."
+   },
+   {
+    "id": "F12",
+    "status": "corrigido",
+    "descricao": "F02 do parecer Sol R5: envelhecimento ASTM G155 (equivalente a 1 ano) ausente da ficha de Bertolini (2011). Corrigido em ac067bce, com distincao fisico-mecanico x liberacao de contaminantes."
+   },
+   {
+    "id": "F13",
+    "status": "corrigido",
+    "descricao": "F03 do parecer Sol R5: a LEITURA chamava de certificada a edicao de Sumatra de julho de 2025, anterior ao lancamento do programa WBO (20/01/2026); reconhecimento institucional nao confirmado. Corrigido em ac067bce."
+   },
+   {
+    "id": "F14",
+    "status": "corrigido",
+    "descricao": "F04 do parecer Sol R5: alternancia 'sem preservante' x 'sem preservante declarado'. Uniformizado em ac067bce (estado da arte, quadro V03/V04, LEITURA §11, handoff)."
+   },
+   {
+    "id": "F15",
+    "status": "corrigido",
+    "descricao": "F05 do parecer Sol R5: denominador '35 fontes' lia-se como 35 obras; sao 35 objetos documentais (16 fichas + 19 PDFs). Nota de contagem acrescentada ao README em ac067bce."
    }
   ]
  }
