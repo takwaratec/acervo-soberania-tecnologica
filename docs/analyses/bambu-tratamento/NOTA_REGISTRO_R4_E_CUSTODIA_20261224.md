@@ -48,8 +48,9 @@ Os números não são digitados nesta nota: quem confere lê o JSON e reconta.
   na partição por `tipo_documental` do JSON;
 - as três gavetas irmãs (`bambu-tratamento-sustentavel`, `boro`, `cobre`) estão
   medidas no mesmo JSON, porque foram herdadas nesta frente (ato de 28/11);
-- após o handoff de 23/12 não houve mudança material na gaveta: o único commit da
-  frente depois de 20/12 é o próprio handoff.
+- entre 20/12 e 23/12 o único commit da frente é o próprio handoff; o commit de 24/12
+  não altera ficha nem estado documental — acrescenta só os arquivos deste registro
+  (medição, nota, instrumento e brief).
 
 ## 3. Custódia — caminhos declarados
 
@@ -78,8 +79,9 @@ apêndices e instrumentos) e o espelho das frentes em `governanca/frentes/`.
    (`tratamentos-bambu` e `boomes-bambu-20261219`); parte **não está** em nenhuma
    delas. São documentos das gavetas herdadas (`boro`, `cobre`, `fichas-normas`) cuja
    fonte está em outro lote do Drive ou só local. A lista nominal está no campo
-   `hash_fora_das_duas_pastas_lista` do JSON — **é pendência declarada, não defeito
-   deste registro**: só a varredura item a item dirá em qual pasta cada um está.
+   `hash_fora_das_duas_pastas_detalhe` do JSON, com a fonte declarada pela própria
+   ficha (campo `fonte_lida` / `pacote_fonte_privado`), sem conferência contra o Drive
+   nesta rodada — **é pendência declarada, não defeito deste registro**.
 3. **Documentos sem `hash_sha256` no front matter:** são instrumentos de pesquisa,
    índices, pareceres, acatamentos e as vinte normas oficiais cujo texto integral
    não foi custodiado por esta frente — a quebra por tipo está no JSON.
