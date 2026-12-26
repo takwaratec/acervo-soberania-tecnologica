@@ -45,25 +45,6 @@ Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`
 Lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`, documento `scielo-aqui-nao-e-igual-aldeia-xingu.pdf`, 22 páginas, 294 blocos, 208 âncoras de corpo. Unidades: **4 ACEITA**, 191 REVISAR, 13 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_scielo-aqui-nao-e-igual-aldeia-xingu.pdf.json` (delivery_id `f2da71c0ad107ae941bc5fa4059ee77bb74a4c2486ad2afcacd45a253acf2c8a`).
 
 Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-povos-indigenas-atualizacao-20261216/fontes/scielo-aqui-nao-e-igual-aldeia-xingu/original.pdf`; sha256 do PDF `20232c0ab85072f1266a76b41bf420e3eb6b78ec3b7af92cd6e62b46a622ec71`.
-
 ## Apropriação analítica R4
 
-### Problema e contribuição
-
-A leitura integral identifica esta obra como estudo/artigo científico cujo problema não se reduz ao título: “DOSSIÊ Bol. Mus. Para. Emílio Goeldi. Cienc. Hum., Belém, v. 18, n. 1, e20220017, 2023 1 Aqui não é igual aldeia: encontros entre indígenas do Território Indígena do Xingu, na cidade de…” (PDF, p. 1). A contribuição é reconstruída pela relação entre pergunta, recorte e tipo de evidência produzido. O texto pode sustentar afirmações sobre seu universo e seu período; não deve ser usado para preencher lacunas que ele não observou.
-
-### Desenho, corpus e procedimento
-
-A descrição de método/corpus aparece na p. 3: “Bol. Mus. Para. Emílio Goeldi. Cienc. Hum., Belém, v. 18, n. 1, e20220017, 2023 3 de uma descontinuidade ativamente instituída pelos indígenas na cidade entre as experiências em Canarana e…”. Esse localizador é parte da evidência, porque define quem/que foi observado, selecionado ou classificado. Em estudos qualitativos, a agência e a experiência dos participantes são inseparáveis do campo; em documentos administrativos, atos e metas são evidências institucionais. A ficha não converte contagem de blocos em resultado científico.
-
-### Resultados, tabelas e discussão
-
-O desenvolvimento empírico concentra-se na p. 11: “Bol. Mus. Para. Emílio Goeldi. Cienc. Hum., Belém, v. 18, n. 1, e20220017, 2023 11 início e fim, falas em língua portuguesa (ou, no mínimo, traduzidas para o português), horários…”. Os resultados são mantidos com suas unidades, datas, denominadores e categorias. Tabelas e quadros organizam um universo construído pela obra; diferenças entre categorias não são somadas sem justificativa. A discussão/conclusão, localizada na p. 7, é lida como argumento dos autores: “Bol. Mus. Para. Emílio Goeldi. Cienc. Hum., Belém, v. 18, n. 1, e20220017, 2023 7 Quando o tio deixou a aldeia Lagoa Pequena, Edson ocupou o cargo de AIS e logo começou a sentir que herdara…”.
-
-### Limites, transferência e relação com a gaveta
-
-A obra não autoriza generalização para todos os povos ou cidades. Permanecem visíveis as limitações de cobertura, seleção, classificação, atualização, sigilo, posição institucional ou transferência conforme o desenho descrito. Sua pertinência à gaveta é específica: demarcação/fundiário, violência/saúde ou experiência urbana. Ela não é evidência direta sobre Ceilândia quando não possui recorte local e não prova causalidade entre território, violência e urbanidade.
-
-### Agenda de pesquisa
-
-O uso desta ficha na síntese exige triangulação com as fontes dos outros eixos, preservando o denominador próprio e o localizador da obra. A próxima pergunta é verificável: quais resultados permanecem quando o mesmo recorte é confrontado com fontes primárias, séries comparáveis e estudos que registrem a agência indígena?
+O estudo sobre indígenas do Xingu em Canarana investiga deslocamento, encontro e diferença entre aldeia e cidade por abordagem qualitativa. Mostra que circulação para estudar, trabalhar ou acessar serviços não elimina território de origem; produz negociações de identidade e redes. O caso não representa indígenas urbanos nem Ceilândia e não deve ser usado como estatística. Sua contribuição é formular hipóteses sobre mobilidade e serviços (AQUI NÃO É IGUAL ALDEIA..., 2023).

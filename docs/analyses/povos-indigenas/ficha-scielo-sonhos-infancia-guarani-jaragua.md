@@ -45,25 +45,6 @@ Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`
 Lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`, documento `scielo-sonhos-infancia-guarani-jaragua.pdf`, 16 páginas, 230 blocos, 99 âncoras de corpo. Unidades: **2 ACEITA**, 73 REVISAR, 24 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_scielo-sonhos-infancia-guarani-jaragua.pdf.json` (delivery_id `33743fd38abd597e453094b185e73a718681e3e71880f42c929a8434af21ab73`).
 
 Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-povos-indigenas-atualizacao-20261216/fontes/scielo-sonhos-infancia-guarani-jaragua/original.pdf`; sha256 do PDF `5faaba396549721a9179431fafc489e0e5b98ee8e6153a9bf011849eae88d5dc`.
-
 ## Apropriação analítica R4
 
-### Problema e contribuição
-
-A leitura integral identifica esta obra como estudo/artigo científico cujo problema não se reduz ao título: “Sonhos e desejos da infância Guarani do Pico do Jaraguá, São Paulo Childhood dreams and wishes Guarani of Pico do Jaraguá, São Paulo Los sueños y los deseos de los niños Guarany de Pico do…” (PDF, p. 1). A contribuição é reconstruída pela relação entre pergunta, recorte e tipo de evidência produzido. O texto pode sustentar afirmações sobre seu universo e seu período; não deve ser usado para preencher lacunas que ele não observou.
-
-### Desenho, corpus e procedimento
-
-A descrição de método/corpus aparece na p. 2: “INTERAÇÕES, Campo Grande, MS, v. 17, n. 4, p. 781-796, out./dez. 2016. 782 Aline Villela de Mello Motta; Antonio Henrique Maia Lima ao Parque Estadual do Pico do Jaraguá, em São Paulo,…”. Esse localizador é parte da evidência, porque define quem/que foi observado, selecionado ou classificado. Em estudos qualitativos, a agência e a experiência dos participantes são inseparáveis do campo; em documentos administrativos, atos e metas são evidências institucionais. A ficha não converte contagem de blocos em resultado científico.
-
-### Resultados, tabelas e discussão
-
-O desenvolvimento empírico concentra-se na p. 13: “INTERAÇÕES, Campo Grande, MS, v. 17, n. 4, p. 781-796, out./dez. 2016. 793 Sonhos e desejos da infância Guarani do Pico do Jaraguá - São Paulo cidade, em 2013 havia 400 cães e gatos…”. Os resultados são mantidos com suas unidades, datas, denominadores e categorias. Tabelas e quadros organizam um universo construído pela obra; diferenças entre categorias não são somadas sem justificativa. A discussão/conclusão, localizada na p. 12, é lida como argumento dos autores: “INTERAÇÕES, Campo Grande, MS, v. 17, n. 4, p. 781-796, out./dez. 2016. 792 Aline Villela de Mello Motta; Antonio Henrique Maia Lima maneira geral, ao mesmo tempo em que mantêm a tradição da…”.
-
-### Limites, transferência e relação com a gaveta
-
-A obra não autoriza generalização para todos os povos ou cidades. Permanecem visíveis as limitações de cobertura, seleção, classificação, atualização, sigilo, posição institucional ou transferência conforme o desenho descrito. Sua pertinência à gaveta é específica: demarcação/fundiário, violência/saúde ou experiência urbana. Ela não é evidência direta sobre Ceilândia quando não possui recorte local e não prova causalidade entre território, violência e urbanidade.
-
-### Agenda de pesquisa
-
-O uso desta ficha na síntese exige triangulação com as fontes dos outros eixos, preservando o denominador próprio e o localizador da obra. A próxima pergunta é verificável: quais resultados permanecem quando o mesmo recorte é confrontado com fontes primárias, séries comparáveis e estudos que registrem a agência indígena?
+Motta e Lima escutam sonhos e desejos de crianças Guarani do Pico do Jaraguá. A infância aparece como lugar de produção de conhecimento, articulando imaginação, família, território e futuro. O estudo qualitativo não mede saúde mental, não representa crianças indígenas urbanas e não tem recorte de Ceilândia. Sua contribuição é preservar agência infantil e mostrar como a cidade e a memória Guarani são reelaboradas por crianças (MOTTA; LIMA, 2016).

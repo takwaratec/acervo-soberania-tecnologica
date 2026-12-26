@@ -39,25 +39,6 @@ Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-20261216-R1` como `10-ci
 Lote `LOTE-MTCC-POVOS-INDIGENAS-20261216-R1`, documento `10-cimi-2021.pdf`, 281 páginas, 10203 blocos, 4297 âncoras de corpo. Unidades: **29 ACEITA**, 2791 REVISAR, 1477 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_10-cimi-2021.pdf.json` (delivery_id `15e0db39d19def79448ad40fba6042957741cc4fd4cd1d48f6f4667ac1a59531`).
 
 Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-povos-indigenas-20261216/fontes/10-cimi-2021/original.pdf`; sha256 do PDF `69504c679ea24b91a7ce05455c9f83049cebb65f3ca4ec87d5969a4ff089d359`.
-
 ## Apropriação analítica R4
 
-### Problema e contribuição
-
-A leitura integral identifica esta obra como documento institucional cujo problema não se reduz ao título: “RELATÓRIO – Violência Contra os Povos Indígenas no Brasil – Dados de 2021 Cimi – Conselho Indigenista Missionário 7 CAPÍTULO I Violência Contra o Patrimônio 53 Omissão e morosidade na…” (PDF, p. 1). A contribuição é reconstruída pela relação entre pergunta, recorte e tipo de evidência produzido. O texto pode sustentar afirmações sobre seu universo e seu período; não deve ser usado para preencher lacunas que ele não observou.
-
-### Desenho, corpus e procedimento
-
-A descrição de método/corpus aparece na p. 8: “S U M Á R I O E X E C U T I V O Invasões de terras indígenas tiveram novo aumento em 2021, em contexto de violência e ofensiva contra direitos O ano de 2021 foi marcado pelo aprofundamento…”. Esse localizador é parte da evidência, porque define quem/que foi observado, selecionado ou classificado. Em documentos administrativos, atos, metas e registros são evidências institucionais; em pesquisas sociais, o alcance depende dos participantes, campo e procedimentos descritos. A ficha não converte contagem de blocos em resultado científico.
-
-### Resultados, tabelas e discussão
-
-O desenvolvimento empírico concentra-se na p. 4: “cimi.org.br PRESIDENTE Dom Roque Paloschi VICE-PRESIDENTE Lúcia Gianesini SECRETÁRIO EXECUTIVO Antônio Eduardo C. Oliveira SECRETÁRIO ADJUNTO Luis Ventura Fernández RELATÓRIO Violência…”. Os resultados são mantidos com suas unidades, datas, denominadores e categorias. Tabelas e quadros organizam um universo construído pela obra; diferenças entre categorias não são somadas sem justificativa. A discussão/conclusão, localizada na p. 13, é lida como argumento dos autores: “RELATÓRIO – Violência Contra os Povos Indígenas no Brasil – Dados de 2021 Cimi – Conselho Indigenista Missionário 13 dos Ministérios, em frente ao Palácio do Planalto, e o “7 de setembro”…”.
-
-### Limites e relação com a gaveta
-
-A obra não autoriza generalização para todos os povos ou cidades. Permanecem visíveis as limitações de cobertura, seleção, classificação, atualização, sigilo ou transferência conforme o desenho descrito. Sua pertinência à gaveta é específica: demarcação/fundiário, violência/saúde ou experiência urbana. Ela não é evidência direta sobre Ceilândia quando não possui recorte local e não prova causalidade entre território, violência e urbanidade.
-
-### Agenda de pesquisa
-
-O uso desta ficha na síntese exige triangulação com as fontes dos outros eixos, preservando o denominador próprio e o localizador da obra. A próxima pergunta é verificável: quais resultados permanecem quando o mesmo recorte é confrontado com fontes primárias, séries comparáveis e estudos que registrem a agência indígena?
+O relatório de 2021 separa mortalidade infantil, conflitos territoriais, violência pessoal e omissão. A indicação da fonte SIASI e da data de extração é metodologicamente decisiva: os números são sujeitos a qualificação. O texto também documenta como pandemia, invasões e desassistência se sobrepõem, sem transformar a sobreposição em causalidade estatística. É fonte para padrão e casos, não para estimar prevalência nacional ou condição de Ceilândia (CIMI, 2022).

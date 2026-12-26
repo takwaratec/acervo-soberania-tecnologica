@@ -45,25 +45,6 @@ Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`
 Lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`, documento `mpi-balanco-4-anos-cnpi-2026.pdf`, 5 páginas, 126 blocos, 78 âncoras de corpo. Unidades: **0 ACEITA**, 72 REVISAR, 6 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_mpi-balanco-4-anos-cnpi-2026.pdf.json` (delivery_id `af212d0fb21ba3f6f8ec7980ebd12afcd0a13ff86d38c586fe5f18473583476c`).
 
 Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-povos-indigenas-atualizacao-20261216/fontes/mpi-balanco-4-anos-cnpi-2026/original.pdf`; sha256 do PDF `2ef5cf16d0bd2cbd84f007bc8014eb3c2cdbd181525018b5b5b79c38d38b76e5`.
-
 ## Apropriação analítica R4
 
-### Problema e contribuição
-
-A leitura integral identifica esta obra como estudo/artigo científico cujo problema não se reduz ao título: “ > Acompanhe a Secom PR > Notícias > 2026 > 11 > Governo Federal apresenta balanço com avanços históricos na demarcação, proteção territorial e direitos indígenas POVOS IND´ÍGENAS Governo…” (PDF, p. 1). A contribuição é reconstruída pela relação entre pergunta, recorte e tipo de evidência produzido. O texto pode sustentar afirmações sobre seu universo e seu período; não deve ser usado para preencher lacunas que ele não observou.
-
-### Desenho, corpus e procedimento
-
-A descrição de método/corpus aparece na p. 2: “O Governo Federal apresentou um balanço da reconstrução das políticas indigenistas no Brasil e o cumprimento das metas estabelecidas na transição de governo durante a 8ª Reunião Ordinária…”. Esse localizador é parte da evidência, porque define quem/que foi observado, selecionado ou classificado. Em estudos qualitativos, a agência e a experiência dos participantes são inseparáveis do campo; em documentos administrativos, atos e metas são evidências institucionais. A ficha não converte contagem de blocos em resultado científico.
-
-### Resultados, tabelas e discussão
-
-O desenvolvimento empírico concentra-se na p. 1: “ > Acompanhe a Secom PR > Notícias > 2026 > 11 > Governo Federal apresenta balanço com avanços históricos na demarcação, proteção territorial e direitos indígenas POVOS IND´ÍGENAS Governo…”. Os resultados são mantidos com suas unidades, datas, denominadores e categorias. Tabelas e quadros organizam um universo construído pela obra; diferenças entre categorias não são somadas sem justificativa. A discussão/conclusão, localizada na p. 4, é lida como argumento dos autores: “Tags: Balanço de Gestão (2023–2026) Direitos Povos Indígenas Proteção territorial Compartilhe:      DEMAIS AÇÕES - O balanço destacou também o avanço no cumprimento da Convenção 169 da…”.
-
-### Limites, transferência e relação com a gaveta
-
-A obra não autoriza generalização para todos os povos ou cidades. Permanecem visíveis as limitações de cobertura, seleção, classificação, atualização, sigilo, posição institucional ou transferência conforme o desenho descrito. Sua pertinência à gaveta é específica: demarcação/fundiário, violência/saúde ou experiência urbana. Ela não é evidência direta sobre Ceilândia quando não possui recorte local e não prova causalidade entre território, violência e urbanidade.
-
-### Agenda de pesquisa
-
-O uso desta ficha na síntese exige triangulação com as fontes dos outros eixos, preservando o denominador próprio e o localizador da obra. A próxima pergunta é verificável: quais resultados permanecem quando o mesmo recorte é confrontado com fontes primárias, séries comparáveis e estudos que registrem a agência indígena?
+O balanço apresentado ao CNPI sintetiza quatro anos de gestão a partir de uma arena de participação e controle social. Registra prioridades, compromissos e entregas, mas não é avaliação independente de impacto. Números de reuniões, programas ou atos devem ser reconferidos na fonte de origem e separados da avaliação dos representantes indígenas. O documento contextualiza governança nacional; não produz evidência direta sobre Ceilândia (BRASIL, 2026).

@@ -87,7 +87,7 @@ Busca externa de 16/12/2026: 18 documentos novos custodiados em `_privado/govern
 
 ## Estado R4 da revisão científica
 
-- 43/43 fichas reabertas contra os PDFs custodiados e receberam seções analíticas de problema, desenho/corpus, resultados, discussão, limites e agenda; selos, hashes e extrações anteriores foram preservados.
+- 43/43 fichas reabertas contra os PDFs custodiados e receberam análise específica por obra, com remoção dos preenchimentos padronizados; selos, hashes e extrações anteriores foram preservados.
 - O aprofundamento não equivale a homologação: a auditoria independente deve verificar fidelidade aos PDFs, proporcionalidade da apropriação e correspondência entre citações e referências.
 - A lacuna direta sobre Ceilândia permanece declarada. A Codeplan/PDAD 2013 é candidata não custodiada nesta frente e não pode ser usada como retrato do Censo 2022.
 - O marco temporal permanece dependente de fontes jurídicas primárias atualizadas; a ficha analítica não substitui Constituição, STF, Lei 14.701/2023 ou atos posteriores.

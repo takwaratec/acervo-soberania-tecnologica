@@ -39,30 +39,10 @@ O sumário executivo descreve casos Avá-Guarani, Pataxó e Guarani Kaiowá (p. 
 ## Discussão, limites e agenda
 
 Os autores apresentam a violência como sistêmica e vinculada à insegurança territorial e à omissão pública. A curadoria pode usar essa chave interpretativa, mantendo a distinção entre registros, categorias do CIMI e hipótese causal. A cobertura depende dos registros disponíveis e dos procedimentos de cada tabela; subnotificação, diferenças de classificação e atualizações retrospectivas afetam comparações anuais. A agenda imediata é conferir edição por edição quais categorias são comparáveis e conservar o denominador específico de cada indicador.
-
 ## Apropriação analítica R4
 
-O relatório é uma compilação anual, não uma pesquisa amostral de vitimização. Sua pergunta efetiva é quais ocorrências chegaram ao sistema de documentação do CIMI em 2025 e como foram classificadas em violência contra a pessoa, contra o patrimônio e omissão pública. A unidade muda de tabela para tabela: terra ou reivindicação, caso de invasão, conflito, pessoa assassinada, suicídio ou omissão administrativa. Por isso, 1.443 terras/reivindicações, 1.276 registros patrimoniais, 258 assassinatos e 215 suicídios não formam um único universo nem podem ser somados.
+O relatório do CIMI para 2025 é documentação anual de violência, organizada por categorias próprias e por unidade federativa. Combina registros públicos, relatos de comunidades, organizações indígenas, imprensa e bases administrativas indicadas nas notas; não é amostra probabilística nem censo de vítimas.
 
-O procedimento combina registros das regionais do CIMI, do Setor de Documentação e, para violência contra a pessoa, informações de secretarias estaduais de saúde e da Sesai. O sumário de 2025 informa 897 terras/reivindicações pendentes de providência e 582 sem providência inicial; os 1.276 registros patrimoniais são distribuídos em 897 casos de omissão/morosidade, 169 conflitos territoriais e 210 invasões, exploração ilegal ou danos. O relatório preserva, assim, a conexão documental entre estoque fundiário e violência institucional, mas não identifica um efeito causal entre eles.
+Sua contribuição está na reconstrução contextual dos casos e na separação entre violência contra a pessoa, contra o patrimônio e por omissão do poder público. Assassinato, ameaça, invasão, desassistência, suicídio e mortalidade infantil têm unidades e fontes diferentes: os totais não devem ser somados. As notas das tabelas identificam extrações sujeitas a revisão, condição essencial para leitura responsável da série.
 
-A interpretação autoral apresenta a violência como sistêmica e vinculada à insegurança territorial e à omissão estatal. Essa é uma chave de leitura do CIMI, não resultado de um desenho causal. A comparação com 2024 e com as edições anteriores exige conferir definição, fonte e data de fechamento de cada série; registros podem ser atualizados retrospectivamente. A contribuição da edição é documental e política: organizar evidências dispersas e expor a continuidade de pendências, conflitos e mortes.
-
-As limitações são subnotificação, acesso desigual das regionais, mudanças de nomenclatura, diferença entre caso e pessoa e ausência de denominadores para taxas. O relatório não mede condições urbanas nem Ceilândia. A agenda é construir uma matriz ano–categoria–unidade, cotejar somente bases compatíveis e manter separadas as hipóteses sobre demarcação, violência e urbanidade.
-
-## O que a fonte sustenta
-
-- O medido no lote: **5372 blocos** no crivo, **3446 âncoras de corpo** (corpo 3446, fragmento 1431, legenda 1, nao_analisavel 249, numeracao 245).
-- As peças de leitura da gaveta citam esta fonte com página e conferem o que o texto afirma (ver `index.md` da gaveta).
-
-## Limites declarados
-
-- A contagem é textual, bloco a bloco; um dado pode tratar do tema sem usar a palavra.
-- Contagem de ocorrências não substitui a análise de seção; a peça que cita esta fonte registra o que foi efetivamente lido.
-- A página citada nas peças é a página do PDF, não a impressa quando as duas divergirem.
-
-## Registro do motor (MTCC R38)
-
-Lote `LOTE-MTCC-POVOS-INDIGENAS-20261216-R1`, documento `06-cimi-2025.pdf`, 253 páginas, 5372 blocos, 3446 âncoras de corpo. Unidades: **30 ACEITA**, 2336 REVISAR, 1080 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_06-cimi-2025.pdf.json` (delivery_id `b53e0da1b92d73bf197c5abf59ae519a86c5ed2365fdaca11121623a5d2b8df7`).
-
-Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-povos-indigenas-20261216/fontes/06-cimi-2025/original.pdf`; sha256 do PDF `2ac70272052e0b7fcd1dd870bc435cd2410f49ee6292584386dda5c8abc22c1d`.
+O relatório torna visível a conexão entre conflito territorial e falha de proteção, mas a ausência de registro não prova ausência de violência. Não oferece recorte específico de Ceilândia. Deve ser cruzado com IBGE, SIASI, FUNAI e estudos acadêmicos, preservando ano, denominador e fonte de cada quadro (CIMI, 2026).

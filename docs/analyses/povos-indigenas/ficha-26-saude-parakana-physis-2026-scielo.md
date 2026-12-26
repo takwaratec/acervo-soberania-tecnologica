@@ -39,25 +39,10 @@ Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-20261216-R1` como `26-sa
 Lote `LOTE-MTCC-POVOS-INDIGENAS-20261216-R1`, documento `26-saude-parakana-physis-2026-scielo.pdf`, 28 páginas, 270 blocos, 138 âncoras de corpo. Unidades: **14 ACEITA**, 112 REVISAR, 12 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_26-saude-parakana-physis-2026-scielo.pdf.json` (delivery_id `a3e32ca9e33ef46c78965175e0b947e157bae63d3b1eb3bdc9c2e2e2ab0f18da`).
 
 Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-povos-indigenas-20261216/fontes/26-saude-parakana-physis-2026-scielo/original.pdf`; sha256 do PDF `47cf05fe7670f125c7a46707b35434b0abe1bcd89f7edf7f1ee03b875d557e32`.
-
 ## Apropriação analítica R4
 
-### Problema e contribuição
+O artigo analisa a determinação social da saúde Parakanã em relação a grandes empreendimentos, violência territorial e resistência. É pesquisa documental qualitativa, retrospectiva e exploratória, baseada em 25 documentos oficiais e institucionais relativos ao povo; não é inquérito clínico.
 
-A leitura integral identifica esta obra como estudo/artigo científico cujo problema não se reduz ao título: “Physis, Rio de Janeiro, v. 36, n. 1, e360139, 2026 ARTIGO ORIGINAL | Página 1 de 28 Determinação social da saúde do povo Parakanã: grandes empreendimentos, violência territorial e…” (PDF, p. 1). A contribuição é reconstruída pela relação entre pergunta, recorte e tipo de evidência produzido. O texto pode sustentar afirmações sobre seu universo e seu período; não deve ser usado para preencher lacunas que ele não observou.
+O resultado é processual: estradas, hidrelétricas, reassentamentos, compensações e mudanças no território reorganizam alimentação, mobilidade, relações sociais e acesso ao cuidado. A resistência indígena aparece como prática política de proteção e continuidade, não como variável cultural externa. A obra articula determinação social e colonialidade para mostrar por que indicadores de saúde não podem ser separados da política territorial.
 
-### Desenho, corpus e procedimento
-
-A descrição de método/corpus aparece na p. 1: “Physis, Rio de Janeiro, v. 36, n. 1, e360139, 2026 ARTIGO ORIGINAL | Página 1 de 28 Determinação social da saúde do povo Parakanã: grandes empreendimentos, violência territorial e…”. Esse localizador é parte da evidência, porque define quem/que foi observado, selecionado ou classificado. Em estudos qualitativos, a agência e a experiência dos participantes são inseparáveis do campo; em documentos administrativos, atos e metas são evidências institucionais. A ficha não converte contagem de blocos em resultado científico.
-
-### Resultados, tabelas e discussão
-
-O desenvolvimento empírico concentra-se na p. 1: “Physis, Rio de Janeiro, v. 36, n. 1, e360139, 2026 ARTIGO ORIGINAL | Página 1 de 28 Determinação social da saúde do povo Parakanã: grandes empreendimentos, violência territorial e…”. Os resultados são mantidos com suas unidades, datas, denominadores e categorias. Tabelas e quadros organizam um universo construído pela obra; diferenças entre categorias não são somadas sem justificativa. A discussão/conclusão, localizada na p. 1, é lida como argumento dos autores: “Physis, Rio de Janeiro, v. 36, n. 1, e360139, 2026 ARTIGO ORIGINAL | Página 1 de 28 Determinação social da saúde do povo Parakanã: grandes empreendimentos, violência territorial e…”.
-
-### Limites, transferência e relação com a gaveta
-
-A obra não autoriza generalização para todos os povos ou cidades. Permanecem visíveis as limitações de cobertura, seleção, classificação, atualização, sigilo, posição institucional ou transferência conforme o desenho descrito. Sua pertinência à gaveta é específica: demarcação/fundiário, violência/saúde ou experiência urbana. Ela não é evidência direta sobre Ceilândia quando não possui recorte local e não prova causalidade entre território, violência e urbanidade.
-
-### Agenda de pesquisa
-
-O uso desta ficha na síntese exige triangulação com as fontes dos outros eixos, preservando o denominador próprio e o localizador da obra. A próxima pergunta é verificável: quais resultados permanecem quando o mesmo recorte é confrontado com fontes primárias, séries comparáveis e estudos que registrem a agência indígena?
+O recorte Parakanã e a dependência de documentos institucionais limitam transferência. Não há evidência direta para Ceilândia. A ficha deve preservar a especificidade do povo e conferir cada afirmação ao documento citado (TEIXEIRA et al., 2026).

@@ -44,25 +44,6 @@ Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`
 Lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`, documento `scielo-desacostumar-olhar-presenca-indigena-urbano.pdf`, 6 páginas, 109 blocos, 72 âncoras de corpo. Unidades: **2 ACEITA**, 57 REVISAR, 13 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_scielo-desacostumar-olhar-presenca-indigena-urbano.pdf.json` (delivery_id `ca1bd2263ee0d3fe2def03e0b6ac3f40b08fcb2c355e2d44b8602024fd5c5adb`).
 
 Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-povos-indigenas-atualizacao-20261216/fontes/scielo-desacostumar-olhar-presenca-indigena-urbano/original.pdf`; sha256 do PDF `9554bac8cf67aa0437ffc634e70040240c58d2db5beeb62af3f4c1d43d60fb5f`.
-
 ## Apropriação analítica R4
 
-### Problema e contribuição
-
-A leitura integral identifica esta obra como estudo/artigo científico cujo problema não se reduz ao título: “Stock, B. S. & Fonseca, T. M. G. (2013). Para desacostumar o olhar sobre a presença indígena no urbano. 282 PARA DESACOSTUMAR O OLHAR SOBRE A PRESENÇA INDÍGENA NO URBANO TO WEAN THE LOOK ON…” (PDF, p. 1). A contribuição é reconstruída pela relação entre pergunta, recorte e tipo de evidência produzido. O texto pode sustentar afirmações sobre seu universo e seu período; não deve ser usado para preencher lacunas que ele não observou.
-
-### Desenho, corpus e procedimento
-
-A descrição de método/corpus aparece na p. 2: “Psicologia & Sociedade, 25(2), 282-287. 283 Por outra via, nós, nesta escrita, com afecções, estranhamentos e impressões, fragmentos da atenção e escuta, na convivência e na pesquisa…”. Esse localizador é parte da evidência, porque define quem/que foi observado, selecionado ou classificado. Em estudos qualitativos, a agência e a experiência dos participantes são inseparáveis do campo; em documentos administrativos, atos e metas são evidências institucionais. A ficha não converte contagem de blocos em resultado científico.
-
-### Resultados, tabelas e discussão
-
-O desenvolvimento empírico concentra-se na p. 2: “Psicologia & Sociedade, 25(2), 282-287. 283 Por outra via, nós, nesta escrita, com afecções, estranhamentos e impressões, fragmentos da atenção e escuta, na convivência e na pesquisa…”. Os resultados são mantidos com suas unidades, datas, denominadores e categorias. Tabelas e quadros organizam um universo construído pela obra; diferenças entre categorias não são somadas sem justificativa. A discussão/conclusão, localizada na p. 5, é lida como argumento dos autores: “Stock, B. S. & Fonseca, T. M. G. (2013). Para desacostumar o olhar sobre a presença indígena no urbano. 286 los em suas demandas de saúde, estavam a nomadizar, escapando dos códigos…”.
-
-### Limites, transferência e relação com a gaveta
-
-A obra não autoriza generalização para todos os povos ou cidades. Permanecem visíveis as limitações de cobertura, seleção, classificação, atualização, sigilo, posição institucional ou transferência conforme o desenho descrito. Sua pertinência à gaveta é específica: demarcação/fundiário, violência/saúde ou experiência urbana. Ela não é evidência direta sobre Ceilândia quando não possui recorte local e não prova causalidade entre território, violência e urbanidade.
-
-### Agenda de pesquisa
-
-O uso desta ficha na síntese exige triangulação com as fontes dos outros eixos, preservando o denominador próprio e o localizador da obra. A próxima pergunta é verificável: quais resultados permanecem quando o mesmo recorte é confrontado com fontes primárias, séries comparáveis e estudos que registrem a agência indígena?
+Stock e Fonseca criticam o olhar que só reconhece indígenas em aldeias. O artigo é conceitual e qualitativo: mostra como categorias institucionais e imagens públicas tornam invisíveis trabalho, moradia, parentesco e mobilização na cidade. Não estima população nem trata Ceilândia; sua contribuição é explicar o mecanismo do apagamento e orientar a interpretação do Censo e de pesquisas locais (STOCK; FONSECA, 2013).

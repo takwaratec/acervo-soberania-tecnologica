@@ -45,25 +45,6 @@ Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`
 Lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`, documento `scielo-populacao-indigena-belem.pdf`, 15 páginas, 186 blocos, 144 âncoras de corpo. Unidades: **10 ACEITA**, 124 REVISAR, 10 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_scielo-populacao-indigena-belem.pdf.json` (delivery_id `f07026e335c5e5b6ff026477338d686c6f33ebea1a1ae1ec5f70a5308fced0db`).
 
 Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-povos-indigenas-atualizacao-20261216/fontes/scielo-populacao-indigena-belem/original.pdf`; sha256 do PDF `1484d5598b11b3be09220d8244a85ea82df1314fc7f98244d922813a20f77c42`.
-
 ## Apropriação analítica R4
 
-### Problema e contribuição
-
-A leitura integral identifica esta obra como estudo/artigo científico cujo problema não se reduz ao título: “Bol. Mus. Para. Emílio Goeldi. Cienc. Hum., Belém, v. 4, n. 2, p. 261-275, maio-ago. 2009 261 A população indígena da cidade de Belém, Pará: alguns modos de sociabilidade The indigenous…” (PDF, p. 1). A contribuição é reconstruída pela relação entre pergunta, recorte e tipo de evidência produzido. O texto pode sustentar afirmações sobre seu universo e seu período; não deve ser usado para preencher lacunas que ele não observou.
-
-### Desenho, corpus e procedimento
-
-A descrição de método/corpus aparece na p. 3: “Bol. Mus. Para. Emílio Goeldi. Cienc. Hum., Belém, v. 4, n. 2, p. 261-275, maio-ago. 2009 263 não se pode comprovar em qual bairro há maior ou menor presença indígena, pois não há uma…”. Esse localizador é parte da evidência, porque define quem/que foi observado, selecionado ou classificado. Em estudos qualitativos, a agência e a experiência dos participantes são inseparáveis do campo; em documentos administrativos, atos e metas são evidências institucionais. A ficha não converte contagem de blocos em resultado científico.
-
-### Resultados, tabelas e discussão
-
-O desenvolvimento empírico concentra-se na p. 1: “Bol. Mus. Para. Emílio Goeldi. Cienc. Hum., Belém, v. 4, n. 2, p. 261-275, maio-ago. 2009 261 A população indígena da cidade de Belém, Pará: alguns modos de sociabilidade The indigenous…”. Os resultados são mantidos com suas unidades, datas, denominadores e categorias. Tabelas e quadros organizam um universo construído pela obra; diferenças entre categorias não são somadas sem justificativa. A discussão/conclusão, localizada na p. 1, é lida como argumento dos autores: “Bol. Mus. Para. Emílio Goeldi. Cienc. Hum., Belém, v. 4, n. 2, p. 261-275, maio-ago. 2009 261 A população indígena da cidade de Belém, Pará: alguns modos de sociabilidade The indigenous…”.
-
-### Limites, transferência e relação com a gaveta
-
-A obra não autoriza generalização para todos os povos ou cidades. Permanecem visíveis as limitações de cobertura, seleção, classificação, atualização, sigilo, posição institucional ou transferência conforme o desenho descrito. Sua pertinência à gaveta é específica: demarcação/fundiário, violência/saúde ou experiência urbana. Ela não é evidência direta sobre Ceilândia quando não possui recorte local e não prova causalidade entre território, violência e urbanidade.
-
-### Agenda de pesquisa
-
-O uso desta ficha na síntese exige triangulação com as fontes dos outros eixos, preservando o denominador próprio e o localizador da obra. A próxima pergunta é verificável: quais resultados permanecem quando o mesmo recorte é confrontado com fontes primárias, séries comparáveis e estudos que registrem a agência indígena?
+Ponte investiga a população indígena de Belém e seus modos de sociabilidade, tratando a cidade como espaço de relações e pertencimento. A pesquisa qualitativa mostra que invisibilidade estatística e visibilidade social não coincidem: redes familiares, trabalho e associações sustentam presença indígena. O recorte não permite generalizar nem diagnostica Ceilândia; deve ser atualizado pelo Censo 2022 e por pesquisa local (PONTE, 2009).

@@ -45,25 +45,6 @@ Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`
 Lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`, documento `scielo-apropriacao-expropriacao-terras-indigenas-sp.pdf`, 21 páginas com texto (PDF de 22), 258 blocos, 140 âncoras de corpo. Unidades: **3 ACEITA**, 127 REVISAR, 10 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_scielo-apropriacao-expropriacao-terras-indigenas-sp.pdf.json` (delivery_id `293a4ec123a8e67888b9951a0c6f4a896d8f13b6c4bfcb39f1a27cde9044b9dd`).
 
 Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-povos-indigenas-atualizacao-20261216/fontes/scielo-apropriacao-expropriacao-terras-indigenas-sp/original.pdf`; sha256 do PDF `742cd1174eee390cd6d4ba0b216dfd987536eb5ca33c5055f1372165ca460069`.
-
 ## Apropriação analítica R4
 
-### Problema e contribuição
-
-A leitura integral identifica esta obra como estudo/artigo científico cujo problema não se reduz ao título: “Cad. Metrop., São Paulo, v. 24, n. 55, pp. 1075-1095, set/dez 2022 http://dx.doi.org/10.1590/2236-9996.2022-5510 Artigo publicado em Open Acess Creative Commons Atribution Apropriação e…” (PDF, p. 1). A contribuição é reconstruída pela relação entre pergunta, recorte e tipo de evidência produzido. O texto pode sustentar afirmações sobre seu universo e seu período; não deve ser usado para preencher lacunas que ele não observou.
-
-### Desenho, corpus e procedimento
-
-A descrição de método/corpus aparece na p. 2: “Robson Silva Oliveira, Valéria Regina Zanetti, Maria Aparecida Chaves Ribeiro Papali Cad. Metrop., São Paulo, v. 24, n. 55, pp. 1075-1095, set/dez 2022 1076 Introdução A cidade de São…”. Esse localizador é parte da evidência, porque define quem/que foi observado, selecionado ou classificado. Em estudos qualitativos, a agência e a experiência dos participantes são inseparáveis do campo; em documentos administrativos, atos e metas são evidências institucionais. A ficha não converte contagem de blocos em resultado científico.
-
-### Resultados, tabelas e discussão
-
-O desenvolvimento empírico concentra-se na p. 8: “Robson Silva Oliveira, Valéria Regina Zanetti, Maria Aparecida Chaves Ribeiro Papali Cad. Metrop., São Paulo, v. 24, n. 55, pp. 1075-1095, set/dez 2022 1082 E, após constatar as condições…”. Os resultados são mantidos com suas unidades, datas, denominadores e categorias. Tabelas e quadros organizam um universo construído pela obra; diferenças entre categorias não são somadas sem justificativa. A discussão/conclusão, localizada na p. 17, é lida como argumento dos autores: “Apropriação e expropriação das terras indígenas na cidade de São Paulo Cad. Metrop., São Paulo, v. 24, n. 55, pp. 1075-1095, set/dez 2022 1091 chácaras, loteamentos do lado de cima, aí foi…”.
-
-### Limites, transferência e relação com a gaveta
-
-A obra não autoriza generalização para todos os povos ou cidades. Permanecem visíveis as limitações de cobertura, seleção, classificação, atualização, sigilo, posição institucional ou transferência conforme o desenho descrito. Sua pertinência à gaveta é específica: demarcação/fundiário, violência/saúde ou experiência urbana. Ela não é evidência direta sobre Ceilândia quando não possui recorte local e não prova causalidade entre território, violência e urbanidade.
-
-### Agenda de pesquisa
-
-O uso desta ficha na síntese exige triangulação com as fontes dos outros eixos, preservando o denominador próprio e o localizador da obra. A próxima pergunta é verificável: quais resultados permanecem quando o mesmo recorte é confrontado com fontes primárias, séries comparáveis e estudos que registrem a agência indígena?
+O artigo reconstrói apropriação e expropriação de terras indígenas em São Paulo, ligando história urbana, direito e experiências Guarani. Mostra que a cidade produz apagamento por uso do solo, pressão imobiliária e reconhecimento seletivo, enquanto a resistência reinscreve presença e território. É estudo de caso, não medida da população paulistana ou brasileira. Sua contribuição é analítica e não deve ser transplantada a Ceilândia sem pesquisa própria (OLIVEIRA; ZANETTI; GOMES, 2022).

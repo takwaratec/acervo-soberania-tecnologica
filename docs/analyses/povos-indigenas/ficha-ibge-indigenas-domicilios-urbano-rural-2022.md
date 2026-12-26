@@ -46,25 +46,6 @@ Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`
 Lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`, documento `ibge-indigenas-domicilios-urbano-rural-2022.pdf`, 94 páginas, 1074 blocos, 176 âncoras de corpo. Unidades: **1 ACEITA**, 158 REVISAR, 17 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_ibge-indigenas-domicilios-urbano-rural-2022.pdf.json` (delivery_id `024d6ce035a9721ab30abf012d3893d6fe51524054540214a6644206159a32a9`).
 
 Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-povos-indigenas-atualizacao-20261216/fontes/ibge-indigenas-domicilios-urbano-rural-2022/original.pdf`; sha256 do PDF `643914168535f04c1815cfd8fb9c49b5561b22efb39ef23ccef3845e3b7e1c81`.
-
 ## Apropriação analítica R4
 
-### Problema e contribuição
-
-A leitura integral identifica esta obra como documento institucional cujo problema não se reduz ao título: “Indígenas: Principais características das pessoas e dos domicílios, por situação urbana ou rural do domicílio: Resultados do universo Características dos domicílios Questionário básico • De…” (PDF, p. 1). A contribuição é reconstruída pela relação entre pergunta, recorte e tipo de evidência produzido. O texto pode sustentar afirmações sobre seu universo e seu período; não deve ser usado para preencher lacunas que ele não observou.
-
-### Desenho, corpus e procedimento
-
-A descrição de método/corpus aparece na p. 64: “Localidades Indígenas O critério mínimo adotado indivíduos procurou garantir a confidencialidade das informações étnico-raciais, e, ao mesmo tempo, viabilizar a melhor identificação…”. Esse localizador é parte da evidência, porque define quem/que foi observado, selecionado ou classificado. Em estudos qualitativos, a agência e a experiência dos participantes são inseparáveis do campo; em documentos administrativos, atos e metas são evidências institucionais. A ficha não converte contagem de blocos em resultado científico.
-
-### Resultados, tabelas e discussão
-
-O desenvolvimento empírico concentra-se na p. 2: “Indígenas: Principais características das pessoas e dos domicílios, por situação urbana ou rural do domicílio: Resultados do universo”. Os resultados são mantidos com suas unidades, datas, denominadores e categorias. Tabelas e quadros organizam um universo construído pela obra; diferenças entre categorias não são somadas sem justificativa. A discussão/conclusão, localizada na p. 93, é lida como argumento dos autores: “Localidades Indígenas Formatos de acesso aos dados • Panorama Censo 2022 https://censo2022.ibge.gov.br/panorama/ • Publicação em PDF • Apêndices e tabelas de resultados”.
-
-### Limites, transferência e relação com a gaveta
-
-A obra não autoriza generalização para todos os povos ou cidades. Permanecem visíveis as limitações de cobertura, seleção, classificação, atualização, sigilo, posição institucional ou transferência conforme o desenho descrito. Sua pertinência à gaveta é específica: demarcação/fundiário, violência/saúde ou experiência urbana. Ela não é evidência direta sobre Ceilândia quando não possui recorte local e não prova causalidade entre território, violência e urbanidade.
-
-### Agenda de pesquisa
-
-O uso desta ficha na síntese exige triangulação com as fontes dos outros eixos, preservando o denominador próprio e o localizador da obra. A próxima pergunta é verificável: quais resultados permanecem quando o mesmo recorte é confrontado com fontes primárias, séries comparáveis e estudos que registrem a agência indígena?
+A publicação do IBGE detalha pessoas e domicílios indígenas segundo situação urbana ou rural, com indicadores de infraestrutura e composição domiciliar. Sua contribuição é materializar a categoria indígena urbana, mantendo a distinção entre urbano e fora de Terra Indígena. As tabelas não explicam trajetórias, discriminação ou adequação cultural dos serviços e não oferecem diagnóstico de Ceilândia sem tabulação específica. Cada indicador deve ser citado com seu denominador e recorte geográfico (IBGE, 2022).

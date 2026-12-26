@@ -39,25 +39,6 @@ Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-20261216-R1` como `21-de
 Lote `LOTE-MTCC-POVOS-INDIGENAS-20261216-R1`, documento `21-defesa-territorios-2022-scielo.pdf`, 24 páginas, 263 blocos, 119 âncoras de corpo. Unidades: **12 ACEITA**, 96 REVISAR, 11 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_21-defesa-territorios-2022-scielo.pdf.json` (delivery_id `aa644912762dcf7343e5cd28ef43e692a1707eead702030563b9a8ee5074db00`).
 
 Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-povos-indigenas-20261216/fontes/21-defesa-territorios-2022-scielo/original.pdf`; sha256 do PDF `c9012759fd2f7f27688f6063b776759d2085bf4b9d991ab33224b9b933f2abc4`.
-
 ## Apropriação analítica R4
 
-### Problema e contribuição
-
-A leitura integral identifica esta obra como estudo/artigo científico cujo problema não se reduz ao título: “Em defesa dos territórios indígenas no Brasil: direitos, demarcações e retomadas Resumo Nas últimas décadas, o Brasil vive numa encruzilhada civilizatória: a corrida por recursos naturais…” (PDF, p. 1). A contribuição é reconstruída pela relação entre pergunta, recorte e tipo de evidência produzido. O texto pode sustentar afirmações sobre seu universo e seu período; não deve ser usado para preencher lacunas que ele não observou.
-
-### Desenho, corpus e procedimento
-
-A descrição de método/corpus aparece na p. 10: “Sobre a situação fundiária atual das Terras Indígenas no Brasil, de acordo com Instituto Socioambiental (ISA, 2019), com base nos dados da Funai, em março de 2020, existem 723 terras em…”. Esse localizador é parte da evidência, porque define quem/que foi observado, selecionado ou classificado. Em estudos qualitativos, a agência e a experiência dos participantes são inseparáveis do campo; em documentos administrativos, atos e metas são evidências institucionais. A ficha não converte contagem de blocos em resultado científico.
-
-### Resultados, tabelas e discussão
-
-O desenvolvimento empírico concentra-se na p. 2: “Em defesa dos territórios indígenas no Brasil: direitos, demarcações e retomadas Resumo Nas últimas décadas, o Brasil vive numa encruzilhada civilizatória: a corrida por recursos naturais…”. Os resultados são mantidos com suas unidades, datas, denominadores e categorias. Tabelas e quadros organizam um universo construído pela obra; diferenças entre categorias não são somadas sem justificativa. A discussão/conclusão, localizada na p. 6, é lida como argumento dos autores: “elaboradas tabelas para analisar a estrutura fundiária do país e, a partir de dados coletados junto à Funai, também uma cartografia da situação fundiária das terras indígenas. Os resultados…”.
-
-### Limites, transferência e relação com a gaveta
-
-A obra não autoriza generalização para todos os povos ou cidades. Permanecem visíveis as limitações de cobertura, seleção, classificação, atualização, sigilo, posição institucional ou transferência conforme o desenho descrito. Sua pertinência à gaveta é específica: demarcação/fundiário, violência/saúde ou experiência urbana. Ela não é evidência direta sobre Ceilândia quando não possui recorte local e não prova causalidade entre território, violência e urbanidade.
-
-### Agenda de pesquisa
-
-O uso desta ficha na síntese exige triangulação com as fontes dos outros eixos, preservando o denominador próprio e o localizador da obra. A próxima pergunta é verificável: quais resultados permanecem quando o mesmo recorte é confrontado com fontes primárias, séries comparáveis e estudos que registrem a agência indígena?
+O artigo apresenta a defesa territorial como proteção de direitos, biodiversidade e modos de vida. Seu desenho jurídico e bibliográfico relaciona demarcação, retomadas e pressões econômicas, recusando a oposição entre conservação e presença indígena. A contribuição é normativa e socioambiental, não uma estimativa estatística: a obra qualifica mecanismos e conceitos, mas não mede todos os territórios nem trata Ceilândia. Deve ser triangulada com FUNAI, ISA e estudos de caso (SILVA; SANTANA, 2022).

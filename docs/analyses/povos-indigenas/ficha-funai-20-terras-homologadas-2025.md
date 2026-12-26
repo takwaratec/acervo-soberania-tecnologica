@@ -45,25 +45,6 @@ Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`
 Lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`, documento `funai-20-terras-homologadas-2025.pdf`, 5 páginas, 86 blocos, 33 âncoras de corpo. Unidades: **0 ACEITA**, 30 REVISAR, 3 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_funai-20-terras-homologadas-2025.pdf.json` (delivery_id `6a19c48971a5d8413a67513ae80624216187b2643b8326791e60886d1bd92bb9`).
 
 Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-povos-indigenas-atualizacao-20261216/fontes/funai-20-terras-homologadas-2025/original.pdf`; sha256 do PDF `b7b36a736a12c316430a9b95f8ab1531657a410986a5a0d0ec278366592043ae`.
-
 ## Apropriação analítica R4
 
-### Problema e contribuição
-
-A leitura integral identifica esta obra como documento institucional cujo problema não se reduz ao título: “Publicado em 18/11/2025 10:26 Modificado há um ano Compartilhe: Leitura por voz Fundação Nacional dos Povos Indígenas   Ministério dos Povos Indígenas Institucional  Órgãos do Governo…” (PDF, p. 1). A contribuição é reconstruída pela relação entre pergunta, recorte e tipo de evidência produzido. O texto pode sustentar afirmações sobre seu universo e seu período; não deve ser usado para preencher lacunas que ele não observou.
-
-### Desenho, corpus e procedimento
-
-A descrição de método/corpus aparece na p. 3: “A demarcação de terras indígenas é a principal atribuição da Funai e a mais importante política do Estado brasileiro para fortalecer as culturas, as tradições e as mais de 295 línguas…”. Esse localizador é parte da evidência, porque define quem/que foi observado, selecionado ou classificado. Em estudos qualitativos, a agência e a experiência dos participantes são inseparáveis do campo; em documentos administrativos, atos e metas são evidências institucionais. A ficha não converte contagem de blocos em resultado científico.
-
-### Resultados, tabelas e discussão
-
-O desenvolvimento empírico concentra-se na p. 3: “A demarcação de terras indígenas é a principal atribuição da Funai e a mais importante política do Estado brasileiro para fortalecer as culturas, as tradições e as mais de 295 línguas…”. Os resultados são mantidos com suas unidades, datas, denominadores e categorias. Tabelas e quadros organizam um universo construído pela obra; diferenças entre categorias não são somadas sem justificativa. A discussão/conclusão, localizada na p. 4, é lida como argumento dos autores: “Em estudo: fase na qual são realizados os estudos antropológicos, históricos, fundiários, cartográficos e ambientais, que fundamentam a identificação e a delimitação da área indígena.…”.
-
-### Limites, transferência e relação com a gaveta
-
-A obra não autoriza generalização para todos os povos ou cidades. Permanecem visíveis as limitações de cobertura, seleção, classificação, atualização, sigilo, posição institucional ou transferência conforme o desenho descrito. Sua pertinência à gaveta é específica: demarcação/fundiário, violência/saúde ou experiência urbana. Ela não é evidência direta sobre Ceilândia quando não possui recorte local e não prova causalidade entre território, violência e urbanidade.
-
-### Agenda de pesquisa
-
-O uso desta ficha na síntese exige triangulação com as fontes dos outros eixos, preservando o denominador próprio e o localizador da obra. A próxima pergunta é verificável: quais resultados permanecem quando o mesmo recorte é confrontado com fontes primárias, séries comparáveis e estudos que registrem a agência indígena?
+A notícia registra quatro homologações e o total de 20 terras homologadas no governo. Seu objeto é o ato administrativo e seu significado político, não o conjunto da demarcação. Homologar é etapa decisiva, mas não elimina automaticamente invasões, pendências registrais ou conflitos. Como comunicação institucional, a peça não avalia impacto independente nem trata Ceilândia; deve ser lida com os atos oficiais e as fases processuais (FUNAI, 2025).

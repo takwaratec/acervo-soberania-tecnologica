@@ -46,25 +46,6 @@ Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`
 Lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`, documento `mpi-relatorio-gestao-integrado-2025.pdf`, 84 páginas com texto (PDF de 85), 1764 blocos, 681 âncoras de corpo. Unidades: **1 ACEITA**, 595 REVISAR, 85 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_mpi-relatorio-gestao-integrado-2025.pdf.json` (delivery_id `5cf0e4f4f591cbe674dcfed50f21249e41f223d5a4c62aff7e5a60492f2e7636`).
 
 Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-povos-indigenas-atualizacao-20261216/fontes/mpi-relatorio-gestao-integrado-2025/original.pdf`; sha256 do PDF `bee4e05697bd978142ec6db77a6698a66f4193fcca5a3a89b6b65907f8e30ec9`.
-
 ## Apropriação analítica R4
 
-### Problema e contribuição
-
-A leitura integral identifica esta obra como estudo/artigo científico cujo problema não se reduz ao título: “MINISTÉRIO DOS POVOS INDÍGENAS RELATÓRIO DE GESTÃO INTEGRADO 2025” (PDF, p. 1). A contribuição é reconstruída pela relação entre pergunta, recorte e tipo de evidência produzido. O texto pode sustentar afirmações sobre seu universo e seu período; não deve ser usado para preencher lacunas que ele não observou.
-
-### Desenho, corpus e procedimento
-
-A descrição de método/corpus aparece na p. 24: “M I N I S T É R I O D O S P O V O S I N D Í G E N A S R E L A T Ó R I O D E G E S T Ã O I N T E G R A D O 2 0 2 5 24 ESTRATÉGIA E RESULTADOS DA GESTÃO CAPÍTULO 2 CAPÍTULO 2 O artigo 231 da…”. Esse localizador é parte da evidência, porque define quem/que foi observado, selecionado ou classificado. Em estudos qualitativos, a agência e a experiência dos participantes são inseparáveis do campo; em documentos administrativos, atos e metas são evidências institucionais. A ficha não converte contagem de blocos em resultado científico.
-
-### Resultados, tabelas e discussão
-
-O desenvolvimento empírico concentra-se na p. 3: “S U M Á R I O R E L A T Ó R I O D E G E S T Ã O I N T E G R A D O _ R G I M I N I S T É R I O D O S P O V O S I N D Í G E N A S CAPÍTULO 1 - VISÃO GERAL ORGANIZACIONAL 1.1 Identificação da…”. Os resultados são mantidos com suas unidades, datas, denominadores e categorias. Tabelas e quadros organizam um universo construído pela obra; diferenças entre categorias não são somadas sem justificativa. A discussão/conclusão, localizada na p. 11, é lida como argumento dos autores: “M I N I S T É R I O D O S P O V O S I N D Í G E N A S R E L A T Ó R I O D E G E S T Ã O I N T E G R A D O 2 0 2 5 11 VISÃO GERAL ORGANIZACIONAL CAPÍTULO 1 CAPÍTULO 1 1.5 MODELO DE NEGÓCIOS…”.
-
-### Limites, transferência e relação com a gaveta
-
-A obra não autoriza generalização para todos os povos ou cidades. Permanecem visíveis as limitações de cobertura, seleção, classificação, atualização, sigilo, posição institucional ou transferência conforme o desenho descrito. Sua pertinência à gaveta é específica: demarcação/fundiário, violência/saúde ou experiência urbana. Ela não é evidência direta sobre Ceilândia quando não possui recorte local e não prova causalidade entre território, violência e urbanidade.
-
-### Agenda de pesquisa
-
-O uso desta ficha na síntese exige triangulação com as fontes dos outros eixos, preservando o denominador próprio e o localizador da obra. A próxima pergunta é verificável: quais resultados permanecem quando o mesmo recorte é confrontado com fontes primárias, séries comparáveis e estudos que registrem a agência indígena?
+O relatório integrado 2025 organiza planejamento, governança, execução e resultados do MPI, permitindo ver a política indigenista como coordenação intersetorial. Indicadores de processo não são indicadores de impacto: entregas e pactuações não medem, sozinhas, segurança territorial ou qualidade do serviço. A agregação nacional e a posição institucional limitam a crítica independente. Não sustenta diagnóstico de Ceilândia (MPI, 2025).

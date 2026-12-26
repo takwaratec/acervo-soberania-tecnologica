@@ -45,25 +45,10 @@ Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`
 Lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`, documento `scielo-indigenas-urbanos-brasil-desafios.pdf`, 23 páginas, 536 blocos, 434 âncoras de corpo. Unidades: **9 ACEITA**, 404 REVISAR, 21 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_scielo-indigenas-urbanos-brasil-desafios.pdf.json` (delivery_id `3a73cad34d5e210974ad09197260f228216eabfeeb4732e31962b25b3c68e849`).
 
 Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-povos-indigenas-atualizacao-20261216/fontes/scielo-indigenas-urbanos-brasil-desafios/original.pdf`; sha256 do PDF `fef1ad66ddae0302f91ae883c4975a55cbdbf115b2b7f85837b7d0da59ac8e91`.
-
 ## Apropriação analítica R4
 
-### Problema e contribuição
+Silva et al. discutem indígenas urbanos por meio de revisão crítica de dados censitários, políticas públicas e perspectivas decoloniais. A questão é como reconhecer direitos quando a presença indígena ocorre fora de Terras oficialmente reconhecidas.
 
-A leitura integral identifica esta obra como estudo/artigo científico cujo problema não se reduz ao título: “2 Rev. Direito e Práx., Rio de Janeiro, Vol. 17, N.02, 2026, p. 01-23. Copyright © 2026 Ioná Gonçalves Santos Silva, Milton Ferreira da Silva Júnior, Júlio Gonçalves da Silva Júnior, Alex…” (PDF, p. 1). A contribuição é reconstruída pela relação entre pergunta, recorte e tipo de evidência produzido. O texto pode sustentar afirmações sobre seu universo e seu período; não deve ser usado para preencher lacunas que ele não observou.
+O texto combina o dado nacional de 2022 — mais da metade da população indígena em contexto urbano — com a crítica à política que associa indigenidade à aldeia. Saúde, educação, moradia, documentação e participação aparecem como problemas de reconhecimento institucional, não como simples déficit de adaptação dos sujeitos.
 
-### Desenho, corpus e procedimento
-
-A descrição de método/corpus aparece na p. 5: “5 Rev. Direito e Práx., Rio de Janeiro, Vol. 17, N.02, 2026, p. 01-23. Copyright © 2026 Ioná Gonçalves Santos Silva, Milton Ferreira da Silva Júnior, Júlio Gonçalves da Silva Júnior, Alex…”. Esse localizador é parte da evidência, porque define quem/que foi observado, selecionado ou classificado. Em estudos qualitativos, a agência e a experiência dos participantes são inseparáveis do campo; em documentos administrativos, atos e metas são evidências institucionais. A ficha não converte contagem de blocos em resultado científico.
-
-### Resultados, tabelas e discussão
-
-O desenvolvimento empírico concentra-se na p. 2: “2 Rev. Direito e Práx., Rio de Janeiro, Vol. 17, N.02, 2026, p. 01-23. Copyright © 2026 Ioná Gonçalves Santos Silva, Milton Ferreira da Silva Júnior, Júlio Gonçalves da Silva Júnior, Alex…”. Os resultados são mantidos com suas unidades, datas, denominadores e categorias. Tabelas e quadros organizam um universo construído pela obra; diferenças entre categorias não são somadas sem justificativa. A discussão/conclusão, localizada na p. 16, é lida como argumento dos autores: “16 Rev. Direito e Práx., Rio de Janeiro, Vol. 17, N.02, 2026, p. 01-23. Copyright © 2026 Ioná Gonçalves Santos Silva, Milton Ferreira da Silva Júnior, Júlio Gonçalves da Silva Júnior, Alex…”.
-
-### Limites, transferência e relação com a gaveta
-
-A obra não autoriza generalização para todos os povos ou cidades. Permanecem visíveis as limitações de cobertura, seleção, classificação, atualização, sigilo, posição institucional ou transferência conforme o desenho descrito. Sua pertinência à gaveta é específica: demarcação/fundiário, violência/saúde ou experiência urbana. Ela não é evidência direta sobre Ceilândia quando não possui recorte local e não prova causalidade entre território, violência e urbanidade.
-
-### Agenda de pesquisa
-
-O uso desta ficha na síntese exige triangulação com as fontes dos outros eixos, preservando o denominador próprio e o localizador da obra. A próxima pergunta é verificável: quais resultados permanecem quando o mesmo recorte é confrontado com fontes primárias, séries comparáveis e estudos que registrem a agência indígena?
+Como revisão e perspectiva, o artigo não substitui levantamento local e seus percentuais devem ser remetidos ao IBGE. Não há observação de Ceilândia. A ficha deve usar o argumento para orientar pesquisa participativa urbana, sem inventar um perfil local (SILVA et al., 2026).

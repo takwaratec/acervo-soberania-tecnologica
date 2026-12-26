@@ -59,25 +59,6 @@ O uso responsável exige cronologia primária do Tema 1031/RE 1.017.365, da Lei 
 Lote `LOTE-MTCC-POVOS-INDIGENAS-20261216-R1`, documento `27-marco-temporal-agronegocio-2024-scielo.pdf`, 22 páginas, 228 blocos, 130 âncoras de corpo. Unidades: **6 ACEITA**, 99 REVISAR, 25 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_27-marco-temporal-agronegocio-2024-scielo.pdf.json` (delivery_id `c16de5eb554e0646e145342aa517018c862d278d102fae601dba2f756241b965`).
 
 Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-povos-indigenas-20261216/fontes/27-marco-temporal-agronegocio-2024-scielo/original.pdf`; sha256 do PDF `9c8745ccdb90d8af90a6961d7237bf65f4fc17d9f14610c0ace63040374ea2d6`.
-
 ## Apropriação analítica R4
 
-### Problema e contribuição
-
-A leitura integral identifica esta obra como estudo/artigo científico cujo problema não se reduz ao título: “Serv. Soc. Soc., São Paulo, v. 147(3), e-6628418, 2024 1 ARTIGO DE TEMA LIVRE https://doi.org/10.1590/0101-6628.418 aUniversidade Estadual de Goiás (UEG), Anápolis/GO, Brasil. bUniversidade…” (PDF, p. 1). A contribuição é reconstruída pela relação entre pergunta, recorte e tipo de evidência produzido. O texto pode sustentar afirmações sobre seu universo e seu período; não deve ser usado para preencher lacunas que ele não observou.
-
-### Desenho, corpus e procedimento
-
-A descrição de método/corpus aparece na p. 3: “Serv. Soc. Soc., São Paulo, v. 147(3), e-6628418, 2024 3 Marco temporal inseparável da cosmologia e das práticas espirituais (Seeger; Castro, 1979), assumindo espaço de ser e de existir…”. Esse localizador é parte da evidência, porque define quem/que foi observado, selecionado ou classificado. Em estudos qualitativos, a agência e a experiência dos participantes são inseparáveis do campo; em documentos administrativos, atos e metas são evidências institucionais. A ficha não converte contagem de blocos em resultado científico.
-
-### Resultados, tabelas e discussão
-
-O desenvolvimento empírico concentra-se na p. 4: “Serv. Soc. Soc., São Paulo, v. 147(3), e-6628418, 2024 4 Portela, R.C.; Menezes Júnior, E.E.; Silva, S.D. presenciado ações e petições de julgados perante a corte internacional dos direitos…”. Os resultados são mantidos com suas unidades, datas, denominadores e categorias. Tabelas e quadros organizam um universo construído pela obra; diferenças entre categorias não são somadas sem justificativa. A discussão/conclusão, localizada na p. 5, é lida como argumento dos autores: “Serv. Soc. Soc., São Paulo, v. 147(3), e-6628418, 2024 5 Marco temporal as políticas de proteção ambiental. A hipótese da pesquisa é de que a efe- tivação do marco temporal como lei não…”.
-
-### Limites, transferência e relação com a gaveta
-
-A obra não autoriza generalização para todos os povos ou cidades. Permanecem visíveis as limitações de cobertura, seleção, classificação, atualização, sigilo, posição institucional ou transferência conforme o desenho descrito. Sua pertinência à gaveta é específica: demarcação/fundiário, violência/saúde ou experiência urbana. Ela não é evidência direta sobre Ceilândia quando não possui recorte local e não prova causalidade entre território, violência e urbanidade.
-
-### Agenda de pesquisa
-
-O uso desta ficha na síntese exige triangulação com as fontes dos outros eixos, preservando o denominador próprio e o localizador da obra. A próxima pergunta é verificável: quais resultados permanecem quando o mesmo recorte é confrontado com fontes primárias, séries comparáveis e estudos que registrem a agência indígena?
+Portela, Menezes Júnior e Silva interpretam o marco temporal como projeto político do agronegócio. Combinam revisão histórica, constitucional e bibliográfica com proposições legislativas e decisões judiciais. O argumento distingue direito originário de uma exigência de presença física em 5 de outubro de 1988 e mostra como expulsões anteriores podem ser convertidas em fundamento de negação. A posição é crítica e não mede o setor agropecuário nem resolve sozinha a situação jurídica posterior. Serve à controvérsia fundiária, não a Ceilândia (PORTELA; MENEZES JÚNIOR; SILVA, 2024).

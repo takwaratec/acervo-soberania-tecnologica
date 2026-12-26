@@ -39,25 +39,6 @@ Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-20261216-R1` como `14-ci
 Lote `LOTE-MTCC-POVOS-INDIGENAS-20261216-R1`, documento `14-cimi-2016.pdf`, 152 páginas, 5636 blocos, 2006 âncoras de corpo. Unidades: **19 ACEITA**, 1415 REVISAR, 572 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_14-cimi-2016.pdf.json` (delivery_id `5162f57385026b3e9e9f5c4c2aabc1ac34498443070d23c84a3cca28c1e8edfa`).
 
 Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-povos-indigenas-20261216/fontes/14-cimi-2016/original.pdf`; sha256 do PDF `7b37d537b78719fa82a346b8250de4d4d0f65433b03051f89dac4c5b5054d452`.
-
 ## Apropriação analítica R4
 
-### Problema e contribuição
-
-A leitura integral identifica esta obra como documento institucional cujo problema não se reduz ao título: “RELATÓRIO – Violência contra os povos indígenas no Brasil – Dados de 2016 Conselho Indigenista Missionário - Cimi 6 S U M Á R I O CAPÍTULO I Violência Contra o Patrimônio 43 Omissão e…” (PDF, p. 1). A contribuição é reconstruída pela relação entre pergunta, recorte e tipo de evidência produzido. O texto pode sustentar afirmações sobre seu universo e seu período; não deve ser usado para preencher lacunas que ele não observou.
-
-### Desenho, corpus e procedimento
-
-A descrição de método/corpus aparece na p. 17: “RELATÓRIO – Violência contra os povos indígenas no Brasil – Dados de 2016 Conselho Indigenista Missionário - Cimi 15 O Relatório Violência Contra os Povos Indígenas no Brasil relativo ao…”. Esse localizador é parte da evidência, porque define quem/que foi observado, selecionado ou classificado. Em documentos administrativos, atos, metas e registros são evidências institucionais; em pesquisas sociais, o alcance depende dos participantes, campo e procedimentos descritos. A ficha não converte contagem de blocos em resultado científico.
-
-### Resultados, tabelas e discussão
-
-O desenvolvimento empírico concentra-se na p. 6: “PRESIDENTE Dom Roque Paloschi www.cimi.org.br RELATÓRIO Violência contra os Povos Indígenas no Brasil – Dados de 2016 ISSN 1984-7645 COORDENAÇÃO DA PESQUISA Lúcia Helena Rangel PESQUISA E…”. Os resultados são mantidos com suas unidades, datas, denominadores e categorias. Tabelas e quadros organizam um universo construído pela obra; diferenças entre categorias não são somadas sem justificativa. A discussão/conclusão, localizada na p. 22, é lida como argumento dos autores: “RELATÓRIO – Violência contra os povos indígenas no Brasil – Dados de 2016 Conselho Indigenista Missionário - Cimi 20 que podem ser classificados na categoria dos “direitos fundamentais de…”.
-
-### Limites e relação com a gaveta
-
-A obra não autoriza generalização para todos os povos ou cidades. Permanecem visíveis as limitações de cobertura, seleção, classificação, atualização, sigilo ou transferência conforme o desenho descrito. Sua pertinência à gaveta é específica: demarcação/fundiário, violência/saúde ou experiência urbana. Ela não é evidência direta sobre Ceilândia quando não possui recorte local e não prova causalidade entre território, violência e urbanidade.
-
-### Agenda de pesquisa
-
-O uso desta ficha na síntese exige triangulação com as fontes dos outros eixos, preservando o denominador próprio e o localizador da obra. A próxima pergunta é verificável: quais resultados permanecem quando o mesmo recorte é confrontado com fontes primárias, séries comparáveis e estudos que registrem a agência indígena?
+O relatório de 2016 documenta conflitos fundiários, agressões e omissões com a arquitetura anual do CIMI. A leitura deve distinguir caso descrito, contagem estadual e fonte administrativa. A série é valiosa como memória histórica e como evidência de recorrência, mas não possui desenho probabilístico nem denominador de população exposta. Seu recorte é nacional; não autoriza afirmação sobre Ceilândia sem caso localizado (CIMI, 2017).

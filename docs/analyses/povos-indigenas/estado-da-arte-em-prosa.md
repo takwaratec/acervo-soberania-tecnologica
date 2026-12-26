@@ -10,7 +10,7 @@ responsavel_curadoria: Fabio Takwara
 publico_alvo: "quem decide política indigenista: o soberano, o Legislativo, os órgãos federais e quem pesquisa o tema"
 escopo: "o que a fonte mede sobre demarcação, violência e indígena urbano no Brasil; a distância entre o discurso de apoio e a efetivação de política"
 fonte_primaria: "43 documentos custodiados em dois lotes MTCC R38 (25 + 18), cada um com ficha e selo conferido"
-declaracao_ia: "produção assistida por inteligência artificial; os 43 PDFs custodiados foram reabertos por extração integral e os localizadores de fichas foram atualizados em 26 de dezembro de 2026; a avaliação independente de fidelidade, suficiência substantiva e homologação permanece humana"
+declaracao_ia: "produção assistida por inteligência artificial; os 43 PDFs custodiados e seus registros anteriores foram preservados; as fichas receberam revisão analítica específica por obra em 26 de dezembro de 2026; a avaliação independente de fidelidade, suficiência substantiva e homologação permanece humana"
 ---
 
 # A demarcação que não fecha e o indígena que a cidade não vê
@@ -59,7 +59,7 @@ A síntese que se pode fazer é esta: o indígena urbano deixa de ser invisível
 
 Esta peça não trata as 43 fontes como uma coleção de resumos equivalentes. O corpus combina estatísticas censitárias, atos e balanços administrativos, série documental de violência, artigos analíticos e estudos de caso urbanos. Cada tipo de obra conserva sua unidade: o Censo mede pessoas, domicílios e classificações territoriais; FUNAI e MPI registram fases, atos, metas e resultados administrativos; o CIMI registra ocorrências segundo categorias próprias; os artigos interpretam problemas delimitados e os estudos de caso descrevem experiências situadas. A síntese aproxima essas camadas sem somá-las como se fossem a mesma medida.
 
-As 43 fichas foram reabertas contra os PDFs custodiados nos dois lotes e receberam seções de problema, desenho/corpus, resultados, discussão, limites e agenda. Essa atualização melhora a suficiência e a rastreabilidade, mas não transforma a ficha em auditoria nem autoriza declarar que os desenhos são plenamente comparáveis. As fichas mantêm os hashes, selos e localizadores anteriores; nenhuma ausência de dado foi preenchida por inferência.
+As 43 fichas foram reabertas contra os PDFs custodiados nos dois lotes e receberam análise específica por obra: natureza do problema, desenho ou procedimento, contribuição, limites de transferência e relação com os três eixos. A revisão removeu os preenchimentos padronizados e os fragmentos de navegação que não explicavam o conteúdo. Ela melhora a suficiência e a rastreabilidade, mas não substitui auditoria independente nem autoriza declarar que os desenhos são plenamente comparáveis. Hashes, selos e localizadores anteriores foram preservados; nenhuma ausência de dado foi preenchida por inferência.
 
 No eixo fundiário, a lacuna jurídica continua explícita: o corpus analítico sobre marco temporal precisa ser lido junto de um pacote primário atualizado da Constituição, Tema 1031/RE 1.017.365, Lei 14.701/2023 e atos posteriores. No eixo da violência, as séries CIMI foram tratadas como registros de categorias variáveis, sem taxas e sem nexo causal não medido. No eixo urbano, a evidência cobre Censo, Brasília/Santuário dos Pajés, São Paulo/Jaraguá, Belém, Canarana, Amazonas e estudos correlatos; Ceilândia permanece sem fonte direta contemporânea custodiada. A referência Codeplan/PDAD de 2013 continua candidata e não é usada como retrato do Censo 2022.
 
