@@ -1,19 +1,19 @@
 ---
 tipo_documental: instrumento-de-pesquisa
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
 titulo: "Receipt — estado da arte unificado de bambu, plástico e biomateriais R3"
 data_revisao: 2026-12-26
 responsavel_curadoria: Fabio Takwara
-assistencia_documental: "agente de IA; revisão humana e auditoria independente incremental pendentes"
+assistencia_documental: "agente de IA; homologação soberana registrada no merge dc193f8330f3c741ec6e29ccab1427fa84af8c30; conferência independente incremental parcial"
 gaveta: bambu-plastico
 frente: BAMBU-PLASTICO
 ---
 
-# Receipt de execução R3
+# Receipt de encerramento documental R3
 
 ## Reconciliação
 
-Base remota atualizada: `origin/main = a376722`. PR #493 permanece aberto e foi tratado como linha de conteúdo candidata; PR #539 permanece aberto e seu commit `57daf7b` foi reaplicado em branch isolada. Nenhum PR foi mesclado automaticamente.
+O estado da arte R3 foi homologado por decisão soberana e incorporado à `main` pelo PR #540. O HEAD avaliado foi `0608782d96421a5d6059fd923676b6fa19a977b7`; o commit de merge remoto é `dc193f8330f3c741ec6e29ccab1427fa84af8c30`.
 
 ## Entregáveis
 
@@ -28,7 +28,7 @@ Base remota atualizada: `origin/main = a376722`. PR #493 permanece aberto e foi 
 
 ## Inventário preservado
 
-Foram preservados os 15 documentos do eixo Bamboo Ware/regulação, as cinco fichas R4 de biomateriais, os manifestos P2 e nanocelulose, o adendo EFSA/UE, os pareceres e selos existentes e o pacote de auditoria Sol R3 do PR #493. Todas as fichas continuam em `em-revisao-documental`; nenhuma aprovação foi promovida.
+Foram preservados os 15 documentos do eixo Bamboo Ware/regulação, as cinco fichas R4 de biomateriais, os manifestos P2 e nanocelulose, o adendo EFSA/UE, os pareceres e selos existentes e o pacote de auditoria Sol R3. A homologação incide sobre a síntese R3 e seus instrumentos; as 20 fichas individuais continuam em `em-revisao-documental`, sem homologação automática por extensão.
 
 ## Melhorias incorporadas nesta revisão terminal
 
@@ -38,9 +38,11 @@ A prosa foi reescrita para conduzir o leitor da exploração comercial da imagem
 
 O HTML foi regenerado no molde científico canônico R4, com abas acessíveis, navegação móvel rolável, impressão integral e tabela com `data-l` em todas as células. A custódia permanece reutilizada: abertura P2 17 arquivos/13 fontes; pacote privado 26 capturas; adendo +3, total histórico 29 capturas/18 fontes P2. Esses denominadores não foram confundidos com as 20 fichas.
 
-## Limites
+## Conferência independente incremental localizada
 
-Não houve novo download, extração, custódia ou auditoria de fonte válida. Huang et al. (2024) e as demais fontes pendentes continuam candidatas. A auditoria independente deve cobrir somente os arquivos novos e os trechos alterados, verificando fidelidade e suficiência separadamente.
+O resultado efetivo é **PARTIAL**. O parecer Teco R1 localizado registra aprovação com ressalvas da camada anterior e declara que não cobre as três fichas novas, a correlação nem o texto final. O pacote Sol R3 localizado contém instrumento, manifesto e resposta de hashes, mas não foi localizado um parecer independente incremental específico para os arquivos novos e os trechos terminais da síntese R3. Essa pendência é registrada sem repetir auditorias ou converter a ausência em PASS.
+
+Não houve novo download, extração, custódia ou auditoria de fonte válida. Huang et al. (2024) e as demais fontes pendentes continuam candidatas.
 
 ## Verificações desta rodada
 
@@ -48,5 +50,13 @@ Não houve novo download, extração, custódia ou auditoria de fonte válida. H
 - Conferência pontual dos trechos alterados: Markdown/HTML, números BfR/LGL/Liu, links locais e `git diff --check`.
 - Registro R4, 20 fichas, custódia, pareceres, referências, ressalvas e agenda foram preservados.
 - A ressalva instrumental dos PRs #534 e #535 permanece nos instrumentos: registro não substitui auditoria independente, revisão humana ou homologação.
+- Decisão soberana e commit de merge reconciliados no registro R4: `dc193f8330f3c741ec6e29ccab1427fa84af8c30`.
 
-**STOP antes do merge, homologação e publicação final.**
+## Encerramento
+
+**FRENTE:** BAMBU-PLASTICO
+**RESULT:** encerramento documental da síntese R3
+**PR:** #540
+**COMMIT:** `dc193f8330f3c741ec6e29ccab1427fa84af8c30`
+**HOMOLOGAÇÃO:** síntese R3 homologada por decisão soberana; 20 fichas individuais preservadas em `em-revisao-documental`
+**NEXT:** AGENDA-PROPOSITIVA-BAMBU-PLASTICO

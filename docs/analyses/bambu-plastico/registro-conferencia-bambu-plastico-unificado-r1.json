@@ -1,9 +1,12 @@
 {
   "schema": "TAKWARATEC_R4_REGISTRO_CONFERENCIA_INCREMENTAL_R1",
   "frente": "BAMBU-PLASTICO",
-  "estado": "candidato_a_auditoria_independente",
+  "estado": "encerrado_documentalmente_com_conferencia_incremental_partial",
   "data": "2026-12-26",
   "base_remota": "a3767222982f2c15862d8ef91c405b5a65e825d6",
+  "merge_commit": "dc193f8330f3c741ec6e29ccab1427fa84af8c30",
+  "decisao_soberana": "homologacao_da_sintese_r3_aprovada_e_incorporada_a_main",
+  "head_avaliado": "0608782d96421a5d6059fd923676b6fa19a977b7",
   "linhas_reconciliadas": ["PR #493", "PR #539"],
   "denominadores": {
     "fichas_bamboo_ware_regulacao": 15,
@@ -25,6 +28,18 @@
   ],
   "reuso_preservado": ["manifesto-custodia-nanocelulose-r1.json", "CUSTODIA_P2_20261223.md", "CUSTODIA_ADENDO_EFSA_UE_20261224.md", "AUDITORIA_SOL_BAMBU-PLASTICO_MANIFEST_R3_0bd8b7a7.json"],
   "ressalva_instrumental": "A conferência R4 mede fidelidade documental e suficiência da síntese; não substitui auditoria independente, revisão humana ou homologação. A ressalva instrumental registrada nos PRs #534 e #535 permanece vigente.",
+  "evidencia_conferencia_independente_incremental": {
+    "resultado": "PARTIAL",
+    "evidencias_localizadas": [
+      "docs/analyses/bambu-plastico/auditoria_interna_teco/PARECER_TECO_R1.md",
+      "docs/analyses/bambu-plastico/INSTRUMENTO_DE_AUDITORIA.md",
+      "docs/analyses/bambu-plastico/AUDITORIA_SOL_BAMBU-PLASTICO_MANIFEST_R3_0bd8b7a7.json",
+      "docs/analyses/bambu-plastico/AUDITORIA_SOL_BAMBU-PLASTICO_HASHES_RESPONSE_R3_0bd8b7a7.json"
+    ],
+    "resultado_efetivo": "Teco R1 aprovou com ressalvas a camada anterior e declarou não cobrir as três fichas novas, a correlação nem o texto final. O pacote Sol R3 localizado é instrumento, manifesto e resposta de hashes; não há parecer independente incremental final para o estado da arte R3 após as alterações terminais.",
+    "pendencia_objetiva": "Obter ou registrar parecer independente específico sobre os arquivos novos e trechos alterados da síntese R3, verificando fidelidade e suficiência separadamente.",
+    "nao_repetido": true
+  },
   "unidades_incrementais": [
     {"id":"R4-U01","afirmacao":"Bamboozling: 748 casos notificados; 644 encontrados no mercado e 104 rejeitados na fronteira; 580 dos 644 vendidos online.","evidencia":"ficha-ce-bamboozling-2022.md","localizador":"p. 2; extração ce-bamboozling-qandas-2022.txt","veredicto":"PASS_DOCUMENTAL"},
     {"id":"R4-U02","afirmacao":"BfR: cerca de um terço das peças Bamboo Ware excedeu limites; MFR convencional cerca de 15%; formaldeído chegou a 60 vezes o limite.","evidencia":"ficha-bfr-2026-faq-melamina-bambu.md","localizador":"p. 3","veredicto":"PASS_COM_LIMITAÇÃO"},
@@ -43,9 +58,9 @@
   ],
   "veredictos": {
     "custodia": "reutilizada",
-    "fidelidade": "pendente_de_auditoria_incremental",
-    "suficiencia": "pendente_de_auditoria_incremental",
-    "homologacao": "pendente"
+    "fidelidade": "PARTIAL — parecer independente incremental específico não localizado",
+    "suficiencia": "PARTIAL — parecer independente incremental específico não localizado",
+    "homologacao": "homologado_por_decisao_soberana_no_merge_dc193f8"
   },
-  "nota": "Registro não substitui a auditoria independente; delimita o material novo, alterado e reutilizado."
+  "nota": "Registro não substitui a auditoria independente. A síntese R3 foi homologada por decisão soberana e incorporada à main; as 20 fichas individuais permanecem em seus estados documentais anteriores."
 }

@@ -1,14 +1,14 @@
 ---
 tipo_documental: estado-da-arte
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
 titulo: "Bambu, plástico e biomateriais: estado da arte unificado R3"
 data_revisao: 2026-12-26
 responsavel_curadoria: Fabio Takwara
-assistencia_documental: "agente de IA; revisão humana e auditoria independente incremental pendentes"
+assistencia_documental: "agente de IA; homologação soberana registrada no merge dc193f8330f3c741ec6e29ccab1427fa84af8c30; conferência independente incremental parcial"
 gaveta: bambu-plastico
 frente: BAMBU-PLASTICO
 versao: 3
-declaracao_ia: "Síntese argumentativa R4 produzida a partir das fichas públicas já custodiadas; não homologada"
+declaracao_ia: "Síntese argumentativa R4 produzida a partir das fichas públicas já custodiadas; síntese homologada soberanamente, fichas individuais preservadas em seus estados"
 ---
 
 # Bambu, plástico e biomateriais — estado da arte unificado R3
