@@ -48,3 +48,5 @@ Fonte do binário: custódia local da frente, `_privado/governanca-operacional/m
 ## Apropriação analítica R4
 
 Ponte investiga a população indígena de Belém e seus modos de sociabilidade, tratando a cidade como espaço de relações e pertencimento. A pesquisa qualitativa mostra que invisibilidade estatística e visibilidade social não coincidem: redes familiares, trabalho e associações sustentam presença indígena. O recorte não permite generalizar nem diagnostica Ceilândia; deve ser atualizado pelo Censo 2022 e por pesquisa local (PONTE, 2009).
+
+O campo combinou levantamento bibliográfico e documental, observação direta em reuniões e eventos e entrevistas com formulários abertos e questionários; a autora registra a dificuldade de localizar indígenas por bairro e recorreu a espaços de encontro, UFPA e instituições. Essa escolha produz conhecimento sobre sociabilidade e organização, mas não uma amostra espacial representativa de Belém. A conclusão — políticas públicas pouco estendidas aos indígenas citadinos — é uma interpretação situada no período da pesquisa e precisa ser reconferida para o presente.

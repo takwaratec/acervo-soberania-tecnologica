@@ -48,3 +48,5 @@ Fonte do binário: custódia local da frente, `_privado/governanca-operacional/m
 ## Apropriação analítica R4
 
 Teixeira, Mainbourg e Brasil comparam a migração Sateré-Mawé em dois contextos urbanos amazônicos. A comparação qualitativa mostra que migração não é assimilação uniforme: redes, parentesco, trabalho e acesso a serviços variam conforme a cidade. O estudo é localizado e não representa todos os Sateré-Mawé ou Ceilândia. Sua força é manter os contextos distintos e evidenciar estratégias de reprodução social (TEIXEIRA; MAINBOURG; BRASIL, 2009).
+
+O artigo usa o Censo 2000 para localizar domicílios e seleciona migrantes Sateré-Mawé em cidades próximas à terra indígena e em Manaus; informa 998 pessoas recenseadas na população estudada e analisa 570 migrantes, dos quais quase 80% nasceram em terra indígena ou área rural próxima. A concentração de jovens — 71% com menos de 25 anos — e os motivos declarados de mudança ajudam a distinguir migração por estudo, trabalho e serviços de uma narrativa de abandono cultural. Esses números são do desenho e do período do artigo, não devem ser atualizados como se fossem Censo 2022.

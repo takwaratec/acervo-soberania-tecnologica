@@ -46,3 +46,5 @@ Soares, Costa e Valentim perguntam por que alguns territórios indígenas chegam
 O artigo desloca a explicação de uma causa isolada para combinações: conflito e falha institucional assumem efeitos distintos conforme o desenho de reconhecimento. A explicitação do universo e da codificação torna a comparação auditável e inclui casos que não foram judicializados.
 
 A codificação binária e a seleção dos 74 casos limitam generalização; QCA não prova causalidade histórica para todos os povos. O artigo não aborda Ceilândia, mas qualifica a relação entre demarcação, marco temporal e arena judicial (SOARES; COSTA; VALENTIM, 2026).
+
+O mérito metodológico está em manter também os 17 casos não judicializados como contraste e em testar configurações, em vez de selecionar apenas litígios famosos. Isso permite perguntar por que conflitos semelhantes não produzem sempre a mesma arena institucional. A ficha deve, porém, conferir no artigo a definição de cada condição e o limiar de codificação antes de transpor a fórmula para outro conjunto de terras; a QCA explica o conjunto analisado, não uma lei universal da judicialização.

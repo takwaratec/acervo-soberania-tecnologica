@@ -48,3 +48,5 @@ Fonte do binário: custódia local da frente, `_privado/governanca-operacional/m
 ## Apropriação analítica R4
 
 Motta e Lima escutam sonhos e desejos de crianças Guarani do Pico do Jaraguá. A infância aparece como lugar de produção de conhecimento, articulando imaginação, família, território e futuro. O estudo qualitativo não mede saúde mental, não representa crianças indígenas urbanas e não tem recorte de Ceilândia. Sua contribuição é preservar agência infantil e mostrar como a cidade e a memória Guarani são reelaboradas por crianças (MOTTA; LIMA, 2016).
+
+O material foi produzido em convívio etnográfico iniciado em 2006–2007, com desenhos livres e coloridos, músicas e conversas sobre futuro; o artigo lê as imagens sem reduzi-las a teste psicológico. Água, terra cultivável, mata e liberdade coexistem com casa, carro, televisão e computador. O resultado é uma ideia de bem-viver que não cabe na oposição tradicional/moderno: as crianças imaginam natureza e cidade em continuidade. A interpretação depende do vínculo de campo e da leitura autoral das imagens, portanto não deve ser convertida em preferência de todas as crianças Guarani.
