@@ -3,21 +3,23 @@
 ## Acesso e retomada
 
 1. Conecte ao Mac Ravi por ConnectBot usando a conta já autorizada, sem registrar credenciais em arquivos ou comandos persistentes.
-2. Execute `screen -ls` e reutilize a sessão nominal existente. Não crie uma screen duplicada para a mesma frente.
-3. Dentro da worktree preservada, confirme `git status --short --branch`, branch e ponto de retomada antes de qualquer escrita.
-4. Use `codex resume <ID_LOCAL>` somente quando o ID estiver no registro local da frente.
+2. A partir do terminal externo à screen, execute `screen -ls` e reutilize a sessão nominal existente. Não crie uma screen duplicada para a mesma frente.
+3. Retome a screen com `screen -d -r <screen-nominal>`; isso não é o mesmo que recuperar o histórico do Codex.
+4. Dentro da worktree preservada, confirme `pwd`, `git status --short --branch`, branch e ponto de retomada antes de iniciar o agente ou escrever.
+5. Use `codex resume <ID_LOCAL>` somente quando o ID estiver no registro local da frente.
 
 Exemplo sem valores sensíveis:
 
 ```sh
 ssh -t <usuario>@<mac-ravi> 'screen -ls'
-ssh -t <usuario>@<mac-ravi> 'cd <worktree> && git status --short --branch && screen -r <screen>'
+ssh -t <usuario>@<mac-ravi> 'screen -d -r <screen-nominal>'
+ssh -t <usuario>@<mac-ravi> 'cd <worktree> && pwd && git status --short --branch'
 codex resume <id-codex-local>
 ```
 
 ## Sem daemon e pós-reboot
 
-Sem daemon, a continuidade depende da screen preservada e do registro Codex existente. Após reboot: reconectar, listar screens, validar a worktree nativa e só depois retomar. Não iniciar processamento indiscriminado, não fazer logout, reset, merge ou exclusão.
+Se o ConnectBot já está dentro do Mac, não execute SSH adicional. Use `screen -d -r` a partir de um terminal externo à sessão. Sem daemon, a continuidade depende da screen preservada e do registro Codex existente. Após reboot: reconectar, listar screens, confirmar a worktree efetiva, usar `screen -d -r` quando ela existir e, separadamente, `codex resume <ID>` para o histórico. Não iniciar processamento indiscriminado, não fazer logout, reset, merge ou exclusão.
 
 ## Regime de execução
 
