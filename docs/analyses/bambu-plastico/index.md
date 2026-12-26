@@ -1,6 +1,6 @@
 ---
 tipo_documental: indice
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
 responsavel_curadoria: Fabio Takwara
 data_revisao: 2026-12-26
 gaveta: bambu-plastico
@@ -9,7 +9,7 @@ frente: BAMBU-PLASTICO
 
 # Plástico de bambu — o que o nome cobre
 
-## Estado da arte unificado R2
+## Estado da arte unificado R3
 
 O texto integrado desta gaveta está em [`estado-da-arte-bambu-plastico-unificado-r1.md`](estado-da-arte-bambu-plastico-unificado-r1.md), com [peça HTML de leitura](LEITURA_estado-da-arte-bambu-plastico-unificado-r1.html), [mapa integrado](mapa-evidencias-bambu-plastico-unificado-r1.md), [agenda única](agenda-pesquisa-bambu-plastico-unificada-r1.md), [quadro comparativo](QUADRO_COMPARATIVO_PLASTICO_BAMBU_PASSIVO_PU_20261224.csv), [registro incremental](registro-conferencia-bambu-plastico-unificado-r1.json) e [receipt](receipt-execucao-bambu-plastico-unificado-r1.md). O texto preserva as versões históricas e correlaciona, por referência, `BAMBU-PASSIVO-AMBIENTAL`, `BAMBU-TRATAMENTO`, `PU-VEGETAL` e `BAMBU-POLITICA`.
 
@@ -66,7 +66,7 @@ neutralização química demonstrada.**
 
 ## Vinte fichas diretas da síntese vigente
 
-As fichas abaixo são o denominador documental da síntese R2. As versões anteriores permanecem históricas: [`estado-da-arte-nanocelulose-embalagens-r1.md`](estado-da-arte-nanocelulose-embalagens-r1.md), [`CORRELACAO_CIENTIFICA_PASSIVO_PU_20261224.md`](CORRELACAO_CIENTIFICA_PASSIVO_PU_20261224.md) e [`LEITURA_almanake_artigo_20261224.html`](LEITURA_almanake_artigo_20261224.html). Nenhuma delas é sobrescrita pelo texto vigente.
+As fichas abaixo são o denominador documental da síntese R3. A síntese foi homologada soberanamente e incorporada à `main` no merge `dc193f8330f3c741ec6e29ccab1427fa84af8c30`; os estados documentais individuais das 20 fichas permanecem inalterados. As versões anteriores permanecem históricas: [`estado-da-arte-nanocelulose-embalagens-r1.md`](estado-da-arte-nanocelulose-embalagens-r1.md), [`CORRELACAO_CIENTIFICA_PASSIVO_PU_20261224.md`](CORRELACAO_CIENTIFICA_PASSIVO_PU_20261224.md) e [`LEITURA_almanake_artigo_20261224.html`](LEITURA_almanake_artigo_20261224.html). Nenhuma delas é sobrescrita pelo texto vigente.
 
 | eixo | fichas |
 |---|---|
