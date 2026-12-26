@@ -2,7 +2,7 @@
 tipo_documental: ficha-cientifica
 estado_documental: em-revisao-documental
 titulo: "IBGE, Censo Demográfico 2022 — Indígenas: primeiros resultados do universo"
-data_revisao: 2026-12-16
+data_revisao: 2026-12-26
 responsavel_curadoria: Fabio F. Resck
 gaveta: povos-indigenas
 frente: POVOS-INDIGENAS
@@ -14,14 +14,31 @@ fonte_primaria: "IBGE, Censo Demográfico 2022 — Indígenas: primeiros resulta
 pacote_privado: "mtcc-povos-indigenas-20261216"
 motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-POVOS-INDIGENAS-20261216-R1)"
 selo_documento: "SELO_01-ibge-censo2022-indigenas-liv102018.pdf.json"
-declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
+declaracao_ia: "produção assistida por inteligência artificial; leitura dirigida do PDF e conferência de identidade realizadas em 2026-12-26; homologação permanece humana"
 ---
 
 # IBGE, Censo Demográfico 2022 — Indígenas: primeiros resultados do universo
 
 ## O que a fonte é
 
-Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-20261216-R1` como `01-ibge-censo2022-indigenas-liv102018.pdf`: **197 páginas**, 6011876 bytes, sha256 `f3b394c21644e03a2e53895ec442cd606f65ed80615f9686dcb33c4eaac42672`, sem DOI registrado. É um dado oficial do IBGE sobre população indígena (local de domicílio, terras indígenas e fora delas).
+Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-20261216-R1` como `01-ibge-censo2022-indigenas-liv102018.pdf`: **197 páginas**, 6011876 bytes, sha256 `f3b394c21644e03a2e53895ec442cd606f65ed80615f9686dcb33c4eaac42672`, sem DOI registrado. É publicação estatística oficial sobre população indígena, domicílios e Terras Indígenas. A edição registra errata na p. 103 e data de referência na noite de 31 de julho para 1º de agosto de 2022 (pp. 3–6).
+
+## Pergunta, desenho e universo
+
+O objetivo é dimensionar a população indígena residente, sua distribuição dentro e fora das Terras Indígenas e os domicílios com moradores indígenas. A identificação parte do quesito de cor ou raça; nas Terras Indígenas, o Censo 2022 também utiliza o quesito “se considera indígena” para pessoas que não se declararam indígenas no quesito principal. O IBGE descreve adaptações da Base Territorial e agrupamentos de domicílios indígenas fora de Terras Indígenas (pp. 4–7 e notas técnicas).
+
+“Fora de Terra Indígena”, “urbano” e “território indígena urbano” são recortes diferentes. A comparação com 2010 deve usar as Terras Indígenas diretamente comparáveis e os apêndices de alteração da base territorial; não se pode ler toda variação como crescimento ou deslocamento.
+
+## Resultados e localizadores
+
+- Para 2010, a publicação registra **896.917 pessoas indígenas**, **305 etnias** e **274 línguas** no recorte então divulgado para Terras Indígenas (pp. 6–7).
+- A discussão metodológica registra que os indígenas residentes em áreas urbanas correspondem a cerca de **52%** do total captado no recorte apresentado; essa cifra deve permanecer vinculada ao quadro e ao método, não ser usada como taxa universal sem qualificação.
+- A errata da p. 103 corrige o percentual regional da população fora de Terras Indígenas: Sudeste **82,56%**, Nordeste **75,43%** e Norte **57,99%** nesse recorte.
+- O volume separa população, Terras Indígenas e domicílios. Indicadores de domicílios — moradores indígenas, proporções e médias — não equivalem, por si, a qualidade de vida ou acesso a políticas públicas.
+
+## Interpretação, limites e agenda
+
+O Censo fornece o denominador oficial mais amplo para discutir presença indígena urbana e população fora de Terras Indígenas. Não identifica automaticamente pertencimento comunitário, trajetória de deslocamento, segurança da posse ou participação política. Algumas Terras Indígenas têm dados limitados por sigilo estatístico; áreas urbanas densas exigiram estratégias específicas de identificação. A comparação final deve conferir os quadros citados e separar cobertura estatística de condições efetivamente observadas.
 
 ## O que a fonte sustenta
 

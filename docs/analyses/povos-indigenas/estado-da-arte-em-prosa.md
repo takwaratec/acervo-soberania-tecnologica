@@ -4,13 +4,13 @@ titulo: "A demarcação que não fecha e o indígena que a cidade não vê"
 gaveta: povos-indigenas
 frente: POVOS-INDIGENAS
 versao: 1
-data_revisao: 2026-12-17
+data_revisao: 2026-12-26
 estado_documental: em-revisao-documental
 responsavel_curadoria: Fabio Takwara
 publico_alvo: "quem decide política indigenista: o soberano, o Legislativo, os órgãos federais e quem pesquisa o tema"
 escopo: "o que a fonte mede sobre demarcação, violência e indígena urbano no Brasil; a distância entre o discurso de apoio e a efetivação de política"
 fonte_primaria: "43 documentos custodiados em dois lotes MTCC R38 (25 + 18), cada um com ficha e selo conferido"
-declaracao_ia: "produção assistida por inteligência artificial; os números citados foram conferidos nas fontes custodiadas em 16 e 17 de dezembro de 2026"
+declaracao_ia: "produção assistida por inteligência artificial; as fichas IBGE Censo 2022 e CIMI 2025 receberam leitura dirigida e conferência de identidade em 26 de dezembro de 2026; a conferência integral do corpus e a homologação permanecem humanas"
 ---
 
 # A demarcação que não fecha e o indígena que a cidade não vê
