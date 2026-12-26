@@ -17,13 +17,13 @@ declaracao_ia: "Síntese argumentativa R4 produzida a partir das fichas pública
 
 Este texto consolida, em uma única leitura, três linhas que foram abertas em momentos diferentes: a pesquisa sobre *bamboo ware* vendido como «plástico de bambu»; a pesquisa de polpa, celulose, CNF, CNC e LCNF; e a correlação com passivo ambiental e PU vegetal. Ele preserva a autoria curatorial de Fabio Takwara, mas não transforma hipótese em resultado experimental.
 
-Os denominadores são documentais. A gaveta BAMBU-PLASTICO reúne 15 fichas do eixo Bamboo Ware, regulação e mercado e cinco fichas do eixo de biomateriais. As 15 primeiras incluem 12 fichas do lote P2 e três fichas do adendo EFSA/UE; as cinco últimas são Borges (2018), Zhang (2020), Lin (2022), Casalini (2023) e Zhang (2024). As fontes integrais e seus hashes permanecem nos manifestos de [`CUSTODIA_P2_20261223.md`](CUSTODIA_P2_20261223.md), [`CUSTODIA_ADENDO_EFSA_UE_20261224.md`](CUSTODIA_ADENDO_EFSA_UE_20261224.md) e [`manifesto-custodia-nanocelulose-r1.json`](manifesto-custodia-nanocelulose-r1.json). Fontes apenas candidatas continuam candidatas; nenhum resumo foi usado como evidência integral.
+O corpus reúne 20 fichas: 15 sobre Bamboo Ware, regulação e mercado e cinco sobre papel, celulose, nanocelulose e filmes. As fontes candidatas continuam separadas das evidências integrais; nenhum resumo substitui a leitura da fonte primária.
 
-Em cada seção, a evidência é apresentada com seu localizador; a interpretação articula resultados de pesquisas diferentes; a hipótese é explicitamente proposta como agenda, sem ser confundida com resultado experimental. A síntese mantém a revisão humana como etapa necessária e conserva as versões históricas, os pareceres e as ressalvas nos instrumentos documentais correspondentes.
+Em cada seção, a evidência é apresentada com seu localizador; a interpretação articula resultados de pesquisas diferentes; a hipótese é explicitamente proposta como agenda, sem ser confundida com resultado experimental. A síntese mantém a revisão humana como etapa necessária e conserva as versões históricas e as ressalvas nos instrumentos documentais correspondentes.
 
 ## 1. Genealogia do chamado plástico de bambu
 
-O nome «plástico de bambu» nasceu de uma operação de linguagem que aproxima uma carga vegetal de um material cuja matriz continua sendo uma resina sintética. As fichas de BfR, Comissão Europeia, FSA UK, LGL Bayern, AESAN e FCM registram o objeto de mesa como uma mistura de resina melamina-formaldeído (MFR) e pó ou fibra de bambu. O bambu dá aparência, volume e narrativa de naturalidade; não converte a matriz em polímero de bambu nem elimina a química da resina ([`ficha-bfr-2026-faq-melamina-bambu.md`](ficha-bfr-2026-faq-melamina-bambu.md), p. 2; [`ficha-fsa-uk-2024-bambu-plastico.md`](ficha-fsa-uk-2024-bambu-plastico.md)).
+O nome «plástico de bambu» nasceu de uma operação de linguagem que aproxima uma carga vegetal de um material cuja matriz continua sendo uma resina sintética. O Bundesinstitut für Risikobewertung (BfR, Instituto Federal Alemão de Avaliação de Risco), a Comissão Europeia, a FSA UK, o LGL Bayern, a AESAN e o grupo FCM registram o objeto de mesa como uma mistura de resina melamina-formaldeído (MFR) e pó ou fibra de bambu. O bambu dá aparência, volume e narrativa de naturalidade; não converte a matriz em polímero de bambu nem elimina a química da resina ([`ficha-bfr-2026-faq-melamina-bambu.md`](ficha-bfr-2026-faq-melamina-bambu.md), p. 2; [`ficha-fsa-uk-2024-bambu-plastico.md`](ficha-fsa-uk-2024-bambu-plastico.md)).
 
 A ação europeia «Bamboozling» registrou **748 casos notificados** em 21 países durante um ano. O balanço distribui esses casos em **644 produtos encontrados no mercado da UE** e **104 mercadorias rejeitadas na fronteira**; dentro dos 644 produtos de mercado, **580 eram vendidos, às vezes exclusivamente, pela internet**. Portanto, 644/104 são destinos de fiscalização e 580 é um subconjunto dos 644, não três categorias aditivas nem «medidas de mercado» independentes ([`ficha-ce-bamboozling-2022.md`](ficha-ce-bamboozling-2022.md), p. 2). Essa precisão numérica importa porque a genealogia comercial combina uma materialidade híbrida com alegações que deslocam a atenção para a planta. A crítica não recai sobre a presença de bambu em qualquer material; recai sobre tratar carga vegetal, resina, uso, migração e destino como se fossem uma única propriedade.
 
@@ -49,7 +49,7 @@ Para celulose e nanocelulose, a alegação muda de natureza. Uma folha de papel 
 
 ## 4. Migração química, evidências e regulação
 
-No Brasil, a RDC 56/2012 registra **LME(T) de 15 mg/kg para formaldeído na p. 13** e **LME de 2,5 mg/kg para melamina na p. 18** ([`ficha-anvisa-rdc-56-2012.md`](ficha-anvisa-rdc-56-2012.md)). O parecer Teco apontou p. 14 e p. 19 ao contar a extração; a nota de acatamento mediu novamente o PDF e a extração 1-based e manteve p. 13/p. 18. O Q&A da Anvisa reproduz a resposta Q76 na p. 41, enquanto a passagem da p. 40 é outro contexto ([`ficha-anvisa-qa-materiais-contato-2020.md`](ficha-anvisa-qa-materiais-contato-2020.md), p. 41; [`NOTA_TECO_R1_ACATAMENTO.md`](NOTA_TECO_R1_ACATAMENTO.md)). A RDC 589/2021 altera atos anteriores, mas não nomeia bambu. Isso não equivale a uma autorização de carga vegetal.
+No Brasil, a RDC 56/2012 registra **LME(T) de 15 mg/kg para formaldeído na p. 13** e **LME de 2,5 mg/kg para melamina na p. 18** ([`ficha-anvisa-rdc-56-2012.md`](ficha-anvisa-rdc-56-2012.md)). A leitura paginada do PDF e da extração 1-based mantém esses localizadores. O Q&A da Anvisa reproduz a resposta Q76 na p. 41, enquanto a passagem da p. 40 é outro contexto ([`ficha-anvisa-qa-materiais-contato-2020.md`](ficha-anvisa-qa-materiais-contato-2020.md), p. 41; [`NOTA_TECO_R1_ACATAMENTO.md`](NOTA_TECO_R1_ACATAMENTO.md)). A RDC 589/2021 altera atos anteriores, mas não nomeia bambu. Isso não equivale a uma autorização de carga vegetal.
 
 Na União Europeia, a nota do grupo FCM de 2020 registrou que não havia base legal para farinha de bambu como aditivo, e a AESAN tratou plásticos com carga vegetal não autorizada como não conformes ([`ficha-fcm-wg-note-2020-bambu.md`](ficha-fcm-wg-note-2020-bambu.md), p. 3; [`ficha-aesan-2021-plasticos-bambu.md`](ficha-aesan-2021-plasticos-bambu.md)). A atualização posterior precisa ser incorporada: a EFSA 2019 concluiu que a informação não sustentava a autorização de «wood flour and fibres, untreated» (FCM 96), rejeitou a presunção de inércia da madeira e exigiu avaliação caso a caso por espécie, origem, processamento e compatibilização, com migração comparativa com e sem o aditivo ([`ficha-efsa-2019-fcm96.md`](ficha-efsa-2019-fcm96.md), Abstract, Introduction 1.1 e Assessment 3.1). O Regulamento (UE) 2023/1442 revogou FCM 96 e FCM 121; o Regulamento (UE) 2025/2240 manteve medidas transitórias específicas para pedidos de madeira não tratada, sem criar autorização para bambu ([`ficha-ue-2023-1442-revogacao-fcm96.md`](ficha-ue-2023-1442-revogacao-fcm96.md), Considerando 3 e Anexo; [`ficha-ue-2025-2240-transicao-fcm96.md`](ficha-ue-2025-2240-transicao-fcm96.md), pp. 1–2).
 
@@ -105,7 +105,7 @@ O quadro comparativo [`QUADRO_COMPARATIVO_PLASTICO_BAMBU_PASSIVO_PU_20261224.csv
 
 Resíduo limpo de colmo, fibra, parênquima ou broto deve ser identificado por espécie, parte, idade, lote, umidade e origem antes de qualquer rota. A corrente que passou por preservante, cola, pintura, laminação, resina, contato com efluente ou origem desconhecida não pode ser reclassificada como matéria-prima limpa apenas porque contém celulose.
 
-O capítulo [`capitulo-segregacao-residuos-r2.md`](capitulo-segregacao-residuos-r2.md) distingue resíduo pré-tratamento, resíduo de broto e correntes potencialmente contaminadas. Depois de NaOH, H₂O₂, HCl, H₂SO₄, ácido maleico, branqueamento ou compatibilização, a corrente pós-tratamento requer balanço de massa, neutralização, efluente, reagente residual e destino próprios. «Biomassa» não é categoria suficiente para fechar risco. A contagem histórica da custódia também permanece separada: abertura P2 = 17 arquivos/13 fontes; pacote privado P2 = 26 capturas, 15 fontes P2 e 7 capturas de aprofundamento; adendo = +3 capturas, total histórico de 29 capturas/18 fontes P2. Esses números não são o denominador das 20 fichas da síntese.
+O capítulo [`capitulo-segregacao-residuos-r2.md`](capitulo-segregacao-residuos-r2.md) distingue resíduo pré-tratamento, resíduo de broto e correntes potencialmente contaminadas. Depois de NaOH, H₂O₂, HCl, H₂SO₄, ácido maleico, branqueamento ou compatibilização, a corrente pós-tratamento requer balanço de massa, neutralização, efluente, reagente residual e destino próprios. «Biomassa» não é categoria suficiente para fechar risco. O corpus científico da síntese é composto pelas 20 fichas listadas no índice; a documentação de origem e integridade das fontes permanece nos instrumentos documentais da gaveta.
 
 ## 10. Passivo ambiental e encapsulamento em PU vegetal
 
@@ -113,7 +113,7 @@ As fichas de Bertolini (2011/2014), Zaia (2015) e Lopes (2021), na gaveta [`BAMB
 
 O PU vegetal é uma família de formulações, não uma substância única. Napolitano (2024), na gaveta [`PU-VEGETAL`](../pu-vegetal/), registra, no PU de mamona, **+261% no módulo compressivo e +373% na resistência após 30 dias a 100% de umidade relativa**, enquanto anéis de bambu perdem até **78%** em módulo e resistência; o painel também perde carga máxima ([`../pu-vegetal/napolitano-2024-paineis-sanduiche-bambu-pu-mamona-umidade.md`](../pu-vegetal/napolitano-2024-paineis-sanduiche-bambu-pu-mamona-umidade.md), pp. 4, 6–7). Isso não resolve intemperismo, ciclos de umidade, UV, fogo, fragmentação ou fim de vida.
 
-A hipótese propositiva de Fabio Takwara é estudar se aparas ou partículas de bambu quimicamente preservado podem ser estabilizadas em um componente construtivo não alimentar de PU vegetal. Nenhum estudo custodiado testou essa combinação ou mediu a lixiviação do preservante encapsulado. O encapsulamento pode reduzir a liberação em uma condição experimental; não significa destruição, neutralização ou eliminação do contaminante.
+A hipótese propositiva de Fabio Takwara é estudar se aparas ou partículas de bambu quimicamente preservado podem ser estabilizadas em um componente construtivo não alimentar de PU vegetal. Nenhum estudo do corpus testou essa combinação ou mediu a lixiviação do preservante encapsulado. O encapsulamento pode reduzir a liberação em uma condição experimental; não significa destruição, neutralização ou eliminação do contaminante.
 
 ## 11. Viabilidade tecnológica, econômica e socioambiental
 
@@ -125,15 +125,11 @@ O estado da arte não sustenta, hoje, as frases «substitui PE/PP», «é plást
 
 ## 12. Agenda propositiva de pesquisa
 
-1. **Huang et al. (2024) permanece prioridade.** Obter o integral e os suplementos por acesso autorizado, lê-los integralmente e não usar o resumo como evidência.
-2. **Harmonizar matéria-prima.** Comparar broto, colmo, fibra, parênquima, cavaco e aparas em base seca, com identidade, idade, composição, cinzas, lignina, hemicelulose e rendimento.
-3. **Definir funções de embalagem.** Ensaiar papel, filme passivo, filme ativo, bandeja e saco em unidades funcionais separadas, com PE/PP e papel comercial como controles.
-4. **Medir desempenho.** Incluir gramatura, espessura, tração, rasgo, perfuração, resistência úmida, WVTR, OTR, selagem, aderência e estabilidade.
-5. **Fechar segurança.** Medir migração por área/massa, simulante, tempo, temperatura e analito; incluir ativos, sulfatos, metais, formaldeído, melamina, ácido maleico e resíduos de processo conforme a formulação.
-6. **Separar ativo de matriz.** Controlar NFC sem óleo, óleo sem NFC, matriz de bambu e matriz comercial; medir liberação, sensorial, microbiologia e vida útil.
-7. **Medir processo e escala.** Registrar kWh/kg, água/kg, reagentes, recuperação, efluente, rendimento, produtividade e variabilidade por lote.
-8. **Testar o passivo em PU apenas fora de alimento.** Lixiviação, emissão, envelhecimento, fogo, fragmentação, exposição ocupacional e fim de vida devem preceder qualquer alegação de estabilização.
-9. **Reconciliar regulação por uso.** Atualizar o quadro brasileiro e europeu sem importar FCM para construção; registrar referências candidatas e decisões humanas.
+Huang et al. (2024) permanece a prioridade: o artigo integral e os suplementos devem ser obtidos por acesso autorizado, lidos integralmente e mantidos separados de qualquer resumo. A matéria-prima precisa ser harmonizada entre broto, colmo, fibra, parênquima, cavaco e aparas, em base seca e com identidade, idade, composição, cinzas, lignina, hemicelulose e rendimento. Essa base permitirá comparar papel, filme passivo, filme ativo, bandeja e saco em unidades funcionais próprias, usando PE, PP e papel comercial como controles.
+
+Cada função deve ser medida por gramatura, espessura, tração, rasgo, perfuração, resistência úmida, WVTR, OTR, selagem, aderência e estabilidade. A segurança exige migração por área ou massa, simulante, tempo, temperatura e analito, incluindo ativos, metais, formaldeído, melamina, ácido maleico e resíduos de processo conforme a formulação. Filmes ativos precisam separar matriz e agente: NFC sem óleo, óleo sem NFC, matriz de bambu e matriz comercial devem ser controles para liberação, sensorial, microbiologia e vida útil.
+
+A passagem do laboratório para a escala requer balanço de kWh/kg, água/kg, reagentes, recuperação, efluente, rendimento, produtividade e variabilidade por lote. Resíduo preservado só deve ser estudado em PU vegetal fora de contato com alimento, com ensaios de lixiviação, emissão, envelhecimento, fogo, fragmentação, exposição ocupacional e fim de vida antes de qualquer alegação de estabilização. A regulação deve ser atualizada por uso, sem transportar automaticamente o regime de materiais em contato com alimentos para a construção, mantendo fontes candidatas e decisões humanas claramente separadas.
 
 ## Conclusão
 
@@ -145,6 +141,39 @@ O mesmo princípio vale para o passivo. Resíduo limpo pré-tratamento pode ser 
 
 O próximo avanço é, portanto, simultaneamente científico e territorial: comparar funções reais, medir desempenho e exposição, recuperar processos e manter separadas as correntes limpas das correntes contaminadas. É nessa disciplina que o bambu deixa de ser apenas uma imagem ambiental e pode se tornar base de uma cadeia produtiva tecnicamente soberana.
 
-## Referências de trabalho
+## Referências bibliográficas
 
-As referências primárias e as fichas correspondentes estão no [`index.md`](index.md), no [`mapa-evidencias-bambu-plastico-unificado-r1.md`](mapa-evidencias-bambu-plastico-unificado-r1.md) e nos manifestos de custódia. As referências ainda candidatas permanecem listadas na agenda unificada; não foram promovidas a evidência integral.
+As entradas abaixo seguem a forma autor-entidade, ano, título e localizador da ficha correspondente. A ficha preserva o localizador primário, a extração e as limitações de cada fonte.
+
+### Fichas da gaveta BAMBU-PLASTICO
+
+1. BUNDESINSTITUT FÜR RISIKOBEWERTUNG. *Bamboo ware é plástico com carga vegetal*. 2026. [Ficha documental](ficha-bfr-2026-faq-melamina-bambu.md).
+2. COMISSÃO EUROPEIA. *A ação Bamboo-zling*. 2022. [Ficha documental](ficha-ce-bamboozling-2022.md).
+3. GRUPO DE PERITOS FCM DA UNIÃO EUROPEIA. *Não existe base legal para farinha de bambu como aditivo em plástico*. 2020. [Ficha documental](ficha-fcm-wg-note-2020-bambu.md).
+4. LIU, et al. *Melamina migrada de louças de bambu, melamina e palha de trigo*. 2024. *Toxics*, 12. [Ficha documental](ficha-liu-2024-toxics-melamina.md).
+5. AGÊNCIA NACIONAL DE VIGILÂNCIA SANITÁRIA. *RDC nº 589, de 20 de dezembro de 2021*. Brasília, 2021. [Ficha documental](ficha-anvisa-rdc-589-2021.md).
+6. AGÊNCIA NACIONAL DE VIGILÂNCIA SANITÁRIA. *RDC nº 56, de 16 de novembro de 2012*. Brasília, 2012. [Ficha documental](ficha-anvisa-rdc-56-2012.md).
+7. AGÊNCIA NACIONAL DE VIGILÂNCIA SANITÁRIA. *Perguntas e respostas sobre materiais em contato com alimentos*. 5. ed. Brasília, 2020. [Ficha documental](ficha-anvisa-qa-materiais-contato-2020.md).
+8. CHINA. *GB 18580-2025: limite de emissão de formaldeído de painéis à base de madeira*. 2025. [Ficha documental](ficha-gb-18580-2025.md).
+9. LGL BAYERN. *Artigos de bambu com migração de formaldeído*. 2018. [Ficha documental](ficha-lgl-bayern-2018-bambu.md).
+10. COMEX STAT. *Importação e exportação em quatro NCM de mesa e cozinha*. 2020–2025. [Ficha documental](ficha-comex-4ncm-2020-2025.md).
+11. AESAN. *Objetos plásticos em contato com alimento com bambu ou fibra vegetal não autorizada*. 2021. [Ficha documental](ficha-aesan-2021-plasticos-bambu.md).
+12. FOOD STANDARDS AGENCY. *Compósitos plásticos de bambu*. Reino Unido, 2024. [Ficha documental](ficha-fsa-uk-2024-bambu-plastico.md).
+13. EFSA. *Wood flour and fibres, untreated (FCM 96)*. 2019. [Ficha documental](ficha-efsa-2019-fcm96.md).
+14. UNIÃO EUROPEIA. *Regulamento (UE) 2023/1442*. 2023. [Ficha documental](ficha-ue-2023-1442-revogacao-fcm96.md).
+15. UNIÃO EUROPEIA. *Regulamento (UE) 2025/2240*. 2025. [Ficha documental](ficha-ue-2025-2240-transicao-fcm96.md).
+16. BORGES, Colodette; GOMES. *Polpa kraft de Bambusa vulgaris para papel sackraft*. 2018. [Ficha documental](ficha-borges-2018-papel-sackraft.md).
+17. ZHANG, Xiaofeng et al. *Nanofibrilas de fibras e parênquima de bambu*. 2020. [Ficha documental](ficha-zhang-2020-nanofibrilas-bambu.md).
+18. LIN, Tong et al. *NFC e CNC de subprodutos de processamento de broto de bambu*. 2022. [Ficha documental](ficha-lin-2022-nanocelulose-residuo-broto.md).
+19. CASALINI, Sara et al. *Filmes de nanocelulose com óleos essenciais em embalagens de framboesa*. 2023. [Ficha documental](ficha-casalini-2023-embalagem-ativa-framboesa.md).
+20. ZHANG, Xiaofeng et al. *LCNF de tecidos fibroso e parenquimático do bambu e filmes*. 2024. [Ficha documental](ficha-zhang-2024-lcnf-filmes.md).
+
+### Referências correlatas
+
+21. BERTOLINI. *Resíduo de Pinus tratado com CCB em chapas de partículas com PU de mamona*. 2011. [Ficha correlata](../bambu-passivo-ambiental/ficha-bertolini-2011-ccb-pinus-particulas.md).
+22. BERTOLINI et al. *Painéis com rejeito de Pinus tratado com CCA e adesivo de mamona*. 2014. [Ficha correlata](../bambu-passivo-ambiental/ficha-bertolini-2014-cca-pinus-paineis.md).
+23. ZAIA et al. *Painéis de resíduo de bambu com lâminas e PU de mamona*. 2015. [Ficha correlata](../bambu-passivo-ambiental/ficha-zaia-2015-bambu-particulas-laminas.md).
+24. LOPES et al. *Compósito de fibra residual de bambu e PU de mamona comparado a OSB*. 2021. [Ficha correlata](../bambu-passivo-ambiental/ficha-lopes-2021-fibra-residuo-osb.md).
+25. NAPOLITANO et al. *Moisture ageing effects on the mechanical performance of eco-friendly sandwich panels made of aluminium skins, bamboo ring core and bio-based adhesives*. 2024. DOI: 10.1016/j.bamboo.2024.100115. [Ficha correlata](../pu-vegetal/napolitano-2024-paineis-sanduiche-bambu-pu-mamona-umidade.md).
+
+As referências ainda candidatas permanecem na agenda e não foram promovidas a evidência integral.

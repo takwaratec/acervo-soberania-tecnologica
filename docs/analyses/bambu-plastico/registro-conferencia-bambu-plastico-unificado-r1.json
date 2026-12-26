@@ -56,6 +56,34 @@
     {"id":"R4-U13","afirmacao":"A síntese separa madeira Pinus tratada com CCB/CCA, bambu sem preservante declarado e hipótese bambu preservado + PU vegetal.","evidencia":"QUADRO_COMPARATIVO_PLASTICO_BAMBU_PASSIVO_PU_20261224.csv","localizador":"linhas de materiais tratados, não tratados e hipótese","veredicto":"PASS_DOCUMENTAL"},
     {"id":"R4-U14","afirmacao":"Custódia histórica: abertura P2 17 arquivos/13 fontes; pacote privado 26 capturas; adendo +3, total histórico 29 capturas/18 fontes P2. Esse denominador é separado das 20 fichas.","evidencia":"CUSTODIA_P2_20261223.md; CUSTODIA_ADENDO_EFSA_UE_20261224.md; index.md","localizador":"sumários de custódia","veredicto":"PASS_DOCUMENTAL"}
   ],
+  "fichas_individuais": {
+    "decisao": "submeter_individualmente_a_decisao_soberana",
+    "homologacao_automatica": false,
+    "estado_documental_preservado": "em-revisao-documental",
+    "cobertura": "20 fichas listadas no índice; fidelidade e suficiência documental preparadas para decisão, com ressalva de conferência independente incremental PARTIAL",
+    "fichas": [
+      {"arquivo":"ficha-bfr-2026-faq-melamina-bambu.md","situacao":"apta_a_decisao_soberana_com_ressalva"},
+      {"arquivo":"ficha-ce-bamboozling-2022.md","situacao":"apta_a_decisao_soberana_com_ressalva"},
+      {"arquivo":"ficha-fcm-wg-note-2020-bambu.md","situacao":"apta_a_decisao_soberana_com_ressalva"},
+      {"arquivo":"ficha-liu-2024-toxics-melamina.md","situacao":"apta_a_decisao_soberana_com_ressalva"},
+      {"arquivo":"ficha-anvisa-rdc-589-2021.md","situacao":"apta_a_decisao_soberana_com_ressalva"},
+      {"arquivo":"ficha-anvisa-rdc-56-2012.md","situacao":"apta_a_decisao_soberana_com_ressalva"},
+      {"arquivo":"ficha-anvisa-qa-materiais-contato-2020.md","situacao":"apta_a_decisao_soberana_com_ressalva"},
+      {"arquivo":"ficha-gb-18580-2025.md","situacao":"apta_a_decisao_soberana_com_ressalva"},
+      {"arquivo":"ficha-lgl-bayern-2018-bambu.md","situacao":"apta_a_decisao_soberana_com_ressalva"},
+      {"arquivo":"ficha-comex-4ncm-2020-2025.md","situacao":"apta_a_decisao_soberana_com_ressalva"},
+      {"arquivo":"ficha-aesan-2021-plasticos-bambu.md","situacao":"apta_a_decisao_soberana_com_ressalva"},
+      {"arquivo":"ficha-fsa-uk-2024-bambu-plastico.md","situacao":"apta_a_decisao_soberana_com_ressalva"},
+      {"arquivo":"ficha-efsa-2019-fcm96.md","situacao":"apta_a_decisao_soberana_com_ressalva"},
+      {"arquivo":"ficha-ue-2023-1442-revogacao-fcm96.md","situacao":"apta_a_decisao_soberana_com_ressalva"},
+      {"arquivo":"ficha-ue-2025-2240-transicao-fcm96.md","situacao":"apta_a_decisao_soberana_com_ressalva"},
+      {"arquivo":"ficha-borges-2018-papel-sackraft.md","situacao":"apta_a_decisao_soberana_com_ressalva"},
+      {"arquivo":"ficha-zhang-2020-nanofibrilas-bambu.md","situacao":"apta_a_decisao_soberana_com_ressalva"},
+      {"arquivo":"ficha-lin-2022-nanocelulose-residuo-broto.md","situacao":"apta_a_decisao_soberana_com_ressalva"},
+      {"arquivo":"ficha-casalini-2023-embalagem-ativa-framboesa.md","situacao":"apta_a_decisao_soberana_com_ressalva"},
+      {"arquivo":"ficha-zhang-2024-lcnf-filmes.md","situacao":"apta_a_decisao_soberana_com_ressalva"}
+    ]
+  },
   "veredictos": {
     "custodia": "reutilizada",
     "fidelidade": "PARTIAL — parecer independente incremental específico não localizado",

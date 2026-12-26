@@ -1,7 +1,7 @@
 ---
 tipo_documental: instrumento-de-pesquisa
 estado_documental: homologado-documentalmente
-titulo: "Receipt — estado da arte unificado de bambu, plástico e biomateriais R3"
+titulo: "Receipt — homologação integral preparada da gaveta bambu, plástico e biomateriais R4"
 data_revisao: 2026-12-26
 responsavel_curadoria: Fabio Takwara
 assistencia_documental: "agente de IA; homologação soberana registrada no merge dc193f8330f3c741ec6e29ccab1427fa84af8c30; conferência independente incremental parcial"
@@ -9,7 +9,7 @@ gaveta: bambu-plastico
 frente: BAMBU-PLASTICO
 ---
 
-# Receipt de encerramento documental R3
+# Receipt terminal de preparação para homologação integral R4
 
 ## Reconciliação
 
@@ -26,9 +26,11 @@ O estado da arte R3 foi homologado por decisão soberana e incorporado à `main`
 - registro incremental de conferência R4;
 - recibo desta execução.
 
-## Inventário preservado
+## Inventário preservado e decisão das fichas
 
-Foram preservados os 15 documentos do eixo Bamboo Ware/regulação, as cinco fichas R4 de biomateriais, os manifestos P2 e nanocelulose, o adendo EFSA/UE, os pareceres e selos existentes e o pacote de auditoria Sol R3. A homologação incide sobre a síntese R3 e seus instrumentos; as 20 fichas individuais continuam em `em-revisao-documental`, sem homologação automática por extensão.
+Foram preservados os 15 documentos do eixo Bamboo Ware/regulação, as cinco fichas R4 de biomateriais, os manifestos e o adendo EFSA/UE, os pareceres e selos existentes e o pacote de auditoria Sol R3. As 20 fichas foram enumeradas no registro incremental, cada uma como `apta_a_decisao_soberana_com_ressalva`; seus estados individuais continuam `em-revisao-documental`. Nenhuma ficha foi homologada automaticamente por extensão da síntese.
+
+A lista individual contém BfR, Comissão Europeia, grupo FCM, Liu, ANVISA (três documentos), GB 18580, LGL Bayern, Comex Stat, AESAN, FSA, EFSA, dois regulamentos da União Europeia, Borges, Zhang (2020), Lin, Casalini e Zhang (2024). As cinco referências correlatas permanecem apenas como leitura cruzada.
 
 ## Melhorias incorporadas nesta revisão terminal
 
@@ -52,11 +54,20 @@ Não houve novo download, extração, custódia ou auditoria de fonte válida. H
 - A ressalva instrumental dos PRs #534 e #535 permanece nos instrumentos: registro não substitui auditoria independente, revisão humana ou homologação.
 - Decisão soberana e commit de merge reconciliados no registro R4: `dc193f8330f3c741ec6e29ccab1427fa84af8c30`.
 
+## Pendências reais
+
+- Não foi localizado parecer independente incremental específico para as três fichas novas, a correlação e os trechos editoriais terminais; o registro permanece `PARTIAL`.
+- A decisão soberana individual das 20 fichas ainda é necessária. Este PR prepara a decisão e não a substitui.
+- Huang et al. (2024) e demais fontes candidatas continuam pendentes, sem promoção por resumo.
+
 ## Encerramento
 
 **FRENTE:** BAMBU-PLASTICO
-**RESULT:** encerramento documental da síntese R3
-**PR:** #540
+**RESULT:** corpus editorialmente reconciliado e 20 fichas preparadas para homologação soberana individual
+**FICHAS_HOMOLOGÁVEIS:** 20, com ressalvas documentais preservadas; nenhuma homologação automática
+**PENDÊNCIAS_REAIS:** parecer independente incremental específico e decisão soberana individual
+**CONFERÊNCIA_INCREMENTAL:** PARTIAL, evidência anterior reutilizada sem repetição
+**PR:** terminal desta execução
 **COMMIT:** `dc193f8330f3c741ec6e29ccab1427fa84af8c30`
-**HOMOLOGAÇÃO:** síntese R3 homologada por decisão soberana; 20 fichas individuais preservadas em `em-revisao-documental`
+**HOMOLOGAÇÃO:** síntese R3 preservada como homologada; fichas individuais aguardam decisão soberana própria
 **NEXT:** AGENDA-PROPOSITIVA-BAMBU-PLASTICO

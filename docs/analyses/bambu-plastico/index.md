@@ -13,7 +13,7 @@ frente: BAMBU-PLASTICO
 
 O texto integrado desta gaveta está em [`estado-da-arte-bambu-plastico-unificado-r1.md`](estado-da-arte-bambu-plastico-unificado-r1.md), com [peça HTML de leitura](LEITURA_estado-da-arte-bambu-plastico-unificado-r1.html), [mapa integrado](mapa-evidencias-bambu-plastico-unificado-r1.md), [agenda única](agenda-pesquisa-bambu-plastico-unificada-r1.md), [quadro comparativo](QUADRO_COMPARATIVO_PLASTICO_BAMBU_PASSIVO_PU_20261224.csv), [registro incremental](registro-conferencia-bambu-plastico-unificado-r1.json) e [receipt](receipt-execucao-bambu-plastico-unificado-r1.md). O texto preserva as versões históricas e correlaciona, por referência, `BAMBU-PASSIVO-AMBIENTAL`, `BAMBU-TRATAMENTO`, `PU-VEGETAL` e `BAMBU-POLITICA`.
 
-**Denominadores da síntese:** 15 fichas do eixo Bamboo Ware/mercado/regulação (12 do lote P2 + 3 do adendo EFSA/UE) e 5 fichas de papel, celulose, nanocelulose e filmes. Todas permanecem `em-revisao-documental`; as fontes pendentes não foram promovidas por resumo.
+**Denominadores da síntese:** 15 fichas do eixo Bamboo Ware/mercado/regulação e 5 fichas de papel, celulose, nanocelulose e filmes. A síntese R3 está homologada soberanamente; as 20 fichas individuais permanecem `em-revisao-documental` e foram preparadas para decisão própria, sem promoção automática.
 
 Gaveta da frente `BAMBU-PLASTICO`, aberta no ledger R4 em 23 de dezembro de 2026 por ato do soberano:
 «Vc assume esta frente como regente e executor. Deixa de ser um tópico e vira pesquisa ativa.» Até aqui o
@@ -111,7 +111,7 @@ citação com localizador são permitidas e esperadas; escrita nessas gavetas é
   melamina.
 - Não afirma que a peça de orientação ao decreto sustente a leitura que ela mesma faz das normas: isso é a
   interpretação a conferir, não fato.
-- Não declara homologação, conformidade regulatória ou autorização de publicação.
+- A síntese R3 foi homologada por decisão soberana e incorporada à `main`; essa decisão não promove automaticamente as 20 fichas individuais, que aguardam decisão documental própria.
 - Não reabre o que a frente `BAMBU-POLITICA` já fechou sem fonte nova: onde apenas se repete a evidência
   herdada, a referência é a peça publicada.
 
