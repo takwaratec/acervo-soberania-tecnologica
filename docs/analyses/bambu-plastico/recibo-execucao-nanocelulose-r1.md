@@ -1,20 +1,32 @@
 ---
 tipo_documental: instrumento-de-pesquisa
 estado_documental: em-revisao-documental
-titulo: "Recibo de execução R4 — manutenção R3 de nanocelulose e embalagens"
-data_revisao: 2026-12-25
+titulo: "Recibo de execução R4 — incremento analítico de nanocelulose e embalagens"
+data_revisao: 2026-12-26
 responsavel_curadoria: Fabio Takwara
-assistencia_documental: "agente de IA; revisão humana pendente"
+assistencia_documental: "agente de IA; revisão humana e auditoria independente pendentes"
 gaveta: bambu-plastico
 frente: BAMBU-PLASTICO
 ---
 
-# Recibo de execução R4 — manutenção R3 de nanocelulose e embalagens
+# Recibo de execução R4 — incremento analítico de nanocelulose e embalagens
 
 Este recibo preserva a execução R1 como histórico e registra a manutenção R3 do instrumento da R2.
 Nenhuma fonte foi adquirida, recustodiada ou refichada. A enumeração abaixo foi gerada sobre o delta
 R1→R2 e conferida contra os arquivos finais, com uma unidade por campo pertinente, parágrafo, item de
 lista e linha de tabela; não mede validade científica.
+
+## Incremento R4 executado
+
+As cinco fichas integrais da coorte foram ampliadas sem novo download, recustódia ou reprocessamento:
+
+- Borges (2018): morfologia, química, remoção de amido, condições kraft, rendimento 54,9% e kappa 67,8, com limite de não haver papel final ensaiado.
+- Lin (2022): preparação IDF/NFC/CNC, dimensões, potencial zeta, cristalinidade, estabilidade térmica, hidratação e retenção de óleo.
+- Zhang (2020): separação de tecidos, tratamentos, fabricação de filmes, ângulo de contato, tração e limites de barreira/escala.
+- Casalini (2023): desenho antimicrobiano e de framboesa, controles, doses, resultados microbiológicos e ressalva de que a NFC é de eucalipto.
+- Zhang (2024): composição e rendimento, ciclos de homogeneização, reologia, diâmetros, tração, UV e ensaio com ZIF-8, sem converter ciclos em kWh.
+
+O estado da arte e o mapa foram ajustados para refletir essa cobertura. Custódia, hashes, fontes pendentes e estado documental permanecem inalterados. Esta entrega é candidata a auditoria independente R4; não é homologação.
 
 ## Resultado e cobertura
 
