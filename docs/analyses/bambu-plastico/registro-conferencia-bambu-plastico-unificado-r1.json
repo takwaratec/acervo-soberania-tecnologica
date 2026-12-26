@@ -1,0 +1,51 @@
+{
+  "schema": "TAKWARATEC_R4_REGISTRO_CONFERENCIA_INCREMENTAL_R1",
+  "frente": "BAMBU-PLASTICO",
+  "estado": "candidato_a_auditoria_independente",
+  "data": "2026-12-26",
+  "base_remota": "a3767222982f2c15862d8ef91c405b5a65e825d6",
+  "linhas_reconciliadas": ["PR #493", "PR #539"],
+  "denominadores": {
+    "fichas_bamboo_ware_regulacao": 15,
+    "fichas_biomateriais": 5,
+    "fontes_integrais_nanocelulose_lidas": 5,
+    "fontes_pendentes_promovidas_a_evidencia": 0
+  },
+  "arquivos_novos": [
+    "docs/analyses/bambu-plastico/estado-da-arte-bambu-plastico-unificado-r1.md",
+    "docs/analyses/bambu-plastico/mapa-evidencias-bambu-plastico-unificado-r1.md",
+    "docs/analyses/bambu-plastico/agenda-pesquisa-bambu-plastico-unificada-r1.md",
+    "docs/analyses/bambu-plastico/registro-conferencia-bambu-plastico-unificado-r1.json",
+    "docs/analyses/bambu-plastico/receipt-execucao-bambu-plastico-unificado-r1.md",
+    "docs/analyses/bambu-plastico/LEITURA_estado-da-arte-bambu-plastico-unificado-r1.html"
+  ],
+  "arquivos_reconciliados": [
+    "docs/analyses/bambu-plastico/index.md",
+    "docs/analyses/bambu-plastico/QUADRO_COMPARATIVO_PLASTICO_BAMBU_PASSIVO_PU_20261224.csv"
+  ],
+  "reuso_preservado": ["manifesto-custodia-nanocelulose-r1.json", "CUSTODIA_P2_20261223.md", "CUSTODIA_ADENDO_EFSA_UE_20261224.md", "AUDITORIA_SOL_BAMBU-PLASTICO_MANIFEST_R3_0bd8b7a7.json"],
+  "ressalva_instrumental": "A conferência R4 mede fidelidade documental e suficiência da síntese; não substitui auditoria independente, revisão humana ou homologação. A ressalva instrumental registrada nos PRs #534 e #535 permanece vigente.",
+  "unidades_incrementais": [
+    {"id":"R4-U01","afirmacao":"Bamboozling: 748 casos notificados; 644 encontrados no mercado e 104 rejeitados na fronteira; 580 dos 644 vendidos online.","evidencia":"ficha-ce-bamboozling-2022.md","localizador":"p. 2; extração ce-bamboozling-qandas-2022.txt","veredicto":"PASS_DOCUMENTAL"},
+    {"id":"R4-U02","afirmacao":"BfR: cerca de um terço das peças Bamboo Ware excedeu limites; MFR convencional cerca de 15%; formaldeído chegou a 60 vezes o limite.","evidencia":"ficha-bfr-2026-faq-melamina-bambu.md","localizador":"p. 3","veredicto":"PASS_COM_LIMITAÇÃO"},
+    {"id":"R4-U03","afirmacao":"LGL: 3 de 20 amostras (15%) excederam formaldeído; valores 333, 266 e 191 mg/kg contra 15 mg/kg; houve recall.","evidencia":"ficha-lgl-bayern-2018-bambu.md","localizador":"página HTML capturada; tabela e resultado","veredicto":"PASS_DOCUMENTAL"},
+    {"id":"R4-U04","afirmacao":"Liu: 35,90% da louça de bambu excedeu 0,2 mg/dm²; médias corrigidas 0,17 mg/dm² bambu, 0,07 melamina e <0,01 palha de trigo.","evidencia":"ficha-liu-2024-toxics-melamina.md","localizador":"p. 6","veredicto":"PASS_COM_LIMITAÇÃO"},
+    {"id":"R4-U05","afirmacao":"Comex: quatro NCM somaram US$ 18.243.698 importados e US$ 156.833 exportados em 2025; NCM 48236100 foi de US$ 60.139 em 2020 a US$ 317.752 em 2025.","evidencia":"ficha-comex-4ncm-2020-2025.md","localizador":"JSON custodiados; seção 4 da ficha","veredicto":"PASS_COM_LIMITAÇÃO"},
+    {"id":"R4-U06","afirmacao":"RDC 56/2012: formaldeído LME(T) 15 mg/kg na p. 13 e melamina LME 2,5 mg/kg na p. 18; nenhuma ocorrência de bambu na extração.","evidencia":"ficha-anvisa-rdc-56-2012.md","localizador":"pp. 13 e 18; extração 40 páginas","veredicto":"PASS_DOCUMENTAL"},
+    {"id":"R4-U07","afirmacao":"A nota de acatamento mantém os localizadores p. 13/p. 18 após medição 1-based do PDF e da extração; p. 14/p. 19 são a contagem divergente do parecer Teco.","evidencia":"NOTA_TECO_R1_ACATAMENTO.md; auditoria_interna_teco/PARECER_TECO_R1.md","localizador":"Achado 1","veredicto":"PASS_DOCUMENTAL"},
+    {"id":"R4-U08","afirmacao":"Bertolini 2011: CCB declarado em 7,5 kg/m³ e retenção total após processamento em 6,1 kg/m³.","evidencia":"../bambu-passivo-ambiental/ficha-bertolini-2011-ccb-pinus-particulas.md","localizador":"pp. 60, 91–95","veredicto":"PASS_COM_LIMITAÇÃO"},
+    {"id":"R4-U09","afirmacao":"Bertolini 2014: CCA com retenção declarada de 6,5 kg/m³; o estudo explicita preocupação com cobre, arsênio e disposição de rejeitos.","evidencia":"../bambu-passivo-ambiental/ficha-bertolini-2014-cca-pinus-paineis.md","localizador":"pp. 339, 341","veredicto":"PASS_COM_LIMITAÇÃO"},
+    {"id":"R4-U10","afirmacao":"Zaia: ligação interna média de 2,21, 2,25 e 3,01 MPa nas condições estudadas.","evidencia":"../bambu-passivo-ambiental/ficha-zaia-2015-bambu-particulas-laminas.md","localizador":"p. 1430","veredicto":"PASS_DOCUMENTAL"},
+    {"id":"R4-U11","afirmacao":"Lopes: compósitos com 20% e 40% em volume de fibra contínua e alinhada; maior teor apresentou maior absorção de água.","evidencia":"../bambu-passivo-ambiental/ficha-lopes-2021-fibra-residuo-osb.md","localizador":"pp. 2317–2319","veredicto":"PASS_DOCUMENTAL"},
+    {"id":"R4-U12","afirmacao":"Napolitano: PU de mamona ganhou 261% em módulo compressivo e 373% em resistência após 30 dias a 100% RH; bambu perdeu até 78% em módulo e resistência.","evidencia":"../pu-vegetal/napolitano-2024-paineis-sanduiche-bambu-pu-mamona-umidade.md","localizador":"pp. 4, 6–7","veredicto":"PASS_DOCUMENTAL"},
+    {"id":"R4-U13","afirmacao":"A síntese separa madeira Pinus tratada com CCB/CCA, bambu sem preservante declarado e hipótese bambu preservado + PU vegetal.","evidencia":"QUADRO_COMPARATIVO_PLASTICO_BAMBU_PASSIVO_PU_20261224.csv","localizador":"linhas de materiais tratados, não tratados e hipótese","veredicto":"PASS_DOCUMENTAL"},
+    {"id":"R4-U14","afirmacao":"Custódia histórica: abertura P2 17 arquivos/13 fontes; pacote privado 26 capturas; adendo +3, total histórico 29 capturas/18 fontes P2. Esse denominador é separado das 20 fichas.","evidencia":"CUSTODIA_P2_20261223.md; CUSTODIA_ADENDO_EFSA_UE_20261224.md; index.md","localizador":"sumários de custódia","veredicto":"PASS_DOCUMENTAL"}
+  ],
+  "veredictos": {
+    "custodia": "reutilizada",
+    "fidelidade": "pendente_de_auditoria_incremental",
+    "suficiencia": "pendente_de_auditoria_incremental",
+    "homologacao": "pendente"
+  },
+  "nota": "Registro não substitui a auditoria independente; delimita o material novo, alterado e reutilizado."
+}

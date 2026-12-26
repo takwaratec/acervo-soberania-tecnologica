@@ -1,17 +1,27 @@
 ---
 tipo_documental: instrumento-de-pesquisa
 estado_documental: em-revisao-documental
-titulo: "Mapa de evidências — nanocelulose e embalagens R1"
-data_revisao: 2026-12-25
+titulo: "Mapa de evidências — nanocelulose e embalagens R4"
+data_revisao: 2026-12-26
 responsavel_curadoria: Fabio Takwara
-assistencia_documental: "agente de IA; revisão humana pendente"
+assistencia_documental: "agente de IA; revisão humana e auditoria independente pendentes"
 gaveta: bambu-plastico
 frente: BAMBU-PLASTICO
 ---
 
-# Mapa de evidências — nanocelulose e embalagens R1
+# Mapa de evidências — nanocelulose e embalagens R4
 
-O mapa cobre cinco textos integrais lidos na coorte R1 de dez fontes candidatas. As contagens são deste lote, não da literatura total. A escala é curatorial, inspirada no GRADE sem adoção formal.
+O mapa cobre os mesmos cinco textos integrais lidos na coorte de dez fontes candidatas. A R4 acrescenta cobertura quantitativa e condições de transferência nas fichas; não altera a coorte nem a custódia. As contagens são deste lote, não da literatura total. A escala é curatorial, inspirada no GRADE sem adoção formal.
+
+## Medidas que passaram a estar explícitas nas fichas
+
+| Fonte | Medidas centrais incorporadas | Limite que permanece |
+|---|---|---|
+| Borges (2018) | fibra 2,38 mm; 54,9% de rendimento; kappa 67,8; química da Tabela 5 | sem folha sackraft e ensaios de embalagem |
+| Lin (2022) | NFC/CNC em nm, zeta, cristalinidade, TGA e retenção de água/óleo | sem filme, migração ou toxicologia |
+| Zhang (2020) | rota de separação/fibrilação, ângulo de contato e tração | sem WVTR, OTR, selagem ou energia |
+| Casalini (2023) | doses, controles, log CFU/g, perda de massa e firmeza | matriz de eucalipto; sem transferência para bambu |
+| Zhang (2024) | composição/rendimento, ciclos M1–M15, diâmetro, tração, UV e aerossol | ciclos não são kWh; ZIF-8 requer migração/toxicologia |
 
 | Pergunta/eixo | Estudos integrais | Fontes | Resultado diretamente observado | Confiança | Lacuna |
 |---|---:|---|---|---|---|
