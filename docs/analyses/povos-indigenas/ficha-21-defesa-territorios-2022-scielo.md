@@ -2,7 +2,7 @@
 tipo_documental: ficha-cientifica
 estado_documental: em-revisao-documental
 titulo: "Em defesa dos territórios indígenas: direitos, demarcações e retomadas (2022)"
-data_revisao: 2026-12-16
+data_revisao: 2026-12-26
 responsavel_curadoria: Fabio F. Resck
 gaveta: povos-indigenas
 frente: POVOS-INDIGENAS

@@ -2,7 +2,7 @@
 tipo_documental: ficha-cientifica
 estado_documental: em-revisao-documental
 titulo: "Oliveira, R. S.; Papali, M. A.; Gomes, C. (2021), Cotidiano, cultura e resistência: Terra Indígena Guarani do Pico do Jaraguá-SP"
-data_revisao: 2026-12-16
+data_revisao: 2026-12-26
 responsavel_curadoria: Fabio F. Resck
 gaveta: povos-indigenas
 frente: POVOS-INDIGENAS
