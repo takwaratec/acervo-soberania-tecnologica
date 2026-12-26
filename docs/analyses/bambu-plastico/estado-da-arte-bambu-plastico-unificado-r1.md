@@ -119,7 +119,7 @@ A hipótese propositiva de Fabio Takwara é estudar se aparas ou partículas de 
 
 Tecnologicamente, o corpus mostra operações de laboratório: kraft, extração alcalina/ácida, branqueamento, hidrólise, moagem, homogeneização, filtração e casting. A existência dessas operações não demonstra planta, produtividade, recuperação de reagentes, qualidade constante ou custo por embalagem. O número de ciclos de Zhang (2024) é um indicador de processo, não uma medição energética.
 
-Economicamente, há dado de importação de Bamboo Ware, mas não há custo pareado de biomaterial por função. Socioambientalmente, é necessário separar a valorização de resíduo limpo da transferência de passivo para outro produto. A avaliação deve incluir origem, trabalho, água, reagentes, efluentes, energia, exposição ocupacional, transporte, uso, migração/emissão e destino final.
+Economicamente, há dados de importação dos quatro códigos aduaneiros analisados, mas não há custo pareado de biomaterial por função. Socioambientalmente, é necessário separar a valorização de resíduo limpo da transferência de passivo para outro produto. A avaliação deve incluir origem, trabalho, água, reagentes, efluentes, energia, exposição ocupacional, transporte, uso, migração/emissão e destino final.
 
 O estado da arte não sustenta, hoje, as frases «substitui PE/PP», «é plástico biodegradável», «é seguro para alimentos», «neutraliza preservante» ou «tem menor impacto» sem especificar material, função, fronteira do sistema e evidência.
 
