@@ -1,0 +1,157 @@
+{
+ "schema": "AUDITORIA_EXTERNA_MANIFESTO/1",
+ "frente": "CUPULAS-GEODESICAS",
+ "rodada": "SOL-R3",
+ "data": "2026-12-15",
+ "auditor": "Sol (externo)",
+ "objeto": {
+  "arquivo": "docs/analyses/cupulas-geodesicas/17-cupulas-geodesicas-edicao-de-leitura.md",
+  "copia_no_pacote": "material/PUBLICADO_prosa.md",
+  "sha256": "2eb2602ce1916b8128641384476d7292a7c5a86a509955642ba62241d50eb7d7",
+  "bytes": 135440,
+  "e_o_objeto": true
+ },
+ "material_de_consulta": [
+  {
+   "arquivo": "material/A14.unidades.json",
+   "sha256": "4c4d8204a24b8b689af1f36fdf75c057c09b6ecd94b2a27d8a397de19fb88770",
+   "bytes": 5375,
+   "papel": "unidade do Rusinque (A5)",
+   "e_o_objeto": false
+  },
+  {
+   "arquivo": "material/A20.unidades.json",
+   "sha256": "c9995189d133bb5ca80d46fe9393e6461c324284a34012e8bb3c096cd1e39843",
+   "bytes": 3393,
+   "papel": "unidade do Pahuja",
+   "e_o_objeto": false
+  },
+  {
+   "arquivo": "material/A23.unidades.json",
+   "sha256": "b9ea7985c5418727c2a803513fd5947a2da2cc0d76a507dfa6a55e389d1ad0cc",
+   "bytes": 5986,
+   "papel": "unidades da Portaria IAP 59/2015",
+   "e_o_objeto": false
+  },
+  {
+   "arquivo": "material/A27.unidades.json",
+   "sha256": "6472a961c6ee36d0d6272a65423690c5bff4425720ba847b0981f3573c1eebb1",
+   "bytes": 5843,
+   "papel": "unidades do Sasahara (inclui o tratamento, p. 40)",
+   "e_o_objeto": false
+  },
+  {
+   "arquivo": "material/ACATAMENTO_SOL_R2_20261207.md",
+   "sha256": "92973d46d089687f589e8d21178b9119da0833937ede907672a566856bd1c8f8",
+   "bytes": 7755,
+   "papel": "o que se acatou da rodada R2 e da auditoria interna R4",
+   "e_o_objeto": false
+  },
+  {
+   "arquivo": "material/COBERTURA_CITACOES.json",
+   "sha256": "fa6b4932922cdac303c87287808231c0839ac933193d2e83e6ae74feeb1c2b5d",
+   "bytes": 8569,
+   "papel": "mapa ocorrência→unidade; objeto_sha256 tem de bater com o do texto",
+   "e_o_objeto": false
+  },
+  {
+   "arquivo": "material/GUIA_IAT_p48_anexo1.txt",
+   "sha256": "5a2e4bcc23911881a8a3adc6f7679a533cf94e6a7db1f7f544f17bcd1cef27d9",
+   "bytes": 1815,
+   "papel": "Anexo 1 da 59/2015 reproduzido no Guia do IAT, p. 48",
+   "e_o_objeto": false
+  },
+  {
+   "arquivo": "material/LAO_p2_impressa.txt",
+   "sha256": "c298808e9532c7b23e758b6c385896ff589d30328d1e0f367d875f2c74d8d843",
+   "bytes": 828,
+   "papel": "extrato literal: p. 2 impressa",
+   "e_o_objeto": false
+  },
+  {
+   "arquivo": "material/LEITURA_RECONCILIADA_RUSINQUE_20261207.md",
+   "sha256": "9d11137abb2c0b66e11ad7b2b8f33c8363978a4150118d63e675b43b72ce1e61",
+   "bytes": 3314,
+   "papel": "leitura comum às duas frentes da Tabela 2",
+   "e_o_objeto": false
+  },
+  {
+   "arquivo": "material/PAHUJA_p11_tabela4.txt",
+   "sha256": "93c4a72883fe35870c73a7168ee0bcb3a52dff3a05fb8a33fda5807fa36aea2d",
+   "bytes": 2000,
+   "papel": "extrato literal: Tabela 4, p. 11",
+   "e_o_objeto": false
+  },
+  {
+   "arquivo": "material/PONTEIRO_CUSTODIA_FONTES_20261206.json",
+   "sha256": "eb69ad659c1dd99a9c726f1c0ba9c61f12f9a8be9990d8d70d70da6b405772f4",
+   "bytes": 16670,
+   "papel": "25 objetos no Drive, com sha256 e origem",
+   "e_o_objeto": false
+  },
+  {
+   "arquivo": "material/PORTARIA_59_2015_arts_3_e_12.txt",
+   "sha256": "ac2b6136504bbff77e2655cf8abd43a468c48b8689937b1872878be3705770c3",
+   "bytes": 4312,
+   "papel": "extrato oficial: art. 3º (I e § 1º) e art. 12",
+   "e_o_objeto": false
+  },
+  {
+   "arquivo": "material/RUSINQUE_p51_p52.txt",
+   "sha256": "ae160a483b3a922995cb65da136b62dfa7540903e3672fa37801bc8e590e9dba",
+   "bytes": 1934,
+   "papel": "extrato literal: p. 51 (definição das colunas) e p. 52 (Tabela 2)",
+   "e_o_objeto": false
+  },
+  {
+   "arquivo": "material/SASAHARA_p54_PDF_p52_impressa.txt",
+   "sha256": "58a045257acc07b41fa316d3e90bb3147ebe7b0ec7bbfd850e80c7ec4f20df6e",
+   "bytes": 1305,
+   "papel": "extrato literal: p. 52 impressa (PDF p. 54)",
+   "e_o_objeto": false
+  },
+  {
+   "arquivo": "material/_indice.json",
+   "sha256": "ad85f572c21f6ccba1a0603854f58af4cd2fb0c9bc9159047752184d5ebdd936",
+   "bytes": 12828,
+   "papel": "34 fontes, 167 unidades, decisão por unidade",
+   "e_o_objeto": false
+  },
+  {
+   "arquivo": "material/citacoes.json",
+   "sha256": "bb1eed2cf18061437e626f8627dcf32fa503d2cb78774538ebe46194104b9465",
+   "bytes": 3159,
+   "papel": "rótulo autor-ano → slug da obra",
+   "e_o_objeto": false
+  }
+ ],
+ "contagens": {
+  "arquivos_no_pacote": 0,
+  "objetos_auditados": 1,
+  "materiais_de_consulta": 16,
+  "objetos_em_custodia_privada": 25
+ },
+ "o_que_esta_rodada_prova": [
+  "que as correcoes da rodada R2 foram aplicadas e sao coerentes com os extratos anexados (aritmetica do Rusinque, paginas do Lao e do Sasahara, texto da Portaria)",
+  "que Pahuja e Sasahara sao obras distintas e cada numero esta na sua",
+  "que o texto passou por auditoria interna adversarial (Teco R4) e o achado dela foi corrigido"
+ ],
+ "o_que_esta_rodada_nao_prova": [
+  "correspondencia de citacao contra o PDF de todas as 34 obras — os binarios estao no Drive; os extratos aqui sao so das cinco em disputa",
+  "integridade do binario no provedor — hash prova que o arquivo do Drive e o do disco, nao que e a obra",
+  "vigencia da Portaria 59/2015 depois de 2024 — Anexo 1 conferido no Guia do IAT de 2024",
+  "que as 5 unidades em REVISAR estejam resolvidas — estao vedadas por decisao declarada"
+ ],
+ "custodia": {
+  "caminho_canonico": "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/cupulas-geodesicas-fontes-20261206/",
+  "declarados_no_ponteiro": 25,
+  "com_hash_do_provedor_conferido": "lotes 4 e 5"
+ },
+ "rodada_anterior": {
+  "pacote": "auditoria_sol_r2/ (SUPERADO — ver SUPERADO.md na propria pasta)",
+  "auditado_em": "2026-12-07",
+  "veredito_recebido": "CORRIGIR_ANTES — todos os achados acatados",
+  "objeto_auditado": "sha256 1315a143400afe8e… (texto anterior as correcoes)"
+ },
+ "nota_de_contagem": "os arquivos do pacote sao o objeto, os materiais de consulta, o manifesto e o sha256; os numeros nao se somam."
+}
