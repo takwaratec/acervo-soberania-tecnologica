@@ -1,0 +1,14 @@
+{
+  "schema": "CONTINUIDADE-OPERACIONAL-WORKTREES-R4/v1",
+  "snapshot": "2026-12-26",
+  "reference_pr": 538,
+  "repositories": [
+    {"name": "takwaratec/acervo-soberania-tecnologica", "native_markers_visible": 55, "temporary_markers_visible": 11, "git_state": "NAO_VERIFICADO: Operation not permitted ao ler .git"},
+    {"name": "takwaratec/TakwaraTec-Acervo-Web", "native_markers_visible": 12, "temporary_markers_visible": 1, "git_state": "NAO_VERIFICADO: Operation not permitted ao ler .git"}
+  ],
+  "priorities": {"P0": 12, "P1": 30, "P2": 1, "P3": 501},
+  "active_fronts": [{"front": "BAMBU-PLASTICO", "preservation": "worktree e sessão declaradas pelo soberano preservadas", "new_session_created": false}],
+  "simultaneous_regime": {"initial_fronts": 2, "third_front": "condicionada a medição de recursos e autorização explícita", "activated_by_this_delivery": false},
+  "sensitive_details": "registro local autorizado; não publicado",
+  "stop_condition": "antes de merge ou ativação de novas frentes"
+}
