@@ -38,6 +38,12 @@ O objetivo é dimensionar a população indígena residente, sua distribuição 
 
 ## Interpretação, limites e agenda
 
+## Tabelas e implicações analíticas
+
+A Tabela 1 registra a expansão do universo de Terras Indígenas consideradas na publicação: o total passa de **505 em 2010 para 573 em 2022**; as regularizadas passam de **405 para 475**, e as declaradas de **49 para 72** (p. 14). Esses números são contagens de terras segundo situação fundiária, não contagens de povos nem de pessoas. A arquitetura do volume separa terras adicionadas, terras diretamente comparáveis e terras por unidade da federação nos apêndices; a diferença bruta não é uma série demográfica simples.
+
+O método explicita que algumas Terras Indígenas têm apenas população total e domicílios por sigilo estatístico. A ausência de uma célula não é zero e não autoriza imputação curatorial. O questionário da amostra amplia temas, mas esta publicação é de primeiros resultados do universo; condições como renda, mortalidade e migração não devem ser atribuídas a este volume sem a publicação correspondente.
+
 O Censo fornece o denominador oficial mais amplo para discutir presença indígena urbana e população fora de Terras Indígenas. Não identifica automaticamente pertencimento comunitário, trajetória de deslocamento, segurança da posse ou participação política. Algumas Terras Indígenas têm dados limitados por sigilo estatístico; áreas urbanas densas exigiram estratégias específicas de identificação. A comparação final deve conferir os quadros citados e separar cobertura estatística de condições efetivamente observadas.
 
 ## O que a fonte sustenta
