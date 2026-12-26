@@ -1,0 +1,34 @@
+{
+  "schema": "TAKWARATEC_R4_REGISTRO_CONFERENCIA_INCREMENTAL_R1",
+  "frente": "BAMBU-PLASTICO",
+  "estado": "candidato_a_auditoria_independente",
+  "data": "2026-12-26",
+  "base_remota": "a3767222982f2c15862d8ef91c405b5a65e825d6",
+  "linhas_reconciliadas": ["PR #493", "PR #539"],
+  "denominadores": {
+    "fichas_bamboo_ware_regulacao": 15,
+    "fichas_biomateriais": 5,
+    "fontes_integrais_nanocelulose_lidas": 5,
+    "fontes_pendentes_promovidas_a_evidencia": 0
+  },
+  "arquivos_novos": [
+    "docs/analyses/bambu-plastico/estado-da-arte-bambu-plastico-unificado-r1.md",
+    "docs/analyses/bambu-plastico/mapa-evidencias-bambu-plastico-unificado-r1.md",
+    "docs/analyses/bambu-plastico/agenda-pesquisa-bambu-plastico-unificada-r1.md",
+    "docs/analyses/bambu-plastico/registro-conferencia-bambu-plastico-unificado-r1.json",
+    "docs/analyses/bambu-plastico/receipt-execucao-bambu-plastico-unificado-r1.md",
+    "docs/analyses/bambu-plastico/LEITURA_estado-da-arte-bambu-plastico-unificado-r1.html"
+  ],
+  "arquivos_reconciliados": [
+    "docs/analyses/bambu-plastico/index.md",
+    "docs/analyses/bambu-plastico/QUADRO_COMPARATIVO_PLASTICO_BAMBU_PASSIVO_PU_20261224.csv"
+  ],
+  "reuso_preservado": ["manifesto-custodia-nanocelulose-r1.json", "CUSTODIA_P2_20261223.md", "CUSTODIA_ADENDO_EFSA_UE_20261224.md", "AUDITORIA_SOL_BAMBU-PLASTICO_MANIFEST_R3_0bd8b7a7.json"],
+  "veredictos": {
+    "custodia": "reutilizada",
+    "fidelidade": "pendente_de_auditoria_incremental",
+    "suficiencia": "pendente_de_auditoria_incremental",
+    "homologacao": "pendente"
+  },
+  "nota": "Registro não substitui a auditoria independente; delimita o material novo, alterado e reutilizado."
+}
