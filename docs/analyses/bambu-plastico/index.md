@@ -13,7 +13,7 @@ frente: BAMBU-PLASTICO
 
 O texto integrado desta gaveta está em [`estado-da-arte-bambu-plastico-unificado-r1.md`](estado-da-arte-bambu-plastico-unificado-r1.md), com [peça HTML de leitura](LEITURA_estado-da-arte-bambu-plastico-unificado-r1.html), [mapa integrado](mapa-evidencias-bambu-plastico-unificado-r1.md), [agenda única](agenda-pesquisa-bambu-plastico-unificada-r1.md), [quadro comparativo](QUADRO_COMPARATIVO_PLASTICO_BAMBU_PASSIVO_PU_20261224.csv), [registro incremental](registro-conferencia-bambu-plastico-unificado-r1.json) e [receipt](receipt-execucao-bambu-plastico-unificado-r1.md). O texto preserva as versões históricas e correlaciona, por referência, `BAMBU-PASSIVO-AMBIENTAL`, `BAMBU-TRATAMENTO`, `PU-VEGETAL` e `BAMBU-POLITICA`.
 
-**Denominadores da síntese:** 15 fichas do eixo Bamboo Ware/mercado/regulação e 5 fichas de papel, celulose, nanocelulose e filmes. A síntese R3 está homologada soberanamente; as 20 fichas individuais permanecem `em-revisao-documental` e foram preparadas para decisão própria, sem promoção automática.
+**Denominadores da síntese:** 15 fichas do eixo Bamboo Ware/mercado/regulação e 5 fichas de papel, celulose, nanocelulose e filmes. A síntese R3 está homologada soberanamente; as 20 fichas individuais permanecem `em-revisao-documental`, com veredictos próprios de fidelidade e suficiência no registro incremental, sem promoção automática.
 
 Gaveta da frente `BAMBU-PLASTICO`, aberta no ledger R4 em 23 de dezembro de 2026 por ato do soberano:
 «Vc assume esta frente como regente e executor. Deixa de ser um tópico e vira pesquisa ativa.» Até aqui o

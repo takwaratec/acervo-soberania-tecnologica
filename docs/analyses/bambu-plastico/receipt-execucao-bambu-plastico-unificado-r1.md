@@ -1,7 +1,7 @@
 ---
 tipo_documental: instrumento-de-pesquisa
 estado_documental: homologado-documentalmente
-titulo: "Receipt — homologação integral preparada da gaveta bambu, plástico e biomateriais R4"
+titulo: "Receipt — reconciliação terminal R4 da gaveta bambu, plástico e biomateriais"
 data_revisao: 2026-12-26
 responsavel_curadoria: Fabio Takwara
 assistencia_documental: "agente de IA; homologação soberana registrada no merge dc193f8330f3c741ec6e29ccab1427fa84af8c30; conferência independente incremental parcial"
@@ -9,7 +9,7 @@ gaveta: bambu-plastico
 frente: BAMBU-PLASTICO
 ---
 
-# Receipt terminal de preparação para homologação integral R4
+# Receipt terminal da reconciliação R4
 
 ## Reconciliação
 
@@ -28,7 +28,7 @@ O estado da arte R3 foi homologado por decisão soberana e incorporado à `main`
 
 ## Inventário preservado e decisão das fichas
 
-Foram preservados os 15 documentos do eixo Bamboo Ware/regulação, as cinco fichas R4 de biomateriais, os manifestos e o adendo EFSA/UE, os pareceres e selos existentes e o pacote de auditoria Sol R3. As 20 fichas foram enumeradas no registro incremental, cada uma como `apta_a_decisao_soberana_com_ressalva`; seus estados individuais continuam `em-revisao-documental`. Nenhuma ficha foi homologada automaticamente por extensão da síntese.
+Foram preservados os 15 documentos do eixo Bamboo Ware/regulação, as cinco fichas R4 de biomateriais, os manifestos e o adendo EFSA/UE, os pareceres e selos existentes e o pacote de auditoria Sol R3. As 20 fichas foram individualizadas no registro incremental com veredictos próprios de fidelidade e suficiência. GB 18580-2025 recebeu `NAO_MEDIDO` nos dois eixos porque somente a ficha oficial foi acessada; o corpo pago não foi promovido. As demais fichas registram o tipo de acesso e a limitação científica específica. Nenhuma ficha foi homologada automaticamente.
 
 A lista individual contém BfR, Comissão Europeia, grupo FCM, Liu, ANVISA (três documentos), GB 18580, LGL Bayern, Comex Stat, AESAN, FSA, EFSA, dois regulamentos da União Europeia, Borges, Zhang (2020), Lin, Casalini e Zhang (2024). As cinco referências correlatas permanecem apenas como leitura cruzada.
 
@@ -38,11 +38,13 @@ A síntese agora explicita no Markdown os resultados do BfR, LGL Bayern e Liu co
 
 A prosa foi reescrita para conduzir o leitor da exploração comercial da imagem ambiental do bambu às possibilidades dos biomateriais celulósicos, à valorização de resíduos limpos, à responsabilidade sobre resíduos contaminados e à hipótese restrita de PU vegetal. Foram removidas da narrativa científica as referências operacionais a PRs, branches e procedimentos internos. A distinção entre evidência, interpretação e hipótese foi mantida sem repetir fórmulas em cada parágrafo.
 
-O HTML foi regenerado no molde científico canônico R4, com abas acessíveis, navegação móvel rolável, impressão integral e tabela com `data-l` em todas as células. A custódia permanece reutilizada: abertura P2 17 arquivos/13 fontes; pacote privado 26 capturas; adendo +3, total histórico 29 capturas/18 fontes P2. Esses denominadores não foram confundidos com as 20 fichas.
+O HTML foi regenerado como edição integral de leitura, a partir da prosa do Markdown canônico, com abas acessíveis, navegação móvel rolável, impressão integral e tabela com `data-l` em todas as células. A custódia permanece reutilizada e seus denominadores não foram confundidos com as 20 fichas.
 
-## Conferência independente incremental localizada
+A equivalência programática entre Markdown e HTML comparou a prosa convertida, a sequência de 510 números e unidades e os 25 links bibliográficos: **PASS**. O molde científico canônico também resultou em **PASS, 8/8**.
 
-O resultado efetivo é **PARTIAL**. O parecer Teco R1 localizado registra aprovação com ressalvas da camada anterior e declara que não cobre as três fichas novas, a correlação nem o texto final. O pacote Sol R3 localizado contém instrumento, manifesto e resposta de hashes, mas não foi localizado um parecer independente incremental específico para os arquivos novos e os trechos terminais da síntese R3. Essa pendência é registrada sem repetir auditorias ou converter a ausência em PASS.
+## Conferência independente terminal
+
+O resultado efetivo permanece **PARTIAL**. O parecer Teco R1 localizado registra aprovação com ressalvas da camada anterior e declara que não cobre as três fichas novas, a correlação nem o texto final. O pacote Sol R3 localizado contém instrumento, manifesto e resposta de hashes, mas não há parecer independente terminal específico para as 20 fichas, o quadro comparativo, a bibliografia restaurada, a equivalência Markdown/HTML e os trechos editoriais novos. Essa pendência é registrada sem repetir auditorias ou converter a ausência em PASS.
 
 Não houve novo download, extração, custódia ou auditoria de fonte válida. Huang et al. (2024) e as demais fontes pendentes continuam candidatas.
 
@@ -60,14 +62,18 @@ Não houve novo download, extração, custódia ou auditoria de fonte válida. H
 - A decisão soberana individual das 20 fichas ainda é necessária. Este PR prepara a decisão e não a substitui.
 - Huang et al. (2024) e demais fontes candidatas continuam pendentes, sem promoção por resumo.
 
+## Decisão necessária
+
+O PR está editorialmente reconciliado, mas a homologação integral não pode ser registrada sem parecer independente residual e decisão soberana sobre as 20 fichas, especialmente a ficha GB 18580-2025. O merge também depende de autorização soberana explícita.
+
 ## Encerramento
 
 **FRENTE:** BAMBU-PLASTICO
-**RESULT:** corpus editorialmente reconciliado e 20 fichas preparadas para homologação soberana individual
-**FICHAS_HOMOLOGÁVEIS:** 20, com ressalvas documentais preservadas; nenhuma homologação automática
-**PENDÊNCIAS_REAIS:** parecer independente incremental específico e decisão soberana individual
-**CONFERÊNCIA_INCREMENTAL:** PARTIAL, evidência anterior reutilizada sem repetição
+**RESULT:** BLOCKED — reconciliação editorial terminal concluída; homologação integral impedida por auditoria independente residual e decisão soberana
+**FICHAS_HOMOLOGADAS:** 0; 20 veredictos individualizados registrados, sem promoção automática
+**PENDÊNCIAS_REAIS:** parecer independente terminal residual; decisão soberana das 20 fichas; resolução de GB 18580-2025
+**CONFERÊNCIA_INDEPENDENTE:** PARTIAL, evidência anterior reutilizada sem repetição
 **PR:** terminal desta execução
-**COMMIT:** `dc193f8330f3c741ec6e29ccab1427fa84af8c30`
-**HOMOLOGAÇÃO:** síntese R3 preservada como homologada; fichas individuais aguardam decisão soberana própria
-**NEXT:** AGENDA-PROPOSITIVA-BAMBU-PLASTICO
+**COMMIT_BASE:** `dc193f8330f3c741ec6e29ccab1427fa84af8c30`
+**HOMOLOGAÇÃO:** síntese R3 preservada como homologada; homologação individual não registrada
+**NEXT:** parecer independente residual e decisão soberana; depois AGENDA-PROPOSITIVA-BAMBU-PLASTICO
