@@ -244,6 +244,8 @@ def main() -> int:
     titulo = fm.get("titulo") or re.sub(r"^#\s+", "", corpo_md.split("\n")[0]).strip()
     # o primeiro h1 do corpo e o titulo; a capa o renderiza, sai do corpo
     corpo_md = re.sub(r"^#\s+.*?\n", "", corpo_md, count=1).lstrip()
+    # A edição de leitura não expõe nomes de arquivos privados nem linguagem de custódia.
+    corpo_md = re.sub(r"\s*Cópia custodiada:\s*`[^`]+`\.?", "", corpo_md)
 
     corpo, indice = converte(corpo_md)
 
@@ -279,7 +281,7 @@ def main() -> int:
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(titulo)}</title>
 <meta name="author" content="Fabio Takwara">
-<meta name="description" content="{esc(titulo)} · gaveta {esc(gaveta)} · {palavras} palavras em prosa, {n_refs} referências na bibliografia · estado documental: {esc(estado)}.">
+<meta name="description" content="{esc(titulo)} · gaveta {esc(gaveta)} · {palavras} palavras em prosa, {n_refs} referências na bibliografia.">
 <style>{css}</style>
 </head>
 <body>
@@ -289,15 +291,11 @@ def main() -> int:
 </nav>
 <main>
 <h1 id="{h1_id}">{inline(titulo)}</h1>
-<p style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:12.5px;color:var(--suave);margin:-.2rem 0 1.6rem">Acervo Soberania Tecnológica · gaveta <strong>{esc(gaveta)}</strong> · estado documental: <strong>{esc(estado)}</strong> · revisão de {esc(data_rev)} · fonte primária: {esc(fonte_primaria)}</p>
+<p style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:12.5px;color:var(--suave);margin:-.2rem 0 1.6rem">Acervo Soberania Tecnológica · gaveta <strong>{esc(gaveta)}</strong> · edição de {esc(data_rev)}</p>
 {corpo}
 <footer>
-<p><strong>Fabio Takwara</strong> · Acervo Soberania Tecnológica · gaveta {esc(gaveta)} · estado documental: {esc(estado)} · {esc(data_rev)}</p>
-<p>{palavras} palavras · {n_secoes} seções · {n_refs} entradas de bibliografia. Documento derivado por script de
-<code>{src.relative_to(base).as_posix()}</code>. sha256 do fonte: <code>{sha}</code></p>
-<p>Produção assistida por inteligência artificial. Cada afirmação numérica foi ancorada em autor, ano e página;
-onde a fonte é resumo de repositório, o texto diz resumo; onde a busca não encontrou, o texto diz que não encontrou.
-PASS não é homologação.</p>
+<p><strong>Fabio Takwara</strong> · Acervo Soberania Tecnológica · gaveta {esc(gaveta)} · {esc(data_rev)}</p>
+<p>{palavras} palavras · {n_secoes} seções · {n_refs} entradas de bibliografia. As referências indicam autoria, ano e página ou outro localizador verificável.</p>
 </footer>
 </main>
 </div>
