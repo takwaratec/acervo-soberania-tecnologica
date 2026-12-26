@@ -78,7 +78,12 @@ Busca externa de 16/12/2026: 18 documentos novos custodiados em `_privado/govern
 
 **Nota sobre `paginas`:** no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`, o campo `paginas` de `LOTE.json`, `CUSTODIA.json` e dos selos conta a última página **com texto** (o extrator descarta blocos vazios). Em dois documentos isso difere do total físico do PDF: MPI RGI 2025 (PDF 85, última é contracapa ilustrada sem texto → lote 84) e SciELO SP 2022 (PDF 22, última em branco → lote 21). Nenhuma âncora nem citação usa página além do último texto; a divergência é de nomenclatura do campo, registrada pelo Teco r8/r9.
 
-**Lacunas que permanecem:** o número de "20 homologadas" confere com a série do MPI (13 até 2024 + 7 em 2025 = 20); o eixo indígena urbano tem dado oficial e estudos de caso em Brasília (Pajés) e São Paulo (Jaraguá), mas não tem Ceilândia; o CNDH segue sem custódia (403).
+**Lacunas que permanecem:** o número de "20 homologadas" confere com a série do MPI (13 até 2024 + 7 em 2025 = 20); o eixo indígena urbano tem dado oficial e estudos de caso em Brasília (Pajés) e São Paulo (Jaraguá). A pesquisa Codeplan/PDAD sobre população indígena no DF localiza 13% dos indígenas do DF em Ceilândia na base de 2013, mas ainda não foi incorporada à custódia desta frente nem deve ser tratada como retrato do Censo 2022; Ceilândia permanece lacuna de fonte contemporânea específica. O CNDH segue sem custódia (403), embora tenha sido localizado um relatório público alternativo para aquisição e conferência.
+
+## Estado da arte
+
+- `estado-da-arte-em-prosa.md` — **A demarcação que não fecha e o indígena que a cidade não vê**: o fechamento da frente; reúne o que os dois lotes medem sobre demarcação, violência e indígena urbano, corrige as formulações que a fonte não sustenta e propõe a formulação de decisão.
+- `estado-da-arte-em-prosa.html` — a peça de leitura gerada do `.md` por `gerar_html_estado_da_arte.py` (CSS do molde `bambu-botanica`, zero requisição externa).
 
 ## Lacunas declaradas
 

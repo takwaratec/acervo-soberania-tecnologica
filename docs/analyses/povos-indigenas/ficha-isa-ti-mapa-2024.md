@@ -2,7 +2,7 @@
 tipo_documental: ficha-cientifica
 estado_documental: em-revisao-documental
 titulo: "ISA, Terras Indígenas no Brasil — mapa da situação jurídica (2024)"
-data_revisao: 2026-12-16
+data_revisao: 2026-12-26
 responsavel_curadoria: Fabio F. Resck
 gaveta: povos-indigenas
 frente: POVOS-INDIGENAS
@@ -14,14 +14,24 @@ fonte_primaria: "ISA, Terras Indígenas no Brasil — mapa da situação jurídi
 pacote_privado: "mtcc-povos-indigenas-20261216"
 motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-POVOS-INDIGENAS-20261216-R1)"
 selo_documento: "SELO_isa-ti-mapa-2024.pdf.json"
-declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
+declaracao_ia: "produção assistida por inteligência artificial; leitura integral do mapa e conferência de identidade realizadas em 2026-12-26; homologação permanece humana"
 ---
 
 # ISA, Terras Indígenas no Brasil — mapa da situação jurídica (2024)
 
 ## O que a fonte é
 
-Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-20261216-R1` como `isa-ti-mapa-2024.pdf`: **1 páginas**, 29277040 bytes, sha256 `c12641c1f5c264d3f1409335fd4940af2138a02588a9c8a5e7792da47faad431`, sem DOI registrado. É um mapa/carta do ISA com a situação jurídica das terras indígenas.
+Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-20261216-R1` como `isa-ti-mapa-2024.pdf`: **1 páginas**, 29277040 bytes, sha256 `c12641c1f5c264d3f1409335fd4940af2138a02588a9c8a5e7792da47faad431`, sem DOI registrado. É um mapa/carta do ISA com a situação jurídica das terras indígenas, cuja unidade principal é a Terra Indígena e cuja unidade territorial adicional é a extensão em hectares.
+
+## Estrutura, categorias e resultados
+
+O mapa informa **799 Terras Indígenas**, totalizando **117.963.912 hectares**, equivalentes a **13,85%** da extensão do Brasil; **98,20%** da extensão das TIs está na Amazônia Legal. A distribuição por situação jurídica é: **157** em identificação ou com restrição de uso a não indígenas (19,65% das TIs; 1.090.403 ha), **36** identificadas/aprovadas pela FUNAI (4,51%; 1.551.584 ha), **71** declaradas (8,89%; 7.412.960 ha) e **535** homologadas/reservadas (66,96%; 107.908.965 ha).
+
+As categorias são fases/condições jurídicas, não uma escala de qualidade de vida. A extensão é assimétrica: 535 terras concentram 91,48% da área, enquanto as 264 terras nas três categorias anteriores somam 8,52%; contar terras e contar hectares respondem a perguntas diferentes.
+
+## Uso analítico e limitações
+
+O mapa é útil para confrontar o estoque territorial e visualizar a concentração amazônica, mas não explica por que uma terra permanece em determinada fase, não mede tempo de tramitação e não registra sozinho conflitos, invasões ou condições urbanas. A data “situação em 2024” exige cotejo com atos posteriores da FUNAI, MPI, Diário Oficial e decisões judiciais. Não permite inferir população indígena fora de TIs ou presença urbana. Sua contribuição é cartográfica e fundiária; causalidade e política pública precisam de fontes próprias.
 
 ## O que a fonte sustenta
 
