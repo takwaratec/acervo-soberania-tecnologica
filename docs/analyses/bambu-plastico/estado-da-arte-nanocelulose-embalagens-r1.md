@@ -1,18 +1,26 @@
 ---
 tipo_documental: estado-da-arte
 estado_documental: em-revisao-documental
-titulo: "Nanocelulose de bambu e embalagens: estado da arte delimitado R1"
-data_revisao: 2026-12-25
+titulo: "Nanocelulose de bambu e embalagens: estado da arte delimitado R4"
+data_revisao: 2026-12-26
 responsavel_curadoria: Fabio Takwara
-assistencia_documental: "agente de IA; revisão humana pendente"
+assistencia_documental: "agente de IA; revisão humana e auditoria independente pendentes"
 gaveta: bambu-plastico
 frente: BAMBU-PLASTICO
-declaracao_ia: "Síntese produzida com assistência de IA a partir de cinco fontes integrais custodiadas e lidas; não homologada"
+declaracao_ia: "Síntese R4 ampliada a partir de cinco fontes integrais custodiadas e lidas; não homologada"
 ---
 
-# Nanocelulose de bambu e embalagens — estado da arte delimitado R2
+# Nanocelulose de bambu e embalagens — estado da arte delimitado R4
 
-**Escopo desta rodada:** a R2 preserva a coorte R1 de dez documentos, dos quais cinco tiveram texto integral obtido, custodiado e lido, e acrescenta a correção do registro de conferência e um capítulo de segregação de resíduos. As sementes bibliográficas novas permanecem nominais quando o integral não foi obtido por via autorizada. Não é uma revisão sistemática exaustiva.
+**Escopo desta rodada:** a R4 preserva a coorte de dez documentos, os cinco integrais já custodiados e o capítulo de segregação de resíduos. A alteração aprofunda as cinco fichas, explicita parâmetros, unidades, controles, localizadores e condições de transferência e atualiza esta síntese somente onde a nova cobertura justificou. Não é uma revisão sistemática exaustiva.
+
+## Incremento analítico R4
+
+As cinco fichas agora separam, em cada estudo, fato da fonte, interpretação curatorial, limite e condição de transferência. Borges passa a registrar morfologia, composição, retirada de amido e cozimento kraft: fibras de 2,38 mm, rendimento de 54,9% e kappa 67,8, sem transformar a previsão morfológica em ensaio de papel. Lin detalha as etapas NaOH/H₂O₂/HCl/H₂SO₄ e os resultados NFC/CNC: 952,45/124,50 nm de comprimento, 69,97/7,23 nm de diâmetro, cristalinidade de 68,51/78,87% e retenção de água de 9,70/13,07 g/g.
+
+Zhang (2020) explicita a separação por densidade, a moagem e a fabricação dos filmes, incluindo ângulos de contato de 72,4°/66,5° para LCNF e 26,2°/23,8° para CNF e a resistência aproximada de 184 MPa/160 MPa. Zhang (2024) acrescenta a composição/rendimento de LCSR, os estágios M1–M15, os diâmetros de 45,1/36,2 nm, a resistência em M9/M12 e o modelo de aerossol com ZIF-8. Casalini é tratado como evidência indireta: a matriz é NFC de eucalipto; o estudo acrescenta desenho de embalagem ativa, controles, doses, log CFU/g e a divergência de temperatura, sem sustentar transferência automática para bambu.
+
+Essa ampliação melhora a suficiência de cobertura para leitura editorial posterior, mas não altera a custódia, não recertifica os resultados e não fecha as lacunas de migração, toxicologia, barreira, escala, energia, custo, ACV ou fim de vida.
 
 ## Resumo Executivo
 

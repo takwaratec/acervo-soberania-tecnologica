@@ -3,22 +3,17 @@ schema: ACERVO_FICHA_R1
 tipo_documental: ficha-cientifica
 titulo: "Zhang et al. (2024): LCNF de tecidos fibroso e parenquimático do bambu e filmes"
 titulo_original: "Comparison of Lignocellulose Nanofibrils Extracted from Bamboo Fibrous and Parenchymal Tissues and the Properties of Resulting Films"
-autores:
-  - "Zhang, Xiaofeng"
-  - "Li, Jingpeng"
-  - "Bao, Gege"
-  - "Qin, Daochun"
-  - "Jin, Xiaobei"
+autores: ["Zhang, Xiaofeng", "Li, Jingpeng", "Bao, Gege", "Qin, Daochun", "Jin, Xiaobei"]
 ano: 2024
 veiculo: "Polymers, 16(13), artigo 1829"
 identificador: "doi:10.3390/polym16131829"
 licenca: "CC BY 4.0"
 estado_documental: em-revisao-documental
 homologacao_automatica: false
-versao: 1
-data_revisao: 2026-12-25
+versao: 2
+data_revisao: 2026-12-26
 responsavel_curadoria: Fabio Takwara
-assistencia_documental: "agente de IA; revisão humana pendente"
+assistencia_documental: "agente de IA; revisão humana, auditoria independente e homologação pendentes"
 gaveta: bambu-plastico
 frente: BAMBU-PLASTICO
 fonte_primaria: "XML integral do artigo, com tabelas e legendas"
@@ -27,47 +22,54 @@ pacote_fonte_privado: "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/BAMBU-
 drive_id: "1cD_GTWu3dP8HgoPYdhS_unS5o-ub8o-j"
 hash_sha256: "b5e984695d59518f6c79d45c20effb8f91a0f57b3cb770d33efc8663df290736"
 extracao: "_privado/governanca-operacional/extracoes/bambu-plastico/10.3390_polym16131829.txt"
-declaracao_ia: "ficha elaborada após leitura integral; revisão humana e homologação pendentes"
+declaracao_ia: "ficha R4 ampliada a partir da leitura integral e da extração custodiada; revisão humana, auditoria independente e homologação pendentes"
 ---
 
-# Zhang et al. (2024): LCNF de tecidos de bambu e filmes
+# Zhang et al. (2024) — ficha científica R4
 
-## 1. O que a obra é
+## 1. Pergunta e separação de tecidos
 
-Artigo experimental em Polymers 16(13), artigo 1829, DOI 10.3390/polym16131829, sob CC BY 4.0. Compara tecidos fibroso e parenquimático de colmos de Moso bamboo e filmes de lignocelulose nanofibrilada (LCNF).
+O artigo compara LCNF de tecido fibroso e parenquimático de bambu Moso e acompanha o efeito de ciclos de homogeneização sobre energia de processamento, morfologia, reologia e filmes. O resumo reporta necessidade de pelo menos nove ciclos para o tecido fibroso e seis para o parenquimático; os autores usam essa contagem como indicador operacional de demanda, sem converter o resultado em kWh por massa.
 
-## 2. O que a fonte afirma, com localizador
+O pó de bambu foi peneirado em 30–60 mesh e imerso em água deionizada por 2 min. Fibras sedimentaram e parênquima flutuou, atribuídos à densidade da parede celular e das cavidades. Essa separação é relevante para resíduos limpos porque permite preservar duas correntes em vez de misturar tecidos com necessidades de fibrilação diferentes.
 
-A fonte conclui que o tecido parenquimático exigiu menos processamento mecânico que o fibroso e que o filme de parênquima teve resistência à tração maior nas condições comparadas. A funcionalização com ZIF-8 aumentou proteção UV e reduziu bactérias no ensaio descrito; não foi teste de embalagem com alimento (seções 3.5–3.9; Figuras 5–10).
+## 2. Rota de LCNF e filmes
 
-## 3. Problema e método
+Cada tecido (20 g) recebeu 200 mL de ácido maleico 60% m/m, a 120 °C, por 3 h e 300 rpm. Após lavagem, o LCSR foi homogeneizado a 0,5%. Os estágios de homogeneização foram M1, M2, M4, M6, M9, M12 e M15. Filmes foram obtidos por filtração a vácuo de 200 mL de suspensão, prensagem com 10 kg e secagem ambiente por cinco dias.
 
-Pó de Moso bamboo foi separado por diferença de densidade. A hidrólise com ácido maleico produziu resíduos com lignina, que foram homogeneizados; filmes foram obtidos por filtração e secagem. ZIF-8 foi adicionado a uma série de filmes MOF-LCNF (seções 2.1–2.4).
+Para reforço funcional, ZIF-8 de aproximadamente 800 nm foi adicionado a 5%, 10% ou 15% em massa, misturado por 3 h a 400 rpm e filtrado. A caracterização incluiu composição, FTIR, XRD, SEM, AFM, viscosidade, potencial zeta, UV-vis, tração e ensaio antibacteriano. O ensaio com *E. coli* usou aerossol de 10⁶ CFU/mL, partículas de 1–5 μm, vazão de 0,3 mL/min por 5 min, lavagem com 20 mL de salina e plaqueamento, n=3.
 
-## 4. Principais achados
+## 3. Composição e estrutura
 
-A tabela de composição relata rendimento de 65,75 ± 2,16% para tecido fibroso e 61,61 ± 3,33% para parênquima após hidrólise; o teor de lignina residual ficou próximo de 31% (seção 3.1, Tabela 1). A separação completa foi descrita após pelo menos nove ciclos de homogeneização para tecido fibroso e seis para parênquima; os diâmetros médios foram 45,1 nm e 36,2 nm. A resistência à tração após nove ciclos foi 122,82 MPa para filme fibroso e 142,46 MPa para filme parenquimático (seções 3.5 e 3.7; Figuras 5–8).
+| Fração | α-celulose | Hemicelulose | Lignina | Rendimento LCSR |
+|---|---:|---:|---:|---:|
+| Fibrosa crua | 45,14 ± 1,42% | 28,76 ± 1,19% | 23,27 ± 0,88% | — |
+| Fibrosa após processo | 62,65 ± 3,14% | 4,31 ± 1,44% | 31,38 ± 1,25% | 65,75 ± 2,16% |
+| Parenquimática crua | 34,62 ± 1,25% | 39,14 ± 1,38% | 21,33 ± 1,07% | — |
+| Parenquimática após processo | 60,10 ± 2,17% | 5,24 ± 3,04% | 30,71 ± 2,06% | 61,61 ± 3,33% |
 
-## 5. Limites declarados e limites da ficha
+FTIR preservou bandas de celulose em 1162 e 898 cm⁻¹; sinais de lignina em 1510/1461 cm⁻¹ permaneceram, e a hemicelulose em 1242 cm⁻¹ diminuiu. O sinal de carbonila em 1726 cm⁻¹ e a carboxilação associada ao ácido maleico foram observados. XRD mostrou celulose I em 16,5° e 22,4°; a cristalinidade reportada foi 42,55% para LCSR fibroso e 37,21% para LCSR parenquimático.
 
-O artigo apresenta ciclos de homogeneização como indicador comparativo, mas não informa consumo específico em kWh por massa, custo industrial, recuperação de reagentes ou análise de ciclo de vida. O ensaio antibacteriano com ZIF-8 usou E. coli em aerossol e lavagem do filme; não mediu migração, toxicologia ou conservação de alimento. A presença de ZIF-8 e zinco exige avaliação própria antes de qualquer uso alimentar.
+## 4. Homogeneização, morfologia e propriedades
 
-## 6. Verificação documental
+As curvas de viscosidade exibiram comportamento pseudoplástico. O parênquima atingiu máximo após nove ciclos e depois caiu; a fibra não teve a mesma tendência até M15. Após dois ciclos ainda havia feixes. Em seis ciclos, o parênquima estava amplamente dissociado e abaixo de 100 nm; feixes fibrosos ainda persistiam. O tecido fibroso precisou de pelo menos nove ciclos para sol estável, com moagem/ultrassom para evitar entupimento; o parênquima não exigiu esse recurso na mesma medida.
 
-XML integral baixado do Europe PMC, com seções, Tabela 1, figuras e lista de suplementos. Os três suplementos listados tratam de cristalinidade, potencial zeta e tração; não são relatório de consumo energético. SHA-256 do XML custodiado: b5e984695d59518f6c79d45c20effb8f91a0f57b3cb770d33efc8663df290736.
+No estágio M9, o diâmetro foi 45,1 nm para F-LCNF e 36,2 nm para P-LCNF. O resumo indica resistência à tração de 122,82 MPa e 142,46 MPa, respectivamente. No detalhamento, F-LCNF passou de 122,82 MPa em M9 para 135,49 MPa em M12; P-LCNF passou de 142,46 MPa em M9 para 136,76 MPa em M12. O excesso de homogeneização pode encurtar fibrilas e reduzir o entrelaçamento. A LCNF ficou abaixo da CNF em resistência, atribuída à lignina que dificulta ligações de hidrogênio.
 
-## 7. Relação com a gaveta
+## 5. UV e ZIF-8
 
-É evidência direta de filmes LCNF feitos de tecido de colmo de bambu em bancada, incluindo uma modificação MOF. Não equivale a embalagem celulósica regenerada, filme para alimentos aprovado ou embalagem comercial.
+LCNF bloqueou quase toda a radiação UV-B (280–320 nm) e mais de 90% da UV-A (320–400 nm); F-LCNF transmitiu menos que P-LCNF. CNF foi transparente abaixo de 400 nm. No modelo de aerossol, a contagem de *E. coli* viva foi reduzida a um mínimo de 3.600 CFU/mL com MOF, contra 30.000 CFU/mL sem MOF; o aumento da razão de ZIF-8 reduziu a população viva.
 
-## 8. O que permite e o que não permite afirmar
+**Fato da fonte.** O ensaio antibacteriano é um modelo de superfície/aerossol, não um teste de alimento nem de embalagem em armazenamento. **Interpretação curatorial:** UV e antibacteriano aumentam o interesse para biomateriais técnicos, mas a presença de ZIF-8 e zinco torna migração, toxicologia e destinação pós-uso questões centrais antes de qualquer contato alimentar.
 
-Permite descrever os rendimentos, ciclos, diâmetros e resistências medidos no protocolo publicado. Não permite quantificar economia de energia, afirmar viabilidade econômica, segurança alimentar ou substituição de sacola/filme plástico.
+## 6. Conclusão, limites e transferência
 
-## 9. Controle de revisão
+Os autores defendem a utilização diferenciada dos tecidos: parênquima exige menos ciclos, enquanto a fibra requer mais homogeneização para atingir uma LCNF estável. O artigo não reporta kWh/kg, custo, balanço de água, escala contínua, WVTR, OTR, selagem ou migração.
 
-Ficha em revisão documental. Identidade, licença, extração, localizadores e ponteiro de custódia foram registrados; homologação e revisão científica final permanecem humanas.
+**Condições de transferência:** medir energia real por estágio; estabelecer critério de fim de fibrilação por diâmetro, viscosidade e estabilidade; controlar lignina e ácido maleico residual; testar filme em umidade e tração úmida; fazer migração/toxicologia do ZIF-8; e separar alegações de barreira UV das alegações antibacterianas.
 
-## Autoria e assistência documental
+**Hipóteses propositivas:** a separação fibroso/parenquimático pode reduzir energia total ao adequar ciclos a cada tecido; LCNF sem MOF pode atender biomaterial barreira UV, enquanto MOF deve ser avaliado como formulação técnica de uso restrito. Nenhuma dessas hipóteses é validação de embalagem alimentar.
 
-Texto estruturado com assistência de IA a partir da leitura integral e da extração. Curadoria e responsabilidade pela versão publicada permanecem sujeitas à revisão humana.
+## 7. Âncoras e referência
+
+Âncoras: método de separação; Tabela 1 de composição/rendimento; estágios M1–M15; seções de viscosidade e morfologia; tração; UV-vis; ensaio antibacteriano e conclusão. ZHANG, Xiaofeng et al. 2024. *Polymers*, 16(13), 1829. DOI: 10.3390/polym16131829. Custódia integral preservada; auditoria R4 e homologação pendentes.
