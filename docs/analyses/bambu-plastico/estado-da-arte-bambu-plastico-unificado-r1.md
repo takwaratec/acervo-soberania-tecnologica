@@ -1,17 +1,17 @@
 ---
 tipo_documental: estado-da-arte
 estado_documental: em-revisao-documental
-titulo: "Bambu, plástico e biomateriais: estado da arte unificado R2"
+titulo: "Bambu, plástico e biomateriais: estado da arte unificado R3"
 data_revisao: 2026-12-26
 responsavel_curadoria: Fabio Takwara
 assistencia_documental: "agente de IA; revisão humana e auditoria independente incremental pendentes"
 gaveta: bambu-plastico
 frente: BAMBU-PLASTICO
-versao: 2
+versao: 3
 declaracao_ia: "Síntese argumentativa R4 produzida a partir das fichas públicas já custodiadas; não homologada"
 ---
 
-# Bambu, plástico e biomateriais — estado da arte unificado R2
+# Bambu, plástico e biomateriais — estado da arte unificado R3
 
 ## Estatuto, método e fronteiras
 
@@ -19,27 +19,31 @@ Este texto consolida, em uma única leitura, três linhas que foram abertas em m
 
 Os denominadores são documentais. A gaveta BAMBU-PLASTICO reúne 15 fichas do eixo Bamboo Ware, regulação e mercado e cinco fichas do eixo de biomateriais. As 15 primeiras incluem 12 fichas do lote P2 e três fichas do adendo EFSA/UE; as cinco últimas são Borges (2018), Zhang (2020), Lin (2022), Casalini (2023) e Zhang (2024). As fontes integrais e seus hashes permanecem nos manifestos de [`CUSTODIA_P2_20261223.md`](CUSTODIA_P2_20261223.md), [`CUSTODIA_ADENDO_EFSA_UE_20261224.md`](CUSTODIA_ADENDO_EFSA_UE_20261224.md) e [`manifesto-custodia-nanocelulose-r1.json`](manifesto-custodia-nanocelulose-r1.json). Fontes apenas candidatas continuam candidatas; nenhum resumo foi usado como evidência integral.
 
-Em cada seção, **fato** significa afirmação localizável na ficha ou na fonte; **interpretação** é a articulação curatorial; **hipótese** é uma proposta de pesquisa. O estado documental continua `em-revisao-documental`, sem homologação automática. O PR #493 permanece uma linha aberta de correlação e custódia; o PR #539 permanece uma linha aberta de aprofundamento das cinco fichas. Esta consolidação os reconcilia por conteúdo em uma branch nova, sem merge remoto dos PRs.
+Em cada seção, a evidência é apresentada com seu localizador; a interpretação articula resultados de pesquisas diferentes; a hipótese é explicitamente proposta como agenda, sem ser confundida com resultado experimental. A síntese mantém a revisão humana como etapa necessária e conserva as versões históricas, os pareceres e as ressalvas nos instrumentos documentais correspondentes.
 
 ## 1. Genealogia do chamado plástico de bambu
 
 O nome «plástico de bambu» nasceu de uma operação de linguagem que aproxima uma carga vegetal de um material cuja matriz continua sendo uma resina sintética. As fichas de BfR, Comissão Europeia, FSA UK, LGL Bayern, AESAN e FCM registram o objeto de mesa como uma mistura de resina melamina-formaldeído (MFR) e pó ou fibra de bambu. O bambu dá aparência, volume e narrativa de naturalidade; não converte a matriz em polímero de bambu nem elimina a química da resina ([`ficha-bfr-2026-faq-melamina-bambu.md`](ficha-bfr-2026-faq-melamina-bambu.md), p. 2; [`ficha-fsa-uk-2024-bambu-plastico.md`](ficha-fsa-uk-2024-bambu-plastico.md)).
 
-**Fato.** A ação europeia «Bamboozling» registrou **748 casos notificados** em 21 países durante um ano. O balanço distribui esses casos em **644 produtos encontrados no mercado da UE** e **104 mercadorias rejeitadas na fronteira**; dentro dos 644 produtos de mercado, **580 eram vendidos, às vezes exclusivamente, pela internet**. Portanto, 644/104 são destinos de fiscalização e 580 é um subconjunto dos 644, não três categorias aditivas nem «medidas de mercado» independentes ([`ficha-ce-bamboozling-2022.md`](ficha-ce-bamboozling-2022.md), p. 2). **Interpretação.** A genealogia comercial combina a materialidade híbrida com alegações que deslocam a atenção para a planta. O problema não é a presença de bambu em qualquer material; é tratar carga vegetal, resina, uso, migração e destino como se fossem uma única propriedade.
+A ação europeia «Bamboozling» registrou **748 casos notificados** em 21 países durante um ano. O balanço distribui esses casos em **644 produtos encontrados no mercado da UE** e **104 mercadorias rejeitadas na fronteira**; dentro dos 644 produtos de mercado, **580 eram vendidos, às vezes exclusivamente, pela internet**. Portanto, 644/104 são destinos de fiscalização e 580 é um subconjunto dos 644, não três categorias aditivas nem «medidas de mercado» independentes ([`ficha-ce-bamboozling-2022.md`](ficha-ce-bamboozling-2022.md), p. 2). Essa precisão numérica importa porque a genealogia comercial combina uma materialidade híbrida com alegações que deslocam a atenção para a planta. A crítica não recai sobre a presença de bambu em qualquer material; recai sobre tratar carga vegetal, resina, uso, migração e destino como se fossem uma única propriedade.
 
 ## 2. Bamboo Ware: composição, resinas e aditivos
 
 O eixo Bamboo Ware deve ser separado dos biomateriais celulósicos. Nas fichas de mercado e segurança, a estrutura relevante é MFR termofixa com carga vegetal. Formaldeído residual e melamina são os analitos mais recorrentes; o pó de bambu é parte da formulação e pode introduzir constituintes de baixa massa molecular, contaminantes de origem ou incompatibilidade entre matriz e carga.
 
-Os ensaios reunidos não descrevem uma única formulação global. O BfR relata amostras de louça com bambu e recomenda não usar o material com alimento quente ou em micro-ondas ([`ficha-bfr-2026-faq-melamina-bambu.md`](ficha-bfr-2026-faq-melamina-bambu.md), pp. 2–5). LGL Bayern registra três de 20 amostras acima do limite e uma ação de recall ([`ficha-lgl-bayern-2018-bambu.md`](ficha-lgl-bayern-2018-bambu.md)). Liu et al. encontraram 35,90% das peças de bambu acima do critério chinês de melamina, contra 2,33% das peças de melamina pura e 0% das peças de palha de trigo ([`ficha-liu-2024-toxics-melamina.md`](ficha-liu-2024-toxics-melamina.md), p. 6).
+Os ensaios reunidos não descrevem uma única formulação global. O BfR informa que, em cerca de um terço dos artigos de Bamboo Ware testados, a liberação de melamina ou formaldeído excedeu os limites; entre os artigos convencionais de MFR, a fração foi de cerca de 15%. O maior nível de formaldeído no Bamboo Ware alcançou 60 vezes o limite permitido. A fonte não converte essas frações em risco populacional e recomenda não usar louça de MFR com alimento líquido quente ou no micro-ondas ([`ficha-bfr-2026-faq-melamina-bambu.md`](ficha-bfr-2026-faq-melamina-bambu.md), pp. 2–5).
 
-**Limite.** Esses resultados são de louça, amostras ou formulações específicas. Eles não autorizam extrapolar a concentração para qualquer produto que contenha bambu, tampouco para papel, CNF, CNC, LCNF ou celulose regenerada.
+O LGL Bayern examinou 20 amostras em uma investigação oficial de mercado. Três amostras, equivalentes a 15%, excederam o limite de formaldeído de 15 mg/kg: as amostras 4, 7 e 11 apresentaram 333, 266 e 191 mg/kg, respectivamente. As três foram consideradas capazes de oferecer risco à saúde humana e tiveram recall iniciado ([`ficha-lgl-bayern-2018-bambu.md`](ficha-lgl-bayern-2018-bambu.md), página HTML capturada). O denominador é o conjunto de 20 amostras dessa investigação, não uma estimativa de todos os artigos comercializados.
+
+Liu et al. coletaram, entre janeiro e abril de 2022, 24 tigelas e 22 copos de 11 marcas de louça de melamina, bambu e palha de trigo em mercados digitais e lojas de Xangai. Depois da correção por área, a concentração média de melamina migrada foi de 0,17 mg/dm² para a louça de bambu, 0,07 mg/dm² para a de melamina e menor que 0,01 mg/dm² para a de palha de trigo. A fração acima do limite chinês de 0,2 mg/dm² foi de 35,90% para bambu, 2,33% para melamina e 0,00% para palha de trigo ([`ficha-liu-2024-toxics-melamina.md`](ficha-liu-2024-toxics-melamina.md), p. 6). O resultado descreve a amostra de Xangai, o analito medido e o critério chinês; não permite inferir risco brasileiro nem contradiz, por si só, a observação dos autores de que as concentrações estavam alinhadas ao limite europeu.
+
+Esses resultados ganham força quando lidos em conjunto, mas não formam uma taxa universal de não conformidade. São ensaios de louça, amostras e condições específicas, com denominadores diferentes. Não autorizam extrapolar a concentração para qualquer produto que contenha bambu, tampouco para papel, CNF, CNC, LCNF ou celulose regenerada.
 
 ## 3. Mercado, alegações ambientais e greenwashing
 
 As alegações «100% bambu», «natural», «biodegradável» e «compostável» precisam ser decompostas. A Comissão Europeia e a FSA UK tratam como enganosa a apresentação que oculta a fração plástica ou sugere biodegradação do conjunto; a FSA UK registra também que o material misto não é reciclável como bambu ou como fluxo convencional de plástico ([`ficha-ce-bamboozling-2022.md`](ficha-ce-bamboozling-2022.md); [`ficha-fsa-uk-2024-bambu-plastico.md`](ficha-fsa-uk-2024-bambu-plastico.md)).
 
-O dado comercial da ficha Comex Stat — **US$ 18.243.698 de importação e US$ 156.833 de exportação** nos quatro NCM em 2025 — mostra circulação econômica de códigos aduaneiros. No código 48236100, a importação passou de **US$ 60.139 em 2020 para US$ 317.752 em 2025**, aproximadamente 5,3 vezes. A API não distingue resina com pó de bambu, bambu prensado ou composição efetiva de cada peça ([`ficha-comex-4ncm-2020-2025.md`](ficha-comex-4ncm-2020-2025.md)). **Interpretação.** Mercado, alegação e material devem ser auditados em camadas: rótulo e publicidade, composição declarada, composição medida, uso pretendido e fim de vida.
+O dado comercial da ficha Comex Stat — **US$ 18.243.698 de importação e US$ 156.833 de exportação** nos quatro NCM em 2025 — mostra circulação econômica de códigos aduaneiros. No código 48236100, a importação passou de **US$ 60.139 em 2020 para US$ 317.752 em 2025**, aproximadamente 5,3 vezes. A API não distingue resina com pó de bambu, bambu prensado ou composição efetiva de cada peça ([`ficha-comex-4ncm-2020-2025.md`](ficha-comex-4ncm-2020-2025.md)). O dado, assim, ilumina a circulação comercial sem resolver a identidade material: rótulo e publicidade, composição declarada, composição medida, uso pretendido e fim de vida continuam sendo camadas distintas.
 
 Para celulose e nanocelulose, a alegação muda de natureza. Uma folha de papel kraft, um filme de CNF e um compósito de LCNF com ZIF-8 não são «plástico de bambu» apenas porque a matéria-prima é bambu. A origem vegetal também não prova biodegradabilidade, compostabilidade, segurança ou menor impacto ambiental do produto completo.
 
@@ -49,7 +53,7 @@ No Brasil, a RDC 56/2012 registra **LME(T) de 15 mg/kg para formaldeído na p. 1
 
 Na União Europeia, a nota do grupo FCM de 2020 registrou que não havia base legal para farinha de bambu como aditivo, e a AESAN tratou plásticos com carga vegetal não autorizada como não conformes ([`ficha-fcm-wg-note-2020-bambu.md`](ficha-fcm-wg-note-2020-bambu.md), p. 3; [`ficha-aesan-2021-plasticos-bambu.md`](ficha-aesan-2021-plasticos-bambu.md)). A atualização posterior precisa ser incorporada: a EFSA 2019 concluiu que a informação não sustentava a autorização de «wood flour and fibres, untreated» (FCM 96), rejeitou a presunção de inércia da madeira e exigiu avaliação caso a caso por espécie, origem, processamento e compatibilização, com migração comparativa com e sem o aditivo ([`ficha-efsa-2019-fcm96.md`](ficha-efsa-2019-fcm96.md), Abstract, Introduction 1.1 e Assessment 3.1). O Regulamento (UE) 2023/1442 revogou FCM 96 e FCM 121; o Regulamento (UE) 2025/2240 manteve medidas transitórias específicas para pedidos de madeira não tratada, sem criar autorização para bambu ([`ficha-ue-2023-1442-revogacao-fcm96.md`](ficha-ue-2023-1442-revogacao-fcm96.md), Considerando 3 e Anexo; [`ficha-ue-2025-2240-transicao-fcm96.md`](ficha-ue-2025-2240-transicao-fcm96.md), pp. 1–2).
 
-**Convergência.** A regulação não autoriza a inferência «vegetal = inerte». **Limite.** FCM é regime de contato com alimento; a analogia com painéis construtivos ou PU vegetal serve para o método de declarar origem, tratamento, emissão e destino, não para transportar o regime jurídico.
+A convergência regulatória está na recusa da inferência «vegetal = inerte». FCM é regime de contato com alimento; a comparação com painéis construtivos ou PU vegetal pode orientar a declaração de origem, tratamento, emissão e destino, mas não transporta o regime jurídico de uma aplicação para outra.
 
 ## 5. Celulose, papel, CNF, CNC, LCNF e celulose regenerada
 
@@ -59,19 +63,19 @@ Há uma genealogia tecnológica diferente, centrada na fração celulósica e no
 
 Borges et al. estudaram *Bambusa vulgaris* para polpa kraft de papel sackraft. A morfologia registrou fibras de 2,38 mm, largura de 26,73 μm, lúmen de 15,31 μm, espessura de parede de 5,95 μm e índice de Runkel 0,78. A composição incluiu 23,2% de lignina total, 46,2% de glucanas, 15,7% de xilanas e 8,9% de extrativos (Tabelas 3–5 da ficha [`ficha-borges-2018-papel-sackraft.md`](ficha-borges-2018-papel-sackraft.md)).
 
-O cozimento usou álcali efetivo de 9,8% como NaOH, sulfidez de 35%, 170 °C e 180 min totais; o rendimento foi 54,9% e o kappa 67,8. **Fato.** Os autores consideram o resultado competitivo e apontam que o amido foi removido antes da polpação. **Limite.** O artigo não fabricou nem ensaiou a folha sackraft final; não há dado de rasgo, tração, barreira, selagem, custo, energia ou água.
+O cozimento usou álcali efetivo de 9,8% como NaOH, sulfidez de 35%, 170 °C e 180 min totais; o rendimento foi 54,9% e o kappa 67,8. Os autores consideram o resultado competitivo e apontam que o amido foi removido antes da polpação. A pesquisa, contudo, não fabricou nem ensaiou a folha sackraft final: rasgo, tração, barreira, selagem, custo, energia e água permanecem sem medição.
 
 ### 5.2 NFC, CNC e resíduo de broto
 
 Lin et al. trabalharam com partes basais de brotos de *Leleba oldhami* provenientes de processamento industrial. A rota combinou extração, NaOH 5%, H₂O₂ 8%, HCl com ultrassom e, para CNC, H₂SO₄ 62%. NFC mediu 952,45 ± 38,53 nm de comprimento e 69,97 ± 3,21 nm de diâmetro; CNC mediu 124,50 ± 51,94 nm e 7,23 ± 2,07 nm. Os potenciais zeta foram −15,5 ± 0,87 mV e −34,3 ± 1,23 mV, e os índices de cristalinidade 68,51% e 78,87% ([`ficha-lin-2022-nanocelulose-residuo-broto.md`](ficha-lin-2022-nanocelulose-residuo-broto.md), seções de morfologia e XRD).
 
-A retenção de água foi 9,70 g/g para NFC e 13,07 g/g para CNC, contra 6,55 g/g para a IDF; a retenção de óleo foi 6,37 g/g para NFC e 3,31 g/g para CNC. **Interpretação.** Esses valores qualificam uma suspensão ou pó para desenvolvimento de biomaterial, mas não demonstram filme de embalagem, migração, toxicologia ou desempenho em alimento. A fonte explicitamente pede avaliação toxicológica antes do uso na indústria alimentícia.
+A retenção de água foi 9,70 g/g para NFC e 13,07 g/g para CNC, contra 6,55 g/g para a IDF; a retenção de óleo foi 6,37 g/g para NFC e 3,31 g/g para CNC. Esses valores qualificam uma suspensão ou pó para desenvolvimento de biomaterial, mas não demonstram filme de embalagem, migração, toxicologia ou desempenho em alimento. A própria fonte pede avaliação toxicológica antes do uso na indústria alimentícia.
 
 ### 5.3 CNF e LCNF de tecidos do colmo
 
 Zhang et al. (2020) separaram fibra e parênquima de Moso bamboo por sedimentação/flutuação, produziram CNF por remoção mais intensa de lignina e LCNF por ácido maleico, e fabricaram filmes por filtração, prensagem e secagem. Os diâmetros foram aproximadamente 10–20 nm para CNF e 20–40 nm para LCNF; os ângulos de contato foram 72,4°/66,5° para F/P-LCNF e 26,2°/23,8° para F/P-CNF. A tração aproximada foi 184 MPa para CNF e 160 MPa para LCNF ([`ficha-zhang-2020-nanofibrilas-bambu.md`](ficha-zhang-2020-nanofibrilas-bambu.md), seções 3–4).
 
-Zhang et al. (2024) usaram ácido maleico, separaram os tecidos e acompanharam M1, M2, M4, M6, M9, M12 e M15. O LCSR fibroso teve 65,75 ± 2,16% de rendimento e o parenquimático 61,61 ± 3,33%; em M9, os diâmetros foram 45,1 e 36,2 nm. A resistência em M9 foi 122,82 MPa para F-LCNF e 142,46 MPa para P-LCNF; em M12, 135,49 e 136,76 MPa. **Fato.** O parênquima atingiu desfibrilação com menos ciclos. **Limite.** Ciclos não são kWh/kg; não há WVTR, OTR, selagem, migração ou escala contínua ([`ficha-zhang-2024-lcnf-filmes.md`](ficha-zhang-2024-lcnf-filmes.md), seções 2–5).
+Zhang et al. (2024) usaram ácido maleico, separaram os tecidos e acompanharam M1, M2, M4, M6, M9, M12 e M15. O LCSR fibroso teve 65,75 ± 2,16% de rendimento e o parenquimático 61,61 ± 3,33%; em M9, os diâmetros foram 45,1 e 36,2 nm. A resistência em M9 foi 122,82 MPa para F-LCNF e 142,46 MPa para P-LCNF; em M12, 135,49 e 136,76 MPa. O parênquima atingiu desfibrilação com menos ciclos, mas ciclos não são kWh/kg: WVTR, OTR, selagem, migração e escala contínua ainda não foram medidos ([`ficha-zhang-2024-lcnf-filmes.md`](ficha-zhang-2024-lcnf-filmes.md), seções 2–5).
 
 ### 5.4 Celulose regenerada
 
@@ -81,7 +85,7 @@ O corpus integral desta rodada não contém uma rota validada de dissolução e 
 
 Casalini et al. produziram filmes de NFC de eucalipto com óleos essenciais de tomilho, canela e orégano e os testaram contra *E. coli*, *S. aureus* e em framboesas. Tomilho a 0,37 mg óleo/mg filme e orégano a 0,62 mg/mg chegaram a aproximadamente 100% de atividade em condições in vitro; em framboesas, fungos/leveduras no dia 12 chegaram a 2,6 log CFU/g com orégano no primeiro teste e a 0 log CFU/g com tomilho e combinação tomilho-orégano no segundo. A perda de massa não diferiu significativamente entre tratamentos em vários tempos ([`ficha-casalini-2023-embalagem-ativa-framboesa.md`](ficha-casalini-2023-embalagem-ativa-framboesa.md), seções 3–4).
 
-**Fato.** A matriz foi NFC de eucalipto, não bambu. O estudo teve controles, duplicatas, quatro caixas por tratamento e painel sensorial de 21 pessoas, mas não mediu migração ou toxicologia. Há divergência interna entre 1 °C no método e 0,5 °C em legendas. **Interpretação.** Casalini é evidência de desenho experimental para embalagem ativa, não evidência de que NFC de bambu conservará framboesa ou de que um óleo essencial seja seguro em qualquer matriz.
+A matriz foi NFC de eucalipto, não bambu. O estudo teve controles, duplicatas, quatro caixas por tratamento e painel sensorial de 21 pessoas, mas não mediu migração ou toxicologia; há divergência interna entre 1 °C no método e 0,5 °C em legendas. Casalini oferece um desenho experimental para embalagem ativa, não evidência de que NFC de bambu conservará framboesa ou de que um óleo essencial seja seguro em qualquer matriz.
 
 Zhang et al. (2024) adicionaram ZIF-8 à LCNF e observaram redução de *E. coli* viva de 30.000 para 3.600 CFU/mL no modelo de aerossol. Esse resultado não é teste de alimento, migração ou aprovação regulatória. ZIF-8, zinco e qualquer ativo devem ter uma trilha própria de exposição e destinação.
 
@@ -109,7 +113,7 @@ As fichas de Bertolini (2011/2014), Zaia (2015) e Lopes (2021), na gaveta [`BAMB
 
 O PU vegetal é uma família de formulações, não uma substância única. Napolitano (2024), na gaveta [`PU-VEGETAL`](../pu-vegetal/), registra, no PU de mamona, **+261% no módulo compressivo e +373% na resistência após 30 dias a 100% de umidade relativa**, enquanto anéis de bambu perdem até **78%** em módulo e resistência; o painel também perde carga máxima ([`../pu-vegetal/napolitano-2024-paineis-sanduiche-bambu-pu-mamona-umidade.md`](../pu-vegetal/napolitano-2024-paineis-sanduiche-bambu-pu-mamona-umidade.md), pp. 4, 6–7). Isso não resolve intemperismo, ciclos de umidade, UV, fogo, fragmentação ou fim de vida.
 
-**Hipótese propositiva de Fabio Takwara.** Aparas ou partículas de bambu quimicamente preservado poderiam ser estabilizadas em um componente construtivo não alimentar de PU vegetal. **Condição epistemológica:** nenhum estudo custodiado testou esta combinação, nenhum mediu lixiviação do preservante encapsulado e nenhum autor autorizou chamá-la de neutralização. Encapsulamento pode reduzir liberação em uma condição; não significa destruição, neutralização ou eliminação do contaminante.
+A hipótese propositiva de Fabio Takwara é estudar se aparas ou partículas de bambu quimicamente preservado podem ser estabilizadas em um componente construtivo não alimentar de PU vegetal. Nenhum estudo custodiado testou essa combinação ou mediu a lixiviação do preservante encapsulado. O encapsulamento pode reduzir a liberação em uma condição experimental; não significa destruição, neutralização ou eliminação do contaminante.
 
 ## 11. Viabilidade tecnológica, econômica e socioambiental
 
@@ -121,7 +125,7 @@ O estado da arte não sustenta, hoje, as frases «substitui PE/PP», «é plást
 
 ## 12. Agenda propositiva de pesquisa
 
-1. **Huang et al. (2024) permanece prioridade.** Obter o integral e suplementos por acesso autorizado; registrar custódia; ler integralmente; não usar o resumo como evidência.
+1. **Huang et al. (2024) permanece prioridade.** Obter o integral e os suplementos por acesso autorizado, lê-los integralmente e não usar o resumo como evidência.
 2. **Harmonizar matéria-prima.** Comparar broto, colmo, fibra, parênquima, cavaco e aparas em base seca, com identidade, idade, composição, cinzas, lignina, hemicelulose e rendimento.
 3. **Definir funções de embalagem.** Ensaiar papel, filme passivo, filme ativo, bandeja e saco em unidades funcionais separadas, com PE/PP e papel comercial como controles.
 4. **Medir desempenho.** Incluir gramatura, espessura, tração, rasgo, perfuração, resistência úmida, WVTR, OTR, selagem, aderência e estabilidade.
@@ -133,9 +137,13 @@ O estado da arte não sustenta, hoje, as frases «substitui PE/PP», «é plást
 
 ## Conclusão
 
-O nome «plástico de bambu» reúne materiais e regimes que precisam ser separados. Bamboo Ware é, nas fontes desta gaveta, um compósito de resina sintética e carga vegetal com problemas documentados de migração e alegações ambientais. Papel kraft, NFC, CNC e LCNF são rotas celulósicas com evidência laboratorial própria, promissora para biomateriais e embalagens, mas ainda insuficiente para segurança, escala e substituição funcional. PU vegetal com resíduo preservado é uma hipótese de valorização não alimentar, ainda sem demonstração de imobilização ou neutralização.
+O nome «plástico de bambu» reúne materiais e regimes que precisam ser separados. Nas fontes examinadas, Bamboo Ware é um compósito de resina sintética e carga vegetal, associado a resultados de migração que não podem ser reduzidos a uma questão de imagem ambiental. A crítica a esse mercado não encerra a investigação sobre o bambu; ela abre uma pergunta mais exigente: como transformar a planta e seus resíduos em tecnologia material sem repetir a distância entre alegação e composição.
 
-A síntese unificada preserva o que cada linha sabe e o que ainda não sabe. O avanço seguinte é experimental e documental: custodiar os integrais pendentes, harmonizar funções, medir migração e desempenho e manter as correntes limpas separadas do passivo químico.
+Papel kraft, NFC, CNC e LCNF respondem parcialmente a essa pergunta. Eles mostram que resíduos de brotos, fibras e tecidos do colmo podem assumir funções técnicas mensuráveis, e que filmes ativos podem ser desenhados com controle microbiológico e sensorial. Ainda faltam, porém, barreiras, migração, escala, energia, custo e destino para que potencial de laboratório se converta em embalagem responsável. A soberania tecnológica da cadeia do bambu depende dessa passagem completa entre matéria-prima, processo, produto, uso e fim de vida.
+
+O mesmo princípio vale para o passivo. Resíduo limpo pré-tratamento pode ser valorizado quando sua origem e composição são conhecidas; madeira ou bambu com preservantes, adesivos ou contaminantes exige outra responsabilidade. A hipótese de estabilização em PU vegetal permanece restrita a componentes não alimentares e não autoriza dizer que o contaminante foi neutralizado. Desenvolver novos produtos sem medir lixiviação, envelhecimento e destino apenas deslocaria o problema.
+
+O próximo avanço é, portanto, simultaneamente científico e territorial: comparar funções reais, medir desempenho e exposição, recuperar processos e manter separadas as correntes limpas das correntes contaminadas. É nessa disciplina que o bambu deixa de ser apenas uma imagem ambiental e pode se tornar base de uma cadeia produtiva tecnicamente soberana.
 
 ## Referências de trabalho
 
