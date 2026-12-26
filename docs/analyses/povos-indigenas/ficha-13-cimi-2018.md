@@ -42,3 +42,5 @@ Fonte do binário: custódia local da frente, `_privado/governanca-operacional/m
 ## Apropriação analítica R4
 
 O relatório de 2018 reúne violência contra a pessoa, contra o patrimônio e por omissão estatal. A obra é uma série de documentação de ocorrências, com contexto narrativo e resumo estadual, não um painel populacional. Ela permite acompanhar mecanismos de conflito e desassistência, mas mudanças de fontes e cobertura limitam comparações anuais. Não há observação local de Ceilândia; qualquer uso quantitativo deve preservar categoria, ano e denominador (CIMI, 2019).
+
+O valor histórico da edição está em conservar a transição entre registros de conflito fundiário, invasão e agressão pessoal numa conjuntura específica. As tabelas não são apenas anexos: são a forma de classificação que define o universo visível do relatório. A leitura deve acompanhar notas, fontes e casos descritos, distinguindo ocorrência documentada de estimativa da realidade. Essa distinção evita usar a série como se fosse boletim policial completo ou estatística de população exposta.

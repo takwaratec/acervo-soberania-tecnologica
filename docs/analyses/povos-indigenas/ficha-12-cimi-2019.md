@@ -42,3 +42,5 @@ Fonte do binário: custódia local da frente, `_privado/governanca-operacional/m
 ## Apropriação analítica R4
 
 O relatório de 2019 constrói um inventário de conflitos, agressões, invasões e omissões por estado e caso. A tipologia é curatorial do CIMI e não deve ser confundida com classificação penal ou epidemiológica. Seu ganho científico-documental está em manter circunstância, território e agentes no mesmo registro; sua limitação é a dependência da notificação e da cobertura. A ficha deve conservar as notas de cada quadro e não converter ausência de registro em ausência de violência (CIMI, 2020).
+
+O relatório permite ver como uma mesma Terra Indígena pode aparecer em mais de uma categoria — por exemplo, invasão patrimonial, ameaça a pessoas e falha de proteção — sem que isso constitua três vítimas independentes. A série estadual serve à localização dos casos, enquanto os textos narrativos permitem reconstruir contexto e resposta pública. Essa combinação de tabela e narrativa é a principal contribuição da obra; sua principal limitação é que o leitor não tem denominador comum para transformar ocorrência documentada em risco comparável entre povos.

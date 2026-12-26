@@ -47,3 +47,5 @@ Fonte do binário: custódia local da frente, `_privado/governanca-operacional/m
 ## Apropriação analítica R4
 
 Stock e Fonseca criticam o olhar que só reconhece indígenas em aldeias. O artigo é conceitual e qualitativo: mostra como categorias institucionais e imagens públicas tornam invisíveis trabalho, moradia, parentesco e mobilização na cidade. Não estima população nem trata Ceilândia; sua contribuição é explicar o mecanismo do apagamento e orientar a interpretação do Censo e de pesquisas locais (STOCK; FONSECA, 2013).
+
+O texto desloca a pergunta de “por que o indígena veio para a cidade?” para “como a cidade produz a condição de ser visto ou não visto como indígena?”. Essa inversão é metodologicamente importante: a ausência de aldeia não pode ser usada como ausência de povo ou de direitos. A obra é uma intervenção crítica, não uma pesquisa censitária; seus conceitos precisam ser testados em campos locais com escuta dos sujeitos e observação das instituições.

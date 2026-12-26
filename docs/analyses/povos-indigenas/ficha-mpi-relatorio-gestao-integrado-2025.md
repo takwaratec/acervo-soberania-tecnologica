@@ -49,3 +49,5 @@ Fonte do binário: custódia local da frente, `_privado/governanca-operacional/m
 ## Apropriação analítica R4
 
 O relatório integrado 2025 organiza planejamento, governança, execução e resultados do MPI, permitindo ver a política indigenista como coordenação intersetorial. Indicadores de processo não são indicadores de impacto: entregas e pactuações não medem, sozinhas, segurança territorial ou qualidade do serviço. A agregação nacional e a posição institucional limitam a crítica independente. Não sustenta diagnóstico de Ceilândia (MPI, 2025).
+
+O formato integrado aproxima planejamento, orçamento, riscos, ações e resultados em uma mesma prestação de contas. Essa arquitetura é útil para localizar onde demarcação, proteção e políticas sociais são atribuídas, mas pode ocultar diferenças territoriais ao agregar os dados. A ficha deve conferir se cada indicador é produto, resultado ou impacto e registrar quando o relatório apenas anuncia uma iniciativa. A ausência de uma avaliação externa é um limite substantivo da fonte.

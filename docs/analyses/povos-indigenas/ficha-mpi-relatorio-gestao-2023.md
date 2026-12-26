@@ -48,3 +48,5 @@ Fonte do binário: custódia local da frente, `_privado/governanca-operacional/m
 ## Apropriação analítica R4
 
 O Relatório de Gestão 2023 descreve estrutura, programas, orçamento e resultados do MPI. Sua unidade de análise é a ação governamental, não uma amostra de povos. Metas e execução financeira documentam capacidade institucional, mas não provam melhora de vida ou redução de violência. A perspectiva é autorrelatada e deve ser cruzada com IBGE, CIMI, FUNAI e avaliações independentes. Não há recorte específico de Ceilândia (MPI, 2024).
+
+O relatório permite reconstruir competências, programas, governança e indicadores de entrega no primeiro ciclo do ministério, mas sua prestação de contas não contém pesquisa de recepção pelos povos. A diferença entre execução e impacto é central: uma ação orçamentária pode ter sido realizada sem resolver a barreira territorial ou cultural que motivou a política. A ficha deve extrair responsabilidades e metas como elementos de pesquisa, e não tratá-los como prova de eficácia.

@@ -49,3 +49,5 @@ Fonte do binário: custódia local da frente, `_privado/governanca-operacional/m
 ## Apropriação analítica R4
 
 A publicação do IBGE detalha pessoas e domicílios indígenas segundo situação urbana ou rural, com indicadores de infraestrutura e composição domiciliar. Sua contribuição é materializar a categoria indígena urbana, mantendo a distinção entre urbano e fora de Terra Indígena. As tabelas não explicam trajetórias, discriminação ou adequação cultural dos serviços e não oferecem diagnóstico de Ceilândia sem tabulação específica. Cada indicador deve ser citado com seu denominador e recorte geográfico (IBGE, 2022).
+
+O volume permite comparar características de pessoas e domicílios por situação urbana/rural e por localização dentro/fora de Terras Indígenas. Essa matriz é a principal contribuição: mostra que a desigualdade pode estar no domicílio, no acesso a saneamento, na escolarização e na composição familiar, e não apenas na posição do mapa. A leitura exige conferir a população de referência de cada tabela e a possibilidade de célula não divulgada por sigilo. Médias nacionais não informam as condições de uma família ou bairro de Ceilândia.

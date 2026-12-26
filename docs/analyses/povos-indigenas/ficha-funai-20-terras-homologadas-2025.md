@@ -48,3 +48,5 @@ Fonte do binário: custódia local da frente, `_privado/governanca-operacional/m
 ## Apropriação analítica R4
 
 A notícia registra quatro homologações e o total de 20 terras homologadas no governo. Seu objeto é o ato administrativo e seu significado político, não o conjunto da demarcação. Homologar é etapa decisiva, mas não elimina automaticamente invasões, pendências registrais ou conflitos. Como comunicação institucional, a peça não avalia impacto independente nem trata Ceilândia; deve ser lida com os atos oficiais e as fases processuais (FUNAI, 2025).
+
+O texto deve ser situado na cadeia demarcatória: terras homologadas já atravessaram identificação, declaração e decisão presidencial; a notícia não informa que uma área nova foi criada nem que todas as pendências de proteção foram resolvidas. A contagem de 20 é um resultado administrativo acumulado sob o governo, não fluxo anual comparável sem datas e sem a lista completa de processos. A ficha usa a fonte para linha do tempo e responsabilidade institucional, não para medir segurança territorial.

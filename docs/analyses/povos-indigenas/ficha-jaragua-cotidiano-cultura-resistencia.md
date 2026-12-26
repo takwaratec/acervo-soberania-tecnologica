@@ -48,3 +48,5 @@ Fonte do binário: custódia local da frente, `_privado/governanca-operacional/m
 ## Apropriação analítica R4
 
 O estudo do Pico do Jaraguá acompanha cotidiano, cultura e resistência Guarani dentro da metrópole paulistana. A abordagem qualitativa e territorial mostra que presença urbana não dissolve territorialidade; produz conflitos de visibilidade, acesso e reconhecimento. É caso situado, não retrato de todos os indígenas urbanos nem de Ceilândia. Sua contribuição é oferecer mecanismos para ler circulação, memória e resistência junto aos dados censitários (OLIVEIRA; PAPALI; GOMES, 2021).
+
+O cotidiano é o nível empírico que permite ao artigo fugir de duas reduções: a terra como polígono administrativo e a cidade como espaço de assimilação. Práticas culturais, relações com o entorno, disputas de reconhecimento e resistência aparecem como formas concretas de produzir território. O estudo de caso não informa quantos indígenas vivem em São Paulo nem mede políticas públicas; sua riqueza está na descrição localizada. A ficha deve usá-lo para qualificar o Censo, não para substituir sua escala.

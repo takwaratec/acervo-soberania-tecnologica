@@ -49,3 +49,5 @@ Fonte do binário: custódia local da frente, `_privado/governanca-operacional/m
 ## Apropriação analítica R4
 
 A notícia informa que a Funai mantinha 149 estudos de identificação e delimitação em andamento. O número é retrato administrativo de uma carteira, não previsão de quantas terras serão declaradas. A fase inicial reúne estudos antropológicos, históricos, fundiários e ambientais; existência do estudo não garante conclusão, prazo ou proteção. A fonte não mede violência nem urbanidade e deve ser cotejada com a base de fases e atos de cada processo (FUNAI, 2024).
+
+O texto é uma comunicação institucional sobre a carteira de estudos e deve ser lido como fotografia datada. Seu resultado não é apenas “149”: é a demonstração de que a política fundiária opera por processos individualizados, com grupos técnicos, levantamentos e contraditório antes de qualquer declaração. A notícia não apresenta os 149 dossiês, critérios de priorização, duração ou taxa de conclusão. Por isso, não sustenta uma avaliação de desempenho; sustenta a existência de demanda administrativa em fase inicial.

@@ -48,3 +48,5 @@ Fonte do binário: custódia local da frente, `_privado/governanca-operacional/m
 ## Apropriação analítica R4
 
 O estudo sobre indígenas do Xingu em Canarana investiga deslocamento, encontro e diferença entre aldeia e cidade por abordagem qualitativa. Mostra que circulação para estudar, trabalhar ou acessar serviços não elimina território de origem; produz negociações de identidade e redes. O caso não representa indígenas urbanos nem Ceilândia e não deve ser usado como estatística. Sua contribuição é formular hipóteses sobre mobilidade e serviços (AQUI NÃO É IGUAL ALDEIA..., 2023).
+
+O artigo observa a cidade de Canarana como lugar de encontro entre indígenas do TIX, trabalhadores, serviços e instituições. A diferença expressa no título é uma categoria dos próprios encontros: postos de trabalho, “cargos”, consumo e relações urbanas não repetem a vida na aldeia. O resultado é uma descrição de regimes de circulação e alteridade, não uma escala de urbanização. A fonte ajuda a construir perguntas sobre mobilidade e reconhecimento, mas não autoriza generalização para o DF.

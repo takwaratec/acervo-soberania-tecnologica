@@ -42,3 +42,5 @@ Fonte do binário: custódia local da frente, `_privado/governanca-operacional/m
 ## Apropriação analítica R4
 
 O relatório de 2015 organiza assassinatos, ameaças, invasões e omissões em casos documentados. A contextualização mostra relações entre conflito territorial e violência pessoal, mas o documento não estima risco relativo. A seleção depende de registros e da possibilidade de confirmação pela rede do CIMI; por isso, o silêncio de uma categoria é indeterminado. Deve ser usado como linha histórica, não como diagnóstico urbano atual (CIMI, 2016).
+
+As tabelas estaduais e os relatos de caso cumprem funções diferentes: as primeiras permitem localizar e contar registros; os segundos explicam a sequência de conflito, ameaça, resistência e resposta pública. A conclusão política do relatório denuncia a continuidade da violência, mas a curadoria não deve convertê-la em tendência quantitativa sem comparar regras de inclusão com outras edições. A fonte é especialmente útil para memória e historicização, não para preencher lacunas contemporâneas.

@@ -42,3 +42,5 @@ Fonte do binário: custódia local da frente, `_privado/governanca-operacional/m
 ## Apropriação analítica R4
 
 O relatório de 2020 lê violência territorial e desassistência no contexto da pandemia. Sua documentação combina ocorrências, relatos e bases públicas, com categorias próprias para invasões, ataques e omissões. A pandemia altera simultaneamente risco e observabilidade, razão pela qual comparações com anos anteriores exigem cautela. O relatório sustenta a existência documentada de violações, mas não permite inferir taxas nem um diagnóstico urbano de Ceilândia (CIMI, 2021).
+
+O desenho anual registra tanto agressões diretamente identificáveis quanto falhas de atenção em saúde e educação, e a discussão aproxima esses campos sem converter a aproximação em prova estatística. O período de pandemia é uma limitação metodológica adicional: deslocamentos, atendimento e circulação de informação foram interrompidos de maneira desigual. A obra é mais forte na descrição de casos e na memória das violações do que na comparação numérica com anos normais. A ficha deve preservar essa assimetria.

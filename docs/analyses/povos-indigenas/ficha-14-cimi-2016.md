@@ -42,3 +42,5 @@ Fonte do binário: custódia local da frente, `_privado/governanca-operacional/m
 ## Apropriação analítica R4
 
 O relatório de 2016 documenta conflitos fundiários, agressões e omissões com a arquitetura anual do CIMI. A leitura deve distinguir caso descrito, contagem estadual e fonte administrativa. A série é valiosa como memória histórica e como evidência de recorrência, mas não possui desenho probabilístico nem denominador de população exposta. Seu recorte é nacional; não autoriza afirmação sobre Ceilândia sem caso localizado (CIMI, 2017).
+
+O relatório deve ser lido como uma rede de documentação: as regionais identificam casos, o setor de documentação organiza categorias e os capítulos produzem uma visão nacional. Essa cadeia explica por que um quadro pode ser preciso para um conjunto de ocorrências e, ainda assim, não permitir inferência sobre a incidência real. A recorrência entre conflitos territoriais e violência pessoal é uma pista analítica sustentada pela narrativa, não uma estimativa causal calculada.

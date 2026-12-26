@@ -42,3 +42,5 @@ Fonte do binário: custódia local da frente, `_privado/governanca-operacional/m
 ## Apropriação analítica R4
 
 O relatório de 2021 separa mortalidade infantil, conflitos territoriais, violência pessoal e omissão. A indicação da fonte SIASI e da data de extração é metodologicamente decisiva: os números são sujeitos a qualificação. O texto também documenta como pandemia, invasões e desassistência se sobrepõem, sem transformar a sobreposição em causalidade estatística. É fonte para padrão e casos, não para estimar prevalência nacional ou condição de Ceilândia (CIMI, 2022).
+
+O quadro de mortalidade infantil, por exemplo, é apresentado com total nacional e estados, mas a nota identifica SIASI/SESAI e uma data de referência própria. Os capítulos territoriais usam ocorrências documentadas e as tabelas de omissão agregam tipos de desassistência. A obra permite comparar a organização dos registros com 2020 e 2022, não simplesmente subtrair totais: as categorias, fontes e procedimentos de coleta podem mudar. Essa é uma limitação substantiva, não apenas editorial.

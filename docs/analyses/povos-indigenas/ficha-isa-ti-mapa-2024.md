@@ -52,3 +52,5 @@ Fonte do binário: custódia local da frente, `_privado/governanca-operacional/m
 ## Apropriação analítica R4
 
 O mapa do ISA representa a situação jurídica das Terras Indígenas em 2024 a partir de base territorial e categorias administrativas. Informa 13,85% da extensão do Brasil e 98,20% da área das TIs na Amazônia Legal. São percentuais de área cartografada, não de povos, proteção efetiva ou população. A escala não descreve violência ou presença urbana; deve ser combinada com FUNAI e estudos locais, sem tratar área demarcada como sinônimo de segurança (ISA, 2024).
+
+O mapa também distingue terras em diferentes situações — homologada, declarada, identificada, em estudo ou com outras pendências — e usa uma base cartográfica nacional para tornar visível a concentração amazônica. A unidade é a terra e sua extensão, não a pessoa indígena; uma terra pode envolver mais de um povo e uma pessoa pode viver fora dela. O resultado cartográfico é, portanto, um quadro de situação jurídica e espacial. A limitação da peça de uma página é não oferecer série temporal, metadados sociais ou explicação processual de cada polígono.

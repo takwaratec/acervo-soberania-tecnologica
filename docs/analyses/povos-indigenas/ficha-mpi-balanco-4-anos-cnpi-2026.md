@@ -48,3 +48,5 @@ Fonte do binário: custódia local da frente, `_privado/governanca-operacional/m
 ## Apropriação analítica R4
 
 O balanço apresentado ao CNPI sintetiza quatro anos de gestão a partir de uma arena de participação e controle social. Registra prioridades, compromissos e entregas, mas não é avaliação independente de impacto. Números de reuniões, programas ou atos devem ser reconferidos na fonte de origem e separados da avaliação dos representantes indígenas. O documento contextualiza governança nacional; não produz evidência direta sobre Ceilândia (BRASIL, 2026).
+
+O CNPI é importante como lugar de interlocução, mas o balanço é uma peça de comunicação política: seleciona marcos e organiza a narrativa de gestão. Para uma leitura R4, cada entrega precisa ser ligada ao ato, programa ou relatório que a sustenta, e cada demanda indígena precisa ser distinguida da resposta governamental. A fonte não fornece desenho para avaliar implementação em diferentes povos ou regiões; sua contribuição é mapear a agenda e as responsabilidades declaradas.

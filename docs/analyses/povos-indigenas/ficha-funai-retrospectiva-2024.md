@@ -49,3 +49,5 @@ Fonte do binário: custódia local da frente, `_privado/governanca-operacional/m
 ## Apropriação analítica R4
 
 A retrospectiva organiza resultados da Funai em 2024, destacando cinco homologações e onze declarações de limites. Como prestação de contas, seleciona entregas e ações do órgão. A leitura deve separar produto administrativo de efeito territorial: atos não medem redução de invasões, capacidade de fiscalização ou qualidade do serviço. Sua utilidade é a linha de tempo e a identificação de processos; a limitação é a ausência de avaliação independente e de denominadores de demanda (FUNAI, 2024).
+
+A retrospectiva é útil para reconciliar atos de fases diferentes: declarações de limites não são homologações, e homologações não são registros cartoriais finais em todos os sentidos. O texto apresenta ações de proteção territorial, gestão ambiental e direitos, mas não oferece contrafactual ou avaliação de resultados. A ficha deve manter a distinção entre o que o órgão fez, o que a notícia afirma sobre a retomada da política e o que ainda precisaria ser medido no território.

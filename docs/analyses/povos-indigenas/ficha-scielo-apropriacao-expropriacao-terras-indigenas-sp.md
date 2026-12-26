@@ -48,3 +48,5 @@ Fonte do binário: custódia local da frente, `_privado/governanca-operacional/m
 ## Apropriação analítica R4
 
 O artigo reconstrói apropriação e expropriação de terras indígenas em São Paulo, ligando história urbana, direito e experiências Guarani. Mostra que a cidade produz apagamento por uso do solo, pressão imobiliária e reconhecimento seletivo, enquanto a resistência reinscreve presença e território. É estudo de caso, não medida da população paulistana ou brasileira. Sua contribuição é analítica e não deve ser transplantada a Ceilândia sem pesquisa própria (OLIVEIRA; ZANETTI; GOMES, 2022).
+
+O argumento histórico mostra que a urbanização não sucede a expropriação como um período neutro: ela pode ser o mecanismo que reclassifica e valoriza o solo depois de deslocar seus ocupantes. A análise de São Paulo combina território indígena, política urbana e memória, produzindo uma explicação para a persistência de conflitos mesmo em áreas densamente urbanizadas. O texto não oferece amostragem nem quantifica a população Guarani; seus resultados são mecanismos e narrativas de caso.

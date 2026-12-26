@@ -48,3 +48,5 @@ Fonte do binário: custódia local da frente, `_privado/governanca-operacional/m
 ## Apropriação analítica R4
 
 A página explica as fases administrativas de demarcação e distingue estudo, declaração, homologação e regularização. Sua contribuição é conceitual: impede que qualquer estágio seja tratado como reconhecimento pleno. Também torna visível a temporalidade institucional e os atos que separam uma fase de outra. Não é pesquisa de resultados sociais; não mede proteção, violência ou vida urbana. Deve ser usada junto de atos, mapas e estudos de caso, sem inferir que uma fase avançada elimina conflitos (FUNAI, s.d.).
+
+O texto institucional também admite medidas de proteção e restrições de uso em situações específicas, especialmente para indígenas isolados ou de recente contato. Isso mostra que proteção territorial pode operar antes da conclusão de todas as fases, mas não torna essas medidas equivalentes à regularização. A ficha deve distinguir procedimento, ato protetivo e situação registral. Essa distinção é necessária para interpretar corretamente as notícias da Funai e os mapas do ISA.
