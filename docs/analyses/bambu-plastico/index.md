@@ -9,7 +9,7 @@ frente: BAMBU-PLASTICO
 
 # Plástico de bambu — o que o nome cobre
 
-## Estado da arte unificado R1
+## Estado da arte unificado R2
 
 O texto integrado desta gaveta está em [`estado-da-arte-bambu-plastico-unificado-r1.md`](estado-da-arte-bambu-plastico-unificado-r1.md), com [peça HTML de leitura](LEITURA_estado-da-arte-bambu-plastico-unificado-r1.html), [mapa integrado](mapa-evidencias-bambu-plastico-unificado-r1.md), [agenda única](agenda-pesquisa-bambu-plastico-unificada-r1.md), [quadro comparativo](QUADRO_COMPARATIVO_PLASTICO_BAMBU_PASSIVO_PU_20261224.csv), [registro incremental](registro-conferencia-bambu-plastico-unificado-r1.json) e [receipt](receipt-execucao-bambu-plastico-unificado-r1.md). O texto preserva as versões históricas e correlaciona, por referência, `BAMBU-PASSIVO-AMBIENTAL`, `BAMBU-TRATAMENTO`, `PU-VEGETAL` e `BAMBU-POLITICA`.
 
@@ -29,7 +29,7 @@ assunto vivia como tópico da peça de orientação ao decreto e como porta `P2`
 
 ## Fontes custodiadas e fichas (lote de abertura + aprofundamento, 23/12/2026)
 
-Custódia: [`CUSTODIA_P2_20261223.md`](CUSTODIA_P2_20261223.md) — 26 arquivos capturados (15 fontes P2 + 7 de aprofundamento); **adendo de 24/12/2026: +3 capturas (P2-16/17/18), total 29 capturas / 18 fontes P2, sha256 29/29 (30 linhas no manifesto privado, com o registro)** — [`CUSTODIA_ADENDO_EFSA_UE_20261224.md`](CUSTODIA_ADENDO_EFSA_UE_20261224.md).
+Custódia: [`CUSTODIA_P2_20261223.md`](CUSTODIA_P2_20261223.md) — 26 capturas no pacote privado (15 fontes P2 + 7 capturas de aprofundamento); **adendo de 24/12/2026: +3 capturas (P2-16/17/18), total histórico de 29 capturas / 18 fontes P2** — [`CUSTODIA_ADENDO_EFSA_UE_20261224.md`](CUSTODIA_ADENDO_EFSA_UE_20261224.md). A abertura histórica (17 arquivos/13 fontes) e o pacote privado (26 capturas) são denominadores diferentes; nenhum deles substitui a contagem de 20 fichas.
 
 | ficha | fonte | o que fixa |
 |---|---|---|
@@ -60,9 +60,18 @@ Redação candidata de seção transversal: [`CORRELACAO_CIENTIFICA_PASSIVO_PU_2
 e [`QUADRO_COMPARATIVO_PLASTICO_BAMBU_PASSIVO_PU_20261224.csv`](QUADRO_COMPARATIVO_PLASTICO_BAMBU_PASSIVO_PU_20261224.csv).
 Contrapõe o plástico de bambu (MFR + pó) e os painéis de resíduo sem preservante à hipótese Takwara de
 valorização de resíduo quimicamente preservado em matriz de PU vegetal, por referência às fichas
-canônicas de [`../bambu-passivo-ambiental/`](../bambu-passivo-ambiental/) (Bertolini 2011 e 2014; Zaia
-2015; Lopes 2021) e de [`../pu-vegetal/`](../pu-vegetal/). **O encapsulamento não é apresentado como
+canônicas de [`../bambu-passivo-ambiental/README.md`](../bambu-passivo-ambiental/README.md) (Bertolini 2011 e 2014; Zaia
+2015; Lopes 2021) e de [`../pu-vegetal/index.md`](../pu-vegetal/index.md). **O encapsulamento não é apresentado como
 neutralização química demonstrada.**
+
+## Vinte fichas diretas da síntese vigente
+
+As fichas abaixo são o denominador documental da síntese R2. As versões anteriores permanecem históricas: [`estado-da-arte-nanocelulose-embalagens-r1.md`](estado-da-arte-nanocelulose-embalagens-r1.md), [`CORRELACAO_CIENTIFICA_PASSIVO_PU_20261224.md`](CORRELACAO_CIENTIFICA_PASSIVO_PU_20261224.md) e [`LEITURA_almanake_artigo_20261224.html`](LEITURA_almanake_artigo_20261224.html). Nenhuma delas é sobrescrita pelo texto vigente.
+
+| eixo | fichas |
+|---|---|
+| Bamboo Ware, mercado e regulação | [`ficha-bfr-2026-faq-melamina-bambu.md`](ficha-bfr-2026-faq-melamina-bambu.md); [`ficha-ce-bamboozling-2022.md`](ficha-ce-bamboozling-2022.md); [`ficha-fcm-wg-note-2020-bambu.md`](ficha-fcm-wg-note-2020-bambu.md); [`ficha-liu-2024-toxics-melamina.md`](ficha-liu-2024-toxics-melamina.md); [`ficha-anvisa-rdc-589-2021.md`](ficha-anvisa-rdc-589-2021.md); [`ficha-anvisa-rdc-56-2012.md`](ficha-anvisa-rdc-56-2012.md); [`ficha-anvisa-qa-materiais-contato-2020.md`](ficha-anvisa-qa-materiais-contato-2020.md); [`ficha-gb-18580-2025.md`](ficha-gb-18580-2025.md); [`ficha-lgl-bayern-2018-bambu.md`](ficha-lgl-bayern-2018-bambu.md); [`ficha-comex-4ncm-2020-2025.md`](ficha-comex-4ncm-2020-2025.md); [`ficha-aesan-2021-plasticos-bambu.md`](ficha-aesan-2021-plasticos-bambu.md); [`ficha-fsa-uk-2024-bambu-plastico.md`](ficha-fsa-uk-2024-bambu-plastico.md); [`ficha-efsa-2019-fcm96.md`](ficha-efsa-2019-fcm96.md); [`ficha-ue-2023-1442-revogacao-fcm96.md`](ficha-ue-2023-1442-revogacao-fcm96.md); [`ficha-ue-2025-2240-transicao-fcm96.md`](ficha-ue-2025-2240-transicao-fcm96.md) |
+| Biomateriais de bambu e embalagens | [`ficha-borges-2018-papel-sackraft.md`](ficha-borges-2018-papel-sackraft.md); [`ficha-zhang-2020-nanofibrilas-bambu.md`](ficha-zhang-2020-nanofibrilas-bambu.md); [`ficha-lin-2022-nanocelulose-residuo-broto.md`](ficha-lin-2022-nanocelulose-residuo-broto.md); [`ficha-casalini-2023-embalagem-ativa-framboesa.md`](ficha-casalini-2023-embalagem-ativa-framboesa.md); [`ficha-zhang-2024-lcnf-filmes.md`](ficha-zhang-2024-lcnf-filmes.md) |
 
 ## Objeto
 
