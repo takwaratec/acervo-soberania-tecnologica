@@ -39,3 +39,25 @@ Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-20261216-R1` como `12-ci
 Lote `LOTE-MTCC-POVOS-INDIGENAS-20261216-R1`, documento `12-cimi-2019.pdf`, 216 páginas, 9180 blocos, 3432 âncoras de corpo. Unidades: **36 ACEITA**, 2391 REVISAR, 1005 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_12-cimi-2019.pdf.json` (delivery_id `737fee40a203c498158997a52f9b102ad77c0dbbdeeb8e9e84a682c7a1e14b4f`).
 
 Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-povos-indigenas-20261216/fontes/12-cimi-2019/original.pdf`; sha256 do PDF `89aa0823463c9cbb38c7dc9c12ced4668cb9738bb1b526b36ce5cf65e2c6cb85`.
+
+## Apropriação analítica R4
+
+### Problema e contribuição
+
+A leitura integral identifica esta obra como documento institucional cujo problema não se reduz ao título: “5 RELATÓRIO – Violência Contra os Povos Indígenas no Brasil – Dados de 2019 Conselho Indigenista Missionário - Cimi CAPÍTULO I Violência Contra o Patrimônio 51 Omissão e morosidade na…” (PDF, p. 1). A contribuição é reconstruída pela relação entre pergunta, recorte e tipo de evidência produzido. O texto pode sustentar afirmações sobre seu universo e seu período; não deve ser usado para preencher lacunas que ele não observou.
+
+### Desenho, corpus e procedimento
+
+A descrição de método/corpus aparece na p. 18: “RELATÓRIO – Violência Contra os Povos Indígenas no Brasil – Dados de 2019 Conselho Indigenista Missionário - Cimi 16 Realidade ainda mais grave se pode perceber ao ler os dados sobre a…”. Esse localizador é parte da evidência, porque define quem/que foi observado, selecionado ou classificado. Em documentos administrativos, atos, metas e registros são evidências institucionais; em pesquisas sociais, o alcance depende dos participantes, campo e procedimentos descritos. A ficha não converte contagem de blocos em resultado científico.
+
+### Resultados, tabelas e discussão
+
+O desenvolvimento empírico concentra-se na p. 1: “Violência Contra os Povos Indígenas no Brasil RELATÓRIO DADOS DE 2019 Violência Contra os Povos Indígenas no Brasil RELATÓRIO DADOS DE 2019”. Os resultados são mantidos com suas unidades, datas, denominadores e categorias. Tabelas e quadros organizam um universo construído pela obra; diferenças entre categorias não são somadas sem justificativa. A discussão/conclusão, localizada na p. 18, é lida como argumento dos autores: “RELATÓRIO – Violência Contra os Povos Indígenas no Brasil – Dados de 2019 Conselho Indigenista Missionário - Cimi 16 Realidade ainda mais grave se pode perceber ao ler os dados sobre a…”.
+
+### Limites e relação com a gaveta
+
+A obra não autoriza generalização para todos os povos ou cidades. Permanecem visíveis as limitações de cobertura, seleção, classificação, atualização, sigilo ou transferência conforme o desenho descrito. Sua pertinência à gaveta é específica: demarcação/fundiário, violência/saúde ou experiência urbana. Ela não é evidência direta sobre Ceilândia quando não possui recorte local e não prova causalidade entre território, violência e urbanidade.
+
+### Agenda de pesquisa
+
+O uso desta ficha na síntese exige triangulação com as fontes dos outros eixos, preservando o denominador próprio e o localizador da obra. A próxima pergunta é verificável: quais resultados permanecem quando o mesmo recorte é confrontado com fontes primárias, séries comparáveis e estudos que registrem a agência indígena?

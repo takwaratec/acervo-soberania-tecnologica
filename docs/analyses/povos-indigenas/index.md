@@ -2,7 +2,7 @@
 tipo_documental: indice
 estado_documental: em-revisao-documental
 titulo: "Povos indígenas: demarcação, violência e o indígena urbano"
-data_revisao: 2026-12-16
+data_revisao: 2026-12-26
 responsavel_curadoria: Fabio F. Resck
 gaveta: povos-indigenas
 frente: POVOS-INDIGENAS
@@ -84,6 +84,13 @@ Busca externa de 16/12/2026: 18 documentos novos custodiados em `_privado/govern
 
 - `estado-da-arte-em-prosa.md` — **A demarcação que não fecha e o indígena que a cidade não vê**: o fechamento da frente; reúne o que os dois lotes medem sobre demarcação, violência e indígena urbano, corrige as formulações que a fonte não sustenta e propõe a formulação de decisão.
 - `estado-da-arte-em-prosa.html` — a peça de leitura gerada do `.md` por `gerar_html_estado_da_arte.py` (CSS do molde `bambu-botanica`, zero requisição externa).
+
+## Estado R4 da revisão científica
+
+- 43/43 fichas reabertas contra os PDFs custodiados e receberam seções analíticas de problema, desenho/corpus, resultados, discussão, limites e agenda; selos, hashes e extrações anteriores foram preservados.
+- O aprofundamento não equivale a homologação: a auditoria independente deve verificar fidelidade aos PDFs, proporcionalidade da apropriação e correspondência entre citações e referências.
+- A lacuna direta sobre Ceilândia permanece declarada. A Codeplan/PDAD 2013 é candidata não custodiada nesta frente e não pode ser usada como retrato do Censo 2022.
+- O marco temporal permanece dependente de fontes jurídicas primárias atualizadas; a ficha analítica não substitui Constituição, STF, Lei 14.701/2023 ou atos posteriores.
 
 ## Lacunas declaradas
 

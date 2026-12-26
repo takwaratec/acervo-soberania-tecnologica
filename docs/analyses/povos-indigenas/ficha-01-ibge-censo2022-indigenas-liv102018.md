@@ -46,6 +46,16 @@ O método explicita que algumas Terras Indígenas têm apenas população total 
 
 O Censo fornece o denominador oficial mais amplo para discutir presença indígena urbana e população fora de Terras Indígenas. Não identifica automaticamente pertencimento comunitário, trajetória de deslocamento, segurança da posse ou participação política. Algumas Terras Indígenas têm dados limitados por sigilo estatístico; áreas urbanas densas exigiram estratégias específicas de identificação. A comparação final deve conferir os quadros citados e separar cobertura estatística de condições efetivamente observadas.
 
+## Apropriação analítica R4
+
+O volume produz uma infraestrutura estatística para tornar a população indígena observável em diferentes escalas. Seu objeto não é uma descrição etnográfica nem uma avaliação de políticas, mas a construção de um universo censitário. A identificação combina cor ou raça com o quesito “se considera indígena” em Terras Indígenas, além da Base Territorial e da classificação do domicílio. “Fora de TI”, “urbano” e “território indígena urbano” são recortes diferentes e não devem ser tratados como sinônimos.
+
+A Tabela 1 mostra que o universo territorial usado passa de 505 terras em 2010 para 573 em 2022; as regularizadas passam de 405 para 475 e as declaradas de 49 para 72. Trata-se de contagem de terras segundo situação fundiária, não de pessoas nem de uma série demográfica simples. Os apêndices distinguem terras adicionadas e diretamente comparáveis; a errata da p. 103 corrige percentuais regionais da população fora de TI e deve prevalecer sobre transcrições anteriores.
+
+O resultado mais importante para esta gaveta é permitir discutir presença indígena fora de terras reconhecidas e em recortes urbanos sem apagar a população que vive na cidade. O Censo não responde sozinho se essa população tem moradia adequada, segurança da posse, renda, saúde, participação política ou continuidade comunitária; essas dimensões exigem a publicação específica da amostra e estudos qualitativos.
+
+Sigilo estatístico, alterações da Base Territorial, diferenças entre 2010 e 2022 e a operação de identificação restringem comparações diretas. Célula ausente não é zero; pessoa fora de TI não é necessariamente migrante; contagem urbana não mede qualidade de serviços. A agenda é cruzar denominadores censitários com estudos territoriais e políticas públicas, buscando recortes distritais — inclusive Ceilândia — somente quando houver fonte direta e método compatível.
+
 ## O que a fonte sustenta
 
 - O medido no lote: **7525 blocos** no crivo, **2758 âncoras de corpo** (corpo 2758, fragmento 4484, legenda 61, nao_analisavel 200, numeracao 6, referencia 16).

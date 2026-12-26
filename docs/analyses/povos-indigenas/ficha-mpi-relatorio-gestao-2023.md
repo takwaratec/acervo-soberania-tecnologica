@@ -45,3 +45,25 @@ Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`
 Lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`, documento `mpi-relatorio-gestao-2023.pdf`, 134 páginas, 2384 blocos, 826 âncoras de corpo. Unidades: **1 ACEITA**, 699 REVISAR, 126 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_mpi-relatorio-gestao-2023.pdf.json` (delivery_id `07e98940278feb825344402b0a85e9a057820b402bc23716b3e9ac4b0758b7b4`).
 
 Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-povos-indigenas-atualizacao-20261216/fontes/mpi-relatorio-gestao-2023/original.pdf`; sha256 do PDF `2e1463c1dd09b376f0da521da31495d35f2f6248ba26eaf0a882a074ab2dfb26`.
+
+## Apropriação analítica R4
+
+### Problema e contribuição
+
+A leitura integral identifica esta obra como estudo/artigo científico cujo problema não se reduz ao título: “Este Relatório apresenta as principais atividades do recém-criado Ministério dos Povos Indígenas (MPI) e os principais resultados de sua atuação no exercício de 2023, de forma consolidada,…” (PDF, p. 1). A contribuição é reconstruída pela relação entre pergunta, recorte e tipo de evidência produzido. O texto pode sustentar afirmações sobre seu universo e seu período; não deve ser usado para preencher lacunas que ele não observou.
+
+### Desenho, corpus e procedimento
+
+A descrição de método/corpus aparece na p. 20: “Relatório de Gestão Integrado 2023 MPI Governança do Ministério Conformidade e Eficiência da Gestão Resultados da Gestão Informações orçamentárias, financeiras e contábeis 20 1.3…”. Esse localizador é parte da evidência, porque define quem/que foi observado, selecionado ou classificado. Em estudos qualitativos, a agência e a experiência dos participantes são inseparáveis do campo; em documentos administrativos, atos e metas são evidências institucionais. A ficha não converte contagem de blocos em resultado científico.
+
+### Resultados, tabelas e discussão
+
+O desenvolvimento empírico concentra-se na p. 3: “Este Relatório apresenta as principais atividades do recém-criado Ministério dos Povos Indígenas (MPI) e os principais resultados de sua atuação no exercício de 2023, de forma consolidada,…”. Os resultados são mantidos com suas unidades, datas, denominadores e categorias. Tabelas e quadros organizam um universo construído pela obra; diferenças entre categorias não são somadas sem justificativa. A discussão/conclusão, localizada na p. 61, é lida como argumento dos autores: “Relatório de Gestão Integrado 2023 MPI Governança do Ministério Conformidade e Eficiência da Gestão Resultados da Gestão Informações orçamentárias, financeiras e contábeis 61 “Estar aqui…”.
+
+### Limites, transferência e relação com a gaveta
+
+A obra não autoriza generalização para todos os povos ou cidades. Permanecem visíveis as limitações de cobertura, seleção, classificação, atualização, sigilo, posição institucional ou transferência conforme o desenho descrito. Sua pertinência à gaveta é específica: demarcação/fundiário, violência/saúde ou experiência urbana. Ela não é evidência direta sobre Ceilândia quando não possui recorte local e não prova causalidade entre território, violência e urbanidade.
+
+### Agenda de pesquisa
+
+O uso desta ficha na síntese exige triangulação com as fontes dos outros eixos, preservando o denominador próprio e o localizador da obra. A próxima pergunta é verificável: quais resultados permanecem quando o mesmo recorte é confrontado com fontes primárias, séries comparáveis e estudos que registrem a agência indígena?

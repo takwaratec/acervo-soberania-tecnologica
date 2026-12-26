@@ -39,3 +39,25 @@ Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-20261216-R1` como `08-ci
 Lote `LOTE-MTCC-POVOS-INDIGENAS-20261216-R1`, documento `08-cimi-2023.pdf`, 253 páginas, 4926 blocos, 3574 âncoras de corpo. Unidades: **35 ACEITA**, 2538 REVISAR, 1001 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_08-cimi-2023.pdf.json` (delivery_id `df27080c29dbfd87f87d7b6fc944be50914294019cc548b319a0dc92f706bd6e`).
 
 Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-povos-indigenas-20261216/fontes/08-cimi-2023/original.pdf`; sha256 do PDF `28c84779b78ac5383be9d230b855ac6b4c8e8bdc169e88f5b12927af935ca8d4`.
+
+## Apropriação analítica R4
+
+### Problema e contribuição
+
+A leitura integral identifica esta obra como documento institucional cujo problema não se reduz ao título: “RELATÓRIO – Violência Contra os Povos Indígenas no Brasil – Dados de 2023 Conselho Indigenista Missionário – Cimi 6 CAPÍTULO I Violência Contra o Patrimônio 41 41 Omissão e morosidade na…” (PDF, p. 1). A contribuição é reconstruída pela relação entre pergunta, recorte e tipo de evidência produzido. O texto pode sustentar afirmações sobre seu universo e seu período; não deve ser usado para preencher lacunas que ele não observou.
+
+### Desenho, corpus e procedimento
+
+A descrição de método/corpus aparece na p. 8: “RELATÓRIO – Violência Contra os Povos Indígenas no Brasil – Dados de 2023 Conselho Indigenista Missionário – Cimi 8 S U M Á R I O E X E C U T I V O Violência contra indígenas persistiu em…”. Esse localizador é parte da evidência, porque define quem/que foi observado, selecionado ou classificado. Em documentos administrativos, atos, metas e registros são evidências institucionais; em pesquisas sociais, o alcance depende dos participantes, campo e procedimentos descritos. A ficha não converte contagem de blocos em resultado científico.
+
+### Resultados, tabelas e discussão
+
+O desenvolvimento empírico concentra-se na p. 3: “A P O I O Esta publicação foi produzida com o apoio da União Europeia. O conteúdo desta publicação é da exclusiva responsabilidade do Conselho Indigenista Missionário e não pode, em caso…”. Os resultados são mantidos com suas unidades, datas, denominadores e categorias. Tabelas e quadros organizam um universo construído pela obra; diferenças entre categorias não são somadas sem justificativa. A discussão/conclusão, localizada na p. 16, é lida como argumento dos autores: “RELATÓRIO – Violência Contra os Povos Indígenas no Brasil – Dados de 2023 Conselho Indigenista Missionário – Cimi 16 O certo é que, durante todo o ano 2023, cada vez que o governo enfrentou…”.
+
+### Limites e relação com a gaveta
+
+A obra não autoriza generalização para todos os povos ou cidades. Permanecem visíveis as limitações de cobertura, seleção, classificação, atualização, sigilo ou transferência conforme o desenho descrito. Sua pertinência à gaveta é específica: demarcação/fundiário, violência/saúde ou experiência urbana. Ela não é evidência direta sobre Ceilândia quando não possui recorte local e não prova causalidade entre território, violência e urbanidade.
+
+### Agenda de pesquisa
+
+O uso desta ficha na síntese exige triangulação com as fontes dos outros eixos, preservando o denominador próprio e o localizador da obra. A próxima pergunta é verificável: quais resultados permanecem quando o mesmo recorte é confrontado com fontes primárias, séries comparáveis e estudos que registrem a agência indígena?
