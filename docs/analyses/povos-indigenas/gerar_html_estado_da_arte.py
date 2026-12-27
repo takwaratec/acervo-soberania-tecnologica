@@ -57,6 +57,7 @@ CITACAO_FICHA = {
     "STF, Tema 1.031": "ficha-stf-re-1017365-tema-1031/",
     "PDAD 2013": "ficha-codeplan-pdad-ceilandia-2013/",
     "PDAD 2015": "ficha-codeplan-pdad-ceilandia-2015/",
+    "PDAD 2021": "ficha-codeplan-pdad-ceilandia-2021/",
 }
 
 # marcadores do molde: molde truncado na extracao aborta

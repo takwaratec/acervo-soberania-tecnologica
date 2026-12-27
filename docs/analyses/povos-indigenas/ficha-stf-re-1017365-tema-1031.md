@@ -7,8 +7,8 @@ responsavel_curadoria: Fabio F. Resck
 gaveta: povos-indigenas
 frente: POVOS-INDIGENAS
 fonte_primaria: "acórdão e tese do Supremo Tribunal Federal, consulta oficial de jurisprudência"
-identificador: "https://jurisprudencia.stf.jus.br/pages/search?base=acordaos&classeNumeroIncidente=%22RE+1017365%22&isAdvanced=true"
-proveniencia: "Supremo Tribunal Federal; Recurso Extraordinário 1.017.365/SC, Tema 1.031 da repercussão geral"
+identificador: "https://portal.stf.jus.br/jurisprudenciaRepercussao/verAndamentoProcesso.asp?classeProcesso=RE&incidente=5109720&numeroProcesso=1017365&numeroTema=1031"
+proveniencia: "Supremo Tribunal Federal; Recurso Extraordinário 1.017.365/SC, Tema 1.031 da repercussão geral; julgamento de mérito em 27.09.2023 e publicação no DJe de 15.02.2024"
 declaracao_ia: "produção assistida por inteligência artificial; conferência final e homologação são humanas"
 ---
 
@@ -20,7 +20,7 @@ Julgamento de repercussão geral sobre o estatuto jurídico-constitucional da po
 
 ## O que a fonte sustenta
 
-Na tese do Tema 1.031, o STF afirma que demarcação é procedimento declaratório do direito originário e que posse tradicional inclui habitação permanente, atividades produtivas, preservação ambiental e reprodução física e cultural. A proteção constitucional independe de marco temporal em 5 de outubro de 1988 ou de renitente esbulho como conflito persistente nessa data. A tese também disciplina hipóteses de indenização, dever da União de efetivar a demarcação e participação processual dos povos.
+Na tese fixada em 27 de setembro de 2023, o STF afirma que demarcação é procedimento declaratório do direito originário e que posse tradicional inclui habitação permanente, atividades produtivas, preservação ambiental e reprodução física e cultural. A proteção constitucional independe de marco temporal em 5 de outubro de 1988 ou de renitente esbulho como conflito persistente nessa data. A tese também disciplina hipóteses de indenização, dever da União de efetivar a demarcação e participação processual dos povos.
 
 ## Contribuição analítica
 
@@ -32,5 +32,4 @@ O precedente não mede violência, urbanização ou a população de Ceilândia.
 
 ## Localizadores
 
-Consulta oficial STF, Tema 1.031/RE 1.017.365; tese constitucional e ementa do julgamento. Acesso: 27 dez. 2026.
-
+Consulta oficial de repercussão geral do STF, Tema 1.031/RE 1.017.365; andamento, tese fixada e resultado de mérito em 27 set. 2023. O inteiro teor oficial do voto do relator está disponível em <https://www.stf.jus.br/arquivo/cms/bibliotecaConsultaProdutoBibliotecaPastaFachin/anexo/RE1017365.pdf>, especialmente pp. 98–109 do PDF. Acesso: 27 dez. 2026.

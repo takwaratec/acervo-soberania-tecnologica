@@ -1,15 +1,15 @@
 ---
 tipo_documental: ficha-cientifica
 estado_documental: em-revisao-documental
-titulo: "Marco temporal: projeto político do agronegócio (2024)"
-data_revisao: 2026-12-26
+titulo: "Marco temporal: o projeto político do agronegócio e a ameaça aos direitos dos povos indígenas"
+data_revisao: 2026-12-27
 responsavel_curadoria: Fabio F. Resck
 gaveta: povos-indigenas
 frente: POVOS-INDIGENAS
 publico_alvo: "quem pesquisa demarcação, violência e condições de vida dos povos indígenas no Brasil"
 escopo: "artigo de periódico (SciELO) sobre o marco temporal"
 licenca: "CC BY 4.0"
-doi: sem-doi-registrado
+doi: "10.1590/0101-6628.418"
 fonte_primaria: "Marco temporal: projeto político do agronegócio (2024) — 22 p., PDF custodiado no lote LOTE-MTCC-POVOS-INDIGENAS-20261216-R1"
 pacote_privado: "mtcc-povos-indigenas-20261216"
 motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-POVOS-INDIGENAS-20261216-R1)"
@@ -21,7 +21,7 @@ declaracao_ia: "produção assistida por inteligência artificial; conferência 
 
 ## O que a fonte é
 
-Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-20261216-R1` como `27-marco-temporal-agronegocio-2024-scielo.pdf`: **22 páginas**, 350005 bytes, sha256 `9c8745ccdb90d8af90a6961d7237bf65f4fc17d9f14610c0ace63040374ea2d6`, sem DOI registrado. É um artigo de periódico (SciELO) sobre o marco temporal.
+Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-20261216-R1` como `27-marco-temporal-agronegocio-2024-scielo.pdf`: **22 páginas**, 350005 bytes, sha256 `9c8745ccdb90d8af90a6961d7237bf65f4fc17d9f14610c0ace63040374ea2d6`. Artigo de tema livre em *Serviço Social & Sociedade*, v. 147, n. 3, e-6628418, 2024. O DOI 10.1590/0101-6628.418 consta no cabeçalho editorial da versão SciELO e identifica o mesmo título e autores.
 
 ## O que a fonte sustenta
 
