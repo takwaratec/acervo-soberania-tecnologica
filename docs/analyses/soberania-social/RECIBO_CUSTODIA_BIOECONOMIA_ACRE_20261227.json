@@ -1,0 +1,73 @@
+{
+  "schema": "SOBERANIA-SOCIAL/RECIBO_CUSTODIA_BIOECONOMIA_ACRE/1",
+  "frente": "SOBERANIA-SOCIAL",
+  "gaveta": "soberania-social",
+  "data": "2026-12-27",
+  "motivo": "custodia obrigatoria R4 para sustentar o aprofundamento da secao 'A bioeconomia e a floresta em pe' em ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V13.md (omissao do bambu na Estrategia Nacional de Bioeconomia, Lei 12.484/2011, concessao florestal/leilao B3, indicadores do Acre e contexto da gestao MMA)",
+  "destino_canonico": "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/soberania-social-auditoria-20261205/pdf/",
+  "metodo": "download de fontes oficiais em /tmp, verificacao de texto/paginas e tabelas, upload via rclone copy --checksum, readback de hash SHA-256 e Drive ID via rclone hashsum SHA256 e rclone lsjson, e remocao do temporario local apos readback positivo; reutilizacao sem duplicacao da copia ja custodiada da Lei 12.484/2011",
+  "arquivos": [
+    {
+      "obra": "Brasil (2024) — Decreto n. 12.044, de 5 de junho de 2024 (Estrategia Nacional de Bioeconomia)",
+      "arquivo": "decreto-12044-2024-estrategia-bioeconomia.html",
+      "url_origem": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/decreto/D12044.htm",
+      "drive_id": "1aFBXk9r9QgkJriRYzxs41ke-lllNSI1o",
+      "bytes": 32201,
+      "sha256_local": "14c394878f8ed7771e7e05175e0135136dcf76efa60cfe786b85922897369159",
+      "sha256_drive": "14c394878f8ed7771e7e05175e0135136dcf76efa60cfe786b85922897369159",
+      "sha256_confere": true,
+      "verificacao_textual": "0 ocorrencias de bambu/taboca/taquara ou Lei 12.484; Arts. 7 e 10 atribuem governanca da CNBio e implementacao do Sistema Nacional de Informacoes ao MMA; referendado por Maria Osmarina Marina da Silva Vaz de Lima (DOU 6/6/2024)"
+    },
+    {
+      "obra": "Forum Brasileiro de Seguranca Publica (2026) — 20o Anuario Brasileiro de Seguranca Publica (dados 2024-2025)",
+      "arquivo": "fbsp-2026-anuario-seguranca-publica-20ed.pdf",
+      "url_origem": "https://publicacoes.forumseguranca.org.br/server/api/core/bitstreams/1991f577-3418-428e-a71d-5e8aab22316c/content",
+      "drive_id": "1mguqVqtArECtX2X-d4fX9sTNM29tFk02",
+      "bytes": 10107355,
+      "paginas_pdf": 424,
+      "sha256_local": "9c202ab77fdf81c92f8154db027ccfd7e9db539e0cbce854be7cd97b90f01f88",
+      "sha256_drive": "9c202ab77fdf81c92f8154db027ccfd7e9db539e0cbce854be7cd97b90f01f88",
+      "sha256_confere": true,
+      "paginas_conferidas": {
+        "p_149_tabela_21": "Acre 2025: 21 homicidios de mulheres (taxa 4,8), 14 feminicidios (taxa 3,2 por 100 mil mulheres, variacao +74,3% frente a 8 vitimas / taxa 1,8 em 2024; 66,7% dos homicidios femininos classificados como feminicidio; Brasil taxa 1,4 e 44,4%)",
+        "p_162": "Acre registra taxa de 3,2 por 100 mil mulheres - a mais alta do pais em 2025, com crescimento de 74,3%",
+        "p_163": "tentativas de feminicidio 2025: Amapa 14,9, Mato Grosso 12,5 e Acre 12,3 por 100 mil mulheres (3a maior do pais)"
+      }
+    },
+    {
+      "obra": "IBGE / PNUD / Ipea (Pesquisa 37, serie 1991-2021) — IDHM das 27 Unidades da Federacao",
+      "arquivo": "ibge-pnud-idhm-27ufs-1991-2021.json",
+      "url_origem": "https://servicodados.ibge.gov.br/api/v1/pesquisas/37/resultados/11|12|13|14|15|16|17|21|22|23|24|25|26|27|28|29|31|32|33|35|41|42|43|50|51|52|53",
+      "drive_id": "18xEHJcceFhSCoYEj8yWyVhC18T-KxQ8g",
+      "bytes": 10488,
+      "sha256_local": "400492e3d3ddd24be08c754a84252c1cecbd513cb11be56a61a29314acf4d57e",
+      "sha256_drive": "400492e3d3ddd24be08c754a84252c1cecbd513cb11be56a61a29314acf4d57e",
+      "sha256_confere": true,
+      "numeros_conferidos": {
+        "acre_idhm_2010": 0.663,
+        "acre_rank_2010": "21/27",
+        "acre_idhm_2021": 0.710,
+        "acre_rank_2021": "16/27"
+      }
+    }
+  ],
+  "arquivos_reutilizados_sem_duplicacao": [
+    {
+      "obra": "Brasil (2011) — Lei n. 12.484, de 8 de setembro de 2011 (PNMCB)",
+      "caminho_drive": "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/cupulas-geodesicas-fontes-20261206/brasil-lei-12484-2011.html",
+      "drive_id": "1GI3TBo-gSyFydwbaAGR5yp27B4jW7u8H",
+      "bytes": 9281,
+      "sha256_drive": "623a404d59aaa2f9e4c76b91aabd10227a18cc5c879e386cc8514b10f9c8a26f"
+    }
+  ],
+  "fontes_ja_fichadas_no_acervo_reaproveitadas": [
+    "docs/analyses/soberania-social/edital-jatuarana-2025-concessao-florestal.md",
+    "docs/analyses/soberania-social/free-et-al-2014-mogno-idade-diametro.md",
+    "docs/analyses/bambu-botanica/ficha-carvalho-2013-florestas-bambu-amazonia.md",
+    "docs/analyses/soberania-social/silva-et-al-2017-incendios-dominancia-bambu.md",
+    "docs/analyses/soberania-social/ibge-censo-2022-caracteristicas-domicilios.md",
+    "docs/analyses/soberania-social/jordao-ac-censo-2022-esgoto.md",
+    "docs/analyses/soberania-social/trata-brasil-2024-ranking-saneamento.md",
+    "docs/analyses/soberania-social/trata-brasil-2025-ranking-saneamento.md"
+  ]
+}

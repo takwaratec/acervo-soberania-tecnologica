@@ -74,3 +74,23 @@ O que este ato **não** autoriza automaticamente:
 Qualquer alteração substantiva posterior reabre o documento correspondente para `em-revisao-documental`.
 Homologação documental não equivale a revisão por pares nem validação experimental; a autoridade da
 homologação e a responsabilidade editorial são de **Fabio Takwara**.
+
+## 4. Reabertura subsequente do estado da arte (27/12/2026)
+
+Ainda em **27 de dezembro de 2026**, após a lavratura deste ato, Fabio Takwara determinou nova ampliação
+substantiva da seção *A bioeconomia e a floresta em pé* em `ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V13.md`
+(incorporando a omissão do bambu no Decreto nº 12.044/2024 frente à Lei nº 12.484/2011, o leilão florestal
+da Flona do Jatuarana na B3 com ciclo de 37 anos frente à maturação de espécies longevas, os indicadores do
+Acre e a crítica política autoral declarada sobre a gestão do MMA), com custódia de novas fontes oficiais
+(`RECIBO_CUSTODIA_BIOECONOMIA_ACRE_20261227.json`) e produção de 4 novas fichas R4
+(`brasil-2011-lei-12484-pnmcb.md`, `brasil-2024-decreto-12044-estrategia-bioeconomia.md`,
+`fbsp-2026-anuario-seguranca-publica-20ed.md` e `ibge-pnud-idhm-estados-1991-2021.md`).
+
+Em cumprimento à regra da seção 3:
+
+- as **6 fichas R4** seladas na seção 2 permanecem **`homologado-documentalmente`** (inalteradas);
+- o snapshot anterior de `ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V13.md` (`110.902` bytes, SHA-256 `e013ec59…`)
+  permanece registrado como antecedente homologado;
+- a edição ampliada de `ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V13.md` e as **4 novas fichas R4** ficam em
+  **`em-revisao-documental`** (`homologacao_automatica: false`), aguardando revisão e ato soberano de
+  reconfirmação por **Fabio Takwara** antes da geração da edição HTML final.
