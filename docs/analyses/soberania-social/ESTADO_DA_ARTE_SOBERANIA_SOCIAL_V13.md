@@ -58,7 +58,6 @@ O argumento avança em seis movimentos: o deslocamento do olhar em Montaigne e a
 - [O que estas obras oferecem à regulamentação da Lei do Bambu](#o-que-estas-obras-oferecem-a-regulamentacao-da-lei-do-bambu)
 - [O que estas obras não autorizam afirmar](#o-que-estas-obras-nao-autorizam-afirmar)
 - [Encerramento: onde estamos, na visão do autor](#encerramento-onde-estamos-na-visao-do-autor)
-- [Nota sobre o método e sobre a redação](#nota-sobre-o-metodo-e-sobre-a-redacao)
 - [Bibliografia](#bibliografia)
 
 ## O espanto de Montaigne e a crítica ameríndia
@@ -291,23 +290,6 @@ Fecho o arco retomando *O despertar de tudo*, de **David Graeber** e **David Wen
 Minha aposta autoral é que a democratização do acesso ao método científico — rastreio, conferência documental, declaração de lacunas e disposição de corrigir — permite hoje, com uso ético e metódico de ferramentas de inteligência artificial, produzir pesquisa documental e material didático complexo compreensível a qualquer pessoa. Essa democratização, porém, não substitui nem elimina a necessidade de formação especializada, validação técnica independente e infraestrutura laboratorial ou institucional nas atividades científicas e experimentais que delas dependem. Acesso à produção de conhecimento, validação científica e habilitação profissional são dimensões distintas.
 
 Por isso este encerramento não pede confiança cega: pede verificação.
-
-## Nota sobre o método e sobre a redação
-
-**Autoria e uso de inteligência artificial.** A seleção das obras, a definição conceitual de soberania social, a tese, o encerramento e a responsabilidade editorial são de **Fabio Takwara**. A redação, a localização de passagens e a verificação estrutural contaram com assistência de ferramentas de inteligência artificial; a ferramenta opera sob direção humana e não escolhe tese nem homologa conteúdo.
-
-**O que foi efetivamente medido e conferido (e limites declarados).** Não existe registro de leitura integral humana de todas as 62 obras por um único auditor; a conferência combina instrumentos automatizados registrados, verificação dirigida e amostragem humana:
-
-- Na base anterior da frente, o instrumento automatizado `PROVA_CITACOES.json` registrou **35 citações com página conferidas em 15 obras** (todas marcadas `PAGINA_LOCALIZADA_NUMERO_CONFERIDO`), complementado por `REGISTRO_CUSTODIA_E_CITACAO.json` (**20 citações com página** e **9 linhas de extrato** em 12 obras iniciais) e `PROVA_CITACOES_ODE.json` (**16 trechos** de *O despertar de tudo*).
-- A edição v13 de 25 de dezembro de 2026 (`ATA_DE_HOMOLOGACAO_20261225.md`, 53 obras, sha256 `56aa8813…`) passou por 18 rodadas de auditoria interna (Teco/Luna), auditorias externas Sol (R1, R3, R4 e revisão das PRs #494 e #521) e amostragem humana antes de sua homologação documental.
-- As **6 fontes acrescentadas no PR #547** (IBGE 2023, ONU/Cuba 2015, Transparência Internacional 2025, Vieira et al. 2025, Trata Brasil 2024 e Trata Brasil 2025) tiveram seus 6 PDFs custodiados no destino canônico do Drive pessoal com hashes SHA-256 conferidos por leitura de retorno (`RECIBO_CUSTODIA_DEMOGRAFIA_CUBA_BRASIL_20261227.json` e `RECIBO_CUSTODIA_COP30_BELEM_20261227.json`), e suas 6 fichas foram reestruturadas no Método R4 de Fichamento (PR #548), permanecendo em `em-revisao-documental` até homologação complementar pelo soberano.
-- A edição mesclada no PR #547 (`3719f9c7`) recebeu auditoria externa independente registrada por ChatGPT/Editoria MTCC no PR #549 (`registros/auditoria_teco/GOAL_AUDITORIA_EXTERNA_SOBERANIA_SOCIAL_PR547_R1.md`), cujo alcance declarado foi a leitura integral da prosa da V13 e leitura seletiva de fichas e recibos no GitHub, sem acesso direto aos binários no Drive nem teste individual de URLs externas. Esta versão candidata incorpora o saneamento conclusivo dos apontamentos A01–A09 e aguarda conferência residual e ato soberano de reconfirmação.
-
-**Avisos de edição e paginação.** Salvo indicação expressa, as páginas referem-se ao fólio impresso da edição consultada. Ficam registrados sete avisos: (1) Afonso Arinos é citado pela 2ª edição (1976), com paginação própria distinta da edição de 1937; (2) o manifesto de Oswald de Andrade é citado por transcrição digital do texto de 1928; (3) *Pedagogia do oprimido* (Freire, 17ª ed., 1987) é citada por capítulo por ausência de fólio legível no exemplar custodiado; (4) Montaigne (tradução inglesa Cotton/Hazlitt, Project Gutenberg eBook 3600) e Rousseau (1755 e 1762) são citados por ensaio, parte, livro ou capítulo; (5) IBGE (2023) corresponde aos *primeiros resultados* do Censo 2022 (fólio impresso); (6) os dados censitários de Cuba (2012) provêm do informe oficial `CRPD/C/CUB/1` à ONU (2015, p. 5), adotado porque o PDF direto da ONEI retornou HTTP 404 na coleta; (7) as tabelas do Instituto Trata Brasil (2024 e 2025) são citadas pela página do PDF tabular, sem caderno metodológico anexo.
-
-**Seleção do corpus.** A reunião das 62 referências bibliográficas não decorreu de busca sistemática em bases bibliográficas; respondeu à pertinência ao eixo, com consulta bibliométrica dirigida na base aberta OpenAlex para a recepção das obras de Walter Liese. Interpretações autorais, exercícios aritméticos de escala, hipóteses e previsões estão identificados no corpo do texto.
-
-**Uso desta edição.** A edição integral em Markdown pode ser baixada e usada em ferramentas próprias, inclusive de inteligência artificial, para estudo e materiais derivados. Quem produzir derivados responde por eles: deve preservar atribuição, vínculos às fontes e limites da evidência, sem atribuir ao autor imagens, afirmações ou conclusões produzidas por terceiros. O arquivo não autoriza reprodução integral das obras citadas, que pertencem a seus autores e editores.
 
 ## Bibliografia
 
