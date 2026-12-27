@@ -8,13 +8,13 @@ autoria: "Instituto Brasileiro de Geografia e Estatística (IBGE)"
 ano: 2024
 identificador: "ausente-na-fonte (PDF sem ISBN na folha de rosto)"
 veiculo: "IBGE, Rio de Janeiro, 2024, 54 páginas"
-arquivo_caminho: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/saneamento-censo2022-2026-12-06/ibge-censo2022-caracteristicas-domicilios.pdf"
+arquivo_nome: "ibge-censo2022-caracteristicas-domicilios.pdf"
 arquivo_sha256: "23f9dd27670f365b7d4fbd7af0c4899062f39c820a5962704e824ff7c88f36ce"
 arquivo_paginas: 54
 ancoragem: "pdf_bloco"
 natureza_da_evidencia: "fonte primaria oficial, resultados do universo do Censo 2022"
 regime_de_custodia: "dominio publico; copia em custodia privada do eixo"
-data_revisao: 2026-12-06
+data_revisao: 2026-12-27
 responsavel_curadoria: Fabio Takwara
 ---
 # Censo Demográfico 2022, características dos domicílios

@@ -45,7 +45,7 @@ declaracao_ia: "ficha R4 produzida a partir do PDF integral custodiado (verifica
 
 **Fato da fonte.** Da Tabela 21 (*Homicídios de mulheres e feminicídios — Brasil e Unidades da Federação, 2024–2025*, p. 149) e da análise estadual/regional (pp. 160–163):
 
-| Unidade | Homicídios de mulheres 2025 (nº / taxa) | Feminicídios 2024 (nº / taxa) | Feminicídios 2025 (nº / taxa) | Variação taxa feminicídio 2024–2025 | Proporção feminicídios / homicídios de mulheres (2025) | Localizador |
+| Unidade | Homicídios de mulheres 2025 (nº / taxa) | Feminicídios 2024 (nº / taxa) | Feminicídios 2025 (nº / taxa) | Variação da taxa de feminicídio 2024–2025 (por 100 mil mulheres) | Proporção feminicídios / homicídios de mulheres (2025) | Localizador |
 |---|---:|---:|---:|---:|---:|---|
 | **Brasil** | 3.539 / **3,2** | 1.504 / **1,4** | 1.571 / **1,4** | +4,0% | **44,4%** | Tabela 21, p. 149 |
 | **Acre (1º lugar nacional em taxa de feminicídio)** | 21 / **4,8** | 8 / **1,8** | **14 / 3,2** | **+74,3%** | **66,7%** | Tabela 21, p. 149; p. 162 |
@@ -54,7 +54,7 @@ declaracao_ia: "ficha R4 produzida a partir do PDF integral custodiado (verifica
 | Mato Grosso do Sul | 70 / 4,7 | 35 / 2,4 | 39 / **2,6** | +10,5% | 55,7% | Tabela 21, p. 149 |
 | Tocantins | 37 / 4,7 | 13 / 1,7 | 20 / **2,5** | +52,8% | 54,1% | Tabela 21, p. 149 |
 
-- **Liderança nacional do Acre em feminicídio (2025):** o texto analítico registra expressamente que o Acre atingiu **3,2 vítimas por 100 mil mulheres — a taxa mais alta do país** — após crescimento de **74,3%** em relação a 2024, classificando **66,7%** dos homicídios femininos registrados no estado como feminicídio (pp. 149 e 162).
+- **Liderança nacional do Acre em feminicídio (2025):** o texto analítico registra expressamente que o Acre atingiu **3,2 vítimas por 100 mil mulheres — a taxa mais alta do país** — após crescimento de **74,3%** da **taxa** em relação a 2024 (de 1,8 para 3,2 por 100 mil mulheres; o número absoluto passou de 8 para 14 vítimas, **+75%**), classificando **66,7%** dos homicídios femininos registrados no estado como feminicídio (pp. 149 e 162).
 - **Tentativas de feminicídio (2025):** o Acre registrou **12,3 tentativas por 100 mil mulheres**, a **3ª maior taxa do país**, atrás apenas de Amapá (14,9) e Mato Grosso (12,5) (p. 163).
 - **Concentração regional:** considerando feminicídios consumados e tentados em conjunto em 2025, Centro-Oeste (**9,8**) e Norte (**8,0** por 100 mil mulheres) lideram o país, contra Sudeste (4,2), Nordeste (4,8) e Sul (5,2) (p. 163).
 - **Escala nacional dos crimes antecedentes:** em 2025, o Brasil registrou 8.864 tentativas de homicídio e feminicídio (~24 por dia), com altas nacionais em perseguição (+30,1%), violência psicológica (+16,9%) e descumprimento de medidas protetivas (+16,7%, único indicador que cresceu em todas as UFs) (pp. 161–162).
@@ -64,7 +64,7 @@ declaracao_ia: "ficha R4 produzida a partir do PDF integral custodiado (verifica
 **Limites registrados na fonte.**
 
 - **Efeito de classificação policial:** o próprio FBSP adverte (p. 162) que a taxa de feminicídio reflete simultaneamente a incidência do crime e **o modo como cada polícia estadual tipifica a morte violenta de mulheres** (ex.: o Ceará teve a maior taxa de homicídios femininos, 6,2, mas apenas 15,8% tipificados como feminicídio, ao passo que Acre, DF e Sergipe superaram 66%).
-- **Pequenos números absolutos:** em estados menos populosos como o Acre (14 vítimas em 2025 contra 8 em 2024), pequenas variações absolutas produzem oscilações percentuais elevadas (+74,3%); por isso, deve-se reportar a taxa (`3,2/100 mil`) acompanhada do número absoluto (`14` vítimas) e da proporção (`66,7%`), e também do indicador de tentativas (`12,3/100 mil`).
+- **Pequenos números absolutos:** em estados menos populosos como o Acre (14 vítimas em 2025 contra 8 em 2024), pequenas variações absolutas produzem oscilações percentuais elevadas (taxa +74,3%; número absoluto +75%); por isso, deve-se reportar a taxa (`3,2/100 mil`) acompanhada do número absoluto (`14` vítimas) e da proporção (`66,7%`), e também do indicador de tentativas (`12,3/100 mil`).
 - **Base policial vs. base de saúde:** o Anuário usa boletins de ocorrência policiais (diferente do *Atlas da Violência*, que usa SIM/SUS).
 
 **Condições de transferência.** O indicador comprova a gravidade aguda da violência letal contra mulheres no Acre em 2025, mas **não estabelece relação causal** entre esses índices criminais e a política ambiental ou a gestão ministerial do MMA; qualquer aproximação entre os indicadores sociais do Acre e a crítica à política de bioeconomia deve ser explicitamente marcada como **leitura política autoral**.
