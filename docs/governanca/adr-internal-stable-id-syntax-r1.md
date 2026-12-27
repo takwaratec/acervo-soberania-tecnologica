@@ -77,7 +77,7 @@ Em particular:
 
 - Uma `PERSON` (ex.: `person:000001`) **referencia** documentos (ex.: `document:000001`) por aresta tipificada `produziu` ou `co-produziu` — não **reescreve** a análise documental já existente na Camada 1.
 - Uma `PERSON` pode listar `OBRAS_CHAVE` e `DOCUMENTOS_NO_ACERVO` por identificadores canônicos (`document:`) — não por cópia de texto.
-- Uma `PERSON` **não substitui** uma ficha científica: a ficha vive em `documents/` com a estrutura analítica R4 adaptada ao documento; a PERSON vive em `INTERNAL_STABLE_ID` namespace `person:`.
+- Uma `PERSON` **não substitui** uma ficha científica: a ficha vive em `documents/` com sua estrutura de 8 seções do método Cavichiolli adaptado; a PERSON vive em `INTERNAL_STABLE_ID` namespace `person:`.
 - Quando uma PERSON for alvo de `ficha-canonica-pessoa-r1.md`, esse schema **não** duplica o conteúdo das fichas — ele apenas referencia os IDs canônicos.
 
 Consequência para a sintaxe do ID: a sintaxe do §3 é suficiente — não há conflito entre "PERSON como nó relacional" e a sintaxe `<prefix>:<sequence>`. Não é necessário sub-namespace para distinguir "PERSON-ficha" de "PERSON-relacional" porque a regra acima garante que PERSON nunca é ficha.
