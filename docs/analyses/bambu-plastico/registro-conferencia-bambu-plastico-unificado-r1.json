@@ -80,9 +80,9 @@
     },
     {
       "id": "R4-U04",
-      "afirmacao": "Liu: 35,90% da louça de bambu excedeu 0,2 mg/dm²; médias corrigidas 0,17 mg/dm² bambu, 0,07 melamina e <0,01 palha de trigo.",
+      "afirmacao": "Liu et al. (2024), Tabela 3: acima do limite de 0,2 mg/dm² em 14/39 ensaios de migração de bambu (35,90%), 1/43 de melamina (2,33%) e 0/54 de palha de trigo (0,00%); denominadores são ensaios, não peças. Médias corrigidas: 0,17; 0,07; <0,01 mg/dm², respectivamente.",
       "evidencia": "ficha-liu-2024-toxics-melamina.md",
-      "localizador": "p. 6",
+      "localizador": "p. 6, Tabela 3",
       "veredicto": "PASS_COM_LIMITAÇÃO"
     },
     {

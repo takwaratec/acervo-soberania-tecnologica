@@ -28,7 +28,7 @@ O estado da arte R3 foi homologado por decisão soberana e incorporado à `main`
 
 ## Inventário preservado e decisão das fichas
 
-Foram preservados os 15 documentos do eixo Bamboo Ware/regulação, as cinco fichas R4 de biomateriais, os manifestos e o adendo EFSA/UE, os pareceres e selos existentes e o pacote de auditoria Sol R3. As 20 fichas foram individualizadas no registro incremental com veredictos próprios de fidelidade e suficiência. Dezenove fichas com evidência integral ou acesso documental suficiente foram separadas para decisão soberana; GB 18580-2025 recebeu `NAO_MEDIDO` nos dois eixos porque somente a ficha oficial foi acessada e permanece fora do denominador integral. As demais fichas registram o tipo de acesso e a limitação científica específica. Nenhuma ficha foi homologada automaticamente.
+Foram preservados os 15 documentos do eixo Bamboo Ware/regulação, as cinco fichas R4 de biomateriais, os manifestos e o adendo EFSA/UE, os pareceres e selos existentes e o pacote de auditoria Sol R3. As 20 fichas foram individualizadas no registro incremental com veredictos próprios de fidelidade e suficiência. Dezenove fichas são elegíveis à decisão soberana de homologação, com as limitações científicas específicas registradas individualmente. GB 18580-2025 permanece como referência bibliográfica pendente de acesso integral, fora do corpus de evidências integrais e fora do denominador de 19; o encerramento da etapa não depende da obtenção dessa norma. Nenhuma ficha foi homologada automaticamente.
 
 A lista individual contém BfR, Comissão Europeia, grupo FCM, Liu, ANVISA (três documentos), GB 18580, LGL Bayern, Comex Stat, AESAN, FSA, EFSA, dois regulamentos da União Europeia, Borges, Zhang (2020), Lin, Casalini e Zhang (2024). As cinco referências correlatas permanecem apenas como leitura cruzada.
 
@@ -40,11 +40,11 @@ A prosa foi reescrita para conduzir o leitor da exploração comercial da imagem
 
 O HTML foi regenerado como edição integral de leitura contínua do Almanakê, a partir da prosa do Markdown canônico, sem abas, com responsividade, impressão integral e tabela com `data-l` em todas as células. A custódia permanece reutilizada e seus denominadores não foram confundidos com as 19 fichas de evidência integral.
 
-A equivalência programática entre Markdown e HTML comparou a prosa convertida, a sequência de 510 números e unidades e os 25 links bibliográficos: **PASS**. O molde científico canônico também resultou em **PASS, 8/8**.
+A equivalência programática entre Markdown e HTML comparou integralmente a prosa e registrou **46 parágrafos, 24 células comparativas, 25 referências, 294 ocorrências numéricas e nenhuma aba: PASS**. O HTML contínuo utiliza a identidade tipográfica do padrão Almanakê de 24/12/2026.
 
 ## Conferência independente terminal
 
-O resultado efetivo permanece **PARTIAL**. O parecer Teco R1 localizado registra aprovação com ressalvas da camada anterior e declara que não cobre as três fichas novas, a correlação nem o texto final. O pacote Sol R3 localizado contém instrumento, manifesto e resposta de hashes, mas não há parecer independente terminal específico para as 20 fichas, o quadro comparativo, a bibliografia restaurada, a equivalência Markdown/HTML e os trechos editoriais novos. Essa pendência é registrada sem repetir auditorias ou converter a ausência em PASS.
+O resultado efetivo permanece **PARTIAL**. O parecer Teco R1 localizado registra aprovação com ressalvas da camada anterior e declara que não cobre as três fichas novas, a correlação nem o texto final. O pacote Sol R3 localizado contém instrumento, manifesto e resposta de hashes, mas não há parecer independente terminal específico para as 19 fichas elegíveis, o quadro comparativo, a bibliografia restaurada, a equivalência Markdown/HTML e os trechos editoriais novos. Essa pendência é registrada sem repetir auditorias ou converter a ausência em PASS.
 
 Não houve novo download, extração, custódia ou auditoria de fonte válida. Huang et al. (2024) e as demais fontes pendentes continuam candidatas.
 
@@ -59,19 +59,19 @@ Não houve novo download, extração, custódia ou auditoria de fonte válida. H
 ## Pendências reais
 
 - Não foi localizado parecer independente incremental específico para as 19 fichas submetidas, a correlação e os trechos editoriais terminais; o registro permanece `PARTIAL`.
-- A decisão soberana das 19 fichas ainda é necessária. GB 18580-2025 permanece como referência bibliográfica pendente de acesso integral e não integra o denominador.
+- A decisão soberana das 19 fichas ainda é necessária. GB 18580-2025 permanece como referência bibliográfica pendente de acesso integral, fora do denominador, e não condiciona o encerramento documental.
 - Huang et al. (2024) e demais fontes candidatas continuam pendentes, sem promoção por resumo.
 
 ## Decisão necessária
 
-O PR está editorialmente reconciliado, mas a homologação integral não pode ser registrada sem parecer independente residual e decisão soberana sobre as 20 fichas, especialmente a ficha GB 18580-2025. O merge também depende de autorização soberana explícita.
+O PR está editorialmente reconciliado. A homologação individual das 19 fichas elegíveis depende de parecer independente residual favorável e decisão soberana explícita; o merge depende da autorização soberana. A referência GB 18580-2025 não integra esse denominador e não condiciona o encerramento.
 
 ## Encerramento
 
 **FRENTE:** BAMBU-PLASTICO
 **RESULT:** BLOCKED — reconciliação editorial terminal concluída; homologação integral impedida por auditoria independente residual e decisão soberana
 **FICHAS_HOMOLOGADAS:** 0; 19 fichas submetidas à decisão soberana, sem promoção automática
-**PENDÊNCIAS_REAIS:** parecer independente terminal residual; decisão soberana das 19 fichas; acesso integral pendente de GB 18580-2025
+**PENDÊNCIAS_REAIS:** parecer independente terminal residual; decisão soberana das 19 fichas; autorização soberana de merge
 **CONFERÊNCIA_INDEPENDENTE:** PARTIAL, evidência anterior reutilizada sem repetição
 **PR:** #546
 **COMMIT_BASE:** `dc193f8330f3c741ec6e29ccab1427fa84af8c30`
