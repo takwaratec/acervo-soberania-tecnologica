@@ -1,8 +1,9 @@
 ---
 schema: ACERVO_FICHA_R1
 tipo_documental: documento-institucional
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
 homologacao_automatica: false
+homologado_por: "Fabio Takwara (ato soberano expresso em 2026-12-27)"
 versao: 2
 data_revisao: 2026-12-27
 gaveta: soberania-social
@@ -25,8 +26,8 @@ arquivo_bytes: 4451068
 arquivo_paginas: 75
 recibo_custodia: "RECIBO_CUSTODIA_DEMOGRAFIA_CUBA_BRASIL_20261227.json"
 responsavel_curadoria: Fabio Takwara
-assistencia_documental: "agente de IA; revisão humana, auditoria independente e homologação pendentes"
-declaracao_ia: "ficha R4 reestruturada a partir da leitura integral do PDF custodiado (verificação de hash SHA-256 em 2026-12-27); conferência e homologação humanas pendentes"
+assistencia_documental: "agente de IA; homologação documental conferida por ato soberano de Fabio Takwara em 2026-12-27"
+declaracao_ia: "ficha R4 reestruturada a partir da leitura integral do PDF custodiado (verificação de hash SHA-256 em 2026-12-27); homologada documentalmente por ato expresso de Fabio Takwara em 2026-12-27 (ATA_DE_HOMOLOGACAO_20261227.md)"
 ---
 
 # Censo Demográfico 2022: população e domicílios — primeiros resultados (IBGE, 2023)
@@ -107,7 +108,7 @@ declaracao_ia: "ficha R4 reestruturada a partir da leitura integral do PDF custo
 
 - **Relação com o estado da arte [Soberania Social](ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V13.md):** fornece o denominador oficial da população brasileira em 2010 (janela temporal do balanço cubano de Machín Sosa et al., 2012) e em 2022 para o exercício ilustrativo de escala demográfica com Cuba (`NACIONES UNIDAS, 2015`, p. 5).
 - **Relação com outras fontes da frente:** complementa [IBGE (2024) — Características dos domicílios](ibge-censo-2022-caracteristicas-domicilios.md) (esgotamento sanitário) e dialoga com a série de urbanização de Maricato (2000) ao atualizar o grau de concentração urbana até 2022.
-- **Pendências para homologação:** conferência humana da ficha reestruturada e decisão soberana de homologação complementar (mantida em `em-revisao-documental`).
+- **Situação documental:** homologada documentalmente por ato expresso de Fabio Takwara em 27 de dezembro de 2026 (`ATA_DE_HOMOLOGACAO_20261227.md`).
 
 ## 7. Referência ABNT e custódia
 

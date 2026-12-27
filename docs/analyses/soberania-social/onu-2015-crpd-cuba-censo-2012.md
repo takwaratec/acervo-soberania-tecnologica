@@ -1,8 +1,9 @@
 ---
 schema: ACERVO_FICHA_R1
 tipo_documental: documento-institucional
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
 homologacao_automatica: false
+homologado_por: "Fabio Takwara (ato soberano expresso em 2026-12-27)"
 versao: 2
 data_revisao: 2026-12-27
 gaveta: soberania-social
@@ -26,8 +27,8 @@ arquivo_bytes: 564390
 arquivo_paginas: 60
 recibo_custodia: "RECIBO_CUSTODIA_DEMOGRAFIA_CUBA_BRASIL_20261227.json"
 responsavel_curadoria: Fabio Takwara
-assistencia_documental: "agente de IA; revisão humana, auditoria independente e homologação pendentes"
-declaracao_ia: "ficha R4 reestruturada a partir da leitura integral do PDF custodiado (verificação de hash SHA-256 em 2026-12-27); conferência e homologação humanas pendentes"
+assistencia_documental: "agente de IA; homologação documental conferida por ato soberano de Fabio Takwara em 2026-12-27"
+declaracao_ia: "ficha R4 reestruturada a partir da leitura integral do PDF custodiado (verificação de hash SHA-256 em 2026-12-27); homologada documentalmente por ato expresso de Fabio Takwara em 2026-12-27 (ATA_DE_HOMOLOGACAO_20261227.md)"
 ---
 
 # Informe inicial de Cuba à ONU (`CRPD/C/CUB/1`, 2015) — dados oficiais do Censo 2012 (ONEI)
@@ -85,7 +86,7 @@ declaracao_ia: "ficha R4 reestruturada a partir da leitura integral do PDF custo
 
 - **Relação com o estado da arte [Soberania Social](ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V13.md):** ancora os dados de população total (`11.167.325 hab.`), superfície (`110.922 km²`) e urbanização (`75,6%`) de Cuba na camada ilustrativa de escala demográfica que acompanha o balanço de Machín Sosa et al. (2012).
 - **Relação com outras fontes da frente:** opera em par com [IBGE (2023) — Primeiros resultados do Censo 2022](ibge-2023-censo-2022-populacao-domicilios.md) e contextualiza a escala de [Machín Sosa et al. (2012)](../reforma-agraria-agrofloresta/machin-sosa-et-al-2012-revolucao-agroecologica.md).
-- **Pendências para homologação:** conferência humana da ficha reestruturada e decisão soberana de homologação complementar (mantida em `em-revisao-documental`).
+- **Situação documental:** homologada documentalmente por ato expresso de Fabio Takwara em 27 de dezembro de 2026 (`ATA_DE_HOMOLOGACAO_20261227.md`).
 
 ## 6. Referência ABNT e custódia
 
