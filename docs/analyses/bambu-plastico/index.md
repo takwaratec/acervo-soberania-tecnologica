@@ -36,7 +36,7 @@ Custódia: [`CUSTODIA_P2_20261223.md`](CUSTODIA_P2_20261223.md) — 26 capturas 
 | [`ficha-bfr-2026-faq-melamina-bambu.md`](ficha-bfr-2026-faq-melamina-bambu.md) | BfR, FAQ 17/07/2026 | «bamboo ware» é plástico; 1/3 acima do limite vs 15%; formaldeído até 60× |
 | [`ficha-ce-bamboozling-2022.md`](ficha-ce-bamboozling-2022.md) | Comissão Europeia, ação 2022 | 748 casos, 21 países, 644/104/580 |
 | [`ficha-fcm-wg-note-2020-bambu.md`](ficha-fcm-wg-note-2020-bambu.md) | Nota do grupo FCM, 23/06/2020 | «não existe base legal» para farinha de bambu como aditivo |
-| [`ficha-liu-2024-toxics-melamina.md`](ficha-liu-2024-toxics-melamina.md) | Liu et al. 2024, *Toxics* 12:143 | 35,90% da louça de bambu acima do LME chinês de melamina |
+| [`ficha-liu-2024-toxics-melamina.md`](ficha-liu-2024-toxics-melamina.md) | Liu et al. 2024, *Toxics* 12:143 | 14/39 ensaios de migração de bambu (35,90%); denominador não representa peças |
 | [`ficha-anvisa-rdc-589-2021.md`](ficha-anvisa-rdc-589-2021.md) | ANVISA RDC 589/2021 | altera 105/1999, 56/2012 e 88/2016; não nomeia bambu |
 | [`ficha-anvisa-rdc-56-2012.md`](ficha-anvisa-rdc-56-2012.md) | ANVISA RDC 56/2012 | formaldeído 15 mg/kg (p. 13), melamina 2,5 mg/kg (p. 18); 0 «bambu» |
 | [`ficha-anvisa-qa-materiais-contato-2020.md`](ficha-anvisa-qa-materiais-contato-2020.md) | ANVISA Q&A, 2020 | Q76 (p. 41): 15 e 2,5 mg/kg pela RDC 56/12; 0 «bambu» |

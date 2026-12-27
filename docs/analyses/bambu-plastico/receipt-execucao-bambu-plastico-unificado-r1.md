@@ -34,7 +34,7 @@ A lista individual contém BfR, Comissão Europeia, grupo FCM, Liu, ANVISA (trê
 
 ## Melhorias incorporadas nesta revisão terminal
 
-A síntese agora explicita no Markdown os resultados do BfR, LGL Bayern e Liu com condições, unidades, denominadores e localizadores: cerca de um terço contra 15% no BfR e formaldeído até 60 vezes o limite; 3/20 no LGL, com 333/266/191 mg/kg contra 15 mg/kg; e, em Liu, 24 tigelas e 22 copos de 11 marcas, 35,90%/2,33%/0,00% acima de 0,2 mg/dm², com médias de 0,17/0,07/<0,01 mg/dm². O HTML foi harmonizado com a mesma densidade.
+A síntese registra os resultados do BfR, LGL Bayern e Liu com condições, unidades e denominadores: cerca de um terço contra 15% no BfR e formaldeído até 60 vezes o limite; 3/20 no LGL, com 333/266/191 mg/kg contra 15 mg/kg; e, em Liu, 14/39 ensaios de migração de bambu (35,90%), 1/43 de melamina (2,33%) e 0/54 de palha (0,00%) acima de 0,2 mg/dm². As médias permanecem 0,17/0,07/<0,01 mg/dm². Os denominadores de Liu são ensaios, não peças. O HTML foi harmonizado com a mesma distinção.
 
 A prosa foi reescrita para conduzir o leitor da exploração comercial da imagem ambiental do bambu às possibilidades dos biomateriais celulósicos, à valorização de resíduos limpos, à responsabilidade sobre resíduos contaminados e à hipótese restrita de PU vegetal. Foram removidas da narrativa científica as referências operacionais a PRs, branches e procedimentos internos. A distinção entre evidência, interpretação e hipótese foi mantida sem repetir fórmulas em cada parágrafo.
 
