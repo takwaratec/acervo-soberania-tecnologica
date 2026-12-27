@@ -375,13 +375,13 @@ A responsabilidade editorial é de Fabio Takwara.
 
 [17] GRAEBER, David; WENGROW, David. **O despertar de tudo**: uma nova história da humanidade. São Paulo: Companhia das Letras, 2022 [2021]. [Ficha de leitura](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/soberania-social/graeber-wengrow-2021-dawn-of-everything/).
 
-[18] INSTITUTO BRASILEIRO DE GEOGRAFIA E ESTATÍSTICA. **Censo Demográfico 2022**: população e domicílios — primeiros resultados. Rio de Janeiro: IBGE, 2023.
+[18] INSTITUTO BRASILEIRO DE GEOGRAFIA E ESTATÍSTICA. **Censo Demográfico 2022**: população e domicílios — primeiros resultados. Rio de Janeiro: IBGE, 2023. [Ficha de leitura](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/soberania-social/ibge-2023-censo-2022-populacao-domicilios/).
 
 [19] INSTITUTO BRASILEIRO DE GEOGRAFIA E ESTATÍSTICA. **Censo Demográfico 2022**: características dos domicílios — resultados do universo. Rio de Janeiro: IBGE, 2024. [Ficha de leitura](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/soberania-social/ibge-censo-2022-caracteristicas-domicilios/).
 
-[20] INSTITUTO TRATA BRASIL. **Ranking do Saneamento 2024**: tabela completa (ano-base 2022). São Paulo: Instituto Trata Brasil; GO Associados, 2024.
+[20] INSTITUTO TRATA BRASIL. **Ranking do Saneamento 2024**: tabela completa (ano-base 2022). São Paulo: Instituto Trata Brasil; GO Associados, 2024. [Ficha de leitura](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/soberania-social/trata-brasil-2024-ranking-saneamento/).
 
-[21] INSTITUTO TRATA BRASIL. **Ranking do Saneamento 2025**: tabela completa (ano-base 2023). São Paulo: Instituto Trata Brasil; GO Associados, 2025.
+[21] INSTITUTO TRATA BRASIL. **Ranking do Saneamento 2025**: tabela completa (ano-base 2023). São Paulo: Instituto Trata Brasil; GO Associados, 2025. [Ficha de leitura](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/soberania-social/trata-brasil-2025-ranking-saneamento/).
 
 [22] LAHONTAN, Louis-Armand de Lom d'Arce, baron de. **Dialogues de Monsieur le baron de Lahontan et d'un sauvage, dans l'Amérique**. Chez la Veuve de Boeteman; Londres: David Mortier, 1704. [Ficha de leitura](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/soberania-social/lahontan-1704-dialogues-avec-un-sauvage/).
 
@@ -405,7 +405,7 @@ A responsabilidade editorial é de Fabio Takwara.
 
 [32] MONTEIRO, Deyvid Aléx de Bitencourt; FORMOSO, Carlos Torres. Proposta de um método para avaliação da percepção de valor de empreendimentos habitacionais de interesse social. **Ambiente Construído**, Porto Alegre, v. 22, n. 1, p. 153-171, 2022.
 
-[33] NACIONES UNIDAS. Comité sobre los Derechos de las Personas con Discapacidad. **Examen de los informes presentados por los Estados partes en virtud del artículo 35 de la Convención**: informes iniciales que los Estados partes debían presentar en 2009 — Cuba (CRPD/C/CUB/1). Genebra: ONU, 2015. Reporta os resultados finais do Censo de Población y Viviendas de 2012 (ONEI).
+[33] NACIONES UNIDAS. Comité sobre los Derechos de las Personas con Discapacidad. **Examen de los informes presentados por los Estados partes en virtud del artículo 35 de la Convención**: informes iniciales que los Estados partes debían presentar en 2009 — Cuba (CRPD/C/CUB/1). Genebra: ONU, 2015. Reporta os resultados finais do Censo de Población y Viviendas de 2012 (ONEI). [Ficha de leitura](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/soberania-social/onu-2015-crpd-cuba-censo-2012/).
 
 [34] OSWALD DE ANDRADE, José. **Manifesto Antropófago**. **Revista de Antropofagia**, São Paulo, ano 1, n. 1, maio 1928. [Ficha de leitura](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/soberania-social/oswald-1928-manifesto-antropofago/).
 
@@ -453,8 +453,8 @@ A responsabilidade editorial é de Fabio Takwara.
 
 [56] SIMÕES, Gianna Monteiro Farias; LEDER, Solange Maria. Do assentamento irregular para a habitação seriada no Brasil: conflitos e fragmentação espacial na adaptação a uma nova forma de morar. **Revista Brasileira de Estudos Urbanos e Regionais**, v. 26, e202424, 2024. DOI: 10.22296/2317-1529.rbeur.202424pt.
 
-[57] TRANSPARÊNCIA INTERNACIONAL – BRASIL. **COP30 em Belém: bilhões em obras, transparência em falta**. Nota técnica. Autoria: Amanda Faria Lima, Manuella Caputo, Renato Morgado. São Paulo: Transparência Internacional – Brasil, nov. 2025.
+[57] TRANSPARÊNCIA INTERNACIONAL – BRASIL. **COP30 em Belém: bilhões em obras, transparência em falta**. Nota técnica. Autoria: Amanda Faria Lima, Manuella Caputo, Renato Morgado. São Paulo: Transparência Internacional – Brasil, nov. 2025. [Ficha de leitura](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/soberania-social/transparencia-internacional-2025-cop30-belem/).
 
-[58] VIEIRA, Bruno Soeiro; PINHEIRO, Ana Manoela Piedade; BORGES, Jorge Adriano da Silva; MIRANDA, Asafe Lucas Correa. COP 30 em Belém/PA: desconexão entre discurso climático e práticas urbanas governamentais. **Revista Brasileira de Direito Urbanístico – RBDU**, Belo Horizonte, ano 11, n. 20, p. 377-400, jan./jun. 2025.
+[58] VIEIRA, Bruno Soeiro; PINHEIRO, Ana Manoela Piedade; BORGES, Jorge Adriano da Silva; MIRANDA, Asafe Lucas Correa. COP 30 em Belém/PA: desconexão entre discurso climático e práticas urbanas governamentais. **Revista Brasileira de Direito Urbanístico – RBDU**, Belo Horizonte, ano 11, n. 20, p. 377-400, jan./jun. 2025. [Ficha de leitura](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/soberania-social/vieira-et-al-2025-cop30-belem-rbdu/).
 
 [59] WOOD JR., Thomaz; MORAIS, Dafne Oliveira Carlos de. Grandes Obras na Amazônia: engajando atores sociais para promoção do desenvolvimento sustentável. **Revista de Administração Contemporânea**, v. 25, n. 4, 2021.
