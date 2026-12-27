@@ -151,5 +151,33 @@
   "observacao": "O novo executor usa o mesmo protocolo e o mesmo sistema (Open Code + DeepSeek); a mudanca e de titularidade operacional da frente, registrada por ato do soberano em audio de 2026-12-23. Nao altera write_scope nem admite contrato.",
   "nota": "A nomeacao registra a indicacao do soberano; nao altera write_scope, nao admite contrato e nao autoriza escrita fora do escopo. A frente BAMBU-PASSIVO-AMBIENTAL e objeto de abertura propria (registro pendente no ledger a esta data)."
  },
- "executor": "HERMES_OPENCODE (hermes-agent + opencode-go/deepseek-v4.1-flash; familia opencode; executa o que o contrato admitir, sob o write_scope desta frente)"
+ "executor": "HERMES_OPENCODE (hermes-agent + opencode-go/deepseek-v4.1-flash; familia opencode; executa o que o contrato admitir, sob o write_scope desta frente)",
+ "registro_20261224": {
+  "em": "2026-12-24",
+  "por": "HERMES_OPENCODE (regente e executor local, nomeado em 2026-12-23)",
+  "ato": "assuncao da frente e pedido de auditoria externa R1 (registro e custodia)",
+  "acervo_pr": 524,
+  "acervo_branch": "hermes/bambu-tratamento-registro-auditoria-20261224",
+  "commit_alvo": "94c67724a53e88a2f6f948d0097ed2895a7ba949",
+  "commit_do_manifesto": "5bb9868471f3d3ab3eb57f4874472a7e895e934a",
+  "manifesto": "docs/analyses/bambu-tratamento/AUDITORIA_SOL_BAMBU-TRATAMENTO_MANIFEST_R1.json",
+  "manifesto_sha256": "d6e5c607ec7543acd940e28ad812c757187d8debcb2201f3df3e27164a3a0092",
+  "medicao_de_custodia": "docs/analyses/bambu-tratamento/MEDICAO_CUSTODIA_20261224.json",
+  "auditoria_interna_teco": {
+   "rodada": "R1",
+   "veredito": "RESSALVA",
+   "achados": 4,
+   "acatamento": "docs/analyses/bambu-tratamento/auditoria_interna_teco/ACATAMENTO_R1_20261224.md"
+  },
+  "auditoria_externa_pedida": {
+   "status": "AGUARDANDO_AUDITORIA",
+   "manifest_branch": "hermes/bambu-tratamento-registro-auditoria-20261224",
+   "manifest_commit": "5bb9868471f3d3ab3eb57f4874472a7e895e934a",
+   "manifest_path": "docs/analyses/bambu-tratamento/AUDITORIA_SOL_BAMBU-TRATAMENTO_MANIFEST_R1.json",
+   "sha256_do_manifesto": "d6e5c607ec7543acd940e28ad812c757187d8debcb2201f3df3e27164a3a0092",
+   "alvo_commit": "94c67724a53e88a2f6f948d0097ed2895a7ba949"
+  },
+  "nao_altera": "write_scope, estado documental de ficha, homologacao e merge; a frente segue ABERTA e sem contrato admitido",
+  "pendencia_declarada": "o espelho em governanca/frentes/ do acervo e sincronizado pela REGENCIA e nao por esta frente; fonte com hash_sha256 fora das duas pastas principais do Drive (27 fichas de boro e cobre) segue sem conferencia item a item"
+ }
 }

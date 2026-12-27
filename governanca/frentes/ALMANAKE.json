@@ -9,7 +9,15 @@
  "estado": "ABERTA",
  "write_scope": [
   "almanake/**",
-  "public/previa-jornal/**"
+  "public/previa-jornal/**",
+  "src/pages/busca/**",
+  "src/lib/busca/**",
+  "scripts/**",
+  "public/busca/**",
+  "pagefind.yml",
+  "package.json",
+  "ops/editorial/governanca/ADR_WEB_ALMANAQUE_R1.md",
+  "public/sentinela/edicoes/**"
  ],
  "gavetas_tematicas": [
   "almanake"
@@ -47,13 +55,13 @@
  "chancelado_em": "2026-11-08",
  "contrato": {
   "presente": true,
-  "task_id": "ALMANAKE-PREVIA-MENU-R4-20261223-R1",
-  "contract_path": "queue/ALMANAKE-PREVIA-MENU-R4-20261223-R1.json",
-  "contract_commit": "2164b0bb288dc67ac7430ed201dce48c0cd0f2af",
+  "task_id": "ALMANAKE-BUSCA-HIBRIDA-R4-20261224-R1",
+  "contract_path": "queue/ALMANAKE-BUSCA-HIBRIDA-R4-20261224-R1.json",
+  "contract_commit": "00812c19970640063bfeb783923a826a2a5ea8b8",
   "executor": "HERMES_OPENCODE",
   "auditor": "CODEX_LUNA_MEDIUM",
-  "o_que_falta": "claim CAS do executor (HERMES_OPENCODE) na fila; depois o retorno e a auditoria do CODEX_LUNA_MEDIUM",
-  "nao_autoriza": "o contrato vale para Takwaratec-Acervo-Web/public/previa-jornal/** apenas; deploy e gate separado"
+  "o_que_falta": "claim CAS do executor (HERMES_OPENCODE) na fila; implementacao e testes locais; sem push/deploy",
+  "nao_autoriza": "o contrato vale para a busca em TakwaraTec-Acervo-Web nos caminhos declarados no write_scope; publicar codigo do site e deploy continuam nao autorizados"
  },
  "repos_auxiliares": [
   "takwaratec/TakwaraTec-Acervo-Web"
@@ -73,6 +81,62 @@
    "motivo": "ordem do soberano: a previa do jornal em Takwaratec-Acervo-Web/public/previa-jornal/** plota somente o estado da arte reprocessado pela R4; o caminho precisa estar no write_scope para contrato e claim CAS da frente (o runner usa o MAPA; a emenda gemea entra la tambem).",
    "ato": "Preciso de uma ajuda sua para fazer a plotagem do almanac... Ele precisa plotar na pagina, ainda que em estado documental, apenas aquilo que ja foi reprocessado pela R4.",
    "nao_autoriza": "nada alem dos caminhos declarados; almanake/** e midia/** seguem no repo TakwaraTec-Midia-Editorial; nao altera Release 1/R2/R3."
+  },
+  {
+   "emenda": "ALMANAKE recebe a busca híbrida (lexical Pagefind + semântica) do Acervo-Web em TakwaraTec-Acervo-Web: src/pages/busca/**, src/lib/busca/**, scripts/**, public/busca/**, pagefind.yml, package.json e a emenda do ADR_WEB_ALMANAQUE_R1",
+   "antes": [
+    "almanake/**",
+    "public/previa-jornal/**"
+   ],
+   "depois": [
+    "almanake/**",
+    "public/previa-jornal/**",
+    "src/pages/busca/**",
+    "src/lib/busca/**",
+    "scripts/**",
+    "public/busca/**",
+    "pagefind.yml",
+    "package.json",
+    "ops/editorial/governanca/ADR_WEB_ALMANAQUE_R1.md"
+   ],
+   "autorizada_por": "FABIO_SOBERANO",
+   "data": "2026-12-24",
+   "motivo": "ordem do soberano: a busca do Almanakê é hoje só lexical (Pagefind) e o escopo da frente não cobre src/pages/busca/**; o ADR_WEB_ALMANAQUE_R1 veda alterar a busca. Nova missão R4: busca semântica/híbrida do Acervo-Web, com emenda do ADR; implementar e testar localmente, sem push/deploy. O código do site e o deploy continuam sem publicação; só a admissão R4 é publicada.",
+   "ato": "Autorizar nova missão R4: incluir a busca semântica/híbrida do Acervo-Web e emendar a restrição do ADR; implementar e testar localmente, sem push/deploy. / Autorizar publicação só da admissão R4 (amenda ALMANAKE no r4-claims + contrato/registro de escopo); código do site e deploy continuam sem publicação.",
+   "nao_autoriza": "nada além dos caminhos declarados; não autoriza publicação do código do site nem deploy; não altera Release 1/R2/R3; não toca o acervo científico",
+   "emenda_gemea": "lab MAPA_DE_FRENTES_R4.json (PR takwaratec/TakwaraTec-Laboratorio-Editorial#295)"
+  },
+  {
+   "emenda": "ALMANAKE recebe public/sentinela/edicoes/** em TakwaraTec-Acervo-Web para edições datadas entregues pela SENTINELA-EDITAIS",
+   "antes": [
+    "almanake/**",
+    "public/previa-jornal/**",
+    "src/pages/busca/**",
+    "src/lib/busca/**",
+    "scripts/**",
+    "public/busca/**",
+    "pagefind.yml",
+    "package.json",
+    "ops/editorial/governanca/ADR_WEB_ALMANAQUE_R1.md"
+   ],
+   "depois": [
+    "almanake/**",
+    "public/previa-jornal/**",
+    "src/pages/busca/**",
+    "src/lib/busca/**",
+    "scripts/**",
+    "public/busca/**",
+    "pagefind.yml",
+    "package.json",
+    "ops/editorial/governanca/ADR_WEB_ALMANAQUE_R1.md",
+    "public/sentinela/edicoes/**"
+   ],
+   "autorizada_por": "FABIO_SOBERANO",
+   "data": "2026-12-25",
+   "motivo": "Ordem soberana de 2026-12-25: integrar ao jornal a produção corrigida da SENTINELA-EDITAIS; o Almanakê copia a edição JSON para public/sentinela/edicoes/** e compõe a consulta em public/previa-jornal/**. A emenda do mapa foi aprovada e mergeada na PR #300 (merge e0781f004daaa06d50f511cb7fe59257d3f962cd).",
+   "ato": "Prossiga com a edição 2026-12-23: copiar o JSON de 17 itens, atualizar o índice sem apagar 2026-12-13, compor a lista pública de 19 fichas com 2 inclusões manuais rastreadas, testar e entregar PR + preview; sem deploy do worker almanake.",
+   "nao_autoriza": "Nada fora dos paths declarados neste contrato; não autoriza deploy do worker almanake nem merge da PR do site; não altera Release 1/R2/R3 nem a produção da SENTINELA.",
+   "emenda_gemea": "TakwaraTec-Laboratorio-Editorial PR #300 — merged em 2026-12-25."
   }
  ]
 }

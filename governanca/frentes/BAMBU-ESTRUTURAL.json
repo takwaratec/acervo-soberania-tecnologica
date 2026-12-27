@@ -13,6 +13,15 @@
   "nao_e_map": true,
   "aviso": "frente aberta no ledger; o MAPA_DE_FRENTES_R4 permanece o catalogo das herdadas",
   "estado": "ABERTA",
+  "regente_e_executor": "HERMES_OPENCODE, regente e executor local declarado pelo soberano em 24/12/2026 (excecao da frente e da tarefa: regularizacao R4 da gaveta docs/analyses/bambu-estrutural/** sob contrato admitido no ledger e auditoria independente)",
+  "excecao_regente_executor_20261224": {
+    "autorizada_por": "FABIO_SOBERANO",
+    "data": "2026-12-24",
+    "decisao": "Autorizo HERMES_OPENCODE (regente) a atuar como executor da frente BAMBU-ESTRUTURAL, exclusivamente na regularizacao R4 da gaveta docs/analyses/bambu-estrutural/** (conferencia do estado da arte V7 pela regua do MTCC), sob contrato R4 admitido no ledger e auditoria independente. A excecao e desta frente e desta tarefa; nao altera a regra geral (AGENTS.md: o regente nao executa conteudo de frente) nem vale para outras frentes.",
+    "registro_do_consentimento": "resposta 'Autorizado' do soberano em 2026-12-24 a proposta de excecao",
+    "limite": "restrita a frente BAMBU-ESTRUTURAL e a tarefa de regularizacao R4; nao suspende AGENTS.md secao 4 para outras frentes",
+    "precedente": "BAMBU-PLASTICO (2026-12-23, campo regente_e_executor)"
+  },
   "nao_validada": {
     "o_que": "a peca ESTADO_DA_ARTE_ESTRUTURAL_V7.md (estado_documental: em-revisao-documental, data_revisao 2026-12-17) permanece NAO VALIDADA e nao pode ser adotada como modelo validado ate validacao expressa",
     "exigido": "régua vigente do MTCC, conferencia de corpus e de cada afirmacao determinante contra ficha, ocorrencia e fonte, e revisao independente prevista na governanca"
