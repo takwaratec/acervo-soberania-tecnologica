@@ -78,10 +78,10 @@ lugar do executor: ele lê o que foi registrado e aponta inconsistência. Instru
 regente não ensina a frente e cria segunda direção — a regra é uma só.
 
 **A2. Texto que afirma garantia de conferência é afirmação sobre o próprio trabalho, e entra na
-conferência.** A frase de método — "toda afirmação numérica foi conferida contra a fonte primária",
-"todas as fontes foram lidas integralmente", ou equivalente — não é enfeite: é declaração de
-medição. Só pode constar se houver registro que a sustente. Na ausência do registro, a frase sai ou
-passa a relatar o que de fato ocorreu ("N de M conferidas; as demais marcadas como não conferidas").
+conferência.** Uma frase que atribua cobertura integral à checagem de números ou à leitura das fontes
+é declaração de medição, não enfeite. Só pode constar se houver registro que a sustente. Na ausência
+do registro, a frase sai ou passa a relatar o que de fato ocorreu ("N de M conferidas; as demais
+marcadas como não conferidas").
 Documento que declara verificação não realizada não é publicável, ainda que todo o resto esteja
 correto.
 
