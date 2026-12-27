@@ -199,6 +199,8 @@ A reforma agrária entra neste texto não como bandeira, e sim como o lugar em q
 
 **Braulio Machín Sosa** e colegas, no balanço do movimento cubano de camponês a camponês, sistematizam o Movimento Agrário de Camponês a Camponês em Cuba, e os números dão a escala do que organização local consegue: mais de 100 mil famílias camponesas incorporadas em pouco mais de uma década, mais de um terço das mais de 250 mil economias familiares camponesas do país, com 110 mil famílias plenamente incorporadas; promotores crescendo de 1,6 mil para 11.935 entre 2002 e 2008; e práticas agroecológicas utilizadas em 46 a 72 por cento da área camponesa do país (MACHÍN SOSA et al., 2012).
 
+Uma camada demográfica ajuda a dimensionar esses números diante da escala brasileira. Segundo os resultados finais do Censo de Población y Viviendas de 2012 da Oficina Nacional de Estadísticas e Información (ONEI), reportados pela República de Cuba à Organização das Nações Unidas (ONU), o país tinha **11.167.325 habitantes** em uma superfície de 110.922 km², com 75,6 por cento de população urbana (NACIONES UNIDAS, 2015, p. 5). Na mesma janela temporal do balanço cubano, o Brasil registrava **190.755.799 habitantes** no Censo de 2010 — **17,1 vezes** a população cubana — e chegou a **203.062.512 habitantes** no Censo de 2022 (INSTITUTO BRASILEIRO DE GEOGRAFIA E ESTATÍSTICA, 2023, pp. 30, 31 e 35). Como exercício puramente aritmético de ordem de grandeza demográfica — sem equivaler a projeção nem a transposição institucional —, manter a mesma proporção em relação à população brasileira de 2010 significaria cerca de **1,88 milhão de famílias** plenamente incorporadas e cerca de **204 mil promotores** locais (no lugar das 110 mil famílias e 11.935 promotores de Cuba). A comparação serve para enxergar o peso relativo da organização camponesa, não para copiar o modelo: Cuba opera em território insular, com reforma agrária estatizada e sem mercado de terras, enquanto o Brasil tem escala continental e estrutura fundiária concentrada.
+
 **Andrew Miccolis** e colegas, em manual técnico de restauração, dão o roteiro da restauração com sistemas agroflorestais no Cerrado e na Caatinga, e o ponto que serve ao eixo é que a restauração ecológica tem de levar em conta as necessidades das famílias, ou não se sustenta, e o livro faz isso lendo as regras do Código Florestal para a agricultura familiar (MICCOLIS et al., 2016, pp. 12-13). **Paulo Petersen** e colegas, na AS-PTA Agricultura Familiar e Agroecologia, dão o método de análise econômico-ecológica de agroecossistemas, que mede o que a economia convencional oculta: o trabalho doméstico, os tempos de participação social e as relações de gênero (PETERSEN et al., 2017, pp. 15-27).
 
 A revista *Agriculturas* registra, no número temático de 2007, o defeito simétrico: a lógica de criação de associações e cooperativas por projetos externos pode ignorar formas organizativas já existentes, porque parte do pressuposto de que não há organização prévia no campo (AGRICULTURAS, 2007, pp. 18, 21, 24, 28). O projeto Reflorestamento Econômico Consorciado e Adensado (RECA), em Ponta do Abunã, mostra o outro lado, o de sistemas que se adaptam ao mercado e ao clima sem abandonar a lógica familiar (RECA, 2016, p. 4), e os agricultores nipo-brasileiros de Tomé-Açu mostram o mesmo pelo lado da percepção (BARROS; HOMMA, 2009, p. 1).
@@ -299,7 +301,7 @@ Que Montaigne, Rousseau ou Graeber e Wengrow medem o Brasil. Eles dão critério
 
 Este encerramento não é do corpus. É do autor deste texto, e se declara como tal.
 
-Depois de percorrer cinquenta e três obras, o que se pode dizer sobre o estado do enfrentamento da desigualdade no Brasil não é que faltam diagnósticos. Diagnóstico é o que não falta. A violência está medida em série, a urbanização está medida, a casa entregue está avaliada, a obra que desloca está etnografada, a cadeia produtiva está mapeada. O país tem, hoje, um acervo de conhecimento sobre a própria desigualdade que boa parte do mundo não tem.
+Depois de percorrer cinquenta e cinco obras, o que se pode dizer sobre o estado do enfrentamento da desigualdade no Brasil não é que faltam diagnósticos. Diagnóstico é o que não falta. A violência está medida em série, a urbanização está medida, a casa entregue está avaliada, a obra que desloca está etnografada, a cadeia produtiva está mapeada. O país tem, hoje, um acervo de conhecimento sobre a própria desigualdade que boa parte do mundo não tem.
 
 O que falta é outra coisa, e é mais grave. Falta capacidade de decidir com esse conhecimento, e falta quem possa mantê-la depois que o projeto acaba.
 
@@ -369,74 +371,78 @@ A responsabilidade editorial é de Fabio Takwara.
 
 [17] GRAEBER, David; WENGROW, David. **O despertar de tudo**: uma nova história da humanidade. São Paulo: Companhia das Letras, 2022 [2021]. [Ficha de leitura](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/soberania-social/graeber-wengrow-2021-dawn-of-everything/).
 
-[18] INSTITUTO BRASILEIRO DE GEOGRAFIA E ESTATÍSTICA. **Censo Demográfico 2022**: características dos domicílios — resultados do universo. Rio de Janeiro: IBGE, 2024. [Ficha de leitura](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/soberania-social/ibge-censo-2022-caracteristicas-domicilios/).
+[18] INSTITUTO BRASILEIRO DE GEOGRAFIA E ESTATÍSTICA. **Censo Demográfico 2022**: população e domicílios — primeiros resultados. Rio de Janeiro: IBGE, 2023.
 
-[19] LAHONTAN, Louis-Armand de Lom d'Arce, baron de. **Dialogues de Monsieur le baron de Lahontan et d'un sauvage, dans l'Amérique**. Chez la Veuve de Boeteman; Londres: David Mortier, 1704. [Ficha de leitura](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/soberania-social/lahontan-1704-dialogues-avec-un-sauvage/).
+[19] INSTITUTO BRASILEIRO DE GEOGRAFIA E ESTATÍSTICA. **Censo Demográfico 2022**: características dos domicílios — resultados do universo. Rio de Janeiro: IBGE, 2024. [Ficha de leitura](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/soberania-social/ibge-censo-2022-caracteristicas-domicilios/).
 
-[20] LASSANCE, Antonio. **Como construir políticas públicas, programas e projetos**. Brasília, DF: Ipea, 2026. [Ficha de leitura](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/soberania-social/ipea-como-construir-politicas-publicas/).
+[20] LAHONTAN, Louis-Armand de Lom d'Arce, baron de. **Dialogues de Monsieur le baron de Lahontan et d'un sauvage, dans l'Amérique**. Chez la Veuve de Boeteman; Londres: David Mortier, 1704. [Ficha de leitura](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/soberania-social/lahontan-1704-dialogues-avec-un-sauvage/).
 
-[21] LIESE, Walter. **Preservation of bamboo in service**. [S. l.: s. n.], s. d. 5 p.
+[21] LASSANCE, Antonio. **Como construir políticas públicas, programas e projetos**. Brasília, DF: Ipea, 2026. [Ficha de leitura](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/soberania-social/ipea-como-construir-politicas-publicas/).
 
-[22] MACHÍN SOSA, Braulio; ROQUE JAIME, Adilén María; ÁVALOS GUTIÉRREZ, Rafael; ROSSET, Peter Michael. **Revolução Agroecológica**: o movimento de camponês a camponês da ANAP em Cuba. São Paulo: Outras Expressões, 2012.
+[22] LIESE, Walter. **Preservation of bamboo in service**. [S. l.: s. n.], s. d. 5 p.
 
-[23] MAIA, Claudia Maria Branco de Freitas; CARVALHO, Ana Maria Magalhães de; QUARTAROLI, Carlos Fernando. Biochar e o eucalipto. In: **O eucalipto e a Embrapa**: quase quatro décadas de pesquisa e desenvolvimento. Brasília, DF: Embrapa, 2021. cap. 13, p. 589-610.
+[23] MACHÍN SOSA, Braulio; ROQUE JAIME, Adilén María; ÁVALOS GUTIÉRREZ, Rafael; ROSSET, Peter Michael. **Revolução Agroecológica**: o movimento de camponês a camponês da ANAP em Cuba. São Paulo: Outras Expressões, 2012.
 
-[24] MARICATO, Ermínia. Urbanismo na periferia do mundo globalizado: metrópoles brasileiras. **São Paulo em Perspectiva**, São Paulo, v. 14, n. 4, p. 21-33, 2000.
+[24] MAIA, Claudia Maria Branco de Freitas; CARVALHO, Ana Maria Magalhães de; QUARTAROLI, Carlos Fernando. Biochar e o eucalipto. In: **O eucalipto e a Embrapa**: quase quatro décadas de pesquisa e desenvolvimento. Brasília, DF: Embrapa, 2021. cap. 13, p. 589-610.
 
-[25] MARICATO, Ermínia. Metrópole, legislação e desigualdade. **Estudos Avançados**, São Paulo, v. 17, n. 48, p. 151-166, 2003.
+[25] MARICATO, Ermínia. Urbanismo na periferia do mundo globalizado: metrópoles brasileiras. **São Paulo em Perspectiva**, São Paulo, v. 14, n. 4, p. 21-33, 2000.
 
-[26] MARINI, Ruy Mauro. **Dialéctica de la dependencia**. México, D.F.: Ediciones Era, 1973. [Ficha de leitura](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/soberania-social/marini-1973-dialectica-da-dependencia/).
+[26] MARICATO, Ermínia. Metrópole, legislação e desigualdade. **Estudos Avançados**, São Paulo, v. 17, n. 48, p. 151-166, 2003.
 
-[27] MICCOLIS, Andrew et al. **Restauração Ecológica com Sistemas Agroflorestais**: como conciliar conservação com produção — opções para Cerrado e Caatinga. Brasília, DF: ISPN; ICRAF, 2016.
+[27] MARINI, Ruy Mauro. **Dialéctica de la dependencia**. México, D.F.: Ediciones Era, 1973. [Ficha de leitura](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/soberania-social/marini-1973-dialectica-da-dependencia/).
 
-[28] MONTAIGNE, Michel de. **The Essays of Montaigne**. Tradução de Charles Cotton. Londres, 1685 [1580]. 3 livros; citado por ensaio.
+[28] MICCOLIS, Andrew et al. **Restauração Ecológica com Sistemas Agroflorestais**: como conciliar conservação com produção — opções para Cerrado e Caatinga. Brasília, DF: ISPN; ICRAF, 2016.
 
-[29] MONTEIRO, Deyvid Aléx de Bitencourt; FORMOSO, Carlos Torres. Proposta de um método para avaliação da percepção de valor de empreendimentos habitacionais de interesse social. **Ambiente Construído**, Porto Alegre, v. 22, n. 1, p. 153-171, 2022.
+[29] MONTAIGNE, Michel de. **The Essays of Montaigne**. Tradução de Charles Cotton. Londres, 1685 [1580]. 3 livros; citado por ensaio.
 
-[30] OSWALD DE ANDRADE, José. **Manifesto Antropófago**. **Revista de Antropofagia**, São Paulo, ano 1, n. 1, maio 1928. [Ficha de leitura](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/soberania-social/oswald-1928-manifesto-antropofago/).
+[30] MONTEIRO, Deyvid Aléx de Bitencourt; FORMOSO, Carlos Torres. Proposta de um método para avaliação da percepção de valor de empreendimentos habitacionais de interesse social. **Ambiente Construído**, Porto Alegre, v. 22, n. 1, p. 153-171, 2022.
 
-[31] OTONI, Maria Eduarda Fernandes; VILLA, Simone Barbosa. Resiliência, ampliabilidade e sistemas construtivos em habitações sociais: uma revisão de literatura. In: ENCONTRO NACIONAL DE TECNOLOGIA DO AMBIENTE CONSTRUÍDO, 20., 2024. **Anais [...].** DOI: 10.46421/entac.v20i1.5801.
+[31] NACIONES UNIDAS. Comité sobre los Derechos de las Personas con Discapacidad. **Examen de los informes presentados por los Estados partes en virtud del artículo 35 de la Convención**: informes iniciales que los Estados partes debían presentar en 2009 — Cuba (CRPD/C/CUB/1). Genebra: ONU, 2015. Reporta os resultados finais do Censo de Población y Viviendas de 2012 (ONEI).
 
-[32] PEREIRA, Ana Karine; GOMIDE, Alexandre de Ávila; MACHADO, Raphael; IBIAPINO, Marcela. Arranjos de governança para a sustentabilidade socioambiental na implementação de grandes projetos de infraestrutura na Amazônia brasileira. **Cadernos EBAPE.BR**, Rio de Janeiro, v. 21, n. 5, e2021-0073, 2023. DOI: 10.1590/1679-395120210073.
+[32] OSWALD DE ANDRADE, José. **Manifesto Antropófago**. **Revista de Antropofagia**, São Paulo, ano 1, n. 1, maio 1928. [Ficha de leitura](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/soberania-social/oswald-1928-manifesto-antropofago/).
 
-[33] PESSOA, Jadir de Morais. **A revanche camponesa**: cotidiano e história em assentamentos de Goiás. 1997. Tese (Doutorado) - Universidade Estadual de Campinas, Campinas, 1997.
+[33] OTONI, Maria Eduarda Fernandes; VILLA, Simone Barbosa. Resiliência, ampliabilidade e sistemas construtivos em habitações sociais: uma revisão de literatura. In: ENCONTRO NACIONAL DE TECNOLOGIA DO AMBIENTE CONSTRUÍDO, 20., 2024. **Anais [...].** DOI: 10.46421/entac.v20i1.5801.
 
-[34] PETERSEN, Paulo et al. **Método de Análise Econômico-Ecológica de Agroecossistemas**. Rio de Janeiro: AS-PTA, 2017.
+[34] PEREIRA, Ana Karine; GOMIDE, Alexandre de Ávila; MACHADO, Raphael; IBIAPINO, Marcela. Arranjos de governança para a sustentabilidade socioambiental na implementação de grandes projetos de infraestrutura na Amazônia brasileira. **Cadernos EBAPE.BR**, Rio de Janeiro, v. 21, n. 5, e2021-0073, 2023. DOI: 10.1590/1679-395120210073.
 
-[35] PORANGABA, Alexsandro Tenório. A habitação para a população de baixa renda no Brasil: terminologia e conceitos. **Cadernos Metrópole**, São Paulo, v. 22, n. 49, 2020.
+[35] PESSOA, Jadir de Morais. **A revanche camponesa**: cotidiano e história em assentamentos de Goiás. 1997. Tese (Doutorado) - Universidade Estadual de Campinas, Campinas, 1997.
 
-[36] RANGEL, Pablo Andrés; FORMOSO, Carlos Torres. Método para a avaliação técnica da qualidade pós-ocupação de áreas de uso comum de empreendimentos habitacionais de interesse social. **Ambiente Construído**, Porto Alegre, v. 20, n. 1, p. 171-193, 2020.
+[36] PETERSEN, Paulo et al. **Método de Análise Econômico-Ecológica de Agroecossistemas**. Rio de Janeiro: AS-PTA, 2017.
 
-[37] RECA. **Projeto Conexão Local: Projeto RECA**. São Paulo: Fundação Getulio Vargas, 2016.
+[37] PORANGABA, Alexsandro Tenório. A habitação para a população de baixa renda no Brasil: terminologia e conceitos. **Cadernos Metrópole**, São Paulo, v. 22, n. 49, 2020.
 
-[38] RIBEIRO, Darcy. **O povo brasileiro**: a formação e o sentido do Brasil. 2. ed. São Paulo: Companhia das Letras, 1995.
+[38] RANGEL, Pablo Andrés; FORMOSO, Carlos Torres. Método para a avaliação técnica da qualidade pós-ocupação de áreas de uso comum de empreendimentos habitacionais de interesse social. **Ambiente Construído**, Porto Alegre, v. 20, n. 1, p. 171-193, 2020.
 
-[39] RIBEIRO, Darcy. **Teoria do Brasil**. 3. ed. São Paulo: Global, 2014.
+[39] RECA. **Projeto Conexão Local: Projeto RECA**. São Paulo: Fundação Getulio Vargas, 2016.
 
-[40] RODRIGUES, Diana Cruz; RIBEIRO, Artur da Silva; SILVA, João Paulo dos Santos da; PASSADOR, Cláudia Souza. Sociobioeconomia e Tecnologia Social na Amazônia: uma proposta de framework integrado. **Revista de Administração Contemporânea**, v. 28, n. 6, e240223, 2024. DOI: 10.1590/1982-7849rac2024240223.por.
+[40] RIBEIRO, Darcy. **O povo brasileiro**: a formação e o sentido do Brasil. 2. ed. São Paulo: Companhia das Letras, 1995.
 
-[41] ROLNIK, Raquel. Exclusão territorial e violência. **São Paulo em Perspectiva**, São Paulo, v. 13, n. 4, p. 100-111, 1999.
+[41] RIBEIRO, Darcy. **Teoria do Brasil**. 3. ed. São Paulo: Global, 2014.
 
-[42] ROUSSEAU, Jean-Jacques. **Discours sur l'origine et les fondements de l'inégalité parmi les hommes**. Amsterdã: Marc Michel Rey, 1755. Citado por parte. [Ficha de leitura](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/soberania-social/rousseau-1755-discurso-desigualdade/).
+[42] RODRIGUES, Diana Cruz; RIBEIRO, Artur da Silva; SILVA, João Paulo dos Santos da; PASSADOR, Cláudia Souza. Sociobioeconomia e Tecnologia Social na Amazônia: uma proposta de framework integrado. **Revista de Administração Contemporânea**, v. 28, n. 6, e240223, 2024. DOI: 10.1590/1982-7849rac2024240223.por.
 
-[43] ROUSSEAU, Jean-Jacques. **Du contrat social, ou Principes du droit politique**. Amsterdã: Marc Michel Rey, 1762. Citado por livro e capítulo. [Ficha de leitura](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/soberania-social/rousseau-1762-contrato-social/).
+[43] ROLNIK, Raquel. Exclusão territorial e violência. **São Paulo em Perspectiva**, São Paulo, v. 13, n. 4, p. 100-111, 1999.
 
-[44] SAMPAIO JR., Plínio de Arruda. Celso Furtado: um economista a serviço da nação. Prefácio. In: FURTADO, Celso. **Formação Econômica do Brasil**. 32. ed. São Paulo: Companhia Editora Nacional, 2003.
+[44] ROUSSEAU, Jean-Jacques. **Discours sur l'origine et les fondements de l'inégalité parmi les hommes**. Amsterdã: Marc Michel Rey, 1755. Citado por parte. [Ficha de leitura](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/soberania-social/rousseau-1755-discurso-desigualdade/).
 
-[45] SANTOS, Milton. **Por uma outra globalização**: do pensamento único à consciência universal. 6. ed. Rio de Janeiro: Record, 2001.
+[45] ROUSSEAU, Jean-Jacques. **Du contrat social, ou Principes du droit politique**. Amsterdã: Marc Michel Rey, 1762. Citado por livro e capítulo. [Ficha de leitura](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/soberania-social/rousseau-1762-contrato-social/).
 
-[46] SCHARFENBERG, Hugo Rocha. **Análise do comportamento mecânico e biológico do bambu gigante (Dendrocalamus asper) tratado com cobre e boro**. 2020. Dissertação (Mestrado em Inovação Tecnológica), Universidade Federal do Triângulo Mineiro, Uberaba, 2020.
+[46] SAMPAIO JR., Plínio de Arruda. Celso Furtado: um economista a serviço da nação. Prefácio. In: FURTADO, Celso. **Formação Econômica do Brasil**. 32. ed. São Paulo: Companhia Editora Nacional, 2003.
 
-[47] SCHÄFER, Eduardo Francisco; GOMIDE, Fernanda Paes de Barros. Avaliação pós-ocupação do conjunto habitacional Moradias União Ferroviária, Curitiba (PR). **Engenharia Sanitária e Ambiental**, Rio de Janeiro, v. 19, n. 2, p. 155-164, 2014. DOI: 10.1590/S1413-41522014000200008.
+[47] SANTOS, Milton. **Por uma outra globalização**: do pensamento único à consciência universal. 6. ed. Rio de Janeiro: Record, 2001.
 
-[48] SCOTT, Parry. Retiradas triunfais, confrontos socioambientais e populações deslocadas: três casos em Pernambuco. **Revista Brasileira de Ciências Sociais**, v. 40, n. 118, 2025.
+[48] SCHARFENBERG, Hugo Rocha. **Análise do comportamento mecânico e biológico do bambu gigante (Dendrocalamus asper) tratado com cobre e boro**. 2020. Dissertação (Mestrado em Inovação Tecnológica), Universidade Federal do Triângulo Mineiro, Uberaba, 2020.
 
-[49] SENADO FEDERAL. **Relatório final da CPI das ONGs**. Brasília, DF: Senado Federal, 2023. [Ficha de leitura](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/soberania-social/cpi-ongs-relatorio-final-2023/).
+[49] SCHÄFER, Eduardo Francisco; GOMIDE, Fernanda Paes de Barros. Avaliação pós-ocupação do conjunto habitacional Moradias União Ferroviária, Curitiba (PR). **Engenharia Sanitária e Ambiental**, Rio de Janeiro, v. 19, n. 2, p. 155-164, 2014. DOI: 10.1590/S1413-41522014000200008.
 
-[50] SILVA, Júlio César Klipel; SOLIANI, Rodrigo Duarte; FERREIRA-JÚNIOR, Genildo Cavalcante; LOVRIĆ, Nataša; LOBÃO, Mario Sérgio Pedroza. Can a digital platform framework advance the bioeconomy and the sustainabilty [sic] in the Amazon?: literature review. **Gestão & Produção**, São Carlos, v. 32, e14724, 2025. DOI: 10.1590/1806-9649-2025v32e14724.
+[50] SCOTT, Parry. Retiradas triunfais, confrontos socioambientais e populações deslocadas: três casos em Pernambuco. **Revista Brasileira de Ciências Sociais**, v. 40, n. 118, 2025.
 
-[51] SILVA, Vitor Hugo Trindade; SILVA, Clóvis Eduardo Malinverni da; ALMEIDA, Mariana Cardoso de. O Fundo de Defesa de Direitos Difusos e a participação democrática. **Anais do Congresso Brasileiro de Direito Ambiental**, 2024. [Ficha de leitura](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/soberania-social/silva-et-al-2024-fundo-direitos-difusos-ec127/).
+[51] SENADO FEDERAL. **Relatório final da CPI das ONGs**. Brasília, DF: Senado Federal, 2023. [Ficha de leitura](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/soberania-social/cpi-ongs-relatorio-final-2023/).
 
-[52] SIMÕES, Gianna Monteiro Farias; LEDER, Solange Maria. Do assentamento irregular para a habitação seriada no Brasil: conflitos e fragmentação espacial na adaptação a uma nova forma de morar. **Revista Brasileira de Estudos Urbanos e Regionais**, v. 26, e202424, 2024. DOI: 10.22296/2317-1529.rbeur.202424pt.
+[52] SILVA, Júlio César Klipel; SOLIANI, Rodrigo Duarte; FERREIRA-JÚNIOR, Genildo Cavalcante; LOVRIĆ, Nataša; LOBÃO, Mario Sérgio Pedroza. Can a digital platform framework advance the bioeconomy and the sustainabilty [sic] in the Amazon?: literature review. **Gestão & Produção**, São Carlos, v. 32, e14724, 2025. DOI: 10.1590/1806-9649-2025v32e14724.
 
-[53] WOOD JR., Thomaz; MORAIS, Dafne Oliveira Carlos de. Grandes Obras na Amazônia: engajando atores sociais para promoção do desenvolvimento sustentável. **Revista de Administração Contemporânea**, v. 25, n. 4, 2021.
+[53] SILVA, Vitor Hugo Trindade; SILVA, Clóvis Eduardo Malinverni da; ALMEIDA, Mariana Cardoso de. O Fundo de Defesa de Direitos Difusos e a participação democrática. **Anais do Congresso Brasileiro de Direito Ambiental**, 2024. [Ficha de leitura](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/soberania-social/silva-et-al-2024-fundo-direitos-difusos-ec127/).
+
+[54] SIMÕES, Gianna Monteiro Farias; LEDER, Solange Maria. Do assentamento irregular para a habitação seriada no Brasil: conflitos e fragmentação espacial na adaptação a uma nova forma de morar. **Revista Brasileira de Estudos Urbanos e Regionais**, v. 26, e202424, 2024. DOI: 10.22296/2317-1529.rbeur.202424pt.
+
+[55] WOOD JR., Thomaz; MORAIS, Dafne Oliveira Carlos de. Grandes Obras na Amazônia: engajando atores sociais para promoção do desenvolvimento sustentável. **Revista de Administração Contemporânea**, v. 25, n. 4, 2021.
