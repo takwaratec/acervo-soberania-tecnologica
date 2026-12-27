@@ -50,7 +50,7 @@ declaracao_ia: "ficha R4 produzida a partir da leitura integral do Decreto nº 1
 ## 3. Limites e condições de transferência
 
 - **Escopo documental:** esta ficha examina exclusivamente o texto do Decreto nº 12.044/2024. Não examina o texto posterior do Plano Nacional de Desenvolvimento da Bioeconomia (PNDBio) nem atas ou resoluções subsequentes da Comissão Nacional de Bioeconomia.
-- **Condição de uso rigoroso:** a omissão verificada refere-se ao **texto do Decreto nº 12.044/2024** (0 menções ao bambu e à Lei nº 12.484/2011), que tampouco enumera outras espécies florestais específicas — não autorizando afirmar que o decreto *proíbe* a inclusão do bambu em planos derivados, mas comprovando que a política nacional de 2011 permaneceu fora do marco formal de 2024.
+- **Condição de uso rigoroso:** a omissão verificada refere-se ao **texto do Decreto nº 12.044/2024** (0 menções ao bambu e à Lei nº 12.484/2011), que tampouco enumera outras espécies florestais específicas — não autorizando afirmar que o decreto *proíbe* a inclusão do bambu em planos derivados, mas registrando a ausência de menção e articulação explícita da política nacional de 2011 no **texto do Decreto nº 12.044/2024**.
 
 ## 4. Relações científicas e destino editorial
 

@@ -25,27 +25,46 @@ Este registro **não é ata de homologação**. Documenta como o produtor tratou
 | B05 referência [67] | Autores e veículo corrigidos: Silva, Ferreira Junior e Almeida; Anais do Congresso Brasileiro de Processo Coletivo e Cidadania, n. 12, p. 932-951, 2024; par [7]/[67] preservado. A ficha vinculada já registrava a identidade correta. | V13, bibliografia |
 | B06 rastreabilidade | Fichas mantidas em revisão; pobreza de 52,9% atribuída ao dado secundário citado pela CPI das ONGs (2023); IDHM ao recorte 2010 e 2021 da base consultada; achados de fogo às áreas e condições do estudo; caminhos locais privados substituídos por nome de arquivo nas fichas tocadas. | V13; fichas tocadas |
 
-## 2. Decisões humanas e encaminhamentos pendentes
+## 2. Acatamento residual R2 (`PR553_SANEAMENTO_RESIDUAL_TERMINAL_R2`)
 
-- **Fontes de outras frentes, fora do write_scope:** a ficha de Carvalho et al. (2013), da frente BAMBU-BOTANICA, e a nota documental de Altamira (`tabocal-em-concessao-florestal-p4.md`), da frente BAMBU-POLITICA, não foram editadas. As afirmações da V13 que dependem delas ficaram restritas ao que essas peças registram. O encaminhamento aos responsáveis pelo caminho legítimo depende de decisão do soberano.
-- **Art. 11.9:** as citações da V13 apontam para fichas ainda em `em-revisao-documental`; a vinculação a versão homologada, estável e verificável só se completa com o ato soberano.
-- **Fichas já presentes mobilizadas:** Jatuarana, Free et al., Silva et al. (2017) e Jordão seguem no formato anterior ao Método R4. Foram adequadas apenas nos pontos afetados; a reestruturação integral fica como decisão humana pendente.
-- **Binários em custódia privada no Drive:** não foram reabertos nem duplicados.
+Sobre o parecer externo residual `ACATADO COM RESSALVAS` emitido sobre o HEAD `7602d969`, foram executados os seguintes saneamentos pontuais (sem reabrir pesquisas nem editar arquivos fora do `write_scope` de `SOBERANIA-SOCIAL`):
 
-## 3. Selos efetivos (bytes e SHA-256 da versão final)
+- **B01_RESIDUAL:**
+  - DOI de Free et al. (2014) corrigido de `10.1016/j.foreco.2014.05.050` para **`10.1016/j.foreco.2014.05.057`** na referência `[14]` da V13, no campo `identificador` de `free-et-al-2014-mogno-idade-diametro.md` e na seção 6 do corpo do PR #553 (preservando intactos os registros históricos dos pareceres anteriores).
+  - V13 (`L219`): conclusão de idade restringida estritamente ao mogno (*Swietenia macrophylla*) e às árvores simuladas de porte comercial (60 cm) — idade mediana de 74 anos no modelo estudado —, sem generalizar para outras espécies e sem confundir idade biológica, ciclo de corte, rotação ou vigência contratual.
+  - Ficha `free-et-al-2014-mogno-idade-diametro.md`: intertítulo da seção 3 alinhado ao ciclo de corte legal de 25 a 30 anos na regulamentação brasileira examinada no estudo de 2014, com âncora `p. 52` (e `p. 49` / `p. 46` preservadas).
+- **B02_RESIDUAL:**
+  - V13 (`L209`): intertítulo substituído por **«O silêncio sobre o bambu no decreto da bioeconomia.»**
+  - Ficha `brasil-2024-decreto-12044-estrategia-bioeconomia.md` (`L53`): conclusão ajustada para registrar a ausência de menção e articulação explícita da política nacional de 2011 no **texto do Decreto nº 12.044/2024**.
+  - V13 (`L229`): crítica política pessoal de Fabio Takwara formulada como leitura autoral limitada às peças analisadas, mantendo expresso que o PNDBio não foi examinado e sem alegar ausência de ações econômicas com bambu no conjunto da política de bioeconomia.
+- **B06_RESIDUAL — Rastreabilidade inter-frentes (Art. 11.9; sem escrita fora do `write_scope`):**
 
-| Arquivo | Bytes | SHA-256 |
-|---|---:|---|
-| `ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V13.md` | 128.766 | `6b950bc0f5dae4bb0816b66f0f7599823c5e60190ef1c9a47232a4bbfc8a3bbc` |
-| `brasil-2011-lei-12484-pnmcb.md` | 6.829 | `ba587ebef0c4189ce5f890bf30ad9aee1870e6b96fb79a4e9503e92183288335` |
-| `brasil-2024-decreto-12044-estrategia-bioeconomia.md` | 7.041 | `6b334ce2d974f7aeb28fdfab983bd25320889b24aad98d723c94b69c4efd2fe7` |
-| `fbsp-2026-anuario-seguranca-publica-20ed.md` | 8.834 | `12aded10752a34e713c7634ed681e5f82aaab381a58a6a0b272c567bee35a083` |
-| `ibge-pnud-idhm-estados-1991-2021.md` | 6.172 | `9f269a1ee9eee149383eea80465daf51f6fe436d205d1b359c4cf2cf244bc2c9` |
-| `ibge-censo-2022-caracteristicas-domicilios.md` | 5.229 | `36d138a1c360d5eee495a98f852eff1702744082bcf155f1efaf10421d245881` |
-| `edital-jatuarana-2025-concessao-florestal.md` | 4.281 | `15579afcda327336d2a65109b01a9cb3cc273f2ea71852be15a8a5c52ecdf3e7` |
-| `free-et-al-2014-mogno-idade-diametro.md` | 4.740 | `a7328cb77caa35f9d51763cb5966d6f7411d12905fb841c617b29c84ec2f4b78` |
-| `jordao-ac-censo-2022-esgoto.md` | 4.749 | `cac40a5ed995cb816b15ef5447638d56aeb6c78dddcc121594f182a58dbbfea3` |
-| `silva-et-al-2017-incendios-dominancia-bambu.md` | 4.696 | `2827d99e4c1faf70b56c3b13f7e842c10fbe946f93132b18766f6a394e75da61` |
-| `RECIBO_CUSTODIA_BIOECONOMIA_ACRE_20261227.json` | ver dossiê do PR | `e1d4b93e17c72e96da59854b2abb09b937035d66dd042b39f6738a4ff4e29f49` |
+| Enunciado na V13 | Fonte / caminho / versão | Frente regente e categoria | Âncoras verificadas na fonte | Estado documental atual | Pendência real (sem simular fechamento) |
+|---|---|---|---|---|---|
+| Piso conservador de **161.500 km²** de florestas dominadas por bambus nativos (*Guadua weberbaueri* e *G. sarcocarpa*) no sudoeste da Amazônia (descontado o desmatamento até 2001) e ciclo de vida médio de **27 a 28 anos** (`V13, L221`, ref. `[9]`). | `docs/analyses/bambu-botanica/ficha-carvalho-2013-florestas-bambu-amazonia.md` (revisão `2026-12-16`, curadoria Fabio F. Resck, DOI `10.1371/journal.pone.0054852`, selo MTCC R38 `SELO_2013-carvalho-florestas-bambu-amazonia.pdf.json`, lote `LOTE-MTCC-BAMBU-BOTANICA-20261216-R1`). | `BAMBU-BOTANICA` — candidata do corpus (entrada `[9]`). | `pp. 1 e 3` (`u0021`: 161.500 km², piso conservador); `pp. 1 e 4` (`u0027`: 27–28 anos). | `em-revisao-documental` (não homologada; 10 ACEITA / 67 REVISAR no registro MTCC R38). | Fora do `write_scope` de `SOBERANIA-SOCIAL`. Requer validação pontual do regente de `BAMBU-BOTANICA` e decisão soberana (Art. 11.9) antes da homologação final, ou decisão de Fabio Takwara sobre manter/delimitar a citação. |
+| Zero ocorrências de «bambu», «taboca» ou «taquara» na proposta de edital da Flona de Altamira (02/09/2026, anexos 1, 2 e 6) e definição de PFNM no Anexo 6 como derivados de espécies arbóreas ou arbustivas, sem constituir negativa formal do SFB (`V13, L213`, seção *Fontes auxiliares*). | `docs/analyses/mercado-e-atores/tabocal-em-concessao-florestal-p4.md` (revisão `2026-12-16`, curadoria Fabio F. Resck, lastro custodiado referido em `REGISTRO_CUSTODIA_P4_P5.json`). | `BAMBU-POLITICA` (gaveta `mercado-e-atores`) — **fonte auxiliar** (fora das 71 entradas do corpus). | Seções 1, 2 e 4 da nota documental (contagem textual zero; Anexo 6 PFNM arbórea/arbustiva; ausência de resposta formal do SFB). | `em-revisao-documental` (não homologada). | Fora do `write_scope` de `SOBERANIA-SOCIAL`. Requer validação pontual do responsável de `BAMBU-POLITICA` e decisão soberana (Art. 11.9), ou decisão de Fabio Takwara sobre manter/retirar a remissão auxiliar. |
 
-As seis fichas seladas em `ATA_DE_HOMOLOGACAO_20261227.md` e o snapshot histórico da V13 (110.902 bytes, `e013ec59…`) não foram alteradas.
+## 3. Decisões humanas e encaminhamentos pendentes
+
+- **Fontes de outras frentes (B06_RESIDUAL):** `ficha-carvalho-2013-florestas-bambu-amazonia.md` (`BAMBU-BOTANICA`) e `tabocal-em-concessao-florestal-p4.md` (`BAMBU-POLITICA`) não foram editadas nem tratadas como homologadas. A correspondência textual entre a V13 e as peças existentes está conferida, mas o fechamento sob o Art. 11.9 depende de encaminhamento legítimo aos regentes e/ou ato expresso de **Fabio Takwara** (homologação complementar ou decisão de retirar/adiar os dois trechos dependentes).
+- **Art. 11.9 nas fichas da própria gaveta:** as 4 novas fichas R4 (`brasil-2011-lei-12484-pnmcb.md`, `brasil-2024-decreto-12044-estrategia-bioeconomia.md`, `fbsp-2026-anuario-seguranca-publica-20ed.md`, `ibge-pnud-idhm-estados-1991-2021.md`), a ficha atualizada `ibge-censo-2022-caracteristicas-domicilios.md` e as 4 fichas preexistentes tocadas (`edital-jatuarana`, `free-et-al-2014`, `jordao-ac`, `silva-et-al-2017`) permanecem em `em-revisao-documental` (`homologacao_automatica: false`), aguardando ato soberano.
+- **Fichas pré-R4:** Jatuarana, Free et al., Silva et al. (2017) e Jordão seguem no formato anterior ao Método R4, ajustadas apenas nos pontos afetados; eventual reestruturação integral fica como decisão humana pendente.
+- **Binários em custódia privada no Drive:** não foram reabertos nem duplicados; nenhuma declaração de verificação independente adicional no Drive.
+
+## 4. Selos efetivos (bytes e SHA-256 da versão final R2)
+
+| Arquivo | Bytes | SHA-256 | Alterado em R2? |
+|---|---:|---|---|
+| `ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V13.md` | 129.244 | `fa2b0962ac6f62be90789ad7769336fbc44cfe553ba08e36096e21a4ee1d6e69` | Sim |
+| `brasil-2011-lei-12484-pnmcb.md` | 6.829 | `ba587ebef0c4189ce5f890bf30ad9aee1870e6b96fb79a4e9503e92183288335` | Não |
+| `brasil-2024-decreto-12044-estrategia-bioeconomia.md` | 7.089 | `44e1f320f0813c2dad2009be9f4492f52e13f05856003d288751ed3948eda4c6` | Sim |
+| `fbsp-2026-anuario-seguranca-publica-20ed.md` | 8.834 | `12aded10752a34e713c7634ed681e5f82aaab381a58a6a0b272c567bee35a083` | Não |
+| `ibge-pnud-idhm-estados-1991-2021.md` | 6.172 | `9f269a1ee9eee149383eea80465daf51f6fe436d205d1b359c4cf2cf244bc2c9` | Não |
+| `ibge-censo-2022-caracteristicas-domicilios.md` | 5.229 | `36d138a1c360d5eee495a98f852eff1702744082bcf155f1efaf10421d245881` | Não |
+| `edital-jatuarana-2025-concessao-florestal.md` | 4.281 | `15579afcda327336d2a65109b01a9cb3cc273f2ea71852be15a8a5c52ecdf3e7` | Não |
+| `free-et-al-2014-mogno-idade-diametro.md` | 4.825 | `d86059b12f076e83fb9fe11f71646575dfddf6779257f44556a246bc6b9396d6` | Sim |
+| `jordao-ac-censo-2022-esgoto.md` | 4.749 | `cac40a5ed995cb816b15ef5447638d56aeb6c78dddcc121594f182a58dbbfea3` | Não |
+| `silva-et-al-2017-incendios-dominancia-bambu.md` | 4.696 | `2827d99e4c1faf70b56c3b13f7e842c10fbe946f93132b18766f6a394e75da61` | Não |
+| `RECIBO_CUSTODIA_BIOECONOMIA_ACRE_20261227.json` | 4.994 | `e1d4b93e17c72e96da59854b2abb09b937035d66dd042b39f6738a4ff4e29f49` | Não |
+
+As seis fichas seladas em `ATA_DE_HOMOLOGACAO_20261227.md` e o snapshot histórico da V13 (110.902 bytes, `e013ec59…`) permanecem intactos, sem diff.

@@ -7,7 +7,7 @@ titulo: "Management implications of long-term tree growth and mortality rates: a
 autoria: "Christopher M. Free; R. Matthew Landis; James Grogan; Mark D. Schulze; Marco Lentini; Oliver Dünisch"
 ano: 2014
 veiculo: "Forest Ecology and Management, v. 330, p. 46-54"
-identificador: "doi 10.1016/j.foreco.2014.05.050"
+identificador: "doi 10.1016/j.foreco.2014.05.057"
 arquivo_nome: "free-et-al-2014-mogno-idade-diametro.pdf"
 arquivo_sha256: "9595c97cddd50c2307ebbd1f65548c12a8995c418546ae0f5d2fd9c9e58d5a54"
 arquivo_paginas: 9
@@ -45,11 +45,11 @@ No crescimento ótimo, definido como o percentil 75 das taxas simuladas, a árvo
 leva 36 anos para atingir a maturidade reprodutiva, aos 30 centímetros, e 70 anos para atingir o tamanho
 comercial, aos 60 centímetros. Uma árvore de 60 anos nesse ritmo tem 51,2 centímetros de diâmetro (p. 49).
 
-## 3. O que isso faz com a hipótese do corte aos 30 ou 35 anos
+## 3. O que isso faz com a hipótese do ciclo de corte de 25 a 30 anos (norma examinada em 2014)
 
-A norma brasileira fixa o Diâmetro Mínimo de Corte do mogno em 60 centímetros. O estudo informa que, no ritmo
-ótimo (percentil 75), chegar a esse diâmetro leva 70 anos, e que a regulamentação brasileira examinada implica
-rotação de 60 anos (p. 46); o ciclo de corte legal citado é de 25 a 30 anos.
+Na regulamentação brasileira examinada no estudo de 2014, o Diâmetro Mínimo de Corte do mogno é de 60 centímetros e o
+ciclo de corte legal citado é de 25 a 30 anos (p. 52). O estudo informa que, no ritmo ótimo (percentil 75), chegar a
+esse diâmetro leva 70 anos (p. 49), e que a regulamentação então examinada implica rotação de 60 anos (p. 46).
 
 O limite inferior da amostra simulada, 33 anos, mostra que é possível alcançar o diâmetro de corte mais cedo, mas
 a mediana é 74 anos e o ritmo ótimo leva 70.
