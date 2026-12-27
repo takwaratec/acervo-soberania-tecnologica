@@ -226,9 +226,9 @@ Classificar cada vínculo como:
 
 ---
 
-## 2.11 Ausência de teste de aderência às oito seções antes da redação integral
+## 2.11 Ausência de teste de cobertura R4 antes da redação integral
 
-O plano manda produzir a ficha em oito seções, mas não prevê uma análise prévia de suficiência documental.
+O plano anterior tratava uma sequência fixa de seções como suficiência, mas não previa uma análise prévia de cobertura documental adequada ao tipo de fonte.
 
 ### Risco
 
@@ -236,7 +236,7 @@ O agente pode preencher seções com conteúdo fraco, repetitivo ou inferido ape
 
 ### Ajuste
 
-Criar uma matriz de suficiência antes da redação da ficha.
+Usar a matriz de cobertura do Método R4 antes da redação da ficha, sem transformar a matriz em molde fixo ou gate novo.
 
 ---
 
@@ -817,7 +817,7 @@ Uma fonte será considerada pronta para revisão humana quando:
 - transcrição estiver auditada;
 - referências tiverem sido extraídas e preservadas;
 - matriz de suficiência estiver preenchida;
-- ficha em oito seções estiver sustentada;
+- cobertura analítica R4 pertinente estiver sustentada;
 - conexões curatoriais estiverem classificadas;
 - segundo agente tiver concluído a conferência.
 

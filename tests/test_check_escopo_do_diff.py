@@ -99,6 +99,38 @@ class TestEscopo(unittest.TestCase):
         self.assertEqual(r.returncode, 0, r.stdout)
         self.assertIn("DENTRO=1", r.stdout)
 
+    def test_a9_5_mantenedor_sincroniza_espelho_exato_com_arquivo_adicional(self):
+        """O manifesto autoriza a projeção integral, sem abrir caminhos novos."""
+        import hashlib
+        reg = os.path.join(self.d, "governanca", "frentes")
+        os.makedirs(reg)
+        registro = os.path.join(reg, "X.json")
+        secundario = os.path.join(reg, "Y.json")
+        manifesto = os.path.join(reg, "MANIFESTO.json")
+
+        def write_pair(scope, extra_scope=None):
+            body = json.dumps({"front": "X", "repo": "takwaratec/acervo-soberania-tecnologica",
+                               "write_scope": scope}, sort_keys=True).encode()
+            extra = json.dumps({"front": "Y", "write_scope": extra_scope or ["docs/y"]},
+                               sort_keys=True).encode()
+            open(registro, "wb").write(body)
+            open(secundario, "wb").write(extra)
+            meta = {name: {"sha256": hashlib.sha256(data).hexdigest(), "bytes": len(data)}
+                    for name, data in (("X.json", body), ("Y.json", extra))}
+            open(manifesto, "w").write(json.dumps({"mantido_por": "X", "origem_ref": "r4-claims",
+                                                   "arquivos": meta}))
+
+        write_pair(["docs/analyses/x"])
+        git(self.d, "add", "governanca")
+        git(self.d, "commit", "-qm", "registro base")
+        git(self.d, "branch", "-f", "base-ref", "HEAD")
+        write_pair(["docs/analyses/x", "docs/metodologia.md"])
+        git(self.d, "add", "governanca")
+        git(self.d, "commit", "-qm", "espelho integral exato")
+        r = self.roda("--frente", "X", "--registro", "governanca/frentes")
+        self.assertEqual(r.returncode, 0, r.stdout)
+        self.assertIn("CONCEDIDO governanca/frentes/MANIFESTO.json", r.stdout)
+
     def test_a9_registro_ausente_e_nao_medido(self):
         """Frente declarada sem registro não é PASS: é NÃO MEDIDO."""
         r = self.roda("--frente", "X", "--registro", tempfile.mkdtemp())
@@ -130,6 +162,21 @@ class TestEscopo(unittest.TestCase):
         r = self.roda("--frente", "X", "--registro", reg)
         self.assertEqual(r.returncode, 1, r.stdout)
         self.assertIn("contém o", r.stdout)
+
+    def test_a9_2_ignora_colisao_em_repositorios_distintos(self):
+        """Caminhos iguais em repositórios diferentes não compartilham uma árvore de escrita."""
+        reg = tempfile.mkdtemp()
+        with open(os.path.join(reg, "X.json"), "w") as fh:
+            json.dump({"front": "X", "repo": "takwaratec/acervo-soberania-tecnologica",
+                       "write_scope": ["docs/analyses/x/**"]}, fh)
+        with open(os.path.join(reg, "Y.json"), "w") as fh:
+            json.dump({"front": "Y", "repo": "Resck/Takwara-Tech",
+                       "write_scope": ["docs/**"]}, fh)
+        open(os.path.join(self.d, "docs/analyses/x/a.md"), "w").write("novo\n")
+        git(self.d, "commit", "-aqm", "x")
+        r = self.roda("--frente", "X", "--registro", reg)
+        self.assertEqual(r.returncode, 0, r.stdout)
+        self.assertIn("DENTRO=1", r.stdout)
 
     def test_a9_2_frente_cancelada_nao_colide(self):
         reg = tempfile.mkdtemp()

@@ -41,7 +41,7 @@ Este acervo é o registro público dessa curadoria, conduzida por Fabio Takwara,
 
 ## Como o conhecimento é organizado
 
-O número real do acervo é gerado por script e publicado no arquivo [`INVENTARIO_ACERVO.md`](https://github.com/takwaratec/acervo-soberania-tecnologica/blob/main/INVENTARIO_ACERVO.md). A contagem separa arquivos Markdown, candidatos a análise, documentos com oito seções detectáveis e documentos com identificador público. Índices, perfis, estados da arte e textos institucionais não são somados como se fossem fichas científicas.
+O número real do acervo é gerado por script e publicado no arquivo [`INVENTARIO_ACERVO.md`](https://github.com/takwaratec/acervo-soberania-tecnologica/blob/main/INVENTARIO_ACERVO.md). A contagem separa arquivos Markdown, candidatos a análise, o indicador histórico de títulos numerados e documentos com identificador público. Índices, perfis, estados da arte e textos institucionais não são somados como se fossem fichas científicas.
 
 Cada eixo em `docs/analyses/` reúne fichas, registros e sínteses:
 
