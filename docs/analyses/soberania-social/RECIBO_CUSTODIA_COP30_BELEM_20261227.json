@@ -1,0 +1,73 @@
+{
+  "schema": "SOBERANIA-SOCIAL/RECIBO_CUSTODIA_COP30_BELEM/1",
+  "frente": "SOBERANIA-SOCIAL",
+  "gaveta": "soberania-social",
+  "data": "2026-12-27",
+  "motivo": "custodia obrigatoria R4 para sustentar o caso das obras da COP 30 em Belem na secao 'As grandes obras e o que elas deixam' de ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V13.md",
+  "destino_canonico": "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/soberania-social-auditoria-20261205/pdf/",
+  "metodo": "download de fontes publicas oficiais e academicas em /tmp, conferencia de texto/paginas com PyMuPDF, upload via rclone copy --checksum, readback de SHA-256 e Drive ID via rclone hashsum SHA256 e rclone lsjson, e remocao do temporario local apos readback positivo",
+  "arquivos": [
+    {
+      "obra": "Transparencia Internacional - Brasil (2025) — COP30 em Belem: Bilhoes em Obras, Transparencia em Falta",
+      "arquivo": "transparencia-internacional-2025-cop30-belem.pdf",
+      "url_origem": "https://docs.transparenciainternacional.org.br/biblioteca/cop30-em-belem.pdf",
+      "drive_id": "1OcBpo3qYlKeC38RvTR2hPgERk4ypcNSu",
+      "bytes": 2991607,
+      "paginas_pdf": 12,
+      "sha256_local": "a97e52641c7fc4efbab74ccf28266545a8e4c0bc366a7ee624692db0355ed614",
+      "sha256_drive": "a97e52641c7fc4efbab74ccf28266545a8e4c0bc366a7ee624692db0355ed614",
+      "sha256_confere": true,
+      "paginas_conferidas": {
+        "p_impressa_1_pdf_2": "23 obras federais somando R$ 2,8 bilhoes (OGU, BNDES, Itaipu); 20 executadas pelo Governo do Para e Prefeitura de Belem; Parque Linear Doca R$ 365,8 milhoes; Rua da Marinha R$ 248,5 milhoes; dois contratos via OEI (zonas Azul e Verde) somando R$ 250 milhoes; BNDES e Itaipu custeiam 21 obras (R$ 2,75 bilhoes) sem integra dos convenios; nenhum ente publica informacoes completas sobre licencas ambientais",
+        "p_impressa_2_pdf_3": "nenhum dos tres entes divulga audiencias e consultas publicas nem bases de dados abertas"
+      }
+    },
+    {
+      "obra": "Vieira, Pinheiro, Borges e Miranda (2025) — COP 30 em Belem/PA: desconexao entre discurso climatico e praticas urbanas governamentais (RBDU)",
+      "arquivo": "vieira-et-al-2025-cop30-belem-rbdu.pdf",
+      "url_origem": "https://biblioteca.ibdu.org.br/direitourbanistico/article/download/1076/688",
+      "drive_id": "14XnCBFW0sthKVKZ1_VBbO8lKdzU10BOf",
+      "bytes": 667175,
+      "paginas_pdf": 24,
+      "sha256_local": "ecc88ed40cb224e8487b1b798c37eb681624cd5b5ab5cce2349f291b863ccc37",
+      "sha256_drive": "ecc88ed40cb224e8487b1b798c37eb681624cd5b5ab5cce2349f291b863ccc37",
+      "sha256_confere": true,
+      "paginas_conferidas": {
+        "p_impressa_385_pdf_9": "Avenida Liberdade atravessa APA Metropolitana de Belem (7.500 hectares), cruza os rios Murutucu, Aura e igarape Pau Grande (afluentes do rio Guama), a 500 metros do Parque Estadual do Utinga e proxima ao sitio arqueologico do Engenho do Murutucu",
+        "p_impressa_386_pdf_10": "comunidade quilombola do Abacatal; acompanhamento do MPF por possiveis inconsistencias nos estudos de impacto; ausencia de consulta previa, livre e informada (Convencao 169 da OIT)"
+      }
+    },
+    {
+      "obra": "Instituto Trata Brasil (2024) — Tabela Completa: Ranking do Saneamento 2024 (ano-base 2022)",
+      "arquivo": "trata-brasil-2024-ranking-saneamento-tabela.pdf",
+      "url_origem": "https://tratabrasil.org.br/wp-content/uploads/2024/04/Tabela-Completa-Ranking-do-Saneamento-de-2024-TRATA-BRASIL-GO-ASSOCIADOS.pdf",
+      "drive_id": "1C0l7Q1IOiiJ7Ds-shaJWnKAznlbelilB",
+      "bytes": 66938,
+      "paginas_pdf": 2,
+      "sha256_local": "36a1e6bd2a8dd3488f1f929945540ac430043e4d22413c7f38e8857cf35c9b9b",
+      "sha256_drive": "36a1e6bd2a8dd3488f1f929945540ac430043e4d22413c7f38e8857cf35c9b9b",
+      "sha256_confere": true,
+      "paginas_conferidas": {
+        "pdf_p_2_linha_belem": "Belem/PA, 93a posicao, pop 1.303.403, ITA 95,52%, ITE 19,88%, ITR 2,38%"
+      }
+    },
+    {
+      "obra": "Instituto Trata Brasil (2025) — Tabela Completa: Ranking do Saneamento 2025 (ano-base 2023)",
+      "arquivo": "trata-brasil-2025-ranking-saneamento-tabela.pdf",
+      "url_origem": "https://tratabrasil.org.br/wp-content/uploads/2025/07/Tabela-Completa-Ranking_final.pdf",
+      "drive_id": "13N0pv5yguk8ViQC3lafuyA551Y0ail9H",
+      "bytes": 249715,
+      "paginas_pdf": 3,
+      "sha256_local": "a2eea095d8a20f5a89d0daca50aff2952540784e0f560a2604bad62adf03613a",
+      "sha256_drive": "a2eea095d8a20f5a89d0daca50aff2952540784e0f560a2604bad62adf03613a",
+      "sha256_confere": true,
+      "paginas_conferidas": {
+        "pdf_p_3_linha_belem": "Belem/PA, 95a posicao (queda de 2 posicoes), pop 1.303.403, ITA 94,62%, ITE 19,34%, ITR 27,51%"
+      }
+    }
+  ],
+  "o_que_esta_custodia_nao_prova": [
+    "leitura critica sobre segregacao entre palco do evento e populacao desassistida e interpretacao autoral declarada no texto, nao achado estatistico das fontes",
+    "a diferenca entre ITR 2,38% (Ranking 2024, ano-base 2022) e ITR 27,51% (Ranking 2025, ano-base 2023) e reproduzida exatamente como publicada pelas tabelas oficiais do Instituto Trata Brasil"
+  ]
+}
