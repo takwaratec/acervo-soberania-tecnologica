@@ -58,7 +58,7 @@ Regras derivadas:
 - Nunca fabricar citações, autoria, DOI, ISBN, ISSN ou resultados.
 - Ficha científica ou acadêmica só ingressa com fonte integral e identidade documental verificável. DOI, ISBN e ISSN devem ser registrados quando existirem, mas sua ausência não impede o ingresso de tese, dissertação, trabalho de evento, relatório ou outro documento cuja autoria, título, instituição, data e proveniência possam ser confirmados no original.
 - Laudos, certificados de ensaio e fichas de produto podem ingressar sem DOI/ISBN como tipos técnicos próprios, desde que tenham emissor, produto/amostra e identificador técnico verificável; nunca entram na contagem de fichas científicas.
-- Toda ficha científica publicada deve possuir as oito seções do método Cavichiolli adotado pelo Acervo.
+- Toda ficha científica segue o **Método R4 de Fichamento** em `docs/metodologia.md`: a estrutura é adaptável ao objeto e à fonte, sem obrigação de reproduzir método externo, número fixo de seções ou campo de correlação tecnológica. A ficha deve cobrir, com profundidade proporcional à evidência, identidade e proveniência, pergunta/objeto, referencial pertinente, método da fonte, resultados, limitações, interpretação curatorial e relações científicas. Correlações com propostas autorais ficam para síntese curatorial, estado da arte ou agenda quando fundamentadas.
 - Não completar lacunas por inferência. A ausência de identificador persistente deve ser declarada, nunca preenchida por aproximação. Alertar Fabio quando faltar fonte, autoria ou metadado essencial.
 - Documento interno não serve como evidência pública.
 - Não inflar TRL nem apresentar proposta laboratorial como tecnologia aplicada.
@@ -78,10 +78,10 @@ lugar do executor: ele lê o que foi registrado e aponta inconsistência. Instru
 regente não ensina a frente e cria segunda direção — a regra é uma só.
 
 **A2. Texto que afirma garantia de conferência é afirmação sobre o próprio trabalho, e entra na
-conferência.** A frase de método — "toda afirmação numérica foi conferida contra a fonte primária",
-"todas as fontes foram lidas integralmente", ou equivalente — não é enfeite: é declaração de
-medição. Só pode constar se houver registro que a sustente. Na ausência do registro, a frase sai ou
-passa a relatar o que de fato ocorreu ("N de M conferidas; as demais marcadas como não conferidas").
+conferência.** Uma frase que atribua cobertura integral à checagem de números ou à leitura das fontes
+é declaração de medição, não enfeite. Só pode constar se houver registro que a sustente. Na ausência
+do registro, a frase sai ou passa a relatar o que de fato ocorreu ("N de M conferidas; as demais
+marcadas como não conferidas").
 Documento que declara verificação não realizada não é publicável, ainda que todo o resto esteja
 correto.
 

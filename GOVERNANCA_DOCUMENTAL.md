@@ -50,7 +50,7 @@ build e da indexação.
 - Artigos e trabalhos acadêmicos só ingressam como ficha quando a fonte integral e a identidade documental são verificáveis. DOI, ISBN, ISSN, Handle e outros identificadores devem ser registrados quando existirem, mas não são requisitos absolutos para teses, dissertações, trabalhos de evento, relatórios ou documentos históricos com autoria, título, instituição, data e proveniência confirmados no original.
 - Laudos, certificados de ensaio e fichas de produto não precisam possuir DOI, ISBN ou ISSN. Para ingressar como documento técnico, devem informar emissor, produto ou amostra, data ou versão quando existente e um identificador técnico verificável, como número do laudo, certificado, ordem de serviço, norma de ensaio ou código oficial do produto.
 - A ausência de DOI em documento técnico não o transforma em publicação científica e não autoriza seu uso como prova pública além do escopo efetivamente ensaiado.
-- As oito seções do método Cavichiolli devem estar preenchidas a partir da leitura integral.
+- A ficha deve cumprir o Método R4 de Fichamento, com cobertura substantiva e adaptável do objeto: identidade/proveniência, pergunta, referencial, método da fonte, resultados, limitações, interpretação curatorial e relações científicas pertinentes. Não há método externo obrigatório, número fixo de seções nem campo obrigatório de correlação com tecnologia Takwara.
 - Documento interno não é evidência pública.
 - Ficha, perfil, índice, estado da arte, visão autoral e documento histórico são tipos diferentes e entram em contagens separadas.
 - Licença do texto curatorial não altera os direitos da obra analisada.
@@ -64,9 +64,9 @@ build e da indexação.
 | `identificacao-pendente` | Faltam autoria, fonte integral ou dados essenciais de identidade documental | Não | Confirmar os dados na fonte original ou registro oficial |
 | `protegido-privado` | Livro, norma integral, contrato, dado fiscal ou material de circulação restrita | Não | Permanece privado; só metadados e análise própria podem ser públicos |
 | `duplicata-fonte-auxiliar` | Tradução, cópia ou versão do mesmo documento | Não como ficha autônoma | Vincular à ficha principal e registrar proveniência |
-| `extracao-preliminar` | Texto extraído para leitura, ainda não convertido em ficha | Não | Conferência com o PDF e elaboração das oito seções |
+| `extracao-preliminar` | Texto extraído para leitura, ainda não convertido em ficha | Não | Conferência com o PDF e elaboração da cobertura analítica R4 pertinente |
 | `em-revisao-documental` | Ficha completa, aguardando conferência editorial e bibliográfica | Sim, apenas se explicitamente marcada e sem material protegido | Verificar metadados, fidelidade, links e classificação temática |
-| `homologado-documentalmente` | Fonte, identidade documental, oito seções e redação foram conferidas | Sim | Nova revisão somente quando houver correção ou atualização da fonte |
+| `homologado-documentalmente` | Fonte, identidade documental, cobertura analítica R4 e redação foram conferidas | Sim | Nova revisão somente quando houver correção ou atualização da fonte |
 | `visao-autoral` | Interpretação ou formulação de Fabio Takwara | Sim, quando identificada como autoral | Não deve ser apresentada como consenso científico |
 | `historico` | Registro de trajetória ou documento contextual | Conforme consentimento e sensibilidade | Remover dados pessoais desnecessários; atribuir corretamente |
 | `quarentena` | Documento inconsistente, fora de escopo ou legado ainda não auditado | Não | Corrigir, reclassificar ou descartar por decisão registrada |
@@ -143,7 +143,7 @@ Uma ficha só recebe `homologado-documentalmente` quando uma revisão humana con
 1. título e autoria na fonte original;
 2. identificador público, quando existente, e referência bibliográfica; na ausência do identificador, proveniência e dados catalográficos suficientes para individualizar a obra;
 3. leitura integral do documento;
-4. preenchimento substantivo das oito seções;
+4. preenchimento substantivo da estrutura analítica R4, adaptada ao objeto e à fonte;
 5. distinção entre achado dos autores e interpretação curatorial;
 6. ausência de transcrição extensa ou redistribuição indevida;
 7. classificação temática e links internos válidos.
@@ -191,7 +191,7 @@ NUNCA contornar paywall, CAPTCHA ou autenticação. Fontes não localizadas perm
 
 ## Critérios de promoção de estado documental (complemento)
 
-Além dos 7 critérios da seção Homologação (título/autoria, identificador, leitura integral, oito seções, distinção achado×curadoria, sem transcrição indevida, links válidos), a promoção de `em-revisao-documental` para `homologado-documentalmente` exige:
+Além dos critérios da seção Homologação (título/autoria, identificador ou proveniência, leitura integral, estrutura analítica R4 adaptada, distinção achado×curadoria, sem transcrição indevida, links válidos), a promoção de `em-revisao-documental` para `homologado-documentalmente` exige:
 
 1. Matriz de alegações com status final (sem valores "em aberto" fixados como fatos).
 2. Fontes primárias confirmadas para todos os valores numéricos publicados.

@@ -22,6 +22,6 @@
 
 - [ ] Fonte integral conferida quando aplicável
 - [ ] Autoria e identificador verificados quando existentes
-- [ ] Oito seções do método Cavichiolli preenchidas
+- [ ] Cobertura analítica do Método R4 adaptada ao objeto e à fonte
 - [ ] Sem dados fabricados ou inferências não declaradas
 - [ ] Revisão humana pendente (não auto-aprovar)

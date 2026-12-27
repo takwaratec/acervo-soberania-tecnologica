@@ -22,7 +22,7 @@
 | 2.8 | Mineração sem preservar original | referencia_original + normalizada + correções curatoriais | H |
 | 2.9 | Duplicatas mal controladas | Obra conceitual vs manifestação; histórico de fusão | E, H |
 | 2.10 | Conexões bambu/resíduos abertas | Classes RD/AM/CT/HP/PP/VA | J |
-| 2.11 | Sem teste de suficiência antes da ficha | Matriz de suficiência 8 seções | I |
+| 2.11 | Sem teste de suficiência antes da ficha | Matriz de cobertura do Método R4, adaptada ao tipo de fonte | I |
 | 2.12 | Sem conferência cruzada | Revisão independente por segundo agente | K |
 | 2.13 | Sem política de encerramento de busca | Classificação final: não-localizado/restrito/etc. | B, C |
 | 2.14 | Endpoints podem mudar | Revalidação obrigatória antes do uso | C |
@@ -110,7 +110,7 @@ _privado/auditoria-agroecologia-2026/
 
 ### ETAPA I — Matriz de suficiência (pré-ficha)
 
-- [ ] I1. Para cada ficha em elaboração: 8 seções avaliadas (evidência suficiente? páginas-base? lacunas?)
+- [ ] I1. Para cada ficha em elaboração: cobertura R4 avaliada conforme o tipo de fonte (evidência suficiente? páginas-base? lacunas?)
 - [ ] I2. Regra: metodologia/achados não sustentados → NÃO homologar como análise completa (fica registro)
 
 ### ETAPA J — Classificação de conexões com tecnologias regenerativas
