@@ -58,7 +58,7 @@ Regras derivadas:
 - Nunca fabricar citações, autoria, DOI, ISBN, ISSN ou resultados.
 - Ficha científica ou acadêmica só ingressa com fonte integral e identidade documental verificável. DOI, ISBN e ISSN devem ser registrados quando existirem, mas sua ausência não impede o ingresso de tese, dissertação, trabalho de evento, relatório ou outro documento cuja autoria, título, instituição, data e proveniência possam ser confirmados no original.
 - Laudos, certificados de ensaio e fichas de produto podem ingressar sem DOI/ISBN como tipos técnicos próprios, desde que tenham emissor, produto/amostra e identificador técnico verificável; nunca entram na contagem de fichas científicas.
-- Toda ficha científica publicada deve possuir as oito seções do método Cavichiolli adotado pelo Acervo.
+- Toda ficha científica segue o **Método R4 de Fichamento** em `docs/metodologia.md`: a estrutura é adaptável ao objeto e à fonte, sem obrigação de reproduzir método externo, número fixo de seções ou campo de correlação tecnológica. A ficha deve cobrir, com profundidade proporcional à evidência, identidade e proveniência, pergunta/objeto, referencial pertinente, método da fonte, resultados, limitações, interpretação curatorial e relações científicas. Correlações com propostas autorais ficam para síntese curatorial, estado da arte ou agenda quando fundamentadas.
 - Não completar lacunas por inferência. A ausência de identificador persistente deve ser declarada, nunca preenchida por aproximação. Alertar Fabio quando faltar fonte, autoria ou metadado essencial.
 - Documento interno não serve como evidência pública.
 - Não inflar TRL nem apresentar proposta laboratorial como tecnologia aplicada.

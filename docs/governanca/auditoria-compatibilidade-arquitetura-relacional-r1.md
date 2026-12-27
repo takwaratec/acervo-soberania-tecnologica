@@ -33,7 +33,7 @@ Comparar ponto a ponto cada princípio da proposta R1 com:
 
 - `README.md` (acesso público e princípios de curadoria);
 - `GOVERNANCA_DOCUMENTAL.md` (estados e taxonomia);
-- `docs/metodologia.md` (método Cavichiolli adaptado);
+- `docs/metodologia.md` (Método R4 de Fichamento);
 - `mkdocs.yml` (configuração do site);
 - estrutura `docs/analyses/` (organização temática);
 - `AGENTS_BASE.md` / `AGENTS_LOCAL.md` (regras do ecossistema);
@@ -64,7 +64,7 @@ Classificação por item:
 ### 2.3 Entidades e modelo relacional
 
 - vs. `docs/analyses/fundamentos/index.md`: **EXTENSAO** — o índice já referencia perfis (Montaigne, Fuller, Florestan, Morin, Freire, Darcy, Milton Santos, Mollison, Holmgren) que são candidatos óbvios a PESSOA_R1.
-- vs. `docs/metodologia.md`: **REQUER_REFORMA** — o método atual é centrado em fichas de documentos (8 seções do método Cavichiolli adaptado); a introdução de fichas de PESSOA exige decisão sobre convivência com o método atual, sem substituí-lo. ADR_R2 deve explicitar.
+- vs. `docs/metodologia.md`: **REVISADO** — o Método R4 é centrado na fidelidade à fonte e adapta a cobertura ao tipo documental; a ficha de PESSOA permanece uma entidade distinta e a ADR_R2 deve preservar essa separação.
 - vs. `arquitetura-curatorial-acervo-soberania-tecnologica.md`: **EXTENSAO** — o artigo fala em "cinco camadas epistemológicas" (evidência científica externa, evidência empírica autoral documentada, síntese curatorial, hipótese ou arquitetura autoral, validação científica própria delimitada); R1 reusa essas camadas como rótulo por aresta do grafo, o que é coerente e ganha uma camada explícita para pessoas.
 
 ### 2.4 Vocabulários controlados (THEME / TERRITORY / INSTITUTION)
@@ -114,7 +114,7 @@ Classificação por item:
 
 **Nenhum CONFLITO direto** entre a proposta R1 e a governança atual. Os pontos REQUER_REFORMA listados em §2.3, §2.4 e §2.5 não são conflitos — são decisões adiadas para ADR_R2:
 
-- Convivência entre ficha-de-documento (método Cavichiolli adaptado, 8 seções) e ficha-de-pessoa (PESSOA_R1).
+- Convivência entre ficha-de-documento (Método R4 adaptável) e ficha-de-pessoa (PESSOA_R1).
 - Convivência entre pasta-física-eixo (estrutura `docs/analyses/`) e vocabulário controlado (THEME).
 - Convivência entre `profile.id` do Acervo Web e identificadores externos (ORCID/ROR/Wikidata QID).
 

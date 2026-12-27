@@ -31,7 +31,7 @@ resumo: "Sequência sugerida de evolução do Acervo 1 para o Acervo 2."
 ## 1. Estado atual (Acervo 1)
 
 - Coleção temática de documentos organizados em gavetas (`docs/analyses/*`).
-- Camada de dados das fichas (frontmatter + seções 1–8 do método Cavichiolli adaptado) já tem cobertura ampla (`INVENTARIO_ACERVO.md`: 291 documentos em `analyses`, 27 `homologado-documentalmente`).
+- Camada de dados das fichas (frontmatter + estrutura analítica legada, agora substituída operacionalmente pelo Método R4) já tem cobertura ampla (`INVENTARIO_ACERVO.md`: 291 documentos em `analyses`, 27 `homologado-documentalmente`).
 - Camada Web (`TakwaraTec-Acervo-Web`) já pratica navegação por dimensões (`/fundamentos/`, `/evidencias/`, `/cadernos/`, `/cartilhas/`, `/metodologia/`).
 - Camada probatória (Zenodo, DOIs) é preservada por identificadores públicos quando existem.
 
