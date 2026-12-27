@@ -1,66 +1,107 @@
 ---
+schema: ACERVO_FICHA_R1
 tipo_documental: ficha-academica
 estado_documental: em-revisao-documental
 homologacao_automatica: false
+versao: 2
+data_revisao: 2026-12-27
 gaveta: soberania-social
 frente: SOBERANIA-SOCIAL
-titulo: "COP 30 em Belém/PA: desconexão entre discurso climático e práticas urbanas governamentais"
-autoria: "Bruno Soeiro Vieira; Ana Manoela Piedade Pinheiro; Jorge Adriano da Silva Borges; Asafe Lucas Correa Miranda"
+titulo: "Vieira et al. (2025): COP 30 em Belém/PA — desconexão entre discurso climático e práticas urbanas governamentais"
+titulo_original: "COP 30 em Belém/PA: desconexão entre discurso climático e práticas urbanas governamentais"
+autores:
+  - "Vieira, Bruno Soeiro"
+  - "Pinheiro, Ana Manoela Piedade"
+  - "Borges, Jorge Adriano da Silva"
+  - "Miranda, Asafe Lucas Correa"
 ano: 2025
 veiculo: "Revista Brasileira de Direito Urbanístico – RBDU, Belo Horizonte, ano 11, n. 20, p. 377-400, jan./jun. 2025"
-identificador: "ausente-na-fonte (periódico RBDU ano 11, n. 20, pp. 377-400; sem DOI impresso no PDF)"
-arquivo_sha256: "ecc88ed40cb224e8487b1b798c37eb681624cd5b5ab5cce2349f291b863ccc37"
+identificador: "doi:10.52028/RBDU.v11.i20.ART14.PA"
+licenca: "acesso aberto na biblioteca digital do Instituto Brasileiro de Direito Urbanístico (IBDU); licença Creative Commons não impressa no PDF (consulta em biblioteca.ibdu.org.br em 2026-12-27)"
+fonte_primaria: "PDF integral de 24 páginas (fólio impresso 377–400), camada de texto nativa extraível"
+fonte_url: "https://biblioteca.ibdu.org.br/direitourbanistico/article/download/1076/688"
+pacote_fonte_privado: "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/soberania-social-auditoria-20261205/pdf/vieira-et-al-2025-cop30-belem-rbdu.pdf"
+drive_id: "14XnCBFW0sthKVKZ1_VBbO8lKdzU10BOf"
+hash_sha256: "ecc88ed40cb224e8487b1b798c37eb681624cd5b5ab5cce2349f291b863ccc37"
+hash_verificado_em: "2026-12-27"
 arquivo_bytes: 667175
 arquivo_paginas: 24
-custodia_drive_id: "14XnCBFW0sthKVKZ1_VBbO8lKdzU10BOf"
-ancoragem: "pdf_bloco"
-natureza_da_evidencia: "artigo científico em periódico acadêmico de Direito Urbanístico (IBDU / RBDU)"
-proveniencia: "download oficial de biblioteca.ibdu.org.br (artigo 1076/688) em 2026-12-27; hash SHA-256 conferido no destino canônico de custódia"
-regime_de_custodia: "acesso aberto na biblioteca digital do IBDU; binário custodiado fora deste repositório (RECIBO_CUSTODIA_COP30_BELEM_20261227.json)"
-data_revisao: 2026-12-27
+recibo_custodia: "RECIBO_CUSTODIA_COP30_BELEM_20261227.json"
 responsavel_curadoria: Fabio Takwara
-declaracao_ia: "ficha produzida com assistência de inteligência artificial a partir do PDF em custódia; conferência e homologação são humanas"
+assistencia_documental: "agente de IA; revisão humana, auditoria independente e homologação pendentes"
+declaracao_ia: "ficha R4 reestruturada a partir da leitura integral do PDF custodiado (verificação de hash SHA-256 e localização do DOI na p. 400 em 2026-12-27); conferência e homologação humanas pendentes"
 ---
 
 # COP 30 em Belém/PA: desconexão entre discurso climático e práticas urbanas governamentais (Vieira et al., 2025)
 
-> **Síntese:** Artigo acadêmico publicado na *Revista Brasileira de Direito Urbanístico (RBDU)* analisando, sob o prisma do Direito Urbanístico e Ambiental, duas grandes obras viárias executadas em Belém (PA) no contexto da preparação para a COP 30: a **Avenida Liberdade** e a **Nova Rua da Marinha**. Os autores documentam a travessia da Área de Proteção Ambiental (APA) Metropolitana de Belém (**7.500 hectares**), a proximidade de **500 metros** do Parque Estadual do Utinga, o impacto sobre o Parque Ambiental Gunnar Vingren, a ameaça à comunidade quilombola do **Abacatal**, o acompanhamento do Ministério Público Federal (MPF) e a ausência de consulta prévia, livre e informada prevista na Convenção nº 169 da Organização Internacional do Trabalho (OIT).
+## 1. Identidade documental, proveniência e problema
 
-## 1. Dados gerais
+**Fato da fonte.** Artigo científico publicado na *Revista Brasileira de Direito Urbanístico – RBDU*, Belo Horizonte, ano 11, n. 20, p. 377–400, jan./jun. 2025, com DOI impresso na ficha de citação ABNT da p. 400 (PDF p. 24): **`10.52028/RBDU.v11.i20.ART14.PA`**. Extensão: 24 páginas no PDF (página do PDF = fólio impresso − 376). Autoria vinculada à Universidade Federal do Pará (UFPA): Bruno Soeiro Vieira (professor da Faculdade de Direito e do PPGD/UFPA; doutor em Direito pela PUC-SP e em Desenvolvimento Sustentável do Trópico Úmido pelo NAEA/UFPA, ORCID `0000-0002-9575-6307`), Ana Manoela Piedade Pinheiro (doutoranda em Direito/UFPA, ORCID `0000-0002-5477-3987`), Jorge Adriano da Silva Borges (graduando em Direito/UFPA, ORCID `0009-0007-5009-2205`) e Asafe Lucas Correa Miranda (graduando em Direito/UFPA e Ciências Econômicas/Unicesumar, ORCID `0009-0009-1735-7376`) (p. 377 / PDF p. 1).
 
-**Autores:** Bruno Soeiro Vieira (Doutor em Direito pela PUC-SP e em Desenvolvimento Sustentável do Trópico Úmido pelo NAEA/UFPA; professor da UFPA), Ana Manoela Piedade Pinheiro (doutoranda em Direito, UFPA), Jorge Adriano da Silva Borges (graduando em Direito, UFPA) e Asafe Lucas Correa Miranda (graduando em Direito, UFPA, e em Ciências Econômicas). **Título:** *COP 30 em Belém/PA: desconexão entre discurso climático e práticas urbanas governamentais*. **Veículo:** *Revista Brasileira de Direito Urbanístico – RBDU*, Belo Horizonte, ano 11, n. 20, p. 377–400, jan./jun. 2025. **Extensão:** 24 páginas no PDF (fólio impresso 377 a 400; página do PDF = fólio menos 376). **Identificador:** sem DOI impresso no PDF; disponibilizado pela biblioteca digital do Instituto Brasileiro de Direito Urbanístico (IBDU). **Natureza:** artigo acadêmico jurídico-urbanístico.
+**Pergunta-problema e hipótese.** O artigo pergunta de que modo as obras de infraestrutura viária da **Avenida Liberdade** e da **Nova Rua da Marinha**, executadas em Belém (PA) para a COP 30, revelam padrões de urbanização excludente e desarticulação entre planejamento urbano, justiça climática e participação democrática à luz dos marcos normativos brasileiros (p. 379 / PDF p. 3). A hipótese central é que tais intervenções reproduzem um padrão histórico de grandes projetos acelerados sob lógica de exceção, violando garantias constitucionais e legais de direito à cidade e justiça climática (p. 379 / PDF p. 3).
 
-## 2. Estrutura e organização
+**Interpretação curatorial.** Trata-se de pesquisa jurídico-urbanística documental de caráter crítico-normativo. Sua contribuição específica à frente `SOBERANIA-SOCIAL` é ligar o canteiro de obras da COP 30 em Belém à literatura consolidada sobre megaeventos urbanos (Copa 2014 / Olimpíadas 2016) e aos regimes legais de proteção ambiental e de povos tradicionais.
 
-O artigo divide-se em seis seções numeradas: 1. Introdução (p. 377); 2. Referencial teórico sobre cidade-mercadoria, megaeventos e justiça socioambiental (pp. 379–382); 3. Caminhos metodológicos da pesquisa (p. 383); 4. *Megaeventos e a COP 30 em Belém: intervenções sob a [lógica de exceção]* (p. 384), com análise da Avenida Liberdade (4.1, pp. 384–386) e da Nova Rua da Marinha / Parque Ambiental Gunnar Vingren (pp. 387–388); 5. *Normativas federais, plano local e agenda climática*, confrontando as obras com a Constituição Federal de 1988, o Estatuto da Cidade (5.1, pp. 389–392), a Política Nacional sobre Mudança do Clima, o Plano Local de Ação Climática de Belém (PLAC-Belém) e os Objetivos de Desenvolvimento Sustentável — ODS 11 e ODS 13 (pp. 393–395); e 6. Conclusões (pp. 395–396), seguidas de referências (pp. 396–400).
+## 2. Referencial teórico e método da fonte
 
-## 3. Problema e perguntas de pesquisa
+**Fato da fonte.** O marco teórico (seção 2, pp. 380–383 / PDF pp. 4–7) articula o direito à cidade em Henri Lefebvre e a acumulação por espoliação em David Harvey (p. 380), a crítica de Raquel Rolnik às remoções e financeirização urbana em megaeventos (pp. 378 e 380), o conceito de **urbanismo de exceção** em Carlos Vainer (p. 381), a crítica à cidade-espetáculo / cidade-mercadoria (Mascarenhas, La Barre, Vazquez, pp. 378 e 381–382), a mobilidade excludente em megaeventos (Juciano Rodrigues, p. 382) e a noção de **justiça climática** (Isaguirre-Torres & Maso; Persch et al., p. 382).
 
-O objetivo geral declarado no resumo (p. 377) é investigar como as intervenções viárias da **Avenida Liberdade** e da **Nova Rua da Marinha**, realizadas em Belém no contexto da COP 30, evidenciam contradições entre os marcos normativos brasileiros de política urbana e climática e as práticas governamentais concretas de planejamento territorial.
+**Método (seção 3, pp. 383–384 / PDF pp. 7–8).** Os autores adotam o **método dedutivo**, com técnicas de pesquisa **bibliográfica** (Portal de Periódicos da CAPES e SciELO, combinando descritores com conector booleano `AND`: *megaeventos*, *participação democrática*, *consulta e participação*, *direito à cidade*, *planejamento urbano* e *justiça climática*) e **documental** (legislação federal no site do Planalto, IBGE Cidades@, atos da Prefeitura de Belém, ONU, decisões judiciais e cobertura jornalística), com **análise qualitativa** baseada em coerência normativa, participação democrática e justiça socioambiental.
 
-## 4. Referencial teórico e normativo
+**Limite metodológico declarado pelos próprios autores.** Nas conclusões (p. 396 / PDF p. 20), os autores reconhecem expressamente que a pesquisa limitou-se à análise documental e bibliográfica, **sem pesquisa de campo nem escutas diretas das comunidades impactadas**, recomendando que estudos futuros incorporem trabalho de campo.
 
-O artigo articula o arcabouço jurídico brasileiro e internacional — Constituição Federal de 1988, Estatuto da Cidade (Lei nº 10.257/2001, art. 2º, inciso IX), Sistema Nacional de Unidades de Conservação — SNUC (Lei nº 9.985/2000, arts. 2º, 8º, 11 e 15), Política Nacional sobre Mudança do Clima (Lei nº 12.187/2009), Convenção nº 169 da OIT (promulgada no Decreto nº 10.088/2019), Plano Local de Ação Climática de Belém (PLAC-Belém, 2023/2024) e Agenda 2030 da ONU (ODS 11 e ODS 13) — com a literatura crítica sobre megaeventos, cidade-mercadoria, racismo ambiental e governança de exceção.
+## 3. Evidências sobre as duas intervenções viárias em Belém
 
-## 5. Metodologia
+### 3.1 Avenida Liberdade (seção 4.1, pp. 384–386 / PDF pp. 8–10)
 
-Conforme declarado no resumo (p. 377) e na seção 3 (p. 383), o estudo adota o **método dedutivo**, apoiado em **pesquisa bibliográfica e documental** com análise qualitativa de legislação, atos oficiais, relatórios institucionais, decisões judiciais, ações do Ministério Público e cobertura jornalística especializada sobre as duas intervenções viárias em Belém. Não realiza levantamento de campo primário nem medição ambiental instrumental própria.
+**Fato da fonte.**
 
-## 6. Principais achados
+- **Características oficiais do projeto:** oficializada pelo Governo do Estado do Pará em 2024 sob responsabilidade da Secretaria de Estado de Infraestrutura e Logística, com licença ambiental da SEMAS; **13,3 km de extensão**, ligando a UFPA (Belém) à Alça Viária (Marituba) passando por Ananindeua, anunciada como alternativa à BR-316 e à Av. Almirante Barroso para fluxo diário previsto superior a **23 mil veículos**; inclui ciclofaixas, iluminação solar, videomonitoramento, barreiras acústicas, passagens de fauna, três viadutos e ponte sobre o igarapé Aurá (pp. 384–385 / PDF pp. 8–9, com base em notícias e nota da SEMAS, notas 22–25).
+- **Sobreposição ambiental e patrimonial:** o traçado atravessa a **Área de Proteção Ambiental (APA) Metropolitana de Belém** — unidade de conservação de uso sustentável de **7.500 hectares** (Belém e Ananindeua, gerida pelo IDEFLOR-Bio) —, cruza os **rios Murutucu e Aurá** e o **igarapé Pau Grande** (afluentes do rio Guamá), passa a **500 metros** do **Parque Estadual do Utinga** (Unidade de Proteção Integral) e próximo ao sítio arqueológico do **Engenho do Murutucu** (p. 385 / PDF p. 9, notas 26–27).
+- **Comunidades tradicionais e atuação do MPF:** o artigo registra ameaça à qualidade de vida e à cultura da **comunidade quilombola do Abacatal** (a nota 26 refere reportagem mencionando proximidade de 1 km do território quilombola), o acompanhamento pelo **Ministério Público Federal (MPF)** sobre possíveis inconsistências nos estudos de impacto ambiental (apesar da alegação estadual de licenciamento pela SEMAS) e a **ausência de consulta prévia, livre e informada** prevista na Convenção nº 169 da OIT (Decreto nº 10.088/2019) (p. 386 / PDF p. 10, notas 30–32).
 
-* **Traçado da Avenida Liberdade em unidade de conservação:** a via atravessa a **Área de Proteção Ambiental (APA) Metropolitana de Belém** — unidade de conservação de **7.500 hectares** abrangendo Belém e Ananindeua, gerida pelo IDEFLOR-Bio —, cruza os **rios Murutucu e Aurá** e o **igarapé Pau Grande** (afluentes do rio Guamá) e passa a apenas **500 metros** do **Parque Estadual do Utinga** (Unidade de Proteção Integral) e próxima ao sítio arqueológico do **Engenho do Murutucu** (p. 385 / PDF p. 9).
-* **Direitos de comunidades tradicionais e atuação do MPF:** a obra ameaça a qualidade de vida e a cultura da **comunidade quilombola do Abacatal**; embora o governo estadual alegue licenciamento pela SEMAS, o **Ministério Público Federal (MPF)** acompanha o caso por possíveis inconsistências nos estudos de impacto e pela ausência de **consulta prévia, livre e informada** em desacordo com a Convenção nº 169 da OIT (p. 386 / PDF p. 10).
-* **Assimetria socioespacial e Nova Rua da Marinha:** os ônus ambientais das obras recaem desproporcionalmente sobre bairros periféricos como a Marambaia (Mata da Marinha e Parque Ambiental Gunnar Vingren), enquanto bairros centrais de maior renda, como Nazaré, preservam sua cobertura vegetal; a expansão viária impermeabiliza o solo e reduz a regulação térmica natural (pp. 392–393 / PDF pp. 16–17).
-* **Desconexão com compromissos climáticos e ODS:** os projetos priorizam o fluxo de veículos particulares (destoando da meta 11.2 do ODS 11), carecem de escuta participativa (meta 11.3) e contrariam as diretrizes do PLAC-Belém (redução de 100% das emissões até 2050) e do ODS 13, configurando um padrão de **governança de exceção** legitimado pelo megaevento (pp. 393–396 / PDF pp. 17–20).
+### 3.2 Nova Rua da Marinha e Parque Gunnar Vingren (seção 4.2, pp. 387–389 / PDF pp. 11–13)
 
-## 7. Avaliação crítica e limites declarados
+**Fato da fonte.**
 
-* **Natureza jurídico-documental:** o artigo é uma análise normativa e documental crítica, apoiada em legislação, documentos oficiais e reportagens de imprensa (notas 22–33); não apresenta medições primárias próprias de área desmatada em hectares, balanço de carbono ou contagem domiciliar de famílias removidas.
-* **Recorte temporal:** publicado no primeiro semestre de 2025 (jan./jun. 2025), analisa as obras em fase preparatória pré-COP 30 e não cobre o desfecho judicial posterior nem a operação das vias durante ou após novembro de 2025.
-* **Imputação jurídica:** ao apontar afronta ao SNUC e à Convenção 169 da OIT, expressa tese jurídica dos autores sustentada na análise normativa, distinguindo-a das investigações em curso no MPF.
+- **Supressão vegetal e desigualdade socioespacial:** iniciada em 2024 pelo Governo do Pará em parceria com o Governo Federal, a intervenção suprimiu vegetação nativa no **Parque Ecológico Gunnar Vingren**; citando o IBGE Cidades@ (2022), os autores registram que apenas **22,3% das vias públicas de Belém são arborizadas**, em cenário de densidade populacional de **1.230,23 hab./km²** e média de **3,08 moradores por domicílio** (p. 387 / PDF p. 11, nota 34). Embora o total agregado de área verde pareça compatível com o parâmetro de 12 m²/habitante atribuído à OMS, sua distribuição concentra-se em bairros centrais elitizados como **Nazaré**, enquanto a supressão incide sobre áreas periféricas como a **Marambaia** e o entorno da Mata da Marinha (pp. 387 e 392 / PDF pp. 11 e 16).
+- **Limbo normativo do parque:** o Parque Ecológico Gunnar Vingren foi criado pela Lei Municipal nº 7.539/1991, mas nunca teve legislação municipal atualizada para reclassificá-lo expressamente como Parque Municipal nos termos do SNUC (Lei Federal nº 9.985/2000, arts. 8º, III, e 11), criando vulnerabilidade jurídica que facilitou intervenções viárias sem o rigor de Unidade de Proteção Integral (p. 388 / PDF p. 12).
+- **Contencioso judicial:** diante da ausência de licenciamento municipal, Estudo de Impacto Ambiental e consulta pública, o Ministério Público do Estado do Pará (MPPA) ajuizou ação civil pública (`Processo nº 0873204-13.2024.8.14.0301`, 5ª Vara da Fazenda Pública da Capital, decisão liminar de 05/11/2024 suspendendo as obras — liminar posteriormente revertida em favor do governo estadual, conforme relatam os autores; pp. 394–395 / PDF pp. 18–19, nota 56).
 
-## 8. Inserção no estado da arte e referência ABNT
+## 4. Confronto normativo e conclusões dos autores (seções 5–6, pp. 389–397)
 
-No estado da arte [Soberania Social](ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V13.md), este artigo sustenta a dimensão socioambiental e territorial do caso da COP 30 em Belém na seção *As grandes obras e o que elas deixam*, documentando a travessia da APA Metropolitana de Belém (7.500 ha), a proximidade do Parque do Utinga (500 m), o impacto sobre o quilombo do Abacatal e a ausência de consulta prévia (Convenção 169 da OIT).
+**Fato da fonte.** Os autores confrontam as duas obras com cinco marcos normativos:
 
-**Referência ABNT:** VIEIRA, Bruno Soeiro; PINHEIRO, Ana Manoela Piedade; BORGES, Jorge Adriano da Silva; MIRANDA, Asafe Lucas Correa. COP 30 em Belém/PA: desconexão entre discurso climático e práticas urbanas governamentais. **Revista Brasileira de Direito Urbanístico – RBDU**, Belo Horizonte, ano 11, n. 20, p. 377-400, jan./jun. 2025.
+1. **Constituição Federal de 1988:** apontam incompatibilidade com art. 225 (meio ambiente ecologicamente equilibrado), art. 216-A (patrimônio cultural), arts. 23 (VI–VII) e 24 (VI) (competência ambiental), art. 1º, III (dignidade da pessoa humana) e art. 5º, XXIII (função social da propriedade) (pp. 389–390 / PDF pp. 13–14).
+2. **Estatuto da Cidade (Lei nº 10.257/2001) e Convenção 169 da OIT:** apontam violação às diretrizes de gestão democrática, equidade na distribuição de ônus e benefícios e proteção ambiental/cultural (art. 2º, incisos I, II, IV, IX e XII, e art. 43), bem como ao direito de consulta prévia (art. 6º da Convenção 169) (pp. 390–392 / PDF pp. 14–16).
+3. **SNUC (Lei nº 9.985/2000):** violação dos objetivos de uso sustentável da APA (art. 15) e de proteção integral do Parque do Utinga (arts. 8º, III, e 11) (p. 385 / PDF p. 9).
+4. **PNMC (Lei nº 12.187/2009) e PLAC-Belém (2023/2024):** contradição entre a impermeabilização/supressão vegetal e a meta do PLAC-Belém de reduzir 100% das emissões até 2050 em quatro eixos estratégicos (pp. 392–393 / PDF pp. 16–17).
+5. **Agenda 2030 (ODS 11 e ODS 13):** descompasso com metas 11.2 (transporte sustentável — projeto prioriza automóveis particulares), 11.3 (planejamento participativo), 11.4 (patrimônio cultural e natural), 11.7 (acesso equitativo a espaços verdes), 11.a (governança integrada) e ODS 13 (ação climática) (pp. 393–395 / PDF pp. 17–19).
+
+**Interpretação da fonte vs. fato jurídico.** As violações normativas (CF/88, SNUC, Estatuto da Cidade, Convenção 169) constituem **tese jurídico-doutrinária fundamentada dos autores**, não sentença judicial transitada em julgado — inclusive porque o próprio artigo registra a reversão da liminar no processo do MPPA (p. 394).
+
+## 5. Limites, condições de transferência e avaliação curatorial
+
+**Limites do estudo.**
+
+- **Dependência de fontes secundárias e imprensa:** a caracterização empírica das duas obras apoia-se em reportagens jornalísticas (G1, Brasil de Fato, DOL, Belém Negócios), notas da SEMAS e uma decisão liminar (notas 22–33 e 56), sem levantamento de campo primário, sem medição própria de área desmatada em hectares, sem estimativa própria de emissões de carbono e sem contagem domiciliar de famílias removidas.
+- **Recorte temporal pré-COP 30:** publicado no 1º semestre de 2025 (com acessos documentais até abril–junho de 2025), analisa obras em preparação e **não** mede desfecho judicial posterior, conclusão física, funcionamento durante a COP 30 nem impactos pós-evento.
+
+**Condições de transferência.**
+
+- Os fatos territoriais e jurídicos aqui documentados (traçado da Av. Liberdade na APA de 7.500 ha, distância de 500 m do Utinga, Parque Gunnar Vingren, atuação do MPF e do MPPA, ausência de consulta prévia reportada) devem ser citados com **datação pré-evento (1º sem. 2025)** e distinguindo **tese jurídica dos autores** de **fato processual**.
+- Não autoriza afirmar, sozinho, retirada pós-evento ou falência final das obras após novembro de 2025.
+
+**Interpretação curatorial.** O artigo complementa a análise de transparência da Transparência Internacional (2025) ao documentar a dimensão territorial e socioambiental das mesmas obras viárias, oferecendo sustentação empírica e jurídica ao diagnóstico de *governança de exceção* em contextos amazônicos.
+
+## 6. Relações científicas e destino editorial
+
+- **Relação com o estado da arte [Soberania Social](ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V13.md):** ancora os impactos ambientais, territoriais e de consulta prévia das obras da COP 30 em Belém na seção *As grandes obras e o que elas deixam*.
+- **Relação com outras fontes da frente:** dialoga diretamente com [Transparência Internacional – Brasil (2025)](transparencia-internacional-2025-cop30-belem.md) (financiamento e opacidade das mesmas obras, incluindo Rua da Marinha), [Instituto Trata Brasil (2024)](trata-brasil-2024-ranking-saneamento.md) e [(2025)](trata-brasil-2025-ranking-saneamento.md) (infraestrutura de saneamento de Belém), [Rolnik (1999)](../politica-habitacional/rolnik-1999-exclusao-territorial-violencia.md) (cujas obras posteriores sobre megaeventos são citadas pelos autores), [Pereira et al. (2023)](../grandes-obras-amazonia/pereira-2023-governanca-megaprojetos-amazonia.md) e [Scott (2025)](../grandes-obras-amazonia/scott-2025-retiradas-triunfais-deslocados.md).
+- **Pendências para homologação:** conferência humana da ficha reestruturada e decisão soberana de homologação complementar (mantida em `em-revisao-documental`).
+
+## 7. Referência ABNT e custódia
+
+**Referência ABNT:** VIEIRA, Bruno Soeiro; PINHEIRO, Ana Manoela Piedade; BORGES, Jorge Adriano da Silva; MIRANDA, Asafe Lucas Correa. COP 30 em Belém/PA: desconexão entre discurso climático e práticas urbanas governamentais. **Revista Brasileira de Direito Urbanístico – RBDU**, Belo Horizonte, ano 11, n. 20, p. 377-400, jan./jun. 2025. DOI: 10.52028/RBDU.v11.i20.ART14.PA.
+
+**Custódia verificada:** PDF integral custodiado no Drive pessoal (`drive_id: 14XnCBFW0sthKVKZ1_VBbO8lKdzU10BOf`; SHA-256 `ecc88ed40cb224e8487b1b798c37eb681624cd5b5ab5cce2349f291b863ccc37`, conferido por leitura de retorno em 2026-12-27; recibo `RECIBO_CUSTODIA_COP30_BELEM_20261227.json`).
