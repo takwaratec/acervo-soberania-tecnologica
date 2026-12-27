@@ -2,7 +2,7 @@
 tipo_documental: ficha-cientifica
 estado_documental: em-revisao-documental
 titulo: "Queiroz, P. T. Q.; Codeplan, Texto para Discussão 78 (2021): Patrimônio-territorial indígena na era urbana latino-americana — o Santuário dos Pajés, DF"
-data_revisao: 2026-12-26
+data_revisao: 2026-12-27
 responsavel_curadoria: Fabio F. Resck
 gaveta: povos-indigenas
 frente: POVOS-INDIGENAS
@@ -50,3 +50,7 @@ Fonte do binário: custódia local da frente, `_privado/governanca-operacional/m
 Queiroz e a Codeplan analisam o Santuário dos Pajés como patrimônio-territorial indígena em Brasília. A abordagem histórica e territorial mostra que lote, urbanização e infraestrutura não esgotam o significado do lugar, onde memória, parentesco, ritual e resistência produzem patrimônio vivo. É estudo local, não diagnóstico censitário do DF; sua contribuição é oferecer mecanismo para investigar presença indígena urbana. Não há base para transferir o caso a Ceilândia sem pesquisa própria (QUEIROZ; CODEPLAN, 2021).
 
 O conceito de patrimônio-territorial é o dispositivo analítico que organiza a obra: a territorialidade não depende apenas de registro fundiário, mas de práticas, memória, espiritualidade e apropriação coletiva. O conflito com o Setor Noroeste é lido como choque entre essa territorialização e a lógica imobiliária modernista de Brasília. O estudo produz uma interpretação situada e oferece documentação histórica do caso; não estima o número de indígenas urbanos, não avalia a PDAD e não pode ser usado para preencher a lacuna demográfica de Ceilândia.
+
+O método combina revisão bibliográfica e documental, visitas ao Santuário, indicação de pontos pelos próprios moradores, marcação das coordenadas em QGIS, imagens de satélite do Google Earth e entrevistas semiestruturadas (pp. 10–11). A participação dos habitantes não aparece apenas como fonte de depoimento: ela orienta a seleção dos patrimônios-territoriais cartografados. O resultado é uma leitura espacial e histórica do avanço do bairro Noroeste sobre o território, não uma medição censitária ou um levantamento probabilístico.
+
+Na conclusão, o estudo sustenta que a resistência e a organização comunitária mantêm o patrimônio-territorial mesmo sob pressão da urbanização; a disputa envolve memória, espiritualidade e reconhecimento, além do perímetro (pp. 52–53). A força da obra está em mostrar mecanismos de apagamento e resistência que estatísticas domiciliares não captam. Seu limite é igualmente definido: um caso localizado, com campo e cartografia participativa próprios, não autoriza generalização para Ceilândia ou para todos os indígenas urbanos do Distrito Federal.

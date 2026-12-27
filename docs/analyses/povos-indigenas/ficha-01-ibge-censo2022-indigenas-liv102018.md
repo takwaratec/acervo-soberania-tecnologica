@@ -2,7 +2,7 @@
 tipo_documental: ficha-cientifica
 estado_documental: em-revisao-documental
 titulo: "IBGE, Censo Demográfico 2022 — Indígenas: primeiros resultados do universo"
-data_revisao: 2026-12-26
+data_revisao: 2026-12-27
 responsavel_curadoria: Fabio F. Resck
 gaveta: povos-indigenas
 frente: POVOS-INDIGENAS
@@ -49,6 +49,6 @@ O Censo fornece o denominador oficial mais amplo para discutir presença indíge
 
 O volume apresenta os primeiros resultados do universo do Censo 2022 para a população indígena. Sua contribuição metodológica é articular cor ou raça, identificação indígena, situação urbana/rural e localização dentro ou fora de Terras Indígenas, sem tratar “indígena” como categoria territorial única. A errata da p. 3 integra a obra e demonstra que percentuais devem ser lidos na versão corrigida.
 
-As tabelas registram 1.694.836 pessoas indígenas; 914.746 em situação urbana e 780.090 em situação rural. Os apêndices comparam Terras Indígenas entre 2010 e 2022. Esses resultados sustentam a dissociação entre população indígena e território oficialmente reconhecido, mas medem localização do domicílio, não pertencimento étnico, mobilidade ou assimilação.
+O texto corrige o total para 1.693.535 pessoas indígenas (p. 89), 0,83% da população recenseada. A Tabela 8 informa 622.066 indígenas residentes em Terras Indígenas e 1.071.469 fora delas (p. 103), enquanto a Tabela 10 organiza a localização por UF e região (p. 105); esses são recortes diferentes de localização e não devem ser substituídos por uma soma urbana/rural sem a publicação específica correspondente. A Tabela 1 registra 573 terras consideradas em 2022, contra 505 em 2010; regularizadas, 475 contra 405; declaradas, 72 contra 49 (p. 14). Esses resultados sustentam a dissociação entre população indígena e território oficialmente reconhecido, mas medem residência censitária, não pertencimento étnico, mobilidade ou assimilação.
 
-O Censo não explica violência, trajetórias ou condições de uma comunidade urbana específica. Para Ceilândia, oferece contexto nacional, não observação local. A ficha deve conservar denominadores e tabelas e triangulá-los com pesquisa qualitativa urbana e fontes de demarcação (IBGE, 2023, p. 3, 103 e apêndices).
+O desenho de coleta combinou entrevista presencial, telefone e autopreenchimento, com questionário básico, questionário ampliado e formulário de domicílio coletivo (pp. 65–66). A pergunta de cobertura “se considera indígena” acrescentou 78.954 pessoas não declaradas indígenas em cor ou raça, 8,8% do total, e foi aplicada nas Terras Indígenas onde o procedimento estava previsto (p. 12). O IBGE recomenda comparar variação demográfica apenas nas 501 terras diretamente comparáveis, separando 72 novas e quatro suprimidas (p. 89). O Censo não explica violência, trajetórias ou condições de uma comunidade urbana específica. Para Ceilândia, oferece contexto nacional, não observação local; a ficha deve conservar esses denominadores e triangulá-los com pesquisa qualitativa urbana e fontes de demarcação (IBGE, 2023, pp. 12, 14, 65–66, 89, 103–105).

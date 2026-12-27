@@ -28,6 +28,37 @@ SRC_PADRAO = "docs/analyses/povos-indigenas/estado-da-arte-em-prosa.md"
 OUT_PADRAO = "docs/analyses/povos-indigenas/estado-da-arte-em-prosa.html"
 MOLDE = "docs/analyses/bambu-botanica/estado-da-arte-em-prosa.html"
 
+# Chaves editoriais usadas entre colchetes no texto autoral e suas fichas
+# publicadas na mesma gaveta. O link aponta para a rota MkDocs da ficha, não
+# para o PDF custodiado.
+CITACAO_FICHA = {
+    "CIMI 2025": "ficha-06-cimi-2025/",
+    "CIMI 2022": "ficha-09-cimi-2022/",
+    "CIMI 2019": "ficha-12-cimi-2019/",
+    "IBGE, Censo 2022": "ficha-01-ibge-censo2022-indigenas-liv102018/",
+    "IBGE, 2025": "ficha-02-ibge-etnias-linguas-2025-liv102252/",
+    "IBGE, situação urbana/rural": "ficha-ibge-indigenas-domicilios-urbano-rural-2022/",
+    "FUNAI, 18 nov. 2025": "ficha-funai-20-terras-homologadas-2025/",
+    "FUNAI, retrospectiva 2024": "ficha-funai-retrospectiva-2024/",
+    "FUNAI, 4 dez. 2024": "ficha-funai-149-estudos-em-andamento-2024/",
+    "MPI/Secom, 2026": "ficha-mpi-balanco-4-anos-cnpi-2026/",
+    "ISA, 2024": "ficha-isa-ti-mapa-2024/",
+    "Ponte, 2009": "ficha-scielo-populacao-indigena-belem/",
+    "Aqui não é igual aldeia, 2023": "ficha-scielo-aqui-nao-e-igual-aldeia-xingu/",
+    "Teixeira et al., 2009": "ficha-scielo-migracao-satere-mawe/",
+    "Oliveira et al., 2022": "ficha-scielo-apropriacao-expropriacao-terras-indigenas-sp/",
+    "Motta; Lima, 2016": "ficha-scielo-sonhos-infancia-guarani-jaragua/",
+    "Oliveira et al., 2021": "ficha-jaragua-cotidiano-cultura-resistencia/",
+    "Queiroz, 2021": "ficha-codeplan-td78-santuario-dos-pajes-2021/",
+    "Verissimo, 2025": "ficha-unb-tcc-santuario-sagrado-dos-pajes-2025/",
+    "Silva et al., 2026": "ficha-scielo-indigenas-urbanos-brasil-desafios/",
+    "Lei 14.701/2023": "ficha-lei-14701-2023/",
+    "Lei n. 14.701/2023": "ficha-lei-14701-2023/",
+    "STF, Tema 1.031": "ficha-stf-re-1017365-tema-1031/",
+    "PDAD 2013": "ficha-codeplan-pdad-ceilandia-2013/",
+    "PDAD 2015": "ficha-codeplan-pdad-ceilandia-2015/",
+}
+
 # marcadores do molde: molde truncado na extracao aborta
 MARCADORES = [
     ".wrap { display:grid; grid-template-columns:270px minmax(0,1fr)",
@@ -63,6 +94,9 @@ def slug(s: str) -> str:
 
 def inline(s: str) -> str:
     """Converte enfase markdown com pilha: ***, **, * — aceita aninhamento."""
+    # A bibliografia da fonte de trabalho pode registrar custódia; a edição
+    # pública não deve expor esse expediente interno ao leitor.
+    s = re.sub(r"\s*Cópia custodiada,?\s*SHA-256 registrado na ficha\.?", "", s)
     s = esc(s)
     # crases: guarda o conteudo antes de qualquer tag
     guardados: list[str] = []
@@ -122,6 +156,23 @@ def inline(s: str) -> str:
     res = "".join(out)
     res = re.sub(r"\x01(\d+)\x02",
                  lambda m: "<code>" + esc(guardados[int(m.group(1))]) + "</code>", res)
+    # Cada citação editorial é ligada à ficha correspondente. Citações sem
+    # chave permanecem texto: o gerador não inventa destino bibliográfico.
+    padrao = re.compile(r"\[([^\[\]]+?(?:p\.\s*\d+|arts?\.|Tema\s+\d+)[^\[\]]*)\]")
+
+    def liga(m):
+        conteudo = m.group(1)
+        # Não dividir por ';': a forma ABNT "Motta; Lima" contém esse
+        # separador dentro de uma única referência.
+        for chave in sorted(CITACAO_FICHA, key=len, reverse=True):
+            pad = re.compile(re.escape(chave) + r"(?=,|$|\])")
+            conteudo = pad.sub(
+                lambda x, k=chave: f'<a class="citacao-ficha" href="{CITACAO_FICHA[k]}">{k}</a>',
+                conteudo,
+            )
+        return "[" + conteudo + "]"
+
+    res = padrao.sub(liga, res)
     return res
 
 
@@ -246,6 +297,7 @@ def main() -> int:
     corpo_md = re.sub(r"^#\s+.*?\n", "", corpo_md, count=1).lstrip()
     # A edição de leitura não expõe nomes de arquivos privados nem linguagem de custódia.
     corpo_md = re.sub(r"\s*Cópia custodiada:\s*`[^`]+`\.?", "", corpo_md)
+    corpo_md = re.sub(r"\s*Ficha:\s*`[^`]+`\.?", "", corpo_md)
 
     corpo, indice = converte(corpo_md)
 

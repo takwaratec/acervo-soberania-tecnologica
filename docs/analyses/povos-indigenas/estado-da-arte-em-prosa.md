@@ -4,7 +4,7 @@ titulo: "A demarcação que não fecha e o indígena que a cidade não vê"
 gaveta: povos-indigenas
 frente: POVOS-INDIGENAS
 versao: 1
-data_revisao: 2026-12-26
+data_revisao: 2026-12-27
 estado_documental: em-revisao-documental
 responsavel_curadoria: Fabio Takwara
 publico_alvo: "quem decide política indigenista: o soberano, o Legislativo, os órgãos federais e quem pesquisa o tema"
@@ -39,7 +39,7 @@ O padrão se repete quando se olha para trás. Em 2019, os duzentos e cinquenta 
 
 ## O indígena urbano: o que o Censo passou a medir
 
-O Censo de 2022 mudou o tamanho do problema antes de mudar a política. A população indígena recenseada foi de um milhão seiscentas e noventa e quatro mil pessoas — o dobro da de 2010 [IBGE, 2025, p. 2] — e, do total, um milhão setenta e uma mil pessoas (sessenta e três vírgula vinte e sete por cento) moravam fora de terras indígenas [IBGE, Censo 2022, p. 122]. Em 2010, a proporção fora das terras era de trinta e seis vírgula vinte e dois por cento; em 2022, cinquenta e três vírgula noventa e sete por cento da população indígena estava em situação urbana [IBGE, situação urbana/rural, p. 5]. Entre 2010 e 2022, o aumento da população indígena em situação urbana foi de cento e oitenta e um vírgula seis por cento [IBGE, situação urbana/rural, p. 6].
+O Censo de 2022 mudou o tamanho do problema antes de mudar a política. A população indígena recenseada foi de 1.693.535 pessoas — quase o dobro de 2010 [IBGE, Censo 2022, p. 89] — e, desse total, 1.071.469 (63,27%) moravam fora de Terras Indígenas [IBGE, Censo 2022, p. 103]. Em 2010, a proporção fora das terras era de trinta e seis vírgula vinte e dois por cento; em 2022, cinquenta e três vírgula noventa e sete por cento da população indígena estava em situação urbana [IBGE, situação urbana/rural, p. 5]. Entre 2010 e 2022, o aumento da população indígena em situação urbana foi de cento e oitenta e um vírgula seis por cento [IBGE, situação urbana/rural, p. 6].
 
 A leitura política desse dado precisa ser feita com cuidado. O salto não é só de migração: o Censo de 2022 ampliou a pergunta de cobertura “se considera indígena” para além das terras indígenas, e isso produziu um acréscimo de oito vírgula oito por cento no total de indígenas [IBGE, Censo 2022, p. 16]. A série foi interrompida por mudança metodológica, e comparar 2010 com 2022 como se fosse migração pura é erro. O que a fonte sustenta é o retrato de 2022: mais da metade da população indígena está em área urbana, e quase dois terços estão fora de terra indígena.
 
@@ -65,9 +65,9 @@ No eixo fundiário, a controvérsia jurídica é lida junto da Constituição, d
 
 ## Complementação jurídica e recorte de Ceilândia
 
-A pesquisa complementar reduziu duas lacunas sem apagá-las. No plano jurídico primário, a Lei n. 14.701/2023 regulamenta o art. 231 e incorpora, entre seus dispositivos, o critério de ocupação em 5 de outubro de 1988 e a ressalva de conflito possessório persistente. A decisão do STF no RE 1.017.365, Tema 1.031, rejeitou a utilização automática dessa data como condição de reconhecimento; a documentação pública do Tribunal registra a tensão entre a tese constitucional e a lei posterior. O corpus não deve apresentar “marco temporal” como fato jurídico simples: há decisão constitucional do STF, texto legal posterior e controvérsias processuais que exigem atualização continuada.
+A pesquisa complementar reduziu duas lacunas sem apagá-las. No plano jurídico primário, a Lei n. 14.701/2023 regulamenta o art. 231 e incorpora, entre seus dispositivos, o critério de ocupação em 5 de outubro de 1988 e a ressalva de conflito possessório persistente [Lei 14.701/2023, arts. 4º–6º]. A decisão do STF no RE 1.017.365, Tema 1.031, rejeitou a utilização automática dessa data como condição de reconhecimento [STF, Tema 1.031]. A documentação pública do Tribunal registra a tensão entre a tese constitucional e a lei posterior. O corpus não deve apresentar “marco temporal” como fato jurídico simples: há decisão constitucional do STF, texto legal posterior e controvérsias processuais que exigem atualização continuada.
 
-Para Ceilândia, a PDAD da Codeplan oferece evidência local útil, mas com limites claros. A edição de 2013 estimou 140 pessoas indígenas, 0,03% dos 449.592 residentes; a edição de 2015 registrou 120 pessoas, 0,02% de 489.351. Na PDAD 2021, a categoria indígena foi considerada amostra insuficiente e não recebeu estimativa. A sequência não é uma série de crescimento ou declínio: são pesquisas amostrais distintas, com arredondamento e supressão por insuficiência. Ela comprova a necessidade de desenho específico para Ceilândia, não um perfil demográfico contemporâneo.
+Para Ceilândia, a PDAD da Codeplan oferece evidência local útil, mas com limites claros. A edição de 2013 não divulgou a estimativa indígena por insuficiência de amostra [PDAD 2013, p. 65]. A edição de 2015 registrou 120 pessoas, 0,02% de 489.351, sendo 78 na Ceilândia tradicional e 42 em Pôr do Sol/Sol Nascente [PDAD 2015, p. 16]. Na PDAD 2021, a categoria indígena foi considerada amostra insuficiente e não recebeu estimativa. A sequência não é uma série de crescimento ou declínio: são pesquisas amostrais distintas, com supressão e denominadores próprios. Ela comprova a necessidade de desenho específico para Ceilândia, não um perfil demográfico contemporâneo.
 
 Esse complemento esclarece a agenda: confrontar Censo 2022, tabulações autorizadas e pesquisa qualitativa participativa na Região Administrativa, sem reidentificar pessoas. A PDAD mede domicílios e raça/cor; não identifica automaticamente povo, língua, território de referência, violência ou acesso diferenciado a políticas.
 
@@ -79,7 +79,7 @@ O estado da arte, portanto, sustenta três afirmações proporcionais: há estoq
 
 **Não afirma que a homologação cria terra nova.** As vinte terras homologadas desde 2023 são áreas já reconhecidas em fase anterior do processo; o ato de homologação conclui uma etapa, não inaugura uma construção nova.
 
-**Não afirma que a população indígena urbana cresceu só por migração.** O Censo de 2022 mudou o alcance da pergunta de cobertura, e o próprio IBGE registra que a comparabilidade com 2010 é limitada [IBGE, Censo 2022, p. 117]. O crescimento medido junta migração real com mudança de método.
+**Não afirma que a população indígena urbana cresceu só por migração.** O Censo de 2022 mudou o alcance da pergunta de cobertura, e o próprio IBGE registra que a comparabilidade com 2010 é limitada [IBGE, Censo 2022, p. 89]. O crescimento medido junta migração real com mudança de método.
 
 **Não afirma que a terra indígena urbana é um caso único.** Os stricto sensu que estão nas fontes são Brasília e São Paulo, com o Jaraguá como caso estudado; não há levantamento de todas as terras indígenas em cidade no Brasil.
 
@@ -102,7 +102,7 @@ A formulação que esta frente leva ao documento de decisão é esta: propõe-se
 - BRASIL. FUNAI. **Retrospectiva 2024** (16 dez. 2024). P. 2. Cópia custodiada: `funai-retrospectiva-2024.pdf`.
 - BRASIL. FUNAI. **Demarcação: Funai tem 149 estudos de identificação e delimitação em andamento** (4 dez. 2024). P. 1. Cópia custodiada: `funai-149-estudos-em-andamento-2024.pdf`.
 - BRASIL. FUNAI. **Fases do processo administrativo de demarcação de terras indígenas** (página institucional). P. 1. Cópia custodiada: `funai-fases-processo-administrativo.pdf`.
-- IBGE. **Censo Demográfico 2022 — Indígenas: primeiros resultados do universo**. Rio de Janeiro: IBGE, 2023. 197 p. P. 12, 16, 117, 122. Cópia custodiada: `01-ibge-censo2022-indigenas-liv102018.pdf`.
+- IBGE. **Censo Demográfico 2022 — Indígenas: primeiros resultados do universo**. Rio de Janeiro: IBGE, 2023. 197 p. P. 12, 14, 65–66, 89, 103–105. Cópia custodiada: `01-ibge-censo2022-indigenas-liv102018.pdf`.
 - IBGE. **Povos Indígenas no Censo Demográfico 2022: etnias e línguas**. Rio de Janeiro: IBGE, 2025. 18 p. P. 2. Cópia custodiada: `02-ibge-etnias-linguas-2025-liv102252.pdf`.
 - IBGE. **Indígenas: principais características das pessoas e dos domicílios, por situação urbana ou rural do domicílio**. Rio de Janeiro: IBGE, 2024. 94 p. P. 5, 6, 41, 42, 45. Cópia custodiada: `ibge-indigenas-domicilios-urbano-rural-2022.pdf`.
 - CONSELHO INDIGENISTA MISSIONÁRIO (CIMI). **Violência contra os Povos Indígenas no Brasil — dados de 2025**. Brasília: CIMI, 2026. 253 p. P. 8, 9. Cópia custodiada: `06-cimi-2025.pdf`.
@@ -112,11 +112,11 @@ A formulação que esta frente leva ao documento de decisão é esta: propõe-se
 - CONSELHO INDIGENISTA MISSIONÁRIO (CIMI). **Violência contra os Povos Indígenas no Brasil — dados de 2019**. Brasília: CIMI, 2020. 216 p. P. 8. Cópia custodiada: `12-cimi-2019.pdf`.
 - CONSELHO INDIGENISTA MISSIONÁRIO (CIMI). **Violência contra os Povos Indígenas no Brasil — dados de 2020**. Brasília: CIMI, 2021. 248 p. P. 10. Cópia custodiada: `11-cimi-2020.pdf`.
 - CONSELHO INDIGENISTA MISSIONÁRIO (CIMI). **Violência contra os Povos Indígenas no Brasil — dados de 2021**. Brasília: CIMI, 2022. 281 p. P. 8. Cópia custodiada: `10-cimi-2021.pdf`.
-- BRASIL. **Lei n. 14.701, de 20 de outubro de 2023**. Regulamenta o art. 231 da Constituição Federal. Brasília, DF: Presidência da República, 2023. Disponível no portal Planalto, seção legislação. Acesso em: 26 dez. 2026.
-- BRASIL. Supremo Tribunal Federal. **Recurso Extraordinário n. 1.017.365/SC — Tema 1.031**. Brasília, DF: STF, 2023. Disponível na Biblioteca Digital do STF, pasta Fachin. Acesso em: 26 dez. 2026.
-- COMPANHIA DE PLANEJAMENTO DO DISTRITO FEDERAL (CODEPLAN). **Pesquisa Distrital por Amostra de Domicílios: Ceilândia — PDAD 2013**. Brasília, DF: Codeplan, 2013. Disponível no portal de pesquisas da Codeplan. Acesso em: 26 dez. 2026.
-- COMPANHIA DE PLANEJAMENTO DO DISTRITO FEDERAL (CODEPLAN). **Pesquisa Distrital por Amostra de Domicílios: Ceilândia — PDAD 2015**. Brasília, DF: Codeplan, 2016. Disponível no portal de pesquisas da Codeplan. Acesso em: 26 dez. 2026.
+- BRASIL. **Lei n. 14.701, de 20 de outubro de 2023**. Texto oficial e promulgação de partes vetadas. Brasília, DF: Presidência da República, 2023. Ficha: `ficha-lei-14701-2023.md`. Acesso em: 27 dez. 2026.
+- BRASIL. Supremo Tribunal Federal. **RE 1.017.365/SC — Tema 1.031 da repercussão geral**. Brasília, DF: STF. Ficha: `ficha-stf-re-1017365-tema-1031.md`. Acesso em: 27 dez. 2026.
 - COMPANHIA DE PLANEJAMENTO DO DISTRITO FEDERAL (CODEPLAN). **Pesquisa Distrital por Amostra de Domicílios: Ceilândia — PDAD 2021**. Brasília, DF: Codeplan, 2022. Disponível no portal de pesquisas da Codeplan. Acesso em: 26 dez. 2026.
+- COMPANHIA DE PLANEJAMENTO DO DISTRITO FEDERAL (CODEPLAN). **Pesquisa Distrital por Amostra de Domicílios: Ceilândia — PDAD 2013**. Brasília, DF: Codeplan, 2013. Ficha: `ficha-codeplan-pdad-ceilandia-2013.md`. Cópia custodiada, SHA-256 registrado na ficha.
+- COMPANHIA DE PLANEJAMENTO DO DISTRITO FEDERAL (CODEPLAN). **Pesquisa Distrital por Amostra de Domicílios: Ceilândia — PDAD 2015**. Brasília, DF: Codeplan, 2015. Ficha: `ficha-codeplan-pdad-ceilandia-2015.md`. Cópia custodiada, SHA-256 registrado na ficha.
 - INSTITUTO SOCIOAMBIENTAL (ISA). **Terras Indígenas no Brasil — situação em 2024** (mapa, 1 p.). P. 1. Cópia custodiada: `isa-ti-mapa-2024.pdf`.
 - QUEIROZ, Pedro Thomé Quintão. **Patrimônio-territorial indígena na era urbana latino-americana: o Santuário dos Pajés, Distrito Federal**. Texto para Discussão n. 78. Brasília: Codeplan, maio 2021. 59 p. P. 36. Cópia custodiada: `codeplan-td78-santuario-dos-pajes-2021.pdf`.
 - VERISSIMO, Fetxawewe Tapuya Guajajara. **Onde as retas se curvam: o Santuário Sagrado dos Pajés e as disputas territoriais no Setor Noroeste**. Monografia (Licenciatura em Sociologia) — Universidade de Brasília, 2025. 73 p. P. 46. Cópia custodiada: `unb-tcc-santuario-sagrado-dos-pajes-2025.pdf`.
