@@ -1,7 +1,7 @@
 {
   "schema": "TAKWARATEC_R4_REGISTRO_CONFERENCIA_INCREMENTAL_R1",
   "frente": "BAMBU-PLASTICO",
-  "estado": "r4_reconciliado_com_decisao_soberana_e_auditoria_residual_pendentes",
+  "estado": "r4_reconciliado_com_19_fichas_submetidas_gb_pendente_e_auditoria_residual_pendente",
   "data": "2026-12-26",
   "base_remota": "a3767222982f2c15862d8ef91c405b5a65e825d6",
   "merge_commit": "dc193f8330f3c741ec6e29ccab1427fa84af8c30",
@@ -15,7 +15,9 @@
     "fichas_bamboo_ware_regulacao": 15,
     "fichas_biomateriais": 5,
     "fontes_integrais_nanocelulose_lidas": 5,
-    "fontes_pendentes_promovidas_a_evidencia": 0
+    "fontes_pendentes_promovidas_a_evidencia": 0,
+    "fichas_evidencia_integral": 19,
+    "fichas_referencia_pendente": 1
   },
   "arquivos_novos": [
     "docs/analyses/bambu-plastico/estado-da-arte-bambu-plastico-unificado-r1.md",
@@ -45,10 +47,10 @@
       "docs/analyses/bambu-plastico/AUDITORIA_SOL_BAMBU-PLASTICO_HASHES_RESPONSE_R3_0bd8b7a7.json"
     ],
     "resultado_efetivo": "Teco R1 aprovou com ressalvas a camada anterior e declarou não cobrir as três fichas novas, a correlação nem o texto final. O pacote Sol R3 localizado é instrumento, manifesto e resposta de hashes; não há parecer independente incremental final para o estado da arte R3 após as alterações terminais.",
-    "pendencia_objetiva": "Parecer independente terminal sobre as 20 fichas, o quadro comparativo e os trechos editoriais novos; Teco R1 e os manifestos Sol não cobrem esse escopo residual.",
+    "pendencia_objetiva": "Parecer independente terminal sobre as 19 fichas submetidas, a equivalência Markdown/HTML, a bibliografia restaurada, o quadro comparativo e os trechos editoriais novos; Teco R1 e os manifestos Sol não cobrem esse escopo residual.",
     "nao_repetido": true,
     "escopo_residual": [
-      "20 fichas individualizadas",
+      "19 fichas submetidas à decisão soberana",
       "equivalência Markdown/HTML",
       "bibliografia ABNT restaurada",
       "quadro comparativo e agenda após as alterações"
@@ -155,10 +157,10 @@
     }
   ],
   "fichas_individuais": {
-    "decisao": "submeter_20_fichas_individualmente_a_decisao_soberana",
+    "decisao": "submeter_19_fichas_com_evidencia_integral_a_decisao_soberana",
     "homologacao_automatica": false,
     "estado_documental_preservado": "em-revisao-documental",
-    "regra": "fidelidade e suficiência recebem veredictos próprios; limitação de acesso ou de escopo não é convertida em PASS",
+    "regra": "19 fichas com evidência integral ou acesso documental suficiente seguem para decisão soberana individual; GB 18580-2025 permanece como referência bibliográfica pendente e não integra o denominador integral.",
     "fichas": [
       {
         "arquivo": "docs/analyses/bambu-plastico/ficha-aesan-2021-plasticos-bambu.md",
@@ -274,8 +276,8 @@
         "fidelidade": "NAO_MEDIDO",
         "suficiencia": "NAO_MEDIDO",
         "evidencia": "Somente identidade e metadados da norma foram lidos; o corpo normativo não foi promovido nem usado como evidência integral.",
-        "pendencia": "impedimento material: acesso ao corpo da norma ou decisão de exclusão da cobertura",
-        "decisao": "aguarda_decisao_soberana"
+        "pendencia": "acesso ao corpo integral da norma; não integra o denominador de evidências integrais",
+        "decisao": "referencia_pendente_de_acesso_integral"
       },
       {
         "arquivo": "docs/analyses/bambu-plastico/ficha-lgl-bayern-2018-bambu.md",
@@ -340,13 +342,15 @@
         "pendencia": "decisão humana sobre suficiência para embalagem",
         "decisao": "aguarda_decisao_soberana"
       }
-    ]
+    ],
+    "denominador_evidencias_integrais": 19,
+    "fonte_pendente": "docs/analyses/bambu-plastico/ficha-gb-18580-2025.md"
   },
   "veredictos": {
     "custodia": "reutilizada",
     "fidelidade": "PARTIAL — parecer independente incremental específico não localizado",
     "suficiencia": "PARTIAL — parecer independente incremental específico não localizado",
-    "homologacao": "sintese R3 preservada como homologada; 20 fichas individualizadas aguardam decisão soberana; homologacao automatica proibida"
+    "homologacao": "19 fichas submetidas em bloco à decisão soberana; GB 18580-2025 preservada como referência pendente; nenhuma homologação automática"
   },
   "nota": "A reconciliação editorial e os veredictos individuais não substituem parecer independente terminal nem decisão soberana. GB 18580-2025 permanece NAO_MEDIDO quanto ao corpo da norma."
 }

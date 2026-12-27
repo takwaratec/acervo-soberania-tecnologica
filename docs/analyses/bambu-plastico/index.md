@@ -13,7 +13,7 @@ frente: BAMBU-PLASTICO
 
 O texto integrado desta gaveta está em [`estado-da-arte-bambu-plastico-unificado-r1.md`](estado-da-arte-bambu-plastico-unificado-r1.md), com [peça HTML de leitura](LEITURA_estado-da-arte-bambu-plastico-unificado-r1.html), [mapa integrado](mapa-evidencias-bambu-plastico-unificado-r1.md), [agenda única](agenda-pesquisa-bambu-plastico-unificada-r1.md), [quadro comparativo](QUADRO_COMPARATIVO_PLASTICO_BAMBU_PASSIVO_PU_20261224.csv), [registro incremental](registro-conferencia-bambu-plastico-unificado-r1.json) e [receipt](receipt-execucao-bambu-plastico-unificado-r1.md). O texto preserva as versões históricas e correlaciona, por referência, `BAMBU-PASSIVO-AMBIENTAL`, `BAMBU-TRATAMENTO`, `PU-VEGETAL` e `BAMBU-POLITICA`.
 
-**Denominadores da síntese:** 15 fichas do eixo Bamboo Ware/mercado/regulação e 5 fichas de papel, celulose, nanocelulose e filmes. A síntese R3 está homologada soberanamente; as 20 fichas individuais permanecem `em-revisao-documental`, com veredictos próprios de fidelidade e suficiência no registro incremental, sem promoção automática.
+**Denominadores da síntese:** 15 fichas do eixo Bamboo Ware/mercado/regulação e 5 fichas de papel, celulose, nanocelulose e filmes. A síntese R3 está homologada soberanamente; 19 fichas com evidência integral ou acesso documental suficiente foram submetidas em bloco à decisão soberana, enquanto GB 18580-2025 permanece como referência bibliográfica pendente de acesso integral e fora do denominador de evidências integrais.
 
 Gaveta da frente `BAMBU-PLASTICO`, aberta no ledger R4 em 23 de dezembro de 2026 por ato do soberano:
 «Vc assume esta frente como regente e executor. Deixa de ser um tópico e vira pesquisa ativa.» Até aqui o
@@ -64,9 +64,9 @@ canônicas de [`../bambu-passivo-ambiental/README.md`](../bambu-passivo-ambienta
 2015; Lopes 2021) e de [`../pu-vegetal/index.md`](../pu-vegetal/index.md). **O encapsulamento não é apresentado como
 neutralização química demonstrada.**
 
-## Vinte fichas diretas da síntese vigente
+## Fichas diretas da síntese vigente
 
-As fichas abaixo são o denominador documental da síntese R3. A síntese foi homologada soberanamente e incorporada à `main` no merge `dc193f8330f3c741ec6e29ccab1427fa84af8c30`; os estados documentais individuais das 20 fichas permanecem inalterados. As versões anteriores permanecem históricas: [`estado-da-arte-nanocelulose-embalagens-r1.md`](estado-da-arte-nanocelulose-embalagens-r1.md), [`CORRELACAO_CIENTIFICA_PASSIVO_PU_20261224.md`](CORRELACAO_CIENTIFICA_PASSIVO_PU_20261224.md) e [`LEITURA_almanake_artigo_20261224.html`](LEITURA_almanake_artigo_20261224.html). Nenhuma delas é sobrescrita pelo texto vigente.
+As fichas abaixo são o conjunto documental da síntese R3. A síntese foi homologada soberanamente e incorporada à `main` no merge `dc193f8330f3c741ec6e29ccab1427fa84af8c30`; os estados documentais individuais das 20 fichas permanecem preservados. Dezenove fichas seguem para decisão soberana; GB 18580-2025 permanece como referência pendente e fora do denominador integral. As versões anteriores permanecem históricas: [`estado-da-arte-nanocelulose-embalagens-r1.md`](estado-da-arte-nanocelulose-embalagens-r1.md), [`CORRELACAO_CIENTIFICA_PASSIVO_PU_20261224.md`](CORRELACAO_CIENTIFICA_PASSIVO_PU_20261224.md) e [`LEITURA_almanake_artigo_20261224.html`](LEITURA_almanake_artigo_20261224.html). Nenhuma delas é sobrescrita pelo texto vigente.
 
 | eixo | fichas |
 |---|---|

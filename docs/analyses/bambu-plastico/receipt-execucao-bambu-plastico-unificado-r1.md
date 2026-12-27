@@ -28,7 +28,7 @@ O estado da arte R3 foi homologado por decisão soberana e incorporado à `main`
 
 ## Inventário preservado e decisão das fichas
 
-Foram preservados os 15 documentos do eixo Bamboo Ware/regulação, as cinco fichas R4 de biomateriais, os manifestos e o adendo EFSA/UE, os pareceres e selos existentes e o pacote de auditoria Sol R3. As 20 fichas foram individualizadas no registro incremental com veredictos próprios de fidelidade e suficiência. GB 18580-2025 recebeu `NAO_MEDIDO` nos dois eixos porque somente a ficha oficial foi acessada; o corpo pago não foi promovido. As demais fichas registram o tipo de acesso e a limitação científica específica. Nenhuma ficha foi homologada automaticamente.
+Foram preservados os 15 documentos do eixo Bamboo Ware/regulação, as cinco fichas R4 de biomateriais, os manifestos e o adendo EFSA/UE, os pareceres e selos existentes e o pacote de auditoria Sol R3. As 20 fichas foram individualizadas no registro incremental com veredictos próprios de fidelidade e suficiência. Dezenove fichas com evidência integral ou acesso documental suficiente foram separadas para decisão soberana; GB 18580-2025 recebeu `NAO_MEDIDO` nos dois eixos porque somente a ficha oficial foi acessada e permanece fora do denominador integral. As demais fichas registram o tipo de acesso e a limitação científica específica. Nenhuma ficha foi homologada automaticamente.
 
 A lista individual contém BfR, Comissão Europeia, grupo FCM, Liu, ANVISA (três documentos), GB 18580, LGL Bayern, Comex Stat, AESAN, FSA, EFSA, dois regulamentos da União Europeia, Borges, Zhang (2020), Lin, Casalini e Zhang (2024). As cinco referências correlatas permanecem apenas como leitura cruzada.
 
@@ -38,7 +38,7 @@ A síntese agora explicita no Markdown os resultados do BfR, LGL Bayern e Liu co
 
 A prosa foi reescrita para conduzir o leitor da exploração comercial da imagem ambiental do bambu às possibilidades dos biomateriais celulósicos, à valorização de resíduos limpos, à responsabilidade sobre resíduos contaminados e à hipótese restrita de PU vegetal. Foram removidas da narrativa científica as referências operacionais a PRs, branches e procedimentos internos. A distinção entre evidência, interpretação e hipótese foi mantida sem repetir fórmulas em cada parágrafo.
 
-O HTML foi regenerado como edição integral de leitura, a partir da prosa do Markdown canônico, com abas acessíveis, navegação móvel rolável, impressão integral e tabela com `data-l` em todas as células. A custódia permanece reutilizada e seus denominadores não foram confundidos com as 20 fichas.
+O HTML foi regenerado como edição integral de leitura contínua do Almanakê, a partir da prosa do Markdown canônico, sem abas, com responsividade, impressão integral e tabela com `data-l` em todas as células. A custódia permanece reutilizada e seus denominadores não foram confundidos com as 19 fichas de evidência integral.
 
 A equivalência programática entre Markdown e HTML comparou a prosa convertida, a sequência de 510 números e unidades e os 25 links bibliográficos: **PASS**. O molde científico canônico também resultou em **PASS, 8/8**.
 
@@ -50,16 +50,16 @@ Não houve novo download, extração, custódia ou auditoria de fonte válida. H
 
 ## Verificações desta rodada
 
-- `python3 /private/tmp/validar_molde.py ...LEITURA_estado-da-arte-bambu-plastico-unificado-r1.html`: **PASS, 8/8**.
-- Conferência pontual dos trechos alterados: Markdown/HTML, números BfR/LGL/Liu, links locais e `git diff --check`.
-- Registro R4, 20 fichas, custódia, pareceres, referências, ressalvas e agenda foram preservados.
+- Conferência determinística da edição contínua: **46 parágrafos, 24 células da tabela, 25 referências e ausência de abas**.
+- Conferência pontual dos trechos alterados: Markdown/HTML, números BfR/LGL/Liu, DOI, citações autor-data-página, links locais e `git diff --check`.
+- Registro R4, 20 fichas documentais, custódia, pareceres, referências, ressalvas e agenda foram preservados; o denominador de evidências integrais é 19, com GB 18580-2025 como referência pendente.
 - A ressalva instrumental dos PRs #534 e #535 permanece nos instrumentos: registro não substitui auditoria independente, revisão humana ou homologação.
 - Decisão soberana e commit de merge reconciliados no registro R4: `dc193f8330f3c741ec6e29ccab1427fa84af8c30`.
 
 ## Pendências reais
 
-- Não foi localizado parecer independente incremental específico para as três fichas novas, a correlação e os trechos editoriais terminais; o registro permanece `PARTIAL`.
-- A decisão soberana individual das 20 fichas ainda é necessária. Este PR prepara a decisão e não a substitui.
+- Não foi localizado parecer independente incremental específico para as 19 fichas submetidas, a correlação e os trechos editoriais terminais; o registro permanece `PARTIAL`.
+- A decisão soberana das 19 fichas ainda é necessária. GB 18580-2025 permanece como referência bibliográfica pendente de acesso integral e não integra o denominador.
 - Huang et al. (2024) e demais fontes candidatas continuam pendentes, sem promoção por resumo.
 
 ## Decisão necessária
@@ -70,10 +70,10 @@ O PR está editorialmente reconciliado, mas a homologação integral não pode s
 
 **FRENTE:** BAMBU-PLASTICO
 **RESULT:** BLOCKED — reconciliação editorial terminal concluída; homologação integral impedida por auditoria independente residual e decisão soberana
-**FICHAS_HOMOLOGADAS:** 0; 20 veredictos individualizados registrados, sem promoção automática
-**PENDÊNCIAS_REAIS:** parecer independente terminal residual; decisão soberana das 20 fichas; resolução de GB 18580-2025
+**FICHAS_HOMOLOGADAS:** 0; 19 fichas submetidas à decisão soberana, sem promoção automática
+**PENDÊNCIAS_REAIS:** parecer independente terminal residual; decisão soberana das 19 fichas; acesso integral pendente de GB 18580-2025
 **CONFERÊNCIA_INDEPENDENTE:** PARTIAL, evidência anterior reutilizada sem repetição
-**PR:** terminal desta execução
+**PR:** #546
 **COMMIT_BASE:** `dc193f8330f3c741ec6e29ccab1427fa84af8c30`
 **HOMOLOGAÇÃO:** síntese R3 preservada como homologada; homologação individual não registrada
 **NEXT:** parecer independente residual e decisão soberana; depois AGENDA-PROPOSITIVA-BAMBU-PLASTICO
