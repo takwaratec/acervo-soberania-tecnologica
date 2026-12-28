@@ -23,7 +23,7 @@ Não fica aqui: o **dano** e patologias por ataque biológico (`bambu-fitossanid
 - [estado-da-arte-bambu-botanica.md](estado-da-arte-bambu-botanica.md) ([HTML](estado-da-arte-bambu-botanica.html)) — peça principal em prosa da gaveta (renomeada de `estado-da-arte-em-prosa.md`; edição candidata à auditoria externa independente sob o Manual de Redação Takwara R1.3, ancorada nas 21 fichas R4).
 - [estado-da-arte.md](estado-da-arte.md) — síntese técnica anterior em tópicos (`em-revisao-documental`; pendente de definição editorial).
 
-### Fichas científicas no Método R4 (`ACERVO_FICHA_R1`) — Lote 1 (7 fichas)
+### Fichas científicas no Método Takwara (`ACERVO_FICHA_R1`) — Lote 1 (7 fichas)
 1. [ficha-carvalho-2013-florestas-bambu-amazonia.md](ficha-carvalho-2013-florestas-bambu-amazonia.md) — **`homologado-documentalmente`** (PR #556; PDF custodiado no Drive pessoal).
 2. [ficha-humboldt-bonpland-1808-plantes-equinoxiales-bambusa-guadua.md](ficha-humboldt-bonpland-1808-plantes-equinoxiales-bambusa-guadua.md) — `em-revisao-documental` (PDF custodiado no Drive pessoal).
 3. [ficha-kunth-1822-synopsis-plantarum-guadua.md](ficha-kunth-1822-synopsis-plantarum-guadua.md) — `em-revisao-documental` (PDF custodiado no Drive pessoal).
@@ -32,7 +32,7 @@ Não fica aqui: o **dano** e patologias por ataque biológico (`bambu-fitossanid
 6. [ficha-hao-shinohara-2026-casas-bambu-dai.md](ficha-hao-shinohara-2026-casas-bambu-dai.md) — `em-revisao-documental` (PDF custodiado no Drive pessoal em 2026-12-28).
 7. [srivastava-2019-bambu-fossil-oligoceno.md](srivastava-2019-bambu-fossil-oligoceno.md) — `em-revisao-documental` (ficha de resumo e metadados; PDF integral sob paywall Elsevier).
 
-### Fichas científicas no Método R4 (`ACERVO_FICHA_R1`) — Lote 2 (9 fichas novas, custodiadas em 2026-12-28)
+### Fichas científicas no Método Takwara (`ACERVO_FICHA_R1`) — Lote 2 (9 fichas novas, custodiadas em 2026-12-28)
 8. [ficha-zhou-2026-bamboo-phylogenetics-evolution.md](ficha-zhou-2026-bamboo-phylogenetics-evolution.md) — `em-revisao-documental` (JATS XML integral NCBI PMC13839800 custodiado no Drive pessoal; BPG II `1.885` espécies / `144` gêneros).
 9. [ficha-wilf-2020-eocene-chusquea-conifer.md](ficha-wilf-2020-eocene-chusquea-conifer.md) — `em-revisao-documental` (PDF integral custodiado no Drive pessoal; *Retrophyllum oxyphyllum*).
 10. [ficha-bhatia-2025-ventriculmus-neyveliensis.md](ficha-bhatia-2025-ventriculmus-neyveliensis.md) — `em-revisao-documental` (JATS XML integral NCBI PMC12059718 custodiado no Drive pessoal; *Ventriculmus neyveliensis*).
@@ -43,7 +43,7 @@ Não fica aqui: o **dano** e patologias por ataque biológico (`bambu-fitossanid
 15. [ficha-dalagnol-2018-life-cycle-bamboo-fire.md](ficha-dalagnol-2018-life-cycle-bamboo-fire.md) — `em-revisao-documental` (PDF integral custodiado no Drive pessoal; `155.159 km²`, associação bambu–humano–fogo).
 16. [ficha-zheng-2020-bamboo-flowering-cycle.md](ficha-zheng-2020-bamboo-flowering-cycle.md) — `em-revisao-documental` (PDF integral custodiado no Drive pessoal; `>630` eventos, `85` espécies).
 
-### Fichas científicas no Método R4 (`ACERVO_FICHA_R1`) — Lote 3 (5 fichas novas, custodiadas em 2026-12-28)
+### Fichas científicas no Método Takwara (`ACERVO_FICHA_R1`) — Lote 3 (5 fichas novas, custodiadas em 2026-12-28)
 17. [ficha-londono-1989-guadua-angustifolia-var-bicolor.md](ficha-londono-1989-guadua-angustifolia-var-bicolor.md) — `em-revisao-documental` (PDF integral custodiado no Drive pessoal; descrição original de *G. angustifolia* var. *bicolor*).
 18. [ficha-madhushan-2023-bamboo-sustainable-construction.md](ficha-madhushan-2023-bamboo-sustainable-construction.md) — `em-revisao-documental` (PDF integral custodiado no Drive pessoal; revisão estrutural e de durabilidade; corrige DOI `su151411137`).
 19. [ficha-unep-globalabc-2023-building-materials-climate.md](ficha-unep-globalabc-2023-building-materials-climate.md) — `em-revisao-documental` (PDF integral oficial ONU custodiado no Drive pessoal; Seção 4.3 Bambu e alerta sobre tratamentos químicos).

@@ -131,7 +131,7 @@ A tese que o conjunto sustenta é objetiva: **o bambu é uma gramínea de arquit
 
 # Bibliografia
 
-## Obras com ficha no Método R4 na gaveta `bambu-botanica` (21 fichas)
+## Obras com ficha no Método Takwara (21 fichas)
 
 1. BHATIA, Harshita; ADHIKARI, P.; VERMA, P. et al. Early Miocene ventricose bamboo from south Asia with implications for evolutionary ecology and biogeography. **iScience**, v. 28, art. 112455, 2025. DOI: 10.1016/j.isci.2025.112455. ([Ficha no Acervo](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/bambu-botanica/ficha-bhatia-2025-ventriculmus-neyveliensis/))
 2. CANAVAN, Susan; RICHARDSON, David M.; VISSER, Vernon; LE ROUX, Johannes J.; VORONTSOVA, Maria S.; WILSON, John R. U. The global distribution of bamboos: assessing correlates of introduction and invasion. **AoB Plants**, v. 9, n. 1, art. plw078, 2017 [2016]. DOI: 10.1093/aobpla/plw078. ([Ficha no Acervo](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/bambu-botanica/ficha-canavan-2016-global-distribution-bamboos/))
