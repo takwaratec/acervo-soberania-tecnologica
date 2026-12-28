@@ -13,21 +13,32 @@ Gaveta da frente `BAMBU-BOTANICA` (editoria **O Bambu**), dedicada à botânica,
 
 ## Objeto e fronteira declarada
 
-Fica aqui: autoria e nomenclatura (quem nomeou, quando, com qual basiônimo), taxonomia e descrição de gêneros e espécies, distribuição geográfica, anatomia e genética do colmo, fenologia, floração e ciclo monocárpico, dinâmica das florestas dominadas por bambu e a trajetória científica dos estudiosos do bambu.
+Fica aqui: autoria e nomenclatura (quem nomeou, quando, com qual basiônimo), taxonomia e descrição de gêneros e espécies, distribuição geográfica, anatomia e fisiologia do colmo, fenologia, floração e ciclo monocárpico, dinâmica das florestas dominadas por bambu e a trajetória científica dos estudiosos do bambu.
 
 Não fica aqui: o **dano** e patologias por ataque biológico (`bambu-fitossanidade`); o **desempenho estrutural** (`bambu-estrutural`); o **tratamento químico e passivo ambiental** (`bambu-tratamento`, `bambu-passivo-ambiental`); e o **encaixe legal** (`bambu-exotico-e-nativo`, `regulamentacao-lei-bambu`). Quando uma fonte serve a mais de um objeto, a ficha reside em uma gaveta e é referenciada por link nas demais.
 
 ## Documentos da gaveta
 
 ### Sínteses e prosa principal
-- [estado-da-arte-bambu-botanica.md](estado-da-arte-bambu-botanica.md) ([HTML](estado-da-arte-bambu-botanica.html)) — peça principal em prosa da gaveta (renomeada de `estado-da-arte-em-prosa.md`; `em-revisao-documental`, aguardando pré-seleção do corpus complementar e revisão editorial R1.3).
+- [estado-da-arte-bambu-botanica.md](estado-da-arte-bambu-botanica.md) ([HTML](estado-da-arte-bambu-botanica.html)) — peça principal em prosa da gaveta (renomeada de `estado-da-arte-em-prosa.md`; `em-revisao-documental`, aguardando revisão editorial R1.3).
 - [estado-da-arte.md](estado-da-arte.md) — síntese técnica anterior em tópicos (`em-revisao-documental`; pendente de definição editorial).
 
-### Fichas científicas no Método R4 (`ACERVO_FICHA_R1`)
-1. [ficha-carvalho-2013-florestas-bambu-amazonia.md](ficha-carvalho-2013-florestas-bambu-amazonia.md) — **`homologado-documentalmente`** (PR #556; custódia verificada no Drive pessoal).
-2. [ficha-humboldt-bonpland-1808-plantes-equinoxiales-bambusa-guadua.md](ficha-humboldt-bonpland-1808-plantes-equinoxiales-bambusa-guadua.md) — `em-revisao-documental` (ampliada em R4; custódia verificada no Drive pessoal).
-3. [ficha-kunth-1822-synopsis-plantarum-guadua.md](ficha-kunth-1822-synopsis-plantarum-guadua.md) — `em-revisao-documental` (ampliada em R4; custódia verificada no Drive pessoal).
-4. [ficha-miranda-silva-2020-floracao-regeneracao-taboca-gigante.md](ficha-miranda-silva-2020-floracao-regeneracao-taboca-gigante.md) — `em-revisao-documental` (ampliada em R4; custódia verificada no Drive pessoal).
-5. [ficha-fadrique-2021-fenologia-ciclo-bambu.md](ficha-fadrique-2021-fenologia-ciclo-bambu.md) — `em-revisao-documental` (ampliada em R4; custódia verificada no Drive pessoal).
-6. [ficha-hao-shinohara-2026-casas-bambu-dai.md](ficha-hao-shinohara-2026-casas-bambu-dai.md) — `em-revisao-documental` (ampliada em R4; custódia regularizada no Drive pessoal em 2026-12-28).
-7. [srivastava-2019-bambu-fossil-oligoceno.md](srivastava-2019-bambu-fossil-oligoceno.md) — `em-revisao-documental` (ficha de resumo e metadados; PDF integral sob paywall Elsevier, mantido como encomenda de dado).
+### Fichas científicas no Método R4 (`ACERVO_FICHA_R1`) — Lote 1 (7 fichas)
+1. [ficha-carvalho-2013-florestas-bambu-amazonia.md](ficha-carvalho-2013-florestas-bambu-amazonia.md) — **`homologado-documentalmente`** (PR #556; PDF custodiado no Drive pessoal).
+2. [ficha-humboldt-bonpland-1808-plantes-equinoxiales-bambusa-guadua.md](ficha-humboldt-bonpland-1808-plantes-equinoxiales-bambusa-guadua.md) — `em-revisao-documental` (PDF custodiado no Drive pessoal).
+3. [ficha-kunth-1822-synopsis-plantarum-guadua.md](ficha-kunth-1822-synopsis-plantarum-guadua.md) — `em-revisao-documental` (PDF custodiado no Drive pessoal).
+4. [ficha-miranda-silva-2020-floracao-regeneracao-taboca-gigante.md](ficha-miranda-silva-2020-floracao-regeneracao-taboca-gigante.md) — `em-revisao-documental` (PDF custodiado no Drive pessoal).
+5. [ficha-fadrique-2021-fenologia-ciclo-bambu.md](ficha-fadrique-2021-fenologia-ciclo-bambu.md) — `em-revisao-documental` (PDF custodiado no Drive pessoal).
+6. [ficha-hao-shinohara-2026-casas-bambu-dai.md](ficha-hao-shinohara-2026-casas-bambu-dai.md) — `em-revisao-documental` (PDF custodiado no Drive pessoal em 2026-12-28).
+7. [srivastava-2019-bambu-fossil-oligoceno.md](srivastava-2019-bambu-fossil-oligoceno.md) — `em-revisao-documental` (ficha de resumo e metadados; PDF integral sob paywall Elsevier).
+
+### Fichas científicas no Método R4 (`ACERVO_FICHA_R1`) — Lote 2 (9 fichas novas, custodiadas em 2026-12-28)
+8. [ficha-zhou-2026-bamboo-phylogenetics-evolution.md](ficha-zhou-2026-bamboo-phylogenetics-evolution.md) — `em-revisao-documental` (JATS XML integral NCBI PMC13839800 custodiado no Drive pessoal; BPG II `1.885` espécies / `144` gêneros).
+9. [ficha-wilf-2020-eocene-chusquea-conifer.md](ficha-wilf-2020-eocene-chusquea-conifer.md) — `em-revisao-documental` (PDF integral custodiado no Drive pessoal; *Retrophyllum oxyphyllum*).
+10. [ficha-bhatia-2025-ventriculmus-neyveliensis.md](ficha-bhatia-2025-ventriculmus-neyveliensis.md) — `em-revisao-documental` (JATS XML integral NCBI PMC12059718 custodiado no Drive pessoal; *Ventriculmus neyveliensis*).
+11. [ficha-filgueiras-santos-goncalves-2007-tupi-guarani-bambus.md](ficha-filgueiras-santos-goncalves-2007-tupi-guarani-bambus.md) — `em-revisao-documental` (PDF integral custodiado no Drive pessoal; 34 nomes tupi-guarani, publicado em jul. 2007).
+12. [ficha-nees-1829-agrostologia-brasiliensis.md](ficha-nees-1829-agrostologia-brasiliensis.md) — `em-revisao-documental` (PDF integral domínio público custodiado no Drive pessoal).
+13. [ficha-canavan-2016-global-distribution-bamboos.md](ficha-canavan-2016-global-distribution-bamboos.md) — `em-revisao-documental` (JATS XML integral NCBI PMC5499700 custodiado no Drive pessoal; `1.662` / `232` / `12`).
+14. [ficha-chen-2022-rapid-growth-moso-bamboo.md](ficha-chen-2022-rapid-growth-moso-bamboo.md) — `em-revisao-documental` (JATS XML integral NCBI PMC9516176 custodiado no Drive pessoal; `114,5 cm/dia`).
+15. [ficha-dalagnol-2018-life-cycle-bamboo-fire.md](ficha-dalagnol-2018-life-cycle-bamboo-fire.md) — `em-revisao-documental` (PDF integral custodiado no Drive pessoal; `155.159 km²`, associação bambu–humano–fogo).
+16. [ficha-zheng-2020-bamboo-flowering-cycle.md](ficha-zheng-2020-bamboo-flowering-cycle.md) — `em-revisao-documental` (PDF integral custodiado no Drive pessoal; `>630` eventos, `85` espécies).
