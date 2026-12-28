@@ -1,8 +1,9 @@
 ---
 schema: ACERVO_FICHA_R1
 tipo_documental: documento-institucional
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
 homologacao_automatica: false
+homologado_por: "Fabio Takwara (ato soberano expresso em 2026-12-27)"
 versao: 2
 data_revisao: 2026-12-27
 gaveta: soberania-social
@@ -28,8 +29,8 @@ arquivo_bytes: 2991607
 arquivo_paginas: 12
 recibo_custodia: "RECIBO_CUSTODIA_COP30_BELEM_20261227.json"
 responsavel_curadoria: Fabio Takwara
-assistencia_documental: "agente de IA; revisão humana, auditoria independente e homologação pendentes"
-declaracao_ia: "ficha R4 reestruturada a partir da leitura integral do PDF custodiado (verificação de hash SHA-256 em 2026-12-27); conferência e homologação humanas pendentes"
+assistencia_documental: "agente de IA; homologação documental conferida por ato soberano de Fabio Takwara em 2026-12-27"
+declaracao_ia: "ficha R4 reestruturada a partir da leitura integral do PDF custodiado (verificação de hash SHA-256 em 2026-12-27); homologada documentalmente por ato expresso de Fabio Takwara em 2026-12-27 (ATA_DE_HOMOLOGACAO_20261227.md)"
 ---
 
 # COP30 em Belém: bilhões em obras, transparência em falta (Transparência Internacional – Brasil, 2025)
@@ -104,7 +105,7 @@ A avaliação tomou como referência legal a Lei de Acesso à Informação (Lei 
 
 - **Relação com o estado da arte [Soberania Social](ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V13.md):** sustenta a dimensão financeira e de opacidade/controle social do caso da COP 30 em Belém na seção *As grandes obras e o que elas deixam*.
 - **Relação com outras fontes da frente:** articula-se diretamente com [Vieira et al. (2025)](vieira-et-al-2025-cop30-belem-rbdu.md) (impactos socioambientais e jurídicos das obras viárias em Belém), com os rankings de saneamento do [Instituto Trata Brasil (2024)](trata-brasil-2024-ranking-saneamento.md) e [(2025)](trata-brasil-2025-ranking-saneamento.md), e dialoga analiticamente com [Pereira et al. (2023)](../grandes-obras-amazonia/pereira-2023-governanca-megaprojetos-amazonia.md) e [Scott (2025)](../grandes-obras-amazonia/scott-2025-retiradas-triunfais-deslocados.md) sobre governança e riscos pós-evento de grandes obras.
-- **Pendências para homologação:** conferência humana da ficha reestruturada e decisão soberana de homologação complementar (mantida em `em-revisao-documental`).
+- **Situação documental:** homologada documentalmente por ato expresso de Fabio Takwara em 27 de dezembro de 2026 (`ATA_DE_HOMOLOGACAO_20261227.md`).
 
 ## 6. Referência ABNT e custódia
 
