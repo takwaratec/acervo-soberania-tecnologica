@@ -1,8 +1,9 @@
 ---
 schema: ACERVO_FICHA_R1
 tipo_documental: ficha-cientifica
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
 homologacao_automatica: false
+homologado_por: "Fabio Takwara (ato soberano expresso em 2026-12-28)"
 versao: 2
 data_revisao: 2026-12-28
 gaveta: bambu-botanica
@@ -30,8 +31,8 @@ hash_verificado_em: "2026-12-28"
 arquivo_bytes: 5055304
 arquivo_paginas: 13
 responsavel_curadoria: Fabio Takwara
-assistencia_documental: "agente de IA (delegação de objeto sob Art. 11.11); revisão humana e homologação soberana pendentes"
-declaracao_ia: "ficha adequada ao Método R4 a partir do PDF integral custodiado (SHA-256 conferido no Drive em 2026-12-28) e das extrações verificadas do lote de 2026-12-16; homologação humana pendente"
+assistencia_documental: "agente de IA (delegação de objeto sob Art. 11.11); homologação documental conferida por ato soberano de Fabio Takwara em 2026-12-28"
+declaracao_ia: "ficha adequada ao Método R4 a partir do PDF integral custodiado (SHA-256 conferido no Drive em 2026-12-28) e das extrações verificadas do lote de 2026-12-16; homologada documentalmente por ato expresso de Fabio Takwara em 2026-12-28"
 ---
 
 # O tamanho, o ciclo e a floração dos bambus do sudoeste amazônico (Carvalho et al., 2013)
@@ -81,7 +82,7 @@ declaracao_ia: "ficha adequada ao Método R4 a partir do PDF integral custodiado
 
 - **Uso no estado da arte [Soberania Social](../soberania-social/ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V13.md):** sustenta a entrada bibliográfica `[9]` na seção *A bioeconomia e a floresta em pé* (piso conservador de 161.500 km² e ciclo de vida médio estimado de 27–28 anos para *Guadua weberbaueri* e *G. sarcocarpa*).
 - **Rastreabilidade do lote histórico MTCC R38 (informação operacional separada da prosa científica):** a versão anterior desta ficha (`commit 262ed690`, 2026-12-16) derivou do lote `LOTE-MTCC-BAMBU-BOTANICA-20261216-R1` (`SELO_2013-carvalho-florestas-bambu-amazonia.pdf.json`, `delivery_id 18a42c80c3d27d92a6c5c99cd80a999ff03fcdd068c109c89b2975828f7ab9d2`), cujo crivo automático classificou 97 unidades em `10 ACEITA`, `67 REVISAR` e `20 EXCLUÍDA`. Essa contagem é **histórico de triagem automatizada**, não homologação. Nesta adequação ao Método R4, todas as unidades mobilizadas no texto da ficha — `cu0003` (p. 1), `cu0021` (p. 3), `cu0022` (p. 3), `cu0027` (p. 4) [marcadas em `REVISAR` por heurística lexical automática] e `cu0036` (p. 5), `cu0043` (p. 6) [classificadas em `ACEITA`] — foram conferidas diretamente no texto integral do PDF; as demais unidades não mobilizadas do lote R38 não receberam validação indiscriminada.
-- **Situação documental:** mantida em `em-revisao-documental` (`homologacao_automatica: false`), aguardando conferência externa pontual e ato soberano de homologação por **Fabio Takwara**.
+- **Situação documental:** homologada documentalmente por ato soberano expresso de **Fabio Takwara** em 28 de dezembro de 2026 (PR #556).
 
 ## 6. Referência ABNT e custódia
 
