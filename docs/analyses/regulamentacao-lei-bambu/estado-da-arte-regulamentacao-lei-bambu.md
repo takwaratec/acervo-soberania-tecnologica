@@ -37,8 +37,6 @@ declaracao_ia: "produção assistida por inteligência artificial sob direção 
 
 *A Política · Regulamentação* — por **Fabio Takwara**.
 
-[Edição integral em Markdown](https://github.com/takwaratec/acervo-soberania-tecnologica/blob/main/docs/analyses/regulamentacao-lei-bambu/estado-da-arte-regulamentacao-lei-bambu.md), disponível para leitura, pesquisa e uso em ferramentas de inteligência artificial.
-
 > **Nota de leitura.** Este texto investiga uma pergunta direta: por que a Lei nº 12.484/2011, que instituiu a Política Nacional de Incentivo ao Manejo Sustentado e ao Cultivo do Bambu, permanece sem registro de decreto regulamentador nos documentos oficiais reunidos neste acervo até junho de 2026. Ao final, traz um glossário de termos recorrentes nos documentos e a bibliografia em ABNT.
 >
 > Toda indicação de página `(p. N)` aponta a página do arquivo PDF consultado no acervo, não a numeração impressa quando ambas divergem — caso do volume 3 dos proceedings do INBAR (1996), cuja paginação do PDF soma dez páginas à numeração impressa. Onde os documentos não dizem, o texto declara que não dizem. A seção dedicada à distância entre a organização setorial chinesa e a brasileira tem estatuto próprio e o declara desde a abertura: é hipótese autoral, não resultado de medição.
