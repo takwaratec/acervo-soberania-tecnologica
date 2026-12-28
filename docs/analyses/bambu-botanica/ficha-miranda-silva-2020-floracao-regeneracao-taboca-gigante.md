@@ -1,7 +1,8 @@
 ---
 schema: ACERVO_FICHA_R1
 tipo_documental: ficha-cientifica
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
+homologado_por: "Fabio Takwara (ato soberano expresso em 2026-12-28)"
 homologacao_automatica: false
 versao: 2
 data_revisao: 2026-12-28
@@ -27,7 +28,7 @@ arquivo_bytes: 798799
 arquivo_paginas: 6
 responsavel_curadoria: Fabio Takwara
 assistencia_documental: "agente de IA; conferência editorial e homologação documental são humanas"
-declaracao_ia: "ficha ampliada e adequada ao Método R4 a partir do PDF integral custodiado no Drive pessoal e do texto OCR conferido; aguarda homologação documental soberana de Fabio Takwara"
+declaracao_ia: "ficha ampliada e adequada ao Método R4 a partir do PDF integral custodiado no Drive pessoal e do texto OCR conferido; homologada documentalmente por ato soberano expresso de Fabio Takwara em 2026-12-28"
 ---
 
 # Floração e regeneração inicial da taboca-gigante no sudoeste amazônico (Miranda e Silva, 2020)
@@ -87,7 +88,7 @@ Convenção de paginação nesta ficha: cita-se a **página impressa** dos anais
 
 - **Relação direta na gaveta:** complementa em escala de campo e regeneração de plântulas os estudos orbitais de [ficha-carvalho-2013-florestas-bambu-amazonia.md](ficha-carvalho-2013-florestas-bambu-amazonia.md) e [ficha-fadrique-2021-fenologia-ciclo-bambu.md](ficha-fadrique-2021-fenologia-ciclo-bambu.md), além de documentar *Guadua cf. superba* em [estado-da-arte-bambu-botanica.md](estado-da-arte-bambu-botanica.md).
 - **Histórico operacional do lote MTCC R38 (separado da prosa científica):** a versão anterior desta ficha (`2026-12-16`) derivou do lote `LOTE-MTCC-BAMBU-BOTANICA-20261216-R1` (`SELO_2020-miranda-silva-floracao-taboca-gigante.pdf.json`, `delivery_id 21e46d181491…`), com 6 páginas, 86 blocos e 41 âncoras (`0 ACEITA`, `17 REVISAR`, `24 EXCLUÍDA`). Nesta adequação ao Método R4, todo o texto OCR das 6 páginas foi relido e conferido, e todas as menções a caminhos internos foram removidas.
-- **Situação documental:** `em-revisao-documental`, pronta para conferência visual final da Tabela 1 e homologação soberana por **Fabio Takwara**.
+- **Situação documental:** homologada documentalmente por ato soberano expresso de **Fabio Takwara** em 28 de dezembro de 2026 (PR #559).
 
 ## 6. Referência ABNT e custódia
 

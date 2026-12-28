@@ -1,7 +1,8 @@
 ---
 schema: ACERVO_FICHA_R1
 tipo_documental: ficha-cientifica
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
+homologado_por: "Fabio Takwara (ato soberano expresso em 2026-12-28)"
 homologacao_automatica: false
 versao: 1
 data_revisao: 2026-12-28
@@ -29,7 +30,7 @@ arquivo_bytes: 5448747
 arquivo_paginas: 21
 responsavel_curadoria: Fabio Takwara
 assistencia_documental: "agente de IA; conferência editorial e homologação documental são humanas"
-declaracao_ia: "ficha produzida no Método R4 a partir do PDF integral do preprint CC BY 4.0 custodiado no Drive pessoal (SHA-256 conferido por leitura de retorno em 2026-12-28, com vínculo explícito à versão publicada em out. 2025); aguarda homologação documental soberana de Fabio Takwara"
+declaracao_ia: "ficha produzida no Método R4 a partir do PDF integral do preprint CC BY 4.0 custodiado no Drive pessoal (SHA-256 conferido por leitura de retorno em 2026-12-28, com vínculo explícito à versão publicada em out. 2025); homologada documentalmente por ato soberano expresso de Fabio Takwara em 2026-12-28"
 ---
 
 # Casas em forma de barco do povo indígena Li em Hainan (Ma et al., 2025)
@@ -69,7 +70,7 @@ declaracao_ia: "ficha produzida no Método R4 a partir do PDF integral do prepri
 ## 5. Relações editoriais e histórico de verificação
 
 - **Relação direta na gaveta:** dialoga diretamente com [ficha-hao-shinohara-2026-casas-bambu-dai.md](ficha-hao-shinohara-2026-casas-bambu-dai.md) (casas Dai de Yunnan) no eixo de usos vernaculares e adaptação ecológica de plantas fibrosas e bambu em [estado-da-arte-bambu-botanica.md](estado-da-arte-bambu-botanica.md).
-- **Situação documental:** `em-revisao-documental`, pronta para conferência editorial e homologação soberana por **Fabio Takwara**.
+- **Situação documental:** homologada documentalmente por ato soberano expresso de **Fabio Takwara** em 28 de dezembro de 2026 (PR #559).
 
 ## 6. Referência ABNT e custódia
 

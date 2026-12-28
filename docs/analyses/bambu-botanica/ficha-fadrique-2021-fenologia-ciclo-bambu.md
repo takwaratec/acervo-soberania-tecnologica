@@ -1,7 +1,8 @@
 ---
 schema: ACERVO_FICHA_R1
 tipo_documental: ficha-cientifica
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
+homologado_por: "Fabio Takwara (ato soberano expresso em 2026-12-28)"
 homologacao_automatica: false
 versao: 2
 data_revisao: 2026-12-28
@@ -30,7 +31,7 @@ arquivo_bytes: 10929702
 arquivo_paginas: 17
 responsavel_curadoria: Fabio Takwara
 assistencia_documental: "agente de IA; conferência editorial e homologação documental são humanas"
-declaracao_ia: "ficha ampliada e adequada ao Método R4 a partir do PDF integral custodiado no Drive pessoal; aguarda homologação documental soberana de Fabio Takwara"
+declaracao_ia: "ficha ampliada e adequada ao Método R4 a partir do PDF integral custodiado no Drive pessoal; homologada documentalmente por ato soberano expresso de Fabio Takwara em 2026-12-28"
 ---
 
 # Fenologia, ciclo de vida e competição hídrica nas florestas dominadas por bambu (Fadrique et al., 2021)
@@ -89,7 +90,7 @@ Convenção de paginação nesta ficha: cita-se a **página impressa do periódi
 
 - **Relação direta na gaveta:** aprofunda o mecanismo ecofisiológico e hídrico das mesmas florestas de *Guadua* mapeadas em [ficha-carvalho-2013-florestas-bambu-amazonia.md](ficha-carvalho-2013-florestas-bambu-amazonia.md) e observadas em campo em [ficha-miranda-silva-2020-floracao-regeneracao-taboca-gigante.md](ficha-miranda-silva-2020-floracao-regeneracao-taboca-gigante.md), subsidiando [estado-da-arte-bambu-botanica.md](estado-da-arte-bambu-botanica.md).
 - **Histórico operacional do lote MTCC R38 (separado da prosa científica):** a versão anterior desta ficha (`2026-12-16`) derivou do lote `LOTE-MTCC-BAMBU-BOTANICA-20261216-R1` (`SELO_2021-fadrique-fenologia-ciclo-bambu.pdf.json`, `delivery_id 87eda8c66b9d…`), com 17 páginas, 1.190 blocos e 809 âncoras (`24 ACEITA`, `754 REVISAR`, `31 EXCLUÍDA`). Nesta adequação ao Método R4, todos os resultados, tabelas estatísticas e limites foram conferidos diretamente no texto integral extraído das páginas 860–873.
-- **Situação documental:** `em-revisao-documental`, pronta para conferência editorial e homologação soberana por **Fabio Takwara**.
+- **Situação documental:** homologada documentalmente por ato soberano expresso de **Fabio Takwara** em 28 de dezembro de 2026 (PR #559).
 
 ## 6. Referência ABNT e custódia
 

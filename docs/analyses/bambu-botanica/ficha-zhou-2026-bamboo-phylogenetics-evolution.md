@@ -1,7 +1,8 @@
 ---
 schema: ACERVO_FICHA_R1
 tipo_documental: ficha-cientifica
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
+homologado_por: "Fabio Takwara (ato soberano expresso em 2026-12-28)"
 homologacao_automatica: false
 versao: 1
 data_revisao: 2026-12-28
@@ -31,7 +32,7 @@ arquivo_bytes: 246116
 arquivo_paginas: 19
 responsavel_curadoria: Fabio Takwara
 assistencia_documental: "agente de IA; conferência editorial e homologação documental são humanas"
-declaracao_ia: "ficha produzida no Método R4 a partir do texto integral JATS XML custodiado no Drive pessoal (SHA-256 conferido por leitura de retorno em 2026-12-28); aguarda homologação documental soberana de Fabio Takwara"
+declaracao_ia: "ficha produzida no Método R4 a partir do texto integral JATS XML custodiado no Drive pessoal (SHA-256 conferido por leitura de retorno em 2026-12-28); homologada documentalmente por ato soberano expresso de Fabio Takwara em 2026-12-28"
 ---
 
 # Filogenética, evolução e classificação atualizada de Bambusoideae (Zhou et al., 2026)
@@ -73,7 +74,7 @@ declaracao_ia: "ficha produzida no Método R4 a partir do texto integral JATS XM
 ## 5. Relações editoriais e histórico de verificação
 
 - **Relação direta na gaveta:** fornece o marco taxonômico mais recente e de acesso aberto integral para atualizar os números centrais de [estado-da-arte-bambu-botanica.md](estado-da-arte-bambu-botanica.md), dialogando com [ficha-wilf-2020-eocene-chusquea-conifer.md](ficha-wilf-2020-eocene-chusquea-conifer.md), [ficha-bhatia-2025-ventriculmus-neyveliensis.md](ficha-bhatia-2025-ventriculmus-neyveliensis.md) e [ficha-canavan-2016-global-distribution-bamboos.md](ficha-canavan-2016-global-distribution-bamboos.md).
-- **Situação documental:** `em-revisao-documental`, pronta para conferência editorial e homologação soberana por **Fabio Takwara**.
+- **Situação documental:** homologada documentalmente por ato soberano expresso de **Fabio Takwara** em 28 de dezembro de 2026 (PR #559).
 
 ## 6. Referência ABNT e custódia
 

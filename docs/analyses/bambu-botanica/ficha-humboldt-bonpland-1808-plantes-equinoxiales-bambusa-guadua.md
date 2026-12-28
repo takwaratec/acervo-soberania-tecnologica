@@ -1,7 +1,8 @@
 ---
 schema: ACERVO_FICHA_R1
 tipo_documental: ficha-cientifica
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
+homologado_por: "Fabio Takwara (ato soberano expresso em 2026-12-28)"
 homologacao_automatica: false
 versao: 2
 data_revisao: 2026-12-28
@@ -27,7 +28,7 @@ arquivo_bytes: 16688724
 arquivo_paginas: 319
 responsavel_curadoria: Fabio Takwara
 assistencia_documental: "agente de IA; conferência editorial e homologação documental são humanas"
-declaracao_ia: "ficha ampliada e adequada ao Método R4 a partir do PDF integral custodiado no Drive pessoal e das âncoras textuais conferidas; aguarda homologação documental soberana de Fabio Takwara"
+declaracao_ia: "ficha ampliada e adequada ao Método R4 a partir do PDF integral custodiado no Drive pessoal e das âncoras textuais conferidas; homologada documentalmente por ato soberano expresso de Fabio Takwara em 2026-12-28"
 ---
 
 # *Plantes équinoxiales*, tomo I (Humboldt e Bonpland, 1808): *Bambusa guadua* e *B. latifolia*
@@ -80,7 +81,7 @@ Os autores incluem ainda uma **nota terminológica sobre flores de gramíneas** 
 
 - **Relação direta na gaveta:** fonte primária do basiônimo citado em [ficha-kunth-1822-synopsis-plantarum-guadua.md](ficha-kunth-1822-synopsis-plantarum-guadua.md) e base histórica da nomenclatura e etnobotânica sul-americana em [estado-da-arte-bambu-botanica.md](estado-da-arte-bambu-botanica.md).
 - **Histórico operacional do lote MTCC R38 (separado da prosa científica):** a primeira versão desta ficha (`2026-12-16`) derivou do lote `LOTE-MTCC-BAMBU-BOTANICA-20261216-R1` (`SELO_1808-humboldt-bonpland-plantes-equinoxiales.pdf.json`, `delivery_id 2f9f97facbda7a30`), que segmentou 319 páginas em 8.473 blocos e 4.487 âncoras de corpo (`0 ACEITA`, `4.457 REVISAR`, `30 EXCLUÍDA`, por ausência de classificação semântica automática). Nesta adequação ao Método R4, todas as passagens mobilizadas foram conferidas diretamente nas âncoras literais das páginas PDF 6–12, 104 e 106–113.
-- **Situação documental:** `em-revisao-documental`, pronta para conferência editorial e homologação soberana por **Fabio Takwara**.
+- **Situação documental:** homologada documentalmente por ato soberano expresso de **Fabio Takwara** em 28 de dezembro de 2026 (PR #559).
 
 ## 6. Referência ABNT e custódia
 

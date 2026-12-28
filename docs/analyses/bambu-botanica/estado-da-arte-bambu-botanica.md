@@ -1,6 +1,7 @@
 ---
 tipo_documental: estado-da-arte
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
+homologado_por: "Fabio Takwara (ato soberano expresso em 2026-12-28)"
 homologacao_automatica: false
 edicao_publica: "edição fundida e saneada (B01/B03/B04) sob o Manual de Redação Takwara R1.3 (PR #559), ancorada em 21 fichas MTCC da gaveta BAMBU-BOTANICA (1 homologada e 20 em revisão documental)"
 editoria: O Bambu
@@ -122,7 +123,7 @@ A tese que o conjunto sustenta é objetiva: **o bambu é uma gramínea de arquit
 
 **EVI e NDMI.** Índices espectrais obtidos por sensores orbitais (como Landsat): o EVI (*Enhanced Vegetation Index*) atua como proxy de verdor e fenologia foliar; o NDMI (*Normalized Difference Moisture Index*) atua como proxy de conteúdo de água no dossel.
 
-**Oligoceno, Mioceno e Plioceno.** Épocas geológicas do Cenozoico. Os macrofósseis confiáveis mais antigos de bambu datam do Oligoceno (Assam, Índia); o colmo *Ventriculmus neyveliensis* é do Mioceno inicial (sul da Índia); os fósseis confiáveis mais antigos da América do Sul são do Plioceno.
+**Oligoceno, Mioceno e Plioceno.** Épocas geológicas consecutivas do Cenozoico, em ordem do mais antigo para o mais recente: o **Oligoceno** estendeu-se de cerca de **33,9 a 23,0 milhões de anos atrás** (≈ 33.900 a 23.000 milênios atrás); o **Mioceno**, de **23,0 a 5,3 milhões de anos atrás** (≈ 23.000 a 5.300 milênios atrás, com o Mioceno inicial entre 23,0 e 16,0 milhões de anos atrás); e o **Plioceno**, de **5,3 a 2,6 milhões de anos atrás** (≈ 5.300 a 2.600 milênios atrás). Os macrofósseis confiáveis mais antigos de bambu datam do Oligoceno (Assam, Índia); o colmo *Ventriculmus neyveliensis* é do Mioceno inicial (sul da Índia); e os fósseis confiáveis mais antigos da América do Sul são do Plioceno.
 
 **Tabashir.** Concreção silicosa esbranquiçada encontrada ocasionalmente no interior dos entrenós ocos de certos bambus (como *Bambusa guadua* e *B. arundinacea*).
 
