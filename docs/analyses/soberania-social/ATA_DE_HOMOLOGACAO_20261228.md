@@ -68,3 +68,13 @@ Após a lavratura desta ata, **Fabio Takwara** autorizou a incorporação na se�
 | Objeto reconfirmado (PR #557) | Bytes | SHA-256 | Estado após adendo |
 |---|---:|---|---|
 | `ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V13.md` | 129.601 | `97e543947a932b8c02cdb56c311aa23db87fd9d13b49c262f65fc218002d17c7` | `homologado-documentalmente` |
+
+## 5. Adendo — Homologação das traduções integrais EN, DE e NL (28/12/2026 — PR #558)
+
+Após parecer editorial independente (*APTO COM UMA RESSALVA PONTUAL* sobre o commit `2d97cc71`, acatada no commit `449094ca`), **Fabio Takwara** homologou documentalmente as três traduções integrais da edição em português (`97e54394…`, 72 referências bibliográficas):
+
+| Tradução homologada (PR #558) | Bytes | SHA-256 | Estado após adendo |
+|---|---:|---|---|
+| `traducoes/ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V13_EN.md` | 129.647 | `dd8a1b90b35a0ed2f18c0180982bf00380b6b5f8ad5bdaf2e003e81aae1cc2eb` | `homologado-documentalmente` |
+| `traducoes/ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V13_DE.md` | 139.795 | `318d704a5e47816319b6cf6bce1bed3ebf7448e8f2fdcb23f69a32090e494e10` | `homologado-documentalmente` |
+| `traducoes/ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V13_NL.md` | 136.041 | `eb1629e887232866efe30c6116d48f0c37e74e44aa586c89e96eb4a6cc984115` | `homologado-documentalmente` |

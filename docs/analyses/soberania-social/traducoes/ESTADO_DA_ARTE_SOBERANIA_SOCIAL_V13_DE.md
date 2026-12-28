@@ -1,7 +1,8 @@
 ---
 tipo_documental: estado-da-arte
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
 homologacao_automatica: false
+homologado_por: "Fabio Takwara (ato soberano expresso em 2026-12-28)"
 idioma: de
 traducao_de: "docs/analyses/soberania-social/ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V13.md"
 versao_origem_sha256: "97e543947a932b8c02cdb56c311aa23db87fd9d13b49c262f65fc218002d17c7"
@@ -18,7 +19,7 @@ frente: SOBERANIA-SOCIAL
 recorte: "zitierfähiges Korpus der Achse in fortlaufender Prosa, von den Ursprüngen der Ungleichheitskritik bis zur zeitgenössischen sozialökologischen Auseinandersetzung, mit 72 abgeglichenen bibliografischen Einträgen (69 mit Lesenotizen im Acervo verknüpft und 3 zitierte Referenzen ohne eigene Lesenotiz) sowie gesondert ausgewiesenen Hilfs- und biografischen Quellen"
 natureza_declarada: "interpretative Synthese, beschränkt auf das kuratierte Korpus; die Werkauswahl ergab sich nicht aus einer systematischen Datenbankrecherche, wobei für spezifische Fragestellungen eine gezielte bibliometrische Abfrage in einer offenen Datenbank (OpenAlex) durchgeführt wurde"
 tecnologia_propria: "keine: dieser Forschungsstand schlägt weder ein eigenes System noch eine eigene Komponente oder ein eigenes Versuchsprotokoll vor"
-declaracao_ia: "Deutsche Übersetzung mit KI-Unterstützung auf Grundlage der homologierten portugiesischen Ausgabe (SHA-256 97e54394...); menschliche Prüfung und souveräne Homologation ausstehend"
+declaracao_ia: "Deutsche Übersetzung mit KI-Unterstützung auf Grundlage der homologierten portugiesischen Ausgabe (SHA-256 97e54394...); dokumentarisch homologiert durch ausdrücklichen souveränen Akt von Fabio Takwara am 28.12.2026 (ATA_DE_HOMOLOGACAO_20261228.md)"
 ---
 
 # Soziale Souveränität: Ungleichheit als Problem der Herausbildung, des Territoriums und der Politik

@@ -1,7 +1,8 @@
 ---
 tipo_documental: estado-da-arte
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
 homologacao_automatica: false
+homologado_por: "Fabio Takwara (ato soberano expresso em 2026-12-28)"
 idioma: nl
 traducao_de: "docs/analyses/soberania-social/ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V13.md"
 versao_origem_sha256: "97e543947a932b8c02cdb56c311aa23db87fd9d13b49c262f65fc218002d17c7"
@@ -18,7 +19,7 @@ frente: SOBERANIA-SOCIAL
 recorte: "citeerbaar corpus van deze onderzoekslijn in doorlopend proza, van de oorsprong van de kritiek op ongelijkheid tot de hedendaagse sociaal-ecologische confrontatie, met 72 geharmoniseerde bibliografische ingangen (69 gekoppeld aan leesnotities in het Archief en 3 aangehaalde referenties zonder eigen leesnotitie) en afzonderlijke hulp- en biografische bronnen"
 natureza_declarada: "interpretatieve synthese beperkt tot het beheerde corpus; de selectie van de werken vloeide niet voort uit een systematische zoekopdracht in bibliografische databanken, hoewel voor specifieke vragen een gerichte bibliometrische raadpleging in een open databank (OpenAlex) is uitgevoerd"
 tecnologia_propria: "geen: deze stand van de wetenschap stelt geen eigen systeem, component of experimenteel protocol voor"
-declaracao_ia: "Nederlandse vertaling met AI-ondersteuning op basis van de gehomologeerde Portugese uitgave (SHA-256 97e54394...); menselijke controle en soevereine homologatie in afwachting"
+declaracao_ia: "Nederlandse vertaling met AI-ondersteuning op basis van de gehomologeerde Portugese uitgave (SHA-256 97e54394...); documentair gehomologeerd bij uitdrukkelijke soevereine akte van Fabio Takwara op 28-12-2026 (ATA_DE_HOMOLOGACAO_20261228.md)"
 ---
 
 # Sociale soevereiniteit: ongelijkheid als vraagstuk van vorming, territorium en politiek

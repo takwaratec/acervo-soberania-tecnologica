@@ -1,7 +1,8 @@
 ---
 tipo_documental: estado-da-arte
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
 homologacao_automatica: false
+homologado_por: "Fabio Takwara (ato soberano expresso em 2026-12-28)"
 idioma: en
 traducao_de: "docs/analyses/soberania-social/ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V13.md"
 versao_origem_sha256: "97e543947a932b8c02cdb56c311aa23db87fd9d13b49c262f65fc218002d17c7"
@@ -18,7 +19,7 @@ frente: SOBERANIA-SOCIAL
 recorte: "citable corpus of this axis read in prose, from the origins of the critique of inequality to contemporary socio-environmental struggles, with 72 reconciled bibliographic entries (69 linked to reading notes in the Archive and 3 cited references without standalone notes) and auxiliary/biographical sources listed separately"
 natureza_declarada: "interpretive synthesis restricted to the custodied corpus; the selection of works did not result from a systematic search in bibliographic databases, although specific questions relied on targeted bibliometric queries in an open database (OpenAlex)"
 tecnologia_propria: "none: this state-of-the-art review does not propose any system, component, or proprietary experimental protocol"
-declaracao_ia: "English translation assisted by AI from the homologated Portuguese edition (SHA-256 97e54394...); human review and sovereign homologation pending"
+declaracao_ia: "English translation assisted by AI from the homologated Portuguese edition (SHA-256 97e54394...); homologated by express sovereign act of Fabio Takwara on 2026-12-28 (ATA_DE_HOMOLOGACAO_20261228.md)"
 ---
 
 # Social Sovereignty: Inequality as a Problem of Formation, Territory, and Politics
