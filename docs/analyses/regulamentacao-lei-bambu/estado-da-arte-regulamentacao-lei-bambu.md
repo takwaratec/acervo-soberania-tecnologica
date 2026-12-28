@@ -1,10 +1,9 @@
 ---
 tipo_documental: estado-da-arte
-estado_documental: homologado-documentalmente
-estado_anterior: em-revisao-documental
+estado_documental: em-revisao-documental
+estado_anterior: homologado-documentalmente
 homologacao_automatica: false
-homologado_por: "Fabio Takwara (ato soberano expresso em 2026-12-28 — TakwaraTec-Acervo-Web#37#issuecomment-8167116131)"
-edicao_publica: "edição de leitura saneada (E01–E02, B01–B07) sob o Manual de Redação Takwara R1.3, ancorada em 14 fontes e 72 registros de UNIDADES_POLITICA.json"
+edicao_publica: "edição candidata v3 com complemento editorial terminal A01–A04 (PR #564, comment #8167767093) sobre a v2 saneada (E01–E02, B01–B07, commit 1676a81d), sob o Manual de Redação Takwara R1.3; pendente de conferência do delta e decisão soberana de homologação"
 editoria: "A Política"
 vinheta: "Regulamentação"
 autoria_publica: Fabio Takwara
@@ -14,10 +13,10 @@ markdown_integral: "https://github.com/takwaratec/acervo-soberania-tecnologica/b
 gaveta: regulamentacao-lei-bambu
 frente: BAMBU-POLITICA
 ano: 2026
-versao: 2
+versao: 3
 data_revisao: 2026-12-28
 responsavel_curadoria: Fabio Takwara
-escopo: "regulamentação da Lei nº 12.484/2011 (PNMCB) — trâmite em atas da Câmara Setorial de Fibras Naturais do MAPA (2023–2026), proposições legislativas, audiência pública, documentos de entidade setorial e base industrial do bambu na China (proceedings INBAR 1996 e revisão Dlamini et al. 2022)"
+escopo: "regulamentação da Lei nº 12.484/2011 (PNMCB) — trâmite em atas da Câmara Setorial de Fibras Naturais do MAPA (2023–2026), proposições legislativas, audiência pública nº 80452 (16 dez. 2025), documentos de entidade setorial, base industrial do bambu na China (proceedings INBAR 1996 e revisão Dlamini et al. 2022) e interfaces com PNRS, formação/Cátedra do Bambu e conformidade sanitária de compósitos"
 fontes_no_eixo_politica: 10
 fontes_no_eixo_brasil_china: 5
 afirmacoes_ancoradas: 72
@@ -26,9 +25,9 @@ registro_conferencia: "docs/analyses/regulamentacao-lei-bambu/UNIDADES_POLITICA.
 publico_alvo: "leitor brasileiro; parlamentares eleitos em 2026, suas assessorias e órgãos de controle"
 politica_de_unidades: "valor original com a conversão brasileira ao lado quando há taxa; valores monetários como a fonte os declara"
 politica_de_controversia: "somente o demonstrado; divergência interna de fonte não entra no texto"
-natureza_declarada: "síntese interpretativa restrita ao corpus custodiado no recorte 2011–2026; interpretações autorais, hipóteses e lacunas permanecem declaradas no corpo do texto"
+natureza_declarada: "síntese interpretativa restrita ao corpus custodiado no recorte 2011–2026; interpretações autorais, hipóteses, propostas e lacunas permanecem declaradas no corpo do texto"
 tecnologia_propria: "nenhuma: o estado da arte não propõe sistema, componente nem protocolo experimental próprio"
-declaracao_ia: "produção assistida por inteligência artificial sob direção editorial humana; cada afirmação foi ancorada em documento custodiado no acervo e registrada em UNIDADES_POLITICA.json; revisão editorial, conferência e homologação documental são de Fabio Takwara"
+declaracao_ia: "produção assistida por inteligência artificial sob direção editorial humana; cada afirmação do eixo original foi ancorada em documento custodiado no acervo e registrada em UNIDADES_POLITICA.json; o complemento A01–A04 consome transcrição custodiada e sínteses/fontes já existentes no acervo; revisão editorial, conferência e decisão de homologação são de Fabio Takwara"
 ---
 
 # A odisseia da regulamentação da Lei do Bambu
@@ -110,15 +109,22 @@ Esse mesmo documento é também o registro mais antigo da pauta de regulamentaç
 
 Lidos em conjunto, os dois registros mostram um descompasso persistente. Em 2011 o Brasil assinou o memorando bilateral; em 2020 o setor ainda propunha criar um grupo de trabalho para regulamentar a própria lei; em 2025 realizou-se a missão técnica. A cooperação internacional avançou em paralelo ao instrumento doméstico que lhe daria lastro, e não a reboque dele.
 
-## O que o Executivo aponta como entrave
+## O que a audiência pública de 2025 registra sobre entraves e objetivos
 
-Em audiência pública na Câmara dos Deputados cuja transcrição está custodiada no acervo, a representação do MAPA enumerou os objetivos e os obstáculos da regulamentação (Câmara dos Deputados, Audiência Pública nº 80452, transcrição).
+Em 16 de dezembro de 2025, a Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural da Câmara dos Deputados realizou a Audiência Pública Extraordinária nº 80452 para debater a regulamentação da Lei nº 12.484/2011 (Câmara dos Deputados, Audiência Pública nº 80452, 16 dez. 2025, transcrição). A transcrição custodiada permite separar com precisão quem formulou o diagnóstico dos entraves e quem apresentou os objetivos do Executivo.
 
-Os objetivos declarados são três: oferecer segurança jurídica e institucional; integrar o bambu às políticas agrícolas já existentes; e evitar a criação de instrumentos isolados, de modo que o bambu dialogue com crédito rural, assistência técnica e extensão rural, seguro agrícola, agroindustrialização e bioinsumos.
+Antes de conceder a palavra ao representante do MAPA, o presidente da audiência, Deputado Giovani Cherini (PL-RS), recapitulou o histórico de minutas e análises jurídicas desde 2020 — incluindo a mudança de competência após o Decreto nº 10.827/2021 — e enumerou **quatro entraves** à regulamentação:
 
-Os entraves nomeados na mesma fala também são três: a necessidade de manifestação conjunta de quatro ministérios; a transferência recente da competência do Serviço Florestal Brasileiro (SFB), vinculada ao Decreto nº 10.827/2021, gerando reorganização interna; e o barramento administrativo no fluxo do MAPA e dos ministérios em geral (Câmara dos Deputados, Audiência Pública nº 80452, transcrição).
+1. a necessidade de manifestação conjunta dos quatro Ministérios;
+2. a transferência recente da competência do Serviço Florestal Brasileiro (SFB), gerando reorganização interna;
+3. a ausência do retorno formal consolidado dos Ministérios;
+4. o barramento administrativo no fluxo do MAPA e dos Ministérios em geral.
 
-Os três entraves nomeados pelo Executivo nessa audiência são de desenho administrativo. O registro não permite descartar outros fatores — políticos ou ideológicos — nem comprovar consenso pleno sobre o tema, mas entrega a quem for legislar em 2027 um diagnóstico concreto do que o próprio ministério reconhece como gargalo: falta um rito que faça quatro ministérios deliberarem em conjunto, somado a uma competência que mudou de casa e ainda se reorganiza.
+Em seguida, coube ao representante do MAPA, Matheus Miranda de Ávila (Coordenador de Desenvolvimento de Cadeias Agrícolas da Secretaria de Desenvolvimento Rural), apresentar os **três grandes objetivos** buscados pela regulamentação conduzida pelo ministério: oferecer segurança jurídica e institucional para fomentar a cadeia; integrar o bambu às políticas agrícolas já existentes e evitar a criação de instrumentos isolados — dialogando com crédito rural, assistência técnica e extensão rural, seguro agrícola, agroindustrialização, bioinsumos, sistemas agroflorestais e uso e recuperação de áreas degradadas; e valorizar a biodiversidade regional e os diferentes usos do bambu (Câmara dos Deputados, Audiência Pública nº 80452, 16 dez. 2025, transcrição).
+
+A composição da mesa nessa audiência também chama atenção. Participaram pelo Executivo federal representantes do MAPA (Matheus Miranda de Ávila, além de Wilson Galvão Andrade pela Câmara Setorial de Fibras Naturais), do MCTI (Dayvid Souza Santos), do MDA (Vanderley Ziger) e da Embrapa Acre (Márcio Muniz Albano Bayma e Eufran Ferreira do Amaral). Na lista de participantes e na transcrição da audiência de 16 de dezembro de 2025, não há representação do Ministério da Educação (MEC). Esse registro não permite inferir exclusão geral do MEC nem ausência de atuação educacional em outras instâncias, mas expõe um dado concreto daquela mesa: no debate convocado para destravar a regulamentação da PNMCB, o órgão responsável pela política nacional de educação profissional e pelos catálogos formativos não esteve presente.
+
+Os quatro entraves enunciados pelo presidente da audiência são de desenho administrativo e de coordenação interministerial. O registro não permite descartar outros fatores — políticos ou ideológicos — nem comprovar consenso pleno sobre o tema, mas entrega a quem for legislar em 2027 um diagnóstico objetivo do impasse: falta um rito que produza retorno formal consolidado entre ministérios, somado a uma competência que mudou de casa e ainda se reorganiza.
 
 ## O que a Câmara Setorial mantém na pauta em 2026
 
@@ -136,7 +142,7 @@ O contraste com o pedido do setor fecha o quadro. O setor pede decreto, ato do E
 
 Esta seção tem estatuto diferente das demais e o declara desde a primeira linha: o que segue é hipótese autoral, não medição. Apoia-se em documentos custodiados na parte que descreve fatos e é inferência declarada na parte que os interpreta.
 
-O fato é que a missão de 2025 recomendou um programa binacional (MAPA/CSFN, 43ª RO, 2025, p. 3), enquanto o decreto regulamentador permanece sem registro de publicação nas fontes examinadas desde 2011, com entraves administrativos nomeados em 2024 (MAPA/CSFN, 38ª RO, 2024, p. 3) e em audiência pública (Câmara dos Deputados, Audiência Pública nº 80452, transcrição). O fato seguinte é que a colheita documentada na China em 2017 era manual, com produtividade de 5 toneladas por trabalhador-dia (APROBAMBU, 2017, p. 10), enquanto a indústria exibida em 2025 produz materiais engenheirados.
+O fato é que a missão de 2025 recomendou um programa binacional (MAPA/CSFN, 43ª RO, 2025, p. 3), enquanto o decreto regulamentador permanece sem registro de publicação nas fontes examinadas desde 2011, com entraves administrativos apontados em 2024 (MAPA/CSFN, 38ª RO, 2024, p. 3) e enumerados em quatro pontos na audiência pública de 16 de dezembro de 2025 (Câmara dos Deputados, Audiência Pública nº 80452, 16 dez. 2025, transcrição). O fato seguinte é que a colheita documentada na China em 2017 era manual, com produtividade de 5 toneladas por trabalhador-dia (APROBAMBU, 2017, p. 10), enquanto a indústria exibida em 2025 produz materiais engenheirados.
 
 A inferência, declarada como inferência: o que a visita mostra é o topo da cadeia chinesa; o que ela não mostra é o que sustenta esse topo.
 
@@ -144,19 +150,25 @@ A incorporação dos proceedings do congresso internacional de 1995 ([INBAR, 199
 
 A transcrição da audiência pública menciona de passagem que "na China, eles têm máquinas para uma só espécie", observação pontual sobre maquinário que não descreve organização nem escala. A síntese homologada da frente irmã de [Cooperação Brasil–China](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/cooperacao-brasil-china/estado-da-arte-em-prosa/) examinou a cooperação institucional entre os dois países e concluiu que seu corpus não sustenta declarar transferência tecnológica concluída nem captura de agenda; mede acordo, missão e projeto, não organização produtiva chinesa.
 
-A provocação, portanto, precisa ser formulada com o que falta à vista: se o decreto for escrito para uma cadeia que nenhum documento custodiado aqui descreve — sem base de pesquisa e desenvolvimento distribuída, sem infraestrutura de colheita e tratamento, sem organização associativa que dê escala —, corre o risco de regular o vazio. O indício dessa fragilidade aparece nos próprios objetivos declarados pelo MAPA na audiência pública: integrar o bambu ao crédito rural, à assistência técnica e extensão rural, ao seguro agrícola e à agroindustrialização (Câmara dos Deputados, Audiência Pública nº 80452, transcrição). A existência desse objetivo não prova que todas as pontes inexistam; mostra que o próprio Executivo as trata como algo a construir.
+A provocação, portanto, precisa ser formulada com o que falta à vista: se o decreto for escrito para uma cadeia que nenhum documento custodiado aqui descreve — sem base de pesquisa e desenvolvimento distribuída, sem infraestrutura de colheita e tratamento, sem organização associativa que dê escala —, corre o risco de regular o vazio. O indício dessa fragilidade aparece nos próprios objetivos declarados pelo representante do MAPA na audiência pública: integrar o bambu ao crédito rural, à assistência técnica e extensão rural, ao seguro agrícola e à agroindustrialização (Câmara dos Deputados, Audiência Pública nº 80452, 16 dez. 2025, transcrição). A existência desse objetivo não prova que todas as pontes inexistam; mostra que o próprio Executivo as trata como algo a construir.
 
 Ficam fora deste texto, por ausência de documento custodiado que as sustente, quatro afirmações recorrentes no debate: que a China tenha automatizado colheita e manejo; que a organização cooperativa chinesa explique seu desempenho industrial; que o Brasil tenha condições naturais que dispensem norma técnica; e que o decreto esteja parado especificamente na Casa Civil.
 
 ## O que descreve a fonte sobre painéis e resinas de bambu
 
-Quando o debate setorial menciona "plástico de bambu", convém separar produtos distintos. Nos proceedings de 1996, o pesquisador Zhu Huan-Ming, do Instituto de Pesquisa em Madeira da Academia Chinesa de Florestas, descreveu o estágio da indústria chinesa de painéis de bambu ([INBAR, 1996, v. 3, p. 150](https://hdl.handle.net/10625/35933)).
+Quando a agenda da cooperação Brasil–China — incluindo o seminário "Substituir o Plástico por Bambu" — entra no debate brasileiro, convém separar materiais distintos antes de atribuir virtude ambiental automática ao rótulo "bambu". Nos proceedings de 1996, o pesquisador Zhu Huan-Ming, do Instituto de Pesquisa em Madeira da Academia Chinesa de Florestas, descreveu o estágio da indústria chinesa de painéis de bambu ([INBAR, 1996, v. 3, p. 150](https://hdl.handle.net/10625/35933)).
 
 Naquele quadro técnico, o painel de bambu é um compósito colado por resina: lâminas, esteiras e partículas de bambu são secas, encoladas com adesivo e prensadas a quente. Os adesivos nomeados pelo autor são ureia-formaldeído e fenol-formaldeído ([INBAR, 1996, v. 3, p. 153](https://hdl.handle.net/10625/35933)). A matriz polimérica que liga o material é a resina sintética, não o bambu. O autor registra ainda uma formulação em que extrato de tanino substitui 60% do fenol na resina fenólica ([INBAR, 1996, v. 3, p. 153](https://hdl.handle.net/10625/35933)), sinal de pesquisa ativa sobre adesivos, não de solução fechada.
 
-Esse dado não invalida os painéis de bambu, mas corrige uma simplificação frequente: painéis colados por resinas não substituem plásticos descartáveis de uso único e trazem a questão própria do formaldeído, com exigências técnicas e sanitárias específicas. A análise detalhada dos chamados plásticos de bambu (*bamboo ware* e demais compósitos) e das alternativas em celulose e biomateriais pertence à frente homologada [Bambu, plástico e biomateriais](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/bambu-plastico/estado-da-arte-bambu-plastico-unificado-r1/), à qual este texto remete sem absorver sua competência.
-
 Quanto à matéria-prima dos painéis descritos em 1996, ela vinha de colmos de *Phyllostachys pubescens* cortados, fendidos, sem nós, amaciados e aplainados ([INBAR, 1996, v. 3, p. 156](https://hdl.handle.net/10625/35933)), além de resíduos do processamento dessa espécie usados em painéis de gesso-madeira ([INBAR, 1996, v. 3, p. 152](https://hdl.handle.net/10625/35933)). O mesmo capítulo registra que agricultores, diante da demanda constante das fábricas, passaram a plantar e manejar bambu com mais entusiasmo ([INBAR, 1996, v. 3, p. 160](https://hdl.handle.net/10625/35933)), e inclui entre as recomendações finais o estabelecimento de plantações em escala comercial ([INBAR, 1996, v. 3, p. 162](https://hdl.handle.net/10625/35933)). O que falta no corpus é mais específico: nenhuma fonte custodiada aqui dimensiona área, produção ou produtividade dessas plantações industriais.
+
+### Substituir o plástico ou apenas mudar seu rótulo?
+
+Uma coisa é substituir o plástico por bambu. Outra, completamente diferente, é adicionar pó de bambu a uma resina sintética e comercializá-la como alternativa ecológica. A experiência europeia deveria servir de advertência aos formuladores da política nacional do bambu. Não faz sentido fomentar uma cadeia produtiva sob o argumento da sustentabilidade sem considerar a composição química dos produtos, seus riscos sanitários e a destinação final de seus resíduos.
+
+O alerta ganha peso quando se separam quatro universos que o discurso comercial costuma misturar: bambu maciço ou laminado estrutural; fibras e polpa de celulose; biomateriais efetivamente distintos; e plásticos sintéticos com carga vegetal — em especial utensílios de resina melamina-formaldeído misturada a pó de bambu (*bamboo ware*). Sem atribuir aos participantes do seminário na China ou da audiência pública a defesa de uma formulação química específica que a ata não registra, o risco político é evidente: uma regulamentação sem critérios de composição pode incentivar o rótulo e não a substituição real.
+
+A síntese homologada [Bambu, plástico e biomateriais](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/bambu-plastico/estado-da-arte-bambu-plastico-unificado-r1/) reúne o quadro regulatório e sanitário dessa fronteira. Na ação coordenada **Bamboo-zling** da União Europeia, foram notificados 748 casos de materiais plásticos de contato alimentar contendo pó de bambu não autorizado — 644 identificados no mercado europeu e 104 remessas rejeitadas na fronteira ([Comissão Europeia, 2022](https://food.ec.europa.eu/food-safety/eu-agri-food-fraud-network/eu-coordinated-actions/bamboo-zling_en)). Em paralelo, o Instituto Federal Alemão de Avaliação de Riscos (BfR) registrou excedências dos limites de migração em aproximadamente um terço dos artigos *bamboo ware* testados, com valor máximo de formaldeído atingindo 60 vezes o limite permitido ([BfR, 2026](https://www.bfr.bund.de/en/service/frequently-asked-questions/topic/questions-and-answers-on-tableware-and-kitchen-utensils-made-of-melamine-formaldehyde-resin/)). Esses registros dizem respeito especificamente a materiais plásticos de contato alimentar com carga vegetal não autorizada; não equivalem a uma condenação genérica de todos os produtos de bambu nem de compósitos não alimentares, e não inviabilizam as alternativas genuínas em celulose e biomateriais examinadas naquela gaveta.
 
 ## A cronologia que a fonte corrige
 
@@ -195,46 +207,61 @@ Antes de propor soluções, vale ler as medidas com que Zhu Huan-Ming fechou seu
 
 Nenhum item dessa lista trata do produto final; todos tratam da retaguarda que o sustenta. No mesmo capítulo, o autor observa que agricultores chineses deixaram de vender colmo cru e passaram a produzir lâminas, cortinas e esteiras para fornecer às fábricas ([INBAR, 1996, v. 3, p. 160](https://hdl.handle.net/10625/35933)) — agregação de valor feita no território por quem colhe.
 
-## O Sistema S e os institutos federais como proposta autoral
+## Resíduos e responsabilidade ambiental: o lugar da PNRS
 
-Esta seção é proposta autoral, assim identificada desde o início. Nenhum documento custodiado recomenda o Sistema S ou os institutos federais para o bambu brasileiro; os volumes do INBAR recomendam pesquisa por centros, universidades e instituições especializadas ([INBAR, 1996, v. 3, pp. 151–155](https://hdl.handle.net/10625/35933)) e órgãos especializados para intensificar o manejo ([INBAR, 1996, v. 3, p. 162](https://hdl.handle.net/10625/35933)). A proposta de acoplar instituições brasileiras existentes é minha.
+Fomentar cultivo, tratamento e industrialização do bambu sem explicitar a gestão de resíduos transfere o custo ambiental para o território. No ordenamento brasileiro já existe a Política Nacional de Resíduos Sólidos (Lei nº 12.305/2010), cujo art. 3º, XVI inclui no conceito legal de resíduo sólido os líquidos cujas particularidades tornem inviável o lançamento em rede de esgoto ou corpos d'água — enquadramento que define regime jurídico, responsabilidade do gerador e dever de destinação ambientalmente adequada, sem fixar limites numéricos específicos de concentração para lixiviados (BRASIL, Lei nº 12.305/2010, art. 3º, XVI).
 
-Os documentos descrevem dois gargalos que têm endereço institucional claro no Brasil: o gargalo de engenharia ligado ao maquinário adaptado ([INBAR, 1996, v. 3, p. 161](https://hdl.handle.net/10625/35933)), área em que atuam os institutos federais e o SENAI; e o gargalo de oferta ligado à colheita manual e à organização produtiva (APROBAMBU, 2017, p. 10), campo do SENAR e dos sistemas de extensão rural.
+Na cadeia do bambu, nem todo resíduo tem a mesma natureza nem a mesma classificação. Biomassa vegetal não contaminada — aparas de colmo, folhas ou sobras de beneficiamento mecânico — não pode ser confundida com resíduos de preservação química, soluções exauridas, lodos contaminados ou peças tratadas em fim de vida útil. Da mesma forma, o potencial técnico de valorização de sobras não equivale a destinação demonstradamente segura. A investigação sobre os passivos da preservação química e seus limites está reunida na síntese homologada [Bambu preservado: a história de um problema ambiental que atravessa gerações](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/bambu-passivo-ambiental/LEITURA_estado-da-arte-passivo-ambiental/).
 
-Se o decreto criar instrumentos sem acoplar formação técnica e extensão, tende a gerar demanda para a qual ainda não há quadros preparados. Na ausência de dados custodiados de investimento e custo de equipamentos — limite já reconhecido acima —, não cabe comparar orçamentos nem afirmar pré-condições categóricas. A proposta prática permanece: articular polos regionais de formação e organização produtiva nas regiões de maior ocorrência de bambu, acompanhando o desenho da política pública.
+Como proposta autoral, a regulamentação da Lei nº 12.484/2011 precisa articular-se explicitamente à PNRS, compatibilizando incentivos produtivos com prevenção da geração de resíduos, segregação entre biomassa limpa e passivo químico, responsabilidade dos agentes produtivos e destinação ambientalmente adequada — sem inventar obrigações normativas paralelas, mas garantindo que fomento e controle ambiental caminhem juntos.
+
+## A Cátedra do Bambu, o Sistema S e os institutos federais
+
+Esta seção reúne diagnóstico educacional e proposta autoral, distinguindo o que já existe do que se propõe construir. Nenhum documento custodiado recomenda o Sistema S ou os institutos federais especificamente para o bambu brasileiro; os volumes do INBAR recomendam pesquisa por centros, universidades e instituições especializadas ([INBAR, 1996, v. 3, pp. 151–155](https://hdl.handle.net/10625/35933)) e órgãos especializados para intensificar o manejo ([INBAR, 1996, v. 3, p. 162](https://hdl.handle.net/10625/35933)).
+
+No debate brasileiro registrado no acervo (frente Educação e Cátedra, em revisão documental), a **Cátedra do Bambu** aparece como proposta de articulação entre ensino superior, formação técnica, pesquisa e extensão — e não como instituição já constituída. Pela Lei de Diretrizes e Bases da Educação Nacional (Lei nº 9.394/1996, art. 53, II), uma cátedra universitária não nasce de decreto federal, mas de decisão interna das universidades, cabendo à União diretrizes, fomento e reconhecimento. Sua finalidade é enfrentar uma lacuna concreta: a oferta existente concentra-se em oficinas e cursos curtos de capacitação, sem percurso técnico estruturado que demonstre competências para manejo, tratamento químico seguro, projeto e execução.
+
+Essa perspectiva dialoga diretamente com os dois gargalos descritos nos documentos: o gargalo de engenharia ligado ao maquinário adaptado ([INBAR, 1996, v. 3, p. 161](https://hdl.handle.net/10625/35933)), campo em que atuam os institutos federais e o SENAI; e o gargalo de oferta ligado à colheita manual e à organização produtiva (APROBAMBU, 2017, p. 10), campo do SENAR e dos sistemas de extensão rural. Daí a relevância crítica de notar que o MEC não esteve representado na audiência pública de 16 de dezembro de 2025: sem trazer a política educacional para a mesa, o decreto corre o risco de fomentar uma cadeia sem quem forme, certifique saberes e acompanhe a prática no território.
+
+Na ausência de dados custodiados de investimento e custo de equipamentos — limite já reconhecido acima —, não cabe comparar orçamentos nem afirmar pré-condições categóricas. A proposta autoral permanece: articular a futura Cátedra do Bambu com polos regionais de formação nos institutos federais, no Sistema S e na extensão rural, acompanhando o desenho da política pública.
 
 ## O que fazer com isso
 
-Três decisões práticas se impõem, e nenhuma delas se resolve apenas com mais um rascunho.
+Quatro decisões práticas se impõem, e nenhuma delas se resolve apenas com mais um rascunho.
 
-A primeira é desenhar o decreto para o estágio real da cadeia brasileira, não para o estágio atual da indústria chinesa. Um instrumento pensado apenas para habilitar produto engenheirado chega antes da colheita e do tratamento; a ordem inversa — pesquisa, manejo e organização produtiva primeiro, adensamento industrial em seguida — é mais lenta, mas encontra lastro nos documentos.
+A primeira é desenhar o decreto para o estágio real da cadeia brasileira, não para o estágio atual da indústria chinesa. Um instrumento pensado apenas para habilitar produto engenheirado chega antes da colheita, da formação e do tratamento; a ordem inversa — pesquisa, formação técnica, manejo e organização produtiva primeiro, adensamento industrial em seguida — é mais lenta, mas encontra lastro nos documentos.
 
-A segunda é enfrentar explicitamente os três entraves administrativos já reconhecidos em audiência pública (Câmara dos Deputados, Audiência Pública nº 80452, transcrição): definir um rito com prazo para manifestação conjunta dos quatro ministérios, concluir a reorganização interna do SFB após o Decreto nº 10.827/2021 e estabelecer um ponto único de tramitação no MAPA.
+A segunda é enfrentar explicitamente os **quatro entraves administrativos** enumerados na audiência pública de 16 de dezembro de 2025 (Câmara dos Deputados, Audiência Pública nº 80452, 16 dez. 2025, transcrição): definir um rito com prazo para manifestação conjunta dos quatro Ministérios, concluir a reorganização interna do SFB após o Decreto nº 10.827/2021, assegurar retorno formal consolidado entre os órgãos envolvidos e eliminar o barramento administrativo no fluxo do MAPA e dos demais Ministérios — incorporando o diálogo educacional e ambiental à governança da cadeia.
 
-A terceira é medir antes de prometer. Este acervo reúne dezenas de registros sobre o trâmite político-administrativo, mas nenhum levantamento sistemático sobre produtividade da cadeia brasileira, custo de colheita no Brasil, número de unidades de tratamento em operação ou volume de biomassa residual aproveitada. Quem for legislar em 2027 precisa desses números.
+A terceira é condicionar o fomento produtivo a critérios claros de composição, segurança sanitária, conformidade regulatória, desempenho ambiental e destinação final de resíduos em articulação com a PNRS (Lei nº 12.305/2010). Isso impede que recursos públicos financiem falsas soluções ecológicas — como o *bamboo ware* à base de resinas sintéticas não conformes — sem obstruir as alternativas genuínas de biomateriais e fibras investigadas na gaveta [Bambu, plástico e biomateriais](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/bambu-plastico/estado-da-arte-bambu-plastico-unificado-r1/).
+
+A quarta é medir antes de prometer. Este acervo reúne dezenas de registros sobre o trâmite político-administrativo, mas nenhum levantamento sistemático sobre produtividade da cadeia brasileira, custo de colheita no Brasil, número de unidades de tratamento em operação ou volume de biomassa residual aproveitada. Quem for legislar em 2027 precisa desses números.
 
 ## O que estes documentos juntos revelam
 
-A leitura mais contundente que o corpus autoriza não é apenas que o decreto tarda. Todos os marcos documentados neste recorte apontam na mesma direção — pedido de urgência em 2023, nota técnica aprovando a redação em 2024, prazo prometido em 2024, missão internacional em 2025, articulação retomada em 2026 — e nenhum deles é a publicação do decreto. Nas fontes oficiais aqui examinadas até junho de 2026, o decreto segue como item de pauta, sem registro de publicação.
+A leitura mais contundente que o corpus autoriza não é apenas que o decreto tarda. Todos os marcos documentados neste recorte apontam na mesma direção — pedido de urgência em 2023, nota técnica aprovando a redação em 2024, prazo prometido em 2024, missão internacional em 2025, audiência pública em dezembro de 2025, articulação retomada em 2026 — e nenhum deles é a publicação do decreto. Nas fontes oficiais aqui examinadas até junho de 2026, o decreto segue como item de pauta, sem registro de publicação.
 
-Isso desloca o diagnóstico e mostra quem pode agir. Nos documentos consultados, não faltou demanda do setor, reiterada em sucessivas reuniões, nem faltou texto aprovado por parecer técnico no MAPA. O que falta é um mecanismo institucional capaz de produzir decisão interministerial — e mecanismo de governança se cria por norma, tarefa ao alcance do Legislativo.
+Isso desloca o diagnóstico e mostra quem pode agir. Nos documentos consultados, não faltou demanda do setor, reiterada em sucessivas reuniões, nem faltou minuta com parecer técnico no MAPA. O que falta é um mecanismo institucional capaz de produzir decisão interministerial com retorno formal consolidado, articulado à educação profissional, à conformidade sanitária e à responsabilidade ambiental — e mecanismo de governança se cria por norma, tarefa ao alcance do Legislativo.
 
 ## Glossário
 
 - **Bambu engenheirado.** Material obtido por colagem, prensagem ou impregnação de lâminas ou fibras de bambu para uso estrutural ou industrial, distinto do colmo inteiro ou rolado.
+- ***Bamboo ware*.** Utensílios e artigos plásticos de contato alimentar fabricados com resina sintética (frequentemente melamina-formaldeído) misturada a pó de bambu; não se confunde com bambu maciço nem com biomateriais sem resina sintética.
 - **CAF (Chinese Academy of Forestry).** Academia chinesa de pesquisa florestal; no memorando bilateral de 2011, figura como instituição executora do lado chinês (APROBAMBU, 2020, p. 9).
+- **Cátedra do Bambu.** Proposta de articulação entre ensino superior, pesquisa, extensão e formação técnica para a cadeia do bambu; pela LDB (art. 53, II), depende de decisão universitária, não de decreto federal.
 - **CSFN (Câmara Setorial de Fibras Naturais).** Colegiado consultivo do MAPA que reúne entidades do setor e órgãos públicos; suas atas recebem o nome de memórias e são numeradas por reunião ordinária (RO).
 - **Decreto regulamentador.** Ato do Poder Executivo que detalha competências, procedimentos e instrumentos de uma lei, sem passar pelo Congresso; nas fontes examinadas até junho de 2026, segue sem registro de publicação para a Lei nº 12.484/2011.
 - **INBAR (International Bamboo and Rattan Organisation).** Organismo internacional dedicado ao bambu e ao ratan, sediado na China.
 - **PNMCB (Política Nacional de Incentivo ao Manejo Sustentado e ao Cultivo do Bambu).** Política nacional instituída pela Lei nº 12.484, de 8 de setembro de 2011.
+- **PNRS (Política Nacional de Resíduos Sólidos).** Marco legal instituído pela Lei nº 12.305, de 2 de agosto de 2010, que estabelece princípios, responsabilidade dos geradores e destinação ambientalmente adequada de resíduos sólidos e líquidos cujo lançamento seja inviável (art. 3º, XVI).
 - **Ratan.** Fibra de palmeira trepadora do gênero *Calamus*, usada em mobiliário e tratada junto ao bambu nos organismos internacionais do setor.
-- **SFB (Serviço Florestal Brasileiro).** Órgão cuja competência foi movida pelo Decreto nº 10.827/2021, gerando, segundo o MAPA, reorganização interna que afeta o trâmite do decreto (Câmara dos Deputados, Audiência Pública nº 80452, transcrição).
+- **SFB (Serviço Florestal Brasileiro).** Órgão cuja transferência recente de competência, vinculada ao Decreto nº 10.827/2021, foi apontada pelo presidente da Audiência Pública nº 80452 (Deputado Giovani Cherini) como um dos quatro entraves administrativos à regulamentação, por gerar reorganização interna (Câmara dos Deputados, Audiência Pública nº 80452, 16 dez. 2025, transcrição).
 - **UF / PF.** Resinas de ureia-formaldeído e fenol-formaldeído, adesivos usados na prensagem de lâminas e partículas de bambu em painéis ([INBAR, 1996, v. 3, p. 153](https://hdl.handle.net/10625/35933)).
 - ***Phyllostachys pubescens*.** Espécie conhecida como moso, predominante na indústria chinesa de painéis descrita nos proceedings ([INBAR, 1996, v. 3, p. 161](https://hdl.handle.net/10625/35933)).
 
 ## Bibliografia (ABNT NBR 6023:2018)
 
-Todas as obras listadas abaixo estão custodiadas no acervo; os registros integrais de custódia, páginas conferidas e identificadores criptográficos constam em `docs/analyses/regulamentacao-lei-bambu/UNIDADES_POLITICA.json`.
+Todas as obras do núcleo documental desta frente estão custodiadas no acervo; os registros integrais de custódia, páginas conferidas e identificadores criptográficos constam em `docs/analyses/regulamentacao-lei-bambu/UNIDADES_POLITICA.json`.
 
 ### Memórias da Câmara Setorial de Fibras Naturais (MAPA)
 
@@ -245,9 +272,12 @@ Todas as obras listadas abaixo estão custodiadas no acervo; os registros integr
 - BRASIL. Ministério da Agricultura e Pecuária. Coordenação-Geral de Apoio às Câmaras Setoriais e Temáticas. **Memória da 43ª Reunião Ordinária da Câmara Setorial de Fibras Naturais**. Brasília, 5 nov. 2025. 5 p. (Página consultada no PDF: 3).
 - BRASIL. Ministério da Agricultura e Pecuária. Coordenação-Geral de Apoio às Câmaras Setoriais e Temáticas. **Memória da 45ª Reunião Ordinária da Câmara Setorial de Fibras Naturais**. Brasília, 3 jun. 2026. 7 p. (Páginas consultadas no PDF: 6, 7).
 
-### Câmara dos Deputados
+### Câmara dos Deputados e legislação citada
 
-- BRASIL. Câmara dos Deputados. **Audiência pública nº 80452**: regulamentação da Lei nº 12.484/2011. Brasília. Transcrição integral não paginada (âncora por trecho literal).
+- BRASIL. Câmara dos Deputados. Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural. **Audiência Pública Extraordinária nº 80452**: regulamentação da Lei nº 12.484/2011. Brasília, 16 dez. 2025. Transcrição integral não paginada (âncora por trecho literal).
+- BRASIL. **Lei nº 9.394, de 20 de dezembro de 1996**. Estabelece as diretrizes e bases da educação nacional (LDB), art. 53, II.
+- BRASIL. **Lei nº 12.305, de 2 de agosto de 2010**. Institui a Política Nacional de Resíduos Sólidos (PNRS), art. 3º, XVI.
+- BRASIL. **Lei nº 12.484, de 8 de setembro de 2011**. Institui a Política Nacional de Incentivo ao Manejo Sustentado e ao Cultivo do Bambu (PNMCB).
 - CHERINI, Giovani. **Projeto de Lei nº 4.248, de 2023**: institui o Dia Nacional do Bambu e das Fibras Naturais. Brasília: Câmara dos Deputados, 31 ago. 2023. 3 p. (Páginas consultadas no PDF: 1, 2).
 
 ### Documentos de entidade setorial
@@ -264,14 +294,17 @@ Todas as obras listadas abaixo estão custodiadas no acervo; os registros integr
 
 *Nota de direitos autorais (INBAR/IDRC):* o repositório do IDRC declara que o IDRC é titular dos direitos autorais dos quatro volumes ("all rights reserved"). O acesso aberto para leitura não equivale a licença de republicação, e nenhum trecho dessas obras pode ser reproduzido em edição sem autorização.
 
-### Revisão acadêmica sobre recursos e utilização na China
+### Revisão acadêmica e autoridades regulatórias citadas
 
+- BUNDESINSTITUT FÜR RISIKOBEWERTUNG (BfR). **Questions and answers on tableware and kitchen utensils made of melamine-formaldehyde resin (MFR)**. Berlin, 2026. Disponível em: [bfr.bund.de](https://www.bfr.bund.de/en/service/frequently-asked-questions/topic/questions-and-answers-on-tableware-and-kitchen-utensils-made-of-melamine-formaldehyde-resin/).
+- COMISSÃO EUROPEIA. EU Agri-Food Fraud Network. **EU coordinated action: Bamboo-zling (plastic food contact materials containing bamboo)**. Brussels, 2022. Disponível em: [food.ec.europa.eu](https://food.ec.europa.eu/food-safety/eu-agri-food-fraud-network/eu-coordinated-actions/bamboo-zling_en).
 - DLAMINI, Lindeka C.; FAKUDZE, Sandile; MAKOMBE, Gerly G.; MUSE, Saad; ZHU, Jiangang. Bamboo as a valuable resource and its utilization in historical and modern-day China. **BioResources**, v. 17, n. 1, p. 1926–1938, 2022. DOI: [10.15376/biores.17.1.Dlamini](https://doi.org/10.15376/biores.17.1.Dlamini). (Páginas consultadas no PDF: 1, 2, 3).
 
 ### Sínteses homologadas correlatas no Acervo
 
-- TAKWARA, Fabio. **Cooperação Brasil–China: o que a evidência sustenta, o que não foi medido, o que o acesso não deixa ver**. Acervo Soberania Tecnológica. Disponível em: [Cooperação Brasil–China](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/cooperacao-brasil-china/estado-da-arte-em-prosa/).
+- TAKWARA, Fabio. **Bambu preservado: a história de um problema ambiental que atravessa gerações**. Acervo Soberania Tecnológica. Disponível em: [Bambu preservado (Passivo Ambiental)](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/bambu-passivo-ambiental/LEITURA_estado-da-arte-passivo-ambiental/).
 - TAKWARA, Fabio. **Bambu, plástico e biomateriais: estado da arte unificado R3**. Acervo Soberania Tecnológica. Disponível em: [Bambu, plástico e biomateriais](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/bambu-plastico/estado-da-arte-bambu-plastico-unificado-r1/).
+- TAKWARA, Fabio. **Cooperação Brasil–China: o que a evidência sustenta, o que não foi medido, o que o acesso não deixa ver**. Acervo Soberania Tecnológica. Disponível em: [Cooperação Brasil–China](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/cooperacao-brasil-china/estado-da-arte-em-prosa/).
 
 ## Lacunas de referência declaradas
 
@@ -281,3 +314,4 @@ Todas as obras listadas abaixo estão custodiadas no acervo; os registros integr
 - **43ª Reunião Ordinária (segunda via):** o arquivo complementar da 43ª RO chegou corrompido (0 byte) no lote custodiado; o relato da missão foi lido na memória principal da reunião (`2025__43a-ro__memoria.pdf`), permanecendo a segunda via pendente.
 - **Memórias 37ª, 39ª e 41ª:** custodiadas e consultadas por varredura, sem achado que altere a narrativa deste recorte.
 - **Proposições da frente parlamentar:** não foi localizada, entre as proposições examinadas neste acervo, iniciativa da frente que crie instrumento, verba ou programa; a ausência refere-se estritamente ao corpus examinado.
+- **Frente Educação e Cátedra:** o estudo de referência sobre a Cátedra do Bambu e a oferta formativa (`docs/analyses/educacao-catedra/estado-da-arte-em-prosa.md`) permanece em revisão documental; por isso a Cátedra é tratada aqui estritamente como proposta formativa, sem presunção de homologação daquela frente.
