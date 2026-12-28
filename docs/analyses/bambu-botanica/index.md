@@ -42,3 +42,10 @@ Não fica aqui: o **dano** e patologias por ataque biológico (`bambu-fitossanid
 14. [ficha-chen-2022-rapid-growth-moso-bamboo.md](ficha-chen-2022-rapid-growth-moso-bamboo.md) — `em-revisao-documental` (JATS XML integral NCBI PMC9516176 custodiado no Drive pessoal; `114,5 cm/dia`).
 15. [ficha-dalagnol-2018-life-cycle-bamboo-fire.md](ficha-dalagnol-2018-life-cycle-bamboo-fire.md) — `em-revisao-documental` (PDF integral custodiado no Drive pessoal; `155.159 km²`, associação bambu–humano–fogo).
 16. [ficha-zheng-2020-bamboo-flowering-cycle.md](ficha-zheng-2020-bamboo-flowering-cycle.md) — `em-revisao-documental` (PDF integral custodiado no Drive pessoal; `>630` eventos, `85` espécies).
+
+### Fichas científicas no Método R4 (`ACERVO_FICHA_R1`) — Lote 3 (5 fichas novas, custodiadas em 2026-12-28)
+17. [ficha-londono-1989-guadua-angustifolia-var-bicolor.md](ficha-londono-1989-guadua-angustifolia-var-bicolor.md) — `em-revisao-documental` (PDF integral custodiado no Drive pessoal; descrição original de *G. angustifolia* var. *bicolor*).
+18. [ficha-madhushan-2023-bamboo-sustainable-construction.md](ficha-madhushan-2023-bamboo-sustainable-construction.md) — `em-revisao-documental` (PDF integral custodiado no Drive pessoal; revisão estrutural e de durabilidade; corrige DOI `su151411137`).
+19. [ficha-unep-globalabc-2023-building-materials-climate.md](ficha-unep-globalabc-2023-building-materials-climate.md) — `em-revisao-documental` (PDF integral oficial ONU custodiado no Drive pessoal; Seção 4.3 Bambu e alerta sobre tratamentos químicos).
+20. [ficha-ma-2024-bamboo-shoots-review-foods.md](ficha-ma-2024-bamboo-shoots-review-foods.md) — `em-revisao-documental` (JATS XML integral NCBI PMC11592693 custodiado no Drive pessoal; brotos de bambu e glicosídeos cianogênicos).
+21. [ficha-ma-2025-li-boat-shaped-houses-hainan.md](ficha-ma-2025-li-boat-shaped-houses-hainan.md) — `em-revisao-documental` (PDF integral preprint CC BY 4.0 custodiado no Drive pessoal; casas Li de Hainan e desempenho térmico).
