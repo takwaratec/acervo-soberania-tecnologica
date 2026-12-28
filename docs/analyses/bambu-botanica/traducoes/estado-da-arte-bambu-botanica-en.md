@@ -1,6 +1,7 @@
 ---
 tipo_documental: estado-da-arte
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
+homologado_por: "Fabio Takwara (ato soberano expresso em 2026-12-28)"
 homologacao_automatica: false
 idioma: en
 traducao_de: "docs/analyses/bambu-botanica/estado-da-arte-bambu-botanica.md"
@@ -19,7 +20,7 @@ frente: BAMBU-BOTANICA
 recorte: "full English translation of the homologated Portuguese state-of-the-art review (v5, SHA-256 3bf8657b...), anchored exclusively in the 20 homologated full-text MTCC reading notes custodied in personal Drive, with pending documentary items (Srivastava et al. 2019 and 5 deferred historical/taxonomic references) separated"
 natureza_declarada: "interpretive synthesis restricted to the 20 homologated full-text reading notes; pending documentary items, authorial interpretations, and gaps remain declared separately"
 tecnologia_propria: "none: this state-of-the-art review does not propose any system, component, or proprietary experimental protocol"
-declaracao_ia: "English translation assisted by AI from the homologated Portuguese edition (SHA-256 3bf8657b...) under human editorial direction; source selection, thesis, review, and documentary homologation belong to Fabio Takwara"
+declaracao_ia: "English translation assisted by AI from the homologated Portuguese edition (SHA-256 3bf8657b...) under human editorial direction; homologated by express sovereign act of Fabio Takwara on 2026-12-28 (ATA_DE_HOMOLOGACAO_20261228.md)"
 ---
 
 # Bamboo, the Grass That Turned into Metal
