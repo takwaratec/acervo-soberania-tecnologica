@@ -9,6 +9,7 @@ Antes de executar qualquer tarefa, leia nesta ordem:
 3. `GOVERNANCA_VERSION.yaml` (versão instalada da governança);
 4. `REPOSITORY_PROFILE.yaml` (perfil e módulos aplicáveis);
 5. `GOVERNANCA_DOCUMENTAL.md` (taxonomia de estados documentais).
+6. Para produção ou revisão textual, o [Manual de Redação Takwara vigente na main](https://github.com/takwaratec/TakwaraTec-Laboratorio-Editorial/blob/main/ops/command-center/metodo/MANUAL_REDACAO_TAKWARA_R4_MINUTA_R1.md), antes da ação pertinente. Consultar a versão canônica na `main` antes de produzir, revisar ou adaptar textos; não fixar número de revisão nem utilizar cópias anteriores como autoridade. A consulta não cria novo gate, não reabre trabalho válido e não substitui a Constituição R4, o rigor científico ou as competências de cada frente.
 
 ## Abrir uma frente
 
