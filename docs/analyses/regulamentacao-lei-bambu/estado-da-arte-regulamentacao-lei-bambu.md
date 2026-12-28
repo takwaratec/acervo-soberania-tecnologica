@@ -1,303 +1,285 @@
 ---
 tipo_documental: estado-da-arte
-titulo: "A odisseia da regulamentação da Lei do Bambu: o que os documentos oficiais registram, e o que não registram"
+estado_documental: homologado-documentalmente
+estado_anterior: em-revisao-documental
+homologacao_automatica: false
+homologado_por: "Fabio Takwara (ato soberano expresso em 2026-12-28 — TakwaraTec-Acervo-Web#37#issuecomment-8167116131)"
+edicao_publica: "edição de leitura saneada (E01–E02, B01–B07) sob o Manual de Redação Takwara R1.3, ancorada em 14 fontes e 72 registros de UNIDADES_POLITICA.json"
+editoria: "A Política"
+vinheta: "Regulamentação"
+autoria_publica: Fabio Takwara
+titulo: "A odisseia da regulamentação da Lei do Bambu"
+subtitulo: "O que os documentos oficiais registram e o que ainda não esclarecem"
+markdown_integral: "https://github.com/takwaratec/acervo-soberania-tecnologica/blob/main/docs/analyses/regulamentacao-lei-bambu/estado-da-arte-regulamentacao-lei-bambu.md"
 gaveta: regulamentacao-lei-bambu
 frente: BAMBU-POLITICA
 ano: 2026
-versao: 1
-data_revisao: 2026-12-07
-estado_documental: em-revisao-documental
+versao: 2
+data_revisao: 2026-12-28
 responsavel_curadoria: Fabio Takwara
-escopo: "regulamentação da Lei nº 12.484/2011 (PNMCB) — trâmite em atas da Câmara Setorial de Fibras Naturais do MAPA, proposições legislativas, documentos de entidade setorial e a base industrial do bambu na China (proceedings INBAR 1996 e revisão Dlamini 2022)"
+escopo: "regulamentação da Lei nº 12.484/2011 (PNMCB) — trâmite em atas da Câmara Setorial de Fibras Naturais do MAPA (2023–2026), proposições legislativas, audiência pública, documentos de entidade setorial e base industrial do bambu na China (proceedings INBAR 1996 e revisão Dlamini et al. 2022)"
 fontes_no_eixo_politica: 10
 fontes_no_eixo_brasil_china: 5
 afirmacoes_ancoradas: 72
 fontes_ancoradas: 14
-escopo_head_auditado: "v1 — primeira versão; 36 unidades conferidas por script contra o binário custodiado"
-publico_alvo: leitor brasileiro; parlamentares eleitos em 2026, suas assessorias e órgãos de controle
+registro_conferencia: "docs/analyses/regulamentacao-lei-bambu/UNIDADES_POLITICA.json"
+publico_alvo: "leitor brasileiro; parlamentares eleitos em 2026, suas assessorias e órgãos de controle"
 politica_de_unidades: "valor original com a conversão brasileira ao lado quando há taxa; valores monetários como a fonte os declara"
 politica_de_controversia: "somente o demonstrado; divergência interna de fonte não entra no texto"
-declaracao_ia: "produção assistida por inteligência artificial; cada afirmação foi ancorada em documento custodiado com sha256 e conferida por script contra o binário"
+natureza_declarada: "síntese interpretativa restrita ao corpus custodiado no recorte 2011–2026; interpretações autorais, hipóteses e lacunas permanecem declaradas no corpo do texto"
+tecnologia_propria: "nenhuma: o estado da arte não propõe sistema, componente nem protocolo experimental próprio"
+declaracao_ia: "produção assistida por inteligência artificial sob direção editorial humana; cada afirmação foi ancorada em documento custodiado no acervo e registrada em UNIDADES_POLITICA.json; revisão editorial, conferência e homologação documental são de Fabio Takwara"
 ---
 
-# A odisseia da regulamentação da Lei do Bambu: o que os documentos oficiais registram, e o que não registram
+# A odisseia da regulamentação da Lei do Bambu
 
-> **Nota de leitura.** Este documento tem três partes. A **Parte I** é um texto corrido sobre uma única pergunta: por que a Lei nº 12.484/2011, que instituiu a Política Nacional de Incentivo ao Manejo Sustentado e ao Cultivo do Bambu, está até hoje sem o decreto que a regulamenta. A **Parte II** é um glossário de termos que o leitor vai encontrar nos documentos. A **Parte III** é a bibliografia em ABNT, com a marca de custódia de cada entrada.
+*O que os documentos oficiais registram e o que ainda não esclarecem.*
+
+*A Política · Regulamentação* — por **Fabio Takwara**.
+
+[Edição integral em Markdown](https://github.com/takwaratec/acervo-soberania-tecnologica/blob/main/docs/analyses/regulamentacao-lei-bambu/estado-da-arte-regulamentacao-lei-bambu.md), disponível para leitura, pesquisa e uso em ferramentas de inteligência artificial.
+
+> **Nota de leitura.** Este texto investiga uma pergunta direta: por que a Lei nº 12.484/2011, que instituiu a Política Nacional de Incentivo ao Manejo Sustentado e ao Cultivo do Bambu, permanece sem registro de decreto regulamentador nos documentos oficiais reunidos neste acervo até junho de 2026. Ao final, traz um glossário de termos recorrentes nos documentos e a bibliografia em ABNT.
 >
-> **Convenção de página.** Toda referência `(p. N)` aponta a **página do arquivo PDF** custodiado, não a página impressa no documento. Onde as duas divergem, a do PDF prevalece, porque é a que qualquer leitor consegue conferir no arquivo. No volume 3 dos proceedings, por exemplo, a página impressa 140 fica na página 150 do PDF, e a diferença é constante de dez páginas.
->
-> Todo número e toda citação vêm de documento que está custodiado, com o resumo criptográfico do arquivo (o *sha256*) declarado na Parte III, e a página onde o trecho foi lido. Onde o documento não diz, o texto diz que não diz. Isso vale especialmente para uma pergunta que qualquer leitor fará: **onde estão as fontes que descrevem a organização chinesa do bambu**. Parte delas entrou neste acervo durante a redação, e o texto registra o que passou a ser demonstrável e o que continuou fora de alcance.
->
-> Uma seção tem estatuto diferente das demais e o declara em voz alta: a **provocação** sobre a distância entre a organização setorial chinesa e a brasileira. Ela é **hipótese declarada**, não resultado de medição.
+> Toda indicação de página `(p. N)` aponta a página do arquivo PDF consultado no acervo, não a numeração impressa quando ambas divergem — caso do volume 3 dos proceedings do INBAR (1996), cuja paginação do PDF soma dez páginas à numeração impressa. Onde os documentos não dizem, o texto declara que não dizem. A seção dedicada à distância entre a organização setorial chinesa e a brasileira tem estatuto próprio e o declara desde a abertura: é hipótese autoral, não resultado de medição.
 
-# PARTE I. A lei que existe e o decreto que não veio
+## A lei de 2011 e o que regulamentar quer dizer
 
-## A lei de 2011 e o que "regulamentar" quer dizer
+Em 8 de setembro de 2011, o Brasil editou a Lei nº 12.484, que instituiu a Política Nacional de Incentivo ao Manejo Sustentado e ao Cultivo do Bambu, conhecida pela sigla PNMCB. Uma política nacional inscrita em lei enuncia diretrizes e precisa de um decreto que defina quem faz o quê, com qual instrumento e com qual recurso; sem esse decreto, a política tem porta e não tem corredor.
 
-Em 8 de setembro de 2011, o Brasil editou a Lei nº 12.484, que instituiu a Política Nacional de Incentivo ao Manejo Sustentado e ao Cultivo do Bambu, conhecida pela sigla PNMCB. Uma política nacional inscrita em lei enuncia diretrizes e precisa de um decreto que diga quem faz o quê, com que instrumento e com que dinheiro; sem esse decreto, a política tem porta e não tem corredor.
+A distinção importa porque boa parte da discussão pública sobre o bambu brasileiro trata do que a política *poderia* fazer. O que os documentos oficiais reunidos neste recorte (2011–2026) registram é outra coisa: uma sequência de etapas iniciadas ou anunciadas, sem registro de publicação do decreto regulamentador.
 
-A distinção importa porque a maior parte da discussão pública sobre o bambu brasileiro trata do que a política *poderia* fazer. O que os documentos oficiais registram é outra coisa: uma fila de etapas concluídas, cada uma seguida de uma etapa que não fecha.
+## 2023: a frente é relançada e o decreto é pedido em caráter de urgência
 
-## 2023: a frente é relançada, e o decreto é pedido em caráter de urgência
+Em 30 de agosto de 2023, a Frente Parlamentar do Bambu e das Fibras Naturais foi relançada na Câmara dos Deputados (MAPA/CSFN, 36ª RO, 2023, p. 3). Duas sessões depois, em 1º de novembro de 2023, a Câmara Setorial de Fibras Naturais do Ministério da Agricultura e Pecuária abriu a pauta chamando de volta o projeto de regulamentação da Lei nº 12.484/2011 (MAPA/CSFN, 36ª RO, 2023, p. 2).
 
-Em 30 de agosto de 2023 a Frente Parlamentar do Bambu e das Fibras Naturais foi relançada na Câmara dos Deputados `CSFN-36RO` (p. 3). Duas sessões depois, em 1º de novembro de 2023, a Câmara Setorial de Fibras Naturais do Ministério da Agricultura e Pecuária abriu pauta chamando de volta o projeto de regulamentação da Lei 12.484/2011 `CSFN-36RO` (p. 2).
+A fala que abriu o item foi de uma professora da Universidade Estadual de Goiás, com pedido direto para retomar, em caráter de urgência, a elaboração do decreto que regulamentará a lei (MAPA/CSFN, 36ª RO, 2023, p. 3). Ela justificou a urgência com uma frase que serve de chave para o que vem depois: esse passo é fundamental para avançar nas demais pautas do setor.
 
-A fala que abriu o item foi de uma professora da Universidade Estadual de Goiás, e o pedido foi direto: que se retome, **em caráter de urgência**, o processo de elaboração do decreto que regulamentará a lei `CSFN-36RO` (p. 3). Ela justificou a urgência com uma frase que serve de chave para tudo o que vem depois: esse passo é fundamental para que se possa avançar nas demais pautas do setor.
+O registro mostra também o alcance modesto da cooperação internacional naquele momento. A mesma professora informou não ter conseguido patrocínio para participar de um evento internacional do INBAR em Pequim e considerou o Brasil bem representado porque o presidente da Câmara Setorial estaria presente (MAPA/CSFN, 36ª RO, 2023, p. 3). Na prática, a ponte com o principal organismo internacional do setor dependia de uma única pessoa.
 
-O registro mostra ainda o tamanho do que havia, naquele mês, do lado da cooperação internacional. A mesma professora informou não haver conseguido patrocínio para participar de um evento internacional do INBAR em Beijing, e considerou o Brasil bem representado porque o presidente da Câmara Setorial estaria presente `CSFN-36RO` (p. 3). Traduzindo: a ponte com o principal organismo internacional do setor existia com uma pessoa.
+Nos encaminhamentos da mesma ata consta um ofício enviado ao MAPA em 24 de outubro de 2023 sobre a elaboração do decreto, vinculado ao processo `21000.059286/2020-61` (MAPA/CSFN, 36ª RO, 2023, p. 6).
 
-A ata de 1º de novembro lista, na coluna de encaminhamentos, um ofício enviado ao MAPA em 24 de outubro de 2023 sobre o processo de elaboração do decreto, com o número de processo `21000.059286/2020-61` `CSFN-36RO` (p. 6).
+## A China como parceira declarada e a mudança de tom
 
-## Antes disso: a China já era parceira declarada, e isso mudou o tom do pedido
+Entre 2023 e 2025, o vocabulário das atas muda, e a mudança está documentada. Na memória da 40ª reunião ordinária da Câmara Setorial, em 2025, o presidente do colegiado relatou que a China demonstrou interesse em colaboração, tendo em vista seu vasto acervo de estudos e patentes na área, e que o país já concorda com a quebra de patentes e o compartilhamento de pesquisas no setor (MAPA/CSFN, 40ª RO, 2025, p. 2).
 
-Vale recuar um pouco, porque o vocabulário muda entre 2023 e 2025 e a mudança tem fonte. Na reunião de 2025 cujo número de ordem a ata não fixa com clareza, o presidente da Câmara Setorial relatou que **a China demonstrou interesse em colaboração, tendo em vista seu vasto acervo de estudos e patentes na área**, e que o país **já concorda com a quebra de patentes e o compartilhamento de pesquisas** no setor `CSFN-40RO` (p. 2).
+Essa declaração registrada em ata não demonstra dispensa geral de licenciamento nem acordo formal já assinado; registra apenas o relato feito ao colegiado. Ainda assim, como leitura autoral do que consta no documento, quando o parceiro internacional sinaliza disposição para compartilhar pesquisa, a urgência do decreto ganha outro sentido: deixa de ser apenas regular para organizar o setor e passa a ser regular para ter base institucional capaz de absorver eventual cooperação. Nenhum documento do acervo enuncia essa passagem diretamente; ela entra aqui como interpretação do que está registrado, não como intenção atribuída a terceiros.
 
-Essas duas frases fazem um trabalho silencioso no debate. Se o parceiro internacional sinaliza que compartilha pesquisa e não exige licença, a urgência do decreto muda de natureza: ela deixa de ser "regular para proteger o setor" e passa a ser "regular para poder receber o que já nos oferecem". Nenhum documento do acervo declara essa passagem, e eu a apresento como leitura do que está escrito, não como intenção atribuída a alguém.
+## 2024: a redação é aprovada e o decreto não sai
 
-## 2024: a redação é aprovada, e o decreto não sai
+Em 4 de julho de 2024, o tema retorna como item 9 da pauta (MAPA/CSFN, 38ª RO, 2024, p. 1). O representante da ABRAFIBRAS retomou o histórico das tratativas, e o coordenador-geral das câmaras do MAPA apresentou o prognóstico e o obstáculo.
 
-Em 4 de julho de 2024 o assunto volta como item 9 da pauta `CSFN-38RO` (p. 1). O representante da ABRAFIBRAS fez o histórico das tratativas. O coordenador-geral das câmaras do MAPA respondeu com prognóstico e com o motivo:
+Segundo o relato em ata, o processo retomado no ano anterior tramitou por vários setores e, no Setor Florestal do MAPA, uma servidora emitiu nota técnica aprovando a redação do decreto. Ainda assim, o tema seguia com dificuldades burocráticas a sanar por ser transversal a outros ministérios, como o SFB/MMA. O coordenador comprometeu-se a despachar a demanda para conclusão até 30 de julho de 2024 (MAPA/CSFN, 38ª RO, 2024, p. 3).
 
-o processo, retomado no ano anterior, tramitou por vários setores, e no Setor Florestal do MAPA uma servidora fez **Nota Técnica aprovando a redação do decreto**. Ainda assim, o assunto está com dificuldades burocráticas a sanar, **porque é transversal a alguns ministérios, como o SFB/MMA**. O coordenador comprometeu-se a despachar a demanda para conclusão **até 30 de julho de 2024** `CSFN-38RO` (p. 3).
+Esse parágrafo concentra o núcleo do impasse documentado: em meados de 2024 não faltava texto. Havia redação aprovada por parecer técnico dentro do ministério que coordena a Câmara Setorial. Faltava a manifestação dos demais ministérios, descrita no registro como entrave burocrático. A ata não informa se o prazo de 30 de julho foi cumprido; registra a promessa, não o cumprimento.
 
-O que esse parágrafo registra é preciso e é o coração do problema: no meio de 2024 não faltava texto. Havia texto aprovado por parecer técnico dentro do ministério que coordena a política. Faltava a manifestação dos outros ministérios, e a palavra usada no registro não é "impasse político", é "burocracia". A ata não diz se o prazo de 30 de julho foi cumprido. O que a ata registra é a promessa, não o cumprimento dela.
+## 2025: o decreto segue como pedido enquanto outro caminho se abre
 
-## 2025: o decreto continua como pedido, enquanto outro caminho se abre
+Na 42ª reunião, em 17 de setembro de 2025, a pauta traz dois itens que descrevem o estado das tratativas sem declarar impasse (MAPA/CSFN, 42ª RO, 2025, p. 1): relações potenciais entre Brasil e China no setor das fibras naturais e ações e propostas acerca do grupo de trabalho da regulamentação.
 
-Na 42ª reunião, em 17 de setembro de 2025, a pauta registra dois itens que descrevem o estado das coisas sem nomear fracasso `CSFN-42RO` (p. 1): "relações potenciais Brasil e China no setor das Fibras Naturais" e "ações e propostas acerca do grupo de trabalho da regulamentação".
+O representante da ABRAFIBRAS propôs que a Câmara encaminhasse ofício pedindo missão técnica à China para conhecer tecnologias de uso do bambu e do ratan, especialmente na produção de bioplásticos, iniciativa que poderia envolver de dez a quinze lideranças do setor. No mesmo item, defendeu a regulamentação da lei por decreto (MAPA/CSFN, 42ª RO, 2025, p. 2).
 
-O representante da ABRAFIBRAS propôs que a Câmara encaminhasse ofício pedindo **missão técnica à China**, para conhecer tecnologias de uso do bambu e do ratan, "especialmente na produção de bioplásticos"; a iniciativa, disse, poderia envolver dez a quinze lideranças do setor. E, no mesmo item, defendeu **a regulamentação da lei por decreto** `CSFN-42RO` (p. 2).
+Há aqui uma escolha de instrumento que merece atenção. O setor pede decreto, não projeto de lei. Decreto é ato do Executivo e não passa pelo Congresso. Pedir decreto é pedir que o Executivo se mova; por isso, a frente parlamentar sozinha pode pressionar, mas não regulamentar.
 
-Há aqui uma escolha de instrumento que merece ser lida devagar. O setor pede decreto, não projeto de lei. Decreto é ato do Executivo e não passa pelo Congresso. Pedir decreto é pedir que o Executivo se mova, e é por isso que a frente parlamentar sozinha não resolve o que pede, porque pode pressionar e não pode regulamentar.
+## A missão à China: o que ela foi e o que ela registrou
 
-## A missão à China: o que ela foi e o que ela mediu
+A missão ocorreu, e seu relatório foi recebido na 43ª reunião, em 5 de novembro de 2025 (MAPA/CSFN, 43ª RO, 2025, p. 3). Os números registrados em ata são estes:
 
-A missão aconteceu, e o relatório foi recebido na 43ª reunião, em 5 de novembro de 2025 `CSFN-43RO` (p. 3). Os números do registro são estes:
+- a delegação reuniu 25 brasileiros ligados à cadeia produtiva do bambu;
+- foi realizada com o apoio do governo chinês e da Frente Parlamentar do Bambu;
+- incluiu 11 visitas técnicas e 16 aulas teóricas, além de deslocamentos internos e observações do uso do bambu em diferentes regiões;
+- teve como evento central o Seminário Internacional de Inovação Tecnológica "Substituir o Plástico por Bambu", no qual a China demonstrou, segundo o relato, avançado nível tecnológico e industrial, desde produtos de consumo até materiais engenheirados.
 
-- a delegação teve **25 brasileiros** ligados à cadeia produtiva do bambu;
-- foi realizada **com o apoio do governo chinês e da Frente Parlamentar do Bambu**;
-- incluiu **11 visitas técnicas** e **16 aulas teóricas**, além de deslocamentos internos e observações do uso do bambu em diferentes regiões;
-- o evento central foi o Seminário Internacional de Inovação Tecnológica "Substituir o Plástico por Bambu", no qual a China demonstrou, segundo o relato, "seu avançado nível tecnológico e industrial no uso do bambu, desde produtos de consumo até materiais engenheirados".
+O mesmo relato registra a recomendação resultante da viagem: criar um Programa Binacional Brasil–China de Inovação em Bambu, articulado com o INBAR, a Embrapa, o Ministério do Desenvolvimento Agrário, a Frente Parlamentar do Bambu e redes brasileiras de pesquisa (MAPA/CSFN, 43ª RO, 2025, p. 3).
 
-O mesmo relato registra a recomendação que saiu da missão: a criação de um **Programa Binacional Brasil–China de Inovação em Bambu**, articulado com o INBAR, a Embrapa, o Ministério do Desenvolvimento Agrário, a Frente Parlamentar do Bambu e redes brasileiras de pesquisa `CSFN-43RO` (p. 3).
+Nota-se a diferença de escala entre a proposta de setembro (dez a quinze lideranças) e a delegação efetiva de novembro (vinte e cinco participantes). A ata registra apoio do governo chinês e da Frente Parlamentar, sem informar custeio nem arranjo financeiro. Mesmo dentro desse limite documental, como leitura política, a composição da delegação e o apoio declarado apontam para uma iniciativa de peso institucional maior que uma visita técnica associativa.
 
-Repare na diferença entre a delegação que se propôs e a que foi. Em setembro, a proposta falava em dez a quinze lideranças. Em novembro, foram vinte e cinco, com apoio declarado do governo do país visitado. Isso não é detalhe, porque uma delegação de vinte e cinco pessoas custeada com apoio do país anfitrião é uma operação de Estado e não uma visita técnica de associação.
+## A colheita registrada em 2017 era manual
 
-## A colheita que a delegação viu em 2017 era manual
+Oito anos antes da missão de 2025, uma viagem de maio de 2017 à China gerou uma apresentação à Câmara Setorial que está custodiada neste acervo (APROBAMBU, 2017, p. 1). O trecho sobre colheita de bambu na China traz três informações concretas:
 
-Oito anos antes da missão oficial, uma viagem de maio de 2017 à China produziu um documento que está custodiado e que descreve o que se viu `APROBAMBU-2017` (p. 1). Nele, o item sobre colheita de bambu na China traz três informações que valem mais que qualquer adjetivo sobre "nível tecnológico":
+- a mão de obra na colheita custava entre R$ 50,00 e R$ 200,00 por dia (APROBAMBU, 2017, p. 10);
+- a produtividade era de 150 colmos por dia, equivalentes a 5 toneladas (APROBAMBU, 2017, p. 10);
+- o regime de trabalho era descrito explicitamente como "Colheita, transporte dos colmos até a estrada, carregamento no caminhão — MANUAL" (APROBAMBU, 2017, p. 10).
 
-- a mão de obra na colheita custava entre R$ 50,00 e R$ 200,00 por dia `APROBAMBU-2017` (p. 10);
-- a produtividade era de **150 colmos por dia, equivalentes a 5 toneladas** `APROBAMBU-2017` (p. 10);
-- e o registro descreve explicitamente o regime: **"Colheita, transporte dos colmos até a estrada, carregamento no caminhão — MANUAL"** `APROBAMBU-2017` (p. 10).
-
-O mesmo documento mostra do outro lado da cadeia uma fábrica de tubos em fibra de bambu `APROBAMBU-2017` (p. 21). Ou seja: o que aquela viagem documentou foi **uma indústria à frente e um campo ainda feito à mão**. Isso não desmerece a China: mostra onde aquele documento situa a diferença entre campo e indústria, e é a informação mais concreta que este acervo oferece a quem precisa decidir por onde começar.
+A mesma apresentação mostra, na outra ponta da cadeia, uma fábrica de tubos em fibra de bambu (APROBAMBU, 2017, p. 21). O que aquela viagem documentou foi uma indústria avançada convivendo com uma etapa de campo ainda manual. Isso não diminui a experiência chinesa; apenas localiza onde aquele documento situa a diferença entre campo e indústria, informação concreta para quem precisa decidir por onde começar.
 
 ## A base formal da cooperação tem quinze anos
 
-A cooperação em bambu entre Brasil e China não começou com a missão de 2025. Um documento de entidade setorial de março de 2020 registra que existe um **Memorando de Entendimento assinado em 2011** entre o Ministério de Ciência, Tecnologia e Inovação do Brasil e o Ministério de Ciência e Tecnologia da República Popular da China para cooperação bilateral em ciência e tecnologia na área de desenvolvimento em bambu `APROBAMBU-2020` (p. 9). O mesmo documento nomeia as instituições executoras: a **Embrapa**, pelo Brasil, e a **CAF — Chinese Academy of Forestry**, pela China `APROBAMBU-2020` (p. 9).
+A cooperação em bambu entre Brasil e China não começou em 2025. Um documento de entidade setorial de 4 de março de 2020 registra um Memorando de Entendimento assinado em 2011 entre o Ministério da Ciência, Tecnologia e Inovação do Brasil e o Ministério da Ciência e Tecnologia da República Popular da China para cooperação bilateral em ciência e tecnologia no desenvolvimento do bambu, tendo como executoras a Embrapa, pelo Brasil, e a CAF (Chinese Academy of Forestry), pela China (APROBAMBU, 2020, p. 9).
 
-Esse mesmo documento, de 4 de março de 2020, é também o registro mais antigo da pauta que este texto persegue: ele apresenta, como assunto da sessão, a **"proposta de criação do grupo de trabalho para regulamentação da política nacional do bambu, conforme Lei 12.484 de 2011"** `APROBAMBU-2020` (p. 1).
+Esse mesmo documento é também o registro mais antigo da pauta de regulamentação neste recorte: traz como assunto da sessão a proposta de criação do grupo de trabalho para regulamentação da política nacional do bambu, conforme a Lei nº 12.484/2011 (APROBAMBU, 2020, p. 1).
 
-Lidos os dois parágrafos em conjunto, o contraste é direto. Em 2011 o Brasil assinou com a China um memorando para desenvolver bambu em ciência e tecnologia. Em 2020 o setor ainda estava propondo criar um grupo de trabalho para regulamentar a própria lei brasileira. Em 2025 houve a missão. A cooperação internacional avançou em paralelo ao instrumento doméstico que a sustentaria, e não a reboque dele.
+Lidos em conjunto, os dois registros mostram um descompasso persistente. Em 2011 o Brasil assinou o memorando bilateral; em 2020 o setor ainda propunha criar um grupo de trabalho para regulamentar a própria lei; em 2025 realizou-se a missão técnica. A cooperação internacional avançou em paralelo ao instrumento doméstico que lhe daria lastro, e não a reboque dele.
 
-## O que o Executivo diz que impede: três entraves, com nome
+## O que o Executivo aponta como entrave
 
-Em audiência pública na Câmara dos Deputados, transcrita e custodiada, uma fala do MAPA sobre a regulamentação enumera o que falta. Vale transcrever porque é o único lugar do acervo em que o próprio Executivo diz, em público, por que o decreto não saiu. E foi dito como lista:
+Em audiência pública na Câmara dos Deputados cuja transcrição está custodiada no acervo, a representação do MAPA enumerou os objetivos e os obstáculos da regulamentação (Câmara dos Deputados, Audiência Pública nº 80452, transcrição).
 
-Os objetivos da regulamentação do MAPA são três, "de forma equilibrada": dar **segurança jurídica e institucional**; **integrar o bambu às políticas agrícolas já existentes**; e **evitar a criação de instrumentos isolados**, para que o bambu dialogue com crédito rural, assistência técnica e extensão rural, seguro agrícola, agroindustrialização e bioinsumos `AUD-80452` (transcrição, âncora por literal).
+Os objetivos declarados são três: oferecer segurança jurídica e institucional; integrar o bambu às políticas agrícolas já existentes; e evitar a criação de instrumentos isolados, de modo que o bambu dialogue com crédito rural, assistência técnica e extensão rural, seguro agrícola, agroindustrialização e bioinsumos.
 
-E os entraves, na mesma fala, também são três: a **necessidade de manifestação conjunta dos quatro ministérios**; a **transferência recente da competência do SFB, gerando reorganização interna**; e o **barramento administrativo no fluxo do MAPA e dos ministérios em geral** `AUD-80452` (transcrição, âncora por literal). A fala cita ainda, como norma que moveu a competência, o **Decreto nº 10.827, de 2021** `AUD-80452`.
+Os entraves nomeados na mesma fala também são três: a necessidade de manifestação conjunta de quatro ministérios; a transferência recente da competência do Serviço Florestal Brasileiro (SFB), vinculada ao Decreto nº 10.827/2021, gerando reorganização interna; e o barramento administrativo no fluxo do MAPA e dos ministérios em geral (Câmara dos Deputados, Audiência Pública nº 80452, transcrição).
 
-Nenhum dos três entraves é ideológico, e todos os três são de desenho administrativo. Isso, para quem vai legislar em 2027, é a informação mais acionável deste texto: o que trava o decreto não é falta de consenso sobre o bambu, é a ausência de um rito que faça quatro ministérios falarem juntos, combinada com uma competência que mudou de casa e ainda não se reorganizou.
+Os três entraves nomeados pelo Executivo nessa audiência são de desenho administrativo. O registro não permite descartar outros fatores — políticos ou ideológicos — nem comprovar consenso pleno sobre o tema, mas entrega a quem for legislar em 2027 um diagnóstico concreto do que o próprio ministério reconhece como gargalo: falta um rito que faça quatro ministérios deliberarem em conjunto, somado a uma competência que mudou de casa e ainda se reorganiza.
 
-## O que a Câmara Setorial mantém na pauta depois de tudo
+## O que a Câmara Setorial mantém na pauta em 2026
 
-Em 3 de junho de 2026, a 45ª reunião volta ao tema, com outro vocabulário. O item 7 da pauta é "informes sobre o Grupo Temático do Bambu e **atualização das articulações institucionais relacionadas à regulamentação** da Política Nacional do Bambu". O resumo do item fala em "avanço das articulações institucionais", em integração entre universidades, instituições de pesquisa, setor produtivo e órgãos governamentais, e em necessidade de "fortalecer mecanismos de financiamento, pesquisa aplicada e desenvolvimento de produtos inovadores" `CSFN-45RO` (p. 6).
+Em 3 de junho de 2026, a 45ª reunião volta ao tema com outro vocabulário. O item 7 da pauta trata de informes sobre o Grupo Temático do Bambu e atualização das articulações institucionais relacionadas à regulamentação da Política Nacional do Bambu. O resumo registra "avanço das articulações institucionais", integração entre universidades, instituições de pesquisa, setor produtivo e órgãos governamentais, e a necessidade de fortalecer mecanismos de financiamento, pesquisa aplicada e desenvolvimento de produtos inovadores (MAPA/CSFN, 45ª RO, 2026, p. 6).
 
-Nos encaminhamentos aprovados, o Grupo Temático do Bambu é mantido por mais um ano, **até junho de 2027** `CSFN-45RO` (p. 7). É a única data futura vinculante que o acervo contém sobre o assunto.
+Nos encaminhamentos aprovados, o Grupo Temático do Bambu é mantido por mais um ano, até junho de 2027 (MAPA/CSFN, 45ª RO, 2026, p. 7). É a única data futura vinculante registrada no acervo sobre o tema. A palavra regulamentação continua na ata; o decreto, não.
 
-A palavra regulamentação continua na ata; o decreto, não.
+## O que a frente parlamentar pode e o que não pode
 
-## O que a frente parlamentar pode e o que ela não pode
+A Frente Parlamentar do Bambu e das Fibras Naturais foi relançada na Câmara dos Deputados em 30 de agosto de 2023 (MAPA/CSFN, 36ª RO, 2023, p. 3). A proposição legislativa da frente custodiada neste acervo é modesta e reveladora: o Projeto de Lei nº 4.248, de 2023, de autoria do deputado que coordena a frente, institui o Dia Nacional do Bambu e das Fibras Naturais em 18 de setembro (PL nº 4.248/2023, p. 1). A justificação alega que mais de 200 mil famílias da agricultura familiar cultivam fibras naturais em todos os biomas (PL nº 4.248/2023, p. 2) — afirmação do autor da proposição, sem fonte citada no texto do projeto, registrada aqui como alegação e não como medição.
 
-A Frente Parlamentar Mista em Apoio ao Bambu existe formalmente na Câmara, com 199 parlamentares registrados na legislatura corrente, um coordenador e 198 membros. Esse número não vem de documento do acervo: foi lido no serviço de dados abertos da própria Câmara, em consulta de 2026, e entra aqui como registro de composição, com a ressalva de que a composição de frente parlamentar muda sem aviso e não é ato normativo.
-
-A proposição legislativa da frente que está custodiada é modesta e é reveladora. O Projeto de Lei nº 4.248, de 2023, do deputado que coordena a frente, institui o **Dia Nacional do Bambu e das Fibras Naturais, a ser comemorado em 18 de setembro** `PL-4248` (p. 1). A justificação alega que mais de 200 mil famílias da agricultura familiar cultivam fibras naturais em todos os biomas `PL-4248` (p. 2). É alegação do autor da proposição, sem fonte citada no próprio projeto, e o texto a registra como alegação, não como medida.
-
-O contraste com o que o setor pede é o que fecha o quadro. O setor pede decreto, que é ato do Executivo. A frente, que é do Legislativo, apresentou no mesmo período um projeto de data comemorativa. Não localizei, entre as proposições examinadas neste acervo, nenhuma da frente que crie instrumento, verba ou programa. Isso pode ser escolha estratégica, porque a frente articula e o decreto é do Executivo, ou pode ser lacuna. O acervo não arbitra, e este texto não vai fingir que arbitra.
+O contraste com o pedido do setor fecha o quadro. O setor pede decreto, ato do Executivo. A frente, no Legislativo, apresentou no mesmo período um projeto de data comemorativa. Não localizei, entre as proposições examinadas neste acervo, nenhuma da frente que crie instrumento, verba ou programa. Isso pode ser escolha estratégica — já que a frente articula e o decreto cabe ao Executivo — ou pode ser lacuna. O acervo não arbitra, e este texto não finge arbitrar.
 
 ## A provocação: a regra antes da cadeia
 
-Aqui começa a seção de estatuto diferente, e ela declara isso na primeira linha: **o que segue é hipótese, não medição.** Está sustentada por documentos custodiados na parte que descreve fatos, e é inferência na parte que explica. O texto nomeia qual parte é qual ao longo da seção.
+Esta seção tem estatuto diferente das demais e o declara desde a primeira linha: o que segue é hipótese autoral, não medição. Apoia-se em documentos custodiados na parte que descreve fatos e é inferência declarada na parte que os interpreta.
 
-O fato é que a missão de 2025 voltou com a recomendação de um programa binacional `CSFN-43RO` (p. 3), e que o instrumento doméstico que daria lastro a esse programa, o decreto, está pendente desde 2011, com entraves administrativos nomeados em 2024 `CSFN-38RO` (p. 3) e em audiência `AUD-80452`. O fato seguinte é que a colheita documentada na China em 2017 era manual `APROBAMBU-2017` (p. 10), com produtividade de 5 toneladas por trabalhador-dia, enquanto a indústria que a China exibiu em 2025 produz material engenheirado.
+O fato é que a missão de 2025 recomendou um programa binacional (MAPA/CSFN, 43ª RO, 2025, p. 3), enquanto o decreto regulamentador permanece sem registro de publicação nas fontes examinadas desde 2011, com entraves administrativos nomeados em 2024 (MAPA/CSFN, 38ª RO, 2024, p. 3) e em audiência pública (Câmara dos Deputados, Audiência Pública nº 80452, transcrição). O fato seguinte é que a colheita documentada na China em 2017 era manual, com produtividade de 5 toneladas por trabalhador-dia (APROBAMBU, 2017, p. 10), enquanto a indústria exibida em 2025 produz materiais engenheirados.
 
-A inferência, e eu a declaro como inferência: **o que a visita mostra é o topo da cadeia chinesa; o que ela não mostra é o que sustenta esse topo.**
+A inferência, declarada como inferência: o que a visita mostra é o topo da cadeia chinesa; o que ela não mostra é o que sustenta esse topo.
 
-Aqui a aquisição de fontes mudou o que eu podia escrever, e o texto registra a mudança em vez de escondê-la. Quando escrevi a primeira versão desta seção, eu havia dito que nenhuma obra custodiada descrevia a organização produtiva chinesa. Isso deixou de ser verdade no dia em que os proceedings do congresso internacional de 1995 entraram na custódia. Três das camadas passam a estar documentadas: a distribuição provincial, que a revisão descreve como concentrada em 18 províncias, com ocorrência natural registrada em 21 `DLAMINI-2022` (p. 2), um conjunto de operações com equipamento específico nomeado pelo autor, do cortador de colmo à tecelagem de cortina `INBAR-V3` (p. 155), e o aproveitamento do resíduo de processamento `INBAR-V3` (p. 152). O que a fonte não diz é que cada etapa da indústria tenha máquina dedicada em escala, e o texto não afirma isso. Duas camadas continuam sem fonte: a cooperativa chinesa, e o volume colhido por província.
+A incorporação dos proceedings do congresso internacional de 1995 ([INBAR, 1996, v. 1](https://hdl.handle.net/10625/35931); [v. 3](https://hdl.handle.net/10625/35933); [v. 4](https://hdl.handle.net/10625/35934)) e da revisão de [Dlamini et al. (2022)](https://doi.org/10.15376/biores.17.1.Dlamini) permitiu documentar três camadas da base chinesa que antes faltavam neste acervo: a distribuição provincial, concentrada em 18 províncias com ocorrência natural registrada em 21 ([DLAMINI et al., 2022, p. 2](https://doi.org/10.15376/biores.17.1.Dlamini)); um conjunto de operações com equipamentos específicos nomeados, do cortador de colmo à tecelagem de cortina ([INBAR, 1996, v. 3, p. 155](https://hdl.handle.net/10625/35933)); e o aproveitamento de resíduos de processamento ([INBAR, 1996, v. 3, p. 152](https://hdl.handle.net/10625/35933)). A fonte não diz que cada etapa industrial disponha de máquina dedicada em escala, e o texto não afirma isso. Duas camadas continuam sem fonte custodiada: a organização cooperativa chinesa e o volume colhido por província.
 
-A transcrição da audiência, aliás, registra de passagem que "na China, eles têm máquinas para uma só espécie", uma frase sobre máquinas, sem dizer organização nem escala. Um acervo irmão, o da frente de cooperação Brasil-China, mediu a cooperação institucional entre os dois países em doze fichas e concluiu que o corpus não sustenta declarar transferência tecnológica concluída nem captura de agenda. Ele mede acordo, missão e projeto; não mede organização produtiva chinesa.
+A transcrição da audiência pública menciona de passagem que "na China, eles têm máquinas para uma só espécie", observação pontual sobre maquinário que não descreve organização nem escala. A síntese homologada da frente irmã de [Cooperação Brasil–China](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/cooperacao-brasil-china/estado-da-arte-em-prosa/) examinou a cooperação institucional entre os dois países e concluiu que seu corpus não sustenta declarar transferência tecnológica concluída nem captura de agenda; mede acordo, missão e projeto, não organização produtiva chinesa.
 
-Então a provocação tem de ser feita com o que falta à vista, e não com o que eu gostaria de afirmar. Ela é esta: **se o decreto for escrito para uma cadeia que nenhum documento custodiado aqui descreve — sem base de pesquisa e desenvolvimento distribuída, sem infraestrutura de colheita e tratamento, sem organização associativa que dê escala —, ele regula o vazio.** E o indício de que a cadeia brasileira é frágil nesses pontos está nos próprios documentos oficiais: o MAPA declara como objetivo da regulamentação justamente **integrar o bambu ao crédito rural, à assistência técnica e extensão rural, ao seguro agrícola e à agroindustrialização** `AUD-80452`. A existência desse objetivo não prova que as pontes faltem; prova que o próprio Executivo as trata como algo a construir.
+A provocação, portanto, precisa ser formulada com o que falta à vista: se o decreto for escrito para uma cadeia que nenhum documento custodiado aqui descreve — sem base de pesquisa e desenvolvimento distribuída, sem infraestrutura de colheita e tratamento, sem organização associativa que dê escala —, corre o risco de regular o vazio. O indício dessa fragilidade aparece nos próprios objetivos declarados pelo MAPA na audiência pública: integrar o bambu ao crédito rural, à assistência técnica e extensão rural, ao seguro agrícola e à agroindustrialização (Câmara dos Deputados, Audiência Pública nº 80452, transcrição). A existência desse objetivo não prova que todas as pontes inexistam; mostra que o próprio Executivo as trata como algo a construir.
 
-O que este acervo **não** permite afirmar, e por isso fica fora do texto: que a China tenha automatizado colheita e manejo; que a organização cooperativa chinesa seja a causa do desempenho industrial, já que a cooperativa chinesa não está documentada; que o Brasil não tenha vento, sismo ou qualquer condição natural que dispense norma; e que o decreto esteja parado especificamente na Casa Civil. Nenhuma dessas quatro frases tem documento custodiado que a sustente, e três delas seriam negações sobre o mundo em vez de afirmações sobre este corpus.
+Ficam fora deste texto, por ausência de documento custodiado que as sustente, quatro afirmações recorrentes no debate: que a China tenha automatizado colheita e manejo; que a organização cooperativa chinesa explique seu desempenho industrial; que o Brasil tenha condições naturais que dispensem norma técnica; e que o decreto esteja parado especificamente na Casa Civil.
 
-## O que é, afinal, o plástico de bambu
+## O que descreve a fonte sobre painéis e resinas de bambu
 
-A pergunta tem resposta documentada, e a resposta reorganiza o argumento. Em 1996, o pesquisador Zhu Huan-Ming, do Instituto de Pesquisa em Madeira da Academia Chinesa de Florestas, descreveu para a rede internacional o estado da indústria de painéis de bambu do seu país `INBAR-V3` (p. 150). O texto é de dentro do sistema de pesquisa chinês, e é técnico até o osso.
+Quando o debate setorial menciona "plástico de bambu", convém separar produtos distintos. Nos proceedings de 1996, o pesquisador Zhu Huan-Ming, do Instituto de Pesquisa em Madeira da Academia Chinesa de Florestas, descreveu o estágio da indústria chinesa de painéis de bambu ([INBAR, 1996, v. 3, p. 150](https://hdl.handle.net/10625/35933)).
 
-Naquele estágio, o que se chamaria depois de plástico de bambu é um compósito de resina. Lâminas, esteiras e partículas de bambu são secas, encoladas com adesivo e prensadas a quente. Os adesivos que o autor nomeia são **ureia-formaldeído e fenol-formaldeído** `INBAR-V3` (p. 153). O adesivo polimérico que une lâminas e partículas é a resina, e não uma substância do bambu. O autor registra ainda uma formulação em que extrato de tanino substitui **60% do fenol** na resina fenólica `INBAR-V3` (p. 153), o que indica que a química do adesivo era objeto de pesquisa ativa, não de receita fechada.
+Naquele quadro técnico, o painel de bambu é um compósito colado por resina: lâminas, esteiras e partículas de bambu são secas, encoladas com adesivo e prensadas a quente. Os adesivos nomeados pelo autor são ureia-formaldeído e fenol-formaldeído ([INBAR, 1996, v. 3, p. 153](https://hdl.handle.net/10625/35933)). A matriz polimérica que liga o material é a resina sintética, não o bambu. O autor registra ainda uma formulação em que extrato de tanino substitui 60% do fenol na resina fenólica ([INBAR, 1996, v. 3, p. 153](https://hdl.handle.net/10625/35933)), sinal de pesquisa ativa sobre adesivos, não de solução fechada.
 
-Isso não desqualifica a substituição. Coloca a conta no lugar certo: o painel resolve o plástico de uso único e introduz a questão do formaldeído, que é problema próprio e tem norma própria. Política que trate a troca como ganho ambiental automático está comprando um passivo junto com o benefício.
+Esse dado não invalida os painéis de bambu, mas corrige uma simplificação frequente: painéis colados por resinas não substituem plásticos descartáveis de uso único e trazem a questão própria do formaldeído, com exigências técnicas e sanitárias específicas. A análise detalhada dos chamados plásticos de bambu (*bamboo ware* e demais compósitos) e das alternativas em celulose e biomateriais pertence à frente homologada [Bambu, plástico e biomateriais](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/bambu-plastico/estado-da-arte-bambu-plastico-unificado-r1/), à qual este texto remete sem absorver sua competência.
 
-A matéria-prima também tem resposta. O painel sai de colmos de *Phyllostachys pubescens* cortados, fendidos, com nós removidos, amaciados e aplainados `INBAR-V3` (p. 156). E sai do que sobra: o painel de gesso-madeira é feito com **resíduos obtidos do processamento** dessa mesma espécie `INBAR-V3` (p. 152). A indústria usa as duas coisas: o colmo da floresta que existe e a apara do beneficiamento.
-
-E aqui a fonte corrige uma leitura minha, que eu havia escrito na direção oposta. Não é verdade que a demanda industrial não tenha produzido plantio. O mesmo capítulo registra que os agricultores, **vendo oportunidade na necessidade constante das fábricas**, passaram a plantar e manejar bambu "com mais entusiasmo" `INBAR-V3` (p. 160). Mais: entre as medidas que o autor recomenda ao fim do capítulo está **estabelecer plantações de bambu em escala comercial** `INBAR-V3` (p. 162). A ausência que sobra no corpus é mais estreita e mais honesta: nenhuma fonte custodiada dimensiona área, produção ou produtividade dessas plantações industriais.
+Quanto à matéria-prima dos painéis descritos em 1996, ela vinha de colmos de *Phyllostachys pubescens* cortados, fendidos, sem nós, amaciados e aplainados ([INBAR, 1996, v. 3, p. 156](https://hdl.handle.net/10625/35933)), além de resíduos do processamento dessa espécie usados em painéis de gesso-madeira ([INBAR, 1996, v. 3, p. 152](https://hdl.handle.net/10625/35933)). O mesmo capítulo registra que agricultores, diante da demanda constante das fábricas, passaram a plantar e manejar bambu com mais entusiasmo ([INBAR, 1996, v. 3, p. 160](https://hdl.handle.net/10625/35933)), e inclui entre as recomendações finais o estabelecimento de plantações em escala comercial ([INBAR, 1996, v. 3, p. 162](https://hdl.handle.net/10625/35933)). O que falta no corpus é mais específico: nenhuma fonte custodiada aqui dimensiona área, produção ou produtividade dessas plantações industriais.
 
 ## A cronologia que a fonte corrige
 
-A fabricação de painel de bambu na China começou em **meados dos anos 1970**, com o compensado de esteira `INBAR-V3` (p. 155). Em 1988 havia mais de cem fábricas, com capacidade instalada de cerca de 100 mil metros cúbicos por ano `INBAR-V3` (p. 159). A estatística seguinte o autor chama de "mais recente, ainda que incompleta", sem datar o levantamento: 200 fábricas, capacidade de 300 mil metros cúbicos por ano e produção anual de 150 a 200 mil `INBAR-V3` (p. 159). O ano de publicação do volume não data a coleta, e o texto não finge que data. O crescimento acelerado é dos anos 1980 e 1990; o marco inicial é anterior a 1980.
+A fabricação de painéis de bambu na China começou em meados dos anos 1970, com o compensado de esteira ([INBAR, 1996, v. 3, p. 155](https://hdl.handle.net/10625/35933)). Em 1988 havia mais de cem fábricas, com capacidade instalada em torno de 100 mil metros cúbicos por ano ([INBAR, 1996, v. 3, p. 159](https://hdl.handle.net/10625/35933)). A estatística seguinte, descrita pelo autor como mais recente porém incompleta e sem data de coleta, registra 200 fábricas, capacidade de 300 mil metros cúbicos por ano e produção anual de 150 a 200 mil metros cúbicos ([INBAR, 1996, v. 3, p. 159](https://hdl.handle.net/10625/35933)). A industrialização não nasceu pronta nos anos 1990: começou nos anos 1970 e passou quase duas décadas em ajuste antes de ganhar escala.
 
-Isso desloca a ideia de que a industrialização chinesa nasceu pronta nos anos 1990. Ela nasceu nos anos 1970 como linha de painel, e passou quase vinte anos sendo ajustada antes de virar escala.
+O porte da base florestal no mesmo período aparece no primeiro volume dos proceedings. Em 1996 estimava-se a área mundial de bambu em mais de 14 milhões de hectares, com mais de setenta gêneros e cerca de 1.200 espécies ([INBAR, 1996, v. 1, p. 26](https://hdl.handle.net/10625/35931)). A China respondia por 4,0 milhões de hectares, somando com Índia, Mianmar, Tailândia e Bangladesh 80% dos recursos globais ([INBAR, 1996, v. 1, p. 27](https://hdl.handle.net/10625/35931)). A produtividade do manejo intensivo era estimada em 7 a 10 toneladas por hectare ao ano em madeira de colmo ([INBAR, 1996, v. 1, p. 30](https://hdl.handle.net/10625/35931)).
 
-O tamanho da base, no mesmo período, está medido no primeiro volume dos proceedings. Em 1996 estimava-se a área mundial de bambu em mais de 14 milhões de hectares, com mais de setenta gêneros e cerca de 1.200 espécies `INBAR-V1` (p. 26). Desse total, a China respondia por 4,0 milhões de hectares, numa tabela em que Índia, Mianmar, Tailândia e Bangladesh somavam com ela 80% dos recursos globais `INBAR-V1` (p. 27).
+A trajetória de longo prazo consta na revisão de [Dlamini et al. (2022)](https://doi.org/10.15376/biores.17.1.Dlamini): no primeiro inventário florestal nacional (1973–1976), a China tinha cerca de 3,2 milhões de hectares de bambu ([DLAMINI et al., 2022, p. 2](https://doi.org/10.15376/biores.17.1.Dlamini)); no nono inventário (2014–2018), chegou a 6,73 milhões de hectares — cerca de um terço do bambu florestal mundial e o dobro do primeiro inventário ([DLAMINI et al., 2022, pp. 1 e 3](https://doi.org/10.15376/biores.17.1.Dlamini)).
 
-E a produtividade do manejo intensivo, também no mesmo volume, era de 7 a 10 toneladas por hectare ao ano em madeira de colmo `INBAR-V1` (p. 30). É o número com que qualquer política brasileira precisa se comparar antes de prometer escala.
+A expansão da área e o crescimento das fábricas ocorreram no mesmo meio século. O corpus não arbitra qual movimento causou o outro, mas sustenta uma conclusão conservadora e útil ao debate: a base florestal industrial chinesa não é mera herança antiga, mas construção do último meio século.
 
-A trajetória da área, medida em série, está na revisão acadêmica custodiada. No primeiro inventário florestal nacional, entre 1973 e 1976, a China tinha cerca de **3,2 milhões de hectares** de bambu `DLAMINI-2022` (p. 2). No nono inventário, de 2014 a 2018, eram **6,73 milhões**, o que os autores estimam em cerca de um terço do bambu florestal do mundo `DLAMINI-2022` (p. 1). O mesmo trecho registra que esse total equivale ao dobro do primeiro inventário `DLAMINI-2022` (p. 3).
+Mesmo com duzentas fábricas, o autor chinês classificou a indústria de painéis de bambu como "em sua infância" em comparação a outros produtos florestais ([INBAR, 1996, v. 3, p. 159](https://hdl.handle.net/10625/35933)). Os gargalos que ele aponta são de engenharia: por ter maior densidade e menor molhabilidade que a madeira, o bambu consome mais resina, mais energia e rende menos por metro cúbico, agravado pelo uso de maquinário de madeira adaptado ([INBAR, 1996, v. 3, p. 161](https://hdl.handle.net/10625/35933)).
 
-Metade do século em que a área dobrou é também o período em que a indústria de painel saiu de zero e chegou a duzentas fábricas. Os dois movimentos são simultâneos, e o corpus não arbitra qual causou qual. Mas ele permite uma leitura conservadora e suficiente para o debate: **a base florestal industrial chinesa não é herança antiga, é construção do último meio século.**
+## O número que orienta o desenho da política
 
-E o autor, escrevendo para a rede internacional do próprio setor, classifica o conjunto: a indústria de painéis de bambu da China era considerada **"em sua infância"** quando comparada às indústrias de outros produtos florestais `INBAR-V3` (p. 159). Em 1996, com duzentas fábricas.
+Há um dado de emprego diretamente relevante para o debate brasileiro. Uma fábrica de particulado com produção anual de 150 mil metros cúbicos empregava até 120 pessoas; uma fábrica de compensado de 200 mil metros cúbicos empregava 150 pessoas ([INBAR, 1996, v. 3, p. 160](https://hdl.handle.net/10625/35933)).
 
-Os gargalos que ele nomeia são de engenharia. O bambu tem densidade maior e molhabilidade menor que a madeira, de modo que a produção consome **mais resina**, mais energia e rende menos por metro cúbico; e o maquinário empregado era o de madeira, adaptado `INBAR-V3` (p. 161).
+Isso equivale a cerca de 1.250 a 1.333 metros cúbicos por trabalhador ao ano. A fonte não informa investimento, custo de equipamento nem relação capital-trabalho; mede produção por trabalhador, não intensidade de capital. Ainda assim, o contraste com a colheita manual registrada em 2017 — 150 colmos por dia (APROBAMBU, 2017, p. 10) — é nítido: a fábrica concentra volume com pouca mão de obra, enquanto a colheita distribui trabalho pelo território. Para um país cuja vantagem declarada é a agricultura familiar, o emprego que interessa não está na linha de prensa, mas na colheita, no tratamento e na organização da oferta.
 
-## O número que decide o desenho da política
+O retrato mundial de 1996 completa o quadro: a produção global de bambu era estimada em 16 milhões de toneladas, das quais cerca de 70% iam para usos não industriais e apenas 30% para uso industrial, sobretudo celulose ([INBAR, 1996, v. 3, p. 151](https://hdl.handle.net/10625/35933)).
 
-Há um dado de emprego que serve diretamente ao debate brasileiro. Uma fábrica de particulado com produção anual de 150 mil metros cúbicos empregava até 120 pessoas. Uma fábrica de compensado com 200 mil metros cúbicos, 150 pessoas `INBAR-V3` (p. 160).
+## A cooperativa documentada no corpus não é chinesa
 
-São cerca de 1.250 e 1.333 metros cúbicos por empregado ao ano. A fonte não informa investimento, custo de equipamento nem relação capital-trabalho, de modo que o dado mede produção por trabalhador e não intensidade de capital; dizer que a prensa "exige capital" seria acrescentar o que ela não diz. O que ela permite é o contraste: a fábrica produz muito com pouca gente.
+Nos quatro volumes dos proceedings de 1996, o caso cooperativo mais detalhado é filipino: a Davao Bamboo Development Cooperative, fundada em 1989 com 231 membros, organizada em 12 capítulos cuja diretoria reúne os presidentes de cada capítulo ([INBAR, 1996, v. 4, pp. 95–96](https://hdl.handle.net/10625/35934)). O mesmo volume trata a cooperativa como objeto de pesquisa, não como receita pronta ([INBAR, 1996, v. 4, p. 34](https://hdl.handle.net/10625/35934)), e registra que, na Indonésia, legislação e regulamentos existiam, mas não eram aplicados de fato ([INBAR, 1996, v. 4, p. 76](https://hdl.handle.net/10625/35934)).
 
-Compare com a colheita de 2017 `APROBAMBU-2017` (p. 10), manual, a 150 colmos por dia. A fábrica concentra valor em pouco trabalho. A colheita distribui trabalho por muito valor. Para um país cuja vantagem declarada é a agricultura familiar, o emprego que interessa está na colheita e no tratamento, não na linha de prensa. Para um país cuja vantagem declarada é a agricultura familiar, o emprego que interessa não está na linha de prensa: está na colheita, no tratamento e na organização da oferta.
+Isso torna a hipótese mais precisa: o desafio brasileiro não é copiar um modelo cooperativo chinês que este acervo não documenta, mas construir a camada organizativa que o próprio corpus trata como problema aberto na Ásia — sabendo, pelo precedente indonésio, que norma escrita sem aplicação efetiva não transforma a cadeia.
 
-O retrato mundial de então fecha o quadro: a produção global de bambu era estimada em 16 milhões de toneladas, das quais cerca de **70% iam para usos não industriais** e apenas 30% para uso industrial, sobretudo celulose `INBAR-V3` (p. 151). O comércio industrial do bambu era, em 1996, um terço da produção.
+## O que o próprio autor chinês recomendou em 1996
 
-## A cooperativa que o corpus tem não é chinesa
+Antes de propor soluções, vale ler as medidas com que Zhu Huan-Ming fechou seu capítulo quando a China já contava duzentas fábricas ([INBAR, 1996, v. 3, p. 162](https://hdl.handle.net/10625/35933)):
 
-Vale uma nota, porque é o ponto em que a comparação costuma escorregar. O caso de cooperativa mais detalhado nos quatro volumes é filipino: a Davao Bamboo Development Cooperative, fundada em 1989 com 231 membros, organizada em 12 capítulos cuja diretoria é formada pelos presidentes dos capítulos `INBAR-V4` (p. 95 e p. 96). O mesmo volume trata cooperativa como **objeto de pesquisa**, e não como receita pronta `INBAR-V4` (p. 34). E registra, sobre a Indonésia, que a legislação e os regulamentos existiam e não eram aplicados de fato `INBAR-V4` (p. 76).
+1. proteger a floresta existente, contendo a colheita insustentável;
+2. aumentar a produtividade do povoamento, destacando que o manejo correto pode triplicá-la;
+3. estabelecer plantações de bambu em escala comercial;
+4. criar órgãos especializados para intensificar o manejo da produção.
 
-Isso torna a hipótese mais precisa, e não mais fraca. O que falta ao Brasil não é copiar uma cooperativa chinesa que este acervo não consegue citar. É construir a camada que o corpus trata como problema aberto em toda a Ásia, e que a experiência indonésia mostra falhando por aplicação da norma, não por desenho dela.
+Nenhum item dessa lista trata do produto final; todos tratam da retaguarda que o sustenta. No mesmo capítulo, o autor observa que agricultores chineses deixaram de vender colmo cru e passaram a produzir lâminas, cortinas e esteiras para fornecer às fábricas ([INBAR, 1996, v. 3, p. 160](https://hdl.handle.net/10625/35933)) — agregação de valor feita no território por quem colhe.
 
-## O que o próprio autor recomenda, e que é exatamente o que falta aqui
+## O Sistema S e os institutos federais como proposta autoral
 
-Antes de propor qualquer coisa, vale ler o que o autor chinês propôs em 1996. Ele fecha o capítulo com uma lista de medidas, e a lista é o avesso do atalho.
+Esta seção é proposta autoral, assim identificada desde o início. Nenhum documento custodiado recomenda o Sistema S ou os institutos federais para o bambu brasileiro; os volumes do INBAR recomendam pesquisa por centros, universidades e instituições especializadas ([INBAR, 1996, v. 3, pp. 151–155](https://hdl.handle.net/10625/35933)) e órgãos especializados para intensificar o manejo ([INBAR, 1996, v. 3, p. 162](https://hdl.handle.net/10625/35933)). A proposta de acoplar instituições brasileiras existentes é minha.
 
-A primeira é proteger a floresta existente cortando a colheita insustentável. A segunda é aumentar a produtividade do povoamento, e ele afirma que **manejo correto pode triplicar** essa produtividade. A terceira é estabelecer **plantações de bambu em escala comercial**. A quarta é **criar órgãos especializados** para intensificar o manejo da produção `INBAR-V3` (p. 162).
+Os documentos descrevem dois gargalos que têm endereço institucional claro no Brasil: o gargalo de engenharia ligado ao maquinário adaptado ([INBAR, 1996, v. 3, p. 161](https://hdl.handle.net/10625/35933)), área em que atuam os institutos federais e o SENAI; e o gargalo de oferta ligado à colheita manual e à organização produtiva (APROBAMBU, 2017, p. 10), campo do SENAR e dos sistemas de extensão rural.
 
-Leia a lista devagar, porque ela é de quem já tinha duzentas fábricas. Proteger a base, triplicar a produtividade, plantar em escala, criar instituição especializada. Nenhum item é sobre o produto industrial. Todos são sobre a retaguarda que o produto industrial exige.
-
-E há um dado de organização do campo que fecha o argumento. No mesmo capítulo, o autor registra que os agricultores chineses **deixaram de vender colmo cru** e passaram a fazer lâminas, cortinas e esteiras para vender às fábricas `INBAR-V3` (p. 160). Isso é agregação de valor no próprio território, feita por quem colhe.
-
-## O Sistema S e os institutos federais como resposta de desenho
-
-Esta parte é proposta, e o texto a marca como proposta desde a primeira palavra. Nenhum documento custodiado recomenda o Sistema S ou os institutos federais para o bambu brasileiro: o que os volumes recomendam é pesquisa por centros, universidades e instituições especializadas `INBAR-V3` (pp. 151-155), e a criação de órgãos especializados para intensificar o manejo `INBAR-V3` (p. 162). A recomendação de acoplar as instituições brasileiras é minha, e é ela que o texto propõe. O que os documentos fazem é descrever um gargalo de engenharia e um gargalo de oferta, e esses dois têm endereço institucional no Brasil.
-
-O gargalo de engenharia é o do maquinário adaptado `INBAR-V3` (p. 161). Quem forma técnico para operar e adaptar máquina, no Brasil, são os institutos federais e o SENAI. O gargalo de oferta é o da colheita manual com produtividade baixa `APROBAMBU-2017` (p. 10). Quem capacita produtor rural e organiza cooperativa são o SENAR e o sistema de extensão.
-
-A inferência, declarada como inferência: se o decreto criar instrumento sem acoplar esses dois sistemas, ele cria demanda que ninguém está formado para atender. A consequência prática é medível e é simples. Um polo de formação por região de maior incidência custa menos que uma linha de prensa, e é pré-condição dela.
+Se o decreto criar instrumentos sem acoplar formação técnica e extensão, tende a gerar demanda para a qual ainda não há quadros preparados. Na ausência de dados custodiados de investimento e custo de equipamentos — limite já reconhecido acima —, não cabe comparar orçamentos nem afirmar pré-condições categóricas. A proposta prática permanece: articular polos regionais de formação e organização produtiva nas regiões de maior ocorrência de bambu, acompanhando o desenho da política pública.
 
 ## O que fazer com isso
 
-Três decisões se impõem, e nenhuma delas é sobre texto.
+Três decisões práticas se impõem, e nenhuma delas se resolve apenas com mais um rascunho.
 
-A primeira é **escrever o decreto para o estágio em que a cadeia brasileira está**, e não para o estágio em que a China está. Se o instrumento for desenhado para habilitar material engenheirado de exportação, ele chega antes da colheita. A ordem inversa, com a base de pesquisa e a organização produtiva primeiro e o produto industrial depois, é mais lenta e é a única que tem lastro nos documentos.
+A primeira é desenhar o decreto para o estágio real da cadeia brasileira, não para o estágio atual da indústria chinesa. Um instrumento pensado apenas para habilitar produto engenheirado chega antes da colheita e do tratamento; a ordem inversa — pesquisa, manejo e organização produtiva primeiro, adensamento industrial em seguida — é mais lenta, mas encontra lastro nos documentos.
 
-A segunda é **destravar os três entraves administrativos de forma explícita**: um rito de manifestação conjunta dos quatro ministérios com prazo, a reorganização interna do SFB depois do Decreto 10.827/2021, e um ponto único no fluxo do MAPA. Todos os três aparecem nomeados em audiência pública `AUD-80452`, o que significa que o Executivo já os reconhece. Instrumento que não os enfrenta nasce com o mesmo diagnóstico e o mesmo resultado.
+A segunda é enfrentar explicitamente os três entraves administrativos já reconhecidos em audiência pública (Câmara dos Deputados, Audiência Pública nº 80452, transcrição): definir um rito com prazo para manifestação conjunta dos quatro ministérios, concluir a reorganização interna do SFB após o Decreto nº 10.827/2021 e estabelecer um ponto único de tramitação no MAPA.
 
-A terceira é **medir antes de prometer**, e ela é a mais barata das três. O registro deste texto tem 38 achados sobre o trâmite e nenhum sobre produtividade da cadeia brasileira, custo de colheita no Brasil, número de unidades de tratamento em operação ou volume de biomassa residual aproveitada. Quem for legislar em 2027 precisa desses números, e eles não estão aqui.
+A terceira é medir antes de prometer. Este acervo reúne dezenas de registros sobre o trâmite político-administrativo, mas nenhum levantamento sistemático sobre produtividade da cadeia brasileira, custo de colheita no Brasil, número de unidades de tratamento em operação ou volume de biomassa residual aproveitada. Quem for legislar em 2027 precisa desses números.
 
 ## O que estes documentos juntos revelam
 
-A leitura mais forte que os documentos autorizam não é "o decreto está atrasado". É mais incômoda: **todos os marcos que este acervo registra apontam na mesma direção, do pedido de urgência ao parecer favorável, ao prazo prometido, à missão realizada e à articulação retomada, e nenhum deles é a publicação do decreto.** Houve pedido de urgência em 2023, nota técnica aprovando a redação em 2024, prazo prometido em 2024, missão internacional em 2025, articulação institucional em 2026 — e o decreto continua sendo pauta de reunião nas fontes aqui examinadas; não localizei, neste acervo, registro de publicação.
+A leitura mais contundente que o corpus autoriza não é apenas que o decreto tarda. Todos os marcos documentados neste recorte apontam na mesma direção — pedido de urgência em 2023, nota técnica aprovando a redação em 2024, prazo prometido em 2024, missão internacional em 2025, articulação retomada em 2026 — e nenhum deles é a publicação do decreto. Nas fontes oficiais aqui examinadas até junho de 2026, o decreto segue como item de pauta, sem registro de publicação.
 
-Isso desloca o problema de lugar e muda quem pode resolvê-lo. Não é falta de vontade do setor, que pediu cinco vezes nos documentos aqui citados. Não é falta de texto, que foi aprovado por parecer. É falta de um mecanismo que faça a máquina decidir, e mecanismo se cria por norma, que é exatamente o que o Legislativo pode fazer.
+Isso desloca o diagnóstico e mostra quem pode agir. Nos documentos consultados, não faltou demanda do setor, reiterada em sucessivas reuniões, nem faltou texto aprovado por parecer técnico no MAPA. O que falta é um mecanismo institucional capaz de produzir decisão interministerial — e mecanismo de governança se cria por norma, tarefa ao alcance do Legislativo.
 
-# PARTE II. Glossário
+## Glossário
 
-**Bambu engenheirado.** Material obtido por colagem, prensagem ou impregnação de lâminas ou fibras de bambu, para uso estrutural ou industrial. Distinto do colmo inteiro ou rolado.
+- **Bambu engenheirado.** Material obtido por colagem, prensagem ou impregnação de lâminas ou fibras de bambu para uso estrutural ou industrial, distinto do colmo inteiro ou rolado.
+- **CAF (Chinese Academy of Forestry).** Academia chinesa de pesquisa florestal; no memorando bilateral de 2011, figura como instituição executora do lado chinês (APROBAMBU, 2020, p. 9).
+- **CSFN (Câmara Setorial de Fibras Naturais).** Colegiado consultivo do MAPA que reúne entidades do setor e órgãos públicos; suas atas recebem o nome de memórias e são numeradas por reunião ordinária (RO).
+- **Decreto regulamentador.** Ato do Poder Executivo que detalha competências, procedimentos e instrumentos de uma lei, sem passar pelo Congresso; nas fontes examinadas até junho de 2026, segue sem registro de publicação para a Lei nº 12.484/2011.
+- **INBAR (International Bamboo and Rattan Organisation).** Organismo internacional dedicado ao bambu e ao ratan, sediado na China.
+- **PNMCB (Política Nacional de Incentivo ao Manejo Sustentado e ao Cultivo do Bambu).** Política nacional instituída pela Lei nº 12.484, de 8 de setembro de 2011.
+- **Ratan.** Fibra de palmeira trepadora do gênero *Calamus*, usada em mobiliário e tratada junto ao bambu nos organismos internacionais do setor.
+- **SFB (Serviço Florestal Brasileiro).** Órgão cuja competência foi movida pelo Decreto nº 10.827/2021, gerando, segundo o MAPA, reorganização interna que afeta o trâmite do decreto (Câmara dos Deputados, Audiência Pública nº 80452, transcrição).
+- **UF / PF.** Resinas de ureia-formaldeído e fenol-formaldeído, adesivos usados na prensagem de lâminas e partículas de bambu em painéis ([INBAR, 1996, v. 3, p. 153](https://hdl.handle.net/10625/35933)).
+- ***Phyllostachys pubescens*.** Espécie conhecida como moso, predominante na indústria chinesa de painéis descrita nos proceedings ([INBAR, 1996, v. 3, p. 161](https://hdl.handle.net/10625/35933)).
 
-**CAF — Chinese Academy of Forestry.** Academia chinesa de pesquisa florestal; no memorando de 2011, é a instituição executora do lado chinês `APROBAMBU-2020` (p. 9).
+## Bibliografia (ABNT NBR 6023:2018)
 
-**CSFN — Câmara Setorial de Fibras Naturais.** Colegiado consultivo do MAPA, com representantes de entidades do setor e de órgãos públicos. Suas atas são chamadas de "memória" e numeradas por reunião ordinária (RO).
+Todas as obras listadas abaixo estão custodiadas no acervo; os registros integrais de custódia, páginas conferidas e identificadores criptográficos constam em `docs/analyses/regulamentacao-lei-bambu/UNIDADES_POLITICA.json`.
 
-**Decreto regulamentador.** Ato do Poder Executivo que detalha uma lei: define competências, procedimentos e instrumentos. Não passa pelo Congresso. É o que falta à Lei nº 12.484/2011.
+### Memórias da Câmara Setorial de Fibras Naturais (MAPA)
 
-**INBAR — International Bamboo and Rattan Organisation.** Organismo internacional dedicado ao bambu e ao ratan, sediado na China.
+- BRASIL. Ministério da Agricultura e Pecuária. Coordenação-Geral de Apoio às Câmaras Setoriais e Temáticas. **Memória da 36ª Reunião Ordinária da Câmara Setorial de Fibras Naturais**. Brasília, 1 nov. 2023. 7 p. (Páginas consultadas no PDF: 2, 3, 6).
+- BRASIL. Ministério da Agricultura e Pecuária. Coordenação-Geral de Apoio às Câmaras Setoriais e Temáticas. **Memória da 38ª Reunião Ordinária da Câmara Setorial de Fibras Naturais**. Brasília, 4 jul. 2024. 5 p. (Páginas consultadas no PDF: 1, 3).
+- BRASIL. Ministério da Agricultura e Pecuária. Coordenação-Geral de Apoio às Câmaras Setoriais e Temáticas. **Memória da 40ª Reunião Ordinária da Câmara Setorial de Fibras Naturais**. Brasília, 2025. 5 p. (Página consultada no PDF: 2).
+- BRASIL. Ministério da Agricultura e Pecuária. Coordenação-Geral de Apoio às Câmaras Setoriais e Temáticas. **Memória da 42ª Reunião Ordinária da Câmara Setorial de Fibras Naturais**. Brasília, 17 set. 2025. 4 p. (Páginas consultadas no PDF: 1, 2).
+- BRASIL. Ministério da Agricultura e Pecuária. Coordenação-Geral de Apoio às Câmaras Setoriais e Temáticas. **Memória da 43ª Reunião Ordinária da Câmara Setorial de Fibras Naturais**. Brasília, 5 nov. 2025. 5 p. (Página consultada no PDF: 3).
+- BRASIL. Ministério da Agricultura e Pecuária. Coordenação-Geral de Apoio às Câmaras Setoriais e Temáticas. **Memória da 45ª Reunião Ordinária da Câmara Setorial de Fibras Naturais**. Brasília, 3 jun. 2026. 7 p. (Páginas consultadas no PDF: 6, 7).
 
-**PNMCB — Política Nacional de Incentivo ao Manejo Sustentado e ao Cultivo do Bambu.** Instituída pela Lei nº 12.484, de 8 de setembro de 2011.
+### Câmara dos Deputados
 
-**Ratan.** Fibra de palmeira trepadora do gênero *Calamus*, usada em móveis; tratada junto ao bambu nos organismos internacionais do setor.
+- BRASIL. Câmara dos Deputados. **Audiência pública nº 80452**: regulamentação da Lei nº 12.484/2011. Brasília. Transcrição integral não paginada (âncora por trecho literal).
+- CHERINI, Giovani. **Projeto de Lei nº 4.248, de 2023**: institui o Dia Nacional do Bambu e das Fibras Naturais. Brasília: Câmara dos Deputados, 31 ago. 2023. 3 p. (Páginas consultadas no PDF: 1, 2).
 
-**SFB — Serviço Florestal Brasileiro.** Órgão cuja competência foi transferida pelo Decreto nº 10.827, de 2021, gerando, segundo o MAPA, reorganização interna que afeta o trâmite `AUD-80452`.
+### Documentos de entidade setorial
 
-**UF / PF.** Resinas de ureia-formaldeído e fenol-formaldeído, os adesivos com que lâminas e partículas de bambu são prensadas em painel `INBAR-V3` (p. 153).
+- ASSOCIAÇÃO BRASILEIRA DE PRODUTORES DE BAMBU. **Assuntos da pauta**: proposta de criação do grupo de trabalho para regulamentação da política nacional do bambu, conforme Lei 12.484 de 2011. Brasília, 4 mar. 2020. 16 p. (Páginas consultadas no PDF: 1, 9).
+- KORTE, Guilherme. **Fibra do bambu: maio de 2017 na China**. APROBAMBU, 8 jun. 2017. 25 p. Apresentação à Câmara Setorial de Fibras Naturais. (Páginas consultadas no PDF: 1, 10, 21).
 
-**P. pubescens.** *Phyllostachys pubescens*, o moso, espécie que domina a indústria de painel chinesa `INBAR-V3` (p. 161).
+### Proceedings do congresso internacional de 1995 (INBAR / IDRC)
 
-**Termo de Referência do acervo.** Documento em que cada obra entra com caminho do arquivo, resumo criptográfico (sha256) e páginas efetivamente lidas.
+- INTERNATIONAL NETWORK FOR BAMBOO AND RATTAN. **Bamboo, people and the environment**: proceedings of the Vth International Bamboo Workshop and the IV International Bamboo Congress, Ubud, Bali, 19–22 June 1995. Volume 1: Propagation and Management. New Delhi: INBAR; Ottawa: IDRC, 1996. 164 p. (INBAR Technical Report, n. 8). ISBN 81-86247-15-7. Disponível em: [hdl.handle.net/10625/35931](https://hdl.handle.net/10625/35931). (Páginas consultadas no PDF: 26, 27, 30).
+- INTERNATIONAL NETWORK FOR BAMBOO AND RATTAN. **Bamboo, people and the environment**: [...]. Volume 2: Biodiversity and Genetic Conservation. New Delhi: INBAR; Ottawa: IDRC, 1996. 128 p. ISBN 81-86247-15-7. Disponível em: [hdl.handle.net/10625/35932](https://hdl.handle.net/10625/35932). (Volume custodiado e consultado, sem citação direta no texto).
+- INTERNATIONAL NETWORK FOR BAMBOO AND RATTAN. **Bamboo, people and the environment**: [...]. Volume 3: Engineering and Utilization. New Delhi: INBAR; Ottawa: IDRC, 1996. 338 p. ISBN 81-86247-15-7. Disponível em: [hdl.handle.net/10625/35933](https://hdl.handle.net/10625/35933). (Páginas consultadas no PDF: 150–162; paginação do PDF deslocada em +10 páginas em relação à numeração impressa).
+- INTERNATIONAL NETWORK FOR BAMBOO AND RATTAN. **Bamboo, people and the environment**: [...]. Volume 4: Socio-economics and Culture. New Delhi: INBAR; Ottawa: IDRC, 1996. 158 p. ISBN 81-86247-15-7. Disponível em: [hdl.handle.net/10625/35934](https://hdl.handle.net/10625/35934). (Páginas consultadas no PDF: 34, 76, 95, 96).
 
-# PARTE III. Bibliografia (ABNT NBR 6023:2018)
+*Nota de direitos autorais (INBAR/IDRC):* o repositório do IDRC declara que o IDRC é titular dos direitos autorais dos quatro volumes ("all rights reserved"). O acesso aberto para leitura não equivale a licença de republicação, e nenhum trecho dessas obras pode ser reproduzido em edição sem autorização.
 
-Todas as entradas abaixo foram lidas no binário custodiado. A marca indica o regime do arquivo; o sha256 permite a quem tiver acesso à custódia verificar que o arquivo lido é o arquivo citado.
+### Revisão acadêmica sobre recursos e utilização na China
 
-## Memórias da Câmara Setorial de Fibras Naturais (MAPA)
+- DLAMINI, Lindeka C.; FAKUDZE, Sandile; MAKOMBE, Gerly G.; MUSE, Saad; ZHU, Jiangang. Bamboo as a valuable resource and its utilization in historical and modern-day China. **BioResources**, v. 17, n. 1, p. 1926–1938, 2022. DOI: [10.15376/biores.17.1.Dlamini](https://doi.org/10.15376/biores.17.1.Dlamini). (Páginas consultadas no PDF: 1, 2, 3).
 
-BRASIL. Ministério da Agricultura e Pecuária. Coordenação-Geral de Apoio às Câmaras Setoriais e Temáticas. **Memória da 36ª Reunião Ordinária da Câmara Setorial de Fibras Naturais**. Brasília, 1 nov. 2023. 7 p. `[PASS · custodiada · PDF p. 2, 3, 6 · sha256 60655a61addcfda9de2feb933454f4f0c36db4e13a540d0b6254d3ff377112d4]`
+### Sínteses homologadas correlatas no Acervo
 
-BRASIL. Ministério da Agricultura e Pecuária. Coordenação-Geral de Apoio às Câmaras Setoriais e Temáticas. **Memória da 38ª Reunião Ordinária da Câmara Setorial de Fibras Naturais**. Brasília, 4 jul. 2024. 5 p. `[PASS · custodiada · PDF p. 1, 3 · sha256 1311754d98c1d1dd97892a859c80f9c6780d343c21e86bf1776c2d0f5415733b]`
-
-BRASIL. Ministério da Agricultura e Pecuária. Coordenação-Geral de Apoio às Câmaras Setoriais e Temáticas. **Memória da 40ª Reunião Ordinária da Câmara Setorial de Fibras Naturais**. Brasília, 2025. 5 p. `[PASS · custodiada · PDF p. 2 · sha256 d004941fd74947dfbe20d4de5d867656932c2606287e3967dca3741b83a7e2e3]`
-
-BRASIL. Ministério da Agricultura e Pecuária. Coordenação-Geral de Apoio às Câmaras Setoriais e Temáticas. **Memória da 42ª Reunião Ordinária da Câmara Setorial de Fibras Naturais**. Brasília, 17 set. 2025. 4 p. `[PASS · custodiada · PDF p. 1, 2 · sha256 566ecba78eacf05a8d0a672fb1545b2f6a09b289809ed18b802451c9f246fc89]`
-
-BRASIL. Ministério da Agricultura e Pecuária. Coordenação-Geral de Apoio às Câmaras Setoriais e Temáticas. **Memória da 43ª Reunião Ordinária da Câmara Setorial de Fibras Naturais**. Brasília, 5 nov. 2025. 5 p. `[PASS · custodiada · PDF p. 3 · sha256 5fcefc70e7b648c959e11787b42e31e46b49807de187c02a8f7b47537bbef373]`
-
-BRASIL. Ministério da Agricultura e Pecuária. Coordenação-Geral de Apoio às Câmaras Setoriais e Temáticas. **Memória da 45ª Reunião Ordinária da Câmara Setorial de Fibras Naturais**. Brasília, 3 jun. 2026. 7 p. `[PASS · custodiada · PDF p. 6, 7 · sha256 46e0969ba7c7ff3b36414a2dfac48870e11d235bf9bd447ba4cb7681379e2101]`
-
-## Câmara dos Deputados
-
-BRASIL. Câmara dos Deputados. **Audiência pública nº 80452**: regulamentação da Lei nº 12.484/2011. Brasília. Transcrição em texto `[PASS · custodiada · âncora por literal, sem fólio — transcrição não paginada · sha256 fd44ccb4c98425b3700c8343b0ff55a3ef9ed27310a3f2928303b865cf3abf6d]`
-
-CHERINI, Giovani. **Projeto de Lei nº 4.248, de 2023**: institui o Dia Nacional do Bambu e das Fibras Naturais. Brasília: Câmara dos Deputados, 31 ago. 2023. 3 p. `[PASS · custodiada · PDF p. 1, 2 · sha256 ca8715c7d2410a36dce18e631b11a2e76a177ad999a262a1fa597efb1c23fa78]`
-
-## Documentos de entidade setorial
-
-ASSOCIAÇÃO BRASILEIRA DE PRODUTORES DE BAMBU. **Assuntos da pauta**: proposta de criação do grupo de trabalho para regulamentação da política nacional do bambu, conforme Lei 12.484 de 2011. Brasília, 4 mar. 2020. 16 p. `[PASS · custodiada · PDF p. 1, 9 · sha256 5baa692a2ea9ae66c59771141fb8ae2d32be6488fd51e73e6ab14e71a4220a94]`
-
-KORTE, Guilherme. **Fibra do bambu: maio de 2017 na China**. APROBAMBU, 8 jun. 2017. 25 p. Apresentação à Câmara Setorial de Fibras Naturais. `[PASS · custodiada · PDF p. 1, 10, 21 · sha256 350582cbe2a84be87116c9a6e7450599823cf7800681e4a89d0f588a8412c3d8]`
-
-## Proceedings do congresso internacional de 1995 (custódia Brasil-China)
-
-INTERNATIONAL NETWORK FOR BAMBOO AND RATTAN. **Bamboo, people and the environment**: proceedings of the Vth International Bamboo Workshop and the IV International Bamboo Congress, Ubud, Bali, 19-22 June 1995. Volume 1: Propagation and Management. New Delhi: INBAR; Ottawa: IDRC, 1996. 164 p. (INBAR Technical Report, n. 8). ISBN 81-86247-15-7. `[PASS · custodiada · PDF p. 26, 27, 30 · handle 10625/35931 · sha256 2d1a5ee5b1539e49991d5bc0be6cfec5f28295d659d7aa8aad332114aae6e53a]`
-
-INTERNATIONAL NETWORK FOR BAMBOO AND RATTAN. **Bamboo, people and the environment**: [...]. Volume 2: Biodiversity and Genetic Conservation. New Delhi: INBAR; Ottawa: IDRC, 1996. 128 p. ISBN 81-86247-15-7. `[PASS · custodiada ao acervo, volume consultado e não citado · handle 10625/35932 · sha256 a01696937698ad0b10906e96f99c049bc7ad7c799dd8e62c43e58fb5453259d7]`
-
-INTERNATIONAL NETWORK FOR BAMBOO AND RATTAN. **Bamboo, people and the environment**: [...]. Volume 3: Engineering and Utilization. New Delhi: INBAR; Ottawa: IDRC, 1996. 338 p. ISBN 81-86247-15-7. `[PASS · custodiada · PDF p. 150-161 (a página de identificação é a p. 2 deste PDF: a capa não foi digitalizada) · handle 10625/35933 · sha256 4478892730cc169c0d79494ee0d644edf450734bde8606e36fb138c6ba683af9]`
-
-INTERNATIONAL NETWORK FOR BAMBOO AND RATTAN. **Bamboo, people and the environment**: [...]. Volume 4: Socio-economics and Culture. New Delhi: INBAR; Ottawa: IDRC, 1996. 158 p. ISBN 81-86247-15-7. `[PASS · custodiada · PDF p. 34, 76, 95, 96 · handle 10625/35934 · sha256 c60f604057d25e845e59a1435b6778e8ee7fbd9e2ce1ac8f51d4875f06e76207]`
-
-Nota de licença, e ela vale para os quatro volumes: o próprio repositório do IDRC declara que **o IDRC é titular do direito autoral**, e a obra traz "all rights reserved". Acesso aberto para leitura não é licença de republicação, e nenhum trecho destes volumes pode ser reproduzido em edição sem autorização.
-
-## Revisão acadêmica sobre recursos e utilização na China
-
-DLAMINI, Lindeka C.; FAKUDZE, Sandile; MAKOMBE, Gerly G.; MUSE, Saad; ZHU, Jiangang. Bamboo as a valuable resource and its utilization in historical and modern-day China. **BioResources**, v. 17, n. 1, p. 1926-1938, 2022. DOI 10.15376/biores.17.1.Dlamini. `[PASS · custodiada · PDF p. 1, 2, 3 · DOI resolvido no Crossref · sha256 a716b9539c1378d759af3d6843f7e5af732dc8bc853f9733d67d8da5d25d3336]`
+- TAKWARA, Fabio. **Cooperação Brasil–China: o que a evidência sustenta, o que não foi medido, o que o acesso não deixa ver**. Acervo Soberania Tecnológica. Disponível em: [Cooperação Brasil–China](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/cooperacao-brasil-china/estado-da-arte-em-prosa/).
+- TAKWARA, Fabio. **Bambu, plástico e biomateriais: estado da arte unificado R3**. Acervo Soberania Tecnológica. Disponível em: [Bambu, plástico e biomateriais](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/bambu-plastico/estado-da-arte-bambu-plastico-unificado-r1/).
 
 ## Lacunas de referência declaradas
 
-- **Cooperativa chinesa e volume colhido por província**: continuam sem fonte. A distribuição provincial, a divisão do trabalho e o aproveitamento de resíduo passaram a estar documentados nesta versão (ver Parte III, proceedings de 1996).
-- **Números oficiais de 2021 da Administração Nacional de Florestas e Pastagens da China** (7,5627 milhões de ha; 20 províncias; 8 províncias com 89,72%): vistos apenas em resumos de terceiros. O portal do órgão exige cadastro e o PDF original não foi obtido. Por isso a peça não cita essa série, e trabalha com o inventário 2014-2018 que está custodiado.
-- **Organização da produção em províncias específicas** (qual província se destaca, sistema de parques industriais, cooperativas locais): há indício em fonte jornalística, sem documento custodiado. Fica fora do texto.
-- **43ª Reunião Ordinária, PDF nº 2** (`2025__43a-ro-05-11-2025__43a-reuniao-ordinaria-cs-fibras.pdf`): arquivo de **0 byte** no lote custodiado. O relato da missão foi lido em `2025__43a-ro__memoria.pdf`; a segunda via permanece pendente.
-- **Memórias 37ª, 39ª e 41ª**: custodiadas, consultadas por varredura, mas sem achado que altere este texto. Não são citadas, e isso é escolha, não omissão de leitura.
-- **Proposições da frente parlamentar**: não localizei, no acervo custodiado, proposição da frente que crie instrumento, verba ou programa. A ausência é desta busca.
+- **Cooperativa chinesa e volume colhido por província:** continuam sem fonte custodiada; a distribuição provincial, a divisão de operações e o aproveitamento de resíduos passaram a estar documentados a partir dos proceedings de 1996 e da revisão de 2022.
+- **Inventário chinês de 2021:** números atribuídos à Administração Nacional de Florestas e Pastagens da China (7,5627 milhões de ha; 20 províncias; 8 províncias com 89,72%) apareceram apenas em resumos de terceiros, sem acesso ao PDF original; por isso o texto trabalha exclusivamente com a série 1973–2018 custodiada em [Dlamini et al. (2022)](https://doi.org/10.15376/biores.17.1.Dlamini).
+- **Organização produtiva por província:** referências jornalísticas a parques industriais e cooperativas locais ficaram fora do texto por ausência de documento primário custodiado.
+- **43ª Reunião Ordinária (segunda via):** o arquivo complementar da 43ª RO chegou corrompido (0 byte) no lote custodiado; o relato da missão foi lido na memória principal da reunião (`2025__43a-ro__memoria.pdf`), permanecendo a segunda via pendente.
+- **Memórias 37ª, 39ª e 41ª:** custodiadas e consultadas por varredura, sem achado que altere a narrativa deste recorte.
+- **Proposições da frente parlamentar:** não foi localizada, entre as proposições examinadas neste acervo, iniciativa da frente que crie instrumento, verba ou programa; a ausência refere-se estritamente ao corpus examinado.
