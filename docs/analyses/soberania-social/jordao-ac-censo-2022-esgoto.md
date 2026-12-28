@@ -1,6 +1,8 @@
 ---
 tipo_documental: ficha-academica
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
+homologacao_automatica: false
+homologado_por: "Fabio Takwara (ato soberano expresso em 2026-12-28)"
 gaveta: soberania-social
 frente: SOBERANIA-SOCIAL
 titulo: "Jordão (AC) no Censo 2022: esgotamento sanitário domicílio por domicílio, a partir dos agregados municipais do IBGE"
@@ -14,7 +16,7 @@ arquivo_paginas: 1
 ancoragem: "planilha"
 natureza_da_evidencia: "contagem oficial de domicilios por tipo de esgotamento, municipio de Jordao, Censo 2022"
 regime_de_custodia: "dado publico do IBGE; planilha em custodia privada do eixo"
-data_revisao: 2026-12-27
+data_revisao: 2026-12-28
 responsavel_curadoria: Fabio Takwara
 nota_de_ancora: "a ancora e a variavel da planilha (V00309 a V00316) e a linha do municipio 1200328, nao uma pagina; a planilha tem uma linha por municipio"
 ---

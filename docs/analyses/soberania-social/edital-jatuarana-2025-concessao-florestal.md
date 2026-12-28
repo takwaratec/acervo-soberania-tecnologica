@@ -1,6 +1,8 @@
 ---
 tipo_documental: documento-institucional
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
+homologacao_automatica: false
+homologado_por: "Fabio Takwara (ato soberano expresso em 2026-12-28)"
 gaveta: soberania-social
 frente: SOBERANIA-SOCIAL
 titulo: "Edital de Licitação para Concessão Florestal, Concorrência nº 01/2025 — Floresta Nacional do Jatuarana"
@@ -13,7 +15,7 @@ arquivo_paginas: 48
 ancoragem: "pdf_bloco"
 natureza_da_evidencia: "documento licitatorio oficial de concessao florestal"
 regime_de_custodia: "documento publico; copia em custodia privada do eixo"
-data_revisao: 2026-12-27
+data_revisao: 2026-12-28
 responsavel_curadoria: Fabio Takwara
 ---
 # Concessão florestal da Flona do Jatuarana, leilão na B3 de 2025

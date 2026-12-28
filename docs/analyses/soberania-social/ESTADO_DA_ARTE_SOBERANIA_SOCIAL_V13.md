@@ -1,18 +1,19 @@
 ---
 tipo_documental: estado-da-arte
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
 estado_anterior: homologado-documentalmente
 homologacao_automatica: false
-edicao_publica: "edição de leitura R1.2 (Manual de Redação Takwara, PR #310, merge 189629cd), saneada nos apontamentos A01–A09 da auditoria externa (PR #549), homologada em 27/12/2026 (ATA_DE_HOMOLOGACAO_20261227.md, snapshot e013ec59) e reaberta em 27/12/2026 para ampliação substantiva da seção de bioeconomia, concessões florestais na B3, indicadores do Acre e crítica política autoral (aguardando reconfirmação soberana)"
+homologado_por: "Fabio Takwara (ato soberano expresso em 2026-12-28)"
+edicao_publica: "edição de leitura R1.2 (Manual de Redação Takwara, PR #310, merge 189629cd), saneada nos apontamentos A01–A09 da auditoria externa (PR #549), homologada em 27/12/2026 (ATA_DE_HOMOLOGACAO_20261227.md, snapshot e013ec59) e reaberta em 27/12/2026 para ampliação substantiva da seção de bioeconomia, concessões florestais na B3, indicadores do Acre e crítica política autoral (homologada documentalmente por ato soberano expresso de Fabio Takwara em 28/12/2026 — ATA_DE_HOMOLOGACAO_20261228.md)"
 editoria: Fundamentos
 vinheta: Soberania Social
 autoria_publica: Fabio Takwara
 titulo: "Soberania social: a desigualdade como problema de formação, de território e de política"
 subtitulo: "Da crítica indígena à desigualdade à construção da autonomia coletiva no território brasileiro"
 markdown_integral: "https://github.com/takwaratec/acervo-soberania-tecnologica/blob/main/docs/analyses/soberania-social/ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V13.md"
-data_revisao: 2026-12-27
+data_revisao: 2026-12-28
 responsavel_curadoria: Fabio Takwara
-parecer: "v13 homologada em 25/12/2026 (ATA_DE_HOMOLOGACAO_20261225.md) e reconfirmada em 27/12/2026 após saneamento A01–A09 do PR #549 (ATA_DE_HOMOLOGACAO_20261227.md, snapshot e013ec59); reaberta em 27/12/2026 em em-revisao-documental após ampliação da seção 'A bioeconomia e a floresta em pé' com 4 novas fichas R4 custodiadas (RECIBO_CUSTODIA_BIOECONOMIA_ACRE_20261227.json) e 5 fichas já presentes no Acervo"
+parecer: "v13 homologada em 25/12/2026 (ATA_DE_HOMOLOGACAO_20261225.md) e reconfirmada em 27/12/2026 após saneamento A01–A09 do PR #549 (ATA_DE_HOMOLOGACAO_20261227.md, snapshot e013ec59); saneada nas auditorias externas R1–R3 do PR #553, com Carvalho et al. (2013) homologado no PR #556 e Altamira delimitada, e homologada documentalmente em 28/12/2026 (ATA_DE_HOMOLOGACAO_20261228.md) após ampliação da seção 'A bioeconomia e a floresta em pé' com 4 novas fichas R4 custodiadas (RECIBO_CUSTODIA_BIOECONOMIA_ACRE_20261227.json) e 5 fichas já presentes no Acervo"
 gaveta: soberania-social
 frente: SOBERANIA-SOCIAL
 recorte: "corpus citável do eixo lido em prosa, das origens da crítica da desigualdade ao enfrentamento socioambiental contemporâneo, com 71 entradas bibliográficas reconciliadas (68 vinculadas a fichas no Acervo e 3 referências citadas sem ficha própria) e fontes auxiliares/biográficas separadas"

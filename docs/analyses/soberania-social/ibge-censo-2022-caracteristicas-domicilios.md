@@ -1,6 +1,8 @@
 ---
 tipo_documental: documento-institucional
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
+homologacao_automatica: false
+homologado_por: "Fabio Takwara (ato soberano expresso em 2026-12-28)"
 gaveta: soberania-social
 frente: SOBERANIA-SOCIAL
 titulo: "Censo Demográfico 2022 — Características dos domicílios: resultados do universo"
@@ -14,7 +16,7 @@ arquivo_paginas: 54
 ancoragem: "pdf_bloco"
 natureza_da_evidencia: "fonte primaria oficial, resultados do universo do Censo 2022"
 regime_de_custodia: "dominio publico; copia em custodia privada do eixo"
-data_revisao: 2026-12-27
+data_revisao: 2026-12-28
 responsavel_curadoria: Fabio Takwara
 ---
 # Censo Demográfico 2022, características dos domicílios

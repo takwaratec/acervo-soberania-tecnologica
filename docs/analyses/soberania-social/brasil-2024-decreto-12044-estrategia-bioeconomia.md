@@ -1,10 +1,11 @@
 ---
 schema: ACERVO_FICHA_R1
 tipo_documental: norma-ou-regulamento
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
 homologacao_automatica: false
+homologado_por: "Fabio Takwara (ato soberano expresso em 2026-12-28)"
 versao: 1
-data_revisao: 2026-12-27
+data_revisao: 2026-12-28
 gaveta: soberania-social
 frente: SOBERANIA-SOCIAL
 titulo: "Brasil (2024): Decreto nº 12.044 — Estratégia Nacional de Bioeconomia"
@@ -24,8 +25,8 @@ hash_verificado_em: "2026-12-27"
 arquivo_bytes: 32201
 recibo_custodia: "RECIBO_CUSTODIA_BIOECONOMIA_ACRE_20261227.json"
 responsavel_curadoria: Fabio Takwara
-assistencia_documental: "agente de IA; revisão humana e homologação pendentes"
-declaracao_ia: "ficha R4 produzida a partir da leitura integral do Decreto nº 12.044/2024 custodiado no Drive (SHA-256 conferido em 2026-12-27); homologação humana pendente"
+assistencia_documental: "agente de IA; homologação documental conferida por ato soberano de Fabio Takwara em 2026-12-28"
+declaracao_ia: "ficha R4 produzida a partir da leitura integral do Decreto nº 12.044/2024 custodiado no Drive (SHA-256 conferido em 2026-12-27); homologada documentalmente por ato expresso de Fabio Takwara em 2026-12-28 (ATA_DE_HOMOLOGACAO_20261228.md)"
 ---
 
 # Decreto nº 12.044/2024 — Estratégia Nacional de Bioeconomia
@@ -55,7 +56,7 @@ declaracao_ia: "ficha R4 produzida a partir da leitura integral do Decreto nº 1
 ## 4. Relações científicas e destino editorial
 
 - **Relação com o estado da arte [Soberania Social](ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V13.md):** sustenta a análise da seção *A bioeconomia e a floresta em pé*, articulando-se com [Lei nº 12.484/2011](brasil-2011-lei-12484-pnmcb.md), [Edital Flona do Jatuarana (2025)](edital-jatuarana-2025-concessao-florestal.md) e [Rodrigues et al. (2024)](../bioeconomia-amazonica/sociobioeconomia-tecnologia-social-amazonia-2024.md).
-- **Pendências para homologação:** conferência humana e decisão soberana (mantida em `em-revisao-documental`).
+- **Situação documental:** homologada documentalmente por ato expresso de Fabio Takwara em 28 de dezembro de 2026 (`ATA_DE_HOMOLOGACAO_20261228.md`).
 
 ## 5. Referência ABNT e custódia
 

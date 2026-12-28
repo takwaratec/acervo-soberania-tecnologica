@@ -1,10 +1,11 @@
 ---
 schema: ACERVO_FICHA_R1
 tipo_documental: norma-ou-regulamento
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
 homologacao_automatica: false
+homologado_por: "Fabio Takwara (ato soberano expresso em 2026-12-28)"
 versao: 1
-data_revisao: 2026-12-27
+data_revisao: 2026-12-28
 gaveta: soberania-social
 frente: SOBERANIA-SOCIAL
 titulo: "Brasil (2011): Lei nº 12.484 — Política Nacional de Incentivo ao Manejo Sustentado e ao Cultivo do Bambu (PNMCB)"
@@ -24,8 +25,8 @@ hash_verificado_em: "2026-12-27"
 arquivo_bytes: 9281
 recibo_custodia: "RECIBO_CUSTODIA_BIOECONOMIA_ACRE_20261227.json"
 responsavel_curadoria: Fabio Takwara
-assistencia_documental: "agente de IA; revisão humana e homologação pendentes"
-declaracao_ia: "ficha R4 produzida a partir da leitura integral do texto legal custodiado no Drive (SHA-256 conferido em 2026-12-27); homologação humana pendente"
+assistencia_documental: "agente de IA; homologação documental conferida por ato soberano de Fabio Takwara em 2026-12-28"
+declaracao_ia: "ficha R4 produzida a partir da leitura integral do texto legal custodiado no Drive (SHA-256 conferido em 2026-12-27); homologada documentalmente por ato expresso de Fabio Takwara em 2026-12-28 (ATA_DE_HOMOLOGACAO_20261228.md)"
 ---
 
 # Lei nº 12.484/2011 — Política Nacional de Incentivo ao Manejo Sustentado e ao Cultivo do Bambu (PNMCB)
@@ -56,7 +57,7 @@ declaracao_ia: "ficha R4 produzida a partir da leitura integral do texto legal c
 ## 4. Relações científicas e destino editorial
 
 - **Relação com o estado da arte [Soberania Social](ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V13.md):** ancora o contraste entre a diretriz legal de criar polos nas regiões de maior ocorrência de estoques naturais de bambu (art. 3º, III — como o sudoeste amazônico/Acre) e a omissão do bambu no [Decreto nº 12.044/2024](brasil-2024-decreto-12044-estrategia-bioeconomia.md) (Estratégia Nacional de Bioeconomia) e nos editais de concessão florestal ([Edital Jatuarana, 2025](edital-jatuarana-2025-concessao-florestal.md)).
-- **Pendências para homologação:** conferência humana e decisão soberana (mantida em `em-revisao-documental`).
+- **Situação documental:** homologada documentalmente por ato expresso de Fabio Takwara em 28 de dezembro de 2026 (`ATA_DE_HOMOLOGACAO_20261228.md`).
 
 ## 5. Referência ABNT e custódia
 

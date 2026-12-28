@@ -1,6 +1,8 @@
 ---
 tipo_documental: ficha-academica
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
+homologacao_automatica: false
+homologado_por: "Fabio Takwara (ato soberano expresso em 2026-12-28)"
 gaveta: soberania-social
 frente: SOBERANIA-SOCIAL
 titulo: "Incêndios florestais como fator de mudança na dominância do bambu em florestas abertas no leste do Acre"
@@ -14,7 +16,7 @@ arquivo_paginas: 8
 ancoragem: "pdf_bloco"
 natureza_da_evidencia: "artigo academico empirico de sensoriamento remoto e inventario florestal"
 regime_de_custodia: "acesso aberto em anais do SBSR; copia em custodia privada do eixo"
-data_revisao: 2026-12-27
+data_revisao: 2026-12-28
 responsavel_curadoria: Fabio Takwara
 ---
 # Incêndios florestais e dominância do bambu no leste do Acre

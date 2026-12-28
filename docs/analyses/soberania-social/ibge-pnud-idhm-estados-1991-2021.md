@@ -1,10 +1,11 @@
 ---
 schema: ACERVO_FICHA_R1
 tipo_documental: documento-institucional
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
 homologacao_automatica: false
+homologado_por: "Fabio Takwara (ato soberano expresso em 2026-12-28)"
 versao: 1
-data_revisao: 2026-12-27
+data_revisao: 2026-12-28
 gaveta: soberania-social
 frente: SOBERANIA-SOCIAL
 titulo: "IBGE / PNUD / Ipea (Pesquisa 37): Série histórica do IDHM das 27 Unidades da Federação (1991–2021) — recorte Acre"
@@ -26,8 +27,8 @@ hash_verificado_em: "2026-12-27"
 arquivo_bytes: 10488
 recibo_custodia: "RECIBO_CUSTODIA_BIOECONOMIA_ACRE_20261227.json"
 responsavel_curadoria: Fabio Takwara
-assistencia_documental: "agente de IA; revisão humana e homologação pendentes"
-declaracao_ia: "ficha R4 produzida a partir do JSON oficial da API do IBGE custodiado no Drive (SHA-256 conferido em 2026-12-27); homologação humana pendente"
+assistencia_documental: "agente de IA; homologação documental conferida por ato soberano de Fabio Takwara em 2026-12-28"
+declaracao_ia: "ficha R4 produzida a partir do JSON oficial da API do IBGE custodiado no Drive (SHA-256 conferido em 2026-12-27); homologada documentalmente por ato expresso de Fabio Takwara em 2026-12-28 (ATA_DE_HOMOLOGACAO_20261228.md)"
 ---
 
 # IDHM das Unidades da Federação (IBGE / PNUD / Ipea, 1991–2021) — recorte Acre
@@ -59,7 +60,7 @@ declaracao_ia: "ficha R4 produzida a partir do JSON oficial da API do IBGE custo
 ## 4. Relações científicas e destino editorial
 
 - **Relação com o estado da arte [Soberania Social](ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V13.md):** fornece o indicador oficial verificado de desenvolvimento humano do Acre na seção *A bioeconomia e a floresta em pé*, em conjunto com [IBGE (2024)](ibge-censo-2022-caracteristicas-domicilios.md), [Jordão/AC (2022)](jordao-ac-censo-2022-esgoto.md), [Trata Brasil (2024/2025)](trata-brasil-2025-ranking-saneamento.md) e [FBSP (2026)](fbsp-2026-anuario-seguranca-publica-20ed.md).
-- **Pendências para homologação:** conferência humana e decisão soberana (mantida em `em-revisao-documental`).
+- **Situação documental:** homologada documentalmente por ato expresso de Fabio Takwara em 28 de dezembro de 2026 (`ATA_DE_HOMOLOGACAO_20261228.md`).
 
 ## 5. Referência ABNT e custódia
 

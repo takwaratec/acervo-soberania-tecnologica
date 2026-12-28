@@ -1,10 +1,11 @@
 ---
 schema: ACERVO_FICHA_R1
 tipo_documental: documento-institucional
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
 homologacao_automatica: false
+homologado_por: "Fabio Takwara (ato soberano expresso em 2026-12-28)"
 versao: 1
-data_revisao: 2026-12-27
+data_revisao: 2026-12-28
 gaveta: soberania-social
 frente: SOBERANIA-SOCIAL
 titulo: "FBSP (2026): 20º Anuário Brasileiro de Segurança Pública — feminicídios e violência letal contra mulheres (recorte Acre e Brasil, 2024–2025)"
@@ -25,8 +26,8 @@ arquivo_bytes: 10107355
 arquivo_paginas: 424
 recibo_custodia: "RECIBO_CUSTODIA_BIOECONOMIA_ACRE_20261227.json"
 responsavel_curadoria: Fabio Takwara
-assistencia_documental: "agente de IA; revisão humana e homologação pendentes"
-declaracao_ia: "ficha R4 produzida a partir do PDF integral custodiado (verificação de hash SHA-256 em 2026-12-27), cobrindo o recorte de violência letal contra mulheres e feminicídio (pp. 149 e 160–163); homologação humana pendente"
+assistencia_documental: "agente de IA; homologação documental conferida por ato soberano de Fabio Takwara em 2026-12-28"
+declaracao_ia: "ficha R4 produzida a partir do PDF integral custodiado (verificação de hash SHA-256 em 2026-12-27), cobrindo o recorte de violência letal contra mulheres e feminicídio (pp. 149 e 160–163); homologada documentalmente por ato expresso de Fabio Takwara em 2026-12-28 (ATA_DE_HOMOLOGACAO_20261228.md)"
 ---
 
 # 20º Anuário Brasileiro de Segurança Pública (FBSP, 2026) — recorte violência letal contra mulheres e Acre
@@ -72,7 +73,7 @@ declaracao_ia: "ficha R4 produzida a partir do PDF integral custodiado (verifica
 ## 5. Relações científicas e destino editorial
 
 - **Relação com o estado da arte [Soberania Social](ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V13.md):** sustenta o indicador oficial de violência contra mulheres no Acre na seção *A bioeconomia e a floresta em pé*, em articulação com [IBGE (2024)](ibge-censo-2022-caracteristicas-domicilios.md), [IBGE/PNUD IDHM](ibge-pnud-idhm-estados-1991-2021.md), [Carvalho et al. (2013)](../bambu-botanica/ficha-carvalho-2013-florestas-bambu-amazonia.md) e [Silva et al. (2017)](silva-et-al-2017-incendios-dominancia-bambu.md).
-- **Pendências para homologação:** conferência humana e decisão soberana (mantida em `em-revisao-documental`).
+- **Situação documental:** homologada documentalmente por ato expresso de Fabio Takwara em 28 de dezembro de 2026 (`ATA_DE_HOMOLOGACAO_20261228.md`).
 
 ## 6. Referência ABNT e custódia
 

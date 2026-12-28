@@ -1,6 +1,8 @@
 ---
 tipo_documental: ficha-academica
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
+homologacao_automatica: false
+homologado_por: "Fabio Takwara (ato soberano expresso em 2026-12-28)"
 gaveta: soberania-social
 frente: SOBERANIA-SOCIAL
 titulo: "Management implications of long-term tree growth and mortality rates: a modeling study of big-leaf mahogany (Swietenia macrophylla) in the Brazilian Amazon"
@@ -14,7 +16,7 @@ arquivo_paginas: 9
 ancoragem: "pdf_bloco"
 natureza_da_evidencia: "modelagem de crescimento e mortalidade com aneis anuais de 32 discos de mogno"
 regime_de_custodia: "artigo em custodia privada do eixo; versao do autor disponivel"
-data_revisao: 2026-12-27
+data_revisao: 2026-12-28
 responsavel_curadoria: Fabio Takwara
 ---
 # Idade e diâmetro do mogno, e o que a norma de corte assume
