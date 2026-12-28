@@ -1,6 +1,7 @@
 ---
 schema: ACERVO_FICHA_R1
-tipo_documental: ficha-resumo-metadados
+tipo_documental: resenha-academica
+subtipo_documental: ficha-resumo-metadados
 estado_documental: em-revisao-documental
 homologacao_automatica: false
 versao: 2

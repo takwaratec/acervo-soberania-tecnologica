@@ -1,6 +1,6 @@
 ---
 schema: ACERVO_FICHA_R1
-tipo_documental: ficha-institucional
+tipo_documental: ficha-cientifica
 estado_documental: em-revisao-documental
 homologacao_automatica: false
 versao: 1
