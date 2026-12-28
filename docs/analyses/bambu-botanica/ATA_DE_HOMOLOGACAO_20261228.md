@@ -10,7 +10,7 @@ data: 2026-12-28
 responsavel_curadoria: Fabio Takwara
 assistencia_documental: "agente de IA, sujeito a revisao humana"
 homologacao_automatica: false
-versao: 1
+versao: 2
 data_revisao: 2026-12-28
 ---
 
@@ -18,26 +18,26 @@ data_revisao: 2026-12-28
 
 ## 1. O ato
 
-Em **28 de dezembro de 2026**, o soberano **Fabio Takwara** autorizou expressamente a **homologação documental** do pacote de **O Bambu · Bambu-Botânica** no **PR #559** após a conclusão integral do GOAL terminal `PR559_SANEAMENTO_TERMINAL_MARKDOWN_R4` (saneamento B01, B03 e B04), a aprovação remota em GitHub Actions (`Governance Check / validate = PASS` no commit `5a1b26c7`, após o ato A9.3 no PR #560 e a remoção da entrada legada de `mkdocs.yml` no PR #561) e a leitura autoral final no VS Code.
+Em **28 de dezembro de 2026**, o soberano **Fabio Takwara** autorizou expressamente a **homologação documental** do pacote de **O Bambu · Bambu-Botânica** (PR #559, merge `1c2f4596559e31c0e4f487df3d492b73221ddbb6`) e, ato contínuo, o **saneamento residual conclusivo** determinado pelo GOAL terminal `PR559_HOMOLOGACAO_DOCUMENTAL_RESIDUAL_V4_R4` (Seção 2) e pela Política de Publicação Contínua do ALMANAKÊ (PR #42, item 4), preservando integralmente as 20 fichas homologadas, `srivastava-2019` em revisão documental e o arquivo HTML intocado.
 
 Este ato **homologa documentalmente**:
 
-- o estado da arte canônico em Markdown **`estado-da-arte-bambu-botanica.md`** (`46.403` bytes, SHA-256 `5745e50a2aa567d982d286370e55d66cdf75f078cdf08e146da7af031f34114a`);
-- o índice da gaveta **`index.md`** (`6.860` bytes, SHA-256 `78d23e112b9e77dc9fb5c5308631f8423674b00e22a5a7f25be4cac0e3c9fbd0`);
+- o estado da arte canônico em Markdown **`estado-da-arte-bambu-botanica.md`** (v5, saneamento residual concluído: `45.638` bytes, SHA-256 `3bf8657b9006440c2471b5e2ec0e242413779a24e53abca2ce2403e4920710cc`);
+- o índice da gaveta **`index.md`** (`7.070` bytes, SHA-256 `e5ae4081f19298c5f5f2f4422ccb6324b270ccd7f24a2ab44d4f37d273f4d123`);
 - as **19 fichas científicas no MTCC — Motor Takwara de Curadoria Científica (`ACERVO_FICHA_R1`)** com texto integral custodiado no Drive pessoal (`gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/...`), somando-se à ficha já homologada **`ficha-carvalho-2013-florestas-bambu-amazonia.md`** (PR #556, merge `e71c7fa36bc375a27f9ac02a9ef1bd22191116d8`, preservada intacta: `10.931` bytes, SHA-256 `57ac0cf54182d2c08d935457090bd726dbe000de87c06344b8911fbb90603216`).
 
 ## 2. Delimitações expressas (não homologadas por este ato)
 
 - **Apontamento B04 — `srivastava-2019-bambu-fossil-oligoceno.md`:** permanece em **`em-revisao-documental`** (`subtipo_documental: ficha-resumo-metadados`), com PDF integral pendente sob paywall Elsevier; **não é homologada como fonte integralmente lida**.
 - **HTML fora desta etapa (Seção 3 do GOAL):** `estado-da-arte-bambu-botanica.html` (`50.041` bytes, SHA-256 `3070a8439b76330b9e5ad58cf6fc5a486087776ad65bcfb1de95d65bcc969686`) foi preservado byte a byte intacto sem regeneração; não espelha o delta terminal do Markdown e terá sua geração/revisão tratada na etapa de integração editorial do jornal.
-- **Referências contextuais:** as 5 referências contextuais declaradas na Bibliografia (`Chia & Sun 1982`, `Day 2014`, `Judziewicz & Sepsenwol 2007`, `Shaughnessy 2005`, `Soreng et al. 2022`) permanecem declaradas sem ficha própria.
+- **Referências históricas/contextuais adiadas (pendências documentais):** as 5 referências sem ficha própria (`Chia & Sun 1982`, `Day 2014`, `Judziewicz & Sepsenwol 2007`, `Shaughnessy 2005`, `Soreng et al. 2022`) foram retiradas da base factual definitiva do Markdown canônico e registradas separadamente na seção de pendências documentais (*Soreng et al., 2022* permanece mencionado no corpo apenas por atribuição indireta explícita via `Zhou et al., 2026`).
 
 ## 3. Selos SHA-256 dos artefatos homologados neste ato
 
 | Arquivo (`docs/analyses/bambu-botanica/`) | Bytes | SHA-256 |
 | :--- | ---: | :--- |
-| `estado-da-arte-bambu-botanica.md` | 46.403 | `5745e50a2aa567d982d286370e55d66cdf75f078cdf08e146da7af031f34114a` |
-| `index.md` | 6.860 | `78d23e112b9e77dc9fb5c5308631f8423674b00e22a5a7f25be4cac0e3c9fbd0` |
+| `estado-da-arte-bambu-botanica.md` | 45.638 | `3bf8657b9006440c2471b5e2ec0e242413779a24e53abca2ce2403e4920710cc` |
+| `index.md` | 7.070 | `e5ae4081f19298c5f5f2f4422ccb6324b270ccd7f24a2ab44d4f37d273f4d123` |
 | `ficha-bhatia-2025-ventriculmus-neyveliensis.md` | 7.980 | `ae5a1b52cc4f11e8061804b020977874ad4faf67751ee7722e3798aeef3151b9` |
 | `ficha-canavan-2016-global-distribution-bamboos.md` | 6.949 | `cf20f8b221b0c5831d02b8fdebe90b2e384e0b6ff7cd9f301a7c07062158cab9` |
 | `ficha-chen-2022-rapid-growth-moso-bamboo.md` | 7.815 | `afe3b6946b1729a9ba17277a74636b43dcc851cb874fdc03bd2df8c50c6d1302` |

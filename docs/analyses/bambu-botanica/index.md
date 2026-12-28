@@ -21,7 +21,7 @@ Não fica aqui: o **dano** e patologias por ataque biológico (`bambu-fitossanid
 ## Documentos da gaveta
 
 ### Sínteses e prosa principal
-- [estado-da-arte-bambu-botanica.md](estado-da-arte-bambu-botanica.md) ([HTML](estado-da-arte-bambu-botanica.html)) — peça principal em prosa da gaveta (renomeada de `estado-da-arte-em-prosa.md`; edição canônica homologada documentalmente por ato soberano de Fabio Takwara em 2026-12-28 sob o Manual de Redação Takwara R1.3, ancorada nas 21 fichas MTCC).
+- [estado-da-arte-bambu-botanica.md](estado-da-arte-bambu-botanica.md) ([HTML](estado-da-arte-bambu-botanica.html)) — peça principal em prosa da gaveta (renomeada de `estado-da-arte-em-prosa.md`; edição canônica homologada documentalmente por ato soberano de Fabio Takwara em 2026-12-28 sob o Manual de Redação Takwara R1.3 e Política de Publicação Contínua PR #42, com saneamento residual do GOAL `PR559_HOMOLOGACAO_DOCUMENTAL_RESIDUAL_V4_R4`, ancorada nas 20 fichas integrais homologadas no MTCC, mantendo `Srivastava et al., 2019` em pendência documental).
 - [estado-da-arte.md](estado-da-arte.md) — síntese técnica anterior em tópicos (`em-revisao-documental`; pendente de definição editorial).
 
 ### Fichas científicas no MTCC — Motor Takwara de Curadoria Científica (`ACERVO_FICHA_R1`) — Lote 1 (7 fichas)
