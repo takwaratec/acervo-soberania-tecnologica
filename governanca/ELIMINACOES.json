@@ -185,6 +185,28 @@
    "autorizacao": "Ordem do soberano de 2026-12-24 (DM: 'Acatar e homologar') — acatamento das ressalvas R3 e homologacao da v5",
    "por": "FABIO_SOBERANO",
    "substituto": "docs/analyses/cooperacao-brasil-china/AUDITORIA_SOL_COOPERACAO-BRASIL-CHINA_MANIFEST_R1_f0cfed43.json"
+  },
+  {
+   "slug": "renomeacao-bambu-botanica-estado-da-arte-em-prosa-md",
+   "caminho": "docs/analyses/bambu-botanica/estado-da-arte-em-prosa.md",
+   "sha256": "f99c2594b2c43c9a6fcc4e05fef096f8bace8d65cc42bfeaf7b0b6708048ebd0",
+   "bytes": 33894,
+   "data": "2026-12-28",
+   "motivo": "renomeacao da peca publica principal da gaveta BAMBU-BOTANICA para vincular o nome do arquivo a gaveta (estado-da-arte-bambu-botanica.md), evitando colisao com outros arquivos genericos estado-da-arte-em-prosa.md (PR #559). Historico integral preservado no Git.",
+   "autorizacao": "Ordem expressa de Fabio Takwara em 2026-12-28 ('Vamos comecar renomeando o arquivo...') e confirmacao expressa de ato A9.3 ('prossiga') em 2026-12-28.",
+   "por": "FABIO_SOBERANO",
+   "substituto": "docs/analyses/bambu-botanica/estado-da-arte-bambu-botanica.md"
+  },
+  {
+   "slug": "renomeacao-bambu-botanica-estado-da-arte-em-prosa-html",
+   "caminho": "docs/analyses/bambu-botanica/estado-da-arte-em-prosa.html",
+   "sha256": "9b5e2936ab309527550243989678b3f8a5034ed9d902cdda887d224212f7019b",
+   "bytes": 41287,
+   "data": "2026-12-28",
+   "motivo": "renomeacao do par HTML correspondente da gaveta BAMBU-BOTANICA para estado-da-arte-bambu-botanica.html (PR #559). Historico integral preservado no Git.",
+   "autorizacao": "Ordem expressa de Fabio Takwara em 2026-12-28 ('Vamos comecar renomeando o arquivo...') e confirmacao expressa de ato A9.3 ('prossiga') em 2026-12-28.",
+   "por": "FABIO_SOBERANO",
+   "substituto": "docs/analyses/bambu-botanica/estado-da-arte-bambu-botanica.html"
   }
  ]
 }
