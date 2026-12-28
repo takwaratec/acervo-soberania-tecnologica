@@ -1,8 +1,9 @@
 ---
 tipo_documental: estado-da-arte
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
 estado_anterior: homologado-documentalmente
 homologacao_automatica: false
+homologado_por: "Fabio Takwara (ato soberano expresso em 2026-12-28)"
 edicao_publica: "edição de leitura R1.2 (Manual de Redação Takwara, PR #310, merge 189629cd), saneada nos apontamentos A01–A09 da auditoria externa (PR #549), homologada em 27/12/2026 (ATA_DE_HOMOLOGACAO_20261227.md, snapshot e013ec59) e reaberta em 27/12/2026 para ampliação substantiva da seção de bioeconomia, concessões florestais na B3, indicadores do Acre e crítica política autoral (homologada documentalmente por ato soberano expresso de Fabio Takwara em 28/12/2026 — ATA_DE_HOMOLOGACAO_20261228.md)"
 editoria: Fundamentos
 vinheta: Soberania Social

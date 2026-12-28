@@ -60,3 +60,11 @@ O que este ato **não** autoriza automaticamente:
 
 Qualquer alteração substantiva posterior reabre o documento correspondente para `em-revisao-documental`.
 Homologação documental não equivale a revisão por pares nem validação experimental; a autoridade da homologação e a responsabilidade editorial são de **Fabio Takwara**.
+
+## 4. Adendo de reconfirmação no mesmo dia (28/12/2026 — PR #557)
+
+Após a lavratura desta ata, **Fabio Takwara** autorizou a incorporação na seção *A matéria, o resíduo e a técnica* da advertência sanitária e institucional de **Walter Liese (1981)** (ancorada na ficha já homologada `docs/analyses/bambu-passivo-ambiental/ficha-liese-1981-methods-treatment-preservation.md`, reconciliando a bibliografia de 71 para **72 entradas** `[1]`–`[72]`) e reconfirmou expressamente a homologação documental da edição resultante:
+
+| Objeto reconfirmado (PR #557) | Bytes | SHA-256 | Estado após adendo |
+|---|---:|---|---|
+| `ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V13.md` | 129.601 | `97e543947a932b8c02cdb56c311aa23db87fd9d13b49c262f65fc218002d17c7` | `homologado-documentalmente` |
