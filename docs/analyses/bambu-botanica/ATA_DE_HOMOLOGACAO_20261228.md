@@ -10,7 +10,7 @@ data: 2026-12-28
 responsavel_curadoria: Fabio Takwara
 assistencia_documental: "agente de IA, sujeito a revisao humana"
 homologacao_automatica: false
-versao: 2
+versao: 3
 data_revisao: 2026-12-28
 ---
 
@@ -23,7 +23,8 @@ Em **28 de dezembro de 2026**, o soberano **Fabio Takwara** autorizou expressame
 Este ato **homologa documentalmente**:
 
 - o estado da arte canônico em Markdown **`estado-da-arte-bambu-botanica.md`** (v5, saneamento residual concluído: `45.638` bytes, SHA-256 `3bf8657b9006440c2471b5e2ec0e242413779a24e53abca2ce2403e4920710cc`);
-- o índice da gaveta **`index.md`** (`7.070` bytes, SHA-256 `e5ae4081f19298c5f5f2f4422ccb6324b270ccd7f24a2ab44d4f37d273f4d123`);
+- a tradução integral em inglês (EN) **`traducoes/estado-da-arte-bambu-botanica-en.md`** (`45.479` bytes, SHA-256 `66e1dd19ddd1b444789d3a461ee2e829e65536f8f2ac9a0204d99f1bf5e1e749`, PR #563);
+- o índice da gaveta **`index.md`** (`7.324` bytes, SHA-256 `d4fe1066d39349a92424aff41694c1cd59cd875a14845368020f6444a536fd91`);
 - as **19 fichas científicas no MTCC — Motor Takwara de Curadoria Científica (`ACERVO_FICHA_R1`)** com texto integral custodiado no Drive pessoal (`gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/...`), somando-se à ficha já homologada **`ficha-carvalho-2013-florestas-bambu-amazonia.md`** (PR #556, merge `e71c7fa36bc375a27f9ac02a9ef1bd22191116d8`, preservada intacta: `10.931` bytes, SHA-256 `57ac0cf54182d2c08d935457090bd726dbe000de87c06344b8911fbb90603216`).
 
 ## 2. Delimitações expressas (não homologadas por este ato)
@@ -37,7 +38,8 @@ Este ato **homologa documentalmente**:
 | Arquivo (`docs/analyses/bambu-botanica/`) | Bytes | SHA-256 |
 | :--- | ---: | :--- |
 | `estado-da-arte-bambu-botanica.md` | 45.638 | `3bf8657b9006440c2471b5e2ec0e242413779a24e53abca2ce2403e4920710cc` |
-| `index.md` | 7.070 | `e5ae4081f19298c5f5f2f4422ccb6324b270ccd7f24a2ab44d4f37d273f4d123` |
+| `traducoes/estado-da-arte-bambu-botanica-en.md` | 45.479 | `66e1dd19ddd1b444789d3a461ee2e829e65536f8f2ac9a0204d99f1bf5e1e749` |
+| `index.md` | 7.324 | `d4fe1066d39349a92424aff41694c1cd59cd875a14845368020f6444a536fd91` |
 | `ficha-bhatia-2025-ventriculmus-neyveliensis.md` | 7.980 | `ae5a1b52cc4f11e8061804b020977874ad4faf67751ee7722e3798aeef3151b9` |
 | `ficha-canavan-2016-global-distribution-bamboos.md` | 6.949 | `cf20f8b221b0c5831d02b8fdebe90b2e384e0b6ff7cd9f301a7c07062158cab9` |
 | `ficha-chen-2022-rapid-growth-moso-bamboo.md` | 7.815 | `afe3b6946b1729a9ba17277a74636b43dcc851cb874fdc03bd2df8c50c6d1302` |
