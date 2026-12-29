@@ -105,6 +105,10 @@ Licença CC0: o vocabulário da API Zenodo usa `cc0-1.0`, mas o rascunho/registr
 histórico `cc-zero`. O CLI aceita as duas grafias, normaliza para `cc0-1.0` no payload e compara
 `cc-zero` e `cc0-1.0` como equivalentes; licença de outra família continua sendo divergência.
 
+Checksums: o Zenodo legado/stub retorna `md5:<hex>`; o Zenodo Sandbox (InvenioRDM) retorna o hex
+MD5 puro no campo `checksum`. O CLI aceita as duas formas ao verificar rascunho, upload e registro
+público (`extrair_md5`), sem dispensar a conferência de conteúdo.
+
 ## Autorização (`TAKWARATEC_AUTORIZACAO_PUBLICACAO_R1`)
 
 ```json

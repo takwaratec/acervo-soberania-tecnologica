@@ -43,6 +43,7 @@ class EstadoStub:
         }
         self.datacite = {}
         self.orcid_person = {}
+        self.publico_files_lista = False
 
     def novo_id(self):
         self.proximo_id += 1
@@ -232,10 +233,15 @@ class Handler(BaseHTTPRequestHandler):
 
     def _publico(self, r):
         md = {k: v for k, v in (r.get("metadata") or {}).items() if k != "prereserve_doi"}
-        entradas = {f["filename"]: {"checksum": f["checksum"], "size": f["filesize"]}
-                    for f in r.get("files", [])}
+        if getattr(self.estado, "publico_files_lista", False):
+            arquivos = [{"id": f.get("id"), "filename": f.get("filename"), "key": f.get("filename"),
+                         "filesize": f.get("filesize"), "size": f.get("filesize"),
+                         "checksum": f.get("checksum")} for f in r.get("files", [])]
+        else:
+            arquivos = {"entries": {f["filename"]: {"checksum": f["checksum"], "size": f["filesize"]}
+                                    for f in r.get("files", [])}}
         return {"id": r["id"], "doi": r.get("doi"), "conceptdoi": r.get("conceptdoi"),
-                "metadata": md, "files": {"entries": entradas},
+                "metadata": md, "files": arquivos,
                 "owners": [{"id": "1560974"}], "status": "published" if r.get("state") == "done" else "draft"}
 
 
@@ -347,6 +353,11 @@ class TestRegras(BaseTest):
         m["metadados"]["license"] = "cc-zero"
         self.assertEqual(P.validar_manifesto(m, self.raiz), [])
         self.assertEqual(P.montar_payload(m)["metadados"]["license"], "cc0-1.0")
+
+    def test_extrair_md5_aceita_prefixo_e_hex_puro(self):
+        self.assertEqual(P.extrair_md5("md5:" + "a" * 32), "a" * 32)
+        self.assertEqual(P.extrair_md5("B" * 32), "b" * 32)
+        self.assertIsNone(P.extrair_md5("nao-e-md5"))
 
     def test_autorizacao_vinculada_ao_hash(self):
         payload = P.montar_payload(self.manifesto)
@@ -594,6 +605,15 @@ class TestPublicacao(BaseTest):
         self.assertEqual(res["estado"], "PUBLICADO")
         self.assertEqual(self.estado.registros[did]["state"], "done")
 
+    def test_publicar_aceita_checksum_sem_prefixo_md5_do_sandbox(self):
+        did, auth, psha = self._preparar_deposito()
+        f = self.estado.registros[did]["files"][0]
+        f["checksum"] = f["checksum"].split(":", 1)[1] if f["checksum"].startswith("md5:") else f["checksum"]
+        res = P.executar_publicacao(self.ctx, self.manifesto, auth, "tok", psha=psha, deposito_id=str(did))
+        self.assertEqual(res["estado"], "PUBLICADO")
+        self.assertTrue(res["reconciliacao"]["verificacao_arquivos"]["ok"])
+        self.assertEqual(self.estado.registros[did]["state"], "done")
+
 
 class TestReconciliacao(BaseTest):
     def _semear(self, doi, datacite_orcids, orcid_works):
@@ -634,6 +654,48 @@ class TestReconciliacao(BaseTest):
         self._semear(doi, [P.ORCID_HISTORICO], [])
         res = P.reconciliar(self.ctx, doi=doi)
         self.assertEqual(res["integracao_datacite_orcid"], "ORCID_HISTORICO_NO_DATACITE")
+
+    def test_reconciliar_aceita_files_lista_com_checksum_sandbox(self):
+        doi = "10.5281/zenodo.2000"
+        self._semear(doi, [P.ORCID_CANONICO], [doi])
+        md = self.raiz / self.manifesto["arquivos"][0]["caminho"]
+        conteudo = md.read_bytes()
+        self.estado.registros[2000]["files"] = [{
+            "id": "f1", "filename": md.name, "filesize": len(conteudo),
+            "checksum": hashlib.md5(conteudo).hexdigest(),
+        }]
+        self.estado.publico_files_lista = True
+        res = P.reconciliar(self.ctx, doi=doi, manifesto=self.manifesto)
+        self.assertTrue(res["verificacao_arquivos"]["ok"], res["verificacao_arquivos"])
+        self.assertIn(md.name, res["verificacao_arquivos"]["arquivos"])
+
+    def test_reconciliar_rejeita_checksum_invalido(self):
+        doi = "10.5281/zenodo.2000"
+        self._semear(doi, [P.ORCID_CANONICO], [doi])
+        md = self.raiz / self.manifesto["arquivos"][0]["caminho"]
+        self.estado.registros[2000]["files"] = [{
+            "id": "f1", "filename": md.name, "filesize": md.stat().st_size,
+            "checksum": "nao-e-md5",
+        }]
+        self.estado.publico_files_lista = True
+        res = P.reconciliar(self.ctx, doi=doi, manifesto=self.manifesto)
+        self.assertFalse(res["verificacao_arquivos"]["ok"])
+        self.assertTrue(any("checksum inválido" in e for e in res["verificacao_arquivos"]["erros"]))
+
+    def test_reconciliar_rejeita_sha256_local_divergente_do_manifesto(self):
+        doi = "10.5281/zenodo.2000"
+        self._semear(doi, [P.ORCID_CANONICO], [doi])
+        md = self.raiz / self.manifesto["arquivos"][0]["caminho"]
+        md.write_text("# Artigo\n\nConteúdo local alterado após o manifesto.\n", encoding="utf-8")
+        conteudo = md.read_bytes()
+        self.estado.registros[2000]["files"] = [{
+            "id": "f1", "filename": md.name, "filesize": len(conteudo),
+            "checksum": hashlib.md5(conteudo).hexdigest(),
+        }]
+        self.estado.publico_files_lista = True
+        res = P.reconciliar(self.ctx, doi=doi, manifesto=self.manifesto)
+        self.assertFalse(res["verificacao_arquivos"]["ok"])
+        self.assertTrue(any("sha256 divergente" in e for e in res["verificacao_arquivos"]["erros"]))
 
 
 class TestReciboEInventario(BaseTest):
