@@ -33,7 +33,9 @@ class EstadoStub:
         self.proximo_id = 1000
         self.requisicoes = []
         self.criacoes = 0
+        self.uploads = 0
         self.falhar_apos_criar = False
+        self.falhar_upload_modo = None
         self.falhar_publicacao = False
         self.orcid_works = {
             P.ORCID_CANONICO: [],
@@ -145,7 +147,18 @@ class Handler(BaseHTTPRequestHandler):
             if not r:
                 return self._json(404, {"status": 404})
             conteudo, nome = self._extrair_multipart(corpo)
+            self.estado.uploads += 1
+            modo = self.estado.falhar_upload_modo
+            if modo == "antes_de_salvar":
+                self.estado.falhar_upload_modo = None
+                return self._json(500, {"status": 500, "message": "upload falhou antes de salvar"})
             fid = hashlib.md5(nome.encode()).hexdigest()[:12]
+            if modo == "apos_salvar":
+                self.estado.falhar_upload_modo = None
+                r["files"].append({"id": fid, "filename": nome, "filesize": len(conteudo),
+                                   "checksum": "md5:" + hashlib.md5(conteudo).hexdigest(),
+                                   "conteudo": conteudo})
+                return self._json(500, {"status": 500, "message": "upload falhou depois de salvar"})
             r["files"].append({"id": fid, "filename": nome, "filesize": len(conteudo),
                                "checksum": "md5:" + hashlib.md5(conteudo).hexdigest(),
                                "conteudo": conteudo})
@@ -448,6 +461,38 @@ class TestDeposito(BaseTest):
         self.assertTrue(any("/api/deposit/depositions" == p for _, p in self.estado.requisicoes))
         self.assertFalse(any("/actions/publish" in p for _, p in self.estado.requisicoes))
 
+    def test_falha_no_upload_apos_salvar_retoma_sem_duplicar(self):
+        self.estado.falhar_upload_modo = "apos_salvar"
+        with self.assertRaises(P.ErroConexao):
+            self._depositar()
+        self.assertEqual(self.estado.uploads, 1)
+        estados = list((self.raiz / "estado").glob("deposito_*.json"))
+        st = json.loads(estados[0].read_text())
+        self.assertEqual(st["estado"], "INCERTO_UPLOAD")
+        did = st["deposito_id"]
+        self.assertEqual(len(self.estado.registros[did]["files"]), 1)
+        res = self._depositar(retomar=True)
+        self.assertEqual(res["estado"]["estado"], "DEPOSITADO_RASCUNHO")
+        self.assertEqual(self.estado.uploads, 1)  # reutilizou o arquivo remoto, não reenviou
+        self.assertEqual(len(self.estado.registros[did]["files"]), 1)
+        self.assertTrue(res["arquivos_enviados"][0]["reutilizado"])
+
+    def test_falha_no_upload_antes_de_salvar_retoma_uma_vez(self):
+        self.estado.falhar_upload_modo = "antes_de_salvar"
+        with self.assertRaises(P.ErroConexao):
+            self._depositar()
+        self.assertEqual(self.estado.uploads, 1)
+        estados = list((self.raiz / "estado").glob("deposito_*.json"))
+        st = json.loads(estados[0].read_text())
+        did = st["deposito_id"]
+        self.assertEqual(st["estado"], "INCERTO_UPLOAD")
+        self.assertEqual(len(self.estado.registros[did]["files"]), 0)
+        res = self._depositar(retomar=True)
+        self.assertEqual(res["estado"]["estado"], "DEPOSITADO_RASCUNHO")
+        self.assertEqual(self.estado.uploads, 2)  # tentou de novo uma vez
+        self.assertEqual(len(self.estado.registros[did]["files"]), 1)
+        self.assertFalse(res["arquivos_enviados"][0]["reutilizado"])
+
     def test_retomar_apos_estado_depositado_e_idempotente(self):
         r1 = self._depositar()
         r2 = self._depositar(retomar=True)
@@ -493,6 +538,17 @@ class TestPublicacao(BaseTest):
         auth2 = dict(auth, deposito_id="9999")
         with self.assertRaises(P.ErroAutorizacao):
             P.executar_publicacao(self.ctx, self.manifesto, auth2, "tok", psha=psha, deposito_id=str(did))
+        self.assertEqual(self.estado.registros[did]["state"], "unsubmitted")
+
+    def test_publicar_recusa_conteudo_adulterado_mesmo_tamanho(self):
+        did, auth, psha = self._preparar_deposito()
+        f = self.estado.registros[did]["files"][0]
+        adulterado = b"X" + f["conteudo"][1:]
+        self.assertEqual(len(adulterado), len(f["conteudo"]))
+        f["conteudo"] = adulterado
+        f["checksum"] = "md5:" + hashlib.md5(adulterado).hexdigest()
+        with self.assertRaises(P.ErroValidacao):
+            P.executar_publicacao(self.ctx, self.manifesto, auth, "tok", psha=psha, deposito_id=str(did))
         self.assertEqual(self.estado.registros[did]["state"], "unsubmitted")
 
     def test_publicar_recusa_se_metadado_do_rascunho_divergir(self):

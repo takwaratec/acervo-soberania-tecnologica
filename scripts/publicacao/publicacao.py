@@ -732,6 +732,7 @@ def executar_deposito(ctx: Contexto, manifesto: dict, auth: dict, token: str, *,
     chave = chave_idempotencia(payload, psha)
     caminho_estado = ctx.estado_dir / f"deposito_{chave[:24]}.json"
     estado = None
+    did = None
     if caminho_estado.exists():
         estado = carregar_json(caminho_estado)
         if not retomar:
@@ -744,78 +745,131 @@ def executar_deposito(ctx: Contexto, manifesto: dict, auth: dict, token: str, *,
         if estado.get("estado") == "INCERTO":
             remoto = buscar_duplicado_remoto(ctx, token, payload["metadados"], payload.get("proveniencia"))
             if remoto:
-                estado.update({"estado": "DEPOSITADO_RASCUNHO", "deposito_id": remoto.get("id"),
+                did = int(remoto["id"])
+                estado.update({"deposito_id": did, "estado": "RASCUNHO_CRIADO",
                                "doi": remoto.get("doi"), "origem_retomada": "REMOTO_ENCONTRADO",
                                "atualizado_utc": agora_iso()})
                 gravar_json_atomico(caminho_estado, estado)
-                return {"já_registrado": True, "deposito_id": remoto.get("id"),
-                        "estado": estado, "origem_retomada": "REMOTO_ENCONTRADO"}
-
-    remoto = buscar_duplicado_remoto(ctx, token, payload["metadados"], payload.get("proveniencia"))
-    if remoto:
-        raise ErroDuplicidade(
-            f"depósito remoto equivalente já existe: id={remoto.get('id')} doi={remoto.get('doi')} "
-            f"titulo={str((remoto.get('metadata') or {}).get('title') or '')[:60]}")
-
-    estado = {"schema": "TAKWARATEC_ESTADO_DEPOSITO_R1", "chave_idempotencia": chave,
-              "payload_sha256": psha, "objeto": payload["objeto"], "versao": payload["versao"],
-              "estado": "SUBMETENDO", "criado_utc": agora_iso(), "deposito_id": None, "doi": None}
-    gravar_json_atomico(caminho_estado, estado)
-
-    try:
-        if nova_versao_de:
-            status, criado = http_json(ctx, "POST",
-                ctx.url(ctx.base_zenodo, f"/api/deposit/depositions/{nova_versao_de}/actions/newversion"),
-                token=token, payload={})
-            novo = (criado.get("links") or {}).get("newversion")
-            if not novo:
-                raise ErroConexao("resposta de newversion sem links.newversion")
-            did = int(novo.rstrip("/").split("/")[-1])
-            _, draft = http_json(ctx, "GET", ctx.url(ctx.base_zenodo, f"/api/deposit/depositions/{did}"), token=token)
-            for f in (draft.get("files") or []):
-                fid = f.get("id")
-                if fid:
-                    http_json(ctx, "DELETE", ctx.url(ctx.base_zenodo, f"/api/deposit/depositions/{did}/files/{fid}"),
-                              token=token)
-            estado.update({"deposito_id": did, "estado": "RASCUNHO_CRIADO", "nova_versao_de": nova_versao_de,
-                           "atualizado_utc": agora_iso()})
+        if did is None and estado.get("estado") in ("RASCUNHO_CRIADO", "INCERTO_UPLOAD",
+                                                     "ENVIANDO_ARQUIVOS", "ERRO_UPLOAD") and estado.get("deposito_id"):
+            did = int(estado["deposito_id"])
+            estado["origem_retomada"] = estado.get("origem_retomada") or "ESTADO_LOCAL"
+            estado["estado"] = "RASCUNHO_CRIADO"
             gravar_json_atomico(caminho_estado, estado)
-        else:
-            _, criado = http_json(ctx, "POST", ctx.url(ctx.base_zenodo, "/api/deposit/depositions"),
-                                  token=token, payload={"metadata": payload["metadados"]})
-            did = int(criado.get("id"))
-            estado.update({"deposito_id": did, "estado": "RASCUNHO_CRIADO",
-                           "doi_prereservado": ((criado.get("metadata") or {}).get("prereserve_doi") or {}).get("doi"),
-                           "atualizado_utc": agora_iso()})
-            gravar_json_atomico(caminho_estado, estado)
-    except ErroHTTP as e:
-        if e.status >= 500:
-            estado.update({"estado": "INCERTO", "erro": f"HTTP {e.status}", "atualizado_utc": agora_iso()})
-            gravar_json_atomico(caminho_estado, estado)
-            raise ErroConexao(f"resposta {e.status} ao criar rascunho; estado INCERTO — use --retomar")
-        estado.update({"estado": "ERRO", "erro": f"HTTP {e.status}", "atualizado_utc": agora_iso()})
+
+    if did is None:
+        remoto = buscar_duplicado_remoto(ctx, token, payload["metadados"], payload.get("proveniencia"))
+        if remoto:
+            raise ErroDuplicidade(
+                f"depósito remoto equivalente já existe: id={remoto.get('id')} doi={remoto.get('doi')} "
+                f"titulo={str((remoto.get('metadata') or {}).get('title') or '')[:60]}")
+
+        estado = {"schema": "TAKWARATEC_ESTADO_DEPOSITO_R1", "chave_idempotencia": chave,
+                  "payload_sha256": psha, "objeto": payload["objeto"], "versao": payload["versao"],
+                  "estado": "SUBMETENDO", "criado_utc": agora_iso(), "deposito_id": None, "doi": None}
         gravar_json_atomico(caminho_estado, estado)
-        raise ErroValidacao(f"Zenodo recusou o rascunho: HTTP {e.status}")
-    except ErroConexao:
-        estado.update({"estado": "INCERTO", "erro": "falha de conexão", "atualizado_utc": agora_iso()})
+        try:
+            if nova_versao_de:
+                status, criado = http_json(ctx, "POST",
+                    ctx.url(ctx.base_zenodo, f"/api/deposit/depositions/{nova_versao_de}/actions/newversion"),
+                    token=token, payload={})
+                novo = (criado.get("links") or {}).get("newversion")
+                if not novo:
+                    raise ErroConexao("resposta de newversion sem links.newversion")
+                did = int(novo.rstrip("/").split("/")[-1])
+                _, draft = http_json(ctx, "GET", ctx.url(ctx.base_zenodo, f"/api/deposit/depositions/{did}"), token=token)
+                for f in (draft.get("files") or []):
+                    fid = f.get("id")
+                    if fid:
+                        http_json(ctx, "DELETE", ctx.url(ctx.base_zenodo, f"/api/deposit/depositions/{did}/files/{fid}"),
+                                  token=token)
+                estado.update({"deposito_id": did, "estado": "RASCUNHO_CRIADO", "nova_versao_de": nova_versao_de,
+                               "atualizado_utc": agora_iso()})
+                gravar_json_atomico(caminho_estado, estado)
+            else:
+                _, criado = http_json(ctx, "POST", ctx.url(ctx.base_zenodo, "/api/deposit/depositions"),
+                                      token=token, payload={"metadata": payload["metadados"]})
+                did = int(criado.get("id"))
+                estado.update({"deposito_id": did, "estado": "RASCUNHO_CRIADO",
+                               "doi_prereservado": ((criado.get("metadata") or {}).get("prereserve_doi") or {}).get("doi"),
+                               "atualizado_utc": agora_iso()})
+                gravar_json_atomico(caminho_estado, estado)
+        except ErroHTTP as e:
+            if e.status >= 500:
+                estado.update({"estado": "INCERTO", "erro": f"HTTP {e.status}", "atualizado_utc": agora_iso()})
+                gravar_json_atomico(caminho_estado, estado)
+                raise ErroConexao(f"resposta {e.status} ao criar rascunho; estado INCERTO — use --retomar")
+            estado.update({"estado": "ERRO", "erro": f"HTTP {e.status}", "atualizado_utc": agora_iso()})
+            gravar_json_atomico(caminho_estado, estado)
+            raise ErroValidacao(f"Zenodo recusou o rascunho: HTTP {e.status}")
+        except ErroConexao:
+            estado.update({"estado": "INCERTO", "erro": "falha de conexão", "atualizado_utc": agora_iso()})
+            gravar_json_atomico(caminho_estado, estado)
+            raise
+
+    estado.update({"deposito_id": did})
+    try:
+        arquivos_enviados = _sincronizar_arquivos_rascunho(ctx, token, did, payload, estado, caminho_estado)
+    except ErroConexao as e:
+        estado.update({"estado": "INCERTO_UPLOAD", "erro": str(e)[:200], "atualizado_utc": agora_iso()})
+        gravar_json_atomico(caminho_estado, estado)
+        raise ErroConexao(f"{e}; estado INCERTO_UPLOAD — use --retomar")
+    except ErroValidacao as e:
+        estado.update({"estado": "ERRO_UPLOAD", "erro": str(e)[:200], "atualizado_utc": agora_iso()})
         gravar_json_atomico(caminho_estado, estado)
         raise
+    saida = {"deposito_id": did, "payload_sha256": psha, "estado": estado,
+             "arquivos_enviados": arquivos_enviados}
+    if estado.get("origem_retomada"):
+        saida["origem_retomada"] = estado["origem_retomada"]
+    return saida
 
-    arquivos_enviados = []
-    for a in payload["arquivos"]:
-        caminho = ctx.raiz / a["caminho"]
+
+def _sincronizar_arquivos_rascunho(ctx: Contexto, token: str, did: int, payload: dict,
+                                   estado: dict, caminho_estado: Path) -> list[dict]:
+    """Garante o conjunto de arquivos do rascunho igual ao manifesto (idempotente).
+
+    Relê o rascunho remoto ANTES de enviar: um upload cuja resposta se perdeu já pode estar
+    lá; se o md5 e o tamanho remotos conferem, reutiliza em vez de reenviar. Arquivo remoto
+    divergente é removido e reenviado; arquivo inesperado no rascunho é erro.
+    """
+    _, draft = http_json(ctx, "GET", ctx.url(ctx.base_zenodo, f"/api/deposit/depositions/{did}"), token=token)
+    remotos = {(f.get("filename") or f.get("key") or f.get("name")): f for f in (draft.get("files") or [])}
+    nomes_locais = {Path(a["caminho"]).name: a for a in payload["arquivos"]}
+    for nome in remotos:
+        if nome not in nomes_locais:
+            raise ErroValidacao(f"arquivo inesperado no rascunho: {nome}")
+    enviados = []
+    for nome, a in nomes_locais.items():
+        local = ctx.raiz / a["caminho"]
+        md5_local = md5_arquivo(local)
+        tam_local = local.stat().st_size
+        remoto = remotos.get(nome)
+        if remoto:
+            chk = str(remoto.get("checksum") or "")
+            md5_rem = chk.split(":", 1)[1] if chk.startswith("md5:") else None
+            if md5_rem == md5_local and int(remoto.get("filesize") or -1) == tam_local:
+                enviados.append({"nome": nome, "sha256": a["sha256"], "md5": md5_rem,
+                                 "reutilizado": True})
+                continue
+            fid = remoto.get("id")
+            if fid:
+                http_json(ctx, "DELETE", ctx.url(ctx.base_zenodo, f"/api/deposit/depositions/{did}/files/{fid}"),
+                          token=token)
         try:
             _, resp = http_multipart(ctx, ctx.url(ctx.base_zenodo, f"/api/deposit/depositions/{did}/files"),
-                                     token=token, caminho=caminho)
+                                     token=token, caminho=local)
         except ErroHTTP as e:
-            raise ErroValidacao(f"upload recusado para {a['caminho']}: HTTP {e.status}")
-        arquivos_enviados.append({"nome": caminho.name, "sha256": a["sha256"],
-                                  "md5": (resp or {}).get("checksum")})
-    estado.update({"estado": "DEPOSITADO_RASCUNHO", "arquivos": arquivos_enviados,
-                   "atualizado_utc": agora_iso()})
+            if e.status >= 500:
+                raise ErroConexao(f"resposta {e.status} no upload de {nome}")
+            raise ErroValidacao(f"upload recusado para {nome}: HTTP {e.status}")
+        enviados.append({"nome": nome, "sha256": a["sha256"], "md5": (resp or {}).get("checksum"),
+                         "reutilizado": False})
+        estado.update({"estado": "ENVIANDO_ARQUIVOS", "arquivos": enviados, "atualizado_utc": agora_iso()})
+        gravar_json_atomico(caminho_estado, estado)
+    estado.update({"estado": "DEPOSITADO_RASCUNHO", "arquivos": enviados, "atualizado_utc": agora_iso()})
     gravar_json_atomico(caminho_estado, estado)
-    return {"deposito_id": did, "payload_sha256": psha, "estado": estado,
-            "arquivos_enviados": arquivos_enviados}
+    return enviados
 
 
 def comparar_metadados(remoto: dict, esperado: dict) -> list[str]:
@@ -861,15 +915,25 @@ def executar_publicacao(ctx: Contexto, manifesto: dict, auth: dict, token: str, 
     div = comparar_metadados(dep.get("metadata") or {}, payload["metadados"])
     if div:
         raise ErroValidacao("rascunho não confere com o manifesto: " + "; ".join(div))
-    arquivos_remotos = {f.get("filename"): f.get("filesize") for f in (dep.get("files") or [])}
+    arquivos_remotos = {(f.get("filename") or f.get("name") or f.get("key")): f for f in (dep.get("files") or [])}
+    nomes_manifesto = {Path(a["caminho"]).name for a in payload["arquivos"]}
+    for nome in arquivos_remotos:
+        if nome not in nomes_manifesto:
+            raise ErroValidacao(f"arquivo inesperado no rascunho: {nome}")
     for a in payload["arquivos"]:
         p = ctx.raiz / a["caminho"]
         tam = p.stat().st_size
-        if a["caminho"] not in arquivos_remotos and p.name not in arquivos_remotos:
+        remoto = arquivos_remotos.get(p.name) or arquivos_remotos.get(a["caminho"])
+        if not remoto:
             raise ErroValidacao(f"arquivo ausente no rascunho: {p.name}")
-        remoto_tam = arquivos_remotos.get(p.name, arquivos_remotos.get(a["caminho"]))
-        if remoto_tam is not None and int(remoto_tam) != tam:
+        if int(remoto.get("filesize") or -1) != tam:
             raise ErroValidacao(f"tamanho divergente no rascunho para {p.name}")
+        chk = str(remoto.get("checksum") or "")
+        md5_rem = chk.split(":", 1)[1] if chk.startswith("md5:") else None
+        if not md5_rem:
+            raise ErroValidacao(f"rascunho sem checksum para {p.name}: conteúdo não verificável")
+        if md5_rem != md5_arquivo(p):
+            raise ErroValidacao(f"conteúdo divergente no rascunho para {p.name} (md5 não confere)")
 
     caminho_estado = ctx.estado_dir / f"publicacao_{int(deposito_id)}.json"
     gravar_json_atomico(caminho_estado, {"schema": "TAKWARATEC_ESTADO_PUBLICACAO_R1",

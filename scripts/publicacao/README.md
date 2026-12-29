@@ -125,10 +125,16 @@ Para `publicar`, `acao` deve ser `"publicar"` e incluir `"deposito_id": "<id>"`.
   placeholder.
 - **Transporte**: operações de escrita só aceitam `https`. `http` é aceito apenas em loopback
   com `PUBLICACAO_TEST_MODE=1` (testes).
-- **Falha após envio**: estado `INCERTO` em `estado/deposito_<chave>.json`. Use `--retomar`: o CLI
-  procura registro remoto equivalente (título+versão ou URL de proveniência) e reaproveita o
-  rascunho existente; se não houver remoto, só então cria novo. Para `publicar`, idem: estado
+- **Falha após envio**: estado `INCERTO` em `estado/deposito_<chave>.json` quando a criação
+  falhou de forma incerta. Use `--retomar`: o CLI procura registro remoto equivalente
+  (título+versão ou URL de proveniência) e reaproveita o rascunho existente; se não houver remoto,
+  só então cria novo. Falha no **upload** grava `INCERTO_UPLOAD` com o `deposito_id`; `--retomar`
+  relê o rascunho, compara md5 e tamanho de cada arquivo e reaproveita o que já subiu (não duplica),
+  reenvia só o que falta ou o que divergir e recusa arquivo inesperado. Para `publicar`: estado
   `INCERTO_PUBLICACAO`; reconcilie (`reconciliar`) antes de qualquer nova tentativa.
+- **Conferência antes de publicar**: o gate compara metadados do rascunho com o manifesto e
+  confere, arquivo por arquivo, presença, tamanho e md5 remoto contra o arquivo local; divergência
+  de conteúdo bloqueia a publicação.
 - **Dois rascunhos antigos (18824093 e 18912471)** não são tocados por nenhum comando.
 - **Sandbox**: o Zenodo Sandbox existe em `https://sandbox.zenodo.org` (verificado em 29/12/2026,
   HTTP 200). Para testes de escrita nele é preciso conta/token próprios do sandbox; passe
