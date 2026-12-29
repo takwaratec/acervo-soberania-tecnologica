@@ -13,9 +13,9 @@ identificador: "sem-doi-registrado"
 paginas: "5 no PDF"
 estado_documental: em-revisao-documental
 homologacao_automatica: false
-versao: 1
-data_revisao: 2026-12-08
-responsavel_curadoria: Fabio F. Resck
+versao: 2
+data_revisao: 2026-12-28
+responsavel_curadoria: Fabio Takwara
 assistencia_documental: "agente de IA, sujeito a revisao humana"
 gaveta: bambu-tratamento
 frente: BAMBU-TRATAMENTO
@@ -25,11 +25,11 @@ pacote_fonte_privado: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tec
 hash_sha256: "46bc421878d69ab468224c01335cf431446e292b040d2a5b2d9f375d4709841c"
 caminho_da_fonte_corrigido_em: "2026-12-12"
 caminho_da_fonte_corrigido_porque: "o caminho de custodia do Drive foi substituido pelo caminho local; sha256 46bc4218 conferido no arquivo do disco"
-hash_verificado_em: "2026-12-08"
+hash_verificado_em: "2026-12-28"
 extracao: "_privado/governanca-operacional/extracoes/tratamento/liese-1986-service.md"
 extracao_sha256: "6ab2eca1d66ba4336e46ec4f83d101d6cd50a9ae8212196997599127f0d2e030"
 duplicata_declarada: "o mesmo arquivo esta em corpus-bambu-20261130/fontes/liese-null.pdf, sha identico; o nome liese-null.pdf vem do scrape e e a proveniencia do objeto"
-declaracao_ia: "ficha produzida com assistencia de IA a partir de leitura integral da extracao da obra custodiada; conferencia humana pendente"
+declaracao_ia: "ficha produzida com assistencia de IA a partir de leitura integral do PDF nativo de 5 paginas custodiado (SHA-256 reconferido em disco e citacoes das pp. 4-5 verificadas em 2026-12-28); avaliacao residual independente e homologacao soberana pendentes"
 ---
 
 # Liese: por que o bambu aceita mal o preservante e o que sobra depois

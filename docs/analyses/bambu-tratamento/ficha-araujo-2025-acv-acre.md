@@ -11,19 +11,19 @@ identificador: "10.14295/bjs.v4i4.719"
 paginas: "16 no PDF"
 estado_documental: em-revisao-documental
 homologacao_automatica: false
-versao: 1
-data_revisao: 2026-12-08
-responsavel_curadoria: Fabio F. Resck
+versao: 2
+data_revisao: 2026-12-28
+responsavel_curadoria: Fabio Takwara
 assistencia_documental: "agente de IA, sujeito a revisao humana"
 gaveta: bambu-tratamento
 frente: BAMBU-TRATAMENTO
 fonte_primaria: "16 paginas, todas com camada de texto (16 de 16), sem OCR; extração texto de PDF nativo"
 pacote_fonte_privado: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/revisao-89/2025-araujo-et-al-acv-bambu-amazonia/original.pdf"
 hash_sha256: "0c0037760870a02e465492b2a9ba142b58adf61aaef80b99662735a2cf28c68d"
-hash_verificado_em: "2026-12-08"
+hash_verificado_em: "2026-12-28"
 extracao: "pacotes/araujo-2025-acv-acre/FONTE.md"
 extracao_sha256: "15771f7adb9a5a07a83c3a52cab7e7e43a1fe52baa553c3383dc391a5afdb49d"
-declaracao_ia: "ficha produzida com assistencia de IA a partir de leitura integral da extracao da obra custodiada; conferencia humana pendente"
+declaracao_ia: "ficha produzida com assistencia de IA a partir de leitura integral da extracao nativa de 16 paginas do PDF custodiado (SHA-256 reconferido em disco em 2026-12-28); avaliacao residual independente e homologacao soberana pendentes"
 ---
 
 # Araújo 2025: avaliação de ciclo de vida da vara de bambu artesanal em Rio Branco (AC)
