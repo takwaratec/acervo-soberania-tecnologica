@@ -1,8 +1,9 @@
 ---
 tipo_documental: instrumento-de-pesquisa
-estado_documental: homologado-documentalmente
+estado_documental: em-revisao-documental
+versao: 2
+versao_anterior: "v1 (homologada documentalmente em 2026-12-29, PR #574, snapshot eae8dbbb)"
 homologacao_automatica: false
-homologado_por: "Fabio Takwara (ato soberano expresso em 2026-12-29, PR #574)"
 titulo: "Registro público das entidades de bambu: CNPJ, CNAE e onde o estatuto está de fato"
 data_revisao: 2026-12-29
 responsavel_curadoria: Fabio Takwara
@@ -126,7 +127,17 @@ home. **Quatro é o que ela mostra; não é o quadro social.**
 
 **Resolve:** onde o estatuto está de fato (site, não IPEA); que existe **um único CNAE** com bambu na produção (`1629-3/02`); que **não existe CNAE de plantio**; que o art. 14 do estatuto da BambuBR exige **aprovação anual de balanço e contas em assembleia ordinária**, sem que atas ou demonstrativos tenham sido localizados nas fontes consultadas (o que não prova obrigação estatutária de publicação online nem descumprimento interno); e que a **RBB não tem CNPJ localizado**.
 
-**Fica aberto, com o motivo:** número de associados de cada entidade (**NÃO DIVULGADO**, por decisão de não formular pedido); CNPJ da RBB (**NÃO ENCONTRADO** — não é
-*inexistente*);
-estatuto de Ebiobambu, CERBAMBU, RBB e AproBambu (não publicados); contagem de CNPJ por CNAE e UF (pendente de extração); e a divisão regional dos
-empreendimentos, que só a varredura de anúncio responde.
+**Fica aberto, com o motivo:** número de associados de cada entidade (**NÃO DIVULGADO**, por decisão de não formular pedido); CNPJ da RBB (**NÃO ENCONTRADO** — não é *inexistente*); estatuto de Ebiobambu, CERBAMBU, RBB e AproBambu (não localizados nas fontes consultadas); contagem de CNPJ por CNAE e UF (pendente de extração); e a divisão regional dos empreendimentos.
+
+## 8. Condições de observação, separação analítica e referências
+
+- **Período de observação:** consulta cadastral e documental realizada em **13/12/2026** (API IBGE de 1.332 subclasses CNAE, Mapa das OSC/IPEA, sites institucionais e texto integral do estatuto da BambuBR em `bambubr.com/estatuto`, 18.835 caracteres).
+- **Separação analítica obrigatória:** registro cadastral (CNPJ), classificação econômica (CNAE), existência de estatuto lido, representatividade efetiva (quadro social) e alcance em redes sociais são grandezas distintas e não equivalentes.
+
+### Referências
+
+- BRASIL. Instituto Brasileiro de Geografia e Estatística (IBGE). *API oficial de Subclasses CNAE 2.3* (`CNAE_subclasses_IBGE_API.json`, 3.648.251 bytes, 1.332 subclasses).
+- BRASIL. Instituto de Pesquisa Econômica Aplicada (IPEA). *Mapa das Organizações da Sociedade Civil* — consultas por CNPJ de BambuSC (`07.402.305/0001-79`), BambuBR (`36.690.138/0001-07`), Ebiobambu (`07.353.416/0001-32`) e BAMCRUS (`03.211.130/0001-61`).
+- ASSOCIAÇÃO BRASILEIRA DO BAMBU (BambuBR). *Estatuto Social* (texto integral em `bambubr.com/estatuto`, 18.835 caracteres, art. 14). Consulta em 13/12/2026.
+- ASSOCIAÇÃO CATARINENSE DO BAMBU (BambuSC). *Estatuto Social* (PDF, 8 p., versão 2025). Consulta em 13/12/2026.
+- ASSOCIAÇÃO BRASILEIRA DA INDÚSTRIA E DOS PRODUTORES DE BAMBU E DE FIBRAS NATURAIS (ABRAFIBRAS). *Cadastro Nacional da Pessoa Jurídica* (`20.120.453/0001-69`, CNAE `9411-1/00`). Consulta em 13/12/2026.

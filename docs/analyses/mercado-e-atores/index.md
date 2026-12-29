@@ -25,7 +25,7 @@ nativo — e não mede regulamentação — isso é o eixo da política.
 
 | fonte | mede | janela | limitação central |
 |---|---|---|---|
-| Lima (2019) | atores, escala, financiamento, efeito da lei | **2014-2016** | sete anos de defasagem; nenhum levantamento posterior |
+| Aline Lopes e Lima (2019) | atores, escala, financiamento, efeito da lei | **2014–2016** | defasagem de 10 a 12 anos do campo (defesa em 2019); nenhum levantamento nacional posterior no corpus consultado |
 | Comex Stat (MDIC) | valor e peso de exportação e importação | **2020-2025** | bambu não tem NCM próprio; o recorte por 18 códigos é **piso, não total** |
 
 ## O que esta gaveta NÃO mede

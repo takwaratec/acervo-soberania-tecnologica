@@ -1,8 +1,9 @@
 ---
 tipo_documental: ficha-cientifica
-estado_documental: homologado-documentalmente
+estado_documental: em-revisao-documental
+versao: 2
+versao_anterior: "v1 (homologada documentalmente em 2026-12-29, PR #574, snapshot eae8dbbb)"
 homologacao_automatica: false
-homologado_por: "Fabio Takwara (ato soberano expresso em 2026-12-29, PR #574)"
 fonte_primaria: "notícia técnica (Remade/O Papel, 2005); pronunciamento no Senado Federal (2006); reportagem da Folha de S.Paulo (2008); Cadastro Nacional de CNPJ; monitoramento de recuperação judicial"
 identificador: "sem DOI; fontes listadas uma a uma na seção 1"
 proveniencia: "5 documentos de origem custodiados em 01-mercado-e-atores/externo/ (REMADE 2005, Senado 2006, Folha 2008, Movimento Economico 2025, BambuSC historia do bambu)"
@@ -74,17 +75,26 @@ frente: MERCADO-E-ATORES
 
 **E é o contraponto que o resto do corpus não tem.** Lima (2019) mede 222 iniciativas confirmadas, de micro e pequeno porte, com 6 pessoas em média e 18 de 22 sem financiamento. Este documento mostra que **havia indústria acima da microescala** — com a Itapagé já fechada desde dezembro de 2005 quando o campo de Lima foi feito (2014–2016), enquanto a Cepasa (PE) ainda operava até comunicar encerramento temporário em **2017**. Além disso, conforme a ficha incremental [bioenergia-industrial-bambu-mato-grosso-fs.md](bioenergia-industrial-bambu-mato-grosso-fs.md), uma frente industrial contemporânea de biomassa cativa em Mato Grosso reintroduz escala privada fora do setor de celulose.
 
-## 6. Avaliação crítica e limitações
+## 6. Matriz de lastro documental, cronologia e limites
 
-**O que esta ficha tem de sólido:** o **registro público de CNPJ** (razão social, data de abertura, município, situação de recuperação judicial), a **taquigrafia do Senado** (que é documento oficial), e a **notícia técnica de 2005** com capacidade e clientes nomeados.
+Para evitar mistura entre fatos oficiais, capacidades declaradas na imprensa setorial e motivos atribuídos pelas partes, cada afirmação desta ficha ancora-se em um tipo distinto de documento já custodiado:
 
-**O que ela NÃO tem, e não vou preencher:**
+| Marco / Afirmação | Ano | Fonte custodiada | Natureza do lastro | Limite explícito |
+|---|---|---|---|---|
+| Fábricas pioneiras de papel de bambu em SP, RJ e RS | a partir de 1850 | Kleine (BambuSC) | Texto histórico setorial | Referência contextual secundária, sem balanços de época |
+| Abertura/operação da Itapagé (MA) e Portela/Cepasa (PE) | 1968/1973 (MA); 1971 (PE) | Cadastro CNPJ e Remade/O Papel (2005) | Registro público oficial (CNPJ) + notícia técnica | CNPJ comprova existência jurídica e sede; não comprova volume produzido |
+| Capacidades de **6 mil t/mês** (Portela) e **6,5 mil t/mês** (Itapagé); **20–30%** exportados; clientes multinacionais | 22/11/2005 | Remade / O Papel-SBS | Notícia técnica setorial | **Capacidade declarada em notícia**, não produção anual medida nem balanço contábil |
+| Paralisação da Itapagé em Coelho Neto (MA); >1.000 demissões diretas; 8.000 vagas na cadeia regional; decreto municipal de emergência | dez/2005 e 16/02/2006 | Taquigrafia do Senado Federal (Sen. João Alberto Souza) | Documento oficial parlamentar | Registra versão da época ("modernização do maquinário") e impacto social imediato no território |
+| **25–30 mil hectares** de *B. vulgaris* plantados; 3.700 desempregados; motivo atribuído ao custo logístico | 04/09/2008 | *Folha de S.Paulo* (envio especial a Coelho Neto-MA) | Reportagem jornalística de campo | Área plantada reportada (não inventário florestal); **logística é motivo declarado pela empresa** para a operação maranhense, não causa exclusiva demonstrada |
+| Encerramento "temporário" da Cepasa (PE) com ~400 demissões | 2017 | Cobertura jornalística / histórico societário | Fonte secundária | Posterior ao campo de Lima (2014–2016) |
+| Recuperação judicial do Grupo João Santos (`0169521-37.2022.8.17.2001`, 15ª Vara Cível, TJPE) e homologação do plano | 2022 e 08/02/2025 | Registro processual / *Movimento Econômico* (2025) | Número processual + cobertura econômica | Processo integral e demonstrações contábeis não lidos nesta ficha |
 
-- **não há dado oficial de produção anual** — as 6 e 6,5 mil t/mês são **capacidade declarada em notícia**, não produção medida;
-- **não há balanço contábil de nenhuma das duas** — a demonstração financeira existe no sistema público (Central de Balanços do SERPRO) e **não foi lida** nesta rodada;
-- **não há processo administrativo ou judicial de falência lido** — só o número do processo e a notícia da homologação;
-- **não há medição de quanto bambu saía dos 25-30 mil hectares** — extensão plantada é da reportagem, não de inventário;
-- **não há fonte sobre o destino dos hectares**: se o plantio foi abandonado, se virou eucalipto, se ainda existe. **Essa é a pergunta que falta fazer.**
+**O que esta ficha NÃO tem e não extrapola:**
+
+- **não há dado oficial de produção anual efetiva** — as 6 e 6,5 mil t/mês são capacidades declaradas em notícia de 2005;
+- **não há balanço contábil lido** de nenhuma das duas empresas (Central de Balanços do SERPRO não consultada);
+- **não há medição independente de causalidade exclusiva** para o fechamento das plantas (a logística é motivo declarado pela empresa em 2008 especificamente para a Itapagé);
+- **não há inventário de campo sobre a situação fundiária ou cobertura vegetal atual dos hectares** — eventuais pistas posteriores sobre terras do grupo permanecem segregadas em nota de revisão documental própria ([grupo-joao-santos-pgfn-incra-terras-2026.md](grupo-joao-santos-pgfn-incra-terras-2026.md)).
 
 ## 7. Inserção no estado da arte
 

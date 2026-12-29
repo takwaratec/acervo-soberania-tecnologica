@@ -1,8 +1,9 @@
 ---
 tipo_documental: ficha-cientifica
-estado_documental: homologado-documentalmente
+estado_documental: em-revisao-documental
+versao: 2
+versao_anterior: "v1 (homologada documentalmente em 2026-12-29, PR #574, snapshot eae8dbbb)"
 homologacao_automatica: false
-homologado_por: "Fabio Takwara (ato soberano expresso em 2026-12-29, PR #574)"
 fonte_primaria: "base bruta do Comex Stat (MDIC), arquivos anuais de exportação e importação 2020-2025 + NCM"
 identificador: "https://comexstat.mdic.gov.br/"
 proveniencia: "15 arquivos custodiados com sha256 em CUSTODIA_COMEX/REGISTRO_CUSTODIA.json; ~118 MB por ano de bruto; recorte por lista de 18 NCM de bambu"
@@ -99,6 +100,15 @@ mais em proporção (×3,44) e continua **88 vezes menor** que a importação em
 - **Nada aqui diz quem importa** — não há importador na base pública.
 - **Cobertura temporal de 2025:** a conferência por script sobre `IMP_2025.csv` confirmou os 12 meses completos (`CO_MES` 1 a 12) para a importação; a cobertura mensal individual de `EXP_2025.csv` não foi reprocessada nesta rodada e fica declarada sem extrapolar além do verificado.
 
+### 7.1 Limites da classificação aduaneira sobre composição material, biomassa efetiva e passivo ambiental
+
+A NCM é um instrumento fiscal e estatístico de classificação de mercadorias, não um laudo químico ou de composição material. Por isso, quatro separações científicas são obrigatórias ao usar esta ficha:
+
+1. **Valor FOB não equivale a peso, e peso líquido de mercadoria não equivale a massa de biomassa de bambu:** os percentuais **96,2%** (bens transformados/manufaturados, 11 NCM) e **3,8%** (matéria-prima/insumo semiacabado, 6 NCM) referem-se ao **valor FOB em dólares**, não à tonelagem. As **27.160 toneladas** importadas em 2025 representam o peso líquido total das mercadorias declaradas, incorporando resinas, adesivos, polímeros, vernizes, metais de fixação ou preservantes presentes nos produtos industrializados.
+2. **Bens transformados não equivalem integralmente a *Bambu-Ware*:** a pauta aduaneira não permite separar quantitativamente que fração das entradas corresponde a bambu maciço, laminado colado (BLC), bambu engenheirado ou compósitos de resina melamina-formaldeído com carga de pó de bambu (*Bambu-Ware*). Não se pode afirmar que toda a pauta seja plástico recoberto por nomenclatura de bambu nem que todos os produtos sejam contaminados.
+3. **Processos de tratamento e toxicidade não constam do Comex Stat:** a base não informa preservantes utilizados, teores de formaldeído/melamina, condições fabris na origem nem rotas de descarte pós-consumo no Brasil.
+4. **Impacto potencial não é medição aduaneira:** a distinção entre impactos gerados na industrialização no exterior e responsabilidades de uso e destinação pós-consumo no Brasil pertence às frentes científicas dedicadas — ver sínteses homologadas de Bambu-Plástico ([estado-da-arte-bambu-plastico-unificado-r1.md](../bambu-plastico/estado-da-arte-bambu-plastico-unificado-r1.md)) e de Passivo Ambiental ([estado-da-arte-passivo-bambu.md](../bambu-passivo-ambiental/estado-da-arte-passivo-bambu.md)). Esta ficha não estima volume nem toxicidade de passivo ambiental.
+
 ## 8. Inserção no estado da arte
 
 É a **segunda fonte primária do eixo** e a única em valor. Serve a quatro usos:
@@ -113,4 +123,4 @@ mais em proporção (×3,44) e continua **88 vezes menor** que a importação em
 ## Referências
 
 - BRASIL. Ministério do Desenvolvimento, Indústria, Comércio e Serviços (MDIC). *Comex Stat — Base de dados brutos de exportação e importação por NCM (2020–2025) e tabela NCM*. Disponível em: https://comexstat.mdic.gov.br/. Recorte custodiado em `BAMBU_POR_NCM_2020_2025.csv` (`sha256: 32ab18a470110c1f64f88871d7c5ea62f4a95b36eab76f9fe8224c8d753e98a0`).
-- LIMA, I. M. *Bambus nativos do Brasil: panorama das iniciativas*. Tese (Doutorado), Universidade Estadual de Campinas (Unicamp), 2019, Tabela 15, p. 207.
+- LIMA, Aline Lopes e. *Bambus nativos do Brasil: panorama das iniciativas para uma cadeia produtiva integrada à conservação*. Tese (Doutorado em Ambiente e Sociedade), IFCH/Unicamp, Campinas, 2019, Tabela 15, p. 207.
