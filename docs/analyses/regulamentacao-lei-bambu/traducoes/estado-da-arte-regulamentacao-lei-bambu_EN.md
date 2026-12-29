@@ -1,12 +1,13 @@
 ---
 tipo_documental: estado-da-arte
-estado_documental: em-revisao-documental
-estado_anterior: homologado-documentalmente
+estado_documental: homologado-documentalmente
+estado_anterior: em-revisao-documental
 homologacao_automatica: false
+homologado_por: "Fabio Takwara (ato soberano expresso em 2026-12-29 — PR #580, homologação conjunta PT/EN v5)"
 base_homologada_preservada: "PR #564 (c1f3cfb9) + adendo PR #567 (8b118f05, EN v4.1, blob c732ddab6b9e4958a02e7825732b22c92d707a3f, SHA-256 bae2ebde08eaa979fbfb063890381eb632a71401bf18e4d05d9767429b179469)"
 idioma: en
 traducao_de: "docs/analyses/regulamentacao-lei-bambu/estado-da-arte-regulamentacao-lei-bambu.md"
-versao_origem_sha256: "41e9f1df3dc427b45d552681633e865ad693029c0a3511f6768e2238d1c5911a"
+versao_origem_sha256: "f34243852b9738b769b748425aef3ff535ef7ac6c8bcf83d3df07330ec9e89f8"
 editoria: "Politics"
 vinheta: "Regulation"
 autoria_publica: Fabio Takwara
@@ -25,7 +26,7 @@ fichas_transversais_homologadas: 5
 registro_conferencia: "docs/analyses/regulamentacao-lei-bambu/UNIDADES_POLITICA.json"
 natureza_declarada: "interpretive synthesis restricted to the custodied corpus and official channels verified through December 29, 2026; authorial interpretations, hypotheses, proposals, and documentary gaps remain explicitly declared in the text"
 tecnologia_propria: "none: this state-of-the-art review does not propose any system, component, or proprietary experimental protocol"
-declaracao_ia: "English delta update v5 assisted by AI from the Portuguese candidate v5 (SHA-256 41e9f1df...), preserving the homologated EN v4.1 baseline; subject to residual review and sovereign homologation by Fabio Takwara (PR #580)"
+declaracao_ia: "English delta update v5 assisted by AI from the homologated Portuguese edition v5 (SHA-256 f3424385...), preserving the homologated EN v4.1 baseline; jointly homologated by express sovereign act of Fabio Takwara on 2026-12-29 (PR #580)"
 ---
 
 # The Odyssey of Regulating Brazil's Bamboo Law

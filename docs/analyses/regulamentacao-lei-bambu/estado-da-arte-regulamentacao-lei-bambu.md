@@ -1,11 +1,12 @@
 ---
 tipo_documental: estado-da-arte
-estado_documental: em-revisao-documental
-estado_anterior: homologado-documentalmente
+estado_documental: homologado-documentalmente
+estado_anterior: em-revisao-documental
 homologacao_automatica: false
+homologado_por: "Fabio Takwara (ato soberano expresso em 2026-12-29 — PR #580, homologação conjunta PT/EN v5)"
 base_homologada_preservada: "PR #564 (c1f3cfb9) + adendo PR #567 (8b118f05, v4.1, blob PT 3f6df94f93e630572f199f72cf08c40e014bbdf9)"
-paridade_en: "atualização EN pelo delta da v5 incluída neste PR #580 em traducoes/estado-da-arte-regulamentacao-lei-bambu_EN.md; tradução EN v4.1 preservada no histórico (8b118f05)"
-edicao_publica: "edição candidata incremental v5 (retificação B01–B04 no PR #580: atualização externa dirigida até 29/12/2026, 6 novas unidades em UNIDADES_POLITICA.json e integração transversal com fichas homologadas de Mercado e Atores; preservação integral da v4.1 e do adendo UNEP/GlobalABC 2023) sob o Manual de Redação Takwara R1.3"
+paridade_en: "tradução EN v5 homologada conjuntamente neste PR #580 em traducoes/estado-da-arte-regulamentacao-lei-bambu_EN.md; tradução EN v4.1 preservada no histórico (8b118f05)"
+edicao_publica: "edição v5 homologada documentalmente em 2026-12-29 (atualização externa dirigida até 29/12/2026, 78 unidades em UNIDADES_POLITICA.json, integração transversal com fichas homologadas de Mercado e Atores e saneamento R01–R03; preservação integral da v4.1 e do adendo UNEP/GlobalABC 2023) sob o Manual de Redação Takwara R1.3"
 editoria: "A Política"
 vinheta: "Regulamentação"
 autoria_publica: Fabio Takwara
