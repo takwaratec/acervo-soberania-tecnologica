@@ -1,9 +1,10 @@
 ---
 tipo_documental: estado-da-arte
-estado_documental: em-revisao-documental
-estado_anterior: homologado-documentalmente
+estado_documental: homologado-documentalmente
+estado_anterior: em-revisao-documental
 homologacao_automatica: false
-edicao_publica: "edição candidata v4 com acabamento editorial pontual após conferência residual (commit d2009d4b), fechamento autoral A05–A06, complemento A01–A04 e saneamento E01–E02/B01–B07 sob o Manual de Redação Takwara R1.3; pronta para homologação soberana"
+homologado_por: "Fabio Takwara (ato soberano expresso em 2026-12-28 — PR #564)"
+edicao_publica: "edição v4 homologada documentalmente em 2026-12-28 (saneamento E01–E02/B01–B07, complemento A01–A04, fechamento autoral A05–A06 e acabamento editorial pontual sobre 5328f876) sob o Manual de Redação Takwara R1.3"
 editoria: "A Política"
 vinheta: "Regulamentação"
 autoria_publica: Fabio Takwara
