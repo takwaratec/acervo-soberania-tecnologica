@@ -1,0 +1,200 @@
+{
+  "schema": "ACERVO_MEDICAO_AUDITORIA_SOL_V2",
+  "frente": "MERCADO-E-ATORES",
+  "auditor_externo_designado": "GPT Sol",
+  "data": "2026-12-29",
+  "branch": "antigravity/mercado-e-atores-homologacao-r4-20261229",
+  "total_arquivos_medidos": 38,
+  "arquivos": [
+    {
+      "path": "docs/analyses/mercado-e-atores/AUDITORIA_SOL_BAMBU-POLITICA_HASHES_RESPONSE_R1_117c84a5.json",
+      "bytes": 5376,
+      "sha256": "69ce6b364d8c87ec177d7d90d57fa05327aac8483b0250600f9750a0a4e1a4cb"
+    },
+    {
+      "path": "docs/analyses/mercado-e-atores/AUDITORIA_SOL_BAMBU-POLITICA_MANIFEST_R1_117c84a5.json",
+      "bytes": 18069,
+      "sha256": "5eacd0c3b442d6b54c60a659e74071dde1950f736d48ec492c01187fcb043525"
+    },
+    {
+      "path": "docs/analyses/mercado-e-atores/DOSSIE_MERCADO_E_ATORES_20261214.html",
+      "bytes": 210083,
+      "sha256": "7aadd3650e2ffc51fbfe153aa808200995a9c2bf21f3d7e5c0c6c192d6c1102b"
+    },
+    {
+      "path": "docs/analyses/mercado-e-atores/MAPA_DE_CUSTODIA_PARA_O_SOL.md",
+      "bytes": 4629,
+      "sha256": "817e7057270644937996515b431e43943c5d42dbfa4fd0f952dca87b98e23a59"
+    },
+    {
+      "path": "docs/analyses/mercado-e-atores/MEDICAO_CUSTODIA_STATUS_20261225.json",
+      "bytes": 11144,
+      "sha256": "40c4add7ce4ab9e89c6a560a705ba627b011448aa488a7ba95645b48e434b393"
+    },
+    {
+      "path": "docs/analyses/mercado-e-atores/NOTA_REGISTRO_CUSTODIA_STATUS_20261225.md",
+      "bytes": 6672,
+      "sha256": "83965e2d802b0a255403d60f44f3f92efd37a2c690f0ffe27cf4fd639755aaa6"
+    },
+    {
+      "path": "docs/analyses/mercado-e-atores/PACOTE_AUDITORIA_SOL_MERCADO_E_ATORES_v1.md",
+      "bytes": 8233,
+      "sha256": "09927c4ea2065819f2347252bf613c8eaa7f0d844ec9badda78b0f913a36a5b8"
+    },
+    {
+      "path": "docs/analyses/mercado-e-atores/PACOTE_AUDITORIA_SOL_MERCADO_E_ATORES_v2.md",
+      "bytes": 7201,
+      "sha256": "32ecccdf43578de7dfccbae1ed73fdb5c5d65002bbc743295498fa516cddc387"
+    },
+    {
+      "path": "docs/analyses/mercado-e-atores/abertura-executiva.md",
+      "bytes": 8110,
+      "sha256": "dbd197b4d5958bf71cdf8d63737050a64c260d64747864c86a0d33c78c6cbb8a"
+    },
+    {
+      "path": "docs/analyses/mercado-e-atores/auditoria_interna_teco/ACATAMENTO_R1_20261225.md",
+      "bytes": 2781,
+      "sha256": "95bf631255bf1978c9dc13d8c52b4074cfa954e1edf28a1cb1c9bc0349ca2e36"
+    },
+    {
+      "path": "docs/analyses/mercado-e-atores/auditoria_interna_teco/BRIEF_R1_20261225.md",
+      "bytes": 2657,
+      "sha256": "a12cad46f25caa29419a80d595516102d2b5fcd1b74597d463a6089658c168b4"
+    },
+    {
+      "path": "docs/analyses/mercado-e-atores/auditoria_interna_teco/PARECER_R1_20261225.md",
+      "bytes": 5106,
+      "sha256": "03bde2f68c42752a51c652d5befe44396a91d124447d71f2ff7f3f7ce75a65f4"
+    },
+    {
+      "path": "docs/analyses/mercado-e-atores/bioenergia-industrial-bambu-mato-grosso-fs.md",
+      "bytes": 5416,
+      "sha256": "40d4eb7bf6b435e2136350bdb37d94fa5d69688b9fd6074c9283b945029d9b38"
+    },
+    {
+      "path": "docs/analyses/mercado-e-atores/broto-de-bambu-p5.md",
+      "bytes": 4564,
+      "sha256": "5c2a1e6d1b660d0ff33359230956b3416f925dd072b76bd3376b31e757622a09"
+    },
+    {
+      "path": "docs/analyses/mercado-e-atores/celulose-e-papel-de-bambu-nordeste.md",
+      "bytes": 9025,
+      "sha256": "023645e1e77b08213ae27394540162cc11e05c4f6278a72af3acd536b15e2395"
+    },
+    {
+      "path": "docs/analyses/mercado-e-atores/ciprandi-e-credito-rural.md",
+      "bytes": 5883,
+      "sha256": "203962cf252c7ecae81d82a40cd8d5260d5b20b6c2967e74907565ca817ad161"
+    },
+    {
+      "path": "docs/analyses/mercado-e-atores/comex-2020-2025-bambu-por-ncm.md",
+      "bytes": 7705,
+      "sha256": "019354658c7bc1d970ffafc4bce0fbce35cdc5d4aae83ebfbe81025f91895cb3"
+    },
+    {
+      "path": "docs/analyses/mercado-e-atores/dano-comercial-e-ambiental.md",
+      "bytes": 9127,
+      "sha256": "2642a9d57e32fa13e572507c47fdf61fb6450ce6aebc8916e8ecdfe3e69bb10e"
+    },
+    {
+      "path": "docs/analyses/mercado-e-atores/ecossistema-do-bambu-relatorio-takwara-2025.md",
+      "bytes": 8873,
+      "sha256": "7d94964603f4fc90f8502dd9f820b40c9c882ad2d1444b159bb1311e770b9e6a"
+    },
+    {
+      "path": "docs/analyses/mercado-e-atores/editais-federais-do-bambu.md",
+      "bytes": 11158,
+      "sha256": "27482d7fdf85b12c3277622204f7d823f4b10e47af63b39523c0183a0035039c"
+    },
+    {
+      "path": "docs/analyses/mercado-e-atores/escopo-do-eixo.md",
+      "bytes": 5959,
+      "sha256": "af29d5b7b7163e19f4e0399934bcd4a30d096163f8d830b5071a644ffb19f6b4"
+    },
+    {
+      "path": "docs/analyses/mercado-e-atores/estado-da-arte-mercado-e-atores.md",
+      "bytes": 24686,
+      "sha256": "1ddeec51ac4b3806661cbdb09e1366edf2643a2353978694d92eb91747139ecb"
+    },
+    {
+      "path": "docs/analyses/mercado-e-atores/fomento-credito-rural-camara-setorial-2024-2026.md",
+      "bytes": 6370,
+      "sha256": "ae01bb7b9df1fa54f03bf240e395b2a903ee9d5cc74ede6ba73eec7249d033d8"
+    },
+    {
+      "path": "docs/analyses/mercado-e-atores/grupo-joao-santos-pgfn-incra-terras-2026.md",
+      "bytes": 6023,
+      "sha256": "1dd4db824a5e5e9e94e54342a301aaceffcecd818d08e6ce5988b19096bca334"
+    },
+    {
+      "path": "docs/analyses/mercado-e-atores/index.md",
+      "bytes": 8423,
+      "sha256": "971ae78967372a07e84291d0f65a9b4a82bbe58fc6c6f997980f1b0b2d358e71"
+    },
+    {
+      "path": "docs/analyses/mercado-e-atores/instituicoes-e-empresas-com-bambu.md",
+      "bytes": 8251,
+      "sha256": "86c43bb92f61aeb78712ea2a5fc26cd0daf00f0d80e30a217b4a288f58c738b6"
+    },
+    {
+      "path": "docs/analyses/mercado-e-atores/lima-2019-panorama-iniciativas-bambu.md",
+      "bytes": 7824,
+      "sha256": "d65cff3a649409e3a16c7a48d8fb27694612dcd59f82ebcb3360eff1b597e9e0"
+    },
+    {
+      "path": "docs/analyses/mercado-e-atores/mapa-de-lacunas.md",
+      "bytes": 5475,
+      "sha256": "e55328884db558c635ca14bb61147d74d6e54367cc7c5e5de26784de6dea2d88"
+    },
+    {
+      "path": "docs/analyses/mercado-e-atores/normalizacao-abnt-iso-inbar-mercado-bambu.md",
+      "bytes": 6888,
+      "sha256": "f92a6eaa2a08851c4bedea40fc9b6398f776df0d7489b99b6102b42a96d44ca9"
+    },
+    {
+      "path": "docs/analyses/mercado-e-atores/obras-em-bambu-area-divulgada.md",
+      "bytes": 8479,
+      "sha256": "1c7e4aca53231b03109c643a7f616a10d8b3d4dde1e856625ae618927be5c546"
+    },
+    {
+      "path": "docs/analyses/mercado-e-atores/patentes-de-bambu-p1.md",
+      "bytes": 5348,
+      "sha256": "12fcaa2c54f8202278853be1b6a38a161849928601d15fef2c9ef6cf509105c1"
+    },
+    {
+      "path": "docs/analyses/mercado-e-atores/plano-da-varredura.md",
+      "bytes": 7173,
+      "sha256": "8e33aa0cd0bed79dd874970bfaf6e1500be0b93ef72c67c8e83f2fb0f51f19a7"
+    },
+    {
+      "path": "docs/analyses/mercado-e-atores/plastico-de-bambu-p2.md",
+      "bytes": 10097,
+      "sha256": "50947ce70adb5327d288e5f6bc58339d2cea8fc7c232cd7071c5acd2e2376a59"
+    },
+    {
+      "path": "docs/analyses/mercado-e-atores/raio-x-entidades-bambusc-bambubr-rbb.md",
+      "bytes": 12982,
+      "sha256": "6aa98e5a5e7c63532a4ac7711dacaad775db9a816f0d8ebadfa0757ad493bf95"
+    },
+    {
+      "path": "docs/analyses/mercado-e-atores/registro-publico-entidades-cnpj-cnae.md",
+      "bytes": 11196,
+      "sha256": "36a0f5296734d2d1af53c8435ce9b9b04bf63e4bdaf6bf79e6725ac77dfe22aa"
+    },
+    {
+      "path": "docs/analyses/mercado-e-atores/sintese-achados-mercado-e-atores.md",
+      "bytes": 7683,
+      "sha256": "2036aecb578a0930dc8bd6aff2f6b31790d36c37daccdc8a33b95f5bc0cea33b"
+    },
+    {
+      "path": "docs/analyses/mercado-e-atores/tabocal-em-concessao-florestal-p4.md",
+      "bytes": 4025,
+      "sha256": "955f67485ffe723d76199c2be3fe9ae3f0cf84c80f0a52c733f9e5f6b44b896f"
+    },
+    {
+      "path": "docs/analyses/mercado-e-atores/verbas-progrupos-ifb-unb.md",
+      "bytes": 11056,
+      "sha256": "9e4fab57e63e0407cd5a489b019e9c7623f9192360f4254fc604a1653c513aa4"
+    }
+  ]
+}

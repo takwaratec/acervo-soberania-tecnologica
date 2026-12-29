@@ -6,7 +6,7 @@ titulo: "O que se constrói em bambu sem regulamentação: as obras que os próp
 data_revisao: 2026-12-13
 responsavel_curadoria: Fabio Takwara
 gaveta: mercado-e-atores
-frente: VARREDURA-ATORES
+frente: MERCADO-E-ATORES
 metodo: "levantamento por fonte aberta de área construída declarada pelos próprios projetistas e escritórios; nenhuma obra visitada, nenhuma metragem medida; soma item a item conferível no próprio texto"
 proveniencia: "7 páginas custodiadas em externo/ (ArchDaily, Ebiobambu, Câmara dos Deputados, Bioestrutura, Folha, Senado, Remade) com sha256 no REGISTRO_CUSTODIA.json"
 ---

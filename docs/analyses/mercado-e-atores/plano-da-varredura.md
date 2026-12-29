@@ -5,7 +5,7 @@ titulo: "Plano da varredura de atores: entidade por formação, não pessoa por 
 data_revisao: 2026-12-13
 responsavel_curadoria: Fabio Takwara
 gaveta: mercado-e-atores
-frente: VARREDURA-ATORES
+frente: MERCADO-E-ATORES
 proveniencia: "REDES_SOCIAIS_20261213.json (medicoes de 2026-12-13) + raio-x das entidades nesta gaveta"
 ---
 

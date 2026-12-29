@@ -4,7 +4,8 @@ estado_documental: em-revisao-documental
 fonte_primaria: "base bruta do Comex Stat (MDIC), arquivos anuais de exportação e importação 2020-2025 + NCM"
 identificador: "https://comexstat.mdic.gov.br/"
 proveniencia: "15 arquivos custodiados com sha256 em CUSTODIA_COMEX/REGISTRO_CUSTODIA.json; ~118 MB por ano de bruto; recorte por lista de 18 NCM de bambu"
-data_revisao: 2026-12-13
+hash_sha256: "32ab18a470110c1f64f88871d7c5ea62f4a95b36eab76f9fe8224c8d753e98a0"
+data_revisao: 2026-12-29
 responsavel_curadoria: Fabio Takwara
 gaveta: mercado-e-atores
 frente: MERCADO-E-ATORES
@@ -46,9 +47,9 @@ não é produto**, e produto de bambu se distribui entre códigos genéricos.
 
 ## 5. Metodologia
 
-1. **Seleção dos NCM** que declaram bambu na descrição (16 códigos, de bambu bruto para cestaria a móveis e pasta para papel).
+1. **Seleção dos NCM** que declaram bambu na descrição (até 18 códigos no período: 16 em 2020 e 2021, 17 em 2022 e 18 de 2023 a 2025, de bambu bruto para cestaria a móveis e pasta para papel).
 2. **Extração** dos arquivos anuais brutos do Comex Stat, sem filtro de valor mínimo.
-3. **Agregação** por ano e fluxo, somando valor e peso dos 16 códigos.
+3. **Agregação** por ano e fluxo, somando valor e peso dos códigos vigentes em cada ano do recorte.
 4. **Conferência** por sha256 dos 15 arquivos custodiados antes da soma.
 
 ## 6. Principais resultados
@@ -76,7 +77,7 @@ mais em proporção (×3,44) e continua **88 vezes menor** que a importação em
 | 4419.11.00 | tábua de cortar | 4.169.571 | 9,8% | 1,72 |
 | 4602.11.00 | obras de cestaria | 3.744.697 | 8,8% | 2,22 |
 | 4419.12.00 | hashi (pauzinho) | 3.121.510 | 7,4% | 1,18 |
-| demais 12 códigos | móveis, assentos, perfilado, carvão, broto, pasta, compensado, piso, esteiras, divisórias, entrançar | 2.786.261 | 6,6% | — |
+| demais códigos da pauta (soma residual em 2025) | móveis, assentos, perfilado, carvão, broto, pasta, compensado, piso, esteiras, divisórias, entrançar (nota: os 5 códigos acima somam US$ 39.618.935 e o residual fecha em US$ 2.786.261; conferir na auditoria externa contra `BAMBU_POR_NCM_2020_2025.csv` quantos dos 13 códigos restantes tiveram importação positiva em 2025) | 2.786.261 | 6,6% | — |
 
 **Os cinco primeiros códigos concentram 93,4% do valor importado.**
 
@@ -91,7 +92,7 @@ que o valor sozinho não permite: **a que preço por quilo**.
 
 **Limites que a ficha declara:**
 
-- **Não há NCM de bambu.** O recorte é uma **lista de 16 códigos**, e produto de bambu fora dela não aparece. **O número é piso, não total.**
+- **Não há NCM de bambu.** O recorte é uma **lista de até 18 códigos no período** (16 em 2020–2021, 17 em 2022, 18 em 2023–2025), e produto de bambu fora dela não aparece. **O número é piso, não total.**
 - **Importação não significa consumo final**: parte do que entra é insumo para indústria nacional.
 - **Preço por quilo agrega produtos heterogêneos** — comparar 1,56 com 3,80 dólares por quilo compara pautas diferentes, não competitividade da mesma
   coisa.
@@ -110,3 +111,8 @@ que o valor sozinho não permite: **a que preço por quilo**.
 4. **Sustentar a pergunta de política**: se o produto entra pronto a US$ 1,56/kg e sai a US$ 3,80/kg, a leitura mais provável, e não a conclusão do recorte, é que o gargalo está na indústria e não no mercado.
 
 **O que ela não sustenta:** produção nacional, mercado interno, número de empregos, ou que todo bambu do país esteja contabilizado.
+
+## Referências
+
+- BRASIL. Ministério do Desenvolvimento, Indústria, Comércio e Serviços (MDIC). *Comex Stat — Base de dados brutos de exportação e importação por NCM (2020–2025) e tabela NCM*. Disponível em: https://comexstat.mdic.gov.br/. Recorte custodiado em `BAMBU_POR_NCM_2020_2025.csv` (`sha256: 32ab18a470110c1f64f88871d7c5ea62f4a95b36eab76f9fe8224c8d753e98a0`).
+- LIMA, I. M. *Bambus nativos do Brasil: panorama das iniciativas*. Tese (Doutorado), Universidade Estadual de Campinas (Unicamp), 2019, Tabela 15, p. 207.

@@ -5,7 +5,7 @@ titulo: "Registro público das entidades de bambu: CNPJ, CNAE e onde o estatuto 
 data_revisao: 2026-12-13
 responsavel_curadoria: Fabio Takwara
 gaveta: mercado-e-atores
-frente: VARREDURA-ATORES
+frente: MERCADO-E-ATORES
 fonte_primaria: "Mapa das Organizações da Sociedade Civil (IPEA), API oficial de CNAE do IBGE, sites e estatutos das entidades"
 proveniencia: "20 arquivos em externo/ com sha256 em REGISTRO_CUSTODIA.json; CNAE_subclasses_IBGE_API.json (3.648.251 B, 1.332 subclasses)"
 ---

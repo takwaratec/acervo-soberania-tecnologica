@@ -1,8 +1,8 @@
 ---
 tipo_documental: instrumento-de-pesquisa
 estado_documental: em-revisao-documental
-titulo: "Raio-x das três entidades nacionais de bambu: BambuSC, BambuBR e RBB"
-data_revisao: 2026-12-13
+titulo: "Raio-x das entidades nacionais e estaduais de bambu: BambuSC, BambuBR, RBB, AproBambu/ABRAFIBRAS e Ebiobambu"
+data_revisao: 2026-12-29
 responsavel_curadoria: Fabio Takwara
 gaveta: mercado-e-atores
 frente: MERCADO-E-ATORES
@@ -10,10 +10,10 @@ fonte_primaria: "sites institucionais, estatutos e páginas oficiais em redes so
 proveniencia: "10 páginas custodiadas em externo/ (sha256 em REGISTRO_CUSTODIA.json) + REDES_SOCIAIS_20261213.json"
 ---
 
-# Raio-x das três entidades: o que cada uma entrega de fato
+# Raio-x das entidades do bambu: o que cada uma entrega de fato
 
 **Critério do raio-x, declarado antes do resultado:** o que a entidade **publica**, com que **transparência**, e que **alcance** tem. Não se mede aqui
-"importância" — mede-se **material conferível**.
+"importância" — mede-se **material conferível**. Esta ficha detalha o núcleo inicial de três entidades (BambuSC, BambuBR e RBB) e incorpora a quarta organização localizada na varredura (AproBambu/ABRAFIBRAS); a quinta organização do conjunto consolidado (Ebiobambu, CNPJ `07.353.416/0001-32`, fundada em 2002) consta do registro cadastral em [registro-publico-entidades-cnpj-cnae.md](registro-publico-entidades-cnpj-cnae.md) e das sínteses da gaveta.
 
 ## 0. A quarta entidade, que nenhuma versão anterior do mapa tinha: AproBambu / ABRAFIBRAS
 
@@ -142,3 +142,11 @@ nas redes sociais Instagram e Facebook"*. E a página inicial **linka perfis de 
 - **Estatuto e regimento da BambuBR e da RBB não foram lidos** — as páginas existem e não foram abertas nesta rodada.
 - **"Não localizado" significa isso** — não significa que não exista.
 - **Os números de seguidores são de uma leitura, num dia.** Rede social muda; a data vale tanto quanto o número.
+
+## Referências
+
+- ASSOCIAÇÃO CATARINENSE DO BAMBU (BambuSC). *Estatuto Social (versão 2025), Regimento Interno (08/12/2020) e portal institucional*. Consulta em 13/12/2026.
+- ASSOCIAÇÃO BRASILEIRA DO BAMBU (BambuBR). *Portal institucional e registro no Mapa das Organizações da Sociedade Civil (IPEA)*, CNPJ `36.690.138/0001-07`. Consulta em 13/12/2026.
+- ASSOCIAÇÃO BRASILEIRA DA INDÚSTRIA E DOS PRODUTORES DE BAMBU E DE FIBRAS NATURAIS (ABRAFIBRAS / AproBambu). *Cadastro Nacional da Pessoa Jurídica*, CNPJ `20.120.453/0001-69`, e página institucional. Consulta em 13/12/2026.
+- REDE BRASILEIRA DO BAMBU (RBB). *Portal institucional, diretoria e biblioteca digital*. Consulta em 13/12/2026.
+- EBIOBAMBU. *Cadastro Nacional da Pessoa Jurídica*, CNPJ `07.353.416/0001-32` (detalhado em `registro-publico-entidades-cnpj-cnae.md`).

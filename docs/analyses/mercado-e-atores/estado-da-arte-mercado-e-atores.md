@@ -1,15 +1,15 @@
 ---
 tipo_documental: estado-da-arte
 estado_documental: em-revisao-documental
-versao: 1
+versao: 2
 titulo: "Mercado e atores do bambu no Brasil, o que a evidência sustenta, o que não foi medido e o que a lacuna esconde"
-data_revisao: 2026-12-13
+data_revisao: 2026-12-29
 responsavel_curadoria: Fabio Takwara
 gaveta: mercado-e-atores
 frente: MERCADO-E-ATORES
-obras_no_corpus: 8
-fontes_primarias: 6
-proveniencia: "11 peças da gaveta conferidas; comércio exterior recalculado por script sobre BAMBU_POR_NCM_2020_2025.csv (193 linhas); custódia de 34 arquivos com sha256"
+obras_no_corpus: 12
+fontes_primarias: 10
+proveniencia: "peças da gaveta conferidas (incluindo levantamentos de patentes INPI, utensílios de resina com bambu, concessão florestal, broto de bambu e 4 fichas incrementais 2024–2026); comércio exterior recalculado por script sobre BAMBU_POR_NCM_2020_2025.csv (193 linhas)"
 ---
 
 # Mercado e atores do bambu no Brasil, o que a evidência sustenta, o que não foi medido e o que a lacuna esconde
@@ -178,9 +178,15 @@ explica.
 **Nenhuma mede quem importa.** A base pública de comércio traz valor, peso, código e origem, e não traz importador. O lado da demanda industrial
 brasileira é, hoje, uma caixa fechada.
 
-**Nenhuma mede o que aconteceu com os 25 a 30 mil hectares plantados** que abasteciam as duas fábricas do Nordeste. As terras podem estar
-abandonadas, convertidas em outra cultura ou ainda plantadas. Nenhuma das fontes consultadas responde, e a pergunta é a mais relevante que este
-texto deixa aberta, porque mede se o ativo produtivo sobreviveu ao fechamento da indústria.
+**Nenhuma mede em campo o estado atual da cobertura vegetal dos 25 a 30 mil hectares plantados** que abasteciam as duas fábricas do Nordeste. A revisão incremental trouxe, contudo, um marco fundiário concreto: no âmbito da recuperação judicial do Grupo João Santos e de transação tributária com a PGFN (Decreto nº 11.995/2024, Programa *Terra da Gente*), foi anunciada em 2026 a adjudicação de **28 imóveis rurais** somando **72.505,69 hectares** no Maranhão e na Paraíba para **33 novos assentamentos** (31 no Maranhão, com vistorias na região de Coelho Neto). Permanece sem verificação por matrícula e sensoriamento remoto qual parcela desses 72,5 mil hectares coincide com os antigos bambuzais e qual é a condição agronômica atual dessas áreas (detalhado em [grupo-joao-santos-pgfn-incra-terras-2026.md](grupo-joao-santos-pgfn-incra-terras-2026.md)).
+
+## Contraponto industrial, normas técnicas e fomento recente (2020–2026)
+
+Três frentes complementares incorporadas na consolidação desta edição ajustam o diagnóstico inicial sem alterar a medição do comércio exterior:
+
+1. **Escala industrial contemporânea em bioenergia cativa:** a escala privada acima da microescala não se encerrou por completo com o fechamento das fábricas de celulose do Nordeste; ela migrou de setor. Em Mato Grosso, a produtora de etanol de milho FS estruturou cerca de **13 mil hectares** de *Bambusa vulgaris* (com polo inicial em Diamantino) para geração de biomassa em caldeiras industriais ([bioenergia-industrial-bambu-mato-grosso-fs.md](bioenergia-industrial-bambu-mato-grosso-fs.md)). Por ser consumo energético cativo integrado verticalmente, essa operação não aparece no Comex Stat nem no CNAE misto 1629-3/02, mas demonstra viabilidade agronômica em larga escala quando há capital, mecanização e demanda contratada.
+2. **Assimetria normativa e propriedade intelectual:** o país já possui normas técnicas estruturais em vigor — **ABNT NBR 16828-1:2020**, **ABNT NBR 16828-2:2020** e **ABNT NBR 17043:2023**, em diálogo com o comitê **ISO/TC 296** e registradas no acervo em ponte com Louredo, Pantoja e Teixeira (2025) ([normalizacao-abnt-iso-inbar-mercado-bambu.md](normalizacao-abnt-iso-inbar-mercado-bambu.md)). A lacuna normativa persiste fora da construção estrutural: inexistem padrão de identidade para broto de bambu no MAPA ([broto-de-bambu-p5.md](broto-de-bambu-p5.md)), norma específica para carga vegetal em utensílios plásticos de contato alimentar na ANVISA ([plastico-de-bambu-p2.md](plastico-de-bambu-p2.md)) e menção explícita a tabocais nos editais recentes de concessão florestal do SFB ([tabocal-em-concessao-florestal-p4.md](tabocal-em-concessao-florestal-p4.md)). No INPI, a base aberta registra **91 processos** com bambu no título (76 brasileiros, 27 concedidos e apenas 3 chineses, 2 concedidos), afastando a premissa de patenteamento estrangeiro em massa ([patentes-de-bambu-p1.md](patentes-de-bambu-p1.md)).
+3. **Fomento público e crédito rural:** embora a regulamentação por decreto da Lei nº 12.484/2011 seguisse pendente em 2025–2026 — tema retomado em audiência na Comissão de Agricultura da Câmara dos Deputados no final de 2025 —, há enquadramento orientativo do manejo de bambu em linhas genéricas como o **Pronaf Floresta** e interfaces institucionais na Câmara Setorial de Fibras Naturais do MAPA e em programas de restauração do BNDES ([fomento-credito-rural-camara-setorial-2024-2026.md](fomento-credito-rural-camara-setorial-2024-2026.md)), ainda sem série pública de valores contratados.
 
 ## O que a evidência sustenta, e o que ela não sustenta
 
@@ -202,3 +208,13 @@ de comércio, que medem o que cruza a fronteira e não o que é produzido e cons
 
 Fica para quem for escrever o artigo desta frente a tese que o conjunto sustenta. O problema brasileiro do bambu não está na disputa por comprador, porque a importação mostra mercado que compra, e não está na capacidade técnica de transformar a fibra, porque ela foi processada industrialmente no país por três décadas. As fontes do eixo apontam custo de produção, logística e regra como restrições, e não medem o peso de cada uma. Um país que importa **87,7 dólares** de produto acabado para cada dólar que exporta, e cuja
 cadeia não tem interlocutor capaz de provar quantos representa, não está esperando amadurecer. Está esperando quem responda por ela.
+
+## Referências
+
+- BRASIL. Ministério do Desenvolvimento, Indústria, Comércio e Serviços (MDIC). *Comex Stat — Base de dados brutos de exportação e importação por NCM (2020–2025)*. Recorte custodiado em `BAMBU_POR_NCM_2020_2025.csv` (`sha256: 32ab18a470110c1f64f88871d7c5ea62f4a95b36eab76f9fe8224c8d753e98a0`). Ficha: [comex-2020-2025-bambu-por-ncm.md](comex-2020-2025-bambu-por-ncm.md).
+- LIMA, I. M. *Bambus nativos do Brasil: panorama das iniciativas*. Tese (Doutorado), Unicamp, 2019 (campo 2014–2016). Ficha: [lima-2019-panorama-iniciativas-bambu.md](lima-2019-panorama-iniciativas-bambu.md).
+- BRASIL. Instituto Nacional da Propriedade Industrial (INPI). *Portal de Dados Abertos — Patentes* (extração de 12/12/2026). Ficha: [patentes-de-bambu-p1.md](patentes-de-bambu-p1.md).
+- BRASIL. *Lei nº 12.484, de 8 de setembro de 2011* (PNMCB); *Decreto nº 11.995/2024* (Terra da Gente); ANVISA *RDC nº 56/2012* e *IN nº 160/2022*; ABNT *NBR 16828-1:2020*, *NBR 16828-2:2020* e *NBR 17043:2023*.
+- LOUREDO, J. M.; PANTOJA, J. C.; TEIXEIRA, A. A. *O bambu como matéria-prima promissora para o mercado brasileiro*. XVIII EBRAMEM / PPG-FAU UnB, 2025. Ficha custodiada em [louredo-2025-bambu-materia-prima-mercado-brasileiro.md](../bambu-estrutural/louredo-2025-bambu-materia-prima-mercado-brasileiro.md).
+- INBAR. *Bamboo Market and Value Chain in Brazil*. Referenciado em [normalizacao-abnt-iso-inbar-mercado-bambu.md](normalizacao-abnt-iso-inbar-mercado-bambu.md).
+- ACERVO SOBERANIA TECNOLÓGICA. Peças da gaveta `mercado-e-atores`: [celulose-e-papel-de-bambu-nordeste.md](celulose-e-papel-de-bambu-nordeste.md), [grupo-joao-santos-pgfn-incra-terras-2026.md](grupo-joao-santos-pgfn-incra-terras-2026.md), [bioenergia-industrial-bambu-mato-grosso-fs.md](bioenergia-industrial-bambu-mato-grosso-fs.md), [fomento-credito-rural-camara-setorial-2024-2026.md](fomento-credito-rural-camara-setorial-2024-2026.md), [editais-federais-do-bambu.md](editais-federais-do-bambu.md), [verbas-progrupos-ifb-unb.md](verbas-progrupos-ifb-unb.md), [raio-x-entidades-bambusc-bambubr-rbb.md](raio-x-entidades-bambusc-bambubr-rbb.md) e [registro-publico-entidades-cnpj-cnae.md](registro-publico-entidades-cnpj-cnae.md).

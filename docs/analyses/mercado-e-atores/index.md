@@ -2,7 +2,7 @@
 tipo_documental: indice
 estado_documental: em-revisao-documental
 titulo: "Mercado e atores — bambu no Brasil"
-data_revisao: 2026-12-13
+data_revisao: 2026-12-29
 responsavel_curadoria: Fabio Takwara
 gaveta: mercado-e-atores
 frente: MERCADO-E-ATORES
@@ -55,6 +55,16 @@ nativo — e não mede regulamentação — isso é o eixo da política.
 - [O dano que se acumula sem regulamentação](dano-comercial-e-ambiental.md) · `sintese-critica`
 - [O que se constrói em bambu sem regulamentação, as obras divulgadas](obras-em-bambu-area-divulgada.md) · `instrumento-de-pesquisa`
 - [Os achados do eixo, em uma leitura](sintese-achados-mercado-e-atores.md) · `sintese-critica`
+- [Mapa de lacunas — mercado e atores do bambu](mapa-de-lacunas.md) · `instrumento-de-pesquisa`
+- [Patentes de bambu no INPI: levantamento integral na base de dados abertos](patentes-de-bambu-p1.md) · `instrumento-de-pesquisa`
+- [Utensílios de resina com pó de bambu: evidência sanitária e marco regulatório](plastico-de-bambu-p2.md) · `instrumento-de-pesquisa`
+- [Tabocal em concessão florestal federal: análise dos editais do SFB](tabocal-em-concessao-florestal-p4.md) · `instrumento-de-pesquisa`
+- [Broto de bambu: o que o Brasil regula, o que o Codex fixa e o que falta no MAPA](broto-de-bambu-p5.md) · `instrumento-de-pesquisa`
+- [Destino fundiário das terras do Grupo João Santos (2024–2026)](grupo-joao-santos-pgfn-incra-terras-2026.md) · `instrumento-de-pesquisa`
+- [Escala industrial contemporânea: bioenergia cativa em Mato Grosso](bioenergia-industrial-bambu-mato-grosso-fs.md) · `instrumento-de-pesquisa`
+- [Normalização técnica (ABNT e ISO/TC 296), estudo INBAR e ponte com Louredo (2025)](normalizacao-abnt-iso-inbar-mercado-bambu.md) · `instrumento-de-pesquisa`
+- [Fomento público, crédito rural e instância setorial (2024–2026)](fomento-credito-rural-camara-setorial-2024-2026.md) · `instrumento-de-pesquisa`
+- [Pacote de auditoria externa GPT Sol v2](PACOTE_AUDITORIA_SOL_MERCADO_E_ATORES_v2.md) · `instrumento-de-pesquisa`
 
 ## O número que resume a gaveta
 
@@ -74,7 +84,7 @@ empresas estão em recuperação judicial.
 
 **O motivo declarado pela empresa não foi tecnologia nem mercado: foi logística.** É o contraponto mais duro do eixo, e está na ficha própria.
 
-## As entidades, medidas, e são quatro
+## As entidades, medidas, e são cinco
 
 **BambuSC (2005)**: publica **estatuto de 8 páginas e regimento interno**, categorias de associado, forma de adesão, calendário e publicações — é a única
 com estrutura organizacional conferível. **Facebook: 1.700 seguidores. YouTube: 214 inscritos, 15 vídeos, parados há seis anos.**
@@ -87,6 +97,8 @@ seguidores**. Endereço divergente entre site (Lucélia-SP) e Facebook (Adamanti
 **AproBambu / ABRAFIBRAS (2013)**: **3.700 seguidores — o maior alcance do corpus** — razão social *Associação Brasileira da Indústria e dos Produtores de
 Bambu e de Fibras Naturais*, CNPJ ativo em São Paulo, CNAE **patronal**.
 
-**E o dado que as quatro têm em comum: nenhuma publica número de associados, atas de assembleia ou prestação de contas.** O dado se registra como
+**Ebiobambu (2002)**: CNPJ `07.353.416/0001-32`, registrada no levantamento cadastral em [registro-publico-entidades-cnpj-cnae.md](registro-publico-entidades-cnpj-cnae.md), sem alcance social medido nem quadro social publicado.
+
+**E o dado que as cinco têm em comum: nenhuma publica número de associados, atas de assembleia ou prestação de contas.** O dado se registra como
 **NÃO DIVULGADO** — não se pede. A BambuBR, aliás, **é obrigada pelo art. 14 do próprio estatuto** a aprovar balanço e contas todo ano em novembro, e **nenhum dos dois aparece nos materiais consultados desta gaveta**. Apresentam-se como
 representantes da cadeia e **nenhuma prova quantos representa** — a mesma lacuna que a tese de 2019 mediu por outro caminho.
