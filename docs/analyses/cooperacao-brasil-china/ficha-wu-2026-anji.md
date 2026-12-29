@@ -12,7 +12,7 @@ escopo: "fichamento R4 incremental do artigo de Wu et al. (2026), Advances in Ba
 licenca: "CC BY-NC-ND 4.0 (Elsevier / Advances in Bamboo Science, open access)"
 doi: "10.1016/j.bamboo.2025.100211"
 identificador: "FICHA-R4-wu-2026-anji"
-fonte_primaria: "Wu, W.; Liu, J.; Cao, X.; Li, L.; Ma, H. (2026). Full value chain development of bamboo forest resources for common prosperity: Evidence from Anji, China. Advances in Bamboo Science, v. 14, 100211 (online nov. 2025), 8 p. PDF local sha256 00f69fd03ef8a211ac6a89b04b4eb530084273bb1843b8a47da0dd24c37d35b1"
+fonte_primaria: "Wu, W.; Liu, J.; Cao, X.; Li, L.; Ma, H. (2026). Full value chain development of bamboo forest resources for common prosperity: Evidence from Anji, China. Advances in Bamboo Science, v. 14, art. 100211 (online nov. 2025), 8 p. Custódia R4: gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/cooperacao-brasil-china-v6-20261229/wu-2026-anji.pdf (Drive ID 1ATtvYRmqYv-GmLQo3Aq9Qlt0PiTzssun, 842.448 B, sha256 00f69fd03ef8a211ac6a89b04b4eb530084273bb1843b8a47da0dd24c37d35b1, conferido por leitura de retorno em 2026-12-29)"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte integral em PDF e homologação são humanas"
 ---
 
@@ -53,5 +53,5 @@ Estudo de caso único em nível de condado (Anji), baseado em entrevistas de cam
 
 ## Nota de régua
 
-- Fonte integral em PDF conferida localmente (`_privado/fontes-documentais/inbar-china-2026/wu-et-al-2026-anji-cadeia-carbono/Full-value-chain-development-of-bamboo-forest-resources-f_2026_Advances-in-B.pdf`, sha256 `00f69fd03ef8a211ac6a89b04b4eb530084273bb1843b8a47da0dd24c37d35b1`).
+- Fonte integral em PDF (8 p., 842.448 B) custodiada em `gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/cooperacao-brasil-china-v6-20261229/wu-2026-anji.pdf` (Drive ID `1ATtvYRmqYv-GmLQo3Aq9Qlt0PiTzssun`, sha256 `00f69fd03ef8a211ac6a89b04b4eb530084273bb1843b8a47da0dd24c37d35b1`, conferido por leitura de retorno em 2026-12-29).
 - Paginação referida é a do arquivo PDF (p. 1–8).

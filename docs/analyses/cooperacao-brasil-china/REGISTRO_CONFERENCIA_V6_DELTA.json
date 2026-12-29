@@ -1,458 +1,515 @@
 {
- "schema": "ACERVO_REGISTRO_CONFERENCIA_V6_DELTA_R1",
+ "schema": "ACERVO_REGISTRO_CONFERENCIA_V6_DELTA_R2",
  "artefato": "docs/analyses/cooperacao-brasil-china/estado-da-arte-em-prosa-v6.md",
- "sha256_artefato": "15f375682b6773097b17e0203c9e426a26d97e29d0cc0d3ae0ff55b90ad14c33",
+ "bytes_artefato": 34426,
+ "sha256_artefato": "a056bbc7321a2cca89afeb4785611ee58efa28b563f7e164d53dab5e6f781d7c",
+ "nota_metodologica": "Separa estritamente ocorrências herdadas da v5 homologada (já auditadas em Sol R1–R3, 106/106) das afirmações novas ou materialmente alteradas do delta v6. A soma total de ocorrências formais NÃO representa novas auditorias independentes.",
  "base_reutilizada_v5": {
   "artefato": "docs/analyses/cooperacao-brasil-china/estado-da-arte-em-prosa.md",
+  "bytes_atual": 46562,
   "sha256_atual": "6224900cfc91f26f46f78e44853fcbea20d32d0992569d4888ef76fac853a5e9",
   "registro_v5": "docs/analyses/cooperacao-brasil-china/REGISTRO_CONFERENCIA_ESTADO_DA_ARTE_EM_PROSA.json",
   "cobertura_v5_homologada": "106/106 (111 paginas testadas, 0 faltando)"
  },
- "regra_do_denominador": "cada ocorrencia (Autor, ano, localizador) no corpo da prosa v6 anterior a ## Referencias",
- "denominador": 50,
- "conferidas": 50,
- "cobertura": "50/50",
- "divergencias": [],
- "registros": [
-  {
-   "n": 1,
-   "autor": "Becard",
-   "ano": "2008",
-   "loc": "p. 63",
-   "fonte": "ficha-becard-2008.md",
-   "veredito": "OK",
-   "faltando": []
-  },
-  {
-   "n": 2,
-   "autor": "SRI/Embrapa",
-   "ano": "1992",
-   "loc": "p. 22",
-   "fonte": "ficha-sri-embrapa-1992.md",
-   "veredito": "OK",
-   "faltando": []
-  },
-  {
-   "n": 3,
-   "autor": "Embrapa",
-   "ano": "1999",
-   "loc": "p. 20",
-   "fonte": "ficha-embrapa-relatorio-1999.md",
-   "veredito": "OK",
-   "faltando": []
-  },
-  {
-   "n": 4,
-   "autor": "Embrapa",
-   "ano": "1999",
-   "loc": "p. 20",
-   "fonte": "ficha-embrapa-relatorio-1999.md",
-   "veredito": "OK",
-   "faltando": []
-  },
-  {
-   "n": 5,
-   "autor": "SRI/Embrapa",
-   "ano": "1992",
-   "loc": "p. 6",
-   "fonte": "ficha-sri-embrapa-1992.md",
-   "veredito": "OK",
-   "faltando": []
-  },
-  {
-   "n": 6,
-   "autor": "Becard",
-   "ano": "2008",
-   "loc": "p. 83, p. 89",
-   "fonte": "ficha-becard-2008.md",
-   "veredito": "OK",
-   "faltando": []
-  },
-  {
-   "n": 7,
-   "autor": "Becard",
-   "ano": "2008",
-   "loc": "p. 8",
-   "fonte": "ficha-becard-2008.md",
-   "veredito": "OK",
-   "faltando": []
-  },
-  {
-   "n": 8,
-   "autor": "Sá",
-   "ano": "2016",
-   "loc": "p. 1, p. 3, p. 5–6",
-   "fonte": "ficha-sa-2016.md",
-   "veredito": "OK",
-   "faltando": []
-  },
-  {
-   "n": 9,
-   "autor": "Ribeiro",
-   "ano": "2016",
-   "loc": "p. 4, p. 12–13",
-   "fonte": "ficha-ribeiro-2016.md",
-   "veredito": "OK",
-   "faltando": []
-  },
-  {
-   "n": 10,
-   "autor": "Cabral",
-   "ano": "2021",
-   "loc": "p. 4, p. 18",
-   "fonte": "ficha-cabral-2021.md",
-   "veredito": "OK",
-   "faltando": []
-  },
-  {
-   "n": 11,
-   "autor": "INPE",
-   "ano": "2021",
-   "loc": "p. 3, p. 9–10, p. 13, p. 15",
-   "fonte": "ficha-inpe-historia.md",
-   "veredito": "OK",
-   "faltando": []
-  },
-  {
-   "n": 12,
-   "autor": "Becard",
-   "ano": "2008",
-   "loc": "p. 140–141",
-   "fonte": "ficha-becard-2008.md",
-   "veredito": "OK",
-   "faltando": []
-  },
+ "resumo_contagens": {
+  "ocorrencias_herdadas_v5": 31,
+  "ocorrencias_herdadas_ok": 31,
+  "ocorrencias_delta_citadas": 19,
+  "ocorrencias_delta_citadas_ok": 19,
+  "afirmacoes_delta_sem_parentese": 2,
+  "nao_mapeadas": 0,
+  "links_relativos_testados": 73,
+  "links_quebrados": 0
+ },
+ "delta_v6_conferido": [
   {
    "n": 13,
-   "autor": "Brasil",
-   "ano": "2025",
-   "loc": "preâmbulo e art. 1º",
-   "fonte": "ficha-decreto-12496-2025-cbers6.md",
-   "veredito": "OK"
+   "fonte": "Brasil (2025)",
+   "localizador": "preâmbulo e art. 1º",
+   "afirmacao": "Em 9 de junho de 2025, o Brasil promulgou o Decreto nº 12.496/2025, internalizando o Protocolo Complementar do CBERS-6 — firmado em Pequim em 14 de abril de 2023, aprovado pelo Congresso pelo Decreto Legislativo nº 274/2024 e em vigor internacional desde 6 de ",
+   "ficha_ou_origem": "ficha-decreto-12496-2025-cbers6.md",
+   "classe": "ficha_decreto",
+   "veredito": "OK",
+   "faltando": []
   },
   {
    "n": 14,
-   "autor": "Brasil",
-   "ano": "2025",
-   "loc": "arts. II–IV,",
-   "fonte": "ficha-decreto-12496-2025-cbers6.md",
-   "veredito": "OK"
-  },
-  {
-   "n": 15,
-   "autor": "CBCIN",
-   "ano": "2020",
-   "loc": "p. 15–16, p. 18–20",
-   "fonte": "ficha-cbcin-2020.md",
-   "veredito": "OK",
-   "faltando": []
-  },
-  {
-   "n": 16,
-   "autor": "CBCIN",
-   "ano": "2020",
-   "loc": "p. 41",
-   "fonte": "ficha-cbcin-2020.md",
-   "veredito": "OK",
-   "faltando": []
-  },
-  {
-   "n": 17,
-   "autor": "Gaona",
-   "ano": "2025",
-   "loc": "p. 8, p. 70",
-   "fonte": "ficha-gaona-2025.md",
-   "veredito": "OK",
-   "faltando": []
-  },
-  {
-   "n": 18,
-   "autor": "PPA",
-   "ano": "2013",
-   "loc": "p. 75",
-   "fonte": "ficha-ppa-2013.md",
+   "fonte": "Brasil (2025)",
+   "localizador": "arts. II–IV, VII–VIII",
+   "afirmacao": "No CBERS-6, o Brasil deixou a antiga fatia de 30% e consolidou a paridade já adotada no CBERS-4A: 50% de investimento e 50% do custo de lançamento para cada país, com o Brasil encarregado do Módulo de Serviço (incluindo montagem, integração e testes em solo br",
+   "ficha_ou_origem": "ficha-decreto-12496-2025-cbers6.md",
+   "classe": "ficha_decreto",
    "veredito": "OK",
    "faltando": []
   },
   {
    "n": 19,
-   "autor": "APROBAMBU",
-   "ano": "2020",
-   "loc": "p. 9",
-   "fonte": "regulamentacao-lei-bambu/UNIDADES_POLITICA.json",
-   "veredito": "OK"
-  },
-  {
-   "n": 20,
-   "autor": "PPA",
-   "ano": "2013",
-   "loc": "p. 75",
-   "fonte": "ficha-ppa-2013.md",
-   "veredito": "OK",
-   "faltando": []
-  },
-  {
-   "n": 21,
-   "autor": "Chamada",
-   "ano": "2013",
-   "loc": "p. 1, p. 6–7, p. 10, p. 13",
-   "fonte": "ficha-chamada-cnpq-66-2013.md",
-   "veredito": "OK",
-   "faltando": []
-  },
-  {
-   "n": 22,
-   "autor": "Resultado",
-   "ano": "2013",
-   "loc": "p. 1",
-   "fonte": "ficha-resultado-chamada-66-2013.md",
-   "veredito": "OK",
-   "faltando": []
-  },
-  {
-   "n": 23,
-   "autor": "Drumond; Wiedman",
-   "ano": "2017",
-   "loc": "p. 4–5, p. 7",
-   "fonte": "ficha-bambus-no-brasil-2017.md",
+   "fonte": "APROBAMBU (2020)",
+   "localizador": "p. 9",
+   "afirmacao": "75; APROBAMBU, 2020, p. 9).",
+   "ficha_ou_origem": "docs/analyses/regulamentacao-lei-bambu/UNIDADES_POLITICA.json",
+   "classe": "reuso_homologado",
    "veredito": "OK",
    "faltando": []
   },
   {
    "n": 24,
-   "autor": "Dlamini et al.",
-   "ano": "2022",
-   "loc": "p. 1–2",
-   "fonte": "regulamentacao-lei-bambu/UNIDADES_POLITICA.json",
-   "veredito": "OK"
+   "fonte": "Dlamini et al. (2022)",
+   "localizador": "p. 1–2",
+   "afirmacao": "A China parte de outra escala ecológica e histórica: segundo revisão publicada na *BioResources*, o país reúne 861 espécies em 43 gêneros e cerca de 6,73 milhões de hectares de florestas de bambu — aproximadamente um terço da área mundial —, com séculos de uso",
+   "ficha_ou_origem": "docs/analyses/regulamentacao-lei-bambu/UNIDADES_POLITICA.json",
+   "classe": "reuso_homologado",
+   "veredito": "OK",
+   "faltando": []
   },
   {
    "n": 25,
-   "autor": "APROBAMBU",
-   "ano": "2017",
-   "loc": "p. 10, p. 21",
-   "fonte": "regulamentacao-lei-bambu/UNIDADES_POLITICA.json",
-   "veredito": "OK"
+   "fonte": "APROBAMBU (2017)",
+   "localizador": "p. 10, p. 21",
+   "afirmacao": "Ainda assim, uma apresentação de viagem técnica brasileira feita em maio de 2017 já registrava que a industrialização avançada (como fábricas de tubos em fibra de bambu) convivia na ponta rural com colheita, arraste e carregamento manuais, pagos entre R$ 50 e ",
+   "ficha_ou_origem": "docs/analyses/regulamentacao-lei-bambu/UNIDADES_POLITICA.json",
+   "classe": "reuso_homologado",
+   "veredito": "OK",
+   "faltando": []
   },
   {
    "n": 26,
-   "autor": "Wu et al.",
-   "ano": "2026",
-   "loc": "p. 2",
-   "fonte": "ficha-wu-2026-anji.md",
+   "fonte": "Wu et al. (2026)",
+   "localizador": "p. 2",
+   "afirmacao": "Com a queda de rentabilidade e o êxodo rural, florestas de bambu *Moso* ficaram sem manejo, degradaram-se e passaram de sumidouros a fontes de carbono (Wu et al., 2026, p. 2).",
+   "ficha_ou_origem": "ficha-wu-2026-anji.md",
+   "classe": "ficha_nova",
    "veredito": "OK",
    "faltando": []
   },
   {
    "n": 27,
-   "autor": "Wu et al.",
-   "ano": "2026",
-   "loc": "p. 4, p. 6",
-   "fonte": "ficha-wu-2026-anji.md",
+   "fonte": "Wu et al. (2026)",
+   "localizador": "p. 4, p. 6",
+   "afirmacao": "Segundo os autores, a partir de 2022 o governo do condado liderou uma reorganização fundiária e cooperativa por meio da estatal local Liangshan Company, que obteve empréstimo de trinta anos no valor de 11 bilhões de yuans junto a bancos estatais, investiu 2,8 ",
+   "ficha_ou_origem": "ficha-wu-2026-anji.md",
+   "classe": "ficha_nova",
    "veredito": "OK",
    "faltando": []
   },
   {
    "n": 28,
-   "autor": "Wu et al.",
-   "ano": "2026",
-   "loc": "p. 4",
-   "fonte": "ficha-wu-2026-anji.md",
+   "fonte": "Wu et al. (2026)",
+   "localizador": "p. 4",
+   "afirmacao": "Os autores também registram metas e projeções declaradas para 2025 — 500 mil toneladas anuais de carbono negociável, produção acima de 25 bilhões de yuans e 90 mil empregos — que são objetivos planejados, não balanços auditados (Wu et al., 2026, p. 4).",
+   "ficha_ou_origem": "ficha-wu-2026-anji.md",
+   "classe": "ficha_nova",
    "veredito": "OK",
    "faltando": []
   },
   {
    "n": 29,
-   "autor": "Li; Wang; Latiff",
-   "ano": "2025",
-   "loc": "p. 8",
-   "fonte": "ficha-li-2025-basp-china.md",
+   "fonte": "Pan et al. (2025)",
+   "localizador": "p. 2",
+   "afirmacao": "Em paralelo, a perspectiva assinada por Pan e colaboradores (2025), com coautoria vinculada ao INBAR, adverte que projetos convencionais de carbono florestal frequentemente enfrentam dificuldades de custo-efetividade e agravam problemas sociais nas comunidades",
+   "ficha_ou_origem": "ficha-pan-2025-anji.md",
+   "classe": "ficha_nova",
    "veredito": "OK",
    "faltando": []
   },
   {
    "n": 30,
-   "autor": "Pan et al.",
-   "ano": "2025",
-   "loc": "p. 2",
-   "fonte": "ficha-pan-2025-anji.md",
+   "fonte": "Li; Wang; Latiff (2025)",
+   "localizador": "p. 2, p. 6",
+   "afirmacao": "Segundo o levantamento, em outubro de 2023 quatro órgãos centrais da China (NDRC, MIIT, MOF e SFA) publicaram o *Plano de Ação Trienal* com seis objetivos e vinte e três ações específicas, e em setembro de 2024 a Administração Estatal de Florestas e Pastagens ",
+   "ficha_ou_origem": "ficha-li-2025-basp-china.md",
+   "classe": "ficha_nova",
    "veredito": "OK",
    "faltando": []
   },
   {
    "n": 31,
-   "autor": "Li; Wang; Latiff",
-   "ano": "2025",
-   "loc": "p. 2, p. 6",
-   "fonte": "ficha-li-2025-basp-china.md",
+   "fonte": "Li; Wang; Latiff (2025)",
+   "localizador": "p. 8",
+   "afirmacao": "6); em Anji, até 2024, o projeto piloto de carbono florestal havia comercializado 46 mil toneladas de créditos a 24 empresas (Li; Wang; Latiff, 2025, p. 8).",
+   "ficha_ou_origem": "ficha-li-2025-basp-china.md",
+   "classe": "ficha_nova",
    "veredito": "OK",
    "faltando": []
   },
   {
    "n": 32,
-   "autor": "Li; Wang; Latiff",
-   "ano": "2025",
-   "loc": "p. 9–10",
-   "fonte": "ficha-li-2025-basp-china.md",
+   "fonte": "Li; Wang; Latiff (2025)",
+   "localizador": "p. 9–10",
+   "afirmacao": "Ainda assim, os próprios autores apontam gargalos internos persistentes na China: cadeia industrial incompleta, predominância de pequenas empresas sem líderes industriais, déficit de maquinário avançado de processamento e necessidade de subsídios públicos para",
+   "ficha_ou_origem": "ficha-li-2025-basp-china.md",
+   "classe": "ficha_nova",
    "veredito": "OK",
    "faltando": []
   },
   {
    "n": 33,
-   "autor": "MAPA/CSFN, 36ª RO",
-   "ano": "2023",
-   "loc": "p. 3",
-   "fonte": "regulamentacao-lei-bambu/UNIDADES_POLITICA.json",
-   "veredito": "OK"
+   "fonte": "MAPA/CSFN, 36ª RO (2023)",
+   "localizador": "p. 3",
+   "afirmacao": "Em novembro de 2023, a ponte com o INBAR em Pequim ainda era tão estreita que uma pesquisadora universitária relatou não ter obtido patrocínio para o evento internacional, considerando o Brasil representado pela presença de uma única pessoa — o presidente da C",
+   "ficha_ou_origem": "docs/analyses/regulamentacao-lei-bambu/UNIDADES_POLITICA.json",
+   "classe": "reuso_homologado",
+   "veredito": "OK",
+   "faltando": []
   },
   {
    "n": 34,
-   "autor": "MAPA/CSFN, 40ª RO",
-   "ano": "2025",
-   "loc": "p. 2",
-   "fonte": "regulamentacao-lei-bambu/UNIDADES_POLITICA.json",
-   "veredito": "OK"
+   "fonte": "MAPA/CSFN, 40ª RO (2025)",
+   "localizador": "p. 2",
+   "afirmacao": "Na 40ª reunião ordinária, em 2025, o presidente do colegiado relatou interesse chinês em colaboração e mencionou disposição chinesa para «quebra de patentes» e compartilhamento de pesquisas (MAPA/CSFN, 40ª RO, 2025, p. 2) — declaração registrada em ata de cole",
+   "ficha_ou_origem": "docs/analyses/regulamentacao-lei-bambu/UNIDADES_POLITICA.json",
+   "classe": "reuso_homologado",
+   "veredito": "OK",
+   "faltando": []
   },
   {
    "n": 35,
-   "autor": "MAPA/CSFN, 43ª RO",
-   "ano": "2025",
-   "loc": "p. 3",
-   "fonte": "regulamentacao-lei-bambu/UNIDADES_POLITICA.json",
-   "veredito": "OK"
-  },
-  {
-   "n": 36,
-   "autor": "Abramovay",
-   "ano": "1985",
-   "loc": "p. 1, p. 13",
-   "fonte": "ficha-abramovay-1985.md",
-   "veredito": "OK",
-   "faltando": []
-  },
-  {
-   "n": 37,
-   "autor": "SRI/Embrapa",
-   "ano": "1992",
-   "loc": "p. 22",
-   "fonte": "ficha-sri-embrapa-1992.md",
-   "veredito": "OK",
-   "faltando": []
-  },
-  {
-   "n": 38,
-   "autor": "Embrapa",
-   "ano": "1999",
-   "loc": "p. 20",
-   "fonte": "ficha-embrapa-relatorio-1999.md",
-   "veredito": "OK",
-   "faltando": []
-  },
-  {
-   "n": 39,
-   "autor": "Sá",
-   "ano": "2016",
-   "loc": "p. 5",
-   "fonte": "ficha-sa-2016.md",
-   "veredito": "OK",
-   "faltando": []
-  },
-  {
-   "n": 40,
-   "autor": "Ribeiro",
-   "ano": "2016",
-   "loc": "p. 13",
-   "fonte": "ficha-ribeiro-2016.md",
-   "veredito": "OK",
-   "faltando": []
-  },
-  {
-   "n": 41,
-   "autor": "Becard",
-   "ano": "2008",
-   "loc": "p. 140",
-   "fonte": "ficha-becard-2008.md",
+   "fonte": "MAPA/CSFN, 43ª RO (2025)",
+   "localizador": "p. 3",
+   "afirmacao": "Segundo o relatório recebido na 43ª reunião ordinária da Câmara Setorial, em 5 de novembro de 2025, a delegação reuniu 25 brasileiros com apoio do governo chinês e da Frente Parlamentar do Bambu, cumpriu 11 visitas técnicas e 16 aulas teóricas e participou do ",
+   "ficha_ou_origem": "docs/analyses/regulamentacao-lei-bambu/UNIDADES_POLITICA.json",
+   "classe": "reuso_homologado",
    "veredito": "OK",
    "faltando": []
   },
   {
    "n": 42,
-   "autor": "Brasil",
-   "ano": "2025",
-   "loc": "arts. II–VIII",
-   "fonte": "ficha-decreto-12496-2025-cbers6.md",
-   "veredito": "OK"
-  },
-  {
-   "n": 43,
-   "autor": "CBCIN",
-   "ano": "2020",
-   "loc": "p. 18–20, p. 41",
-   "fonte": "ficha-cbcin-2020.md",
-   "veredito": "OK",
-   "faltando": []
-  },
-  {
-   "n": 44,
-   "autor": "PPA",
-   "ano": "2013",
-   "loc": "p. 75",
-   "fonte": "ficha-ppa-2013.md",
-   "veredito": "OK",
-   "faltando": []
-  },
-  {
-   "n": 45,
-   "autor": "Chamada",
-   "ano": "2013",
-   "loc": "p. 6",
-   "fonte": "ficha-chamada-cnpq-66-2013.md",
-   "veredito": "OK",
-   "faltando": []
-  },
-  {
-   "n": 46,
-   "autor": "Resultado",
-   "ano": "2013",
-   "loc": "p. 1",
-   "fonte": "ficha-resultado-chamada-66-2013.md",
-   "veredito": "OK",
-   "faltando": []
-  },
-  {
-   "n": 47,
-   "autor": "Drumond; Wiedman",
-   "ano": "2017",
-   "loc": "p. 5, p. 7",
-   "fonte": "ficha-bambus-no-brasil-2017.md",
+   "fonte": "Brasil (2025)",
+   "localizador": "arts. II–VIII",
+   "afirmacao": "140) para a paridade jurídica de 50%/50% no Decreto nº 12.496/2025 do CBERS-6, com repartição clara de subsistemas, aprovação legislativa e horizonte decenal sob a COSBAN (Brasil, 2025, arts. II–VIII), enquanto o CBCIN produziu dez projetos, vinte e seis artig",
+   "ficha_ou_origem": "ficha-decreto-12496-2025-cbers6.md",
+   "classe": "ficha_decreto",
    "veredito": "OK",
    "faltando": []
   },
   {
    "n": 48,
-   "autor": "Wu et al.",
-   "ano": "2026",
-   "loc": "p. 2, p. 4, p. 6",
-   "fonte": "ficha-wu-2026-anji.md",
+   "fonte": "Wu et al. (2026)",
+   "localizador": "p. 2, p. 4, p. 6",
+   "afirmacao": "Do lado chinês, a literatura recente desfaz o mito do sucesso automático: Anji enfrentou abandono de manejo e só reestruturou sua cadeia a partir de 2022 com forte intervenção estatal, empréstimo de 11 bilhões de yuans por 30 anos e 40 estações de processament",
+   "ficha_ou_origem": "ficha-wu-2026-anji.md",
+   "classe": "ficha_nova",
    "veredito": "OK",
    "faltando": []
   },
   {
    "n": 49,
-   "autor": "Li; Wang; Latiff",
-   "ano": "2025",
-   "loc": "p. 6, p. 9–10",
-   "fonte": "ficha-li-2025-basp-china.md",
+   "fonte": "Li; Wang; Latiff (2025)",
+   "localizador": "p. 6, p. 9–10",
+   "afirmacao": "6), enquanto a revisão sobre o BASP aponta fragmentação em pequenas empresas, gargalos de maquinário e necessidade de subsídios à colheita (Li; Wang; Latiff, 2025, p. 6, p. 9–10).",
+   "ficha_ou_origem": "ficha-li-2025-basp-china.md",
+   "classe": "ficha_nova",
    "veredito": "OK",
    "faltando": []
   },
   {
    "n": 50,
-   "autor": "MAPA/CSFN, 43ª RO",
-   "ano": "2025",
-   "loc": "p. 3",
-   "fonte": "regulamentacao-lei-bambu/UNIDADES_POLITICA.json",
+   "fonte": "MAPA/CSFN, 43ª RO (2025)",
+   "localizador": "p. 3",
+   "afirmacao": "No Brasil, a missão de 25 representantes à China em 2025 está registrada em ata pública e recomendou um programa binacional (MAPA/CSFN, 43ª RO, 2025, p. 3), ainda sem instrumento constitutivo nem resultados produtivos medidos.",
+   "ficha_ou_origem": "docs/analyses/regulamentacao-lei-bambu/UNIDADES_POLITICA.json",
+   "classe": "reuso_homologado",
+   "veredito": "OK",
+   "faltando": []
+  }
+ ],
+ "delta_v6_sem_parentese": [
+  {
+   "id": "DELTA-NP-01",
+   "fonte": "Bambu, plástico e biomateriais: estado da arte unificado R3 (homologado em dc193f83)",
+   "localizador": "docs/analyses/bambu-plastico/estado-da-arte-bambu-plastico-unificado-r1.md",
+   "afirmacao": "Fronteira material sobre utensílios compósitos de pó de bambu com resinas sintéticas (melamina-formaldeído) distintos de produtos de bambu puro, sem absorver a pauta toxicológica da frente",
+   "veredito": "OK"
+  },
+  {
+   "id": "DELTA-NP-02",
+   "fonte": "NOTA_execucao_pendencias_bambu_2026-12-20.md (em revisão documental, anexos primários ausentes)",
+   "localizador": "docs/analyses/cooperacao-brasil-china/NOTA_execucao_pendencias_bambu_2026-12-20.md",
+   "afirmacao": "Delimitação pública da lacuna documental do Convênio 813086/2014 e do fomento EMBRAPII, sem atribuir números administrativos não comprovados nem imputar irregularidade ou devolução (B02)",
    "veredito": "OK"
   }
- ]
+ ],
+ "ocorrencias_herdadas_v5": [
+  {
+   "n": 1,
+   "fonte": "Becard (2008)",
+   "localizador": "p. 63",
+   "ficha": "ficha-becard-2008.md",
+   "origem": "HERDADA_V5_HOMOLOGADA",
+   "veredito": "OK",
+   "faltando": []
+  },
+  {
+   "n": 2,
+   "fonte": "SRI/Embrapa (1992)",
+   "localizador": "p. 22",
+   "ficha": "ficha-sri-embrapa-1992.md",
+   "origem": "HERDADA_V5_HOMOLOGADA",
+   "veredito": "OK",
+   "faltando": []
+  },
+  {
+   "n": 3,
+   "fonte": "Embrapa (1999)",
+   "localizador": "p. 20",
+   "ficha": "ficha-embrapa-relatorio-1999.md",
+   "origem": "HERDADA_V5_HOMOLOGADA",
+   "veredito": "OK",
+   "faltando": []
+  },
+  {
+   "n": 4,
+   "fonte": "Embrapa (1999)",
+   "localizador": "p. 20",
+   "ficha": "ficha-embrapa-relatorio-1999.md",
+   "origem": "HERDADA_V5_HOMOLOGADA",
+   "veredito": "OK",
+   "faltando": []
+  },
+  {
+   "n": 5,
+   "fonte": "SRI/Embrapa (1992)",
+   "localizador": "p. 6",
+   "ficha": "ficha-sri-embrapa-1992.md",
+   "origem": "HERDADA_V5_HOMOLOGADA",
+   "veredito": "OK",
+   "faltando": []
+  },
+  {
+   "n": 6,
+   "fonte": "Becard (2008)",
+   "localizador": "p. 83, p. 89",
+   "ficha": "ficha-becard-2008.md",
+   "origem": "HERDADA_V5_HOMOLOGADA",
+   "veredito": "OK",
+   "faltando": []
+  },
+  {
+   "n": 7,
+   "fonte": "Becard (2008)",
+   "localizador": "p. 8",
+   "ficha": "ficha-becard-2008.md",
+   "origem": "HERDADA_V5_HOMOLOGADA",
+   "veredito": "OK",
+   "faltando": []
+  },
+  {
+   "n": 8,
+   "fonte": "Sá (2016)",
+   "localizador": "p. 1, p. 3, p. 5–6",
+   "ficha": "ficha-sa-2016.md",
+   "origem": "HERDADA_V5_HOMOLOGADA",
+   "veredito": "OK",
+   "faltando": []
+  },
+  {
+   "n": 9,
+   "fonte": "Ribeiro (2016)",
+   "localizador": "p. 4, p. 12–13",
+   "ficha": "ficha-ribeiro-2016.md",
+   "origem": "HERDADA_V5_HOMOLOGADA",
+   "veredito": "OK",
+   "faltando": []
+  },
+  {
+   "n": 10,
+   "fonte": "Cabral (2021)",
+   "localizador": "p. 4, p. 18",
+   "ficha": "ficha-cabral-2021.md",
+   "origem": "HERDADA_V5_HOMOLOGADA",
+   "veredito": "OK",
+   "faltando": []
+  },
+  {
+   "n": 11,
+   "fonte": "INPE (2021)",
+   "localizador": "p. 3, p. 9–10, p. 13, p. 15",
+   "ficha": "ficha-inpe-historia.md",
+   "origem": "HERDADA_V5_HOMOLOGADA",
+   "veredito": "OK",
+   "faltando": []
+  },
+  {
+   "n": 12,
+   "fonte": "Becard (2008)",
+   "localizador": "p. 140–141",
+   "ficha": "ficha-becard-2008.md",
+   "origem": "HERDADA_V5_HOMOLOGADA",
+   "veredito": "OK",
+   "faltando": []
+  },
+  {
+   "n": 15,
+   "fonte": "CBCIN (2020)",
+   "localizador": "p. 15–16, p. 18–20",
+   "ficha": "ficha-cbcin-2020.md",
+   "origem": "HERDADA_V5_HOMOLOGADA",
+   "veredito": "OK",
+   "faltando": []
+  },
+  {
+   "n": 16,
+   "fonte": "CBCIN (2020)",
+   "localizador": "p. 41",
+   "ficha": "ficha-cbcin-2020.md",
+   "origem": "HERDADA_V5_HOMOLOGADA",
+   "veredito": "OK",
+   "faltando": []
+  },
+  {
+   "n": 17,
+   "fonte": "Gaona (2025)",
+   "localizador": "p. 8, p. 70",
+   "ficha": "ficha-gaona-2025.md",
+   "origem": "HERDADA_V5_HOMOLOGADA",
+   "veredito": "OK",
+   "faltando": []
+  },
+  {
+   "n": 18,
+   "fonte": "PPA (2013)",
+   "localizador": "p. 75",
+   "ficha": "ficha-ppa-2013.md",
+   "origem": "HERDADA_V5_HOMOLOGADA",
+   "veredito": "OK",
+   "faltando": []
+  },
+  {
+   "n": 20,
+   "fonte": "PPA (2013)",
+   "localizador": "p. 75",
+   "ficha": "ficha-ppa-2013.md",
+   "origem": "HERDADA_V5_HOMOLOGADA",
+   "veredito": "OK",
+   "faltando": []
+  },
+  {
+   "n": 21,
+   "fonte": "Chamada (2013)",
+   "localizador": "p. 1, p. 6–7, p. 10, p. 13",
+   "ficha": "ficha-chamada-cnpq-66-2013.md",
+   "origem": "HERDADA_V5_HOMOLOGADA",
+   "veredito": "OK",
+   "faltando": []
+  },
+  {
+   "n": 22,
+   "fonte": "Resultado (2013)",
+   "localizador": "p. 1",
+   "ficha": "ficha-resultado-chamada-66-2013.md",
+   "origem": "HERDADA_V5_HOMOLOGADA",
+   "veredito": "OK",
+   "faltando": []
+  },
+  {
+   "n": 23,
+   "fonte": "Drumond; Wiedman (2017)",
+   "localizador": "p. 4–5, p. 7",
+   "ficha": "ficha-bambus-no-brasil-2017.md",
+   "origem": "HERDADA_V5_HOMOLOGADA",
+   "veredito": "OK",
+   "faltando": []
+  },
+  {
+   "n": 36,
+   "fonte": "Abramovay (1985)",
+   "localizador": "p. 1, p. 13",
+   "ficha": "ficha-abramovay-1985.md",
+   "origem": "HERDADA_V5_HOMOLOGADA",
+   "veredito": "OK",
+   "faltando": []
+  },
+  {
+   "n": 37,
+   "fonte": "SRI/Embrapa (1992)",
+   "localizador": "p. 22",
+   "ficha": "ficha-sri-embrapa-1992.md",
+   "origem": "HERDADA_V5_HOMOLOGADA",
+   "veredito": "OK",
+   "faltando": []
+  },
+  {
+   "n": 38,
+   "fonte": "Embrapa (1999)",
+   "localizador": "p. 20",
+   "ficha": "ficha-embrapa-relatorio-1999.md",
+   "origem": "HERDADA_V5_HOMOLOGADA",
+   "veredito": "OK",
+   "faltando": []
+  },
+  {
+   "n": 39,
+   "fonte": "Sá (2016)",
+   "localizador": "p. 5",
+   "ficha": "ficha-sa-2016.md",
+   "origem": "HERDADA_V5_HOMOLOGADA",
+   "veredito": "OK",
+   "faltando": []
+  },
+  {
+   "n": 40,
+   "fonte": "Ribeiro (2016)",
+   "localizador": "p. 13",
+   "ficha": "ficha-ribeiro-2016.md",
+   "origem": "HERDADA_V5_HOMOLOGADA",
+   "veredito": "OK",
+   "faltando": []
+  },
+  {
+   "n": 41,
+   "fonte": "Becard (2008)",
+   "localizador": "p. 140",
+   "ficha": "ficha-becard-2008.md",
+   "origem": "HERDADA_V5_HOMOLOGADA",
+   "veredito": "OK",
+   "faltando": []
+  },
+  {
+   "n": 43,
+   "fonte": "CBCIN (2020)",
+   "localizador": "p. 18–20, p. 41",
+   "ficha": "ficha-cbcin-2020.md",
+   "origem": "HERDADA_V5_HOMOLOGADA",
+   "veredito": "OK",
+   "faltando": []
+  },
+  {
+   "n": 44,
+   "fonte": "PPA (2013)",
+   "localizador": "p. 75",
+   "ficha": "ficha-ppa-2013.md",
+   "origem": "HERDADA_V5_HOMOLOGADA",
+   "veredito": "OK",
+   "faltando": []
+  },
+  {
+   "n": 45,
+   "fonte": "Chamada (2013)",
+   "localizador": "p. 6",
+   "ficha": "ficha-chamada-cnpq-66-2013.md",
+   "origem": "HERDADA_V5_HOMOLOGADA",
+   "veredito": "OK",
+   "faltando": []
+  },
+  {
+   "n": 46,
+   "fonte": "Resultado (2013)",
+   "localizador": "p. 1",
+   "ficha": "ficha-resultado-chamada-66-2013.md",
+   "origem": "HERDADA_V5_HOMOLOGADA",
+   "veredito": "OK",
+   "faltando": []
+  },
+  {
+   "n": 47,
+   "fonte": "Drumond; Wiedman (2017)",
+   "localizador": "p. 5, p. 7",
+   "ficha": "ficha-bambus-no-brasil-2017.md",
+   "origem": "HERDADA_V5_HOMOLOGADA",
+   "veredito": "OK",
+   "faltando": []
+  }
+ ],
+ "nao_mapeadas": [],
+ "links_quebrados": []
 }

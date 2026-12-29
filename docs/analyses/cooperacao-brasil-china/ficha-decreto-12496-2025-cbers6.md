@@ -12,7 +12,7 @@ escopo: "fichamento R4 incremental do Decreto nº 12.496/2025 (DOU 10/06/2025), 
 licenca: "domínio público (ato normativo oficial da República Federativa do Brasil)"
 doi: sem-doi-registrado
 identificador: "FICHA-R4-decreto-12496-2025-cbers6"
-fonte_primaria: "BRASIL. Decreto nº 12.496, de 9 de junho de 2025. Promulga o Protocolo Complementar sobre o Desenvolvimento Conjunto do CBERS-6, firmado em Pequim em 14 de abril de 2023. DOU, 10 jun. 2025. Captura oficial planalto.gov.br em 2026-12-29, sha256 cab8915faaf8f5fd34244d20ab9381a680e730a46cf453e3af56839c2e8b024f"
+fonte_primaria: "BRASIL. Decreto nº 12.496, de 9 de junho de 2025. Promulga o Protocolo Complementar sobre o Desenvolvimento Conjunto do CBERS-6, firmado em Pequim em 14 de abril de 2023. DOU, 10 jun. 2025. Captura oficial planalto.gov.br (HTML, 27.520 B) em 2026-12-29. Custódia R4: gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/cooperacao-brasil-china-v6-20261229/decreto-12496-2025-planalto.html (Drive ID 1jY8sHq9AObsfk6ja_ck0awK0o3yoojg1, sha256 cab8915faaf8f5fd34244d20ab9381a680e730a46cf453e3af56839c2e8b024f, conferido por leitura de retorno em 2026-12-29)"
 declaracao_ia: "produção assistida por inteligência artificial; conferência no texto legal integral capturado do Planalto e homologação são humanas"
 ---
 
@@ -48,5 +48,5 @@ O preâmbulo do Protocolo vincula expressamente o projeto ao **Plano Estratégic
 
 ## Nota de régua
 
-- Fonte primária oficial capturada de `https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/D12496.htm` em 2026-12-29 (`_privado/fontes-documentais/cooperacao-brasil-china-v6-20261229/decreto_12496_2025_planalto.html`, 27.520 bytes, sha256 `cab8915faaf8f5fd34244d20ab9381a680e730a46cf453e3af56839c2e8b024f`).
+- Fonte primária oficial em HTML (27.520 B) capturada de `https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/D12496.htm` em 2026-12-29 e custodiada em `gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/cooperacao-brasil-china-v6-20261229/decreto-12496-2025-planalto.html` (Drive ID `1jY8sHq9AObsfk6ja_ck0awK0o3yoojg1`, sha256 `cab8915faaf8f5fd34244d20ab9381a680e730a46cf453e3af56839c2e8b024f`, conferido por leitura de retorno em 2026-12-29).
 - `doi: sem-doi-registrado`.

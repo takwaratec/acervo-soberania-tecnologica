@@ -12,7 +12,7 @@ escopo: "fichamento R4 incremental da revisão de Li, Wang e Latiff (2025), Adva
 licenca: "CC BY-NC-ND 4.0 (Elsevier / Advances in Bamboo Science, open access)"
 doi: "10.1016/j.bamboo.2025.100130"
 identificador: "FICHA-R4-li-2025-basp-china"
-fonte_primaria: "Li, Y.; Wang, N.; Latiff, A. R. A. (2025). Development of the bamboo forest economy: Reviewing China's 'bamboo as a substitute for plastic initiative' and its development. Advances in Bamboo Science, v. 11, 100130, 12 p. PDF local sha256 b7085f052437bfc4faf494abb37efb710e6ab6561c673266af8901674c3c06b2"
+fonte_primaria: "Li, Y.; Wang, N.; Latiff, A. R. A. (2025). Development of the bamboo forest economy: Reviewing China's 'bamboo as a substitute for plastic initiative' and its development. Advances in Bamboo Science, v. 11, art. 100130, 12 p. Custódia R4: gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/cooperacao-brasil-china-v6-20261229/li-2025-basp-china.pdf (Drive ID 1dxkFO0WsgNpA7ARu3uE2rfpqQJsluqJi, 755.338 B, sha256 b7085f052437bfc4faf494abb37efb710e6ab6561c673266af8901674c3c06b2, conferido por leitura de retorno em 2026-12-29)"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte integral em PDF e homologação são humanas"
 ---
 
@@ -46,5 +46,5 @@ Artigo de revisão que examina a evolução da iniciativa chinesa *Bamboo as a S
 
 ## Nota de régua
 
-- Fonte integral em PDF conferida localmente (`_privado/fontes-documentais/ScienceDirect_articles_19Aug2026_23-07-45.724/Vol11/Development-of-the-bamboo-forest-economy--Reviewing-China-s_2025_Advances-in.pdf`, sha256 `b7085f052437bfc4faf494abb37efb710e6ab6561c673266af8901674c3c06b2`).
+- Fonte integral em PDF (12 p., 755.338 B) custodiada em `gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/cooperacao-brasil-china-v6-20261229/li-2025-basp-china.pdf` (Drive ID `1dxkFO0WsgNpA7ARu3uE2rfpqQJsluqJi`, sha256 `b7085f052437bfc4faf494abb37efb710e6ab6561c673266af8901674c3c06b2`, conferido por leitura de retorno em 2026-12-29).
 - Paginação referida é a do arquivo PDF (p. 1–12).

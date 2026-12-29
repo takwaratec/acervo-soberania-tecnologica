@@ -12,7 +12,7 @@ escopo: "fichamento R4 incremental do artigo de Pan et al. (2025), Advances in B
 licenca: "CC BY-NC-ND 4.0 (Elsevier / Advances in Bamboo Science, open access)"
 doi: "10.1016/j.bamboo.2025.100126"
 identificador: "FICHA-R4-pan-2025-anji"
-fonte_primaria: "Pan, C. et al. (2025). Bamboo forests in Anji, China: An emerging nature-based solution to tackle climate change. Advances in Bamboo Science, v. 10, 100126, 4 p. PDF local sha256 c13dc07cf4a5503ff812e44a63444b479b7017f37a726d684dae3a0289197c40"
+fonte_primaria: "Pan, C. et al. (2025). Bamboo forests in Anji, China: An emerging nature-based solution to tackle climate change. Advances in Bamboo Science, v. 10, art. 100126, 4 p. Custódia R4: gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/cooperacao-brasil-china-v6-20261229/pan-2025-anji.pdf (Drive ID 1ldnMmXcKv7_sT9cNTRsUp7HEM3SxC0Nk, 2.672.070 B, sha256 c13dc07cf4a5503ff812e44a63444b479b7017f37a726d684dae3a0289197c40, conferido por leitura de retorno em 2026-12-29)"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte integral em PDF e homologação são humanas"
 ---
 
@@ -45,5 +45,5 @@ Apresenta uma perspectiva sobre as florestas de bambu de Anji como solução bas
 
 ## Nota de régua
 
-- Fonte integral em PDF conferida localmente (`_privado/fontes-documentais/ScienceDirect_articles_19Aug2026_23-07-45.724/Vol10/Bamboo-forests-in-Anji--China--An-emerging-nature-based_2025_Advances-in-Bam.pdf`, sha256 `c13dc07cf4a5503ff812e44a63444b479b7017f37a726d684dae3a0289197c40`).
+- Fonte integral em PDF (4 p., 2.672.070 B) custodiada em `gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/cooperacao-brasil-china-v6-20261229/pan-2025-anji.pdf` (Drive ID `1ldnMmXcKv7_sT9cNTRsUp7HEM3SxC0Nk`, sha256 `c13dc07cf4a5503ff812e44a63444b479b7017f37a726d684dae3a0289197c40`, conferido por leitura de retorno em 2026-12-29).
 - Paginação referida é a do arquivo PDF (p. 1–4).
