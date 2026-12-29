@@ -27,20 +27,20 @@ Resultados negativos ficam estritamente delimitados aos canais pesquisados abaix
 
 | Canal / URL consultada | Objeto verificado em 29/12/2026 | Status de custódia / indisponibilidade |
 |---|---|---|
-| Portal CSFN/MAPA: `https://www.gov.br/agricultura/pt-br/assuntos/camaras-setoriais-tematicas/fibras-naturais` | Registra cancelamento da **46ª RO (19/08/2026)** em virtude do falecimento do então presidente Wilson Galvão Andrade, e realização da **47ª RO (25/11/2026)** em Brasília com condução assumida por Guilherme Korte, aprovação da memória da 45ª RO, calendário 2027 e pautas sobre potencial industrial das fibras naturais. | Verificado via busca indexada no portal oficial `gov.br`; download direto do PDF da ata por `curl` bloqueado/timeout no ambiente local (indisponibilidade de binário local registrada, sem simular SHA-256). |
+| Portal CSFN/MAPA: `https://www.gov.br/agricultura/pt-br/assuntos/camaras-setoriais-tematicas/fibras-naturais` | Resultados indexados indicaram cancelamento da 46ª RO (19/08/2026) e realização da 47ª RO (25/11/2026), mas os PDFs primários das atas não puderam ser baixados diretamente (timeout/WAF). **Decisão R02:** detalhes da 46ª/47ª RO retirados da prosa pública PT/EN por ausência de conferência primária direta. | Indisponibilidade de download direto do PDF primário registrada; sem custódia simulada e sem afirmação na prosa pública. |
 | Planalto (`planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12484.htm`) e DOU (`in.gov.br`) | Nenhum decreto regulamentador da Lei nº 12.484/2011 publicado até 29/12/2026 nos canais consultados. Nota de desambiguação de bastidor: o Decreto nº 12.484/2025 referido em resultados de busca trata de matéria diversa (Programa ARPA), mantido fora da prosa pública por indisponibilidade de captura direta do HTML do Planalto (timeout `curl` 15s). | Indisponibilidade de captura direta via `curl` (timeout); resultado negativo delimitado aos canais consultados. |
 | MDA / MAPA / BCB — Plano Safra 2025/2026 (`gov.br`) | Diretrizes públicas confirmam taxa de 3% a.a. no Pronaf Floresta/Bioeconomia mediante CAF ativo e projeto técnico; **não foi localizada série pública desagregada** de contratos e desembolsos do Pronaf especificamente para bambu. Condições detalhadas (tetos R$ 60 mil SAF / R$ 40 mil puro, prazos e carências) são atribuídas na matéria estritamente à declaração de Vanderley Ziger na Audiência nº 80452 (`POL-U37`). | Sem binário normativo novo custodiado; fala atribuída à transcrição custodiada `audi_80452_limpo.txt`. |
 
 ## 2. Novas unidades acrescentadas em `UNIDADES_POLITICA.json` (B01 — sem duplicar custódia)
 
-Todas as 6 unidades novas foram conferidas por correspondência literal exata contra a transcrição já custodiada `audi_80452_limpo.txt` (SHA-256 `fd44ccb4c98425b3700c8343b0ff55a3ef9ed27310a3f2928303b865cf3abf6d`), elevando o registro de 68 para **74 unidades**:
+Todas as 6 unidades novas foram conferidas por correspondência literal exata contra a transcrição já custodiada `audi_80452_limpo.txt` (SHA-256 `fd44ccb4c98425b3700c8343b0ff55a3ef9ed27310a3f2928303b865cf3abf6d`), elevando o registro de **72 para 78 unidades** (preservando intactas `POL-U01`–`POL-U38` e `BRC-U01`–`BRC-U34`):
 
-- `POL-U35` (linhas 89–91): Guilherme Korte (ABRAFIBRAS) — defesa de taxação de importados e isenção fiscal interna.
-- `POL-U36` (linha 164): Carlos Antônio Ciprandi (Associação Gaúcha dos Produtores de Bambu) — discordância explícita sobre taxar importados antes da cadeia formada; defesa de incentivos à indústria e importação de máquinas.
-- `POL-U37` (linha 241): Vanderley Ziger (SAF/MDA) — declaração sobre condições do Pronaf Floresta (3% a.a., tetos R$ 60 mil SAF / R$ 40 mil puro, prazos e carências).
-- `POL-U38` (linha 232): Vanderley Ziger (SAF/MDA) — declaração sobre o Cadastro Nacional da Agricultura Familiar (CAF).
 - `POL-U39` (linhas 288–290): Nery Luiz Auler da Silva — relato pontual sobre ausência operacional do termo bambu na lista do Banco do Brasil em Soledade/RS.
 - `POL-U40` (linhas 295–301): Vanderley Ziger (SAF/MDA) — resposta sobre Manual do Crédito Rural, insegurança de agentes financeiros e proposta de diálogo com a superintendência do Banco do Brasil no RS.
+- `POL-U41` (linhas 89–91): Guilherme Korte (ABRAFIBRAS) — defesa de taxação de importados e isenção fiscal interna.
+- `POL-U42` (linha 164): Carlos Antônio Ciprandi (Associação Gaúcha dos Produtores de Bambu) — discordância explícita sobre taxar importados antes da cadeia formada; defesa de incentivos à indústria e importação de máquinas.
+- `POL-U43` (linha 241): Vanderley Ziger (SAF/MDA) — declaração sobre condições do Pronaf Floresta (3% a.a., tetos R$ 60 mil SAF / R$ 40 mil puro, prazos e carências).
+- `POL-U44` (linha 232): Vanderley Ziger (SAF/MDA) — declaração sobre o Cadastro Nacional da Agricultura Familiar (CAF).
 
 ## 3. Integração transversal e achados descartados da prosa pública (B02–B03)
 
@@ -56,8 +56,8 @@ Todas as 6 unidades novas foram conferidas por correspondência literal exata co
 
 | Seção (PT / EN) | Alteração aplicada no delta v5 |
 |---|---|
-| Metadados / Nota de leitura | Corte atualizado para 29/12/2026; `afirmacoes_ancoradas: 74`; `estado_documental: em-revisao-documental`; paridade PT/EN registrada. |
-| Audiência Pública nº 80452 | Prosa contínua incorporando divergência Ciprandi/Korte (`POL-U35`/`U36`) e contraponto Pronaf Floresta / CAF / ponta bancária Ziger/Nery (`POL-U37`–`U40`). |
-| Agenda CSFN 2026 | Cancelamento da 46ª RO (19/08/2026) e realização da 47ª RO (25/11/2026, condução de Guilherme Korte); ausência de decreto nos canais consultados até 29/12/2026. |
-| Provocação (regra antes da cadeia) | Prosa contínua integrando Comex 2025 (17/18 NCM, valor vs. peso, reflexão de passivo importado), CNAE `1629-3/02`, entidades (fontes abertas consultadas) e Lima (2019, pp. 195–201, 233). Grupo João Santos removido. |
+| Metadados / Nota de leitura | Corte atualizado para 29/12/2026; `afirmacoes_ancoradas: 78`; `estado_documental: em-revisao-documental`; paridade PT/EN registrada. |
+| Audiência Pública nº 80452 | Prosa contínua incorporando divergência Ciprandi/Korte (`POL-U41`/`U42`) e contraponto Pronaf Floresta / CAF / ponta bancária Ziger/Nery (`POL-U39`/`U40`/`U43`/`U44`). |
+| Agenda CSFN 2026 | Ausência de decreto nos canais oficiais consultados até 29/12/2026; atas posteriores à 45ª RO sem download primário direto ficam fora da evidência pública (R02). |
+| Provocação (regra antes da cadeia) | Prosa contínua integrando Comex 2025 (17/18 NCM, valor vs. peso, demanda atendida por importações sem extrapolar sobre produção nacional, reflexão de passivo ambiental importado / *environmental liabilities*), CNAE `1629-3/02`, entidades e Lima (2019, pp. 195–201, 233). Grupo João Santos removido. |
 | Conclusões, Recomendações, Glossário e Bibliografia | CNAE/NCM e séries desagregadas de crédito rural; desambiguação de **CAF** (MDA vs. Chinese Academy of Forestry) no glossário; links diretos às 4 fichas homologadas de Mercado e Atores e ao portal CSFN 2026. |
