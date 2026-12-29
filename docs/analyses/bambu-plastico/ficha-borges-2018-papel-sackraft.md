@@ -1,10 +1,11 @@
 ---
 schema: ACERVO_FICHA_R1
 tipo_documental: ficha-cientifica
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
+homologado_por: "Fabio Takwara (ato soberano expresso — PR #546, 2026-12-27/2026-12-29)"
 homologacao_automatica: false
 versao: 2
-data_revisao: 2026-12-26
+data_revisao: 2026-12-29
 titulo: "Borges, Colodette e Gomes (2018): polpa kraft de Bambusa vulgaris para papel sackraft"
 titulo_original: "Utilização do bambu como matéria-prima na obtenção de polpa celulósica voltada à fabricação de papel de embalagem sackraft"
 autores:
@@ -16,7 +17,7 @@ veiculo: "The Journal of Engineering and Exact Sciences, 4(4), 0405–0411"
 identificador: "doi:10.18540/jcecvl4iss4pp0405-0411"
 licenca: "CC BY 4.0 — política editorial jCEC consultada em 2026-12-25"
 responsavel_curadoria: Fabio Takwara
-assistencia_documental: "agente de IA; revisão humana, auditoria independente e homologação pendentes"
+assistencia_documental: "agente de IA; conferência editorial e homologação documental soberana por Fabio Takwara (PR #546, 2026-12-27/2026-12-29)"
 gaveta: bambu-plastico
 frente: BAMBU-PLASTICO
 fonte_primaria: "PDF integral de 7 páginas, camada de texto extraível"
@@ -26,7 +27,7 @@ drive_id: "13t6MtritxD6e-Re6kD9V-AvT44kj65gC"
 custodia: "_privado/governanca-operacional/extracoes/bambu-plastico/10.18540_jcecvl4iss4pp0405-0411.txt"
 hash_sha256: "0c56272402bec415d3e6d3e9da3eff10de6fabf02c0d18398e294ef1c89665b5"
 extracao: "_privado/governanca-operacional/extracoes/bambu-plastico/10.18540_jcecvl4iss4pp0405-0411.txt"
-declaracao_ia: "ficha R4 ampliada a partir da leitura integral e da extração custodiada; revisão humana, auditoria independente e homologação pendentes"
+declaracao_ia: "ficha R4 ampliada a partir da leitura integral e da extração custodiada; homologada documentalmente por ato soberano expresso de Fabio Takwara (PR #546, 2026-12-27/2026-12-29)"
 ---
 
 # Borges et al. (2018) — ficha científica R4

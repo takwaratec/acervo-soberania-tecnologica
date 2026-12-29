@@ -2,7 +2,7 @@
 tipo_documental: indice
 estado_documental: homologado-documentalmente
 responsavel_curadoria: Fabio Takwara
-data_revisao: 2026-12-26
+data_revisao: 2026-12-29
 gaveta: bambu-plastico
 frente: BAMBU-PLASTICO
 ---
@@ -11,9 +11,9 @@ frente: BAMBU-PLASTICO
 
 ## Estado da arte unificado R3
 
-O texto integrado desta gaveta está em [`estado-da-arte-bambu-plastico-unificado-r1.md`](estado-da-arte-bambu-plastico-unificado-r1.md), com [peça HTML de leitura](LEITURA_estado-da-arte-bambu-plastico-unificado-r1.html), [mapa integrado](mapa-evidencias-bambu-plastico-unificado-r1.md), [agenda única](agenda-pesquisa-bambu-plastico-unificada-r1.md), [quadro comparativo](QUADRO_COMPARATIVO_PLASTICO_BAMBU_PASSIVO_PU_20261224.csv), [registro incremental](registro-conferencia-bambu-plastico-unificado-r1.json) e [receipt](receipt-execucao-bambu-plastico-unificado-r1.md). O texto preserva as versões históricas e correlaciona, por referência, `BAMBU-PASSIVO-AMBIENTAL`, `BAMBU-TRATAMENTO`, `PU-VEGETAL` e `BAMBU-POLITICA`.
+O texto integrado desta gaveta está em [`estado-da-arte-bambu-plastico-unificado-r1.md`](estado-da-arte-bambu-plastico-unificado-r1.md), com [peça HTML de leitura](LEITURA_estado-da-arte-bambu-plastico-unificado-r1.html), [mapa integrado](mapa-evidencias-bambu-plastico-unificado-r1.md), [agenda única](agenda-pesquisa-bambu-plastico-unificada-r1.md), [quadro comparativo](QUADRO_COMPARATIVO_PLASTICO_BAMBU_PASSIVO_PU_20261224.csv), [registro incremental](registro-conferencia-bambu-plastico-unificado-r1.json), [receipt](receipt-execucao-bambu-plastico-unificado-r1.md) e [ata de homologação](ATA_DE_HOMOLOGACAO_20261229.md). O texto preserva as versões históricas e correlaciona, por referência, `BAMBU-PASSIVO-AMBIENTAL`, `BAMBU-TRATAMENTO`, `PU-VEGETAL` e `BAMBU-POLITICA`.
 
-**Denominadores da síntese:** 15 fichas do eixo Bamboo Ware/mercado/regulação (12 do lote P2 + 3 do adendo EFSA/UE) e 5 fichas de papel, celulose, nanocelulose e filmes. Todas permanecem `em-revisao-documental`; as fontes pendentes não foram promovidas por resumo.
+**Denominadores da síntese:** 15 fichas do eixo Bamboo Ware/mercado/regulação e 5 fichas de papel, celulose, nanocelulose e filmes. A síntese R3 (PR #540) e as **19 fichas elegíveis com evidência integral ou acesso documental suficiente** foram **homologadas documentalmente de forma individual** por ato soberano expresso de Fabio Takwara (PR #546, [`ATA_DE_HOMOLOGACAO_20261229.md`](ATA_DE_HOMOLOGACAO_20261229.md)), preservadas suas limitações científicas. GB 18580-2025 permanece como referência bibliográfica pendente de acesso integral (`em-revisao-documental`), fora do denominador de 19 fichas integrais e não bloqueante.
 
 Gaveta da frente `BAMBU-PLASTICO`, aberta no ledger R4 em 23 de dezembro de 2026 por ato do soberano:
 «Vc assume esta frente como regente e executor. Deixa de ser um tópico e vira pesquisa ativa.» Até aqui o
@@ -36,7 +36,7 @@ Custódia: [`CUSTODIA_P2_20261223.md`](CUSTODIA_P2_20261223.md) — 26 capturas 
 | [`ficha-bfr-2026-faq-melamina-bambu.md`](ficha-bfr-2026-faq-melamina-bambu.md) | BfR, FAQ 17/07/2026 | «bamboo ware» é plástico; 1/3 acima do limite vs 15%; formaldeído até 60× |
 | [`ficha-ce-bamboozling-2022.md`](ficha-ce-bamboozling-2022.md) | Comissão Europeia, ação 2022 | 748 casos, 21 países, 644/104/580 |
 | [`ficha-fcm-wg-note-2020-bambu.md`](ficha-fcm-wg-note-2020-bambu.md) | Nota do grupo FCM, 23/06/2020 | «não existe base legal» para farinha de bambu como aditivo |
-| [`ficha-liu-2024-toxics-melamina.md`](ficha-liu-2024-toxics-melamina.md) | Liu et al. 2024, *Toxics* 12:143 | 35,90% da louça de bambu acima do LME chinês de melamina |
+| [`ficha-liu-2024-toxics-melamina.md`](ficha-liu-2024-toxics-melamina.md) | Liu et al. 2024, *Toxics* 12:143 | 14/39 ensaios de migração de bambu (35,90%); denominador não representa peças |
 | [`ficha-anvisa-rdc-589-2021.md`](ficha-anvisa-rdc-589-2021.md) | ANVISA RDC 589/2021 | altera 105/1999, 56/2012 e 88/2016; não nomeia bambu |
 | [`ficha-anvisa-rdc-56-2012.md`](ficha-anvisa-rdc-56-2012.md) | ANVISA RDC 56/2012 | formaldeído 15 mg/kg (p. 13), melamina 2,5 mg/kg (p. 18); 0 «bambu» |
 | [`ficha-anvisa-qa-materiais-contato-2020.md`](ficha-anvisa-qa-materiais-contato-2020.md) | ANVISA Q&A, 2020 | Q76 (p. 41): 15 e 2,5 mg/kg pela RDC 56/12; 0 «bambu» |
@@ -64,9 +64,9 @@ canônicas de [`../bambu-passivo-ambiental/README.md`](../bambu-passivo-ambienta
 2015; Lopes 2021) e de [`../pu-vegetal/index.md`](../pu-vegetal/index.md). **O encapsulamento não é apresentado como
 neutralização química demonstrada.**
 
-## Vinte fichas diretas da síntese vigente
+## Fichas diretas da síntese vigente
 
-As fichas abaixo são o denominador documental da síntese R3. A síntese foi homologada soberanamente e incorporada à `main` no merge `dc193f8330f3c741ec6e29ccab1427fa84af8c30`; os estados documentais individuais das 20 fichas permanecem inalterados. As versões anteriores permanecem históricas: [`estado-da-arte-nanocelulose-embalagens-r1.md`](estado-da-arte-nanocelulose-embalagens-r1.md), [`CORRELACAO_CIENTIFICA_PASSIVO_PU_20261224.md`](CORRELACAO_CIENTIFICA_PASSIVO_PU_20261224.md) e [`LEITURA_almanake_artigo_20261224.html`](LEITURA_almanake_artigo_20261224.html). Nenhuma delas é sobrescrita pelo texto vigente.
+As fichas abaixo são o conjunto documental da síntese R3. A síntese foi homologada soberanamente e incorporada à `main` no merge `dc193f8330f3c741ec6e29ccab1427fa84af8c30`; no PR #546 (`ATA_DE_HOMOLOGACAO_20261229.md`), as **19 fichas elegíveis** foram homologadas documentalmente de forma individual por ato soberano expresso, enquanto `ficha-gb-18580-2025.md` permanece como referência pendente (`em-revisao-documental`) fora do denominador integral. As versões anteriores permanecem históricas: [`estado-da-arte-nanocelulose-embalagens-r1.md`](estado-da-arte-nanocelulose-embalagens-r1.md), [`CORRELACAO_CIENTIFICA_PASSIVO_PU_20261224.md`](CORRELACAO_CIENTIFICA_PASSIVO_PU_20261224.md) e [`LEITURA_almanake_artigo_20261224.html`](LEITURA_almanake_artigo_20261224.html). Nenhuma delas é sobrescrita pelo texto vigente.
 
 | eixo | fichas |
 |---|---|
@@ -111,7 +111,7 @@ citação com localizador são permitidas e esperadas; escrita nessas gavetas é
   melamina.
 - Não afirma que a peça de orientação ao decreto sustente a leitura que ela mesma faz das normas: isso é a
   interpretação a conferir, não fato.
-- Não declara homologação, conformidade regulatória ou autorização de publicação.
+- A síntese R3 (PR #540) e as 19 fichas elegíveis (PR #546, `ATA_DE_HOMOLOGACAO_20261229.md`) foram homologadas documentalmente por ato soberano expresso; essa homologação não se estende a `ficha-gb-18580-2025.md` (pendente de acesso integral) nem a referências sem texto integral.
 - Não reabre o que a frente `BAMBU-POLITICA` já fechou sem fonte nova: onde apenas se repete a evidência
   herdada, a referência é a peça publicada.
 

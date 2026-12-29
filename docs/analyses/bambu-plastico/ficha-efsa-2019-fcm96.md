@@ -10,12 +10,13 @@ veiculo: "EFSA Journal 2019;17(11):5902"
 instituicao: "Autoridade Europeia para a Segurança dos Alimentos (EFSA)"
 identificador: "10.2903/j.efsa.2019.5902"
 paginas: "texto integral em XML (Europe PMC PMC7008924); sem paginação impressa na cópia custodiada"
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
+homologado_por: "Fabio Takwara (ato soberano expresso — PR #546, 2026-12-27/2026-12-29)"
 homologacao_automatica: false
 versao: 1
-data_revisao: 2026-12-24
+data_revisao: 2026-12-29
 responsavel_curadoria: Fabio Takwara
-assistencia_documental: "agente de IA, sujeito a revisao humana"
+assistencia_documental: "agente de IA; conferência editorial e homologação documental soberana por Fabio Takwara (PR #546, 2026-12-27/2026-12-29)"
 gaveta: bambu-plastico
 frente: BAMBU-PLASTICO
 fonte_primaria: "texto integral em XML aberto (Europe PMC), com licenca CC BY-ND 4.0; PDF paginado indisponivel (403)"
@@ -23,7 +24,7 @@ fonte_url: "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7008924/fullText
 pacote_fonte_privado: "_privado/fontes-documentais/bambu-plastico-20261223/21_efsa_2019_fcm96_5902.xml"
 hash_sha256: "6e5d20524946e4ecd3e7824e93b6940d899cca34918070ec634d89843a06a699"
 extracao: "_privado/fontes-documentais/bambu-plastico-20261223/_texto/21_efsa_2019_fcm96_5902.txt"
-declaracao_ia: "ficha produzida com assistencia de IA a partir da extracao integral; citacoes conferidas contra a extracao; conferencia humana pendente"
+declaracao_ia: "ficha produzida com assistencia de IA a partir da extracao integral; citacoes conferidas contra a extracao; homologada documentalmente por ato soberano expresso de Fabio Takwara (PR #546, 2026-12-27/2026-12-29)"
 ---
 
 # EFSA (2019): FCM 96 — «wood flour and fibres, untreated»

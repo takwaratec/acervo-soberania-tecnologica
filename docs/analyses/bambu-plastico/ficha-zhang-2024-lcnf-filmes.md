@@ -8,12 +8,13 @@ ano: 2024
 veiculo: "Polymers, 16(13), artigo 1829"
 identificador: "doi:10.3390/polym16131829"
 licenca: "CC BY 4.0"
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
+homologado_por: "Fabio Takwara (ato soberano expresso — PR #546, 2026-12-27/2026-12-29)"
 homologacao_automatica: false
 versao: 2
-data_revisao: 2026-12-26
+data_revisao: 2026-12-29
 responsavel_curadoria: Fabio Takwara
-assistencia_documental: "agente de IA; revisão humana, auditoria independente e homologação pendentes"
+assistencia_documental: "agente de IA; conferência editorial e homologação documental soberana por Fabio Takwara (PR #546, 2026-12-27/2026-12-29)"
 gaveta: bambu-plastico
 frente: BAMBU-PLASTICO
 fonte_primaria: "XML integral do artigo, com tabelas e legendas"
@@ -22,7 +23,7 @@ pacote_fonte_privado: "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/BAMBU-
 drive_id: "1cD_GTWu3dP8HgoPYdhS_unS5o-ub8o-j"
 hash_sha256: "b5e984695d59518f6c79d45c20effb8f91a0f57b3cb770d33efc8663df290736"
 extracao: "_privado/governanca-operacional/extracoes/bambu-plastico/10.3390_polym16131829.txt"
-declaracao_ia: "ficha R4 ampliada a partir da leitura integral e da extração custodiada; revisão humana, auditoria independente e homologação pendentes"
+declaracao_ia: "ficha R4 ampliada a partir da leitura integral e da extração custodiada; homologada documentalmente por ato soberano expresso de Fabio Takwara (PR #546, 2026-12-27/2026-12-29)"
 ---
 
 # Zhang et al. (2024) — ficha científica R4

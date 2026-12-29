@@ -10,12 +10,13 @@ veiculo: "API Comex Stat (api-comexstat.mdic.gov.br), consulta de 23/12/2026"
 instituicao: "MDIC / Comex Stat"
 identificador: "url:https://api-comexstat.mdic.gov.br/general"
 paginas: "JSON (24 registros por fluxo)"
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
+homologado_por: "Fabio Takwara (ato soberano expresso — PR #546, 2026-12-27/2026-12-29)"
 homologacao_automatica: false
 versao: 1
-data_revisao: 2026-12-23
+data_revisao: 2026-12-29
 responsavel_curadoria: Fabio Takwara
-assistencia_documental: "agente de IA, sujeito a revisao humana"
+assistencia_documental: "agente de IA; conferência editorial e homologação documental soberana por Fabio Takwara (PR #546, 2026-12-27/2026-12-29)"
 gaveta: bambu-plastico
 frente: BAMBU-PLASTICO
 fonte_primaria: "resposta JSON da API do Comex Stat; corpo da consulta salvo"
@@ -23,7 +24,7 @@ fonte_url: "https://api-comexstat.mdic.gov.br/general"
 pacote_fonte_privado: "_privado/fontes-documentais/bambu-plastico-20261223/comex-4ncm-import-2020-2025.json"
 hash_sha256: "87268e75c14d0ea2aca32392d648feceba9541c3d6165d5b3c979f62df368e56"
 extracao: "_privado/fontes-documentais/bambu-plastico-20261223/comex-4ncm-import-2020-2025.json (e o de exportacao)"
-declaracao_ia: "ficha produzida com assistencia de IA a partir dos JSONs capturados; conferencia humana pendente"
+declaracao_ia: "ficha produzida com assistencia de IA a partir dos JSONs capturados; homologada documentalmente por ato soberano expresso de Fabio Takwara (PR #546, 2026-12-27/2026-12-29)"
 ---
 
 # Comex Stat (2020–2025): quatro NCM

@@ -8,12 +8,13 @@ ano: 2023
 veiculo: "Frontiers in Sustainable Food Systems, 7, artigo 1190979"
 identificador: "doi:10.3389/fsufs.2023.1190979"
 licenca: "CC BY 4.0"
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
+homologado_por: "Fabio Takwara (ato soberano expresso — PR #546, 2026-12-27/2026-12-29)"
 homologacao_automatica: false
 versao: 2
-data_revisao: 2026-12-26
+data_revisao: 2026-12-29
 responsavel_curadoria: Fabio Takwara
-assistencia_documental: "agente de IA; revisão humana, auditoria independente e homologação pendentes"
+assistencia_documental: "agente de IA; conferência editorial e homologação documental soberana por Fabio Takwara (PR #546, 2026-12-27/2026-12-29)"
 gaveta: bambu-plastico
 frente: BAMBU-PLASTICO
 fonte_primaria: "HTML integral do artigo de periódico, incluindo tabelas, figuras e material suplementar"
@@ -22,7 +23,7 @@ pacote_fonte_privado: "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/BAMBU-
 drive_id: "1jMe3ogstq25f5JJwMrlm6kvXEHYaaFsA"
 hash_sha256: "588a83987ace7ebc20d1e2147d047dbd825c740620b925a40a5a65f1eb613706"
 extracao: "_privado/governanca-operacional/extracoes/bambu-plastico/10.3389_fsufs.2023.1190979.txt"
-declaracao_ia: "ficha R4 ampliada a partir da leitura integral e da extração custodiada; revisão humana, auditoria independente e homologação pendentes"
+declaracao_ia: "ficha R4 ampliada a partir da leitura integral e da extração custodiada; homologada documentalmente por ato soberano expresso de Fabio Takwara (PR #546, 2026-12-27/2026-12-29)"
 ---
 
 # Casalini et al. (2023) — ficha científica R4

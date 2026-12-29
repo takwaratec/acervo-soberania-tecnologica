@@ -9,12 +9,13 @@ veiculo: "Jornal Oficial da União Europeia, L 177, 12/07/2023, p. 45 (texto em 
 instituicao: "União Europeia"
 identificador: "CELEX 32023R1442"
 paginas: "página HTML do BOE (DOUE-L-2023-80988)"
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
+homologado_por: "Fabio Takwara (ato soberano expresso — PR #546, 2026-12-27/2026-12-29)"
 homologacao_automatica: false
 versao: 1
-data_revisao: 2026-12-24
+data_revisao: 2026-12-29
 responsavel_curadoria: Fabio Takwara
-assistencia_documental: "agente de IA, sujeito a revisao humana"
+assistencia_documental: "agente de IA; conferência editorial e homologação documental soberana por Fabio Takwara (PR #546, 2026-12-27/2026-12-29)"
 gaveta: bambu-plastico
 frente: BAMBU-PLASTICO
 fonte_primaria: "página HTML oficial do BOE (versão espanhola do DOUE); PDF em inglês do EUR-Lex não capturado (202)"
@@ -22,7 +23,7 @@ fonte_url: "https://www.boe.es/buscar/doc.php?id=DOUE-L-2023-80988"
 pacote_fonte_privado: "_privado/fontes-documentais/bambu-plastico-20261223/26b_boe_2023_1442.html"
 hash_sha256: "88f87963e15f6b076588b3cb7ded076fdb7d71a851330773614f7f91a26b0f05"
 extracao: "_privado/fontes-documentais/bambu-plastico-20261223/_texto/26b_boe_2023_1442.txt"
-declaracao_ia: "ficha produzida com assistencia de IA a partir da extracao integral; citacoes conferidas contra a extracao; conferencia humana pendente"
+declaracao_ia: "ficha produzida com assistencia de IA a partir da extracao integral; citacoes conferidas contra a extracao; homologada documentalmente por ato soberano expresso de Fabio Takwara (PR #546, 2026-12-27/2026-12-29)"
 ---
 
 # Regulamento (UE) 2023/1442: FCM 96 revogado

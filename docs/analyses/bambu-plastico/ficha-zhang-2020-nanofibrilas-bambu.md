@@ -8,12 +8,13 @@ ano: 2020
 veiculo: "Materials, 13(1), artigo 237"
 identificador: "doi:10.3390/ma13010237"
 licenca: "CC BY 4.0"
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
+homologado_por: "Fabio Takwara (ato soberano expresso — PR #546, 2026-12-27/2026-12-29)"
 homologacao_automatica: false
 versao: 2
-data_revisao: 2026-12-26
+data_revisao: 2026-12-29
 responsavel_curadoria: Fabio Takwara
-assistencia_documental: "agente de IA; revisão humana, auditoria independente e homologação pendentes"
+assistencia_documental: "agente de IA; conferência editorial e homologação documental soberana por Fabio Takwara (PR #546, 2026-12-27/2026-12-29)"
 gaveta: bambu-plastico
 frente: BAMBU-PLASTICO
 fonte_primaria: "XML integral do artigo, com tabelas e legendas"
@@ -22,7 +23,7 @@ pacote_fonte_privado: "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/BAMBU-
 drive_id: "1ethmeNCxolik9170dYOYEIrI--u0NRz2"
 hash_sha256: "ed272d186e609c2ce2446670754ec904f2047773eaf68a7baecbc751dbf6ea01"
 extracao: "_privado/governanca-operacional/extracoes/bambu-plastico/10.3390_ma13010237.txt"
-declaracao_ia: "ficha R4 ampliada a partir da leitura integral e da extração custodiada; revisão humana, auditoria independente e homologação pendentes"
+declaracao_ia: "ficha R4 ampliada a partir da leitura integral e da extração custodiada; homologada documentalmente por ato soberano expresso de Fabio Takwara (PR #546, 2026-12-27/2026-12-29)"
 ---
 
 # Zhang et al. (2020) — ficha científica R4

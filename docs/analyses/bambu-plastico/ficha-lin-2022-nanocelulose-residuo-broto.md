@@ -8,12 +8,13 @@ ano: 2022
 veiculo: "Frontiers in Chemistry, 10, artigo 922437"
 identificador: "doi:10.3389/fchem.2022.922437"
 licenca: "CC BY 4.0"
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
+homologado_por: "Fabio Takwara (ato soberano expresso — PR #546, 2026-12-27/2026-12-29)"
 homologacao_automatica: false
 versao: 2
-data_revisao: 2026-12-26
+data_revisao: 2026-12-29
 responsavel_curadoria: Fabio Takwara
-assistencia_documental: "agente de IA; revisão humana, auditoria independente e homologação pendentes"
+assistencia_documental: "agente de IA; conferência editorial e homologação documental soberana por Fabio Takwara (PR #546, 2026-12-27/2026-12-29)"
 gaveta: bambu-plastico
 frente: BAMBU-PLASTICO
 fonte_primaria: "XML integral do artigo, com tabelas e legendas"
@@ -22,7 +23,7 @@ pacote_fonte_privado: "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/BAMBU-
 drive_id: "1D4u8Fk97saksF4HUQUUsHTgZrKGq0wqt"
 hash_sha256: "dfaf486cbe2efe3250ef098e2733c37e457fe15f5373c831d21a6ca1a50b2bd9"
 extracao: "_privado/governanca-operacional/extracoes/bambu-plastico/10.3389_fchem.2022.922437.txt"
-declaracao_ia: "ficha R4 ampliada a partir da leitura integral e da extração custodiada; revisão humana, auditoria independente e homologação pendentes"
+declaracao_ia: "ficha R4 ampliada a partir da leitura integral e da extração custodiada; homologada documentalmente por ato soberano expresso de Fabio Takwara (PR #546, 2026-12-27/2026-12-29)"
 ---
 
 # Lin et al. (2022) — ficha científica R4

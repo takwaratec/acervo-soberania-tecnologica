@@ -10,12 +10,13 @@ veiculo: "Nota da AESAN, 29/01/2021 (4 p.)"
 instituicao: "AESAN, Espanha"
 identificador: "url:https://aesan.gob.es/dam/jcr:83ed2a0d-0637-4f10-90fa-b67b1c4b5851/NOTA_SOBRE_LA_COMERCIALIZACION_DE_PLASTICOS_CON_BAMBU_29.01.2021.pdf.pdf"
 paginas: "4 no PDF"
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
+homologado_por: "Fabio Takwara (ato soberano expresso — PR #546, 2026-12-27/2026-12-29)"
 homologacao_automatica: false
 versao: 1
-data_revisao: 2026-12-23
+data_revisao: 2026-12-29
 responsavel_curadoria: Fabio Takwara
-assistencia_documental: "agente de IA, sujeito a revisao humana"
+assistencia_documental: "agente de IA; conferência editorial e homologação documental soberana por Fabio Takwara (PR #546, 2026-12-27/2026-12-29)"
 gaveta: bambu-plastico
 frente: BAMBU-PLASTICO
 fonte_primaria: "PDF integral, 4 páginas com camada de texto"
@@ -23,7 +24,7 @@ fonte_url: "https://aesan.gob.es/dam/jcr:83ed2a0d-0637-4f10-90fa-b67b1c4b5851/NO
 pacote_fonte_privado: "_privado/fontes-documentais/bambu-plastico-20261223/22_aesan_2021_plasticos_bambu.pdf"
 hash_sha256: "f81289e52b95f87316201700eaf729753185bd7baf5485b001498222cd1418b2"
 extracao: "_privado/fontes-documentais/bambu-plastico-20261223/_texto/22_aesan_2021_plasticos_bambu.txt"
-declaracao_ia: "ficha produzida com assistencia de IA a partir da leitura da extração; conferencia humana pendente"
+declaracao_ia: "ficha produzida com assistencia de IA a partir da leitura da extração; homologada documentalmente por ato soberano expresso de Fabio Takwara (PR #546, 2026-12-27/2026-12-29)"
 ---
 
 # AESAN (2021): plástico com bambu não autorizado não é comercializável

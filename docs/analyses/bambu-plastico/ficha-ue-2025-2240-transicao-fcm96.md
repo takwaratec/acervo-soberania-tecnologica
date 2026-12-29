@@ -9,12 +9,13 @@ veiculo: "Jornal Oficial da União Europeia, L, 06/11/2025 (texto em espanhol no
 instituicao: "União Europeia"
 identificador: "CELEX 32025R2240"
 paginas: "PDF de 3 páginas (BOE)"
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
+homologado_por: "Fabio Takwara (ato soberano expresso — PR #546, 2026-12-27/2026-12-29)"
 homologacao_automatica: false
 versao: 1
-data_revisao: 2026-12-24
+data_revisao: 2026-12-29
 responsavel_curadoria: Fabio Takwara
-assistencia_documental: "agente de IA, sujeito a revisao humana"
+assistencia_documental: "agente de IA; conferência editorial e homologação documental soberana por Fabio Takwara (PR #546, 2026-12-27/2026-12-29)"
 gaveta: bambu-plastico
 frente: BAMBU-PLASTICO
 fonte_primaria: "PDF oficial do BOE (versão espanhola do DOUE)"
@@ -22,7 +23,7 @@ fonte_url: "https://boe.es/doue/2025/2240/L00001-00003.pdf"
 pacote_fonte_privado: "_privado/fontes-documentais/bambu-plastico-20261223/27c_boe_2025_2240.pdf"
 hash_sha256: "a4d5832677c1a6c4c78e52a47318b291a3b4c86bd7ea97f4a90b5cd364f3007a"
 extracao: "_privado/fontes-documentais/bambu-plastico-20261223/_texto/27c_boe_2025_2240.txt"
-declaracao_ia: "ficha produzida com assistencia de IA a partir da extracao integral; citacoes conferidas contra a extracao; conferencia humana pendente"
+declaracao_ia: "ficha produzida com assistencia de IA a partir da extracao integral; citacoes conferidas contra a extracao; homologada documentalmente por ato soberano expresso de Fabio Takwara (PR #546, 2026-12-27/2026-12-29)"
 ---
 
 # Regulamento (UE) 2025/2240: transição de FCM 96

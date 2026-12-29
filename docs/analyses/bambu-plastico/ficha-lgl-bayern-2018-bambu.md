@@ -10,12 +10,13 @@ veiculo: "LGL Bayern — página de resultados de investigação (Bedarfsgegenst
 instituicao: "LGL Bayern"
 identificador: "url:https://lgl.bayern.de/produkte/bedarfsgegenstaende/bg_lebensmittelkontakt/ue_2018_bambusartikel.htm"
 paginas: "página HTML capturada"
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
+homologado_por: "Fabio Takwara (ato soberano expresso — PR #546, 2026-12-27/2026-12-29)"
 homologacao_automatica: false
 versao: 1
-data_revisao: 2026-12-23
+data_revisao: 2026-12-29
 responsavel_curadoria: Fabio Takwara
-assistencia_documental: "agente de IA, sujeito a revisao humana"
+assistencia_documental: "agente de IA; conferência editorial e homologação documental soberana por Fabio Takwara (PR #546, 2026-12-27/2026-12-29)"
 gaveta: bambu-plastico
 frente: BAMBU-PLASTICO
 fonte_primaria: "página de resultados do laboratório oficial do estado da Baviera (HTML)"
@@ -23,7 +24,7 @@ fonte_url: "https://lgl.bayern.de/produkte/bedarfsgegenstaende/bg_lebensmittelko
 pacote_fonte_privado: "_privado/fontes-documentais/bambu-plastico-20261223/lgl-bayern-2018-bambusartikel.html"
 hash_sha256: "c340657b332e926043137a4be868bde7a421e46e9bebcf710940c0b2f11cb412"
 extracao: "_privado/fontes-documentais/bambu-plastico-20261223/_texto/lgl-bayern-2018-bambusartikel.txt"
-declaracao_ia: "ficha produzida com assistencia de IA a partir da leitura da página capturada; conferencia humana pendente"
+declaracao_ia: "ficha produzida com assistencia de IA a partir da leitura da página capturada; homologada documentalmente por ato soberano expresso de Fabio Takwara (PR #546, 2026-12-27/2026-12-29)"
 ---
 
 # LGL Bayern (2018): 3 de 20 amostras acima do limite de formaldeído

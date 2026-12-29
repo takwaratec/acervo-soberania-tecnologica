@@ -8,12 +8,13 @@ veiculo: "Diário Oficial da União, 19/11/2012 (publicação oficial em PDF)"
 instituicao: "ANVISA — Diretoria Colegiada"
 identificador: "url:https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2012/rdc0056_16_11_2012.pdf"
 paginas: "40 no PDF"
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
+homologado_por: "Fabio Takwara (ato soberano expresso — PR #546, 2026-12-27/2026-12-29)"
 homologacao_automatica: false
 versao: 1
-data_revisao: 2026-12-23
+data_revisao: 2026-12-29
 responsavel_curadoria: Fabio Takwara
-assistencia_documental: "agente de IA, sujeito a revisao humana"
+assistencia_documental: "agente de IA; conferência editorial e homologação documental soberana por Fabio Takwara (PR #546, 2026-12-27/2026-12-29)"
 gaveta: bambu-plastico
 frente: BAMBU-PLASTICO
 fonte_primaria: "PDF integral, 40 páginas com camada de texto"
@@ -21,7 +22,7 @@ fonte_url: "https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2012/rdc0056_16_11_
 pacote_fonte_privado: "_privado/fontes-documentais/bambu-plastico-20261223/anvisa-rdc-56-2012.pdf"
 hash_sha256: "ddf9a0b35268eecc4c8ba65b1f97703d1a7cb5c506ba1a693820e4752229e283"
 extracao: "_privado/fontes-documentais/bambu-plastico-20261223/_texto/anvisa-rdc-56-2012.txt"
-declaracao_ia: "ficha produzida com assistencia de IA a partir da leitura da extração; conferencia humana pendente"
+declaracao_ia: "ficha produzida com assistencia de IA a partir da leitura da extração; homologada documentalmente por ato soberano expresso de Fabio Takwara (PR #546, 2026-12-27/2026-12-29)"
 ---
 
 # ANVISA — RDC nº 56, de 16/11/2012 (lista positiva)

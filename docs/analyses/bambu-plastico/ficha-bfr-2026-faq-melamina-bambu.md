@@ -10,12 +10,13 @@ veiculo: "BfR — FAQ, 17 de julho de 2026 (7 páginas)"
 instituicao: "Bundesinstitut für Risikobewertung (BfR), Alemanha"
 identificador: "url:https://www.bfr.bund.de/assets/01_Ver%C3%B6ffentlichungen/FAQ_englisch/questions-and-answers-on-tableware-and-kitchen-utensils-made-of-melamine-formaldehyde-resin.pdf"
 paginas: "7 no PDF (versão em inglês); versão em alemão também custodiada"
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
+homologado_por: "Fabio Takwara (ato soberano expresso — PR #546, 2026-12-27/2026-12-29)"
 homologacao_automatica: false
 versao: 1
-data_revisao: 2026-12-23
+data_revisao: 2026-12-29
 responsavel_curadoria: Fabio Takwara
-assistencia_documental: "agente de IA, sujeito a revisao humana"
+assistencia_documental: "agente de IA; conferência editorial e homologação documental soberana por Fabio Takwara (PR #546, 2026-12-27/2026-12-29)"
 gaveta: bambu-plastico
 frente: BAMBU-PLASTICO
 fonte_primaria: "PDF integral, 7 páginas com camada de texto"
@@ -23,7 +24,7 @@ fonte_url: "https://www.bfr.bund.de/assets/01_Ver%C3%B6ffentlichungen/FAQ_englis
 pacote_fonte_privado: "_privado/fontes-documentais/bambu-plastico-20261223/bfr-faq-en-20260717.pdf"
 hash_sha256: "79ba1c8f9aa0bf65e7f51458d2583cd00af8c493dddb90c728b35bcf4a46894a"
 extracao: "_privado/fontes-documentais/bambu-plastico-20261223/_texto/bfr-faq-en-20260717.txt"
-declaracao_ia: "ficha produzida com assistencia de IA a partir da leitura da extração (7 páginas); conferencia humana pendente"
+declaracao_ia: "ficha produzida com assistencia de IA a partir da leitura da extração (7 páginas); homologada documentalmente por ato soberano expresso de Fabio Takwara (PR #546, 2026-12-27/2026-12-29)"
 ---
 
 # BfR (2026): «bamboo ware» é plástico com carga vegetal

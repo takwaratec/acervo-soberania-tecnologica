@@ -10,12 +10,13 @@ veiculo: "ANVISA/GGALI — Perguntas e Respostas, 5ª edição (60 p.)"
 instituicao: "ANVISA"
 identificador: "url:https://bibliotecadigital.anvisa.gov.br/jspui/bitstream/anvisa/204/1/ANVISA_Materiais%20em%20contato%20com%20alimentos_perguntas%20e%20respostas_2020.pdf"
 paginas: "60 no PDF"
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
+homologado_por: "Fabio Takwara (ato soberano expresso — PR #546, 2026-12-27/2026-12-29)"
 homologacao_automatica: false
 versao: 1
-data_revisao: 2026-12-23
+data_revisao: 2026-12-29
 responsavel_curadoria: Fabio Takwara
-assistencia_documental: "agente de IA, sujeito a revisao humana"
+assistencia_documental: "agente de IA; conferência editorial e homologação documental soberana por Fabio Takwara (PR #546, 2026-12-27/2026-12-29)"
 gaveta: bambu-plastico
 frente: BAMBU-PLASTICO
 fonte_primaria: "PDF integral, 60 páginas com camada de texto"
@@ -23,7 +24,7 @@ fonte_url: "https://bibliotecadigital.anvisa.gov.br/jspui/bitstream/anvisa/204/1
 pacote_fonte_privado: "_privado/fontes-documentais/bambu-plastico-20261223/anvisa-qa-materiais-contato-alimentos-2020.pdf"
 hash_sha256: "e84075186f8ed1059dec96c8e376c8a7c9e673ff4852b5333b783773c72747ba"
 extracao: "_privado/fontes-documentais/bambu-plastico-20261223/_texto/anvisa-qa-materiais-contato-alimentos-2020.txt"
-declaracao_ia: "ficha produzida com assistencia de IA a partir da leitura da extração; conferencia humana pendente"
+declaracao_ia: "ficha produzida com assistencia de IA a partir da leitura da extração; homologada documentalmente por ato soberano expresso de Fabio Takwara (PR #546, 2026-12-27/2026-12-29)"
 ---
 
 # ANVISA (2020): Perguntas e respostas sobre materiais em contato com alimentos

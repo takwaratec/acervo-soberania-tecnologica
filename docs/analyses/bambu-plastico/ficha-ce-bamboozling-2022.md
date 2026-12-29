@@ -10,12 +10,13 @@ veiculo: "DG SANTE — Food Safety, EU coordinated actions; página e Q&A (5 p.)
 instituicao: "Comissão Europeia"
 identificador: "url:https://food.ec.europa.eu/food-safety/eu-agri-food-fraud-network/eu-coordinated-actions/bamboo-zling_en"
 paginas: "página HTML + Q&A de 5 páginas em PDF"
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
+homologado_por: "Fabio Takwara (ato soberano expresso — PR #546, 2026-12-27/2026-12-29)"
 homologacao_automatica: false
 versao: 1
-data_revisao: 2026-12-23
+data_revisao: 2026-12-29
 responsavel_curadoria: Fabio Takwara
-assistencia_documental: "agente de IA, sujeito a revisao humana"
+assistencia_documental: "agente de IA; conferência editorial e homologação documental soberana por Fabio Takwara (PR #546, 2026-12-27/2026-12-29)"
 gaveta: bambu-plastico
 frente: BAMBU-PLASTICO
 fonte_primaria: "página oficial capturada (HTML) e Q&A em PDF, 5 páginas com camada de texto"
@@ -23,7 +24,7 @@ fonte_url: "https://food.ec.europa.eu/system/files/2022-11/food-fraud_fcm_bamboo
 pacote_fonte_privado: "_privado/fontes-documentais/bambu-plastico-20261223/ce-bamboozling-qandas-2022.pdf"
 hash_sha256: "7a5cca857322854676a27d3de1f36475951615c1f78e4f6d3d39ffc7e4dfe808"
 extracao: "_privado/fontes-documentais/bambu-plastico-20261223/_texto/ce-bamboozling-qandas-2022.txt"
-declaracao_ia: "ficha produzida com assistencia de IA a partir da leitura da extração; conferencia humana pendente"
+declaracao_ia: "ficha produzida com assistencia de IA a partir da leitura da extração; homologada documentalmente por ato soberano expresso de Fabio Takwara (PR #546, 2026-12-27/2026-12-29)"
 ---
 
 # Comissão Europeia (2022): a ação «Bamboo-zling»

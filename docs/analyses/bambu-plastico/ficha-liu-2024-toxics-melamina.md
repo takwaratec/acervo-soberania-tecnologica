@@ -1,7 +1,7 @@
 ---
 schema: ACERVO_FICHA_R1
 tipo_documental: ficha-cientifica
-titulo: "Liu et al. (2024): 35,90% da louça de bambu comprada na China excedeu o LME chinês de melamina (0,2 mg/dm²)"
+titulo: "Liu et al. (2024): 14 de 39 ensaios de migração de louça de bambu excederam o LME chinês de melamina (35,90%)"
 titulo_original: "Migration of Melamine and Its Derivatives from Melamine/Bamboo/Wheat Straw-Made Tableware Purchased from Internet Markets or Retail Shops in China"
 autores:
   - Liu, S.
@@ -16,12 +16,13 @@ instituicao: "Toxics (MDPI)"
 identificador: "doi:10.3390/toxics12020143"
 paginas: "15 no PDF"
 licenca: "CC BY 4.0 (declarada no PDF, p. 1)"
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
+homologado_por: "Fabio Takwara (ato soberano expresso — PR #546, 2026-12-27/2026-12-29)"
 homologacao_automatica: false
 versao: 1
-data_revisao: 2026-12-23
+data_revisao: 2026-12-29
 responsavel_curadoria: Fabio Takwara
-assistencia_documental: "agente de IA, sujeito a revisao humana"
+assistencia_documental: "agente de IA; conferência editorial e homologação documental soberana por Fabio Takwara (PR #546, 2026-12-27/2026-12-29)"
 gaveta: bambu-plastico
 frente: BAMBU-PLASTICO
 fonte_primaria: "PDF integral, 15 páginas com camada de texto (artigo de acesso aberto CC BY 4.0)"
@@ -29,7 +30,7 @@ fonte_url: "https://www.mdpi.com/2305-6304/12/2/143/pdf"
 pacote_fonte_privado: "_privado/fontes-documentais/bambu-plastico-20261223/liu-2024-toxics-12-143.pdf"
 hash_sha256: "90a7090605c861414fe46f874c5ece71277ec51c322c12a1afbf12dd2830cd4a"
 extracao: "_privado/fontes-documentais/bambu-plastico-20261223/_texto/liu-2024-toxics-12-143.txt"
-declaracao_ia: "ficha produzida com assistencia de IA a partir da leitura da extração (15 páginas); conferencia humana pendente"
+declaracao_ia: "ficha produzida com assistencia de IA a partir da leitura da extração (15 páginas); homologada documentalmente por ato soberano expresso de Fabio Takwara (PR #546, 2026-12-27/2026-12-29)"
 ---
 
 # Liu et al. (2024): migração de melamina de louça de melamina, bambu e palha de trigo na China
@@ -62,8 +63,7 @@ quantificados por instrumentação (LC-MS/MS conforme o artigo).
 
 ## 4. Principais achados (com página)
 
-- 35,90% das peças de bambu acima do LME chinês de 0,2 mg/dm², contra 2,33% da melamina e 0,00% da palha
-  de trigo (p. 6).
+- Na Tabela 3, 14 de 39 ensaios de migração de bambu excederam o LME chinês de 0,2 mg/dm² (35,90%); para melamina foram 1 de 43 (2,33%) e para palha de trigo 0 de 54 (0,00%). Os denominadores são ensaios de migração, não peças (p. 6).
 - Médias corrigidas por área: bambu 0,17 mg/dm²; melamina 0,07; palha de trigo <0,01 (p. 6).
 - Conclusão dos autores: a louça com bambu foi a que mais migrou melamina, mas «the MEL concentrations
   migrating from all tableware in this study were in line with the SML of European Union» (p. 11).
@@ -85,12 +85,12 @@ Citações conferidas em `_texto/liu-2024-toxics-12-143.txt` (marcadores `=== PA
 
 ## 7. Relação com a gaveta
 
-Fonte P2-06; a porta P2 cita 46 peças (24 tigelas e 22 copos), 35,90% vs 2,33% vs 0% e médias 0,17 / 0,07
+Fonte P2-06; a amostra de louça inclui 46 peças (24 tigelas e 22 copos). A Tabela 3 apresenta resultados de ensaios de migração: 14/39 bambu, 1/43 melamina e 0/54 palha de trigo, além das médias 0,17 / 0,07
 — conferido.
 
 ## 8. O que permite e o que não permite afirmar
 
-- **Permite:** citar, para a amostra de Xangai (46 peças, 2022), a fração de louça de bambu acima do LME
+- **Permite:** citar, para a amostra de Xangai (46 peças, 2022), as frações de ensaios de migração acima do LME
   chinês de melamina e as médias corrigidas; e que o estudo conclui conformidade com o LME europeu.
 - **Não permite:** generalizar para o mercado brasileiro; converter mg/dm² em mg/kg de alimento sem o
   cálculo do artigo; nem transformar o resultado em «risco à saúde comprovado».
