@@ -1,0 +1,664 @@
+{
+ "schema": "TAKWARATEC_PUBLICACAO_R1",
+ "acao": "INVENTARIO_ORCID_ZENODO",
+ "objeto": "ORCID-ZENODO-R1",
+ "gerado_utc": "2026-12-29T05:24:46Z",
+ "resultado": {
+  "schema": "TAKWARATEC_PUBLICACAO_R1",
+  "gerado_utc": "2026-12-29T05:24:46Z",
+  "orcids": {
+   "0000-0001-8815-3885": {
+    "orcid": "0000-0001-8815-3885",
+    "nome": "Fabio Takwara",
+    "bio_presente": true,
+    "keywords": [],
+    "urls": 0,
+    "obras_publicas": 0,
+    "doi_obras": []
+   },
+   "0009-0002-6044-2583": {
+    "orcid": "0009-0002-6044-2583",
+    "nome": "Fabio Takwara",
+    "bio_presente": false,
+    "keywords": [
+     "sustentabilidade",
+     "bambu",
+     "justiça climática"
+    ],
+    "urls": 2,
+    "obras_publicas": 3,
+    "doi_obras": [
+     "10.5281/zenodo.17225868",
+     "10.5281/zenodo.17229601",
+     "10.5281/zenodo.17253772"
+    ]
+   }
+  },
+  "zenodo": {
+   "registros": 28,
+   "publicados": 26,
+   "rascunhos": 2,
+   "publicados_orcid_canonico": 19,
+   "publicados_orcid_historico": 6,
+   "sem_orcid": 1
+  },
+  "datacite": {
+   "conferidos": 26,
+   "divergencias_orcid": []
+  },
+  "integracao_datacite_orcid": {
+   "estado": "AUTO_UPDATE_INATIVO_OU_PENDENTE",
+   "dois_datacite_com_orcid_canonico": 19,
+   "obras_no_orcid_canonico": 0,
+   "dois_canonicos_presentes_no_orcid": 0,
+   "registros_com_orcid_historico": 6
+  },
+  "registros": [
+   {
+    "id": 17229601,
+    "doi": "10.5281/zenodo.17229601",
+    "conceptdoi": "10.5281/zenodo.17225867",
+    "titulo": "Resck/Takwara-Tech: Encruzilhadas Ambientais do Brasil - Relatório COP30 v1.0",
+    "versao": "cop30-v1.0",
+    "data": "2025-09-29",
+    "resource_type": "software",
+    "status": "published",
+    "conta_propria": false,
+    "owners": [
+     "1421070"
+    ],
+    "orcid_criadores": [],
+    "license": "cc-by-4.0",
+    "datacite_orcid": [],
+    "datacite_publisher": "Zenodo"
+   },
+   {
+    "id": 17253772,
+    "doi": "10.5281/zenodo.17253772",
+    "conceptdoi": "10.5281/zenodo.17253771",
+    "titulo": "Proposta para Regulamentação da Lei 12.484/2011",
+    "versao": null,
+    "data": "2025-10-02",
+    "resource_type": "publication",
+    "status": "published",
+    "conta_propria": false,
+    "owners": [
+     "1421070"
+    ],
+    "orcid_criadores": [
+     "0009-0002-6044-2583"
+    ],
+    "license": "cc-by-4.0",
+    "datacite_orcid": [
+     "0009-0002-6044-2583"
+    ],
+    "datacite_publisher": "Zenodo"
+   },
+   {
+    "id": 18824093,
+    "doi": "10.5281/zenodo.18824093",
+    "conceptdoi": null,
+    "titulo": "Plataforma Amazônia Regenerativa — Documentação Técnica v1.0",
+    "versao": "1.0.0",
+    "data": "2026-03-01",
+    "resource_type": "presentation",
+    "status": "draft",
+    "conta_propria": true,
+    "owners": [
+     "1560974"
+    ],
+    "orcid_criadores": [
+     "0000-0001-8815-3885"
+    ],
+    "license": "cc-by-4.0",
+    "datacite_erro": "HTTP 404: {\"errors\":[{\"status\":\"404\",\"title\":\"The resource you are looking for doesn't exist.\"}]}"
+   },
+   {
+    "id": 18826841,
+    "doi": "10.5281/zenodo.18826841",
+    "conceptdoi": "10.5281/zenodo.18826840",
+    "titulo": "Memorial Técnico: Sistema Integrado de Pirólise e Tratamento de Bambu",
+    "versao": "1.0.0",
+    "data": "2026-03-01",
+    "resource_type": "publication",
+    "status": "published",
+    "conta_propria": true,
+    "owners": [
+     "1560974"
+    ],
+    "orcid_criadores": [
+     "0000-0001-8815-3885"
+    ],
+    "license": "cc-by-4.0",
+    "datacite_orcid": [
+     "0000-0001-8815-3885"
+    ],
+    "datacite_publisher": "Zenodo"
+   },
+   {
+    "id": 18827106,
+    "doi": "10.5281/zenodo.18827106",
+    "conceptdoi": "10.5281/zenodo.18827105",
+    "titulo": "Plataforma Amazônia Regenerativa v5.1: Saneamento Ecológico,  Bambu Guadua spp., PET Reciclado e Bioindústrias Comunitárias  de Baixo Carbono",
+    "versao": "1.0.0",
+    "data": "2026-03-01",
+    "resource_type": "publication",
+    "status": "published",
+    "conta_propria": false,
+    "owners": [
+     "1560974"
+    ],
+    "orcid_criadores": [
+     "0000-0001-8815-3885"
+    ],
+    "license": "cc-by-4.0",
+    "datacite_orcid": [
+     "0000-0001-8815-3885"
+    ],
+    "datacite_publisher": "Zenodo"
+   },
+   {
+    "id": 18828166,
+    "doi": "10.5281/zenodo.18828166",
+    "conceptdoi": "10.5281/zenodo.18828165",
+    "titulo": "Manual de Operação da Plataforma Digital",
+    "versao": "1.0.0",
+    "data": "2026-03-01",
+    "resource_type": "publication",
+    "status": "published",
+    "conta_propria": true,
+    "owners": [
+     "1560974"
+    ],
+    "orcid_criadores": [
+     "0000-0001-8815-3885"
+    ],
+    "license": "cc-by-4.0",
+    "datacite_orcid": [
+     "0000-0001-8815-3885"
+    ],
+    "datacite_publisher": "Núcleo Takwara / Universidade de Brasília"
+   },
+   {
+    "id": 18882784,
+    "doi": "10.5281/zenodo.18882784",
+    "conceptdoi": "10.5281/zenodo.18828591",
+    "titulo": "Coleção Integrada",
+    "versao": "2.1.0",
+    "data": "2026-03-05",
+    "resource_type": "workflow",
+    "status": "published",
+    "conta_propria": true,
+    "owners": [
+     "1560974"
+    ],
+    "orcid_criadores": [
+     "0000-0001-8815-3885"
+    ],
+    "license": "cc-by-4.0",
+    "datacite_orcid": [
+     "0000-0001-8815-3885"
+    ],
+    "datacite_publisher": "Núcleo Takwara / Universidade de Brasília"
+   },
+   {
+    "id": 18912471,
+    "doi": null,
+    "conceptdoi": "10.5281/zenodo.18827105",
+    "titulo": "Plataforma Amazônia Regenerativa v5.1: Saneamento Ecológico,  Bambu Guadua spp., PET Reciclado e Bioindústrias Comunitárias  de Baixo Carbono",
+    "versao": null,
+    "data": null,
+    "resource_type": "publication",
+    "status": "draft",
+    "conta_propria": true,
+    "owners": [
+     "1560974"
+    ],
+    "orcid_criadores": [
+     "0000-0001-8815-3885"
+    ],
+    "license": "cc-by-4.0"
+   },
+   {
+    "id": 21515004,
+    "doi": "10.5281/zenodo.21515004",
+    "conceptdoi": "10.5281/zenodo.21515003",
+    "titulo": "Do protótipo à conformidade — normas, ensaios, responsabilidade técnica e liberação de componentes de bambu",
+    "versao": null,
+    "data": "2026-07-23",
+    "resource_type": "publication",
+    "status": "published",
+    "conta_propria": true,
+    "owners": [
+     "1560974"
+    ],
+    "orcid_criadores": [
+     "0000-0001-8815-3885"
+    ],
+    "license": "cc-by-4.0",
+    "datacite_orcid": [
+     "0000-0001-8815-3885"
+    ],
+    "datacite_publisher": "Zenodo"
+   },
+   {
+    "id": 21516340,
+    "doi": "10.5281/zenodo.21516340",
+    "conceptdoi": "10.5281/zenodo.18827512",
+    "titulo": "Cartilha de Bioeconomia Comunitária do Bambu: Da Floresta à Cooperativa",
+    "versao": null,
+    "data": "2026-07-23",
+    "resource_type": "publication",
+    "status": "published",
+    "conta_propria": true,
+    "owners": [
+     "1560974"
+    ],
+    "orcid_criadores": [
+     "0000-0001-8815-3885"
+    ],
+    "license": "cc-by-4.0",
+    "datacite_orcid": [
+     "0000-0001-8815-3885"
+    ],
+    "datacite_publisher": "Núcleo Takwara / Universidade de Brasília"
+   },
+   {
+    "id": 21516343,
+    "doi": "10.5281/zenodo.21516343",
+    "conceptdoi": "10.5281/zenodo.18827890",
+    "titulo": "Regeneração de Solos Degradados, Fitorremediação e Mercados de Carbono",
+    "versao": "2.2",
+    "data": "2026-07-23",
+    "resource_type": "publication",
+    "status": "published",
+    "conta_propria": true,
+    "owners": [
+     "1560974"
+    ],
+    "orcid_criadores": [
+     "0000-0001-8815-3885"
+    ],
+    "license": "cc-by-4.0",
+    "datacite_orcid": [
+     "0000-0001-8815-3885"
+    ],
+    "datacite_publisher": "Núcleo Takwara / Universidade de Brasília"
+   },
+   {
+    "id": 21519986,
+    "doi": "10.5281/zenodo.21519986",
+    "conceptdoi": "10.5281/zenodo.21500144",
+    "titulo": "Do colmo condicionado ao componente protegido — interfaces, PU vegetal, preenchimento interno e validação integrada",
+    "versao": null,
+    "data": "2026-07-23",
+    "resource_type": "publication",
+    "status": "published",
+    "conta_propria": true,
+    "owners": [
+     "1560974"
+    ],
+    "orcid_criadores": [
+     "0000-0001-8815-3885"
+    ],
+    "license": "cc-by-4.0",
+    "datacite_orcid": [
+     "0000-0001-8815-3885"
+    ],
+    "datacite_publisher": "Zenodo"
+   },
+   {
+    "id": 21519999,
+    "doi": "10.5281/zenodo.21519999",
+    "conceptdoi": "10.5281/zenodo.21515382",
+    "titulo": "Do componente conforme ao habitar — diagnóstico, ATHIS, adaptabilidade e avaliação pós-ocupação",
+    "versao": null,
+    "data": "2026-07-23",
+    "resource_type": "publication",
+    "status": "published",
+    "conta_propria": true,
+    "owners": [
+     "1560974"
+    ],
+    "orcid_criadores": [
+     "0000-0001-8815-3885"
+    ],
+    "license": "cc-by-4.0",
+    "datacite_orcid": [
+     "0000-0001-8815-3885"
+    ],
+    "datacite_publisher": "Zenodo"
+   },
+   {
+    "id": 21520005,
+    "doi": "10.5281/zenodo.21520005",
+    "conceptdoi": "10.5281/zenodo.21515442",
+    "titulo": "Biochar de biomassa e uso em cascata do bambu — solo, carbono, energia e coprodutos",
+    "versao": null,
+    "data": "2026-07-23",
+    "resource_type": "publication",
+    "status": "published",
+    "conta_propria": true,
+    "owners": [
+     "1560974"
+    ],
+    "orcid_criadores": [
+     "0000-0001-8815-3885"
+    ],
+    "license": "cc-by-4.0",
+    "datacite_orcid": [
+     "0000-0001-8815-3885"
+    ],
+    "datacite_publisher": "Zenodo"
+   },
+   {
+    "id": 21520009,
+    "doi": "10.5281/zenodo.21520009",
+    "conceptdoi": "10.5281/zenodo.21515566",
+    "titulo": "O ciclo que não termina no descarte — bambu, mamona e responsabilidade diante da crise planetária",
+    "versao": null,
+    "data": "2026-07-23",
+    "resource_type": "publication",
+    "status": "published",
+    "conta_propria": true,
+    "owners": [
+     "1560974"
+    ],
+    "orcid_criadores": [
+     "0000-0001-8815-3885"
+    ],
+    "license": "cc-by-4.0",
+    "datacite_orcid": [
+     "0000-0001-8815-3885"
+    ],
+    "datacite_publisher": "Zenodo"
+   },
+   {
+    "id": 21520016,
+    "doi": "10.5281/zenodo.21520016",
+    "conceptdoi": "10.5281/zenodo.21515656",
+    "titulo": "Matriz de viabilidade econômica e continuidade territorial — instrumento preenchível para pesquisa e pilotos (Anexo 1)",
+    "versao": null,
+    "data": "2026-07-23",
+    "resource_type": "publication",
+    "status": "published",
+    "conta_propria": true,
+    "owners": [
+     "1560974"
+    ],
+    "orcid_criadores": [
+     "0000-0001-8815-3885"
+    ],
+    "license": "cc-by-4.0",
+    "datacite_orcid": [
+     "0000-0001-8815-3885"
+    ],
+    "datacite_publisher": "Zenodo"
+   },
+   {
+    "id": 21520019,
+    "doi": "10.5281/zenodo.21520019",
+    "conceptdoi": "10.5281/zenodo.21516645",
+    "titulo": "Manual de Conexões Estruturais e Interfaces de Montagem em Bambu Roliço: Solda Vegetal e Biocompósitos",
+    "versao": null,
+    "data": "2026-07-23",
+    "resource_type": "publication",
+    "status": "published",
+    "conta_propria": true,
+    "owners": [
+     "1560974"
+    ],
+    "orcid_criadores": [
+     "0000-0001-8815-3885"
+    ],
+    "license": "cc-by-4.0",
+    "datacite_orcid": [
+     "0000-0001-8815-3885"
+    ],
+    "datacite_publisher": "Zenodo"
+   },
+   {
+    "id": 21520024,
+    "doi": "10.5281/zenodo.21520024",
+    "conceptdoi": "10.5281/zenodo.21516721",
+    "titulo": "Manual de Tijolos Ecológicos e Blocos Prensados com Adição de Biochar e Fibras de Bambu: Biotecnologia Habitacional",
+    "versao": null,
+    "data": "2026-07-23",
+    "resource_type": "publication",
+    "status": "published",
+    "conta_propria": true,
+    "owners": [
+     "1560974"
+    ],
+    "orcid_criadores": [
+     "0000-0001-8815-3885"
+    ],
+    "license": "cc-by-4.0",
+    "datacite_orcid": [
+     "0000-0001-8815-3885"
+    ],
+    "datacite_publisher": "Zenodo"
+   },
+   {
+    "id": 21520027,
+    "doi": "10.5281/zenodo.21520027",
+    "conceptdoi": "10.5281/zenodo.21516765",
+    "titulo": "Memorial de Engenharia Industrial e BoM de Equipamentos: Processamento, Pirólise e Reatores Takwara (T01 a T07)",
+    "versao": null,
+    "data": "2026-07-23",
+    "resource_type": "publication",
+    "status": "published",
+    "conta_propria": true,
+    "owners": [
+     "1560974"
+    ],
+    "orcid_criadores": [
+     "0000-0001-8815-3885"
+    ],
+    "license": "cc-by-4.0",
+    "datacite_orcid": [
+     "0000-0001-8815-3885"
+    ],
+    "datacite_publisher": "Zenodo"
+   },
+   {
+    "id": 21520029,
+    "doi": "10.5281/zenodo.21520029",
+    "conceptdoi": "10.5281/zenodo.21516896",
+    "titulo": "Bambu Sem Manejo e Riscos de Toxicidade: Alerta Regulatório e Integridade de Carbono",
+    "versao": null,
+    "data": "2026-07-23",
+    "resource_type": "publication",
+    "status": "published",
+    "conta_propria": true,
+    "owners": [
+     "1560974"
+    ],
+    "orcid_criadores": [
+     "0000-0001-8815-3885"
+    ],
+    "license": "cc-by-4.0",
+    "datacite_orcid": [
+     "0000-0001-8815-3885"
+    ],
+    "datacite_publisher": "Zenodo"
+   },
+   {
+    "id": 21520031,
+    "doi": "10.5281/zenodo.21520031",
+    "conceptdoi": "10.5281/zenodo.21516991",
+    "titulo": "O Bambu Brasileiro na Mira do Neocolonialismo: Dependência Tecnológica e Autonomia Territorial",
+    "versao": null,
+    "data": "2026-07-23",
+    "resource_type": "publication",
+    "status": "published",
+    "conta_propria": true,
+    "owners": [
+     "1560974"
+    ],
+    "orcid_criadores": [
+     "0000-0001-8815-3885"
+    ],
+    "license": "cc-by-4.0",
+    "datacite_orcid": [
+     "0000-0001-8815-3885"
+    ],
+    "datacite_publisher": "Zenodo"
+   },
+   {
+    "id": 21520032,
+    "doi": "10.5281/zenodo.21520032",
+    "conceptdoi": "10.5281/zenodo.21517049",
+    "titulo": "Plataforma Amazônia Regenerativa v5.1: Modelo Arquitetural, Biorrefinarias Modulares e MRV",
+    "versao": null,
+    "data": "2026-07-23",
+    "resource_type": "publication",
+    "status": "published",
+    "conta_propria": true,
+    "owners": [
+     "1560974"
+    ],
+    "orcid_criadores": [
+     "0000-0001-8815-3885"
+    ],
+    "license": "cc-by-4.0",
+    "datacite_orcid": [
+     "0000-0001-8815-3885"
+    ],
+    "datacite_publisher": "Zenodo"
+   },
+   {
+    "id": 21738550,
+    "doi": "10.5281/zenodo.21738550",
+    "conceptdoi": "10.5281/zenodo.21514990",
+    "titulo": "Do componente à capacidade produtiva territorial — manufatura distribuída, controle de qualidade e autonomia",
+    "versao": "1.1",
+    "data": "2026-08-01",
+    "resource_type": "publication",
+    "status": "published",
+    "conta_propria": true,
+    "owners": [
+     "1560974"
+    ],
+    "orcid_criadores": [
+     "0000-0001-8815-3885"
+    ],
+    "license": "cc-by-4.0",
+    "datacite_orcid": [
+     "0000-0001-8815-3885"
+    ],
+    "datacite_publisher": "Zenodo"
+   },
+   {
+    "id": 21777147,
+    "doi": "10.5281/zenodo.21777147",
+    "conceptdoi": "10.5281/zenodo.21777146",
+    "titulo": "Acervo Soberania Tecnológica — Edição 2026.1",
+    "versao": "2026.1",
+    "data": "2026-08-03",
+    "resource_type": "dataset",
+    "status": "published",
+    "conta_propria": true,
+    "owners": [
+     "1560974"
+    ],
+    "orcid_criadores": [
+     "0009-0002-6044-2583"
+    ],
+    "license": "cc-by-4.0",
+    "datacite_orcid": [
+     "0009-0002-6044-2583"
+    ],
+    "datacite_publisher": "Zenodo"
+   },
+   {
+    "id": 21778046,
+    "doi": "10.5281/zenodo.21778046",
+    "conceptdoi": "10.5281/zenodo.21514735",
+    "titulo": "Preservação do bambu sob perspectiva socioecológica — eficácia, durabilidade, toxicidade e circularidade dos tratamentos",
+    "versao": "1.2",
+    "data": "2026-08-03",
+    "resource_type": "publication",
+    "status": "published",
+    "conta_propria": true,
+    "owners": [
+     "1560974"
+    ],
+    "orcid_criadores": [
+     "0009-0002-6044-2583"
+    ],
+    "license": "cc-by-4.0",
+    "datacite_orcid": [
+     "0009-0002-6044-2583"
+    ],
+    "datacite_publisher": "Zenodo"
+   },
+   {
+    "id": 21780878,
+    "doi": "10.5281/zenodo.21780878",
+    "conceptdoi": "10.5281/zenodo.21515209",
+    "titulo": "Do protótipo à conformidade — normas, ensaios, responsabilidade técnica e liberação de componentes de bambu",
+    "versao": "1.4",
+    "data": "2026-08-03",
+    "resource_type": "publication",
+    "status": "published",
+    "conta_propria": true,
+    "owners": [
+     "1560974"
+    ],
+    "orcid_criadores": [
+     "0009-0002-6044-2583"
+    ],
+    "license": "cc-by-4.0",
+    "datacite_orcid": [
+     "0009-0002-6044-2583"
+    ],
+    "datacite_publisher": "Zenodo"
+   },
+   {
+    "id": 21797804,
+    "doi": "10.5281/zenodo.21797804",
+    "conceptdoi": "10.5281/zenodo.21797803",
+    "titulo": "Maturidade tecnológica, cobertura normativa e transferibilidade da evidência na bioconstrução com bambu no Brasil",
+    "versao": "1.0",
+    "data": "2026-08-04",
+    "resource_type": "publication",
+    "status": "published",
+    "conta_propria": true,
+    "owners": [
+     "1560974"
+    ],
+    "orcid_criadores": [
+     "0009-0002-6044-2583"
+    ],
+    "license": "cc-by-4.0",
+    "datacite_orcid": [
+     "0009-0002-6044-2583"
+    ],
+    "datacite_publisher": "Zenodo"
+   },
+   {
+    "id": 21797806,
+    "doi": "10.5281/zenodo.21797806",
+    "conceptdoi": "10.5281/zenodo.21797805",
+    "titulo": "Acervo Soberania Tecnológica: arquitetura curatorial, governança da evidência e ciência aberta",
+    "versao": "1.0",
+    "data": "2026-08-04",
+    "resource_type": "publication",
+    "status": "published",
+    "conta_propria": true,
+    "owners": [
+     "1560974"
+    ],
+    "orcid_criadores": [
+     "0009-0002-6044-2583"
+    ],
+    "license": "cc-by-4.0",
+    "datacite_orcid": [
+     "0009-0002-6044-2583"
+    ],
+    "datacite_publisher": "Zenodo"
+   }
+  ]
+ }
+}
