@@ -1031,6 +1031,36 @@
    "grandeza": "formulacao alternativa da resina",
    "valor": "extrato de tanino substitui 60% do fenol na resina PF",
    "eixo": "brasil-china"
+  },
+  {
+   "id": "POL-U39",
+   "obra": "Audiencia publica 80452 (Camara, 16/12/2025)",
+   "locutor": "Nery Luiz Auler da Silva (Assessor tecnico da Frente Parlamentar / Soledade-RS)",
+   "arquivo": "audi_80452_limpo.txt",
+   "sha256_fonte": "fd44ccb4c98425b3700c8343b0ff55a3ef9ed27310a3f2928303b865cf3abf6d",
+   "paginas_no_pdf": 0,
+   "pagina_pdf": null,
+   "linhas_transcricao": "288-290",
+   "literal": "estou dentro do Banco do Brasil procurando empréstimos para essas pessoas que querem realmente o Pronaf mas, infelizmente, o nome bambu não está na lista.",
+   "literal_conferido_na_pagina": true,
+   "grandeza": "relato pontual de barreira bancaria",
+   "valor": "dificuldade de enquadramento operacional do termo bambu na ponta bancaria em Soledade/RS",
+   "eixo": "politica"
+  },
+  {
+   "id": "POL-U40",
+   "obra": "Audiencia publica 80452 (Camara, 16/12/2025)",
+   "locutor": "Vanderley Ziger (Secretario SAF/MDA)",
+   "arquivo": "audi_80452_limpo.txt",
+   "sha256_fonte": "fd44ccb4c98425b3700c8343b0ff55a3ef9ed27310a3f2928303b865cf3abf6d",
+   "paginas_no_pdf": 0,
+   "pagina_pdf": null,
+   "linhas_transcricao": "295-301",
+   "literal": "Alguns agentes financeiros não têm todo o conhecimento do assunto, da área, e, por vezes, têm certa insegurança quanto à viabilidade do negócio.",
+   "literal_conferido_na_pagina": true,
+   "grandeza": "resposta do MDA sobre operacao bancaria",
+   "valor": "bambu previsto no MCR/Pronaf Floresta; barreira atribuida a desconhecimento/inseguranca bancaria; dialogo proposto com Banco do Brasil/RS",
+   "eixo": "politica"
   }
  ]
 }

@@ -7,52 +7,57 @@ gaveta: regulamentacao-lei-bambu
 frente: BAMBU-POLITICA
 data_revisao: 2026-12-29
 responsavel_curadoria: Fabio Takwara
-escopo: "atualização externa dirigida (junho a 29 de dezembro de 2026) e integração transversal com Mercado e Atores (PR #574 e subsídios F01–F16)"
-declaracao_ia: "registro produzido com assistência de IA a partir de consultas dirigidas a canais oficiais e leitura de fontes homologadas/custodiadas no acervo; sujeito a conferência e homologação humana"
+escopo: "atualização externa dirigida (junho a 29 de dezembro de 2026), regularização B01–B04 no PR #580 e integração transversal com fichas homologadas de Mercado e Atores (PR #574)"
+declaracao_ia: "registro produzido com assistência de IA a partir de consultas dirigidas a canais oficiais e conferência local de fontes custodiadas/homologadas; sujeito a conferência residual e homologação humana"
 ---
 
 # Registro de busca externa dirigida e parecer de diferenças — `BAMBU-POLITICA` (29/12/2026)
 
 ```text
-GOAL=BAMBU-POLITICA-ATUALIZACAO-EXTERNA-INCREMENTAL-R4
-PR_ORIGEM=takwaratec/acervo-soberania-tecnologica#567 (comment #8201105751)
+GOAL=PR580_BAMBU_POLITICA_RETIFICACAO_INCREMENTAL_TERMINAL_R4
+PR_REFERENCIA=takwaratec/acervo-soberania-tecnologica#580 (comment #8201404765)
 DATA_CORTE_BUSCA=2026-12-29
 BASE_HOMOLOGADA_PRESERVADA=8b118f055bf794e51b4c71ca652ac02a996a7c3e (v4.1 PT + EN)
-PARIDADE_EN=PENDENTE_DE_AUTORIZACAO_SOBERANA (traducao EN v4.1 preservada sem alteracao)
+PARIDADE_PT_EN_V5=INCLUIDA_NO_PR580 (B04)
 ```
 
-## 1. Consultas externas dirigidas (P01)
+## 1. Regularização das fontes externas consultadas em 29/12/2026 (B01)
 
-Data efetiva de corte: **29 de dezembro de 2026**. Resultados negativos ficam estritamente delimitados aos canais pesquisados abaixo (nenhuma restrição de acesso/WAF foi contornada).
+Resultados negativos ficam estritamente delimitados aos canais pesquisados abaixo. Nenhuma restrição de acesso/WAF foi contornada; onde o download direto do HTML/PDF primário por `curl` sofreu timeout/WAF, registra-se a indisponibilidade do binário local sem simular custódia ou SHA-256 inexistente.
 
-| Canal / Domínio | Consulta dirigida | Resultado verificado em 29/12/2026 |
+| Canal / URL consultada | Objeto verificado em 29/12/2026 | Status de custódia / indisponibilidade |
 |---|---|---|
-| Planalto (`planalto.gov.br`) | `"12.484" bambu decreto regulamentacao 2025 OR 2026` | Nenhum decreto regulamentador da Lei nº 12.484/2011 publicado. Observação de desambiguação: o Decreto nº 12.484, de 3 de junho de 2025, refere-se a tema distinto (Programa ARPA). |
-| DOU (`in.gov.br`) | `"12.484" OR "Política Nacional de Incentivo ao Manejo Sustentado e ao Cultivo do Bambu" decreto 2025 OR 2026` | Sem publicação localizada de decreto regulamentador da PNMCB na janela consultada. |
-| MAPA / CSFN (`gov.br/agricultura`) | `"Câmara Setorial de Fibras Naturais" bambu regulamentação 2026 memória reunião ordinária` e `"47ª Reunião Ordinária" "Fibras Naturais" "Guilherme Korte" OR "bambu" 2026` | Portal oficial `https://www.gov.br/agricultura/pt-br/assuntos/camaras-setoriais-tematicas/fibras-naturais` registra: **46ª RO (19/08/2026)** cancelada em virtude do falecimento do então presidente Wilson Galvão Andrade; **47ª RO (25/11/2026)** realizada em Brasília com transição da condução assumida por Guilherme Korte, aprovação da memória da 45ª RO, calendário 2027 e pautas sobre potencial industrial das fibras naturais (incluindo bambu e taboca). |
-| MDA / MAPA / BCB (`gov.br`) | `"Pronaf Floresta" bambu "Plano Safra" 2025 2026 MDA OR MAPA OR BCB` | Diretrizes oficiais do Plano Safra da Agricultura Familiar 2025/2026 confirmam taxa de **3% ao ano** no Pronaf Floresta/Bioeconomia mediante CAF ativo e projeto técnico; **não foi localizada série pública desagregada** de contratos e desembolsos do Pronaf especificamente para bambu. |
-| Câmara dos Deputados (`camara.leg.br`) | `"12.484" bambu regulamentação 2026 OR "Frente Parlamentar" bambu 2026` | Repercussões parlamentares sobre a cobrança de regulamentação da Lei nº 12.484/2011; nenhuma lei alterando ou regulamentando a PNMCB localizada no período. |
+| Portal CSFN/MAPA: `https://www.gov.br/agricultura/pt-br/assuntos/camaras-setoriais-tematicas/fibras-naturais` | Registra cancelamento da **46ª RO (19/08/2026)** em virtude do falecimento do então presidente Wilson Galvão Andrade, e realização da **47ª RO (25/11/2026)** em Brasília com condução assumida por Guilherme Korte, aprovação da memória da 45ª RO, calendário 2027 e pautas sobre potencial industrial das fibras naturais. | Verificado via busca indexada no portal oficial `gov.br`; download direto do PDF da ata por `curl` bloqueado/timeout no ambiente local (indisponibilidade de binário local registrada, sem simular SHA-256). |
+| Planalto (`planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12484.htm`) e DOU (`in.gov.br`) | Nenhum decreto regulamentador da Lei nº 12.484/2011 publicado até 29/12/2026 nos canais consultados. Nota de desambiguação de bastidor: o Decreto nº 12.484/2025 referido em resultados de busca trata de matéria diversa (Programa ARPA), mantido fora da prosa pública por indisponibilidade de captura direta do HTML do Planalto (timeout `curl` 15s). | Indisponibilidade de captura direta via `curl` (timeout); resultado negativo delimitado aos canais consultados. |
+| MDA / MAPA / BCB — Plano Safra 2025/2026 (`gov.br`) | Diretrizes públicas confirmam taxa de 3% a.a. no Pronaf Floresta/Bioeconomia mediante CAF ativo e projeto técnico; **não foi localizada série pública desagregada** de contratos e desembolsos do Pronaf especificamente para bambu. Condições detalhadas (tetos R$ 60 mil SAF / R$ 40 mil puro, prazos e carências) são atribuídas na matéria estritamente à declaração de Vanderley Ziger na Audiência nº 80452 (`POL-U37`). | Sem binário normativo novo custodiado; fala atribuída à transcrição custodiada `audi_80452_limpo.txt`. |
 
-## 2. Integração transversal de `MERCADO-E-ATORES` e `audi_80452_limpo.txt` (P02)
+## 2. Novas unidades acrescentadas em `UNIDADES_POLITICA.json` (B01 — sem duplicar custódia)
 
-- **Consumo por referência de fontes homologadas (PR #574, `2026-12-29`):**
-  - Comércio exterior (Comex Stat 2020–2025, 18 códigos NCM): US$ 42,4 milhões importados (27.160 t de peso líquido de mercadorias, 96,2% em itens transformados) vs. US$ 483,3 mil exportados (razão 87,7:1), com ressalva explícita de que peso líquido não equivale a massa pura de biomassa.
-  - Invisibilidade estatística na CNAE 2.3 (1.332 subclasses, apenas a subclasse mista `1629-3/02` para produção).
-  - Representação setorial (5 entidades mapeadas, 4 CNPJs, sem quadro social/atas/prestação de contas publicados nas fontes abertas consultadas — sem inferir ilegitimidade nem mandato a partir de presença).
-  - Limites de Lima (2019, campo 2014–2016): percepções de entrevistados (18/22 sem financiamento; baixa influência percebida da lei), não causalidade única nem prova de inexistência de linhas públicas.
-- **Dependências ainda em revisão documental (PRs #578 e #579, não presumidas homologadas):**
-  - Destinação fundiária de imóveis do Grupo João Santos (Decreto nº 11.995/2024, PGFN/MDA/INCRA): registrada estritamente como pista em revisão documental, sem identificar imóveis adjudicados com antigos plantios de bambu na ausência de matrícula e georreferenciamento conferidos.
-- **Aprofundamento sem duplicação de custódia em `audi_80452_limpo.txt` (SHA-256 `fd44ccb4c98425b3700c8343b0ff55a3ef9ed27310a3f2928303b865cf3abf6d`):**
-  - Divergência econômica explícita entre **Guilherme Korte** (tributar importados + isenção fiscal interna) e **Carlos Antônio Ciprandi** (contrário a barreiras tarifárias antes da formação da cadeia; favorável a incentivos à indústria e importação de máquinas).
-  - Contraponto sobre crédito rural entre **Vanderley Ziger** (SAF/MDA — Pronaf Floresta a 3% a.a., até R$ 60 mil SAF / R$ 40 mil puro) e **Nery Luiz Auler da Silva** (ausência operacional do termo bambu na ponta do Banco do Brasil em Soledade/RS).
+Todas as 6 unidades novas foram conferidas por correspondência literal exata contra a transcrição já custodiada `audi_80452_limpo.txt` (SHA-256 `fd44ccb4c98425b3700c8343b0ff55a3ef9ed27310a3f2928303b865cf3abf6d`), elevando o registro de 68 para **74 unidades**:
 
-## 3. Mapa sucinto antes / depois (v4.1 → v5 candidata)
+- `POL-U35` (linhas 89–91): Guilherme Korte (ABRAFIBRAS) — defesa de taxação de importados e isenção fiscal interna.
+- `POL-U36` (linha 164): Carlos Antônio Ciprandi (Associação Gaúcha dos Produtores de Bambu) — discordância explícita sobre taxar importados antes da cadeia formada; defesa de incentivos à indústria e importação de máquinas.
+- `POL-U37` (linha 241): Vanderley Ziger (SAF/MDA) — declaração sobre condições do Pronaf Floresta (3% a.a., tetos R$ 60 mil SAF / R$ 40 mil puro, prazos e carências).
+- `POL-U38` (linha 232): Vanderley Ziger (SAF/MDA) — declaração sobre o Cadastro Nacional da Agricultura Familiar (CAF).
+- `POL-U39` (linhas 288–290): Nery Luiz Auler da Silva — relato pontual sobre ausência operacional do termo bambu na lista do Banco do Brasil em Soledade/RS.
+- `POL-U40` (linhas 295–301): Vanderley Ziger (SAF/MDA) — resposta sobre Manual do Crédito Rural, insegurança de agentes financeiros e proposta de diálogo com a superintendência do Banco do Brasil no RS.
 
-| Seção | v4.1 (homologada `8b118f05`) | v5 (candidata) |
-|---|---|---|
-| Metadados / Nota de leitura | Corte até junho de 2026 (`homologado-documentalmente`) | Corte atualizado até 29/12/2026 (`em-revisao-documental`, preservando v4.1 e marcando paridade EN pendente) |
-| Audiência Pública nº 80452 | Quatro entraves (Cherini), três objetivos (MAPA) e ausência do MEC | Mantém integralmente + incorpora divergência Ciprandi/Korte e contraponto Pronaf Floresta/agência bancária (Ziger/Nery) |
-| Agenda CSFN 2026 | Encerrava na 45ª RO (junho de 2026) | Atualiza com cancelamento da 46ª RO (19/08/2026, falecimento de Wilson Galvão Andrade), 47ª RO (25/11/2026, condução de Guilherme Korte) e ausência de decreto até 29/12/2026 |
-| Provocação (regra antes da cadeia) | Focava lacuna da cadeia brasileira frente à China | Integra dados homologados de Mercado e Atores (Comex, CNAE, representação, limites de Lima 2019 e pista fundiária Grupo João Santos), evitando reduzir todos os gargalos à falta de decreto |
-| Conclusões, Recomendações, Glossário e Bibliografia | 5 decisões, corte junho/2026, adendo UNEP/GlobalABC preservado | Preserva adendo UNEP/GlobalABC + inclui CNAE/NCM, séries desagregadas de crédito rural, portal CSFN 2026, síntese homologada de Mercado e Atores e novas lacunas declaradas |
-| Tradução EN | `traducoes/estado-da-arte-regulamentacao-lei-bambu_EN.md` homologada (v4.1) | **Intocada** (atualização pendente de autorização soberana, conforme P03) |
+## 3. Integração transversal e achados descartados da prosa pública (B02–B03)
+
+- **Fichas homologadas de `MERCADO-E-ATORES` referenciadas diretamente (PR #574):**
+  - `comex-2020-2025-bambu-por-ncm.md` (18 códigos NCM no recorte 2020–2025 / união dos fluxos de 2025; **17 com importações positivas em 2025** e 16 com exportações; `4418.91.00` só exportação; US$ 42,4 mi importados vs. US$ 483,3 mil exportados; 96,2% do **valor** em bens transformados; 27.160 t de **peso líquido de mercadorias**, não biomassa pura; incorporada a reflexão autoral sobre possível importação de passivo ambiental).
+  - `registro-publico-entidades-cnpj-cnae.md` e `raio-x-entidades-bambusc-bambubr-rbb.md` (CNAE 2.3 com 1.332 subclasses, apenas `1629-3/02` mista; 5 entidades / 4 CNPJs sem quadro social/atas/prestação de contas localizados nas fontes abertas consultadas).
+  - `lima-2019-panorama-iniciativas-bambu.md` (pp. 195–201 e 233: campo 2014–2016; 18 das 22 iniciativas entrevistadas sem financiamento/incentivo/subsídio; percepção de baixa influência da lei, sem generalização nem causalidade única).
+- **Achados descartados da matéria pública v5 (mantidos apenas como lacuna de bastidor):**
+  - **Grupo João Santos / Decreto nº 11.995/2024** (`grupo-joao-santos-pgfn-incra-terras-2026.md` e PRs #578/#579): retirado da prosa pública por permanecer em revisão documental e sem conferência de matrícula/georreferenciamento vinculando imóveis adjudicados aos antigos plantios de bambu.
+  - **Decreto homônimo nº 12.484/2025 (ARPA):** retirado da prosa pública por indisponibilidade de captura direta do texto integral no Planalto nesta rodada.
+
+## 4. Mapa de seções alteradas (PT e EN — paridade v5)
+
+| Seção (PT / EN) | Alteração aplicada no delta v5 |
+|---|---|
+| Metadados / Nota de leitura | Corte atualizado para 29/12/2026; `afirmacoes_ancoradas: 74`; `estado_documental: em-revisao-documental`; paridade PT/EN registrada. |
+| Audiência Pública nº 80452 | Prosa contínua incorporando divergência Ciprandi/Korte (`POL-U35`/`U36`) e contraponto Pronaf Floresta / CAF / ponta bancária Ziger/Nery (`POL-U37`–`U40`). |
+| Agenda CSFN 2026 | Cancelamento da 46ª RO (19/08/2026) e realização da 47ª RO (25/11/2026, condução de Guilherme Korte); ausência de decreto nos canais consultados até 29/12/2026. |
+| Provocação (regra antes da cadeia) | Prosa contínua integrando Comex 2025 (17/18 NCM, valor vs. peso, reflexão de passivo importado), CNAE `1629-3/02`, entidades (fontes abertas consultadas) e Lima (2019, pp. 195–201, 233). Grupo João Santos removido. |
+| Conclusões, Recomendações, Glossário e Bibliografia | CNAE/NCM e séries desagregadas de crédito rural; desambiguação de **CAF** (MDA vs. Chinese Academy of Forestry) no glossário; links diretos às 4 fichas homologadas de Mercado e Atores e ao portal CSFN 2026. |
