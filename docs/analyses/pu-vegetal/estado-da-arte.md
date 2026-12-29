@@ -1,306 +1,239 @@
 ---
 tipo_documental: estado-da-arte
 estado_documental: em-revisao-documental
+homologacao_automatica: false
+editoria: Materiais e Biopolímeros
+vinheta: Poliuretano Vegetal
+autoria_publica: Fabio Takwara
+titulo: "Poliuretano de óleo de mamona: o que a literatura mede, o que ela repete e o que ainda não sabe"
+subtitulo: "Da química do poliol de São Carlos à interface com o bambu e à fragilidade da cadeia produtiva brasileira"
+markdown_integral: "https://github.com/takwaratec/acervo-soberania-tecnologica/blob/main/docs/analyses/pu-vegetal/estado-da-arte.md"
 data_revisao: 2026-12-29
 responsavel_curadoria: Fabio Takwara
+gaveta: pu-vegetal
+frente: PU-VEGETAL
 frente_referencia: PU-VEGETAL
+natureza_declarada: "síntese interpretativa em prosa autoral restrita ao corpus custodiado; combina o reprocessamento integral R4 das 36 fichas herdadas, 2 fichas da varredura Advances in Bamboo Science, 3 fontes do handoff de passivo ambiental, 2 fontes locais recuperadas e 2 publicações abertas de 2025–2026"
+declaracao_ia: "produção assistida por inteligência artificial; seleção das obras, tese, encerramento, conferência das fontes e responsabilidade de homologação são humanas"
 ---
 
-# Estado da Arte: Poliuretano Vegetal
+# Poliuretano de óleo de mamona: o que a literatura mede, o que ela repete e o que ainda não sabe
 
-*Síntese Curatorial Baseada em Evidências — Vertentes Biomédica e Construtiva*
+*Da química do poliol de São Carlos à interface com o bambu e à fragilidade da cadeia produtiva brasileira.*
 
----
+*Materiais e Biopolímeros · Poliuretano Vegetal* — por **Fabio Takwara**.
 
-## Resumo Executivo Geral e Demarcação Epistêmica
+[Edição integral em Markdown](https://github.com/takwaratec/acervo-soberania-tecnologica/blob/main/docs/analyses/pu-vegetal/estado-da-arte.md), disponível para leitura, pesquisa e uso em ferramentas de inteligência artificial.
 
-Esta síntese organiza o conjunto documental da gaveta `pu-vegetal` em duas vertentes complementares de pesquisa e desenvolvimento:
+Existe uma família de polímeros que carrega no nome a promessa de uma planta. O poliuretano derivado do óleo de mamona — conhecido no Brasil como poliuretano vegetal ou simplesmente PU de mamona — nasceu em um laboratório da Universidade de São Paulo em São Carlos, na década de 1980, a partir da química de óleos vegetais. Quarenta anos depois, o material acumulou dissertações, teses, artigos, patentes, registros regulatórios e folhetos comerciais. Ao longo desse percurso, porém, uma frase sedutora passou a substituir a medição: a de que se trataria de um polímero naturalmente biocompatível, impermeável, sustentável e soberano em qualquer uso.
 
-1. **Vertente Biomédica e Soberania Tecnológica (Frente PU-VEGETAL):** abrange 12 fichas analíticas primárias (A01, A05, A06, A07, A08, A09, A10, A12, B06, B07, B08, C01) e 2 documentos de corroboração institucional (B04-X01 e B04-X02), investigando a síntese de prepolímeros oleoquímicos, ensaios in vitro, testes pré-clínicos em pequenos e grandes animais, intervenções clínicas humanas, registros regulatórios no FDA e patentes internacionais.
-2. **Vertente Lignocelulósica e Construção Civil:** abrange compósitos com fibras e resíduos vegetais (bambu, bagaço de cana, casca de mamona, madeira, couro e PET), painéis aglomerados/OSB, propriedades elétricas/dielétricas de matriz, documentação técnica comercial e laudos laboratoriais.
+Este estado da arte faz a operação inversa. Em vez de construir uma narrativa linear de êxito ou de descarte, separa aquilo que a literatura primária efetivamente mediu em bancada, em modelos animais e em ensaios de painéis daquilo que permanece como interpretação dos autores, hipótese experimental ou repetição comercial sem lastro. O leitor encontrará aqui três planos mantidos rigorosamente distintos: os achados das fontes consultadas, com suas condições, unidades e páginas; a leitura crítica do conjunto, marcada como interpretação autoral; e as lacunas que permanecem abertas porque nenhum estudo do corpus as testou.
 
-O tratamento do corpus segue rigorosamente a governança documental do Acervo: **não fabricar dados nem construir narrativas de sucesso linear**. Resultados contrastantes entre estudos não são ocultados nem convertidos sumariamente em contradição absoluta; são examinados segundo as condições materiais, anatômicas e metodológicas de cada investigação.
+## A tese e o percurso
 
-```text
-RESULT_HETEROGENEITY=YES
-DIRECT_CONTRADICTION_DEMONSTRATED=NO
-REPLICATION_FAILURE_DEMONSTRATED=NO
-MATERIAL_FAMILY_HOMOGENEITY=NO
-CROSS_STUDY_DIRECT_COMPARABILITY=LIMITED
-B08_CONTRASTING_EVIDENCE=YES
-GENERAL_FAMILY_CONTRADICTION=NOT_DEMONSTRATED
-HUMAN_EVIDENCE_PRESENT=YES
-GENERAL_CLINICAL_EFFICACY_DEMONSTRATED=NO
-GENERAL_LONG_TERM_SAFETY_DEMONSTRATED=NO
-1983_A01_RETROSPECTIVE_STATEMENT=YES
-1984_LATER_RETROSPECTIVE_STATEMENTS=YES
-CHRONOLOGICAL_TENSION=YES
-SINGLE_CANONICAL_ORIGIN_YEAR=NONE
-POLIQUIL_EXPLICIT_MENTION=A09_ONLY
-BRAZIL_TO_KRYPTONITE_TECH_TRANSFER=NOT_DEMONSTRATED
-```
+A tese sustentada aqui — como leitura curatorial sobre o corpus reunido, e não como veredito definitivo sobre tecnologias futuras — é direta: o poliuretano derivado de óleo de mamona deixou de ser uma curiosidade de laboratório, mas ainda não constitui um material construtivo consolidado nem um biomaterial universalmente validado. O conjunto de evidências aponta três blocos consistentes (boa biocompatibilidade tecidual local em modelos animais, química de poliol bem caracterizada e desempenho promissor como adesivo em painéis lignocelulósicos de uso interno) ao lado de lacunas estruturais que impedem extrapolações fáceis: ausência de osteointegração sob carga mecânica em grandes animais, evidência clínica humana escassa, falta de ensaios plurianuais de durabilidade ao ar livre em componentes de bambu, ausência de ensaios de fogo em compósitos estruturais e uma cadeia agrícola brasileira que hoje importa o próprio óleo que promete substituir o petróleo.
 
----
+O argumento avança em sete movimentos: a origem química e institucional em São Carlos; a heterogeneidade material escondida sob o nome genérico; o que cinco modelos animais e dois relatos clínicos efetivamente mediram; a regulação internacional e a linhagem Kryptonite; o desempenho em painéis, compósitos e resíduos lignocelulósicos; a interface específica com o bambu, a umidade, a radiação ultravioleta e a agenda da espuma; e, por fim, a vulnerabilidade econômica da cadeia da mamona no Brasil.
 
-# PARTE I — Vertente Biomédica e Soberania Tecnológica (Frente PU-VEGETAL)
+**Sumário da leitura**
 
-## 1. Origem Histórica e Tensão Cronológica (1983 vs. 1984)
+- [A planta, o óleo e a origem em São Carlos](#a-planta-o-oleo-e-a-origem-em-sao-carlos)
+- [Uma família heterogênea, não uma substância única](#uma-familia-heterogenea-nao-uma-substancia-unica)
+- [O que a biologia mediu: cinco modelos animais, o cão e o coelho](#o-que-a-biologia-mediu-cinco-modelos-animais-o-cao-e-o-coelho)
+- [Evidência clínica humana, regulação e a linhagem Kryptonite](#evidencia-clinica-humana-regulacao-e-a-linhagem-kryptonite)
+- [Da bancada à obra: painéis, compósitos e resíduos](#da-bancada-a-obra-paineis-compositos-e-residuos)
+- [A interface com o bambu, a umidade e a agenda da espuma](#a-interface-com-o-bambu-a-umidade-e-a-agenda-da-espuma)
+- [A cadeia da mamona e o limite da soberania](#a-cadeia-da-mamona-e-o-limite-da-soberania)
+- [O que estas obras não autorizam afirmar](#o-que-estas-obras-nao-autorizam-afirmar)
+- [Encerramento: uma regra de escolha, não um veredito](#encerramento-uma-regra-de-escolha-nao-um-veredito)
+- [Bibliografia](#bibliografia)
 
-A literatura primária sob custódia apresenta dois marcos inaugurais distintos para o desenvolvimento de poliuretanas derivadas de óleo de mamona pelo grupo da Universidade de São Paulo em São Carlos:
+## A planta, o óleo e a origem em São Carlos
 
-- **Marco Retrospectivo de 1983 ([Araujo, 1992](araujo-1992-pu-oleoquimicos.md), A01, p. 2):**  
-  Declara textualmente que *"desde 1983 o Grupo de Química Analítica e Tecnologia de Polímeros do IFQSC-USP vem desenvolvendo pesquisas na área de isolamento térmico e acústico, encapsulamento de componentes na área de telecomunicações e biomateriais..."*. Trata-se do registro mais antigo do acervo sobre as atividades do grupo coordenado pelo Prof. Dr. Gilberto Orivaldo Chierice.
-- **Marco Retrospectivo de 1984 ([Ignácio et al., 2002](ignacio-et-al-2002-falha-ossea-caes.md), B08; [Frascino & Braile, 2003](frascino-braile-2003-cranioplastia.md), A06; [Dontos, 2005](dontos-2005-fio-lifting-biologico.md), A05; [Saran, 2011](saran-2011-osteogenese.md), A07):**  
-  Múltiplas obras posteriores convergem ao citar 1984 como o ano de início formal da pesquisa com o poliol de mamona voltado à síntese de poliuretanas e suas aplicações biomédicas no IQSC-USP.
+O interesse químico pela mamoneira (*Ricinus communis* L.) decorre de uma particularidade rara entre os óleos vegetais: cerca de 84% a 91% da massa de seus ácidos graxos correspondem ao ácido ricinoléico, um ácido graxo que já traz um grupo hidroxila natural no meio da cadeia carbônica ([Cangemi, Santos & Claro Neto, 2010, p. 4](cangemi-santos-claro-neto-2010-revolucao-verde-mamona.md); [Rocha et al., 2013, p. 793](rocha-et-al-2013-pu-mamona-materiais-energeticos.md)). Esse grupo funcional confere ao óleo um índice de hidroxila de cerca de 163 mg KOH/g e funcionalidade média de 2,7 ([Rocha et al., 2013, p. 794](rocha-et-al-2013-pu-mamona-materiais-energeticos.md)), permitindo que ele atue diretamente como poliol na reação com isocianatos — geralmente diisocianato de difenilmetano (MDI) ou diisocianato de tolueno (TDI) — para formar poliuretanos. Diferentemente de compósitos em que a origem vegetal se limita a uma carga fibrosa, aqui o componente renovável integra a própria cadeia polimérica, ainda que a fração isocianato permaneça, nas formulações comerciais do corpus, de origem petroquímica.
 
-**Diretriz de Curadoria:** A governança do acervo não adota um ano canônico único por inferência ou harmonização forçada. Ambos os registros são classificados como depoimentos retrospectivos autorais independentes (`RETROSPECTIVE_STATEMENT`). A diferença pode refletir fases preliminares de pesquisa de isolamento industrial (1983) versus estruturação laboratorial da linha de polióis de mamona (1984), mas inexistindo documentação primária contemporânea que arbitre a divergência, a tensão cronológica permanece explicitamente aberta no acervo (`SINGLE_CANONICAL_ORIGIN_YEAR=NONE`).
+A rota brasileira de pesquisa consolidou-se no então Instituto de Física e Química de São Carlos (IFQSC), hoje Instituto de Química de São Carlos (IQSC), da Universidade de São Paulo, sob coordenação do químico **Gilberto Orivaldo Chierice**. A literatura primária sob custódia preserva, contudo, uma tensão cronológica quanto ao ano inaugural. A dissertação mais antiga do conjunto, defendida por [Luis Carlos Ribeiro de Araujo (1992, p. 2)](araujo-1992-pu-oleoquimicos.md) sob orientação de Chierice, declara textualmente que «desde 1983 o Grupo de Química Analítica e Tecnologia de Polímeros do IFQSC-USP vem desenvolvendo pesquisas na área de isolamento térmico e acústico, encapsulamento de componentes na área de telecomunicações e biomateriais». Obras posteriores ligadas ao mesmo grupo — entre elas [Vianna (1997, PDF p. 24)](vianna-1997-pu-mamona-tracao.md), [Ignácio et al. (2002)](ignacio-et-al-2002-falha-ossea-caes.md), [Frascino & Braile (2003)](frascino-braile-2003-cranioplastia.md), [Dontos (2005)](dontos-2005-fio-lifting-biologico.md), [Cangemi, Santos & Claro Neto (2010, p. 5)](cangemi-santos-claro-neto-2010-revolucao-verde-mamona.md) e [Saran (2011)](saran-2011-osteogenese.md) — convergem para **1984** como o marco formal da linha de poliuretanas de mamona. Como todos os relatos são retrospectivos e não há documento contemporâneo de 1983 ou 1984 que arbitre a diferença, a curadoria não impõe um ano canônico único: ambos os marcos permanecem registrados, refletindo possivelmente a passagem de ensaios preliminares de encapsulamento industrial para a estruturação da linha de polióis biomédicos.
 
----
+O conteúdo da dissertação fundadora de [Araujo (1992)](araujo-1992-pu-oleoquimicos.md) desfaz outro equívoco recorrente. O poliuretano de mamona não nasceu como biomaterial pronto: o estudo de 1992 caracterizou elastômeros de poliol de mamona e TDI por espectroscopia de infravermelho (FTIR), análise termogravimétrica (TGA), calorimetria exploratória diferencial (DSC) e ensaios de tração, sem nenhum ensaio celular, animal ou clínico. Essa versatilidade de bancada estendeu-se nas décadas seguintes a outros campos fora da medicina e da construção: [Vianna (1997, PDF pp. 29–46)](vianna-1997-pu-mamona-tracao.md) ensaiou a formulação `329L`/`Q160` (1:2) fornecida por Chierice para soquetes protéticos, mostrando alta elasticidade da resina pura e necessidade de reforço estrutural; [Rocha et al. (2013, pp. 797–799)](rocha-et-al-2013-pu-mamona-materiais-energeticos.md), no Instituto Tecnológico de Aeronáutica (ITA), sintetizaram ligantes (*binders*) de PU de mamona para materiais energéticos capazes de reduzir a temperatura de transição vítrea ($T_g$) de cerca de +44 °C para −33,5 °C em escala de bancada (sem ensaio mecânico ou balístico); [Costa (2022, pp. 29–66)](costa-2022-propriedades-eletricas-pu-mamona.md) caracterizou as propriedades elétricas, dielétricas e piezoelétricas da matriz pura e de compósitos com cerâmica PZT e nanotubos de carbono para sensores estruturais; e [Medeiros (2023, pp. 48–162)](medeiros-2023-compositos-pu-quitosana.md) demonstrou estabilidade térmica de ~170 °C no PU puro e ~200 °C em compósitos com quitosana voltados a aplicações biomédicas de baixa solicitação mecânica.
 
-## 2. O Problema da Formulação e Heterogeneidade Material
+## Uma família heterogênea, não uma substância única
 
-A designação genérica *"poliuretana derivada de óleo de mamona"* ou *"polímero de mamona"* não identifica um biomaterial químico invariante ou uma substância única. Pelo contrário, o corpus revela expressiva diversidade química, física e arquitetural entre os materiais avaliados:
+A primeira dificuldade metodológica ao ler a literatura sobre poliuretano vegetal é reconhecer que o rótulo «poliuretana derivada de óleo de mamona» não designa uma substância química invariante. Sob o mesmo nome convivem formulações que divergem em reagentes, proporções estequiométricas, cargas minerais e arquitetura física.
 
-1. **Variação de Prepolímero e Poliol:** a reação envolve prepolímeros à base de diisocianato de difenilmetano (MDI ou pMDI) e polióis modificados com índices de hidroxila e acidez ajustados à aplicação ([Araujo 1992](araujo-1992-pu-oleoquimicos.md), [Medeiros 2023](medeiros-2023-compositos-pu-quitosana.md), [patente US 8,338,498 B2](patente-us-8338498-kryptonite.md));
-2. **Presença, Ausência e Teores de Carga Mineral ($CaCO_3$):**
-   - Resinas elastoméricas puras sem carga mineral ([Araujo 1992](araujo-1992-pu-oleoquimicos.md), A01);
-   - Resinas de cura rápida sem carbonato de cálcio ([Teixeira, Kuramae & Ramalho 1999](teixeira-kuramae-ramalho-1999-mandibula-sem-caco3.md), B07);
-   - Resinas com proporção 1:1:1 em volume/massa com $CaCO_3$ em pó ([Teixeira & Ramalho 1999](teixeira-ramalho-1999-mandibula-caco3.md), B06);
-   - Resinas com 50% de $CaCO_3$ moldadas *in situ* ([Frascino & Braile 2003](frascino-braile-2003-cranioplastia.md), A06);
-   - Implantes sólidos rígidos com $CaCO_3$ na proporção mássica 3:1 ([Ignácio et al. 2002](ignacio-et-al-2002-falha-ossea-caes.md), B08);
-   - Hastes intramedulares com $CaCO_3$ fornecidas pelo IQSC-USP sem proporção declarada no texto ([Saran 2011](saran-2011-osteogenese.md), A07; [Saran et al. 2014](saran-et-al-2014-mmp2.md), A08);
-   - Cimento tripartite com 30% de $CaCO_3$ e grânulos pré-curados na linha comercial Kryptonite ([Deslauriers et al. 2012](patente-us-8338498-kryptonite.md), A12);
-3. **Forma Física e Arquitetura:** matrizes elastoméricas, blocos compactos maciços, blocos porosos com poros de 130 a 1.000 $\mu$m, hastes intramedulares usinadas, membranas finas flexíveis de 0,5 mm ([Gurgel et al. 2011](gurgel-et-al-2011-orbital-reconstruction.md), C01), fios serrilhados de sustentação subdérmica ([Dontos 2005](dontos-2005-fio-lifting-biologico.md), A05) e resinas fluidas aplicadas por modelagem direta;
-4. **Omissão de Dados de Formulação:** nas fontes [Dontos (2005)](dontos-2005-fio-lifting-biologico.md) (A05) e [Gurgel et al. (2011)](gurgel-et-al-2011-orbital-reconstruction.md) (C01), a formulação química detalhada, os reagentes precursores e as proporções mássicas não foram declarados no documento (`NOT_STATED_IN_SOURCE`).
+No plano químico, os estudos combinam polióis modificados com diferentes índices de hidroxila e acidez a pré-polímeros de MDI, pMDI, TDI ou isocianatos alifáticos como HDI e $\text{H}_{12}\text{MDI}$ ([Araujo, 1992](araujo-1992-pu-oleoquimicos.md); [Rocha et al., 2013](rocha-et-al-2013-pu-mamona-materiais-energeticos.md); [Medeiros, 2023](medeiros-2023-compositos-pu-quitosana.md); [Patente US 8,338,498 B2, 2012](patente-us-8338498-kryptonite.md)). No plano das cargas minerais, o carbonato de cálcio ($\text{CaCO}_3$) aparece em concentrações que vão da ausência completa — caso das resinas puras de [Araujo (1992)](araujo-1992-pu-oleoquimicos.md) e [Teixeira, Kuramae & Ramalho (1999)](teixeira-kuramae-ramalho-1999-mandibula-sem-caco3.md) — até proporções de 1:1:1 em [Teixeira & Ramalho (1999)](teixeira-ramalho-1999-mandibula-caco3.md), 25% (razão mássica 3:1) nos blocos ortopédicos de [Ignácio et al. (2002)](ignacio-et-al-2002-falha-ossea-caes.md), 30% com grânulos pré-curados no cimento comercial Kryptonite ([Patente US 8,338,498 B2, 2012](patente-us-8338498-kryptonite.md)) e 50% na resina moldada *in situ* de [Frascino & Braile (2003)](frascino-braile-2003-cranioplastia.md). Nas hastes intramedulares de [Saran (2011)](saran-2011-osteogenese.md) e [Saran et al. (2014)](saran-et-al-2014-mmp2.md), o $\text{CaCO}_3$ está presente, mas sua proporção exata não é declarada; em [Dontos (2005)](dontos-2005-fio-lifting-biologico.md) e [Gurgel et al. (2011)](gurgel-et-al-2011-orbital-reconstruction.md), a formulação química detalhada sequer consta no texto.
 
-**Conclusão Curatorial:** A premissa de homogeneidade material é rejeitada (`MATERIAL_FAMILY_HOMOGENEITY=NO`). A comparabilidade direta de resultados biológicos entre diferentes estudos é intrinsecamente condicionada pelas formulações e conformações físicas específicas de cada experimento (`CROSS_STUDY_DIRECT_COMPARABILITY=LIMITED`).
+A diversidade física é igualmente ampla: matrizes elastoméricas, blocos compactos maciços, blocos porosos com poros de 130 a 1.000 µm, hastes usinadas, membranas flexíveis de 0,5 mm, fios serrilhados subdérmicos, resinas fluidas de moldagem direta, adesivos de prensagem a quente e espumas expansivas. Comparar resultados biológicos ou mecânicos entre esses materiais como se fossem um único composto é um erro de categoria. A comparabilidade direta entre estudos é, por definição, limitada às condições específicas de formulação, forma e ensaio de cada trabalho.
 
----
+## O que a biologia mediu: cinco modelos animais, o cão e o coelho
 
-## 3. Classificação Probatória por Nível Experimental
+O conjunto biomédico reúne experimentos em cinco espécies animais — camundongos, ratos, cobaias, coelhos e cães — e permite separar com clareza o que converge daquilo que diverge.
 
-Para evitar generalizações indevidas, o corpus é discriminado em seis níveis funcionais e regulatórios:
+A convergência mais sólida é a **biocompatibilidade tecidual local**. Nenhum dos estudos animais revisados descreve toxicidade aguda severa, necrose extensa ou rejeição supurativa. Em camundongos (*Mus musculus*, $n = 15$), [Dontos (2005)](dontos-2005-fio-lifting-biologico.md) observou resposta inflamatória inicial seguida por organização de colágeno em torno de fios serrilhados subdérmicos entre 3 e 30 dias. Em cobaias (*Cavia porcellus*, $n = 32$), [Kubrusly et al. (2012, p. 394)](kubrusly-et-al-2012-coracoes-artificiais.md) conduziram o único estudo pareado do corpus contra um padrão cirúrgico estabelecido, comparando discos de PU de mamona doados pela empresa Poliquil Araraquara contra titânio grau 2 no espaço retroperitoneal aos 7, 15, 30 e 60 dias, sem diferença estatisticamente significativa na fibrose periprotética ($p > 0{,}05$).
 
-### 3.1. Caracterização Química e Físico-Mecânica de Bancada
-- **[Araujo (1992)](araujo-1992-pu-oleoquimicos.md) (A01):** dissertação fundacional do IFQSC-USP (orientação de Chierice) estabelecendo as rotas de síntese de prepolímeros de MDI e óleos vegetais, espectroscopia de infravermelho (FTIR), análise térmica (TGA, DSC) e testes de tração/alongamento;
-- **[FDA 510(k) K091382 (2009)](fda-k091382-kryptonite.md) (A10):** sumário regulatório do cimento Kryptonite descrevendo testes físico-químicos, exotermia controlada de presa e conformidade com a série ISO-10993 de biocompatibilidade;
-- **[Patente US 8,338,498 B2 (2012)](patente-us-8338498-kryptonite.md) (A12):** ensaios mecânicos de compressão, avaliação de porosidade interconectada (>30%) e atenuação de exotermia proporcionada por grânulos pré-curados.
+Nos modelos ósseos de pequenos animais, a presença de carbonato de cálcio mostrou papel relevante. Em defeitos mandibulares de ratos Wistar, [Teixeira & Ramalho (1999)](teixeira-ramalho-1999-mandibula-caco3.md) ($n = 60$, seguimento de 15 a 120 dias) observaram neoformação óssea periférica e fragmentação gradual da resina com $\text{CaCO}_3$ (1:1:1), enquanto [Teixeira, Kuramae & Ramalho (1999)](teixeira-kuramae-ramalho-1999-mandibula-sem-caco3.md) ($n = 40$, até 60 dias), usando resina pura sem carga mineral, registraram tolerância tecidual porém resposta biológica mais lenta e retenção de massa densa. Em coelhos Nova Zelândia, [Frascino & Braile (2003)](frascino-braile-2003-cranioplastia.md) ($n = 31$, 62 defeitos parietais em cranioplastia até 24 semanas, com 50% de $\text{CaCO}_3$) relataram osteocondução endocraniana progressiva a partir da 6ª semana; [Saran (2011)](saran-2011-osteogenese.md) e [Saran et al. (2014)](saran-et-al-2014-mmp2.md) ($n = 44$, hastes intramedulares tibiais aos 90, 120 e 150 dias) observaram aposição de osso lamelar maduro justaposto ao implante, com expressão elevada da metaloproteinase MMP-2 e níveis basais de MMP-9; e o dossiê regulatório [FDA 510(k) K091382 (2009)](fda-k091382-kryptonite.md) registrou estabilidade e tolerância do cimento Kryptonite em calvária de coelho.
 
-### 3.2. Modelos Pré-Clínicos em Pequenos Animais
-- **Camundongos (*Mus musculus*):** [Dontos (2005)](dontos-2005-fio-lifting-biologico.md) (A05, $n=15$) avaliou a resposta subdérmica ao fio serrilhado por 3 a 30 dias, relatando infiltrado neutrofílico inicial seguido por organização de colágeno sem supuração;
-- **Ratos Wistar (*Rattus norvegicus*):**
-  - [Teixeira & Ramalho (1999)](teixeira-ramalho-1999-mandibula-caco3.md) (B06, $n=60$): defeito mandibular preenchido com resina e $CaCO_3$, com sacrifícios de 15 a 120 dias, observando aceitação orgânica, neoformação óssea periférica e fragmentação gradual da resina;
-  - [Teixeira, Kuramae & Ramalho (1999)](teixeira-kuramae-ramalho-1999-mandibula-sem-caco3.md) (B07, $n=40$): defeito mandibular com resina pura sem $CaCO_3$, com seguimento até 60 dias, relatando tolerância tecidual, porém com reação biológica mais lenta e retenção de massa densa;
-- **Coelhos Nova Zelândia (*Oryctolagus cuniculus*):**
-  - [Frascino & Braile (2003)](frascino-braile-2003-cranioplastia.md) (A06, $n=31$, 62 defeitos parietais): cranioplastia experimental com resina e 50% de $CaCO_3$, seguimento até 24 semanas, evidenciando osteocondução/osteopromoção endocraniana progressiva a partir da 6ª semana;
-  - [Saran (2011)](saran-2011-osteogenese.md) (A07, $n=44$) e [Saran et al. (2014)](saran-et-al-2014-mmp2.md) (A08, $n=44$): implante intramedular tibial de hastes de PU com $CaCO_3$, avaliado por histologia, tomografia e imunoistoquímica aos 90, 120 e 150 dias, demonstrando neoformação óssea lamelar madura justaposta ao implante, níveis elevados de MMP-2 e baixos de MMP-9;
-  - [FDA K091382 (2009)](fda-k091382-kryptonite.md) (A10): ensaio em calvária de coelho comprovando estabilidade e tolerância do cimento Kryptonite;
-- **Cobaias (*Cavia porcellus*):** [Kubrusly et al. (2012)](kubrusly-et-al-2012-coracoes-artificiais.md) (A09, $n=32$): estudo pareado intra-animal no espaço retroperitoneal comparando discos de PU de mamona (fornecidos pela Poliquil) contra titânio cirúrgico grau 2 aos 7, 15, 30 e 60 dias, constatando biocompatibilidade e fibrose periprotética estatisticamente equivalentes ($p > 0,05$).
+O contraste decisivo surge quando se passa aos grandes animais sob carga mecânica. Em cães (*Canis familiaris*, $n = 42$ operados; 18 implantados e 12 controles analisados), [Ignácio et al. (2002)](ignacio-et-al-2002-falha-ossea-caes.md) — trabalho do qual o próprio Gilberto Chierice é coautor — implantaram blocos pré-fabricados compactos e porosos de PU com $\text{CaCO}_3$ (3:1) em falhas metafisárias de fêmur e tíbia por 3, 6 e 12 meses. A cápsula de tecido conjuntivo fibroso formada na interface osso–implante não regrediu até o 12º mês; nos blocos porosos, o tecido penetrou apenas os poros periféricos, deixando o núcleo vazio; e não houve osteointegração estrutural. Os próprios autores classificaram o material como um bom **espaçador biológico** biocompatível e biotolerante, descartando explicitamente a osteointegração nas condições testadas.
 
-### 3.3. Modelo Pré-Clínico em Grandes Animais sob Carga Mecânica
-- **Cães (*Canis familiaris*):** [Ignácio et al. (2002)](ignacio-et-al-2002-falha-ossea-caes.md) (B08, $n=42$ operados, 18 implantados e 12 controles seguidos aos sacrifícios): implante de blocos compactos e porosos de PU com $CaCO_3$ (3:1) em falhas metafisárias de fêmur e tíbia por 3, 6 e 12 meses. O estudo revelou formação persistente de membrana de tecido conjuntivo fibroso na interface osso-implante até 12 meses, sem osteointegração estrutural, caracterizando o material como espaçador biológico biocompatível e biotolerante.
-
-### 3.4. Evidência Clínica em Humanos
-- **[Dontos (2005)](dontos-2005-fio-lifting-biologico.md) (A05):** série prospectiva aberta e não comparativa de 15 pacientes submetidos a implante subcutâneo facial de fios de PU de mamona em clínica privada; acompanhamento fotográfico entre 7 e 60 dias; redução média facial declarada de -2,07 (unidade não informada); sem grupo controle com fios convencionais;
-- **[Gurgel et al. (2011)](gurgel-et-al-2011-orbital-reconstruction.md) (C01):** relato de caso clínico em dois pacientes com fratura do complexo zigomático-maxilar e defeito de assoalho de órbita reconstruídos com membrana de mamona de 0,5 mm, assintomáticos e sem complicações inflamatórias aos 24 meses de seguimento.
-
-### 3.5. Dimensão Regulatória e Propriedade Industrial Internacional
-- **[FDA 510(k) K091382 (2009)](fda-k091382-kryptonite.md) (A10):** liberação pré-mercado de Classe II para o *Kryptonite Bone Cement* concedida à Doctors Research Group, Inc., com advertência compulsória de rotulagem proibindo o uso em vertebroplastia;
-- **[Patente US 8,338,498 B2 (2012)](patente-us-8338498-kryptonite.md) (A12):** concessão patentária norte-americana cobrindo preenchedor ósseo polimérico tripartite com grânulos pré-curados.
-
----
-
-## 4. Heterogeneidade e Divergência dos Resultados Biomédicos
-
-A síntese transversal dos achados biológicos impõe a análise comparativa direta entre os estudos que relatam neoformação óssea e aqueles que demonstram limites claros de integração:
-
-```text
-RESULT_HETEROGENEITY=YES
-B08_CONTRASTING_EVIDENCE=YES
-GENERAL_FAMILY_CONTRADICTION=NOT_DEMONSTRATED
-REPLICATION_FAILURE=NOT_APPLICABLE
-```
-
-### 4.1. Confronto Direto dos Achados Histológicos e Anatômicos
-
-| Estudo / ID | Modelo Biológico | Sítio Anatômico | Formulação e Forma | Desfecho na Interface Tecidual | Classificação Epistêmica |
+| Estudo | Modelo animal | Sítio anatômico | Formulação e forma | Desfecho na interface tecidual | Alcance interpretativo |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **A06** (Frascino & Braile, 2003) | Coelho ($n=31$) | Calvária (parietal) | Resina com 50% $CaCO_3$ moldada *in situ* | Neoformação óssea concêntrica endocraniana; osteocondução gradual com fragmentação tardia aos 6 meses | `FAVORABLE_PRECLINICAL_EVIDENCE` (osteocondução / osteopromoção) |
-| **A07** (Saran, 2011) | Coelho ($n=44$) | Canal medular tibial | Haste rígida cilíndrica de PU com $CaCO_3$ | Deposição direta de osso lamelar maduro na interface aos 90, 120 e 150 dias; sem reação inflamatória | `FAVORABLE_PRECLINICAL_EVIDENCE` (osteogênese por aposição) |
-| **A08** (Saran et al., 2014) | Coelho ($n=44$) | Canal medular tibial | Cilindros rígidos de PU com $CaCO_3$ | Aposição contígua osso-implante; expressão elevada de MMP-2 e basal de MMP-9 mantida em platô | `PEER_REVIEWED_CONFIRMATORY_EVIDENCE` (maturação tecidual) |
-| **B06** (Teixeira & Ramalho, 1999) | Rato ($n=60$) | Mandíbula | Resina fluida com $CaCO_3$ (1:1:1) | Tolerância tecidual; neoformação óssea periférica; retenção de glóbulos até 120 dias | `FAVORABLE_PRECLINICAL_EVIDENCE` ($CaCO_3$ como atrativo de neoformação) |
-| **B07** (Teixeira et al., 1999) | Rato ($n=40$) | Mandíbula | Resina fluida sem $CaCO_3$ (pura) | Tolerância tecidual sem inflamação; massa densa sem crescimento ósseo invasivo até 60 dias | `CONTRASTING_FORMULATION_EVIDENCE` (resposta mais lenta sem carga mineral) |
-| **B08** (Ignácio et al., 2002) | Cão ($n=42$) | Metáfises de fêmur e tíbia (carga mecânica) | Blocos pré-fabricados compactos e porosos com $CaCO_3$ (3:1) | Interface conjuntiva fibrosa persistente até 12 meses; poros centrais vazios; ausência de osteointegração | `MATERIAL_CONTRASTING_EVIDENCE` (espaçador biológico / biotolerância) |
-| **C01** (Gurgel et al., 2011) | Humano ($n=2$) | Assoalho orbitário | Membrana fina de 0,5 mm | Suporte mecânico sem extrusão ou sinais inflamatórios aos 24 meses de seguimento | `CLINICAL_TOLERANCE_CASE_REPORT` (suporte anatômico) |
+| [Frascino & Braile (2003)](frascino-braile-2003-cranioplastia.md) | Coelho ($n = 31$) | Calvária parietal | Resina com 50% $\text{CaCO}_3$ moldada *in situ* | Osteocondução endocraniana progressiva e fragmentação tardia (24 semanas) | Evidência pré-clínica favorável em sítio de baixa carga |
+| [Saran (2011)](saran-2011-osteogenese.md); [Saran et al. (2014)](saran-et-al-2014-mmp2.md) | Coelho ($n = 44$) | Canal medular tibial | Haste cilíndrica rígida com $\text{CaCO}_3$ | Aposição de osso lamelar maduro (90–150 dias); MMP-2 elevada, MMP-9 basal | Evidência pré-clínica de aposição óssea em leito protegido |
+| [Teixeira & Ramalho (1999)](teixeira-ramalho-1999-mandibula-caco3.md) | Rato ($n = 60$) | Mandíbula | Resina fluida com $\text{CaCO}_3$ (1:1:1) | Neoformação óssea periférica e tolerância até 120 dias | Evidência pré-clínica de resposta favorecida por carga mineral |
+| [Teixeira, Kuramae & Ramalho (1999)](teixeira-kuramae-ramalho-1999-mandibula-sem-caco3.md) | Rato ($n = 40$) | Mandíbula | Resina fluida pura sem $\text{CaCO}_3$ | Tolerância tecidual sem inflamação; massa densa sem invasão óssea (60 dias) | Contraste de formulação: resposta mais lenta sem $\text{CaCO}_3$ |
+| [Ignácio et al. (2002)](ignacio-et-al-2002-falha-ossea-caes.md) | Cão ($n = 42$) | Metáfises de fêmur e tíbia | Blocos compactos e porosos com $\text{CaCO}_3$ (3:1) | Cápsula fibrosa persistente até 12 meses; poros internos vazios; sem osteointegração | Evidência contrastante em grande animal sob carga: espaçador biológico |
+| [Kubrusly et al. (2012)](kubrusly-et-al-2012-coracoes-artificiais.md) | Cobaia ($n = 32$) | Retroperitônio | Discos sólidos (Poliquil) vs. titânio grau 2 | Biocompatibilidade e fibrose equivalentes ao titânio ($p > 0{,}05$, 60 dias) | Único ensaio pareado contra padrão cirúrgico |
 
-### 4.2. B08 como Evidência Científica Contrastante
+A convivência entre os resultados de coelhos e de cães não significa contradição absoluta nem falha de replicação: nenhum estudo repetiu o protocolo do outro. Cinco variáveis operacionais separam os dois grupos — teor de $\text{CaCO}_3$ (0% a 50%), forma física (resina moldada *in situ* ou haste versus blocos pré-fabricados), sítio anatômico (calvária ou canal medular versus metáfise sob carga dinâmica), fisiologia da espécie (alta taxa osteogênica de lagomorfos versus caninos de grande porte) e tempo de seguimento (60 dias a 12 meses). Como nenhum experimento do corpus isolou essas variáveis sob um protocolo único, elas permanecem registradas como hipóteses explanatórias a testar.
 
-O estudo de [Ignácio et al. (2002)](ignacio-et-al-2002-falha-ossea-caes.md) (B08) — do qual o próprio Prof. Dr. Gilberto Orivaldo Chierice é coautor — constitui a evidência mais robusta em modelo de grande animal sob solicitação mecânica ortopédica no corpus.
+Impõe-se ainda uma precisão conceitual sobre a palavra **osteoindução**, empregada na conclusão de [Saran (2011)](saran-2011-osteogenese.md). Osteoindução designa a capacidade de induzir formação óssea em sítio ectópico (como músculo ou tecido subcutâneo), o que exige ensaio específico fora do leito ósseo. Nenhum trabalho do corpus realizou esse ensaio; o que foi medido em coelhos e ratos foi aposição e osteocondução em leito já ósseo. Tratar osteoindução como fato provado seria extrapolar além do experimento.
 
-Suas conclusões limitadoras são fundamentais para o balanço epistemológico:
-- **Tecido Fibroso Persistente:** a cápsula conjuntiva na interface osso-polímero não sofreu redução de espessura entre 3 e 12 meses de evolução;
-- **Porosidade Inacessível:** o tecido fibroso e os brotamentos ósseos penetraram exclusivamente nos poros mais periféricos, mantendo-se os poros internos desprovidos de colonização óssea ou vascular;
-- **Ausência de Osteointegração:** microscopicamente e por MEV, os implantes mantiveram limites nítidos e ausência de reabsorção tecidual da matriz polimérica;
-- **Interpretação dos Autores:** os autores classificam o implante como um excelente *espaçador biológico* biocompatível e biotolerante, descartando explicitamente a capacidade de osteointegração estrutural nas condições testadas.
+## Evidência clínica humana, regulação e a linhagem Kryptonite
 
-### 4.3. Análise Multivariada de Dependência e Recusa da Contradição Simplista
+A evidência clínica em seres humanos no corpus restringe-se a duas publicações. A primeira é a série aberta e não comparativa de [Dontos (2005)](dontos-2005-fio-lifting-biologico.md), com 15 pacientes submetidos a implante subcutâneo facial de fios de PU de mamona em clínica privada, acompanhados por 7 a 60 dias, sem mascaramento, sem randomização, sem grupo controle e com redução biométrica média de −2,07 sem unidade declarada (com tabela detalhada para apenas 7 pacientes). A segunda é o relato de casos de [Gurgel et al. (2011)](gurgel-et-al-2011-orbital-reconstruction.md), em que dois pacientes com fratura orbitária receberam membrana de mamona de 0,5 mm e permaneceram assintomáticos aos 24 meses, sem grupo comparativo nem biópsia tardia. O conjunto demonstra tolerância clínica local em situações cirúrgicas restritas, mas não sustenta alegações de eficácia clínica geral nem de segurança de longo prazo.
 
-A coexistência de estudos favoráveis (A06, A07, A08, B06) e do resultado restritivo de B08 não autoriza a conclusão sumária de que a literatura seja "falsa" nem de que o material seja um "fracasso". Trata-se de **heterogeneidade de desfechos condicionada por variáveis operacionais**, que configuram hipóteses científicas a serem testadas:
+A dimensão regulatória e de propriedade industrial exige igual sobriedade. O cimento ósseo **Kryptonite** obteve liberação pré-mercado Classe II no órgão regulador norte-americano (FDA) em 2009 ([510(k) K091382](fda-k091382-kryptonite.md)) — com advertência compulsória de rotulagem proibindo o uso em vertebroplastia — e patente nos Estados Unidos em 2012 ([US 8,338,498 B2](patente-us-8338498-kryptonite.md)), ambos em nome da Doctors Research Group, Inc. Embora a química tripartite (poliol de mamona, isocianato e $\text{CaCO}_3$) pertença à mesma família pesquisada no Brasil e a patente cite pesquisa da USP em suas referências, **não existe no acervo qualquer prova documental de transferência de tecnologia, contrato ou licenciamento entre a USP e a empresa norte-americana**. Da mesma forma, no plano nacional, a empresa Poliquil Araraquara aparece citada explicitamente na doação de implantes em [Kubrusly et al. (2012, p. 394)](kubrusly-et-al-2012-coracoes-artificiais.md) e nos kits comerciais mencionados por [Cangemi, Santos & Claro Neto (2010, p. 6)](cangemi-santos-claro-neto-2010-revolucao-verde-mamona.md), sem que constem contratos de licenciamento no corpus. Analogia química e citação bibliográfica não substituem prova documental de cadeia contratual.
 
-1. **Dependência da Formulação (`FORMULATION_DEPENDENCE`):** teores de $CaCO_3$ variando de 0% (B07), 25% (B08, proporção 3:1), 30% (A12) a 50% (A06 e B06);
-2. **Dependência da Forma Física (`PHYSICAL_FORM_DEPENDENCE`):** resinas moldadas *in situ* com microfissuração (A06) versus blocos compactos rígidos prensados (B08);
-3. **Dependência do Sítio Anatômico (`ANATOMICAL_SITE_DEPENDENCE`):** calvária membranosa de baixa carga (A06), canal medular diafisário protegido (A07/A08) versus metáfises corticais submetidas a esforço e carga dinâmica em cães (B08);
-4. **Dependência do Modelo Animal (`ANIMAL_MODEL_DEPENDENCE`):** elevada taxa osteogênica de roedores e lagomorfos (ratos e coelhos) versus ambiente fisiológico e de peso corporal de caninos de grande porte;
-5. **Dependência dos Desfechos e Seguimento (`ENDPOINT_DEPENDENCE` e `FOLLOWUP_DEPENDENCE`):** análises aos 60 dias (B07) ou 150 dias (A07) versus seguimento completo de 12 meses (B08).
+## Da bancada à obra: painéis, compósitos e resíduos
 
-Essas variáveis são registradas no Acervo formalmente como **hipóteses explanatórias para teste experimental futuro** (`HYPOTHESIS_FOR_FUTURE_TESTING`), pois nenhum estudo isolou causalmente todas as matrizes comparativas sob o mesmo protocolo.
+Na engenharia de materiais e na construção civil, o poliuretano de mamona foi extensamente testado como adesivo sem formaldeído para painéis de partículas, painéis de tiras orientadas (OSB) e compósitos com resíduos agrícolas e florestais. O quadro que emerge das fichas reprocessadas é consistente: o adesivo funciona bem como aglutinante em bancada, mas seu desempenho depende criticamente da espécie, da granulometria, da pressão, da temperatura de prensagem e da norma adotada — e quase todas as classificações normativas do corpus são leituras dos próprios autores em laboratório, sem certificação por organismo acreditado.
 
----
+No segmento de painéis com bambu, [Barbirato et al. (2022)](barbirato-2022-osb-bambu-pu.md) fabricaram painéis OSB de média densidade (~650 kg/m³) de *Dendrocalamus asper* com 8% a 15% de PU de mamona, atingindo no teor ótimo de 12% módulo de ruptura (MOR) de 49,75 MPa, módulo de elasticidade (MOE) de 8.393 MPa, ligação interna de 1,38 MPa e inchamento de 9,70% em 24 horas, atendendo à classe 1 da norma europeia EN 300 (uso interno seco). Em direção convergente, [Zaia et al. (2015, pp. 1428–1430)](zaia-et-al-2015-paineis-particulas-bambu-pu-mamona.md) obtiveram painéis de partículas de *Dendrocalamus giganteus* (~900 kg/m³, 15% PU de mamona) com MOR de 38 MPa e MOE de 5.855 MPa, elevando esses valores para 137–150 MPa e 14.551–15.804 MPa ao reforçar as faces com lâminas unidirecionais de bambu (sem, contudo, medir inchamento ou absorção de água no artigo). Em contraste, [José & Beraldo (2010)](jose-beraldo-2010-bambusa-vulgaris-pu-ricino.md), trabalhando com partículas de *Bambusa vulgaris* (5%, 10% e 15% de PU de rícino), obtiveram a 15% MOR de 10,65 MPa, compressão de 6,39 MPa e absorção de água de 57,58% em 24 horas — resultado abaixo dos mínimos da ABNT NBR 14810, levando os próprios autores a restringir o uso a mobiliário e ambientes protegidos. [Lopes (2020, pp. 33–68)](lopes-2020-osb-residuos-bambu.md), ao comparar compósitos de resíduos de palito de bambu e PU Imperveg com OSB comercial de *Pinus*, obteve vantagem em flexão e impacto, mas reprovação geral na tração perpendicular (< 0,40 MPa) por interface fraca (nota: o artigo derivado Lopes et al., 2021 trata do mesmo trabalho experimental e não é duplicado como evidência independente).
 
-## 5. Evidência Clínica Humana: Alcance Proporcional e Limites
+Em outros resíduos lignocelulósicos e poliméricos, o padrão de conformidade parcial se repete. [Carvalho (2023, pp. 56–64)](carvalho-2023-paineis-casca-mamona-pu.md) produziu painéis de casca de mamona com PU Imperveg AGT 1315 por prensagem a frio, atingindo a NBR 14810 P2 apenas em ligação interna e inchamento, com MOE e MOR abaixo do mínimo. [Oliveira (2019, pp. 59–68)](oliveira-2019-paineis-eucalipto-couro-pu.md) enquadrou painéis de eucalipto e resíduo de couro com 10% de PU como P4 para condições secas, embora com desvio de densidade de −7,06% no melhor tratamento e sem caracterização química dos curtentes. [Cazella (2022, pp. 70–96)](cazella-2022-paineis-pinus-pet-pu.md) e [Silva Neto (2026, pp. 60–89)](silvaneto-2026-paineis-pinus-pet-pu.md) combinaram *Pinus*, PET reciclado e PU de mamona: em Cazella, a mistura `50% Pinus / 50% PET` com 10% de resina atingiu MOR de 28,79 MPa, MOE de 3.159 MPa e inchamento de 3,88%; em Silva Neto — cuja metodologia comprova formulação real de **65% *Pinus*, 25% PET e 10% PUR**, corrigindo a inversão tipográfica do próprio resumo —, elevar a prensagem de 80 °C para 100 °C elevou o MOR de 16,21 para 23,76 MPa e reduziu o inchamento de 21,43% para 17,61%. [Lopes (2020, pp. 44–78)](lopes-2020-composto-bagaco-cana.md), com bagaço de cana hidratado e liofilizado, atingiu o MOR normativo apenas em 30% de fibra (10,41 MPa), mas ficou abaixo do MOE mínimo em todas as formulações.
 
-A documentação clínica em humanos no corpus restringe-se a duas fontes primárias:
+Três alertas ambientais e metrológicos emergem diretamente da conferência das fichas. Primeiro, [Bertolini (2011, pp. 81–104)](bertolini-2011-paineis-pinus-ccb-pu-mamona.md) e [Bertolini et al. (2014, pp. 342–344)](bertolini-et-al-2014-paineis-pinus-cca-pu-mamona.md) demonstraram que o PU de mamona consegue aglutinar resíduos de *Pinus* preservados com CCB (borato de cobre cromatado) ou CCA (arseniato de cobre cromatado) com bom desempenho mecânico; contudo, o polímero **não neutraliza** esses preservantes químicos, nenhum dos dois estudos executou ensaio de lixiviação de cobre, cromo ou arsênio, e a gestão ambiental de resíduos tratados permanece objeto próprio da frente de passivo ambiental. Segundo, em compósitos para reparo de fendas em eucalipto ([Melo, 2023, pp. 88–99](melo-2023-composto-reparo-madeira.md)), a fluorescência de raios X revelou altos teores de CCA nos resíduos de madeira empregados, além de anomalias metrológicas severas na tabela de densidade e ausência de réplicas nas peças de madeira. Terceiro, quanto à alegada biodegradabilidade de espumas vegetais, a releitura integral de [Leithold Neto (2015, pp. 28–48)](leithold-2015-biodegradacao-bioespumas.md) (UTFPR Curitiba, ASTM G160 por 30, 60 e 90 dias) mostrou perda de massa inicial de até 17% em 30 dias seguida por desaceleração até 90 dias e ausência de alterações estruturais intensas no espectro FTIR — evidência insuficiente para declarar biodegradação completa em campo. Por fim, [Dias (2024, pp. 119–128)](dias-2024-absorcao-fibras-compostos.md) mostrou que compósitos de matriz Imperveg UG 132 com sete fibras vegetais brasileiras apresentaram de 28,9% a 40,6% de vazios e continuavam absorvendo água após 168 horas de imersão, enquanto [Kamaruddin et al. (2022)](kamaruddin-et-al-2022-tratamento-alcalino-capim-limao.md) permanece no conjunto apenas como referência metodológica sobre tratamento alcalino de fibras (sem uso de PU ou bambu).
 
-```text
-HUMAN_EVIDENCE_PRESENT=YES
-GENERAL_CLINICAL_EFFICACY_DEMONSTRATED=NO
-GENERAL_LONG_TERM_SAFETY_DEMONSTRATED=NO
-```
+## A interface com o bambu, a umidade e a agenda da espuma
 
-1. **Série Cirúrgica de Fio de Sustentação Facial ([Dontos, 2005](dontos-2005-fio-lifting-biologico.md), A05):**
-   - Casuística: 15 pacientes submetidos a implante em clínica privada;
-   - Desenho: estudo de intervenção aberto, prospectivo, mas sem mascaramento, sem randomização e sem grupo controle paralelo tratado com fios padrão (polipropileno ou ácido polilático);
-   - Desfecho: redução média relatada de -2,07 em parâmetros biométricos faciais (sem especificação de unidade no texto primário);
-   - Limitações: acompanhamento curto (7 a 60 dias) e compilação na Tabela 1 restrita a 7 pacientes;
-2. **Reconstrução Orbitária ([Gurgel et al., 2011](gurgel-et-al-2011-orbital-reconstruction.md), C01):**
-   - Casuística: 2 pacientes com fratura do complexo facial;
-   - Desenho: relato de casos clínicos descritivo;
-   - Desfecho: estabilidade anatômica relatada e ausência de complicações locais aos 24 meses de seguimento;
-   - Limitações: casuística reduzida ($n=2$), ausência de grupo comparativo e ausência de dados de reabsorção ou biópsia histológica tardia.
+Para quem constrói com bambu, a pergunta decisiva não é se o PU de mamona cola partículas em prensa quente, mas como ele se comporta em contato com o colmo e sob exposição à água, ao sol e ao tempo. Aqui, as evidências mais recentes do corpus — incluindo publicações de 2024, 2025 e 2026 — impõem cautela rigorosa.
 
-**Salvaguarda Regulatório-Clínica:** O corpus demonstra **tolerância clínica local em situações cirúrgicas restritas**, mas **não sustenta alegações de eficácia clínica geral nem de segurança de longo prazo comprovada** para a população humana.
+Em compósitos particulados e ensaios exploratórios de bancada, o PU de mamona reduziu a absorção de água em relação à amostra sem resina: [Marinho et al. (2013)](marinho-pu-mamona-bambu-polimeros.md) mediram queda de 68,3% para 22,9% com 10% a 20% de PU (sem ensaios mecânicos de flexão ou tração), e [Naccache (s.d., pp. 5–10)](naccache-tratamentos-bambu-concreto.md) observou menor ganho de massa em tiras de *Dendrocalamus giganteus* recobertas com Imperveg UG 132 A em ensaio exploratório de 96 horas. Quando se avança, porém, para ensaios controlados de envelhecimento por umidade, intemperismo natural ou peças laminadas, o quadro se torna muito mais exigente:
 
----
+1. **Contraste higrotérmico no sistema bambu–PU ([Napolitano et al., 2024, pp. 4–10](napolitano-2024-paineis-sanduiche-bambu-pu-mamona-umidade.md)):** em painéis sanduíche com peles de alumínio de 0,4 mm, núcleo de anéis de *Bambusa tuldoides* e adesivo Imperveg (1:1,2) expostos a 100% de umidade relativa por 8 e 30 dias, o filme de PU ganhou propriedades (+261% no módulo compressivo e +373% na resistência, atribuídos pelos autores à trimerização de isocianato induzida pela água, sem confirmação espectroscópica), mas os anéis de bambu perderam até 78% em módulo e resistência e o painel perdeu carga máxima (de 1.994 N para 1.112 N). A mesma umidade que enrijece o polímero degrada o bambu no sistema ensaiado.
+2. **Bambu laminado colado em imersão prolongada ([Nabizadeh, 2025, pp. 59–73](usp-2025-bambu-laminado-colado-pu-mamona.md)):** na FZEA-USP, a comparação entre PU de mamona (Imperveg 1:2, prensagem a quente a 110 °C) e adesivo PVA (Titebond III, prensagem a frio) em *Dendrocalamus asper* pré-tratado com octaborato dissódico (DOT 8%) mostrou menor ângulo de contato (~12,7° vs. ~30,6°), maior penetração interfacial e MOR superior no PU (136,8 MPa em duas lâminas; 116,6 MPa em viga), mas a absorção de água em 168 horas permaneceu elevada nos dois adesivos (64,53% no PU contra 72,04% no PVA, $p = 0{,}347$). O adesivo PU melhora a colagem, mas não impermeabiliza o bambu.
+3. **Intemperismo natural e radiação ultravioleta ([Lopes Júnior et al., 2026, pp. 4–14](ciencia-florestal-2026-revestimento-pu-mamona-osb.md)):** em painéis OSB de balsa revestidos com cera de abelha ou PU de mamona sob 6 meses de exposição natural ao ar livre em Pirassununga-SP e 8 ciclos de UVB + condensação, o intemperismo natural foi mais severo que o acelerado, reduzindo o MOE longitudinal em todos os grupos e provocando forte amarelecimento e avermelhamento no revestimento de PU sob UV (aumento de cerca de 140% no índice $b^*$, de 18,02 para 42,35–43,91), mantendo a classificação restrita à EN 300 Tipo 1 (uso interno seco).
 
-## 6. Rastreabilidade Institucional, Poliquil e Transferência Tecnológica
+A mesma disciplina separa a **agenda autoral da espuma expansiva de PU vegetal no interior do colmo natural de bambu** ([Tese autoral, 2026](TESE_AUTORAL_ESPUMA_NO_COLMO_20261216.md)) do que a literatura efetivamente testou. Dois artigos frequentemente aproximados desse tema não usam espuma vegetal de mamona: [Wei et al. (2022, pp. 2–15)](wei-et-al-2022-tubos-bambu-espuma-pu.md) preencheram tubos engenheirados de lâminas de bambu moso e epóxi com espuma rígida de PU convencional (31,5 kg/m³), ganhando carga última (+2,5% a +40,8%) ao custo de ruptura mais frágil; e [Mohd Radzi Ali et al. (2026, pp. 5770–5780)](mohd-radzi-ali-et-al-2026-bamboo-fibre-polyurethane-foam.md) incorporaram fibras curtas de bambu a espuma comercial sem declaração de origem vegetal, registrando queda de 47,2% na resistência à compressão e inconsistências severas de unidades. Já [Chen & Tai (2018, pp. 3–10)](chen-tai-2018-castor-oil-polyurethane-bamboo-charcoal.md) formularam espumas e compósitos de óleo de mamona com PMDI e carvão de bambu prensados a quente (60% de resina), condição distante do preenchimento *in situ* de colmos naturais. Em acústica, [Pereira (2020, pp. 66–79)](ficha-pibit-lucas-aciole-painel-acustico.md) mediu coeficiente de redução de ruído (NRC) de apenas 0,21–0,25 para a espuma isolada MAMONEX RD70, abaixo das mantas de fibras vegetais puras (0,35–0,67).
 
-A governança do acervo documenta com precisão o trânsito institucional e os vínculos comerciais do biopolímero:
+Por fim, o desempenho ao fogo e as fichas de fabricante permanecem estritamente delimitados: o [Certificado LCP10-000227 (2010, pp. 2–4)](certificado-ul94-imperveg-2010.md) atribui classificação **UL 94 V-2** (com gotejamento que inflamou o algodão em 5 de 5 corpos de prova) exclusivamente à amostra isolada ensaiada, sem validade para compósitos bambu–PU ou normas prediais de incêndio; e as fichas comerciais [IMPERVEG UG 132 A](ficha-tecnica-imperveg-ug132a.md) e [MAMONEX RD70](ficha-tecnica-mamonex-rd70.md) registram declarações de fabricante, não validações científicas independentes.
 
-```text
-POLIQUIL_EXPLICIT_MENTION=A09_ONLY
-BRAZIL_TO_KRYPTONITE_TECH_TRANSFER=NOT_DEMONSTRATED
-```
+## A cadeia da mamona e o limite da soberania
 
-1. **Inserção da Poliquil Araraquara:**  
-   A empresa **Poliquil Araraquara Polímeros Químicos Ltda.** e seus dirigentes (Antonio Carlos e Marcos Vianna) figuram explicitamente **apenas em A09** ([Kubrusly et al., 2012](kubrusly-et-al-2012-coracoes-artificiais.md), p. 394), como responsáveis pela fabricação e doação dos implantes de poliuretana vegetal. Não há no acervo contratos de licenciamento, cessão de direitos ou patentes comerciais vinculando a USP à Poliquil;
-2. **Linhagem Kryptonite (A10 e A12):**  
-   O cimento *Kryptonite Bone Cement* obteve liberação regulatória pré-mercado no FDA em 2009 ([K091382](fda-k091382-kryptonite.md)) e patente no USPTO em 2012 ([US 8,338,498 B2](patente-us-8338498-kryptonite.md)), ambas de titularidade exclusiva da empresa norte-americana Doctors Research Group, Inc.
-3. **Bloqueio de Ilusão Genealógica:**  
-   Embora a rota química tripartite de Kryptonite (poliol de mamona + isocianato + carga de carbonato de cálcio) seja estruturalmente análoga à família de poliuretanas desenvolvida no Brasil, e a patente cite pesquisas da USP (Pereira-Júnior et al., 2007) em suas referências, **a transferência de tecnologia do Brasil para a Doctors Research Group NÃO ESTÁ DEMONSTRADA documentalmente** (`BRAZIL_TO_KRYPTONITE_TECH_TRANSFER=NOT_DEMONSTRATED`). O acervo rejeita qualquer construção narrativa que estabeleça uma linhagem contratual sem amparo em fontes primárias.
+Um exame de soberania tecnológica que se detém na bancada omite metade do problema. O poliuretano de mamona depende de uma cadeia agrícola que compete por óleo com graxas de lítio, lubrificantes, tintas, poliamida 11 e biodiesel, e carrega o peso econômico de uma torta proteica tóxica — contendo 6% a 9% de ricina e 3% a 6% do alérgeno CB-1A — cuja destoxificação ainda não se mostrou economicamente viável em escala comercial ([Cangemi, Santos & Claro Neto, 2010, pp. 5–7](cangemi-santos-claro-neto-2010-revolucao-verde-mamona.md); ver apêndice completo na frente [Mamona e Agroenergia](../mamona-agroenergia/CAPITULO_MAMONA_GRAXAS_COMBUSTIVEL_RICINA_20261216.md)).
 
----
+O Brasil liderou a produção mundial de mamona nas décadas de 1960 e 1970 (alcançando 60% em 1972 e 573 mil toneladas em 1974), mas recuou hoje para cerca de 2% da oferta global (43,6 mil toneladas em 2025, concentradas em 94,4% na Bahia), enquanto a Índia responde por cerca de 90%. Mais decisivo ainda: desde 2024 o Brasil tornou-se importador líquido de óleo de mamona, comprando majoritariamente óleo indiano (94% a 99% do volume importado). Na leitura autoral deste texto, o dado desloca o discurso fácil: se a resina é formulada no país mas o óleo vem de fora, a soberania está parcialmente na formulação industrial, não na cadeia inteira.
 
-# PARTE II — Vertente de Materiais Lignocelulósicos, Painéis e Construção Civil
+## O que estas obras não autorizam afirmar
 
-## 7. Matriz e Compósitos Lignocelulósicos
+O conjunto documental revisado não autoriza cinco afirmações que circulam com frequência em textos promocionais ou resumos apressados:
 
-A literatura de engenharia de materiais da gaveta reúne investigações sobre a utilização do poliuretano vegetal como matriz e adesivo estrutural:
+- Não autoriza afirmar que o PU de mamona seja «biocompatível» ou «osteointegrável» em termos absolutos: a tolerância depende de formulação, carga mineral, forma e sítio, e o único modelo de grande animal sob carga mostrou cápsula fibrosa persistente sem osteointegração ([Ignácio et al., 2002](ignacio-et-al-2002-falha-ossea-caes.md)).
+- Não autoriza afirmar eficácia clínica geral ou segurança humana de longo prazo: a base clínica soma apenas 15 pacientes em série aberta de curto prazo e 2 relatos de caso ([Dontos, 2005](dontos-2005-fio-lifting-biologico.md); [Gurgel et al., 2011](gurgel-et-al-2011-orbital-reconstruction.md)).
+- Não autoriza afirmar que o PU de mamona impermeabilize ou proteja colmos naturais de bambu em serviço externo prolongado: os ensaios disponíveis mostram perda de rigidez e amarelecimento sob 6 meses de exposição natural em OSB ([Lopes Júnior et al., 2026](ciencia-florestal-2026-revestimento-pu-mamona-osb.md)), alta absorção de água em bambu laminado colado ([Nabizadeh, 2025](usp-2025-bambu-laminado-colado-pu-mamona.md)) e degradação severa dos anéis de bambu a 100% RH mesmo quando o polímero enrijece ([Napolitano et al., 2024](napolitano-2024-paineis-sanduiche-bambu-pu-mamona-umidade.md)).
+- Não autoriza afirmar neutralização de preservantes tóxicos (CCB/CCA), incombustibilidade estrutural (UL 94 V-2 é gotejante e restrito à amostra isolada) ou biodegradação rápida comprovada em campo.
+- Não autoriza afirmar transferência contratual de tecnologia entre a USP e o cimento Kryptonite, nem autossuficiência brasileira na cadeia da mamona.
 
-### 7.1. Caracterização de Matriz e Aditivos
-- **[Medeiros (2023)](medeiros-2023-compositos-pu-quitosana.md):** estabilidade térmica até ~170 °C em poliuretano puro e ~200 °C em compósitos com quitosana;
-- **[Costa (2022)](costa-2022-propriedades-eletricas-pu-mamona.md):** caracterização elétrica e dielétrica da matriz PUR pura e compósitos trifásicos com PZT e nanotubos de carbono, orientada a sensores estruturais de saúde;
-- **[Vianna (1997)](vianna-1997-pu-mamona-tracao.md):** comportamento em tração de elastômeros de mamona fornecidos pelo grupo de São Carlos (`329L`/`Q160`, 1:2) para soquetes ortopédicos, evidenciando que a resina pura exibe alta elasticidade e menor resistência que matrizes reforçadas por malha;
-- **[Cangemi, Santos & Claro Neto (2010)](cangemi-santos-claro-neto-2010-revolucao-verde-mamona.md):** síntese química e institucional da linha do IQSC-USP São Carlos (marco de 1984, composição de 84–91% de ácido ricinoléico, kits Poliquil/FDA 2003 e toxicologia da torta com 6–9% de ricina);
-- **[Rocha et al. (2013)](rocha-et-al-2013-pu-mamona-materiais-energeticos.md):** síntese no ITA de *binders* de PU modificados com óleo de mamona para materiais energéticos, reduzindo a $T_g$ de ~+44 °C para −33,5 °C (`BOMW`), em escala de bancada (sem ensaio mecânico ou balístico).
+Permanecem como lacunas nomeadas para pesquisa futura: exposição plurianual ao ar livre de colmos naturais revestidos ou preenchidos; comparação em unidade funcional e custo com adesivos e revestimentos convencionais; certificação normativa em laboratório acreditado; ensaio de reação e resistência ao fogo do componente bambu–PU; medição de emissões de compostos orgânicos voláteis (COVs), isocianatos livres e ciclo de vida; e protocolo único que isole as variáveis entre modelos animais.
 
-### 7.2. Painéis Aglomerados e OSB
-- **[Barbirato et al. (2022)](barbirato-2022-osb-bambu-pu.md):** painéis OSB de *Dendrocalamus asper* aglomerados com resina de mamona (teor ótimo de 12%), atendendo ao tipo 1 da EN 300 e propriedades mecânicas compatíveis com uso estrutural;
-- **[Carvalho (2023)](carvalho-2023-paineis-casca-mamona-pu.md):** painéis de casca de mamona com adesivo de PU; apenas adesão interna e inchamento atenderam aos requisitos da NBR 14810;
-- **[Cazella (2022)](cazella-2022-paineis-pinus-pet-pu.md) e [Silva Neto (2026)](silvaneto-2026-paineis-pinus-pet-pu.md):** painéis de partículas de Pinus associadas a PET reciclado aglutinados com PU de mamona, evidenciando redução de inchamento e ganho mecânico com prensagem a 100 °C;
-- **[Oliveira (2019)](oliveira-2019-paineis-eucalipto-couro-pu.md):** painéis de eucalipto e resíduos de couro com resina de mamona atendendo a requisitos experimentais de P4 da NBR 14810/2013 em condições secas.
-- **[José & Beraldo (2010)](jose-beraldo-2010-bambusa-vulgaris-pu-ricino.md):** painéis de partículas de *Bambusa vulgaris* com PU bicomponente de óleo de rícino em 5%, 10% e 15%; 10% e 15% estatisticamente equivalentes e superiores a 5% (densidade 690,67 kg/m³; MOR 10,65 MPa; compressão 6,39 MPa; inchamento 24 h 9,04%; absorção 24 h 57,58%), mas **não atingiram os valores mínimos da NBR 14810** — conclusão dos autores: uso restrito a mobiliário e ambientes protegidos da intempérie;
-- **[Zaia et al. (2015)](zaia-et-al-2015-paineis-particulas-bambu-pu-mamona.md):** painéis de partículas de resíduos de *Dendrocalamus giganteus* (~900 kg/m³, 15% PU de mamona) com MOR de 38 MPa e MOE de 5.855 MPa; quando reforçados com lâminas externas unidirecionais de bambu, atingem MOR de 137–150 MPa e MOE de 14.551–15.804 MPa, porém sem ensaios de inchamento ou absorção de água no artigo;
-- **[Bertolini (2011)](bertolini-2011-paineis-pinus-ccb-pu-mamona.md) e [Bertolini et al. (2014)](bertolini-et-al-2014-paineis-pinus-cca-pu-mamona.md):** painéis de *Pinus* sp. tratado com preservantes CCB ou CCA e aglomerados com PU de mamona (8%–15%), com bom desempenho mecânico em bancada; conforme limite acatado do handoff PR #480, o PU vegetal **não neutraliza** preservantes CCB/CCA e nenhum dos dois trabalhos executou ensaio de lixiviação de metais pesados;
-- **[Lopes Júnior et al. (2026)](ciencia-florestal-2026-revestimento-pu-mamona-osb.md):** painéis OSB de balsa residual com 13% de PU de mamona revestidos com cera de abelha ou PU de mamona sob envelhecimento natural (6 meses ao ar livre, Pirassununga-SP) e acelerado (UVB + condensação): o envelhecimento natural reduziu o MOE longitudinal em todos os grupos e o revestimento de PU sofreu intenso amarelecimento ($b^*$ ~+140%) e avermelhamento sob radiação UV, restringindo o enquadramento à EN 300 Tipo 1 (uso interno seco).
+## Encerramento: uma regra de escolha, não um veredito
 
-### 7.3. Interface Bambu–PU e Acústica
-- **[Marinho et al. (2013)](marinho-pu-mamona-bambu-polimeros.md):** partículas de bambu em matriz de PU com redução de absorção de água, mas sem avaliação de resistência mecânica à flexão ou tração;
-- **[Napolitano et al. (2024)](napolitano-2024-paineis-sanduiche-bambu-pu-mamona-umidade.md):** painéis sanduíche de pele de alumínio (0,4 mm), núcleo de anéis de *Bambusa tuldoides* e adesivo de PU de mamona (Imperveg, A:B 1:1,2) expostos em câmara a 100 % RH por 8 e 30 dias: o **PU ganha** (módulo compressivo +261 % e resistência +373 % em 30 dias; tração +38,5 % de módulo, sem mudança de resistência), enquanto os **anéis de bambu perdem** (até 78 % em módulo e resistência) e o painel perde carga; mecanismo atribuído pelos autores à trimerização do isocianato induzida pela água; o efeito é do polímero e do painel de alumínio, não de colmo natural revestido;
-- **[Nabizadeh (2025)](usp-2025-bambu-laminado-colado-pu-mamona.md):** bambu laminado colado (*Dendrocalamus asper*, pré-tratado com DOT 8%) com PU de mamona (Imperveg 1:2, prensagem a quente 110 °C) versus PVA (Titebond III, prensagem a frio): o PU apresentou menor ângulo de contato (~12,7° vs. ~30,6°), maior penetração interfacial e MOR superior (136,8 MPa em 2 lâminas; 116,6 MPa em viga), mas a absorção de água em 168 h permaneceu elevada nos dois adesivos (64,53% no PU vs. 72,04% no PVA, $p = 0{,}347$), reforçando que o adesivo PU não impermeabiliza o bambu;
-- **[Wei et al. (2022)](wei-et-al-2022-tubos-bambu-espuma-pu.md) e [Mohd Radzi Ali et al. (2026)](mohd-radzi-ali-et-al-2026-bamboo-fibre-polyurethane-foam.md):** estudos com espuma rígida de PU convencional (sem declaração de origem vegetal/mamona nos PDFs), demarcados para impedir extrapolação indevida à espuma de PU de mamona em colmo natural;
-- **[Chen & Tai (2018)](chen-tai-2018-castor-oil-polyurethane-bamboo-charcoal.md):** espumas e compósitos de baixa densidade com óleo de mamona, PMDI e carvão de bambu (60% de resina, prensagem a quente a 100 °C), sem equivalência com colmo natural nem espuma *in situ*;
-- **[Pereira (2020)](ficha-pibit-lucas-aciole-painel-acustico.md):** relatório PIBITI em que a espuma isolada MAMONEX RD70 obteve NRC 0,21–0,25, inferior às mantas de fibras vegetais puras (0,35–0,67).
+Quem chega ao fim deste percurso talvez espere um veredito simples — se o poliuretano de mamona «funciona» ou «não funciona». A resposta honesta é que a pergunta genérica é mal posta. O que o conjunto oferece é uma regra prática de escolha: empregar o poliuretano de mamona onde ele demonstrou desempenho medido (matriz bem caracterizada de bancada, adesivo sem formaldeído para painéis de uso interno seco, biomaterial de tolerância local em sítios de baixa carga) e exigir ensaio próprio, em condições reais de uso, para tudo o que ele ainda não demonstrou (intemperismo prolongado no bambu, preenchimento estrutural de colmos com espuma vegetal, desempenho ao fogo do componente, lixiviação de resíduos preservados e viabilidade industrial de escala). Ciência útil não troca entusiasmo por cinismo; separa o chão firme do terreno ainda não pisado.
 
----
+## Bibliografia
 
-# PARTE III — Síntese Crítica, Controvérsias e Governança
+### Obras científicas, acadêmicas, patentárias e regulatórias fichadas
 
-## 8. Balanço de Evidências: Convergências e Limitações
+[1] ARAUJO, Luis Carlos Ribeiro de. **Caracterização química, térmica e mecânica de poliuretanas elastoméricas baseadas em materiais oleoquímicos**. 1992. 125 f. Dissertação (Mestrado) – Instituto de Física e Química de São Carlos, Universidade de São Paulo, São Carlos, 1992. [Ficha de leitura](araujo-1992-pu-oleoquimicos.md).
 
-### Convergências Demonstradas
-1. **Biocompatibilidade Tecidual Local:** ausência de toxicidade aguda severa, necrose extensa ou rejeição supurativa em todos os modelos animais (camundongos, ratos, cobaias, coelhos e cães);
-2. **Potencial de Aposição Óssea em Pequenos Animais:** aposição de matriz óssea mineralizada e expressão positiva de marcadores fisiológicos (MMP-2) em leitos ósseos sem solicitação mecânica de grande porte;
-3. **Versatilidade de Formulação:** capacidade de conformação em resinas fluidas, elastômeros, espumas rígidas, membranas e compósitos com partículas inorgânicas ou lignocelulósicas.
+[2] BARBIRATO, Guilherme Henrique Ament et al. Optimization of castor oil polyurethane resin content of OSB panel made of *Dendrocalamus asper* bamboo. **Ciência Florestal**, Santa Maria, 2022. [Ficha de leitura](barbirato-2022-osb-bambu-pu.md).
 
-### Limitações e Bloqueios Epistêmicos
-1. **Ausência de Osteointegração sob Carga:** persistência de interface fibrosa e ausência de união óssea estrutural em modelo canino aos 12 meses ([Ignácio et al. 2002](ignacio-et-al-2002-falha-ossea-caes.md));
-2. **Carência de Ensaios Clínicos Robustos:** ausência de ensaios clínicos controlados, randomizados e cegados em seres humanos;
-3. **Bloqueio de Flamabilidade e Desempenho ao Fogo:** o certificado UL 94 V-2 ([LCP100267](certificado-ul94-imperveg-2010.md)) restringe-se à amostra avaliada e não se estende a compósitos bambu–PU ou derivados estruturais;
-4. **Falta de Padronização Analítica:** grande parte dos trabalhos antigos não especifica proporções estequiométricas, pureza de reagentes ou teores exatos de aditivos.
-5. **Durabilidade em Intempérie Insuficiente e Desempenho Misto sob Umidade/UV:** os ensaios de envelhecimento disponíveis no corpus mostram resultados cautelosos e não autorizam alegar impermeabilização ou proteção de longo prazo do bambu ao ar livre. Em câmara de 100 % RH por 8–30 dias (Napolitano et al. 2024), o filme de PU ganhou rigidez e resistência enquanto os anéis de bambu perderam até 78 % e o painel perdeu carga. Em 6 meses de exposição natural ao ar livre sobre OSB (Lopes Júnior et al. 2026), o envelhecimento natural reduziu o MOE longitudinal em todos os tratamentos e o revestimento de PU de mamona sofreu intenso amarelecimento sob radiação UV ($b^*$ ~+140 %), mantendo enquadramento apenas para uso interno seco (EN 300 Tipo 1). Em bambu laminado colado (Nabizadeh 2025) e painéis de partículas (José & Beraldo 2010), a absorção de água permaneceu alta (64,5 % em 168 h e 57,6–79,1 % em 24 h, respectivamente). Não há ensaio de longa duração em colmo natural revestido sob sol, chuva e ciclagem.
-6. **Conformidade Normativa Parcial:** as leituras normativas são dos autores, em condições de bancada; Carvalho (2023) e José & Beraldo (2010) registraram explicitamente que os painéis não atenderam à NBR 14810, e nenhuma obra do corpus tem verificação por laboratório acreditado.
+[3] BERTOLINI, Marília da Silva. **Emprego de resíduos de *Pinus* sp. tratado com preservante CCB na produção de chapas de partículas homogêneas utilizando resina poliuretana à base de mamona**. 2011. 128 f. Dissertação (Mestrado) – EESC/IFSC/IQSC, Universidade de São Paulo, São Carlos, 2011. [Ficha de leitura](bertolini-2011-paineis-pinus-ccb-pu-mamona.md).
 
----
+[4] BERTOLINI, Marília Silva; NASCIMENTO, Maria Fátima; CHRISTOFORO, André Luis; LAHR, Francisco Antonio Rocco. Painéis de partículas provenientes de rejeitos de *Pinus* sp. tratado com preservante CCA e resina derivada de biomassa. **Revista Árvore**, Viçosa, v. 38, n. 2, p. 339-346, 2014. [Ficha de leitura](bertolini-et-al-2014-paineis-pinus-cca-pu-mamona.md).
 
-## 9. Referências das Fichas e Documentos Analisados
+[5] CANGEMI, José Marcelo; SANTOS, Antonia Marli dos; CLARO NETO, Salvador. A Revolução Verde da Mamona. **Química Nova na Escola**, São Paulo, v. 32, n. 1, p. 3-8, fev. 2010. [Ficha de leitura](cangemi-santos-claro-neto-2010-revolucao-verde-mamona.md).
 
-### Frente PU-VEGETAL
-- [A01 — Araujo (1992): Matrizes oleoquímicas puras](araujo-1992-pu-oleoquimicos.md)
-- [A05 — Dontos (2005): Fio de sustentação facial em animais e humanos](dontos-2005-fio-lifting-biologico.md)
-- [A06 — Frascino & Braile (2003): Cranioplastia experimental em coelhos](frascino-braile-2003-cranioplastia.md)
-- [A07 — Saran (2011): Fenômenos de osteogênese em coelhos](saran-2011-osteogenese.md)
-- [A08 — Saran et al. (2014): Expressão de MMP-2 e reparo ósseo](saran-et-al-2014-mmp2.md)
-- [A09 — Kubrusly et al. (2012): Biocompatibilidade retroperitoneal vs. titânio](kubrusly-et-al-2012-coracoes-artificiais.md)
-- [A10 — FDA K091382 (2009): Liberação 510(k) de cimento ósseo Kryptonite](fda-k091382-kryptonite.md)
-- [A12 — Patente US 8,338,498 B2 (2012): Preenchedor ósseo tripartite Kryptonite](patente-us-8338498-kryptonite.md)
-- [B06 — Teixeira & Ramalho (1999): Reparo mandibular com carbonato de cálcio](teixeira-ramalho-1999-mandibula-caco3.md)
-- [B07 — Teixeira, Kuramae & Ramalho (1999): Reparo mandibular sem carbonato de cálcio](teixeira-kuramae-ramalho-1999-mandibula-sem-caco3.md)
-- [B08 — Ignácio et al. (2002): Falha óssea em cães e limite de osteointegração](ignacio-et-al-2002-falha-ossea-caes.md)
-- [C01 — Gurgel et al. (2011): Reconstrução de assoalho de órbita em humanos](gurgel-et-al-2011-orbital-reconstruction.md)
-- *B04-X01 — Yoshioka (2000): Tese Doutorado EESC/IFSC/IQSC-USP (PADCT Proc. 62.0228/91-1)*
-- *B04-X02 — Cancian et al. (1992): Artigo Rev. Odontol. UNESP (PADCT-2 Proc. 620228/91-1)*
+[6] CARVALHO, Eduardo Junio Menezes. **Produção e caracterização de painéis particulados de casca de mamona com resina poliuretana à base de óleo de mamona**. 2023. 74 f. Trabalho acadêmico, 2023. [Ficha de leitura](carvalho-2023-paineis-casca-mamona-pu.md).
 
-### Frente Lignocelulósica e Construção Civil
-- [Barbirato et al. (2022) — OSB de bambu D. asper com resina PU de mamona](barbirato-2022-osb-bambu-pu.md)
-- [Carvalho (2023) — Painéis de casca de mamona e PU](carvalho-2023-paineis-casca-mamona-pu.md)
-- [Cazella (2022) — Painéis de Pinus e PET com PU](cazella-2022-paineis-pinus-pet-pu.md)
-- [Certificado LCP10-000227 — Flamabilidade UL 94 V (2010)](certificado-ul94-imperveg-2010.md)
-- [Costa (2022) — Propriedades elétricas, dielétricas e piezoelétricas da matriz](costa-2022-propriedades-eletricas-pu-mamona.md)
-- [Dias (2024) — Absorção de água de fibras e compósitos de PU](dias-2024-absorcao-fibras-compostos.md)
-- [IMPERVEG UG 132 A — Ficha documental de produto](ficha-tecnica-imperveg-ug132a.md)
-- [José & Beraldo (2010) — Painéis de partículas de Bambusa vulgaris com PU de óleo de rícino](jose-beraldo-2010-bambusa-vulgaris-pu-ricino.md)
-- [Kamaruddin et al. (2022) — Tratamento alcalino de fibras (referência metodológica)](kamaruddin-et-al-2022-tratamento-alcalino-capim-limao.md)
-- [Leithold Neto (2015) — Biodegradação de bioespumas](leithold-2015-biodegradacao-bioespumas.md)
-- [Lopes (2020) — Compósito de bagaço de cana e PU](lopes-2020-composto-bagaco-cana.md)
-- [Lopes (2020) — Compósito de resíduos de bambu comparado ao OSB](lopes-2020-osb-residuos-bambu.md)
-- [MAMONEX RD70 — Ficha documental de produto](ficha-tecnica-mamonex-rd70.md)
-- [Marinho et al. (2013) — Compósito de PU de mamona com partículas de bambu](marinho-pu-mamona-bambu-polimeros.md)
-- [Medeiros (2023) — Compósitos de PU de mamona e quitosana](medeiros-2023-compositos-pu-quitosana.md)
-- [Melo (2023) — Compósito de reparo de madeira](melo-2023-composto-reparo-madeira.md)
-- [Napolitano et al. (2024) — Painéis sanduíche de alumínio e anéis de Bambusa tuldoides com PU de mamona sob envelhecimento por umidade](napolitano-2024-paineis-sanduiche-bambu-pu-mamona-umidade.md)
-- [Naccache (s.d.) — Tratamentos do bambu como reforço em concreto](naccache-tratamentos-bambu-concreto.md)
-- [Oliveira (2019) — Painéis de eucalipto e couro com PU](oliveira-2019-paineis-eucalipto-couro-pu.md)
-- [Pereira (2020) — Painel acústico de materiais vegetais (PIBITI UniCEUB)](ficha-pibit-lucas-aciole-painel-acustico.md)
-- [Silva (1996) — Resina PU de mamona na construção civil](silva-1996-resina-pu-mamona-construcao.md)
-- [Silva Neto (2026) — Temperatura de prensagem em painéis de Pinus e PET](silvaneto-2026-paineis-pinus-pet-pu.md)
-- [Vianna (1997) — Tração da PU de mamona](vianna-1997-pu-mamona-tracao.md)
-- [Wei et al. (2022) — Tubos de bambu preenchidos com espuma de PU](wei-et-al-2022-tubos-bambu-espuma-pu.md)
-- [Chen & Tai (2018) — Compósito de baixa densidade de PU de mamona e carvão de bambu](chen-tai-2018-castor-oil-polyurethane-bamboo-charcoal.md)
-- [Mohd Radzi Ali et al. (2026) — Espuma de PU reforçada com fibra de bambu](mohd-radzi-ali-et-al-2026-bamboo-fibre-polyurethane-foam.md)
-- [Cangemi, Santos & Claro Neto (2010) — A Revolução Verde da Mamona](cangemi-santos-claro-neto-2010-revolucao-verde-mamona.md)
-- [Rocha et al. (2013) — Poliuretanos modificados por óleo de mamona para materiais energéticos](rocha-et-al-2013-pu-mamona-materiais-energeticos.md)
-- [Bertolini (2011) — Painéis de Pinus tratado com CCB e PU de mamona](bertolini-2011-paineis-pinus-ccb-pu-mamona.md)
-- [Bertolini et al. (2014) — Painéis de Pinus tratado com CCA e PU de mamona](bertolini-et-al-2014-paineis-pinus-cca-pu-mamona.md)
-- [Zaia et al. (2015) — Painéis de partículas e lâminas de bambu com PU de mamona](zaia-et-al-2015-paineis-particulas-bambu-pu-mamona.md)
-- [Nabizadeh (2025) — Bambu laminado colado (*Dendrocalamus asper*) com PVA e PU de mamona](usp-2025-bambu-laminado-colado-pu-mamona.md)
-- [Lopes Júnior et al. (2026) — Revestimentos de cera de abelha e PU de mamona em OSB](ciencia-florestal-2026-revestimento-pu-mamona-osb.md)
+[7] CAZELLA, Pedro Henrique Silva. **Painéis de partículas de *Pinus* e PET reciclado com adesivo poliuretano derivado de óleo de mamona**. 2022. 107 f. Dissertação (Mestrado) – Universidade Estadual Paulista, Ilha Solteira, 2022. [Ficha de leitura](cazella-2022-paineis-pinus-pet-pu.md).
+
+[8] CHEN, Yi-Chun; TAI, Wei. Castor Oil-Based Polyurethane Resin for Low-Density Composites with Bamboo Charcoal. **Polymers**, v. 10, n. 10, 1100, 2018. DOI: 10.3390/polym10101100. [Ficha de leitura](chen-tai-2018-castor-oil-polyurethane-bamboo-charcoal.md).
+
+[9] COSTA, Leonardo Henrique da. **Propriedades elétricas, dielétricas e piezoelétricas de poliuretana de mamona e compósitos trifásicos**. 2022. 88 f. Dissertação (Mestrado), 2022. [Ficha de leitura](costa-2022-propriedades-eletricas-pu-mamona.md).
+
+[10] DESLAURIERS, R. et al. **Polymeric bone defect filler**. Patente US 8,338,498 B2. Titular: Doctors Research Group, Inc. Concedida em 25 dez. 2012. [Ficha de leitura](patente-us-8338498-kryptonite.md).
+
+[11] DIAS, Bernardo Zandomenico. **Absorção de água de fibras vegetais brasileiras e compósitos com resina poliuretana derivada de óleo de mamona**. 2024. 145 f. Trabalho acadêmico, 2024. [Ficha de leitura](dias-2024-absorcao-fibras-compostos.md).
+
+[12] DONTOS, C. A. **«Fio lifting biológico» (fio serrilhado de poliuretana do óleo de mamona): avaliação de sua biocompatibilidade e eficácia no rejuvenescimento facial**. 2005. 92 f. Dissertação (Mestrado) – EESC/FMRP/IQSC, Universidade de São Paulo, São Carlos, 2005. [Ficha de leitura](dontos-2005-fio-lifting-biologico.md).
+
+[13] FOOD AND DRUG ADMINISTRATION (FDA). **510(k) Summary K091382: Kryptonite Bone Cement**. Doctors Research Group, Inc., 2009. [Ficha de leitura](fda-k091382-kryptonite.md).
+
+[14] FRASCINO, L. F.; BRAILE, D. M. Implante de resina poliuretana vegetal em cranioplastia: estudo experimental em coelhos. **Revista da Sociedade Brasileira de Cirurgia Plástica**, 2003. [Ficha de leitura](frascino-braile-2003-cranioplastia.md).
+
+[15] GURGEL, J. D. et al. *Ricinus communis* membrane for orbital reconstruction. **Brazilian Journal of Otorhinolaryngology**, 2011. [Ficha de leitura](gurgel-et-al-2011-orbital-reconstruction.md).
+
+[16] IGNÁCIO, H.; MAZZER, N.; BARBIERI, C. H.; CHIERICE, G. O. Utilização da poliuretana da mamona nas formas compacta e porosa no preenchimento de falha óssea: estudo experimental em cães. **Revista Brasileira de Ortopedia**, 2002. [Ficha de leitura](ignacio-et-al-2002-falha-ossea-caes.md).
+
+[17] JOSÉ, J. F.; BERALDO, A. L. Painéis de partículas de *Bambusa vulgaris* aglomerados com resina poliuretana à base de óleo de rícino. 2010. [Ficha de leitura](jose-beraldo-2010-bambusa-vulgaris-pu-ricino.md).
+
+[18] KAMARUDDIN, Z. H. et al. Alkali treatment of lemongrass fibers in starch/wax biocomposites (referência metodológica para tratamento de fibras). 2022. [Ficha de leitura](kamaruddin-et-al-2022-tratamento-alcalino-capim-limao.md).
+
+[19] KUBRUSLY, L. F. et al. Biocompatibilidade da poliuretana derivada do óleo de mamona em comparação ao titânio cirúrgico grau 2 no espaço retroperitoneal de cobaias. 2012. [Ficha de leitura](kubrusly-et-al-2012-coracoes-artificiais.md).
+
+[20] LEITHOLD NETO, J. **Materiais utilizados para proteção de equipamentos sensíveis: a importância da biodegradação em solo simulado**. 2015. 55 f. Trabalho de Conclusão de Curso (Química Tecnológica) – Universidade Tecnológica Federal do Paraná, Curitiba, 2015. [Ficha de leitura](leithold-2015-biodegradacao-bioespumas.md).
+
+[21] LOPES, Mariana. **Compósito de resíduos fibrosos de bambu e poliuretano vegetal comparado ao OSB comercial**. 2020. 96 f. Dissertação (Mestrado) – Universidade Estadual do Norte Fluminense, Campos dos Goytacazes, 2020. [Ficha de leitura](lopes-2020-osb-residuos-bambu.md).
+
+[22] LOPES, Shara Carvalho. **Desenvolvimento de compósito de baixa densidade com bagaço de cana-de-açúcar e resina poliuretana derivada de óleo de mamona**. 2020. 106 f. Dissertação (Mestrado), 2020. [Ficha de leitura](lopes-2020-composto-bagaco-cana.md).
+
+[23] LOPES JÚNIOR, Wanley Eduardo; CABRAL, Matheus Roberto; BARBIRATO, Guilherme; DURAN, Afonso José Felício Peres; PAVESI, Mariana; FIORELLI, Juliano. Assessment of beeswax and castor oil-based polyurethane coatings on the durability and color stability of waste wood OSBs. **Ciência Florestal**, Santa Maria, v. 36, e88003, p. 1-19, 2026. DOI: 10.5902/1980509888003. [Ficha de leitura](ciencia-florestal-2026-revestimento-pu-mamona-osb.md).
+
+[24] MARINHO, N. P. et al. Caracterização física e térmica de compósito de poliuretano derivado de óleo de mamona associado com partículas de bambu. **Polímeros: Ciência e Tecnologia**, 2013. [Ficha de leitura](marinho-pu-mamona-bambu-polimeros.md).
+
+[25] MEDEIROS, E. **Compósitos de poliuretana derivada de óleo de mamona e quitosana**. 2023. 213 f. Tese/Dissertação, 2023. [Ficha de leitura](medeiros-2023-compositos-pu-quitosana.md).
+
+[26] MELO, Ithalo Amorim de. **Análise de material compósito para reparação e tratamento de fendas em madeira de eucalipto reflorestado em Alagoas**. 2023. 114 f. Dissertação (Mestrado), 2023. [Ficha de leitura](melo-2023-composto-reparo-madeira.md).
+
+[27] MOHD RADZI ALI et al. Bamboo fibre-reinforced polyurethane foam composites. **BioResources**, p. 5768-5784, 2026. [Ficha de leitura](mohd-radzi-ali-et-al-2026-bamboo-fibre-polyurethane-foam.md).
+
+[28] NABIZADEH, Mostafa. **Assessment of glued laminated bamboo (*Dendrocalamus asper*) using polyvinyl acetate and castor oil-based polyurethane resins for sustainable construction**. 2025. 84 f. Dissertação (Mestrado) – Faculdade de Zootecnia e Engenharia de Alimentos, Universidade de São Paulo, Pirassununga, 2025. DOI: 10.11606/d.74.2025.tde-03092026-115157. [Ficha de leitura](usp-2025-bambu-laminado-colado-pu-mamona.md).
+
+[29] NACCACHE, Anna Carolina Aiex. **Tratamentos impermeabilizantes do bambu para uso como reforço em concreto**. Rio de Janeiro: PUC-Rio, [s. d.]. 13 p. [Ficha de leitura](naccache-tratamentos-bambu-concreto.md).
+
+[30] NAPOLITANO, Flávio et al. Moisture ageing effects on the mechanical performance of eco-friendly sandwich panels made of aluminium skins, bamboo ring core and bio-based adhesives. **Advances in Bamboo Science**, v. 9, 100115, 2024. DOI: 10.1016/j.bamboo.2024.100115. [Ficha de leitura](napolitano-2024-paineis-sanduiche-bambu-pu-mamona-umidade.md).
+
+[31] OLIVEIRA, R. C. **Painéis particulados de eucalipto e resíduos de couro com adesivo poliuretano à base de óleo de mamona**. 2019. 78 f. Dissertação (Mestrado) – Universidade Estadual Paulista, Ilha Solteira, 2019. [Ficha de leitura](oliveira-2019-paineis-eucalipto-couro-pu.md).
+
+[32] PEREIRA, Lucas Aciole. **Materiais vegetais para painel acústico (PIBITI UniCEUB)**. 2020. 83 f. Relatório de Iniciação Tecnológica, Brasília, 2020. [Ficha de leitura](ficha-pibit-lucas-aciole-painel-acustico.md).
+
+[33] ROCHA, Roberta Jachura; LIMA, José Eduardo Salgueiro; GOMES, Susane Ribeiro; IHA, Koshun; ROCCO, José Atílio Fritz Fidel. Síntese de poliuretanos modificados por óleo de mamona empregados em materiais energéticos. **Química Nova**, São Paulo, v. 36, n. 6, p. 793-799, 2013. [Ficha de leitura](rocha-et-al-2013-pu-mamona-materiais-energeticos.md).
+
+[34] SARAN, W. R. **Estudos de fenômenos de osteogênese em implantes de polímero vegetal**. 2011. 58 f. Tese (Doutorado) – IQSC/FORP, Universidade de São Paulo, São Carlos, 2011. [Ficha de leitura](saran-2011-osteogenese.md).
+
+[35] SARAN, W. R. et al. Expressão de MMP-2 e MMP-9 em implantes intramedulares de poliuretana vegetal em coelhos. 2014. [Ficha de leitura](saran-et-al-2014-mmp2.md).
+
+[36] SILVA, R. V. da. **Resina poliuretana derivada de óleo de mamona na construção civil** (estudo histórico). 1996. 175 f. Trabalho acadêmico, 1996. [Ficha de leitura](silva-1996-resina-pu-mamona-construcao.md).
+
+[37] SILVA NETO. **Influência da temperatura de prensagem em painéis de *Pinus* e PET reciclado com adesivo poliuretano de mamona**. 2026. 99 f. Trabalho acadêmico, 2026. [Ficha de leitura](silvaneto-2026-paineis-pinus-pet-pu.md).
+
+[38] TEIXEIRA, H. M.; RAMALHO, L. T. O. Reparo de defeito mandibular com resina poliuretana de mamona associada a carbonato de cálcio em ratos. 1999. [Ficha de leitura](teixeira-ramalho-1999-mandibula-caco3.md).
+
+[39] TEIXEIRA, H. M.; KURAMAE, M.; RAMALHO, L. T. O. Reparo de defeito mandibular com resina poliuretana de mamona sem carbonato de cálcio em ratos. 1999. [Ficha de leitura](teixeira-kuramae-ramalho-1999-mandibula-sem-caco3.md).
+
+[40] VIANNA, Denise L. **Comportamento em tração da poliuretana derivada do óleo de mamona para aplicação em soquetes protéticos**. 1997. 71 f. Dissertação (Mestrado), 1997. [Ficha de leitura](vianna-1997-pu-mamona-tracao.md).
+
+[41] WEI, Yang et al. Axial compression behavior of polyurethane foam-filled bamboo composite tubes. 2022. [Ficha de leitura](wei-et-al-2022-tubos-bambu-espuma-pu.md).
+
+[42] ZAIA, Ulysses J.; CORTEZ-BARBOSA, Juliana; MORALES, Elen A. M.; LAHR, Francisco A. R.; NASCIMENTO, Maria Fátima do; DE ARAUJO, Victor A. Production of particleboards with bamboo (*Dendrocalamus giganteus*) reinforcement. **BioResources**, v. 10, n. 1, p. 1424-1433, 2015. [Ficha de leitura](zaia-et-al-2015-paineis-particulas-bambu-pu-mamona.md).
+
+### Documentação técnica comercial, laudos e corroboração institucional
+
+Mantidos rigorosamente separados das obras científicas, conforme a governança documental do Acervo:
+
+- **Certificado LCP10-000227 (2010):** classificação UL 94 V-2 restrita à amostra ensaiada — [ficha documental](certificado-ul94-imperveg-2010.md).
+- **IMPERVEG UG 132 A:** declaração técnica de fabricante — [ficha documental de produto](ficha-tecnica-imperveg-ug132a.md).
+- **MAMONEX RD70:** declaração técnica de fabricante — [ficha documental de produto](ficha-tecnica-mamonex-rd70.md).
+- **Documentos de corroboração institucional (sem ficha própria):** Yoshioka (2000), Tese de Doutorado EESC/IFSC/IQSC-USP (PADCT Proc. 62.0228/91-1); e Cancian et al. (1992), *Rev. Odontol. UNESP* (PADCT-2 Proc. 620228/91-1).
+- **Agenda autoral separada das evidências medidas:** [Tese autoral — espuma expansiva de PU vegetal no colmo natural de bambu](TESE_AUTORAL_ESPUMA_NO_COLMO_20261216.md).
+- **Cadeia produtiva e toxicologia da mamona (frente irmã):** [A mamona por inteiro: graxas, lubrificantes, combustível e o veneno](../mamona-agroenergia/CAPITULO_MAMONA_GRAXAS_COMBUSTIVEL_RICINA_20261216.md).
