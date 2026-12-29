@@ -1,7 +1,9 @@
 ---
 tipo_documental: ficha-cientifica
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
+estado_anterior: em-revisao-documental
 homologacao_automatica: false
+autorizacao_homologacao: "FABIO_SOBERANO — PR #573 issuecomment-8189047262 (2026-12-29): autorização de homologação documental após saneamento da licença CC BY 4.0"
 titulo: "Desenvolvimento da cadeia completa de valor de florestas de bambu para prosperidade comum: evidências de Anji, China — Wu et al. (2026)"
 data_revisao: 2026-12-29
 responsavel_curadoria: Fabio Takwara
@@ -9,7 +11,7 @@ gaveta: cooperacao-brasil-china
 frente: COOPERACAO-BRASIL-CHINA
 publico_alvo: "quem compara arranjos institucionais e financiamento territorial da cadeia do bambu na China e no Brasil"
 escopo: "fichamento R4 incremental do artigo de Wu et al. (2026), Advances in Bamboo Science 14 (2026) 100211, 8 p."
-licenca: "CC BY-NC-ND 4.0 (Elsevier / Advances in Bamboo Science, open access)"
+licenca: "CC BY 4.0 (Elsevier / Advances in Bamboo Science, open access)"
 doi: "10.1016/j.bamboo.2025.100211"
 identificador: "FICHA-R4-wu-2026-anji"
 fonte_primaria: "Wu, W.; Liu, J.; Cao, X.; Li, L.; Ma, H. (2026). Full value chain development of bamboo forest resources for common prosperity: Evidence from Anji, China. Advances in Bamboo Science, v. 14, art. 100211 (online nov. 2025), 8 p. Custódia R4: gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/cooperacao-brasil-china-v6-20261229/wu-2026-anji.pdf (Drive ID 1ATtvYRmqYv-GmLQo3Aq9Qlt0PiTzssun, 842.448 B, sha256 00f69fd03ef8a211ac6a89b04b4eb530084273bb1843b8a47da0dd24c37d35b1, conferido por leitura de retorno em 2026-12-29)"

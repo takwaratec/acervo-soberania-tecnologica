@@ -1,7 +1,9 @@
 ---
 tipo_documental: ficha-cientifica
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
+estado_anterior: em-revisao-documental
 homologacao_automatica: false
+autorizacao_homologacao: "FABIO_SOBERANO — PR #573 issuecomment-8189047262 (2026-12-29): autorização de homologação documental após retificação do Artigo III (exclusão do DCS da parcela chinesa)"
 titulo: "Decreto nº 12.496, de 9 de junho de 2025 — Promulgação do Protocolo Complementar CBERS-6 (Brasil–China)"
 data_revisao: 2026-12-29
 responsavel_curadoria: Fabio Takwara
@@ -30,8 +32,8 @@ O preâmbulo do Protocolo vincula expressamente o projeto ao **Plano Estratégic
 
 - **Repartição paritária de investimento e lançamento (Artigos II e III):** a repartição do desenvolvimento do CBERS-6 e do valor do investimento permanece idêntica à do CBERS-4A, em **50% Brasil e 50% China**; o custo do lançamento por veículo chinês Marcha Longa também é dividido em **50% para cada país**.
 - **Divisão técnica de subsistemas e AIT (Artigo III):**
-  - *Brasil:* fornece o **Módulo de Serviço** e executa a respectiva Montagem, Integração e Teste (AIT) no Brasil, além dos equipamentos do Sistema de Coleta de Dados (DCS).
-  - *China:* fornece o **Módulo de Carga Útil** (exceto DCS) e executa o respectivo AIT na China, além do AIT final integrado e da campanha de lançamento.
+  - *Brasil:* fornece o **Módulo de Serviço** e executa a respectiva Montagem, Integração e Teste (AIT) no Brasil.
+  - *China:* fornece o **Módulo de Carga Útil**, **exceto os equipamentos do Sistema de Coleta de Dados (DCS)**, e executa o respectivo AIT na China, além do AIT final integrado e da campanha de lançamento. (O dispositivo apenas exclui o DCS da parcela chinesa, sem atribuir expressamente seu fornecimento ao Brasil.)
 - **Horizonte de execução e vigência (Artigos IV e VII):** lançamento previsto para **2028**, com rastreamento, telemetria e controle (TT&C) semelhantes ao padrão CBERS; vigência do Protocolo de **dez (10) anos** a partir da entrada em vigor (6 fev. 2025).
 - **Direitos de uso paritários (Artigo VIII):** com base no princípio de investimentos de igual proporção, as duas Partes têm **iguais direitos de uso** do CBERS-6.
 - **Controle parlamentar (Art. 2º do Decreto):** revisões e ajustes que acarretem encargos gravosos ao patrimônio nacional sujeitam-se à aprovação do Congresso Nacional (art. 49, I, da Constituição).

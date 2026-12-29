@@ -1,7 +1,9 @@
 ---
 tipo_documental: ficha-cientifica
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
+estado_anterior: em-revisao-documental
 homologacao_automatica: false
+autorizacao_homologacao: "FABIO_SOBERANO — PR #573 issuecomment-8189047262 (2026-12-29): autorização de homologação documental após retificação da p. 8 (até junho de 2024; 24 empresas ou organizações)"
 titulo: "Desenvolvimento da economia florestal do bambu: revisão da iniciativa chinesa 'Bambu como Substituto do Plástico' — Li, Wang e Latiff (2025)"
 data_revisao: 2026-12-29
 responsavel_curadoria: Fabio Takwara
@@ -30,7 +32,7 @@ Artigo de revisão que examina a evolução da iniciativa chinesa *Bamboo as a S
 
 - **Plano de Ação Trienal (outubro de 2023, p. 6):** a Comissão Nacional de Desenvolvimento e Reforma (NDRC), o Ministério da Indústria e Tecnologia da Informação (MIIT), o Ministério das Finanças (MOF) e a Administração Estatal de Florestas e Pastagens (SFA) publicaram conjuntamente o *Three-Year Action Plan for Accelerating the Development of the Bamboo as a Substitute for Plastic Initiative*, com **seis objetivos de ação e 23 ações específicas** (p. 6).
 - **Sistema Especial de Normas Técnicas (setembro de 2024, p. 2, p. 6):** a Administração Estatal de Florestas e Pastagens emitiu formalmente o *Bamboo as a Substitute for Plastic Special Standard System*, estabelecendo padrões nacionais e métodos de ensaio em **nove grandes categorias** de produtos (itens de uso geral, engenharia e construção, agricultura/floresta, esporte/cultura, artesanato, suprimentos médicos, móveis/carcaças de eletrodomésticos e artigos de uso diário) (p. 2, p. 6).
-- **Transações de carbono em Anji (p. 8):** até 2024, o projeto piloto de comercialização de sumidouros de carbono florestal de bambu de Anji havia vendido **46.000 toneladas** de créditos de carbono a **24 empresas** (p. 8).
+- **Transações de carbono em Anji (p. 8):** até junho de 2024, o projeto piloto de comercialização de sumidouros de carbono florestal de bambu de Anji havia vendido **46.000 toneladas** de créditos de carbono a **24 empresas ou organizações** (p. 8).
 - **Gargalos internos na própria China (Seção 6.2, p. 9–10):** apesar da abundância de recursos e da ênfase governamental, a revisão registra restrições severas: cadeia industrial ainda incompleta, predominância de **pequenas empresas** com escassez de empresas líderes industriais (p. 9), necessidade de desenvolver **maquinário avançado de processamento** e necessidade de **política de subsídios** para viabilizar colheita eficiente (p. 10).
 
 ## 4. Limites declarados e limites da leitura

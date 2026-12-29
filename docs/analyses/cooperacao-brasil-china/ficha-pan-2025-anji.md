@@ -1,7 +1,9 @@
 ---
 tipo_documental: ficha-cientifica
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
+estado_anterior: em-revisao-documental
 homologacao_automatica: false
+autorizacao_homologacao: "FABIO_SOBERANO — PR #573 issuecomment-8189047262 (2026-12-29): autorização de homologação documental após saneamento da licença CC BY 4.0"
 titulo: "Florestas de bambu em Anji, China: solução baseada na natureza para o clima — Pan et al. (2025)"
 data_revisao: 2026-12-29
 responsavel_curadoria: Fabio Takwara
@@ -9,7 +11,7 @@ gaveta: cooperacao-brasil-china
 frente: COOPERACAO-BRASIL-CHINA
 publico_alvo: "quem analisa projetos de carbono florestal em bambu e governança territorial comparada"
 escopo: "fichamento R4 incremental do artigo de Pan et al. (2025), Advances in Bamboo Science 10 (2025) 100126, 4 p."
-licenca: "CC BY-NC-ND 4.0 (Elsevier / Advances in Bamboo Science, open access)"
+licenca: "CC BY 4.0 (Elsevier / Advances in Bamboo Science, open access)"
 doi: "10.1016/j.bamboo.2025.100126"
 identificador: "FICHA-R4-pan-2025-anji"
 fonte_primaria: "Pan, C. et al. (2025). Bamboo forests in Anji, China: An emerging nature-based solution to tackle climate change. Advances in Bamboo Science, v. 10, art. 100126, 4 p. Custódia R4: gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/cooperacao-brasil-china-v6-20261229/pan-2025-anji.pdf (Drive ID 1ldnMmXcKv7_sT9cNTRsUp7HEM3SxC0Nk, 2.672.070 B, sha256 c13dc07cf4a5503ff812e44a63444b479b7017f37a726d684dae3a0289197c40, conferido por leitura de retorno em 2026-12-29)"
