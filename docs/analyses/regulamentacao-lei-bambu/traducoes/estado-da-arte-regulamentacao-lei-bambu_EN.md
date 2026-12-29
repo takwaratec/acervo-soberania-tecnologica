@@ -5,7 +5,7 @@ homologacao_automatica: false
 homologado_por: "Fabio Takwara (ato soberano expresso em 2026-12-28 — PR #564)"
 idioma: en
 traducao_de: "docs/analyses/regulamentacao-lei-bambu/estado-da-arte-regulamentacao-lei-bambu.md"
-versao_origem_sha256: "0be0bbc3f4e634fc23b0dbf643077257fa82d8c584ce637602437d8e285e9e29"
+versao_origem_sha256: "f1f3e69358e07d7740b587e753e325d6fdcc341bd32bccda254458a1276e9558"
 editoria: "Politics"
 vinheta: "Regulation"
 autoria_publica: Fabio Takwara
@@ -21,7 +21,7 @@ responsavel_curadoria: Fabio Takwara
 registro_conferencia: "docs/analyses/regulamentacao-lei-bambu/UNIDADES_POLITICA.json"
 natureza_declarada: "interpretive synthesis restricted to the custodied corpus for the 2011–2026 cutoff; authorial interpretations, hypotheses, proposals, and documentary gaps remain explicitly declared in the text"
 tecnologia_propria: "none: this state-of-the-art review does not propose any system, component, or proprietary experimental protocol"
-declaracao_ia: "English translation assisted by AI from the homologated Portuguese edition v4 (SHA-256 0be0bbc3...); authorized and homologated by express sovereign act of Fabio Takwara on 2026-12-28 (PR #564)"
+declaracao_ia: "English translation assisted by AI from the Portuguese edition v4.1 (SHA-256 f1f3e693..., including the UNEP/GlobalABC 2023 carbon-footprint addendum); prepared under direction of Fabio Takwara"
 ---
 
 # The Odyssey of Regulating Brazil's Bamboo Law
@@ -156,6 +156,8 @@ When the Brazil–China cooperation agenda — including the "Replacing Plastic 
 
 In that technical picture, a bamboo panel is a resin-bonded composite: strips, mats, and particles of bamboo are dried, coated with adhesive, and hot-pressed. The adhesives named by the author are urea-formaldehyde and phenol-formaldehyde ([INBAR, 1996, vol. 3, p. 153](https://hdl.handle.net/10625/35933)). The polymer matrix binding the material is synthetic resin, not bamboo. The author also records a formulation in which tannin extract replaces 60% of the phenol in phenolic resin ([INBAR, 1996, vol. 3, p. 153](https://hdl.handle.net/10625/35933)), signaling active adhesive research rather than a settled recipe.
 
+That reliance on synthetic resins, chemical treatments, and energy-intensive industrial processing carries a direct climate consequence that dismantles automatic promises of decarbonization. The UN global report on building materials and the climate ([UNEP and GlobalABC, 2023, Section 4.3, PDF pp. 60–61](https://doi.org/10.59117/20.500.11822/43293)) — examined in detail in the homologated synthesis [Bamboo, the Grass That Became Metal](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/bambu-botanica/estado-da-arte-bambu-botanica/) — warns that, under the industrial conditions analyzed, toxic chemical treatments, synthetic glues, and high-temperature drying can triple the CO₂ emissions of bamboo products relative to timber, pushing laminated bamboo products to emissions comparable to steel per unit of volume (a comparison restricted to emissions per unit of volume of those laminates, without equating structural performance or full building systems). For that reason, the report itself highlights investment in bio-based preservatives and non-toxic glues as a necessary condition to cut that carbon footprint — a direct warning to any national policy promising "decarbonization" simply by subsidizing machined or engineered bamboo without process criteria.
+
 As for raw materials in the 1996 panels, they came from *Phyllostachys pubescens* culms cut, split, de-noded, softened, and planed ([INBAR, 1996, vol. 3, p. 156](https://hdl.handle.net/10625/35933)), as well as processing residues from the same species used in gypsum-wood panels ([INBAR, 1996, vol. 3, p. 152](https://hdl.handle.net/10625/35933)). The same chapter records that farmers, seeing steady factory demand, began planting and managing bamboo more enthusiastically ([INBAR, 1996, vol. 3, p. 160](https://hdl.handle.net/10625/35933)), and includes establishing commercial-scale plantations among its closing recommendations ([INBAR, 1996, vol. 3, p. 162](https://hdl.handle.net/10625/35933)). The remaining gap in the corpus is narrower: no custodied source here measures the area, output, or yield of those industrial plantations.
 
 ### Replacing plastic or merely changing its label?
@@ -239,7 +241,7 @@ Second, design the decree for the actual stage of Brazil's production chain — 
 
 Third, confront explicitly the **four administrative obstacles** listed at the December 16, 2025 public hearing (Chamber of Deputies, Public Hearing No. 80452, Dec. 16, 2025, transcript): establish a deadline-bound procedure for joint sign-off by the four ministries, complete SFB's internal reorganization after Decree No. 10,827/2021, ensure consolidated formal feedback across the agencies involved, and remove administrative bottlenecks in MAPA and the other ministries — bringing educational and environmental governance into the chain.
 
-Fourth, condition productive incentives on clear criteria of chemical composition, health safety, regulatory compliance, environmental performance, and end-of-life waste disposal in alignment with the PNRS (Law No. 12,305/2010). This prevents public funds from backing false ecological solutions — such as non-compliant synthetic-resin *bamboo ware* — without obstructing genuine biomaterial and fiber alternatives examined in [Bamboo, Plastic, and Biomaterials](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/bambu-plastico/estado-da-arte-bambu-plastico-unificado-r1/).
+Fourth, condition productive incentives on clear criteria of chemical composition, health safety, regulatory compliance, process and preservative carbon footprint (in light of the warning from [UNEP and GlobalABC, 2023](https://doi.org/10.59117/20.500.11822/43293)), and end-of-life waste disposal in alignment with the PNRS (Law No. 12,305/2010). This prevents public funds from backing false ecological solutions — such as non-compliant synthetic-resin *bamboo ware* or high-chemical-footprint laminates without a transition to low-impact preservatives and adhesives — without obstructing genuine biomaterial and fiber alternatives examined in [Bamboo, Plastic, and Biomaterials](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/bambu-plastico/estado-da-arte-bambu-plastico-unificado-r1/).
 
 Fifth, measure before promising. This archive holds dozens of records on the political-administrative process, yet no systematic survey of Brazilian chain productivity, domestic harvesting costs, operating preservation units, or utilized residual biomass. Anyone legislating in 2027 needs those numbers.
 
@@ -305,8 +307,11 @@ All works in the core documentary record of this front are preserved in the arch
 - BUNDESINSTITUT FÜR RISIKOBEWERTUNG (BfR). **Questions and answers on tableware and kitchen utensils made of melamine-formaldehyde resin (MFR)**. Berlin, 2026. Available at: [bfr.bund.de](https://www.bfr.bund.de/en/service/frequently-asked-questions/topic/questions-and-answers-on-tableware-and-kitchen-utensils-made-of-melamine-formaldehyde-resin/).
 - EUROPEAN COMMISSION. EU Agri-Food Fraud Network. **EU coordinated action: Bamboo-zling (plastic food contact materials containing bamboo)**. Brussels, 2022. Available at: [food.ec.europa.eu](https://food.ec.europa.eu/food-safety/eu-agri-food-fraud-network/eu-coordinated-actions/bamboo-zling_en).
 - DLAMINI, Lindeka C.; FAKUDZE, Sandile; MAKOMBE, Gerly G.; MUSE, Saad; ZHU, Jiangang. Bamboo as a valuable resource and its utilization in historical and modern-day China. **BioResources**, v. 17, n. 1, p. 1926–1938, 2022. DOI: [10.15376/biores.17.1.Dlamini](https://doi.org/10.15376/biores.17.1.Dlamini). (PDF pages consulted: 1, 2, 3).
+- UNITED NATIONS ENVIRONMENT PROGRAMME (UNEP); GLOBAL ALLIANCE FOR BUILDINGS AND CONSTRUCTION (GlobalABC). **Building materials and the climate**: constructing a new future. Nairobi: UNEP, 2023. Section 4.3, PDF pp. 60–61. DOI: [10.59117/20.500.11822/43293](https://doi.org/10.59117/20.500.11822/43293).
 
 ### Related homologated syntheses in the Archive
+
+- TAKWARA, Fabio. **O bambu, a gramínea que virou metal**. Acervo Soberania Tecnológica. Available at: [Bamboo · Bamboo Botany](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/bambu-botanica/estado-da-arte-bambu-botanica/).
 
 - TAKWARA, Fabio. **Bambu preservado: a história de um problema ambiental que atravessa gerações**. Acervo Soberania Tecnológica. Available at: [Preserved Bamboo (Environmental Legacy)](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/bambu-passivo-ambiental/LEITURA_estado-da-arte-passivo-ambiental/).
 - TAKWARA, Fabio. **Bambu, plástico e biomateriais: estado da arte unificado R3**. Acervo Soberania Tecnológica. Available at: [Bamboo, Plastic, and Biomaterials](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/bambu-plastico/estado-da-arte-bambu-plastico-unificado-r1/).
