@@ -12,7 +12,7 @@ declaracao_ia: "produção assistida por inteligência artificial, com conferên
 
 # Utensílios de resina com pó de bambu: evidência sanitária e marco regulatório
 
-Este levantamento reúne o que as fontes públicas abertas permitem comprovar sobre utensílios de resina melamina-formaldeído com carga de pó de bambu em contato com alimentos, sem aquisição de normas pagas. O que depende de norma paga ou ato de autoridade sanitária fica declarado como não adquirido.
+Este levantamento reúne o que as fontes públicas abertas permitem comprovar sobre utensílios de resina melamina-formaldeído com carga de pó de bambu em contato com alimentos, distinguindo-os claramente de produtos de **bambu maciço**. Para a síntese homologada e o mapeamento completo das 19 fichas técnicas do tema (incluindo regulamentos europeus 2023/1442 e 2025/2240 e avaliação EFSA), remeter à gaveta dedicada em [estado-da-arte-bambu-plastico-unificado-r1.md](../bambu-plastico/estado-da-arte-bambu-plastico-unificado-r1.md) (homologada em [ATA_DE_HOMOLOGACAO_20261229.md](../bambu-plastico/ATA_DE_HOMOLOGACAO_20261229.md)). O que depende de norma paga ou ato de autoridade sanitária fica declarado como não adquirido.
 
 ## 1. O que o nome "bambu" esconde no produto de mesa
 

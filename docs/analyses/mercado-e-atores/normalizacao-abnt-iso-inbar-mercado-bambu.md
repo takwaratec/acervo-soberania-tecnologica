@@ -27,7 +27,7 @@ As normas brasileiras de bambu foram desenvolvidas no âmbito do Comitê Brasile
 
 ## 2. Ponte intra-acervo: Louredo, Pantoja e Teixeira (2025)
 
-A gaveta irmã `bambu-estrutural` já mantém fichado e custodiado o trabalho **Louredo, Pantoja e Teixeira (2025)** — *"O bambu como matéria-prima promissora para o mercado brasileiro"* (XVIII EBRAMEM / PPG-FAU UnB, `hash_sha256: 45dbfd1b83bebe2ed68632ceeca50313bf6c8f8089d436fc672083f85e3248ed`, registro UnB `10482/53665`). Essa fonte registra formalmente a Lei nº 12.484/2011, as normas **NBR 16828:2020** e **NBR 17043:2023**, a atuação da Rede Brasileira do Bambu e propõe um **Diagrama de Insumos e Produtos da Cadeia Produtiva do Bambu** alinhado aos 17 ODS.
+A gaveta irmã `bambu-estrutural` mantém fichado o trabalho **Louredo, Pantoja e Teixeira (2025)** — *"O bambu como matéria-prima promissora para o mercado brasileiro"* (XVIII EBRAMEM / PPG-FAU UnB, `hash_sha256: 45dbfd1b83bebe2ed68632ceeca50313bf6c8f8089d436fc672083f85e3248ed`, registro UnB `10482/53665`). **Situação documental (Art. 11.9):** a ficha [louredo-2025-bambu-materia-prima-mercado-brasileiro.md](../bambu-estrutural/louredo-2025-bambu-materia-prima-mercado-brasileiro.md) encontra-se atualmente em `estado_documental: em-revisao-documental`; portanto, é citada aqui como referência em revisão (dependência sinalizada ao titular da gaveta `bambu-estrutural`, sem escrita em gaveta alheia). Essa fonte registra a Lei nº 12.484/2011, as normas **NBR 16828:2020** e **NBR 17043:2023**, a atuação da Rede Brasileira do Bambu e propõe um **Diagrama de Insumos e Produtos da Cadeia Produtiva do Bambu** alinhado aos 17 ODS.
 
 **Ressalva metodológica:** os números de potencial natural citados naquele trabalho (como reservas de *Guadua* no Acre e valorações potenciais na casa de bilhões de dólares) são **estimativas de oferta potencial compiladas da literatura**, não medições de mercado efetivo realizado; não devem ser somados nem equiparados aos valores medidos de comércio exterior do Comex Stat.
 
@@ -40,7 +40,7 @@ A Organização Internacional do Bambu e do Ratã (**INBAR**) publicou o estudo 
 ## 4. O que muda no mapa de lacunas
 
 - **Parcialmente fechada:** a existência e o escopo das normas estruturais brasileiras (**NBR 16828-1/2:2020** e **NBR 17043:2023**) passam a constar com rastreabilidade na gaveta.
-- **Permanece aberta:** a aquisição e conferência textual integral das normas pagas (ABNT e ISO 22156/TC 296), a custódia do PDF integral do relatório oficial da INBAR e a ausência de normas técnicas fora da construção estrutural (produtos alimentares, compósitos de contato alimentar e painéis laminados).
+- **Permanece aberta:** a aquisição e conferência textual integral das normas pagas (ABNT NBR 16828-1/2:2020, NBR 17043:2023 e ISO 22156/TC 296), a custódia do PDF integral do relatório oficial da INBAR e a avaliação de normas técnicas fora da construção estrutural — registrando apenas que, no corpus consultado desta gaveta, não foram localizados padrões de identidade para broto de bambu ou carga vegetal em plásticos, sem generalizar inexistência normativa absoluta em todo o ordenamento.
 
 ## Referências
 

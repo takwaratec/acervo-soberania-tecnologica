@@ -38,7 +38,7 @@ A existência de uma frente de ~13 mil hectares de *Bambusa vulgaris* em Mato Gr
 
 - **Fonte secundária ainda não auditada em PDF primário:** os números de área (~13 mil hectares) e parâmetros operacionais provêm de imprensa especializada de agronegócio e de páginas institucionais da companhia, ainda sem custódia local do relatório anual de sustentabilidade ou de inventário florestal auditado da FS.
 - **Ausência de dados econômicos abertos:** não há dado público disponível neste levantamento sobre custo por tonelada entregue na caldeira, produtividade média real (t/ha/ano) nos ciclos de rebrota em Mato Grosso ou impacto na emissão líquida de carbono certificado (RenovaBio).
-- **Não representa cadeia de manufatura:** o modelo energético cativo demonstra viabilidade agronômica e logística em larga escala quando há capital, mecanização e consumidor único garantido, mas não resolve o gargalo industrial dos produtos transformados (obras, laminados, utensílios e construção civil) que respondem por 96,2% das importações brasileiras.
+- **Não representa cadeia de manufatura nem comprova viabilidade econômica medida:** os relatos sobre ciclo de corte (~3 anos e rebrotas de ~2 anos) e poder calorífico (~4.500 kcal/kg) são declarações setoriais/empresariais sobre área anunciada/plantada (~13 mil ha); **não há medição independente de viabilidade econômica ou agronômica** neste corpus. O caso serve como contraponto factual sobre existência de operação industrial cativa em Mato Grosso, mas não resolve o gargalo dos produtos transformados que respondem por 96,2% das importações brasileiras.
 
 ## Referências
 

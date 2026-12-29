@@ -2,7 +2,7 @@
 tipo_documental: instrumento-de-pesquisa
 estado_documental: em-revisao-documental
 titulo: "Registro público das entidades de bambu: CNPJ, CNAE e onde o estatuto está de fato"
-data_revisao: 2026-12-13
+data_revisao: 2026-12-29
 responsavel_curadoria: Fabio Takwara
 gaveta: mercado-e-atores
 frente: MERCADO-E-ATORES
@@ -72,8 +72,7 @@ só. **Não existe número oficial de empresas de bambu no Brasil, e essa é a r
 | **Quórum** | maioria simples em primeira convocação; **qualquer número em segunda** |
 | **Voto eletrônico** | **previsto**, com registro nominal em ata |
 
-**O achado está no artigo 14:** o estatuto **obriga a entidade a aprovar balanço e prestação de contas todo ano**. **Nenhum dos dois aparece nos materiais consultados desta gaveta** (site da entidade, estatuto e cadastro público), o que não esgota a possibilidade de existirem em outro veículo.
-A obrigação não é sugestão — está no próprio estatuto registrado.
+**O achado está no artigo 14:** o estatuto exige a **aprovação** anual de balanço e prestação de contas em assembleia ordinária. **Não localizei, nas fontes consultadas desta gaveta** (site da entidade, estatuto e cadastro público), atas de aprovação ou demonstrativos publicados — o que registra lacuna de transparência pública nas fontes consultadas, mas não prova obrigação estatutária de publicação online nem descumprimento interno da norma.
 
 **E a anuidade é dado econômico:** **R$ 120 por pessoa física** é o preço que a BambuBR cobra pela representação. É a única cifra de "preço de associação" que
 esta gaveta tem.
@@ -99,7 +98,7 @@ ninguém para obtê-lo. A regra vale para os quatro campos abaixo, e vale igual 
 | **número de associados — Ebiobambu** | **NÃO ENCONTRADO** | site, CNPJ | não há sequer estatuto publicado |
 | **quadro social — RBB** | **NÃO ENCONTRADO** | site, Mapa das OSC | **sem CNPJ localizado**; declara-se "organização acadêmica" |
 | **atas de assembleia — todas** | **NÃO DIVULGADO** | site e Mapa das OSC das quatro | nenhuma das quatro publica ata |
-| **balanço e prestação de contas** | **NÃO DIVULGADO** | idem | a BambuBR **é obrigada pelo art. 14 do próprio estatuto** e não publica |
+| **balanço e prestação de contas** | **NÃO LOCALIZADO NAS FONTES CONSULTADAS** | idem | o art. 14 do estatuto da BambuBR exige aprovação anual em assembleia; a ausência nos materiais consultados não prova obrigação de publicação online nem descumprimento |
 
 **A distinção que esta gaveta passa a usar, e não é sinônimo:**
 

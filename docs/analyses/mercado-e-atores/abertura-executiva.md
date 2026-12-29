@@ -1,9 +1,9 @@
 ---
 tipo_documental: sintese-critica
 estado_documental: em-revisao-documental
-versao: 1
+versao: 2
 titulo: "O que o decisor pode afirmar com este dossiê, abertura executiva da gaveta mercado e atores"
-data_revisao: 2026-12-13
+data_revisao: 2026-12-29
 responsavel_curadoria: Fabio Takwara
 gaveta: mercado-e-atores
 frente: MERCADO-E-ATORES
@@ -26,12 +26,9 @@ documento, o texto diz que faltou.
 
 ## O que está medido
 
-**O comércio é medido, e o desequilíbrio é grande.** O Brasil **importou US$ 42.405.196** em produto classificado nos dezoito códigos de bambu e
-**exportou US$ 483.285** em 2025, o que dá déficit de **US$ 41.921.911** e razão de **87,7 para 1**. A importação cresceu **2,2 vezes** e a
-exportação **3,4 vezes** entre 2020 e 2025, e a tonelada importada subiu de **12.331 para 27.160**.
+**O comércio é medido, e o desequilíbrio é grande.** O Brasil **importou US$ 42.405.196** em produto classificado em 17 códigos de bambu com importação positiva (de um recorte de 18 códigos no período 2020–2025; `4418.91.00` teve apenas exportação em 2025) e **exportou US$ 483.285** em 2025 (ano completo de 12 meses), o que dá déficit de **US$ 41.921.911** e razão de **87,7 para 1**. A importação cresceu **2,2 vezes** e a exportação **3,4 vezes** entre 2020 e 2025; em peso líquido, a importação subiu de **12.331 para 27.160 toneladas**, enquanto as **127,3 toneladas** exportadas em 2025 equivalem a **0,47%** da tonelagem importada.
 
-**A composição é medida e é o dado mais decisivo da peça.** **96,2% do valor importado é produto transformado e 3,8% é matéria-prima**, e os dois
-maiores códigos, obras de madeira a **42,3%** e artigos de mesa e cozinha a **25,1%**, somam **67,4%**. O país compra o produto feito.
+**A composição é medida e é o dado mais decisivo da peça.** **96,2% do valor importado está em bens transformados ou manufaturados (11 NCM) e 3,8% em matéria-prima ou insumo semiacabado (6 NCM)**, e os dois maiores códigos, outras obras em bambu (`4421.91.00`, **42,3%**) e artigos de mesa e cozinha (`4419.19.00`, **25,1%**), somam **67,4%**. O país compra volume manufaturado sem que a base aduaneira meça consumo final interno.
 
 **A geografia é medida.** Santa Catarina concentra **40,6%**, São Paulo **25,9%** e Rio Grande do Sul **7,0%**, o que dá **73,6% em três
 estados**. Na exportação, o Paraná lidera com **38,1%**, seguido de São Paulo com **19,3%** e do Rio Grande do Sul com **17,6%**.
@@ -65,8 +62,7 @@ vida útil e o destino do resíduo, e a exposição ocupacional. A peça própri
 
 ## O que é desconhecido, e são cinco perguntas
 
-**Quantas empresas de bambu existem no Brasil.** Há **3.021 estabelecimentos** no CNAE misto que agrupa bambu, palha, vime e cortiça, e separar
-quais são de bambu exige leitura de nome fantasia e objeto social.
+**Quantas empresas de bambu existem no Brasil.** Há **3.021 estabelecimentos** no CNAE misto (`1629-3/02`) que agrupa bambu, palha, vime e cortiça — número que serve como **limite superior dentro daquele código específico**, e não como piso nem teto da cadeia inteira. Separar quais são de bambu exige leitura de nome fantasia e objeto social.
 
 **Qual o tamanho do mercado interno.** Não existe levantamento público de faturamento agregado do setor, e a base de comércio não identifica
 importador.

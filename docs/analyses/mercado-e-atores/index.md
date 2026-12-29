@@ -65,6 +65,7 @@ nativo — e não mede regulamentação — isso é o eixo da política.
 - [Normalização técnica (ABNT e ISO/TC 296), estudo INBAR e ponte com Louredo (2025)](normalizacao-abnt-iso-inbar-mercado-bambu.md) · `instrumento-de-pesquisa`
 - [Fomento público, crédito rural e instância setorial (2024–2026)](fomento-credito-rural-camara-setorial-2024-2026.md) · `instrumento-de-pesquisa`
 - [Pacote de auditoria externa GPT Sol v2](PACOTE_AUDITORIA_SOL_MERCADO_E_ATORES_v2.md) · `instrumento-de-pesquisa`
+- [Ata candidata de homologação documental nominal (29/12/2026)](ATA_CANDIDATA_HOMOLOGACAO_20261229.md) · `instrumento-de-pesquisa`
 
 ## O número que resume a gaveta
 
@@ -78,11 +79,7 @@ base comunitária**, e **18 de 22 sem nenhum financiamento**.
 
 ## A escala industrial que já existiu
 
-**Duas fábricas de celulose e papel de bambu operaram no Nordeste**, com **12,5 mil toneladas por mês** somadas, clientes multinacionais e **25 a
-30 mil hectares** de *Bambusa vulgaris* plantados. **As duas fecharam** — a do Maranhão em dezembro de 2005, a de Pernambuco em 2017 — e as duas
-empresas estão em recuperação judicial.
-
-**O motivo declarado pela empresa não foi tecnologia nem mercado: foi logística.** É o contraponto mais duro do eixo, e está na ficha própria.
+**Duas fábricas de celulose e papel de bambu operaram no Nordeste**, com **capacidades declaradas em notícia de 2005** somando **12,5 mil toneladas por mês** (não produção anual medida), clientes multinacionais e **25 a 30 mil hectares** de *Bambusa vulgaris* reportados em 2008. **As duas fecharam** — a do Maranhão em dezembro de 2005, a de Pernambuco em 2017 — e estão em recuperação judicial. O motivo declarado pela empresa em reportagem de 2008 foi logística (sem demonstração contábil independente de causalidade exclusiva). Em 2026, um anúncio de acordo PGFN–INCRA–MDA abriu pista fundiária sobre terras do grupo no Maranhão ([grupo-joao-santos-pgfn-incra-terras-2026.md](grupo-joao-santos-pgfn-incra-terras-2026.md)), enquanto no Centro-Oeste a FS mantém frente industrial de biomassa cativa em Mato Grosso ([bioenergia-industrial-bambu-mato-grosso-fs.md](bioenergia-industrial-bambu-mato-grosso-fs.md)).
 
 ## As entidades, medidas, e são cinco
 
@@ -99,6 +96,4 @@ Bambu e de Fibras Naturais*, CNPJ ativo em São Paulo, CNAE **patronal**.
 
 **Ebiobambu (2002)**: CNPJ `07.353.416/0001-32`, registrada no levantamento cadastral em [registro-publico-entidades-cnpj-cnae.md](registro-publico-entidades-cnpj-cnae.md), sem alcance social medido nem quadro social publicado.
 
-**E o dado que as cinco têm em comum: nenhuma publica número de associados, atas de assembleia ou prestação de contas.** O dado se registra como
-**NÃO DIVULGADO** — não se pede. A BambuBR, aliás, **é obrigada pelo art. 14 do próprio estatuto** a aprovar balanço e contas todo ano em novembro, e **nenhum dos dois aparece nos materiais consultados desta gaveta**. Apresentam-se como
-representantes da cadeia e **nenhuma prova quantos representa** — a mesma lacuna que a tese de 2019 mediu por outro caminho.
+**E o dado que as cinco têm em comum: não localizei, nas fontes consultadas, número de associados, atas de assembleia ou prestação de contas publicados.** A vinculação entre AproBambu e o CNPJ da ABRAFIBRAS permanece classificada como **provável**. O art. 14 do estatuto da BambuBR exige a aprovação anual de balanço e contas em assembleia ordinária; a ausência desses documentos nas fontes consultadas não prova obrigação de publicação online nem descumprimento estatutário, mas confirma que nenhuma das cinco entidades demonstra publicamente quantos associados representa — a mesma lacuna de aferição registrada em Lima (2019).

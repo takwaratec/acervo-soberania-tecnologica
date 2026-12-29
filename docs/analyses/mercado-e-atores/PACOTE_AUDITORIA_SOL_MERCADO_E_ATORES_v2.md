@@ -42,13 +42,14 @@ Este pacote atualiza e substitui operacionalmente o pacote v1 (selado em 15/12/2
 2. **Coerência entre peças:** verificar se [estado-da-arte-mercado-e-atores.md](estado-da-arte-mercado-e-atores.md) (v2), [abertura-executiva.md](abertura-executiva.md), [mapa-de-lacunas.md](mapa-de-lacunas.md), [index.md](index.md) e as 4 fichas incrementais mantêm disciplina epistêmica (sem extrapolar hipóteses causais nem promover fonte secundária a prova primária).
 3. **Veredito estruturado para homologação soberana:** apontar eventuais furos por arquivo e trecho, separar o que está pronto para `homologado-documentalmente` do que exige custódia de PDF primário antes da homologação.
 
-## 4. Pendências operacionais fora do escopo de escrita desta branch
+## 4. Regularização de custódia canônica (B01 / A11) e pendências fora do escopo
 
-Para preservar rigorosamente `write_scope: ["docs/analyses/mercado-e-atores/**"]`:
-
-- **Custódia Drive (operador com `rclone` autenticado):** (a) subir `SERIE_BAMBU_2020_2025.json` (10.045 B) para `gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/comex-bambu-2020-2025/`; (b) migrar os 12 objetos de `gdrive-custodia:CustodiaAcervo/mercado-e-atores-sol-20261214` para `gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/mercado-e-atores/`.
-- **Navegação (`mkdocs.yml`):** incluir na PR de integração editorial as 8 entradas ainda ausentes do menu do eixo (`patentes-de-bambu-p1.md`, `plastico-de-bambu-p2.md`, `tabocal-em-concessao-florestal-p4.md`, `broto-de-bambu-p5.md` e as 4 fichas incrementais de 2026).
-- **Medição de hashes:** ver [MEDICAO_AUDITORIA_SOL_V2_20261229.json](MEDICAO_AUDITORIA_SOL_V2_20261229.json) (gerado por script sobre o estado atual desta worktree).
+- **Custódia Drive canônica concluída (`gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4`):**
+  - `SERIE_BAMBU_2020_2025.json` (10.045 B, `sha256: dce667d1f8a97682076cb6d65db274891c8fdcde03ef07b07e935d1a92cc9c8c`) sincronizado em `gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/comex-bambu-2020-2025/SERIE_BAMBU_2020_2025.json` (15/15 objetos conferidos).
+  - Os 12 objetos do lote de auditoria + `MANIFESTO_CUSTODIA.json` foram **migrados da origem histórica** (remoto aposentado que deixa de receber novos arquivos) para `gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/mercado-e-atores-sol-20261214/`, com 12/12 hashes SHA-256 conferidos por leitura de retorno (`rclone hashsum sha256`).
+  - **Achado de conferência de dados pessoais (sem exposição de conteúdo sensível):** a verificação automática de `prestacao-contas-progrupos-16102020-REDIGIDA.txt` na custódia restrita detectou 1 padrão residual de CPF e 1 padrão de e-mail. Nenhum dado pessoal é reproduzido neste repositório; o item permanece retido na custódia restrita e [verbas-progrupos-ifb-unb.md](verbas-progrupos-ifb-unb.md) permanece em `em-revisao-documental` até substituição do arquivo redigido na custódia autorizada.
+- **Navegação (`mkdocs.yml`):** preservada intocada para obedecer estritamente `write_scope: ["docs/analyses/mercado-e-atores/**"]`.
+- **Ata candidata e medição de hashes:** ver [ATA_CANDIDATA_HOMOLOGACAO_20261229.md](ATA_CANDIDATA_HOMOLOGACAO_20261229.md) e [MEDICAO_AUDITORIA_SOL_V2_20261229.json](MEDICAO_AUDITORIA_SOL_V2_20261229.json).
 
 ## Referências
 

@@ -20,10 +20,7 @@ Pecíolos", com **limite de 0,20 mg/kg** após lavagem. É o que a norma faz: **
 limite de contaminante**. Não é reconhecimento de comestibilidade, não é norma de identidade e qualidade, não
 é autorização sanitária de comercialização.
 
-**MAPA.** A pesquisa aberta e a leitura do **Compêndio de Produtos Vegetais** (332 páginas) e da legislação de
-produtos vegetais acham **zero "bambu" e zero "broto de bambu"**: não existe padrão oficial de classificação
-nem padrão de identidade e qualidade aprovado para broto de bambu. **Não há, nesta leitura, norma de
-identidade e qualidade brasileira para broto de bambu.**
+**MAPA.** A pesquisa aberta e a leitura do **Compêndio de Produtos Vegetais** (332 páginas) e da legislação consultada neste recorte acham **zero "bambu" e zero "broto de bambu"**: não foi localizada, no corpus consultado, norma oficial de classificação ou padrão de identidade e qualidade aprovado para broto de bambu. Essa ausência limita-se ao corpus consultado e **não autoriza inferir proibição sanitária ou alimentar** da comercialização do broto.
 
 **DOU (2026).** A busca de "broto de bambu" no DOU de 2026 não devolve norma nova. A pesquisa do in.gov.br
 estava em manutenção e a busca alternativa devolveu zero; ausência **procurada em fonte em transição**, e

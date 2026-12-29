@@ -19,7 +19,8 @@ frente: MERCADO-E-ATORES
 |---|---|
 | Fonte | Comex Stat — Ministério do Desenvolvimento, Indústria, Comércio e Serviços |
 | Base | arquivos anuais brutos de exportação e importação, 2020 a 2025, mais a tabela de NCM |
-| Recorte | **18 NCM distintos** no período, lista custodiada em `BAMBU_POR_NCM_2020_2025.csv` (16 em 2020 e 2021; 17 em 2022; 18 em 2023-2025) |
+| Recorte | **18 NCM distintos** no período, lista custodiada em `BAMBU_POR_NCM_2020_2025.csv` (união anual com valor positivo: **17** em 2020–2022 e **18** em 2023–2025; importação: 16 em 2020–2022, 18 em 2023–2024 e **17** em 2025; exportação: 15 em 2020–2021, 14 em 2022 e 16 em 2023–2025) |
+| Cobertura temporal de 2025 | **Ano completo (meses 1 a 12)**, confirmado por script em `IMP_2025.csv` (`CO_MES` = 1..12) |
 | Unidade | US$ FOB e quilograma líquido |
 | Extensão | 193 linhas no recorte agregado; a base bruta é de ~118 MB por ano |
 | Menções a bambu | o recorte é integralmente de bambu |
@@ -29,9 +30,7 @@ mede o mercado interno e **não mede o bambu que entrou classificado como madeir
 
 ## 2. Estrutura e organização
 
-A base é relacional: um registro por NCM, por fluxo e por ano, com valor em dólar e peso em quilo. O recorte agregado tem 193 linhas. **A pauta cresce com o tempo**: 16 NCM em 2020 e 2021, 17 em 2022, e 18 de 2023 a 2025. Os dois códigos que
-entram depois são 4418.73.00 (piso de bambu, de 2021 em diante) e 4418.91.00 (de 2023 em diante). **Isso é ressalva declarada**: a variação
-de 2020 para 2021 e de 2022 para 2023 mistura crescimento real com ampliação de pauta.
+A base é relacional: um registro por NCM, por fluxo e por ano, com valor em dólar e peso em quilo. O recorte agregado tem 193 linhas. **Reconciliação por script sobre o CSV custodiado:** a união anual de códigos com valor positivo soma **17 NCM em 2020, 2021 e 2022** e **18 NCM em 2023, 2024 e 2025**. O código **`4418.73.00`** (*piso de bambu*) já registra movimento desde **2020**; o 18º código, **`4418.91.00`** (*obras de carpintaria de bambu*, distinto de `4421.91.00`, *outras obras em bambu*), tem sua **primeira ocorrência no fluxo em 2023** (2023–2025), e em 2025 registrou apenas exportação (US$ 306; 20 kg) e zero importação. Essa distinção separa a primeira ocorrência no fluxo da data de vigência na nomenclatura e explica por que 2025 tem **17 códigos na importação** e **16 na exportação**. **Ressalva declarada:** a passagem de 2022 para 2023 mistura variação real de fluxo com a entrada de `4418.91.00` na série.
 
 ## 3. Problema e objetivos
 
@@ -47,9 +46,9 @@ não é produto**, e produto de bambu se distribui entre códigos genéricos.
 
 ## 5. Metodologia
 
-1. **Seleção dos NCM** que declaram bambu na descrição (até 18 códigos no período: 16 em 2020 e 2021, 17 em 2022 e 18 de 2023 a 2025, de bambu bruto para cestaria a móveis e pasta para papel).
-2. **Extração** dos arquivos anuais brutos do Comex Stat, sem filtro de valor mínimo.
-3. **Agregação** por ano e fluxo, somando valor e peso dos códigos vigentes em cada ano do recorte.
+1. **Seleção dos NCM** que declaram bambu na descrição (**18 códigos distintos no período 2020–2025**: 17 com movimento em 2020–2022 e 18 em 2023–2025, de bambu bruto para cestaria a móveis, obras de carpintaria e pasta para papel).
+2. **Extração** dos arquivos anuais brutos do Comex Stat (`IMP_2020.csv` a `IMP_2025.csv` e `EXP_2020.csv` a `EXP_2025.csv`, confirmando meses 1–12 em 2025), sem filtro de valor mínimo.
+3. **Agregação** por ano e fluxo, somando valor FOB (US$) e peso líquido (kg) dos códigos com registro positivo em cada ano.
 4. **Conferência** por sha256 dos 15 arquivos custodiados antes da soma.
 
 ## 6. Principais resultados
@@ -68,7 +67,7 @@ não é produto**, e produto de bambu se distribui entre códigos genéricos.
 **A importação mais que dobrou em cinco anos** (×2,22) e o **déficit chegou a US$ 41,9 milhões em 2025** (×2,21 em relação a 2020). A exportação cresceu
 mais em proporção (×3,44) e continua **88 vezes menor** que a importação em valor.
 
-**Composição da importação em 2025 (18 NCM):**
+**Composição da importação em 2025 (17 NCM com importação positiva; `4418.91.00` teve apenas exportação em 2025):**
 
 | NCM | descrição | US$ | % do total | US$/kg |
 |---|---|---|---|---|
@@ -77,13 +76,13 @@ mais em proporção (×3,44) e continua **88 vezes menor** que a importação em
 | 4419.11.00 | tábua de cortar | 4.169.571 | 9,8% | 1,72 |
 | 4602.11.00 | obras de cestaria | 3.744.697 | 8,8% | 2,22 |
 | 4419.12.00 | hashi (pauzinho) | 3.121.510 | 7,4% | 1,18 |
-| demais códigos da pauta (soma residual em 2025) | móveis, assentos, perfilado, carvão, broto, pasta, compensado, piso, esteiras, divisórias, entrançar (nota: os 5 códigos acima somam US$ 39.618.935 e o residual fecha em US$ 2.786.261; conferir na auditoria externa contra `BAMBU_POR_NCM_2020_2025.csv` quantos dos 13 códigos restantes tiveram importação positiva em 2025) | 2.786.261 | 6,6% | — |
+| demais 12 códigos com importação positiva em 2025 | madeira perfilada (`4409.21.00`), móveis (`9403.82.00`), bambu bruto (`1401.10.00`), louça descartável (`4823.61.00`), pasta para papel (`4706.30.00`), compensado (`4412.10.00`), esteiras/divisórias (`4601.21.00`), piso (`4418.73.00`), assentos (`9401.52.00`), matérias para entrançar (`4601.92.00`), carvão (`4402.10.00`) e broto preparado (`20059100`) | 2.786.261 | 6,6% | — |
 
-**Os cinco primeiros códigos concentram 93,4% do valor importado.**
+**Classificação 96,2% / 3,8% em 2025 (importação):** seis códigos classificados como matéria-prima ou insumo semiacabado (`4409.21.00`, `1401.10.00`, `4706.30.00`, `4412.10.00`, `4601.92.00` e `4402.10.00`) somam **US$ 1.606.711 (3,79% ≈ 3,8%)**; os demais 11 códigos importados somam **US$ 40.798.485 (96,21% ≈ 96,2%)** em bens transformados ou manufaturados.
 
-**O achado do preço por quilo:** em 2025 o Brasil **importou a US$ 1,56/kg e exportou a US$ 3,80/kg**. O país **compra volume manufaturado barato e
-vende pouco, de maior valor agregado**. A pauta exportadora em 2025 é liderada pela mesma NCM 4421.91.00 (US$ 281.543, 58% do total), seguida de
-artigos de mesa ou cozinha (US$ 85.895 a **US$ 11,54/kg**) e cestaria (US$ 15.087 a **US$ 29,82/kg**).
+**Os cinco primeiros códigos concentram 93,4% do valor importado.** Em peso líquido, o Brasil importou **27.159.957 kg (27.160 t)** e exportou **127.269 kg (127,3 t)** em 2025 — a tonelagem exportada equivale a **0,47%** da importada.
+
+**O achado do preço por quilo:** em 2025 o Brasil **importou a US$ 1,56/kg e exportou a US$ 3,80/kg**. A diferença reflete pautas heterogêneas (importação de alto volume e baixo valor unitário versus exportação diminuta de itens de maior preço por quilo, sem que isso demonstre valor agregado industrial sistêmico). A pauta exportadora em 2025 é liderada pela mesma NCM `4421.91.00` (US$ 281.543, 58,3% do total), seguida de artigos de mesa ou cozinha (`4419.19.00`, US$ 85.895 a **US$ 11,54/kg**) e cestaria (`4602.11.00`, US$ 15.087 a **US$ 29,82/kg**).
 
 ## 7. Avaliação crítica e limitações
 
@@ -92,13 +91,12 @@ que o valor sozinho não permite: **a que preço por quilo**.
 
 **Limites que a ficha declara:**
 
-- **Não há NCM de bambu.** O recorte é uma **lista de até 18 códigos no período** (16 em 2020–2021, 17 em 2022, 18 em 2023–2025), e produto de bambu fora dela não aparece. **O número é piso, não total.**
-- **Importação não significa consumo final**: parte do que entra é insumo para indústria nacional.
-- **Preço por quilo agrega produtos heterogêneos** — comparar 1,56 com 3,80 dólares por quilo compara pautas diferentes, não competitividade da mesma
-  coisa.
+- **Não há NCM exclusivo para toda a cadeia do bambu.** O recorte é uma **lista de 18 códigos no período** (17 com movimento em 2020–2022; 18 em 2023–2025), e produto de bambu fora dela não aparece. **O número é piso, não total.**
+- **Importação não significa consumo final nem dimensão do mercado interno**: parte do que entra pode ser insumo ou revenda, e a base não mede produção doméstica.
+- **Preço por quilo agrega produtos heterogêneos** — comparar US$ 1,56/kg com US$ 3,80/kg compara pautas diferentes, não competitividade nem valor agregado do mesmo produto.
 - **Peso bruto e líquido não são a mesma coisa**: a base traz quilo líquido, e embalagem fica fora.
 - **Nada aqui diz quem importa** — não há importador na base pública.
-- **A série de 2025 pode ser parcial**, dependendo do mês de extração; conferir a data de fechamento antes de citar o ano como completo.
+- **A série de 2025 cobre os 12 meses completos** (`CO_MES` 1 a 12 conferido por script em `IMP_2025.csv`).
 
 ## 8. Inserção no estado da arte
 

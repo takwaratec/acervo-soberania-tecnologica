@@ -35,7 +35,7 @@ As vistorias e tratativas prévias conduzidas pelo INCRA e pelo MDA, iniciadas n
 
 ## 3. O que este achado responde — e o que permanece em aberto
 
-**O que muda na leitura do eixo:** a antiga base territorial do conglomerado no Maranhão não é mais uma caixa fechada sob silêncio absoluto. Há um processo formal de transferência de domínio de grande escala (**72.505,69 ha**, com 31 assentamentos no Maranhão) do passivo empresarial privado para a Política Nacional de Reforma Agrária.
+**O que muda na leitura do eixo:** a antiga base territorial do conglomerado no Maranhão deixou de estar sem qualquer pista pública. O anúncio de 2026 registra um procedimento formal de adjudicação tributária de grande porte (**72.505,69 ha**, com 31 assentamentos previstos no Maranhão), mas trata-se de **anúncio fundiário em fontes jornalísticas/oficiais indiretas**, o que **não comprova transferência consumada nem registro imobiliário definitivo** nem sobreposição com os bambuzais históricos.
 
 **O que este achado NÃO prova:**
 
