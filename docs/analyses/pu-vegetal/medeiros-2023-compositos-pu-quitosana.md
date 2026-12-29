@@ -7,7 +7,7 @@ ano: 2023
 instituicao: "Universidade de São Paulo — Instituto de Química de São Carlos (IQSC-USP)"
 identificador: "tde-02042024-163522"
 doi: "10.11606/T.75.2023.tde-02042024-163522"
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
 frente_referencia: PU-VEGETAL
 fonte_primaria: "PDF integral de 213 páginas (texto nativo extraído via PyMuPDF); SHA-256: d9c1319a131a6e809a857ca6feb3e85ffd33ed1dcb887226a3bbb4ba75b0395a"
 pacote_fonte_privado: "_privado/fontes-academicas/2023-medeiros-compositos-pu-quitosana/original.pdf"
@@ -15,6 +15,8 @@ hash_sha256: "d9c1319a131a6e809a857ca6feb3e85ffd33ed1dcb887226a3bbb4ba75b0395a"
 custodia_drive: "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/pu-vegetal-20261218/"
 data_revisao: 2026-12-29
 responsavel_curadoria: "Fabio Takwara"
+homologado_por: "Fabio Takwara (ato soberano PR #571, issuecomment-8201315873, 2026-12-29)"
+parecer: "Editoria Geral / Sol (matriz 8194094587; B01-B03 PASS 8196793376 e 8201315873)"
 ---
 
 # Fundamento químico, térmico e mecânico de poliuretanas de óleo de mamona (MDI e HDI) e compósitos com quitosana

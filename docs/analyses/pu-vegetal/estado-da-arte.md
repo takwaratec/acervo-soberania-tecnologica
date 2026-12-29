@@ -1,7 +1,7 @@
 ---
 schema: ACERVO_ESTADO_DA_ARTE
 tipo_documental: estado-da-arte
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
 homologacao_automatica: false
 editoria: Materiais e Biopolímeros
 vinheta: Poliuretano Vegetal
@@ -18,6 +18,8 @@ frente_referencia: PU-VEGETAL
 versao: 6
 natureza_declarada: "síntese interpretativa em prosa autoral restrita ao corpus custodiado; versão canônica única em Markdown com saneamento científico R3 (B01–B08) e bibliografia ABNT reconciliada"
 declaracao_ia: "produção assistida por inteligência artificial; seleção das obras, tese, encerramento, conferência das fontes e responsabilidade de homologação são humanas"
+homologado_por: "Fabio Takwara (ato soberano PR #571, issuecomment-8201315873, 2026-12-29)"
+parecer: "Editoria Geral / Sol (matriz 8194094587; B01-B03 PASS 8196793376 e 8201315873)"
 ---
 
 # Poliuretano de óleo de mamona: o que a literatura mede, o que ela repete e o que ainda não sabe

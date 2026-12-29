@@ -8,7 +8,7 @@ ano: "s.d."
 instituicao: "Pontifícia Universidade Católica do Rio de Janeiro (PUC-Rio), Departamento de Engenharia Civil"
 doi: "não declarado na fonte"
 identificador: "relatório institucional com autoria e orientação declaradas; sem DOI, ISBN ou código interno no PDF"
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
 frente_referencia: PU-VEGETAL
 fonte_primaria: "PDF integral de 13 páginas (texto nativo extraído com PyMuPDF); SHA-256: cba05d20ee494e5ee2e9b8774c6cffb5b85fc6f4dab02eb9a935f91cb4ab36d7; citações e tabelas conferidas contra o PDF"
 pacote_fonte_privado: "_privado/fontes-documentais/pu-vegetal-2026-07-14/sd-naccache-tratamentos-bambu-concreto/original.pdf"
@@ -17,6 +17,8 @@ data_revisao: 2026-12-29
 responsavel_curadoria: "Fabio Takwara"
 assistencia_documental: "agente de IA, sujeito a revisao humana"
 homologacao_automatica: false
+homologado_por: "Fabio Takwara (ato soberano PR #571, issuecomment-8201315873, 2026-12-29)"
+parecer: "Editoria Geral / Sol (matriz 8194094587; B01-B03 PASS 8196793376 e 8201315873)"
 ---
 
 # Tratamentos impermeabilizantes de bambu para reforço em concreto

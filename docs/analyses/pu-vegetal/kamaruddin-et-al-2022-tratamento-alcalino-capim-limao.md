@@ -12,7 +12,7 @@ ano: 2022
 veiculo: "Polymers, v. 14, n. 14, art. 2769"
 doi: 10.3390/polym14142769
 licenca: "CC BY 4.0 (declarada na p. 1)"
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
 frente_referencia: PU-VEGETAL
 fonte_primaria: "PDF integral de 26 páginas (texto nativo extraído com PyMuPDF); SHA-256: 8ab9891582da7fd87b24bb8238f87aa30492dd5fae1246fcacf7bdf0fff9afb5"
 pacote_fonte_privado: "_privado/fontes-academicas/revisao-89/2022-kamaruddin-alkali-lemongrass-composite/original.pdf"
@@ -21,6 +21,8 @@ data_revisao: 2026-12-29
 responsavel_curadoria: "Fabio Takwara"
 assistencia_documental: "agente de IA, sujeito a revisão humana"
 homologacao_automatica: false
+homologado_por: "Fabio Takwara (ato soberano PR #571, issuecomment-8201315873, 2026-12-29)"
+parecer: "Editoria Geral / Sol (matriz 8194094587; B01-B03 PASS 8196793376 e 8201315873)"
 ---
 
 # Tratamento alcalino de fibras de capim-limão (*Cymbopogon citratus*) em biocompósito de amido de mandioca e cera de palma — Kamaruddin et al. (2022)

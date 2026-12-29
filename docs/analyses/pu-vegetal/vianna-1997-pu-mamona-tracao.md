@@ -10,7 +10,7 @@ instituicao: "Universidade de São Paulo (USP), Programa Interunidades em Bioeng
 tipo: dissertacao
 doi: "não declarado na fonte"
 identificador: "dissertação de mestrado em Bioengenharia (Ribeirão Preto e São Carlos); sem DOI ou ISBN declarado no PDF"
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
 frente_referencia: PU-VEGETAL
 fonte_primaria: "PDF integral digitalizado com camada OCR de 71 páginas digitais (67 páginas na ficha catalográfica; texto extraído com PyMuPDF); SHA-256: c3d922608992f056b46c3b4ab846905968a281021029fc696833bcf59289ecee; tabelas e anexos conferidos contra o PDF"
 pacote_fonte_privado: "_privado/fontes-documentais/chatbot-takwara-2026-07-14/1997-vianna-pu-mamona-tracao/original.pdf"
@@ -19,6 +19,8 @@ data_revisao: 2026-12-29
 responsavel_curadoria: "Fabio Takwara"
 assistencia_documental: "agente de IA, sujeito a revisao humana"
 homologacao_automatica: false
+homologado_por: "Fabio Takwara (ato soberano PR #571, issuecomment-8201315873, 2026-12-29)"
+parecer: "Editoria Geral / Sol (matriz 8194094587; B01-B03 PASS 8196793376 e 8201315873)"
 ---
 
 # Tração de elastômero de poliuretana de óleo de mamona para luvas de soquetes protéticos

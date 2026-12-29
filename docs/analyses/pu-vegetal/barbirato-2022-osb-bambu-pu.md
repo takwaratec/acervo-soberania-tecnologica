@@ -1,6 +1,6 @@
 ---
 tipo_documental: ficha-cientifica
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
 fonte_primaria: PDF integral conferido (19 páginas)
 titulo: "Otimização do uso de resina poliuretana de óleo de mamona em painéis OSB de bambu Dendrocalamus asper"
 autores:
@@ -31,6 +31,8 @@ palavras_chave:
 - EN 300
 data_revisao: 2026-08-24
 responsavel_curadoria: Fabio Takwara
+homologado_por: "Fabio Takwara (ato soberano PR #571, issuecomment-8201315873, 2026-12-29)"
+parecer: "Editoria Geral / Sol (matriz 8194094587; B01-B03 PASS 8196793376 e 8201315873)"
 ---
 
 > **Síntese:** Artigo técnico-científico (Ciência Florestal, v. 32, n. 1, p. 187-205, 2022) de

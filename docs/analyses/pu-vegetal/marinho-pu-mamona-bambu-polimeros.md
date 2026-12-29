@@ -1,6 +1,6 @@
 ---
 tipo_documental: ficha-cientifica
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
 fonte_primaria: PDF integral conferido (5 páginas)
 titulo: "Caracterização física e térmica de poliuretano de mamona com partículas de bambu"
 autores:
@@ -31,6 +31,8 @@ palavras_chave:
   - termogravimetria
 data_revisao: 2026-07-31
 responsavel_curadoria: Fabio Takwara
+homologado_por: "Fabio Takwara (ato soberano PR #571, issuecomment-8201315873, 2026-12-29)"
+parecer: "Editoria Geral / Sol (matriz 8194094587; B01-B03 PASS 8196793376 e 8201315873)"
 ---
 
 > **Síntese:** Artigo técnico-científico (Polímeros, vol. 23, n. 2, p. 201-205, 2013) que produz e caracteriza compósitos de resina poliuretana à base de óleo de mamona (POLIBOND, da Cequil) com partículas de bambu *Dendrocalamus giganteus* (10, 15 e 20% de PU em peso, prensados a 90 °C e 6,25 MPa — sem amostra controle livre de resina). Entre os teores de 10%, 15% e 20% de resina, a absorção máxima de água caiu de 68,3% (10%) para 33,7% (15%) e 22,9% (20%), a dureza Shore D variou de 65,8 para 67,7, e a termogravimetria indicou interação química entre bambu e PU na polimerização in situ; para teor de umidade (9,9% → 8,8%) e inchamento (16,3% → 12,3%), os próprios autores declararam não haver diferença estatisticamente significativa. Os autores justificam o estudo pelo aproveitamento de resíduos de bambu com uma resina que descrevem como livre de compostos orgânicos voláteis (COVs), embora o artigo não realize ensaio de emissão de COVs.

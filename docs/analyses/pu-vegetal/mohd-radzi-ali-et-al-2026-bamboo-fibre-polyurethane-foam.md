@@ -16,7 +16,7 @@ veiculo: "BioResources 21(3), 5768-5784"
 doi: "10.15376/biores.21.3.5768-5784"
 identificador: "10.15376/biores.21.3.5768-5784"
 source_url: "https://doi.org/10.15376/biores.21.3.5768-5784"
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
 frente_referencia: PU-VEGETAL
 fonte_primaria: "PDF integral de 17 páginas (pp. 5768–5784, texto nativo extraído via PyMuPDF); SHA-256: 7198c8c8386fd5417f6d47dfe69cad0a4517f94a1e41bca30a9116aca78578cd"
 pacote_fonte_privado: "_privado/fontes-documentais/DOM-HAB-R1/03_originais/P03-02_Bamboo_Fibre_PU_Foam_BioResources_2026.pdf"
@@ -25,6 +25,8 @@ custodia_drive: "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/pu-vegetal-2
 data_revisao: 2026-12-29
 responsavel_curadoria: "Fabio Takwara"
 homologacao_automatica: false
+homologado_por: "Fabio Takwara (ato soberano PR #571, issuecomment-8201315873, 2026-12-29)"
+parecer: "Editoria Geral / Sol (matriz 8194094587; B01-B03 PASS 8196793376 e 8201315873)"
 ---
 
 # Compósitos de espuma de poliuretano reforçados com fibra curta de bambu: efeito do teor de carga (5% a 20% em massa)

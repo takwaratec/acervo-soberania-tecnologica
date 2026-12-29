@@ -6,7 +6,7 @@ autores:
 ano: 2020
 instituicao: "Universidade Estadual do Norte Fluminense Darcy Ribeiro (UENF) — Programa de Pós-Graduação em Engenharia e Ciência dos Materiais"
 identificador: "Dissertação de Mestrado (UENF, Campos dos Goytacazes, abril de 2020; aprovada em 24/04/2020); sem DOI ou ISBN declarado no PDF"
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
 frente_referencia: PU-VEGETAL
 fonte_primaria: "PDF integral de 96 páginas (texto nativo extraído via PyMuPDF); SHA-256: 2d7fdf95797f18bd4c2ba5de52962e26e5fa3ca3ea75f8ea8576c21113148748"
 pacote_fonte_privado: "_privado/fontes-documentais/pu-vegetal-2026-07-14/2020-lopes-osb-bambu/original.pdf"
@@ -14,6 +14,8 @@ hash_sha256: "2d7fdf95797f18bd4c2ba5de52962e26e5fa3ca3ea75f8ea8576c21113148748"
 custodia_drive: "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/pu-vegetal-20261218/"
 data_revisao: 2026-12-29
 responsavel_curadoria: "Fabio Takwara"
+homologado_por: "Fabio Takwara (ato soberano PR #571, issuecomment-8201315873, 2026-12-29)"
+parecer: "Editoria Geral / Sol (matriz 8194094587; B01-B03 PASS 8196793376 e 8201315873)"
 ---
 
 # Compósitos de resíduos fibrosos de bambu e resina poliuretana de óleo de mamona comparados a OSB comercial
