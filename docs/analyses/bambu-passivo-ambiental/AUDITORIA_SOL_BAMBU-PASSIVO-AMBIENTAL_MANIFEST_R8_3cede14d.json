@@ -1,0 +1,68 @@
+{
+  "schema": "TAKWARATEC_R4_AUDIT_MANIFEST_R1",
+  "versao": "2.0.0",
+  "manifest_id": "BAMBU-PASSIVO-AMBIENTAL-SANEAMENTO-EDITORIAL-DOCUMENTAL-20261228-R8",
+  "status": "ABERTO",
+  "gerado_utc": "2026-12-29T01:40:40Z",
+  "tipo": "DELTA_CONTEUDO_EDITORIAL_DOCUMENTAL_AMPLIADO",
+  "frente": "bambu-passivo-ambiental",
+  "goal_id": "PASSIVO_AMBIENTAL_RECORTE_QUIMICO_SANEAMENTO_EDITORIAL_DOCUMENTAL_R4",
+  "pr_alvo": "https://github.com/takwaratec/acervo-soberania-tecnologica/pull/566#issuecomment-8169841135",
+  "pr_interfrente_liese1994": "https://github.com/takwaratec/acervo-soberania-tecnologica/pull/565#issuecomment-8169845345",
+  "autoridade": "FABIO_TAKWARA (soberano) — ampliacao editorial e documental de 2026-12-28",
+  "alvo_branch": "antigravity/bambu-passivo-saneamento-b02-20261228",
+  "alvo_commit": "3cede14d7ed075eb866e630af6dadb95618e8186",
+  "head_web_preservado": "8eb9bcf55868179d7d398226749bb414a8d7fab8",
+  "referencias_inter_frentes": {
+    "liese_1994_pr565": {
+      "frente_titular": "BAMBU-TRATAMENTO",
+      "commit": "1594933832cb8a1f9839c2057337eeb262c15ca6",
+      "ficha_path": "docs/analyses/bambu-tratamento/ficha-liese-1994-impregnacao-polimeros.md",
+      "git_blob_sha": "6e0b8e47fc68498d513627592bddc00be87835a2",
+      "sha256": "a0f32b2ee4fc0a810836bf39088f581af03a4cbe1ec9757d0fd8daa429fe3d93",
+      "pdf_sha256": "5eda503ce56df93a6cda64d22bfdd0229b561f760d74b2c3ffa09261f4878868",
+      "estado_documental": "em-revisao-documental"
+    },
+    "unep_globalabc_2023": {
+      "frente_titular": "BAMBU-BOTANICA",
+      "ficha_path": "docs/analyses/bambu-botanica/ficha-unep-globalabc-2023-building-materials-climate.md",
+      "doi": "10.59117/20.500.11822/43293",
+      "pdf_sha256": "dfce7bc7ae61c7d8b5e541f4c62197fd99b044fcd9208bf4f948b82ee4e4d31f",
+      "estado_documental": "homologado-documentalmente"
+    },
+    "almeida_2017": {
+      "frente_titular": "BAMBU-ESTRUTURAL",
+      "ficha_path": "docs/analyses/bambu-estrutural/almeida-2017-balc-insumo-industrial-brasil.md",
+      "pdf_sha256": "73165684aeaf03640405641e5aa1327de514afa29fa455dd830e5d4f77ddf40b",
+      "estado_documental": "em-revisao-documental"
+    },
+    "araujo_2025": {
+      "frente_titular": "BAMBU-TRATAMENTO",
+      "ficha_path": "docs/analyses/bambu-tratamento/ficha-araujo-2025-acv-acre.md",
+      "doi": "10.14295/bjs.v4i4.719",
+      "pdf_sha256": "0c0037760870a02e465492b2a9ba142b58adf61aaef80b99662735a2cf28c68d",
+      "estado_documental": "em-revisao-documental"
+    }
+  },
+  "arquivos_do_delta": [
+    {
+      "path": "docs/analyses/bambu-passivo-ambiental/LEITURA_estado-da-arte-passivo-ambiental.md",
+      "bytes": 39652,
+      "sha256": "ee677d54f0542cb32f41cae3d22fdbadc39d97629938af4f8a9fc67005b5007e",
+      "git_blob_sha": "9373d9b91b427666e79a308c627b283e3a2998e8"
+    },
+    {
+      "path": "docs/analyses/bambu-passivo-ambiental/NOTA_R8_SANEAMENTO_EDITORIAL_DOCUMENTAL_20261228.md",
+      "bytes": 6077,
+      "sha256": "0257f358fffc6b8281fdb3257804223bc85615d47bb45230dc4e857ad5acb577",
+      "git_blob_sha": "f2694887a52a78d9538edb82df241e9e57370a98"
+    }
+  ],
+  "ata_anterior_intacta": {
+    "path": "docs/analyses/bambu-passivo-ambiental/ATA_DE_HOMOLOGACAO_20261224.md",
+    "bytes": 6768,
+    "sha256": "c320631d0f95b167920451284fe3abe38e1e4d3f066a901b72a771ffa700fad5",
+    "git_blob_sha": "0502387d8d57a4982bad12bc8d5a671d1f91b205"
+  },
+  "homologacao_automatica": false
+}
