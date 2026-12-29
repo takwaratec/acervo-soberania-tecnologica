@@ -101,6 +101,10 @@ DOI/reserva no manifesto; sem placeholder `10.5281/zenodo.0000000`, sem badge SV
 depósito, sem segredo, e-mail ou caminho local/privado; `sha256` e existência de cada arquivo;
 `fonte.commit` sha1 de 40 hex.
 
+Licença CC0: o vocabulário da API Zenodo usa `cc0-1.0`, mas o rascunho/registro retorna o alias
+histórico `cc-zero`. O CLI aceita as duas grafias, normaliza para `cc0-1.0` no payload e compara
+`cc-zero` e `cc0-1.0` como equivalentes; licença de outra família continua sendo divergência.
+
 ## Autorização (`TAKWARATEC_AUTORIZACAO_PUBLICACAO_R1`)
 
 ```json
