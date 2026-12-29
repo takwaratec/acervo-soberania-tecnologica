@@ -2,7 +2,7 @@
  "front": "ORCID-ZENODO-R1",
  "repo": "takwaratec/acervo-soberania-tecnologica",
  "write_scope": [
-  "docs/analyses/visao-do-autor/**"
+  "scripts/publicacao/**"
  ],
  "nome_humano": "ORCID–Zenodo — unificação dos perfis e correção documental da visão autoral",
  "aberta_por": "FABIO_SOBERANO",
@@ -23,5 +23,39 @@
  "nao_e_map": true,
  "aviso": "frente aberta em runtime; o MAPA_DE_FRENTES_R4 permanece o catalogo das herdadas",
  "promovida_em": "2026-12-19T15:25:16Z",
- "promovida_por_task": "ORCID-ZENODO-R1-CORRECAO-ORCID-INDICE-20261219-R1"
+ "promovida_por_task": "ORCID-ZENODO-R1-CORRECAO-ORCID-INDICE-20261219-R1",
+ "emendas": [
+  {
+   "emenda": "ORCID-ZENODO-R1 recebe scripts/publicacao/** em takwaratec/acervo-soberania-tecnologica para a infraestrutura minima de publicacao cientifica (CLI Python: inventario, preparacao, validacao, simulacao, deposito, publicacao, reconciliacao) e para a ficha candidata do ALMANAKE TAKWARA — Volume 1",
+   "antes": [
+    "docs/analyses/visao-do-autor/**"
+   ],
+   "depois": [
+    "docs/analyses/visao-do-autor/**",
+    "scripts/publicacao/**"
+   ],
+   "autorizada_por": "FABIO_SOBERANO",
+   "data": "2026-12-29",
+   "motivo": "o caminho scripts/publicacao/** estava fora do escopo documental registrado da frente; a autorizacao soberana de 29/12/2026 autoriza encaminhar a lideranca R4 a admissao de contrato e claim para a infraestrutura minima e manda resolver a autorizacao do caminho antes da implementacao",
+   "ato": "Autorizo encaminhar a lideranca R4 a admissao de contrato e claim para implantacao da infraestrutura minima de publicacao cientifica, preservando a frente ORCID-ZENODO-R1. ESCopo: ... Implementar CLI Python para inventario, preparacao, validacao, dry-run, deposito, publicacao e reconciliacao ... Antes da implementacao, resolver a autorizacao do caminho acervo/scripts/publicacao/, atualmente fora do escopo documental registrado da frente.",
+   "nao_autoriza": "nao autoriza deposito real, publicacao, reserva de DOI, alteracao de perfis ORCID, aposento do ORCID historico, exclusao de rascunhos, interferencia na PR #413, alteracao do Release 1/R2/R3; escrita limitada aos caminhos declarados",
+   "emenda_gemea": "espelho governanca/frentes/ORCID-ZENODO-R1.json na main do acervo a sincronizar pela regencia"
+  },
+  {
+   "emenda": "ORCID-ZENODO-R1 deixa de declarar docs/analyses/visao-do-autor/** e mantem apenas scripts/publicacao/** no acervo",
+   "antes": [
+    "docs/analyses/visao-do-autor/**",
+    "scripts/publicacao/**"
+   ],
+   "depois": [
+    "scripts/publicacao/**"
+   ],
+   "autorizada_por": "FABIO_SOBERANO",
+   "data": "2026-12-29",
+   "motivo": "o gate A7/A9.2 recusou a sobreposicao identica com a frente dona MTCC-MEMORIA-AUTORAL (escopo de docs/analyses/visao-do-autor/** foi transferido a ela por decisao soberana de 19/12/2026, opcao b); a frente ORCID-ZENODO-R1 permanece para coordenacao/ficha e para a infraestrutura em scripts/publicacao/**",
+   "ato": "Decisao soberana de 19/12/2026 (opcao b): a correcao da gaveta visao-do-autor sai como contrato da frente dona MTCC-MEMORIA-AUTORAL; ORCID-ZENODO-R1 fica para coordenacao/ficha. Autorizacao de 29/12/2026: preservar a frente ORCID-ZENODO-R1 e resolver a autorizacao do caminho acervo/scripts/publicacao/.",
+   "nao_autoriza": "nao autoriza escrita em docs/analyses/visao-do-autor/** nem em qualquer outra gaveta; nada muda em deposito/publicacao/perfil",
+   "emenda_gemea": "espelho governanca/frentes/ORCID-ZENODO-R1.json e MANIFESTO.json na main do acervo (este commit)"
+  }
+ ]
 }

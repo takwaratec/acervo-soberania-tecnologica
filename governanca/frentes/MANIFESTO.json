@@ -3,8 +3,8 @@
  "origem_repo": "takwaratec/TakwaraTec-Laboratorio-Editorial",
  "por_que_uma_copia": "o repositorio de governanca e privado e o acervo e publico",
  "mantido_por": "REGENCIA",
- "origem_commit": "7a46c26f5254b828a4a5f9aa00706719c6e47158",
- "sincronizado_em": "2026-12-27",
+ "origem_commit": "b172bd3933a8f9b8094f5e7102e3ed1bd73a54ff",
+ "sincronizado_em": "2026-12-29",
  "arquivos": {
   "ALMANAKE.json": {
    "sha256": "b516c72456d18b2ce05602041f4d0c5c049a1bc620bd2a2f58dab1d2331c10df",
@@ -131,8 +131,8 @@
    "bytes": 2899
   },
   "ORCID-ZENODO-R1.json": {
-   "sha256": "9eabd23cfd9cc00c484217af1e630b1141d65f387df8de48a87adb2183faf28c",
-   "bytes": 2292
+   "sha256": "37873dddd1433d39d01641ce453c61f85b634627741ba8653631cadf79d37c6c",
+   "bytes": 5196
   },
   "POVOS-INDIGENAS.json": {
    "sha256": "e0c6fc848fa36559414c113505ba6a1d3b7a3500b4a5d30dbf9df4d49c427179",
