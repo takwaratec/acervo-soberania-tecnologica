@@ -2,7 +2,7 @@
 tipo_documental: ficha-cientifica
 estado_documental: em-revisao-documental
 fonte_primaria: PDF integral conferido (19 páginas)
-titulo: "Optimização do uso de resina poliuretana de óleo de mamona em painéis OSB de bambu Dendrocalamus asper"
+titulo: "Otimização do uso de resina poliuretana de óleo de mamona em painéis OSB de bambu Dendrocalamus asper"
 autores:
 - Barbirato, Guilherme Henrique Ament
 - Gauss, Christian
@@ -86,8 +86,7 @@ resina otimiza o desempenho físico-mecânico frente à norma europeia EN 300 (2
 ## 4. Referencial teórico
 
 - OSB = painel de partículas orientadas (strands), engenharia de madeira recomposta;
-- resina poliuretana de óleo de mamona: alternativa ao MDI/PF convencional, sem formaldeído e sem
-COVs, derivada de fonte renovável;
+- resina poliuretana de óleo de mamona: alternativa ao MDI/PF convencional, livre de formaldeído (o artigo não reporta medição de COVs), derivada de fonte renovável;
 - caracterização de bambu: densidade (real e aparente), composição química (holocelulose, lignina)
 e anatomia (feixes vasculares, fibras, parênquima);
 - norma europeia EN 300 (2002) — classificação de painéis OSB tipos 1 a 4 (não estrutural; estrutural
@@ -129,7 +128,7 @@ menos resina para aglomeração.
 | T2 | 10% | 638,28 | 28,81 | 13,00 |
 | T3 | 12% | 650,60 | 28,94 | 9,70 |
 | T4 | 15% | 643,46 | 23,51 | 8,45 |
-| EN 300 (2002) | | — | — | T1:25 / T2:20 / T3:15 / T4:12 |
+| EN 300 (2002) | | — | — | Tipo 1: 25 / Tipo 2: 20 / Tipo 3: 15 / Tipo 4: 12 |
 
 **Propriedades mecânicas (Table 4):**
 

@@ -80,7 +80,7 @@ O concreto de cimento Portland é poroso e suscetível à penetração de água 
 > Os itens abaixo são afirmações da fonte, não validações da curadoria.
 
 **Impregnação:**
-- O ganho de polímero foi maior nos traços com menor conteúdo de cimento: acréscimo superior a 100% (traço 1:4), acima de 25% (1:3) e cerca de 13% (1:2), com incremento proporcional de resistência;
+- O incremento de resistência à compressão após impregnação foi maior nos traços com menor conteúdo de cimento: acréscimo superior a 100% no traço 1:4 (18,3 → 39,1 MPa, +113,7%), acima de 25% no traço 1:3 (30,1 → 38,2 MPa, +26,9%) e cerca de 13%–14% no traço 1:2 (50,9 → 58,1 MPa, +14,1%), conforme Tabela 10 (p. 94) e Seção 7.1 (p. 138); os valores numéricos de ganho percentual de polímero da Tabela 11 (p. 95) não são legíveis na camada OCR do PDF escaneado e permanecem não transcritos;
 - A maior resistência à compressão dos impregnados chegou a cerca de 2x a dos não impregnados (p. 143); tração >55% nos traços 1:3 e 1:4; módulo de deformação ligeiramente superior;
 - Absorção de água reduzida em média ~98% (até 99% no traço mais rico) — capilares e microfissuras preenchidos pela resina (p. 139);
 - Abrasão: aumento médio de ~70% na resistência à perda de massa por desgaste (100 e 200 rotações), atribuído à ancoragem pasta-agregado promovida pela resina (p. 139-140);

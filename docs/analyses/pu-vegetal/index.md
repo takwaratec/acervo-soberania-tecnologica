@@ -139,6 +139,8 @@ O corpus herdado da R1 teve seu reprocessamento documental concluído em 29/12/2
 - [Custódia reconciliada — 24/12/2026](NOTA_CUSTODIA_RECONCILIADA_20261224.md) — confirmação por `rclone hashsum sha256` dos 36/36 PDFs no Google Drive pessoal.
 - [Custódia, varredura local, busca recente e fechamento R4 — 29/12/2026](CUSTODIA_RODADA_HOMOLOGACAO_20261229.md) — fechamento das 21 fichas sem âncora (36/36 ancoradas), correção das 2 fichas `homologado-documentalmente`, varredura local, busca OpenAlex 2024–2026, 7 novas fichas R4 e custódia verificada em `pu-vegetal-20261229/`.
 - [Reconciliação nominal de homologação documental — 29/12/2026](RECONCILIACAO_HOMOLOGACAO_PU_VEGETAL_20261229.md) — inventário nominal de todos os objetos da gaveta, estados documentais, cobertura de auditoria independente, encaminhamento interfrentes (Art. 11.9) e pendências residuais.
+- [Encaminhamento interfrentes Art. 11.9 para MAMONA-AGROENERGIA — 29/12/2026](ENCAMINHAMENTO_ART11_9_MAMONA_AGROENERGIA_20261229.md) — solicitação pontual de validação documental das séries econômicas e de comércio exterior da mamona, sem extrapolar `write_scope`.
+- [Pacote de Auditoria Externa (Sol) — 29/12/2026](PACOTE_AUDITORIA_SOL_PU_VEGETAL_20261229.md) — inventário determinístico dos 45 objetos citados (40 fichas científicas/acadêmicas + 5 não científicas) com SHA-256 das fichas e PDFs, caminhos `_privado/` e custódia no Google Drive pessoal, para auditoria exclusiva do Sol pelo ChatGPT.
 
 ---
 

@@ -1,7 +1,7 @@
 ---
 tipo_documental: ficha-tecnica-de-produto
 titulo: "MAMONEX® RD70 — resina expansiva rígida de poliuretano vegetal"
-entidade_responsavel: "Imperveg (conforme identificação comercial do produto e do acervo)"
+entidade_responsavel: "IMPERVEG® Polímeros Indústria e Comércio Ltda - EPP (Aguaí – SP; rodapé gráfico da p. 1)"
 ano: "s.d."
 identificador_tecnico: "Produto MAMONEX® RD70; ficha comercial de 1 página sem data, número de revisão ou código de lote declarados"
 estado_documental: em-revisao-documental
@@ -27,7 +27,7 @@ assistencia_documental: "agente de IA, sujeito a revisão humana"
 | Campo | Dado verificado no PDF (p. 1) |
 |---|---|
 | **Produto** | MAMONEX® RD70 (p. 1) |
-| **Entidade responsável** | O texto extraído da p. 1 identifica a marca registrada `MAMONEX® RD70` sem repetir a razão social no corpo textual (razão social Imperveg associada ao cabeçalho/pacote comercial do produto e confirmada em fontes terceiras como Pereira, 2020, p. 3 e p. 36) |
+| **Entidade responsável** | `IMPERVEG® Polímeros Indústria e Comércio Ltda - EPP` (logotipo `imperveg Poliuretano Vegetal` no topo e rodapé gráfico na p. 1: Estrada de Servidão, Gleba A2, Bairro Cachoeira do Itupeva, CP 78, Aguaí – SP, CEP 13.860-000; presente como imagem, não na camada textual) |
 | **Tipo comercial declarado** | Resina expansiva rígida bicomponente (A + B) à base de poliuretano (PU) vegetal (pré-polímero + poliol) oriunda do processamento do óleo de mamona (*Ricinus communis*) (p. 1) |
 | **Extensão** | 1 página em PDF nativo (p. 1) |
 | **Data, versão e lote** | Ausentes na fonte (o PDF não declara data de emissão, revisão técnica ou lote) |
@@ -124,5 +124,4 @@ Separando estritamente as declarações do fabricante (seções 2–4) da avalia
 
 ---
 
-**Referência documental:** IMPERVEG. *MAMONEX® RD70*. Ficha técnica comercial de produto.
-[s. l.], [s. d.], 1 p.
+**Referência documental:** IMPERVEG® POLÍMEROS INDÚSTRIA E COMÉRCIO LTDA - EPP. *MAMONEX® RD70*. Ficha técnica comercial de produto. Aguaí, SP, [s. d.], 1 p.

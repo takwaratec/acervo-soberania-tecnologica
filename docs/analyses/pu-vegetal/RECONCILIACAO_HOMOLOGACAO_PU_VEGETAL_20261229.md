@@ -26,16 +26,16 @@ Este instrumento reconcilia nominativamente todos os arquivos Markdown da gaveta
 | Documentos regulatórios, patente e laudo laboratorial | 3 | `em-revisao-documental` | Conservados nas classes próprias (`documento-institucional`, `documento-de-patente`, `laudo-ou-certificado-de-ensaio`), fora da contagem de fichas científicas |
 | Fichas técnicas e rótulos comerciais de fabricante | 5 | `em-revisao-documental` | Conservados na classe `ficha-tecnica-de-produto` (declarações de fabricante, não validação científica) |
 | Síntese canônica única em Markdown + espelho determinístico | 2 | `em-revisao-documental` | `LEITURA_estado-da-arte-pu-vegetal.md` (canônico, SHA-256 `6c146b1a8ede4c53...`) e `estado-da-arte.md` (espelho determinístico, corpo idêntico `ddf3d337b6642c7a...`). Homologação da síntese condicionada à regularização R4 das 38 fichas científicas citadas e da dependência interfrentes em `MAMONA-AGROENERGIA` |
-| Instrumentos de pesquisa, índice, mapas, agenda e tese autoral | 16 | `em-revisao-documental` | Instrumentos de governança, custódia e agenda autoral (inclui `TESE_AUTORAL_ESPUMA_NO_COLMO_20261216.md` como hipótese experimental) |
+| Instrumentos de pesquisa, índice, mapas, agenda, encaminhamento Art. 11.9, pacote Sol e tese autoral | 18 | `em-revisao-documental` | Instrumentos de governança, custódia, pacote Sol (`PACOTE_AUDITORIA_SOL_PU_VEGETAL_20261229.md`), encaminhamento interfrentes (`ENCAMINHAMENTO_ART11_9_MAMONA_AGROENERGIA_20261229.md`) e agenda autoral |
 | Pareceres da auditoria interna Teco (fora do esquema de frontmatter) | 3 | `evidencia-de-instrumento` | `auditoria_interna_teco/{BRIEF,PARECER,PARECER_PU-VEGETAL_R1}.md` |
-| **Total de arquivos `.md` na gaveta** | **69** | — | 66 com frontmatter validado (`validate_frontmatter.py --strict`: 0 erros) + 3 instrumentos em `auditoria_interna_teco/` |
+| **Total de arquivos `.md` na gaveta** | **71** | — | 68 com frontmatter validado (`validate_frontmatter.py --strict`: 0 erros) + 3 instrumentos em `auditoria_interna_teco/` |
 
 **Artefatos HTML históricos (não modificados nesta etapa):** `LEITURA_estado-da-arte-pu-vegetal.html` e `PACOTE_PU_VEGETAL_HTML.html` permanecem como registros históricos anteriores à unificação canônica em Markdown e **não representam** a versão canônica atual até futura integração autorizada.
 
 ## 2. Relação nominal — objetos homologados documentalmente (2)
 
 1. `napolitano-2024-paineis-sanduiche-bambu-pu-mamona-umidade.md` (`ficha-cientifica`) — PDF verificado no lote `MANIFESTO_BAMBOO_SCIENCE_254.json` (Drive `bambu-science-r1`); auditoria independente Teco em `auditoria_interna_teco/PARECER_PU-VEGETAL_R1.md` (ressalva ALTO 0,4 mm sanada no PR #485) e `PARECER.md` (PR #523); conferência da Editoria Geral no PR #571.
-2. `jose-beraldo-2010-bambusa-vulgaris-pu-ricino.md` (`ficha-cientifica`) — PDF verificado localmente e no Drive pessoal (`pu-vegetal-20261229/jose-beraldo-2010-bambusa-vulgaris-pu-ricino.pdf`, SHA-256 `70c98782...`); auditoria independente Teco em `auditoria_interna_teco/PARECER.md` (ressalvas sanadas nos PRs #490 e #523); conferência da Editoria Geral no PR #571.
+2. `jose-beraldo-2010-bambusa-vulgaris-pu-ricino.md` (`ficha-cientifica`) — PDF verificado localmente e no Drive pessoal (`pu-vegetal-20261229/jose-beraldo-2010-bambusa-vulgaris-pu-ricino.pdf`, SHA-256 `70c98782...`); auditoria independente Teco em `auditoria_interna_teco/PARECER.md` (ressalvas sanadas nos PRs #490 e #523); conferência da Editoria Geral no PR #571; incremento mínimo de R2 na linha 29 (substituição de «estatisticamente equivalentes» por formulação fiel ao teste de Tukey reportado pelos autores) registrado para conferência residual exclusiva do delta pelo Sol.
 
 ## 3. Relação nominal — 38 fichas científicas/acadêmicas em revisão documental (impedimento material: ausência de auditoria independente local sobre binários)
 

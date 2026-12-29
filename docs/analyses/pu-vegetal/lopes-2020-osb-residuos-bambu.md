@@ -5,7 +5,7 @@ autores:
   - Lopes, Mariana Dias Machado
 ano: 2020
 instituicao: "Universidade Estadual do Norte Fluminense Darcy Ribeiro (UENF) — Programa de Pós-Graduação em Engenharia e Ciência dos Materiais"
-identificador: "Dissertação de Mestrado (UENF, Campos dos Goytacazes, fevereiro de 2020); sem DOI ou ISBN declarado no PDF"
+identificador: "Dissertação de Mestrado (UENF, Campos dos Goytacazes, abril de 2020; aprovada em 24/04/2020); sem DOI ou ISBN declarado no PDF"
 estado_documental: em-revisao-documental
 frente_referencia: PU-VEGETAL
 fonte_primaria: "PDF integral de 96 páginas (texto nativo extraído via PyMuPDF); SHA-256: 2d7fdf95797f18bd4c2ba5de52962e26e5fa3ca3ea75f8ea8576c21113148748"
@@ -103,4 +103,4 @@ O estudo articula a literatura sobre compósitos poliméricos reforçados com fi
 
 ---
 
-**Referência ABNT:** LOPES, Mariana Dias Machado. *Uso de resíduos de bambu como reforço na fabricação de compósitos para utilização como OSB — painéis de partículas orientadas*. 2020. 96 f. Dissertação (Mestrado em Engenharia e Ciência dos Materiais) — Universidade Estadual do Norte Fluminense Darcy Ribeiro, Campos dos Goytacazes, 2020.
+**Referência ABNT:** LOPES, Mariana Dias Machado. *Uso de resíduos de bambu como reforço na fabricação de compósitos para utilização como OSB — painéis de partículas orientadas*. 2020. 96 f. Dissertação (Mestrado em Engenharia e Ciência dos Materiais; orientação: Prof. D.Sc. Carlos Maurício Fontes Vieira) — Universidade Estadual do Norte Fluminense Darcy Ribeiro, Campos dos Goytacazes, abr. 2020.

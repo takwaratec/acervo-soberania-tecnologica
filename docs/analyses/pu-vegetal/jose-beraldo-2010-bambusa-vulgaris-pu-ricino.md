@@ -26,8 +26,11 @@ assistencia_documental: "agente de IA, sujeito a revisao humana"
 
 > **Síntese:** O artigo avalia a fabricação de painéis de partículas homogêneas de *Bambusa vulgaris*
 > com resina poliuretana bicomponente de óleo de rícino (mamona), nos teores de 5%, 10% e 15% em
-> massa. Conclui que 10% e 15% são estatisticamente equivalentes e superiores a 5%, mas que **os
-> painéis não atingem os valores mínimos exigidos pela NBR 14810** e que, por isso, as aplicações
+> massa. Na comparação de Tukey reportada pelos autores, 10% e 15% não apresentaram diferença
+> estatisticamente significativa nos desfechos em que permaneceram no mesmo grupo estatístico
+> (densidade, MOR e compressão), sendo superiores a 5% onde demonstrado (sem confundir ausência de
+> significância com equivalência formal nem generalizar entre desfechos), mas **os
+> painéis não atingem os valores mínimos exigidos pela NBR 14810** e, por isso, as aplicações
 > ficam restritas a mobiliário e ambientes protegidos de intempéries. É o único trabalho do
 > subconjunto brasileiro que mede aglomerado de *Bambusa vulgaris* com PU de mamona em todo o
 > conjunto normativo — e o resultado é negativo para uso externo.

@@ -45,7 +45,7 @@ responsavel_curadoria: Fabio Takwara
 | **Autores** | Nelson P. Marinho (autor correspondente; UTFPR); Eduardo M. Nascimento (UTFPR); Silvana Nisgoski (UFPR); Washington L. E. Magalhães (Embrapa Florestas); Salvador C. Neto (IQSC-USP); Elaine C. Azevedo (UTFPR) |
 | **Periódico** | *Polímeros: Ciência e Tecnologia* |
 | **Volume, número e páginas** | vol. 23, n. 2, p. 201-205, 2013 |
-| **DOI** | [10.4322/S0104-14282013005000007](https://doi.org/10.4322/S0104-14282013005000007) (declarado na p. 1 do PDF) |
+| **DOI** | [10.1590/s0104-14282013005000007](https://doi.org/10.1590/s0104-14282013005000007) (vigente no CrossRef; o PDF impresso na p. 1 traz `10.4322/S0104-14282013005000007`, que retorna 404) |
 | **ISSN** | 0104-1428 |
 | **Licença** | Não declarada na fonte |
 | **Instituição do autor correspondente** | UTFPR — Programa de Pós-Graduação em Engenharia Mecânica e de Materiais, Curitiba-PR |
@@ -82,10 +82,10 @@ A maioria dos polímeros usados em compósitos é derivada de petroquímicos e c
 
 > Os itens abaixo são afirmações da fonte, não validações da curadoria.
 
-- Densidade do compósito entre 0,85 e 0,96 g/cm³ (superior aos colmos de bambu, tipicamente 0,50-0,80 g/cm³), sem relação direta com o teor de PU, atribuída à falta de homogeneidade na distribuição das partículas;
-- Teor de umidade decrescente com o aumento de PU: 9,9% (10% PU) → 9,2% (15%) → 8,8% (20%);
-- Índice máximo de absorção de água reduziu drasticamente: 68,3% → 33,7% → 22,9%, atribuído à hidrofobicidade do PU curado (longas cadeias hidrófobas dos polióis de mamona), à adesão entre partículas e ao encapsulamento que cria barreiras à entrada de água;
-- Inchamento: 16,3% → 15,6% → 12,3%, com tendência de diminuição pelo caráter hidrofóbico do PU;
+- Densidade do compósito entre 0,85 ± 0,10 (10% PU), 0,96 ± 0,03 (15% PU) e 0,90 ± 0,05 g/cm³ (20% PU) (Tabela 1, p. 2), sem relação direta com o teor de PU, atribuída à falta de homogeneidade na distribuição das partículas;
+- Teor de umidade decrescente em média com o aumento de PU: 9,9% (10% PU) → 9,2% (15%) → 8,8% (20%), porém **sem diferença estatisticamente significativa** segundo os próprios autores (p. 3);
+- Índice máximo de absorção de água reduziu de 68,3 ± 12,33% (10% PU) → 33,7 ± 1,88% (15%) → 22,9 ± 2,89% (20%) (Tabela 1, p. 2), atribuído à hidrofobicidade do PU curado, à adesão entre partículas e ao encapsulamento que cria barreiras à entrada de água;
+- Inchamento em espessura: 16,3 ± 0,58% (10% PU) → 15,6 ± 2,70% (15%) → 12,3 ± 1,69% (20%) (Tabela 1, p. 2), porém os autores declaram expressamente **não haver diferenças estatisticamente significativas** entre os teores (p. 2);
 - Dureza Shore D: 65,8 → 66,8 → 67,7 (PU puro: 60, conforme fabricante); a temperatura de prensagem de 90 °C acelerou a cura, dispensando tratamento posterior;
 - MEV revelou microfissuras superficiais (retração das partículas), bolhas por liberação de CO₂ (reação NCO + H₂O durante a cura) e falhas de preenchimento;
 - TG: PU estável até ~250 °C, perdendo 40% de massa até 350 °C (quebra de ligações uretânicas/uréicas) e 54% até 520 °C (decomposição de ligações éster do poliol), com ~6% de resíduo (carvão);
@@ -111,7 +111,7 @@ A maioria dos polímeros usados em compósitos é derivada de petroquímicos e c
 
 Insere-se no eixo PU vegetal como evidência de que o PU de mamona atua como barreira de umidade e agente de adesão em compósitos com partículas de bambu — base direta para o componente Takwara (bambu + PU de mamona). Complementa as fichas de painéis de mamona do Acervo (Silva Neto 2026, Carvalho 2023, Cazella 2022) com o parâmetro de comportamento higroscópico e térmico do par bambu/PU. Conexão TTR: **direta** (bambu + PU de mamona).
 
-**Referência ABNT:** MARINHO, Nelson P.; NASCIMENTO, Eduardo M.; NISGOSKI, Silvana; MAGALHÃES, Washington L. E.; NETO, Salvador C.; AZEVEDO, Elaine C. Caracterização física e térmica de compósito de poliuretano derivado de óleo de mamona associado com partículas de bambu. *Polímeros*, v. 23, n. 2, p. 201-205, 2013. DOI: [10.4322/S0104-14282013005000007](https://doi.org/10.4322/S0104-14282013005000007).
+**Referência ABNT:** MARINHO, Nelson P.; NASCIMENTO, Eduardo M.; NISGOSKI, Silvana; MAGALHÃES, Washington L. E.; NETO, Salvador C.; AZEVEDO, Elaine C. Caracterização física e térmica de compósito de poliuretano derivado de óleo de mamona associado com partículas de bambu. *Polímeros*, v. 23, n. 2, p. 201-205, 2013. DOI: [10.1590/s0104-14282013005000007](https://doi.org/10.1590/s0104-14282013005000007).
 
 ## Relações
 
