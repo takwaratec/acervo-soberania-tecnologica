@@ -1,7 +1,8 @@
 ---
 schema: ACERVO_FICHA_R1
 tipo_documental: ficha-academica
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
+homologado_por: "Fabio Takwara (ato soberano expresso em 2026-12-28)"
 homologacao_automatica: false
 gaveta: bambu-estrutural
 frente: BAMBU-ESTRUTURAL
