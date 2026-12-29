@@ -56,6 +56,7 @@ ACCESS_RIGHTS = {"open", "embargoed", "restricted", "closed"}
 LANGUAGES = {"por", "eng", "spa", "fra"}
 LICENSES_OK = {"cc-by-4.0", "cc-by-sa-4.0", "cc0-1.0", "cc-by-nc-4.0",
                "cc-by-nc-sa-4.0", "cc-by-nd-4.0"}
+LICENSE_ALIASES = {"cc-zero": "cc0-1.0"}
 
 PLACEHOLDER_DOI = "10.5281/zenodo.0000000"
 RE_BADGE = re.compile(r"(zenodo\.org/badge|shields\.io)", re.I)
@@ -109,6 +110,14 @@ def agora_iso() -> str:
 
 def canonico(obj) -> str:
     return json.dumps(obj, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
+
+
+def normalizar_licenca(valor) -> str:
+    """Normaliza identificadores de licença do Zenodo (cc-zero → cc0-1.0)."""
+    if isinstance(valor, dict):
+        valor = valor.get("id")
+    v = str(valor or "").strip().lower()
+    return LICENSE_ALIASES.get(v, v)
 
 
 def sha256_texto(txt: str) -> str:
@@ -314,13 +323,19 @@ def carregar_manifesto(caminho: str | Path) -> dict:
 
 
 def montar_payload(manifesto: dict) -> dict:
+    metadados = manifesto.get("metadados")
+    if isinstance(metadados, dict):
+        metadados = dict(metadados)
+        lic = normalizar_licenca(metadados.get("license"))
+        if lic:
+            metadados["license"] = lic
     return {
         "schema": SCHEMA_PAYLOAD,
         "objeto": manifesto.get("objeto"),
         "versao": manifesto.get("versao"),
         "fonte": manifesto.get("fonte"),
         "proveniencia": manifesto.get("proveniencia") or {},
-        "metadados": manifesto.get("metadados"),
+        "metadados": metadados,
         "arquivos": manifesto.get("arquivos"),
     }
 
@@ -376,9 +391,7 @@ def validar_conteudo(metadados: dict, arquivos: list, raiz: Path) -> list[str]:
         erros.append(f"access_right inválido: {metadados['access_right']}")
     if metadados.get("language") and metadados["language"] not in LANGUAGES:
         erros.append(f"language fora da lista permitida: {metadados['language']}")
-    lic = metadados.get("license")
-    if isinstance(lic, dict):
-        lic = lic.get("id")
+    lic = normalizar_licenca(metadados.get("license"))
     if lic and lic not in LICENSES_OK:
         erros.append(f"licença fora da lista permitida: {lic}")
     data = str(metadados.get("publication_date") or "")
@@ -900,9 +913,9 @@ def comparar_metadados(remoto: dict, esperado: dict) -> list[str]:
     for campo in ("title", "description", "publication_date", "upload_type", "access_right", "version"):
         if campo in esperado and norm(remoto.get(campo)) != norm(esperado.get(campo)):
             erros.append(f"metadado divergente: {campo}")
-    lic_r = (remoto.get("license") or {}).get("id") if isinstance(remoto.get("license"), dict) else remoto.get("license")
-    lic_e = (esperado.get("license") or {}).get("id") if isinstance(esperado.get("license"), dict) else esperado.get("license")
-    if str(lic_r).lower() != str(lic_e).lower():
+    lic_r = normalizar_licenca(remoto.get("license"))
+    lic_e = normalizar_licenca(esperado.get("license"))
+    if lic_r != lic_e:
         erros.append("metadado divergente: license")
     cr = [(c.get("name"), c.get("orcid")) for c in (remoto.get("creators") or []) if isinstance(c, dict)]
     ce = [(c.get("name"), c.get("orcid")) for c in (esperado.get("creators") or []) if isinstance(c, dict)]

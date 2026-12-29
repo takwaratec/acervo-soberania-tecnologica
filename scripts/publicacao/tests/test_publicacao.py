@@ -335,6 +335,19 @@ class TestRegras(BaseTest):
         self.assertFalse(P.orcid_valido("0000-0001-8815"))
         self.assertFalse(P.orcid_valido("0000-0000-0000-0000"))
 
+    def test_license_cc0_aliases_equivalentes(self):
+        self.assertEqual(P.normalizar_licenca("cc-zero"), "cc0-1.0")
+        self.assertEqual(P.normalizar_licenca({"id": "cc-zero"}), "cc0-1.0")
+        self.assertEqual(P.comparar_metadados({"license": "cc-zero"}, {"license": "cc0-1.0"}), [])
+        self.assertEqual(P.comparar_metadados({"license": "cc-by-4.0"}, {"license": "cc0-1.0"}),
+                         ["metadado divergente: license"])
+
+    def test_validar_aceita_cc_zero_e_normaliza_payload(self):
+        m = json.loads(json.dumps(self.manifesto))
+        m["metadados"]["license"] = "cc-zero"
+        self.assertEqual(P.validar_manifesto(m, self.raiz), [])
+        self.assertEqual(P.montar_payload(m)["metadados"]["license"], "cc0-1.0")
+
     def test_autorizacao_vinculada_ao_hash(self):
         payload = P.montar_payload(self.manifesto)
         psha = P.payload_sha256(payload)
@@ -572,6 +585,14 @@ class TestPublicacao(BaseTest):
         with self.assertRaises(P.ErroValidacao):
             P.executar_publicacao(self.ctx, self.manifesto, auth, "tok", psha=psha, deposito_id=str(did))
         self.assertEqual(self.estado.registros[did]["state"], "unsubmitted")
+
+    def test_publicar_aceita_cc_zero_retornado_pelo_zenodo(self):
+        self.manifesto["metadados"]["license"] = "cc0-1.0"
+        did, auth, psha = self._preparar_deposito()
+        self.estado.registros[did]["metadata"]["license"] = "cc-zero"
+        res = P.executar_publicacao(self.ctx, self.manifesto, auth, "tok", psha=psha, deposito_id=str(did))
+        self.assertEqual(res["estado"], "PUBLICADO")
+        self.assertEqual(self.estado.registros[did]["state"], "done")
 
 
 class TestReconciliacao(BaseTest):
