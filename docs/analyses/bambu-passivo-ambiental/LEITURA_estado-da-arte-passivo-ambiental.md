@@ -1,12 +1,15 @@
 ---
 schema: ACERVO_ESTADO_DA_ARTE
 tipo_documental: estado-da-arte
+editoria: Passivo Ambiental
+vinheta: Resíduos do tratamento do bambu
+autoria_publica: Fabio Takwara
 titulo: "Bambu preservado com boro: um passivo ambiental que atravessa gerações"
 subtitulo: "Das advertências de Walter Liese à responsabilidade das instituições que difundem a tecnologia"
 natureza: edicao-de-leitura
 estado_documental: em-revisao-documental
 responsavel_curadoria: Fabio Takwara
-versao: 5
+versao: 6
 data_revisao: 2026-12-28
 gaveta: bambu-passivo-ambiental
 frente: BAMBU-PASSIVO-AMBIENTAL
@@ -15,7 +18,9 @@ declaracao_ia: "Texto curado por Fabio Takwara com assistência de inteligência
 
 # Bambu preservado com boro: um passivo ambiental que atravessa gerações
 
-## Das advertências de Walter Liese à responsabilidade das instituições que difundem a tecnologia
+*Das advertências de Walter Liese à responsabilidade das instituições que difundem a tecnologia.*
+
+*Passivo Ambiental · Resíduos do tratamento do bambu* — por **Fabio Takwara**.
 
 Quem ensina a preservar o bambu ensina a lidar com tudo aquilo que essa preservação deixa para trás?
 
