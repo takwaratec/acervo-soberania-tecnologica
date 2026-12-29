@@ -1,6 +1,12 @@
 ---
+schema: ACERVO_FICHA_R1
 tipo_documental: ficha-academica
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
+homologado_por: "Fabio Takwara (ato soberano expresso em 2026-12-28)"
+homologacao_automatica: false
+gaveta: bambu-estrutural
+frente: BAMBU-ESTRUTURAL
+versao: 2
 slug: 2017-almeida-balc-insumo-industrial-brasil
 titulo: "Bambu como insumo industrial no Brasil: reflexão sobre o papel da pesquisa na produção do bambu laminado colado (BaLC)"
 titulo_da_obra_mae: "Bambus no Brasil: da biologia à tecnologia"
@@ -32,11 +38,11 @@ hash_sha256: 73165684aeaf03640405641e5aa1327de514afa29fa455dd830e5d4f77ddf40b
 fonte_bytes: 22523164
 fonte_lida: "PDF integral custodiado, 659 páginas, lido do fólio 439 ao 453"
 pacote_fonte_privado: "_privado/fontes-academicas/2017-drumond-wiedman-bambus-brasil-livro"
-hash_verificado_em: "2026-12-04"
-custodia: "PDF completo no acervo privado e em 00_CUSTODIA_R4/bambu-estrutural-artigo-20261203/pdf/drumond-wiedman-2017-bambus-no-brasil.pdf, sha256 conferido por readback em 2026-12-04"
+hash_verificado_em: "2026-12-28"
+custodia: "PDF completo no acervo privado e em 00_CUSTODIA_R4/bambu-estrutural-artigo-20261203/pdf/drumond-wiedman-2017-bambus-no-brasil.pdf, sha256 conferido por readback em 2026-12-04 e reconferido em disco em 2026-12-28"
 natureza: "capítulo de coletânea institucional: relata uma pesquisa de campo do CPAB/UnB (2009-2010) e a interpreta à luz de Lukács, Marx e Aristóteles; a medição é da equipe técnica do centro, a reflexão filosófica é do autor"
-parecer: "auditoria visual Teco/Luna de 2026-12-04, VEREDITO_DA_FICHA: RESSALVA, com um item IMPRECISA acatado e corrigido; tabelas conferidas célula por célula em imagem"
-data_revisao: 2026-12-04
+parecer: "auditoria visual Teco/Luna de 2026-12-04, VEREDITO_DA_FICHA: RESSALVA, com um item IMPRECISA acatado e corrigido; tabelas conferidas célula por célula em imagem; fechamento documental R4 concluido em 2026-12-28 para homologacao soberana"
+data_revisao: 2026-12-28
 responsavel_curadoria: Fabio Takwara
 declaracao_ia: "extração de texto, conferência de páginas, medição do deslocamento de fólio e revisão visual assistidas por inteligência artificial; a leitura do capítulo, o juízo sobre o que a fonte mede e a decisão de custodiar são humanas"
 ---
