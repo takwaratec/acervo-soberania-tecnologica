@@ -348,6 +348,11 @@ class TestRegras(BaseTest):
         self.assertEqual(P.validar_manifesto(m, self.raiz), [])
         self.assertEqual(P.montar_payload(m)["metadados"]["license"], "cc0-1.0")
 
+    def test_extrair_md5_aceita_prefixo_e_hex_puro(self):
+        self.assertEqual(P.extrair_md5("md5:" + "a" * 32), "a" * 32)
+        self.assertEqual(P.extrair_md5("B" * 32), "b" * 32)
+        self.assertIsNone(P.extrair_md5("nao-e-md5"))
+
     def test_autorizacao_vinculada_ao_hash(self):
         payload = P.montar_payload(self.manifesto)
         psha = P.payload_sha256(payload)
@@ -592,6 +597,15 @@ class TestPublicacao(BaseTest):
         self.estado.registros[did]["metadata"]["license"] = "cc-zero"
         res = P.executar_publicacao(self.ctx, self.manifesto, auth, "tok", psha=psha, deposito_id=str(did))
         self.assertEqual(res["estado"], "PUBLICADO")
+        self.assertEqual(self.estado.registros[did]["state"], "done")
+
+    def test_publicar_aceita_checksum_sem_prefixo_md5_do_sandbox(self):
+        did, auth, psha = self._preparar_deposito()
+        f = self.estado.registros[did]["files"][0]
+        f["checksum"] = f["checksum"].split(":", 1)[1] if f["checksum"].startswith("md5:") else f["checksum"]
+        res = P.executar_publicacao(self.ctx, self.manifesto, auth, "tok", psha=psha, deposito_id=str(did))
+        self.assertEqual(res["estado"], "PUBLICADO")
+        self.assertTrue(res["reconciliacao"]["verificacao_arquivos"]["ok"])
         self.assertEqual(self.estado.registros[did]["state"], "done")
 
 

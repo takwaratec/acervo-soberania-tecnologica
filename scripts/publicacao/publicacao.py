@@ -144,6 +144,15 @@ def md5_arquivo(p: Path) -> str:
     return h.hexdigest()
 
 
+def extrair_md5(valor) -> str | None:
+    """Aceita checksum 'md5:<hex>' (stub/Zenodo legado) ou '<hex>' (Sandbox/InvenioRDM)."""
+    s = str(valor or "").strip()
+    if s.startswith("md5:"):
+        s = s.split(":", 1)[1]
+    s = s.lower()
+    return s if re.fullmatch(r"[0-9a-f]{32}", s) else None
+
+
 def orcid_valido(orcid: str) -> bool:
     """ISO 7064 MOD 11-2, como o ORCID usa."""
     if not isinstance(orcid, str) or not re.fullmatch(r"\d{4}-\d{4}-\d{4}-\d{3}[\dX]", orcid):
@@ -878,8 +887,7 @@ def _sincronizar_arquivos_rascunho(ctx: Contexto, token: str, did: int, payload:
         tam_local = local.stat().st_size
         remoto = remotos.get(nome)
         if remoto:
-            chk = str(remoto.get("checksum") or "")
-            md5_rem = chk.split(":", 1)[1] if chk.startswith("md5:") else None
+            md5_rem = extrair_md5(remoto.get("checksum"))
             if md5_rem == md5_local and int(remoto.get("filesize") or -1) == tam_local:
                 enviados.append({"nome": nome, "sha256": a["sha256"], "md5": md5_rem,
                                  "reutilizado": True})
@@ -960,8 +968,7 @@ def executar_publicacao(ctx: Contexto, manifesto: dict, auth: dict, token: str, 
             raise ErroValidacao(f"arquivo ausente no rascunho: {p.name}")
         if int(remoto.get("filesize") or -1) != tam:
             raise ErroValidacao(f"tamanho divergente no rascunho para {p.name}")
-        chk = str(remoto.get("checksum") or "")
-        md5_rem = chk.split(":", 1)[1] if chk.startswith("md5:") else None
+        md5_rem = extrair_md5(remoto.get("checksum"))
         if not md5_rem:
             raise ErroValidacao(f"rascunho sem checksum para {p.name}: conteúdo não verificável")
         if md5_rem != md5_arquivo(p):
@@ -1052,8 +1059,7 @@ def reconciliar(ctx: Contexto, *, doi: str | None = None, deposito: str | None =
         encontrados = {}
         erros = []
         for nome, info in entradas.items():
-            chk = str((info or {}).get("checksum") or "")
-            md5_remoto = chk.split(":", 1)[1] if chk.startswith("md5:") else None
+            md5_remoto = extrair_md5((info or {}).get("checksum"))
             local = next((ctx.raiz / a["caminho"] for a in (manifesto.get("arquivos") or [])
                           if Path(a["caminho"]).name == nome), None)
             if nome not in esperados:
