@@ -1,0 +1,114 @@
+{
+ "schema": "ACERVO_CUSTODIA_INCREMENTAL_R4",
+ "frente": "COOPERACAO-BRASIL-CHINA",
+ "gaveta": "cooperacao-brasil-china",
+ "goal": "COOPERACAO-BRASIL-CHINA-V6-CONSOLIDACAO-DOCUMENTAL-R4",
+ "data_registro": "2026-12-29",
+ "responsavel_curadoria": "Fabio Takwara",
+ "preservacao_v5": {
+  "artefato": "docs/analyses/cooperacao-brasil-china/estado-da-arte-em-prosa.md",
+  "commit_conteudo_homologado": "f0cfed43f894506d12d408dc04a56d810830fc9d",
+  "commit_reselo": "6b6d3bd1fe4e8957d82097c226fa30b58dacf984",
+  "sha256_v5_preservado": "6224900cfc91f26f46f78e44853fcbea20d32d0992569d4888ef76fac853a5e9",
+  "artigo_r2_6_1": "docs/frentes-documentais/bam-chn-r1/publicacoes/bambu-estado-soberania.md",
+  "selos_preservados": [
+   "docs/analyses/cooperacao-brasil-china/AUDITORIA_SOL_COOPERACAO-BRASIL-CHINA_MANIFEST_R1_f0cfed43.json",
+   "docs/analyses/cooperacao-brasil-china/AUDITORIA_SOL_COOPERACAO-BRASIL-CHINA_HASHES_RESPONSE_R1_f0cfed43.json"
+  ]
+ },
+ "fontes_incrementais_custodiadas": [
+  {
+   "id": "INC-V6-01",
+   "ficha": "docs/analyses/cooperacao-brasil-china/ficha-wu-2026-anji.md",
+   "referencia": "Wu et al. (2026), Advances in Bamboo Science 14:100211",
+   "doi": "10.1016/j.bamboo.2025.100211",
+   "origem_local": "_privado/fontes-documentais/inbar-china-2026/wu-et-al-2026-anji-cadeia-carbono/Full-value-chain-development-of-bamboo-forest-resources-f_2026_Advances-in-B.pdf",
+   "bytes": 842448,
+   "paginas": 8,
+   "sha256": "00f69fd03ef8a211ac6a89b04b4eb530084273bb1843b8a47da0dd24c37d35b1",
+   "status_custodia": "LOCAL_VERIFICADO_PENDENTE_UPLOAD_DRIVE"
+  },
+  {
+   "id": "INC-V6-02",
+   "ficha": "docs/analyses/cooperacao-brasil-china/ficha-pan-2025-anji.md",
+   "referencia": "Pan et al. (2025), Advances in Bamboo Science 10:100126",
+   "doi": "10.1016/j.bamboo.2025.100126",
+   "origem_local": "_privado/fontes-documentais/ScienceDirect_articles_19Aug2026_23-07-45.724/Vol10/Bamboo-forests-in-Anji--China--An-emerging-nature-based_2025_Advances-in-Bam.pdf",
+   "bytes": 2672070,
+   "paginas": 4,
+   "sha256": "c13dc07cf4a5503ff812e44a63444b479b7017f37a726d684dae3a0289197c40",
+   "status_custodia": "LOCAL_VERIFICADO_PENDENTE_UPLOAD_DRIVE"
+  },
+  {
+   "id": "INC-V6-03",
+   "ficha": "docs/analyses/cooperacao-brasil-china/ficha-li-2025-basp-china.md",
+   "referencia": "Li, Wang e Latiff (2025), Advances in Bamboo Science 11:100130",
+   "doi": "10.1016/j.bamboo.2025.100130",
+   "origem_local": "_privado/fontes-documentais/ScienceDirect_articles_19Aug2026_23-07-45.724/Vol11/Development-of-the-bamboo-forest-economy--Reviewing-China-s_2025_Advances-in.pdf",
+   "bytes": 755338,
+   "paginas": 12,
+   "sha256": "b7085f052437bfc4faf494abb37efb710e6ab6561c673266af8901674c3c06b2",
+   "status_custodia": "LOCAL_VERIFICADO_PENDENTE_UPLOAD_DRIVE"
+  },
+  {
+   "id": "INC-V6-04",
+   "ficha": "docs/analyses/cooperacao-brasil-china/ficha-decreto-12496-2025-cbers6.md",
+   "referencia": "Brasil, Decreto nº 12.496, de 9 de junho de 2025 (DOU 10/06/2025 — Protocolo CBERS-6)",
+   "doi": "sem-doi-registrado",
+   "url_oficial": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/D12496.htm",
+   "data_captura": "2026-12-29",
+   "origem_local": "_privado/fontes-documentais/cooperacao-brasil-china-v6-20261229/decreto_12496_2025_planalto.html",
+   "bytes": 27520,
+   "sha256": "cab8915faaf8f5fd34244d20ab9381a680e730a46cf453e3af56839c2e8b024f",
+   "status_custodia": "CAPTURA_OFICIAL_NOVA_20261229_PENDENTE_UPLOAD_DRIVE"
+  }
+ ],
+ "reuso_legitimo_outras_frentes_art_11_9": [
+  {
+   "frente_origem": "BAMBU-POLITICA",
+   "artefato": "docs/analyses/regulamentacao-lei-bambu/UNIDADES_POLITICA.json",
+   "fontes_reutilizadas": [
+    "MAPA/CSFN 36ª RO (01/11/2023) — sha256 60655a61addcfda9de2feb933454f4f0c36db4e13a540d0b6254d3ff377112d4",
+    "MAPA/CSFN 40ª RO (2025) — sha256 d004941fd74947dfbe20d4de5d867656932c2606287e3967dca3741b83a7e2e3",
+    "MAPA/CSFN 42ª RO (17/09/2025) — sha256 566ecba78eacf05a8d0a672fb1545b2f6a09b289809ed18b802451c9f246fc89",
+    "MAPA/CSFN 43ª RO (05/11/2025) — sha256 5fcefc70e7b648c959e11787b42e31e46b49807de187c02a8f7b47537bbef373",
+    "APROBAMBU (2017, china2017.pdf) — sha256 350582cbe2a84be87116c9a6e7450599823cf7800681e4a89d0f588a8412c3d8",
+    "APROBAMBU (2020, apro2020.pdf) — sha256 5baa692a2ea9ae66c59771141fb8ae2d32be6488fd51e73e6ab14e71a4220a94",
+    "Dlamini et al. (2022, BioResources 17(1):1926-1938) — sha256 a716b9539c1378d759af3d6843f7e5af732dc8bc853f9733d67d8da5d25d3336",
+    "INBAR (1996, Vols. 1, 3 e 4 — BRCN-01, BRCN-03, BRCN-04)"
+   ]
+  },
+  {
+   "frente_origem": "BAMBU-POLITICA / MERCADO-E-ATORES",
+   "artefato": "docs/analyses/mercado-e-atores/patentes-de-bambu-p1.md",
+   "uso": "Contraponto empírico no INPI sobre a alegação de quebra/abertura de patentes chinesas (3 depósitos chineses, 2 concedidos no recorte INPI)"
+  },
+  {
+   "frente_origem": "BAMBU-PLASTICO",
+   "artefato": "docs/analyses/bambu-plastico/estado-da-arte-bambu-plastico-unificado-r1.md",
+   "uso": "Fronteira material e sanitária sobre compósitos de bambu com resinas sintéticas versus materiais lignocelulósicos puros (sem absorver a pauta da frente)"
+  }
+ ],
+ "descartes_e_lacunas_declaradas": [
+  {
+   "item": "evidencia_web/texto_transferegov_dadosproposta.txt; evidencia_web/transferegov_813086_resgate_screenshot_2026-12-20.png; evidencia_web/texto_resgate_total_aplic.txt",
+   "situacao": "NAO_LOCALIZADO_EM_MAIN_NEM_EM_DISCO",
+   "acao": "Declarado explicitamente em NOTA_execucao_pendencias_bambu_2026-12-20.md; consulta à antiga API SICONV falhou por DNS em 2026-12-29; nenhum lastro fabricado"
+  },
+  {
+   "item": "_privado/fontes-documentais/bambu-plastico-20261223/16_inbar_bamboo_solution_2024.pdf",
+   "situacao": "ARQUIVO_INVALIDO_HTML_15KB",
+   "acao": "Descartado como fonte primária (conteúdo inicia em <!doc, não é PDF válido)"
+  },
+  {
+   "item": "UnB/Mulheres-Tecem-Amazonia/.../WTF_RES_curso_china.md e WTF_RES_gmail...inbar_governo_chines.md",
+   "situacao": "DOCUMENTACAO_DE_TRABALHO_E_CORRESPONDENCIA_PRIVADA",
+   "acao": "Não exposta no acervo público; corresponde apenas a rascunho de manifestação de interesse; a missão efetivamente realizada em out-nov/2025 é ancorada em ata pública oficial (MAPA/CSFN 43ª RO, 2025, p. 3)"
+  },
+  {
+   "item": "Pistas web 2025–2026 sem documento primário custodiado integralmente (Embrapa–Sinomach/IA 2025–2026, CBERS-5 geoestacionário, balanços IBN/CBCIN 2023–2025, INBAR Bamboo Roadmap 2024)",
+   "situacao": "PISTA_EXTERNA_NAO_CUSTODIADA",
+   "acao": "Mantidas fora do corpo probatório fechado da v6 até custódia primária integral (registradas apenas como fronteira de monitoramento em aberto)"
+  }
+ ]
+}

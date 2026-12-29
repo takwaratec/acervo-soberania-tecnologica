@@ -89,6 +89,10 @@ fichas R3 acima permanecem intactas** (release 1 não se edita).
   faltando); substitui a versão anterior (`estado-da-arte-bam-chn-ago27.md`, que fica como
   histórico) como documento de leitura.
 
+## Estado da arte em prosa v6 (candidata em revisão documental, 2026-12-29)
+
+- [Cooperação Brasil–China e o bambu: do papel assinado à capacidade que falta medir (v6 — candidata)](estado-da-arte-em-prosa-v6.md) — consolidação documental v6 em revisão documental (`homologacao_automatica: false`), construída sobre a v5 homologada (preservada intacta acima), incorporando 4 novas fichas primárias 2025–2026 ([Wu et al., 2026](ficha-wu-2026-anji.md); [Pan et al., 2025](ficha-pan-2025-anji.md); [Li, Wang e Latiff, 2025](ficha-li-2025-basp-china.md); [Decreto nº 12.496/2025 — CBERS-6](ficha-decreto-12496-2025-cbers6.md)), reuso legítimo de fontes custodiadas em frentes irmãs (atas MAPA/CSFN 2023–2025, APROBAMBU 2017/2020, Dlamini et al. 2022, dados INPI) e saneamento da [nota de execução e pendências (Convênio 813086/2014 e EMBRAPII)](NOTA_execucao_pendencias_bambu_2026-12-20.md). Recibo de custódia incremental em [`CUSTODIA_INCREMENTAL_V6_20261229.json`](CUSTODIA_INCREMENTAL_V6_20261229.json) e conferência do delta em [`REGISTRO_CONFERENCIA_V6_DELTA.json`](REGISTRO_CONFERENCIA_V6_DELTA.json). **A versão vigente homologada permanece a v5 (`estado-da-arte-em-prosa.md`) até parecer residual e homologação soberana.**
+
 ### Leitura no protocolo do Almanakê (prévia para revisão)
 
 - [Estado da arte em prosa — leitura no protocolo do Almanakê (HTML)](estado-da-arte-em-prosa-ALMANAKE.html),
@@ -106,9 +110,7 @@ fichas R3 acima permanecem intactas** (release 1 não se edita).
 - [Configuração do pacote](pacote_cooperacao-brasil-china.json) — a cfg versionada da frente
 - Pareceres e acatamentos: [`auditoria_sol_r1/PARECER_SOL_R1.md`](auditoria_sol_r1/PARECER_SOL_R1.md), [`auditoria_sol_r1/ACATAMENTO_SOL_R1.md`](auditoria_sol_r1/ACATAMENTO_SOL_R1.md), [`auditoria_sol_r2/PARECER_SOL_R2.md`](auditoria_sol_r2/PARECER_SOL_R2.md), [`auditoria_sol_r2/ACATAMENTO_SOL_R2.md`](auditoria_sol_r2/ACATAMENTO_SOL_R2.md), [`auditoria_sol_r3/PARECER_SOL_R3.md`](auditoria_sol_r3/PARECER_SOL_R3.md), [`auditoria_sol_r3/ACATAMENTO_SOL_R3.md`](auditoria_sol_r3/ACATAMENTO_SOL_R3.md)
 
-Lote: 12 documentos, 1.109 páginas com texto, 25.752 blocos, 16.514 unidades de
-evidência (101 ACEITA, 13.887 REVISAR, 2.526 EXCLUÍDA). O estado da arte ainda
-está na versão R3: a passagem pelo motor é etapa seguinte.
+Lote base R4 (`LOTE-MTCC-COOPERACAO-BRASIL-CHINA-20261220-R1`): 12 documentos, 1.109 páginas com texto, 25.752 blocos, 16.514 unidades de evidência (101 ACEITA, 13.887 REVISAR, 2.526 EXCLUÍDA), acrescido de 2 obras na v2–v5 (14 obras, v5 homologada em 2026-12-24) e de 4 fichas primárias incrementais na candidata v6 (2026-12-29).
 
 ## Limites do corpus
 
