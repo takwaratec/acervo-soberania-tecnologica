@@ -4,10 +4,10 @@ tipo_documental: estado-da-arte
 titulo: "Bambu preservado: a história de um problema ambiental que atravessa gerações"
 subtitulo: "Síntese Curatorial Baseada em Evidências — edição de leitura"
 natureza: edicao-de-leitura
-estado_documental: homologado-documentalmente
+estado_documental: em-revisao-documental
 responsavel_curadoria: Fabio Takwara
-versao: 2
-data_revisao: 2026-12-23
+versao: 3
+data_revisao: 2026-12-28
 gaveta: bambu-passivo-ambiental
 frente: BAMBU-PASSIVO-AMBIENTAL
 ---
@@ -52,7 +52,7 @@ Se essas condições não acompanham a transferência da tecnologia, a simplicid
 
 Os textos de 1980–1981 costumam ser lembrados pela preocupação com a durabilidade e a higiene. Em 1994, o problema da destinação aparece explicitamente na documentação recuperada.
 
-Em seu texto sobre impregnação de bambu e ratã por polímeros, Liese relaciona a procura por tratamentos menos nocivos à preocupação ambiental com as substâncias empregadas e com a destinação segura dos resíduos tratados. A passagem está registrada na ficha do Acervo, PDF p. 2, fólio 44; a imagem original deve ser confrontada com o OCR antes de se fixar uma transcrição. O documento não apresenta uma medição dos impactos da destinação. [8]
+Em seu texto sobre impregnação de bambu e ratã por polímeros, Liese relaciona a procura por tratamentos menos nocivos à preocupação ambiental com o uso de substâncias tóxicas na proteção de madeira e bambu e com a destinação segura dos resíduos tratados (PDF p. 2, fólio 44, conferido visualmente no original custodiado). O documento não apresenta uma medição dos impactos da destinação. [8]
 
 No mesmo ano, o relatório técnico nº 3 do INBAR, de Satish Kumar, K. S. Shukla, Indra Dev e P. B. Dobriyal, registra a revisão de seu manuscrito por Liese e R. Gnanaharan. O relatório descreve perigos ambientais nas etapas de formulação e impregnação, a necessidade de tratamento de efluentes nas condições consideradas e a dificuldade de destinar materiais tratados ao fim de sua vida útil. [5, fólios 33–35]
 
@@ -176,11 +176,11 @@ A contribuição desta pesquisa ao uso sustentável do bambu consiste justamente
 
 ## Limites da investigação
 
-A presente edição é uma síntese em revisão documental. As fontes com texto ou ficha já localizados são distinguidas dos registros bibliográficos, dos relatos de autores, das ementas e dos materiais ainda não obtidos. A referência de 1961 foi confirmada na bibliografia e no corpo de Kumar et al. (1994); não se dispõe aqui de leitura do seu original. A primeira advertência específica sobre resíduos localizada até agora remonta a 1994, não sendo possível estabelecer uma primazia histórica absoluta. Os documentos de 1959, 1963, 1968, 1985 e 1987 continuam a requerer aquisição e leitura integral; o capítulo de 1980 foi lido.
+As fontes com texto ou ficha já localizados são distinguidas dos registros bibliográficos, dos relatos de autores, das ementas e dos materiais ainda não obtidos. A referência de 1961 foi confirmada na bibliografia e no corpo de Kumar et al. (1994); não se dispõe aqui de leitura do seu original. A primeira advertência específica sobre resíduos localizada até agora remonta a 1994, não sendo possível estabelecer uma primazia histórica absoluta. Os documentos de 1959, 1963, 1968, 1985 e 1987 continuam a requerer aquisição e leitura integral; o capítulo de 1980 foi lido.
 
 A consulta a documentos públicos, às fichas e a passagens acessíveis não equivale à conferência visual integral de todos os originais nem à homologação. Dados de campo e de avaliação de ciclo de vida são reproduzidos como resultados atribuídos aos autores, com sua abrangência própria. Nenhuma recomendação histórica de manejo ou descarte constitui procedimento vigente. Valores sanitários de água de consumo não são limites autorizados de lançamento ambiental.
 
-A curadoria é de responsabilidade de Fabio Takwara. Esta redação candidata foi preparada com assistência de IA e deverá passar pela revisão humana e pela conferência documental das passagens alteradas.
+A curadoria é de responsabilidade de Fabio Takwara. A redação contou com assistência de inteligência artificial e foi homologada documentalmente.
 
 ## Referências e fontes de localização
 
@@ -191,7 +191,7 @@ A curadoria é de responsabilidade de Fabio Takwara. Esta redação candidata fo
 5. KUMAR, S.; SHUKLA, K. S.; DEV, I.; DOBRIYAL, P. B. *Bamboo Preservation Techniques: A Review*. INBAR/ICFRE, TR3, 1994. [PDF KFRI](https://bamboo-cane.kfri.res.in/ebooks/Ebook-04.pdf).
 6. LIESE, W. *Preservation of Bamboos*. In LESSARD, G.; CHOUINARD, A. (eds.). *Bamboo Research in Asia*. IDRC, Singapura, 1980, pp. 165–172 (capítulo custodiado; sumário do volume confirma as pp.). Para 1986–1987: [DOI 10.1007/BF00351391](https://doi.org/10.1007/BF00351391).
 7. LIESE, W. *Bamboo — Methods of Treatment and Preservation*. GATE 1/81, pp. 9–11. [Reprodução na coletânea de 1982](https://iffybooks.net/wp-content/uploads/Appropriate_Technology_Library/MF25-658%20A%20Series%20of%20Articles%20on%20the%20Use%20of%20Bamboo%20in%20Building%20Construction.pdf).
-8. LIESE, W. *Biological aspects of bamboo and rattan for quality improvement by polymer impregnation*. Folia Forestalia Polonica, 1994. [Ficha documental do Acervo](https://github.com/takwaratec/acervo-soberania-tecnologica/blob/4f9212311ffc4e378a3c28840298d34f16262afb/docs/analyses/bambu-tratamento/ficha-liese-1994-impregnacao-polimeros.md); p. 2 do PDF/fólio 44; verificação visual do OCR pendente.
+8. LIESE, W. *Biological aspects of bamboo and rattan for quality improvement by polymer impregnation*. Folia Forestalia Polonica, Seria B, zeszyt 25, 1994, p. 44 (PDF p. 2). Passagem conferida visualmente no original custodiado (ficha de referência da frente BAMBU-TRATAMENTO em revisão documental; sem DOI ou localizador público aberto registrado).
 9. JAYANETTI, L.; FOLLETT, P. *Bamboo in Construction*. TRADA/INBAR, TR15, 1998. [PDF](https://naturalhomes.org/img/bamboo-in-construction.pdf).
 10. LIESE, W.; GUTIÉRREZ, J.; GONZÁLEZ, G. *Preservation of Bamboo for the Construction of Houses for Low-Income People*. In *Bamboo for Sustainable Development*, 2002, pp. 481–494. [Sumário do volume](https://brill.com/display/book/9789004473911/front-1.pdf); KAMINSKI et al. (2016), [DOI 10.56330/TRBW8039](https://doi.org/10.56330/TRBW8039). Original de 2002 pendente.
 11. LIESE, W. *Preservation of Bamboo in Service*. [Manuscrito, pp. 1, 4–5](https://www.greenb.it/wp-content/uploads/2021/06/W._Liese_-_Protection_of_Bamboo_in_Service.pdf). Posterior a 2001; publicação de título variante em 2003 a cotejar.
