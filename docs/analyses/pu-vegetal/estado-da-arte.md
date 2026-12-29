@@ -1,7 +1,7 @@
 ---
 tipo_documental: estado-da-arte
 estado_documental: em-revisao-documental
-data_revisao: 2026-12-24
+data_revisao: 2026-12-29
 responsavel_curadoria: Fabio Takwara
 frente_referencia: PU-VEGETAL
 ---
@@ -209,19 +209,26 @@ A literatura de engenharia de materiais da gaveta reúne investigações sobre a
 ### 7.1. Caracterização de Matriz e Aditivos
 - **[Medeiros (2023)](medeiros-2023-compositos-pu-quitosana.md):** estabilidade térmica até ~170 °C em poliuretano puro e ~200 °C em compósitos com quitosana;
 - **[Costa (2022)](costa-2022-propriedades-eletricas-pu-mamona.md):** caracterização elétrica e dielétrica da matriz PUR pura e compósitos trifásicos com PZT e nanotubos de carbono, orientada a sensores estruturais de saúde;
-- **[Vianna (1997)](vianna-1997-pu-mamona-tracao.md):** comportamento em tração de elastômeros de mamona para soquetes ortopédicos, evidenciando que a resina pura exibe alta elasticidade e menor resistência que matrizes reforçadas por malha.
+- **[Vianna (1997)](vianna-1997-pu-mamona-tracao.md):** comportamento em tração de elastômeros de mamona fornecidos pelo grupo de São Carlos (`329L`/`Q160`, 1:2) para soquetes ortopédicos, evidenciando que a resina pura exibe alta elasticidade e menor resistência que matrizes reforçadas por malha;
+- **[Cangemi, Santos & Claro Neto (2010)](cangemi-santos-claro-neto-2010-revolucao-verde-mamona.md):** síntese química e institucional da linha do IQSC-USP São Carlos (marco de 1984, composição de 84–91% de ácido ricinoléico, kits Poliquil/FDA 2003 e toxicologia da torta com 6–9% de ricina);
+- **[Rocha et al. (2013)](rocha-et-al-2013-pu-mamona-materiais-energeticos.md):** síntese no ITA de *binders* de PU modificados com óleo de mamona para materiais energéticos, reduzindo a $T_g$ de ~+44 °C para −33,5 °C (`BOMW`), em escala de bancada (sem ensaio mecânico ou balístico).
 
 ### 7.2. Painéis Aglomerados e OSB
 - **[Barbirato et al. (2022)](barbirato-2022-osb-bambu-pu.md):** painéis OSB de *Dendrocalamus asper* aglomerados com resina de mamona (teor ótimo de 12%), atendendo ao tipo 1 da EN 300 e propriedades mecânicas compatíveis com uso estrutural;
 - **[Carvalho (2023)](carvalho-2023-paineis-casca-mamona-pu.md):** painéis de casca de mamona com adesivo de PU; apenas adesão interna e inchamento atenderam aos requisitos da NBR 14810;
 - **[Cazella (2022)](cazella-2022-paineis-pinus-pet-pu.md) e [Silva Neto (2026)](silvaneto-2026-paineis-pinus-pet-pu.md):** painéis de partículas de Pinus associadas a PET reciclado aglutinados com PU de mamona, evidenciando redução de inchamento e ganho mecânico com prensagem a 100 °C;
 - **[Oliveira (2019)](oliveira-2019-paineis-eucalipto-couro-pu.md):** painéis de eucalipto e resíduos de couro com resina de mamona atendendo a requisitos experimentais de P4 da NBR 14810/2013 em condições secas.
-- **[José & Beraldo (2010)](jose-beraldo-2010-bambusa-vulgaris-pu-ricino.md):** painéis de partículas de *Bambusa vulgaris* com PU bicomponente de óleo de rícino em 5%, 10% e 15%; 10% e 15% estatisticamente equivalentes e superiores a 5% (densidade 690,67 kg/m³; MOR 10,65 MPa; compressão 6,39 MPa; inchamento 24 h 9,04%; absorção 24 h 57,58%), mas **não atingiram os valores mínimos da NBR 14810** — conclusão dos autores: uso restrito a mobiliário e ambientes protegidos da intempérie.
+- **[José & Beraldo (2010)](jose-beraldo-2010-bambusa-vulgaris-pu-ricino.md):** painéis de partículas de *Bambusa vulgaris* com PU bicomponente de óleo de rícino em 5%, 10% e 15%; 10% e 15% estatisticamente equivalentes e superiores a 5% (densidade 690,67 kg/m³; MOR 10,65 MPa; compressão 6,39 MPa; inchamento 24 h 9,04%; absorção 24 h 57,58%), mas **não atingiram os valores mínimos da NBR 14810** — conclusão dos autores: uso restrito a mobiliário e ambientes protegidos da intempérie;
+- **[Zaia et al. (2015)](zaia-et-al-2015-paineis-particulas-bambu-pu-mamona.md):** painéis de partículas de resíduos de *Dendrocalamus giganteus* (~900 kg/m³, 15% PU de mamona) com MOR de 38 MPa e MOE de 5.855 MPa; quando reforçados com lâminas externas unidirecionais de bambu, atingem MOR de 137–150 MPa e MOE de 14.551–15.804 MPa, porém sem ensaios de inchamento ou absorção de água no artigo;
+- **[Bertolini (2011)](bertolini-2011-paineis-pinus-ccb-pu-mamona.md) e [Bertolini et al. (2014)](bertolini-et-al-2014-paineis-pinus-cca-pu-mamona.md):** painéis de *Pinus* sp. tratado com preservantes CCB ou CCA e aglomerados com PU de mamona (8%–15%), com bom desempenho mecânico em bancada; conforme limite acatado do handoff PR #480, o PU vegetal **não neutraliza** preservantes CCB/CCA e nenhum dos dois trabalhos executou ensaio de lixiviação de metais pesados;
+- **[Lopes Júnior et al. (2026)](ciencia-florestal-2026-revestimento-pu-mamona-osb.md):** painéis OSB de balsa residual com 13% de PU de mamona revestidos com cera de abelha ou PU de mamona sob envelhecimento natural (6 meses ao ar livre, Pirassununga-SP) e acelerado (UVB + condensação): o envelhecimento natural reduziu o MOE longitudinal em todos os grupos e o revestimento de PU sofreu intenso amarelecimento ($b^*$ ~+140%) e avermelhamento sob radiação UV, restringindo o enquadramento à EN 300 Tipo 1 (uso interno seco).
 
 ### 7.3. Interface Bambu–PU e Acústica
 - **[Marinho et al. (2013)](marinho-pu-mamona-bambu-polimeros.md):** partículas de bambu em matriz de PU com redução de absorção de água, mas sem avaliação de resistência mecânica à flexão ou tração;
 - **[Napolitano et al. (2024)](napolitano-2024-paineis-sanduiche-bambu-pu-mamona-umidade.md):** painéis sanduíche de pele de alumínio (0,4 mm), núcleo de anéis de *Bambusa tuldoides* e adesivo de PU de mamona (Imperveg, A:B 1:1,2) expostos em câmara a 100 % RH por 8 e 30 dias: o **PU ganha** (módulo compressivo +261 % e resistência +373 % em 30 dias; tração +38,5 % de módulo, sem mudança de resistência), enquanto os **anéis de bambu perdem** (até 78 % em módulo e resistência) e o painel perde carga; mecanismo atribuído pelos autores à trimerização do isocianato induzida pela água; o efeito é do polímero e do painel de alumínio, não de colmo natural revestido;
-- **[Wei et al. (2022)](wei-et-al-2022-tubos-bambu-espuma-pu.md):** tubos compósitos de lâminas de bambu com epóxi preenchidos com espuma de PU, estudo que não avalia colmos naturais nem espuma vegetal;
+- **[Nabizadeh (2025)](usp-2025-bambu-laminado-colado-pu-mamona.md):** bambu laminado colado (*Dendrocalamus asper*, pré-tratado com DOT 8%) com PU de mamona (Imperveg 1:2, prensagem a quente 110 °C) versus PVA (Titebond III, prensagem a frio): o PU apresentou menor ângulo de contato (~12,7° vs. ~30,6°), maior penetração interfacial e MOR superior (136,8 MPa em 2 lâminas; 116,6 MPa em viga), mas a absorção de água em 168 h permaneceu elevada nos dois adesivos (64,53% no PU vs. 72,04% no PVA, $p = 0{,}347$), reforçando que o adesivo PU não impermeabiliza o bambu;
+- **[Wei et al. (2022)](wei-et-al-2022-tubos-bambu-espuma-pu.md) e [Mohd Radzi Ali et al. (2026)](mohd-radzi-ali-et-al-2026-bamboo-fibre-polyurethane-foam.md):** estudos com espuma rígida de PU convencional (sem declaração de origem vegetal/mamona nos PDFs), demarcados para impedir extrapolação indevida à espuma de PU de mamona em colmo natural;
+- **[Chen & Tai (2018)](chen-tai-2018-castor-oil-polyurethane-bamboo-charcoal.md):** espumas e compósitos de baixa densidade com óleo de mamona, PMDI e carvão de bambu (60% de resina, prensagem a quente a 100 °C), sem equivalência com colmo natural nem espuma *in situ*;
 - **[Pereira (2020)](ficha-pibit-lucas-aciole-painel-acustico.md):** relatório PIBITI em que a espuma isolada MAMONEX RD70 obteve NRC 0,21–0,25, inferior às mantas de fibras vegetais puras (0,35–0,67).
 
 ---
@@ -240,7 +247,7 @@ A literatura de engenharia de materiais da gaveta reúne investigações sobre a
 2. **Carência de Ensaios Clínicos Robustos:** ausência de ensaios clínicos controlados, randomizados e cegados em seres humanos;
 3. **Bloqueio de Flamabilidade e Desempenho ao Fogo:** o certificado UL 94 V-2 ([LCP100267](certificado-ul94-imperveg-2010.md)) restringe-se à amostra avaliada e não se estende a compósitos bambu–PU ou derivados estruturais;
 4. **Falta de Padronização Analítica:** grande parte dos trabalhos antigos não especifica proporções estequiométricas, pureza de reagentes ou teores exatos de aditivos.
-5. **Durabilidade em Intempérie Não Medida:** o único ensaio de envelhecimento por umidade do corpus (Napolitano et al. 2024; absorção de água em imersão é medida em outras obras, mas não é envelhecimento) é de câmara a 100 % RH por 8 e 30 dias e envelhecimento natural de 1 a 2 anos entre 62 e 80 % RH, em corpo de prova de PU e painel sanduíche de alumínio; não há exposição prolongada a sol, chuva e ciclagem de molhagem-secagem, nem em colmo natural revestido. O resultado é misto e não autoriza a leitura de que o PU de mamona protege o bambu: o polímero ganha com a umidade (trimerização do isocianato segundo os autores), o bambu perde até 78 % e o painel perde carga; no painel de partículas de *Bambusa vulgaris* de José & Beraldo (2010) o material absorveu 57,6–79,1 % em 24 h e não atingiu a NBR 14810.
+5. **Durabilidade em Intempérie Insuficiente e Desempenho Misto sob Umidade/UV:** os ensaios de envelhecimento disponíveis no corpus mostram resultados cautelosos e não autorizam alegar impermeabilização ou proteção de longo prazo do bambu ao ar livre. Em câmara de 100 % RH por 8–30 dias (Napolitano et al. 2024), o filme de PU ganhou rigidez e resistência enquanto os anéis de bambu perderam até 78 % e o painel perdeu carga. Em 6 meses de exposição natural ao ar livre sobre OSB (Lopes Júnior et al. 2026), o envelhecimento natural reduziu o MOE longitudinal em todos os tratamentos e o revestimento de PU de mamona sofreu intenso amarelecimento sob radiação UV ($b^*$ ~+140 %), mantendo enquadramento apenas para uso interno seco (EN 300 Tipo 1). Em bambu laminado colado (Nabizadeh 2025) e painéis de partículas (José & Beraldo 2010), a absorção de água permaneceu alta (64,5 % em 168 h e 57,6–79,1 % em 24 h, respectivamente). Não há ensaio de longa duração em colmo natural revestido sob sol, chuva e ciclagem.
 6. **Conformidade Normativa Parcial:** as leituras normativas são dos autores, em condições de bancada; Carvalho (2023) e José & Beraldo (2010) registraram explicitamente que os painéis não atenderam à NBR 14810, e nenhuma obra do corpus tem verificação por laboratório acreditado.
 
 ---
@@ -288,3 +295,12 @@ A literatura de engenharia de materiais da gaveta reúne investigações sobre a
 - [Silva Neto (2026) — Temperatura de prensagem em painéis de Pinus e PET](silvaneto-2026-paineis-pinus-pet-pu.md)
 - [Vianna (1997) — Tração da PU de mamona](vianna-1997-pu-mamona-tracao.md)
 - [Wei et al. (2022) — Tubos de bambu preenchidos com espuma de PU](wei-et-al-2022-tubos-bambu-espuma-pu.md)
+- [Chen & Tai (2018) — Compósito de baixa densidade de PU de mamona e carvão de bambu](chen-tai-2018-castor-oil-polyurethane-bamboo-charcoal.md)
+- [Mohd Radzi Ali et al. (2026) — Espuma de PU reforçada com fibra de bambu](mohd-radzi-ali-et-al-2026-bamboo-fibre-polyurethane-foam.md)
+- [Cangemi, Santos & Claro Neto (2010) — A Revolução Verde da Mamona](cangemi-santos-claro-neto-2010-revolucao-verde-mamona.md)
+- [Rocha et al. (2013) — Poliuretanos modificados por óleo de mamona para materiais energéticos](rocha-et-al-2013-pu-mamona-materiais-energeticos.md)
+- [Bertolini (2011) — Painéis de Pinus tratado com CCB e PU de mamona](bertolini-2011-paineis-pinus-ccb-pu-mamona.md)
+- [Bertolini et al. (2014) — Painéis de Pinus tratado com CCA e PU de mamona](bertolini-et-al-2014-paineis-pinus-cca-pu-mamona.md)
+- [Zaia et al. (2015) — Painéis de partículas e lâminas de bambu com PU de mamona](zaia-et-al-2015-paineis-particulas-bambu-pu-mamona.md)
+- [Nabizadeh (2025) — Bambu laminado colado (*Dendrocalamus asper*) com PVA e PU de mamona](usp-2025-bambu-laminado-colado-pu-mamona.md)
+- [Lopes Júnior et al. (2026) — Revestimentos de cera de abelha e PU de mamona em OSB](ciencia-florestal-2026-revestimento-pu-mamona-osb.md)

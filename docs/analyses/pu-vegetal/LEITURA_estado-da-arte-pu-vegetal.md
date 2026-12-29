@@ -5,10 +5,10 @@ titulo: "Poliuretano de óleo de mamona: o que a literatura mede, o que ela repe
 subtitulo: "Estado da arte para leitor não especialista"
 natureza: "edicao-de-leitura"
 estado_documental: em-revisao-documental
-responsavel_curadoria: Fabio F. Resck
+responsavel_curadoria: Fabio Takwara
 assistencia_documental: "agente de IA, sujeito a revisao humana"
-versao: 2
-data_revisao: 2026-12-24
+versao: 3
+data_revisao: 2026-12-29
 gaveta: pu-vegetal
 ---
 
@@ -168,7 +168,7 @@ A leitura do conjunto aqui é a mesma que o leitor já percebeu: em painéis de 
 
 A lista a seguir não é uma lista de reclamações. É a lista das perguntas que o conjunto permite formular com precisão, e cada uma delas vem de uma obra que deixou a pergunta explícita.
 
-**A durabilidade em serviço.** Nenhuma obra do conjunto expôs painel, compósito ou peça de PU de mamona a intemperismo, ciclagem de umidade, sol e chuva por anos. O que existe é ensaio de laboratório, de horas a semanas, e um ensaio de câmara de umidade por 30 dias com envelhecimento natural de 1 e 2 anos entre 62 e 80% de umidade relativa (Napolitano et al. 2024). Esse ensaio não é intempérie: não tem sol, chuva nem ciclagem de molhagem e secagem, e foi medido em corpo de prova de PU e em painel de pele de alumínio, não em colmo natural revestido. Nele o adesivo ganhou propriedades com a água e o bambu perdeu até 78%. A pergunta prática, quanto tempo dura a peça na obra, exposta, não tem resposta no conjunto.
+**A durabilidade em serviço.** Nenhuma obra do conjunto expôs colmo natural ou componente estrutural de bambu com PU de mamona a intemperismo por anos. Em câmara de umidade por 30 dias com envelhecimento natural de 1 e 2 anos entre 62 e 80% de umidade relativa (Napolitano et al. 2024), o adesivo ganhou propriedades com a água enquanto os anéis de bambu perderam até 78% e o painel perdeu carga. Em 6 meses de exposição natural ao ar livre sobre painéis OSB de balsa revestidos com PU de mamona (Lopes Júnior et al. 2026), o intemperismo natural reduziu o módulo de elasticidade longitudinal em todos os grupos e provocou intenso amarelecimento do revestimento de PU sob radiação ultravioleta (aumento de cerca de 140% no índice b*), mantendo o enquadramento restrito a uso interno seco. Em bambu laminado colado com PU de mamona (Nabizadeh 2025), a absorção de água em 168 horas permaneceu em 64,53%, sem diferença estatística em relação ao adesivo PVA (72,04%). A pergunta prática, quanto tempo dura uma peça de bambu exposta na obra, segue sem resposta favorável no conjunto.
 
 **A comparação em unidade funcional.** As obras comparam formulações dentro do mesmo produto, ou materiais de mesma classe em condições de bancada. Não há uma obra que compare o PU de mamona com um adesivo ou revestimento convencional na mesma base de cálculo, com o mesmo custo, o mesmo prazo e a mesma exposição.
 
@@ -194,7 +194,7 @@ Postas essas duas colunas lado a lado, o que fica não é um veredito, é uma re
 
 ## Parte 8. A cadeia: de onde vem o óleo que o PU usa
 
-Um Um texto sobre um material pode parar na bancada. Este não para, porque a matéria-prima do PU de mamona é um cultivo agrícola com história, e a história importa para a soberania tecnológica que o material promete.
+Um texto sobre um material pode parar na bancada. Este não para, porque a matéria-prima do PU de mamona é um cultivo agrícola com história, e a história importa para a soberania tecnológica que o material promete.
 
 O Brasil foi o maior produtor mundial de mamona durante boa parte do século XX: 56% da produção em 1962, 60% em 1972, cerca de 52% em 1974, quando a produção brasileira chegou a 573 mil toneladas (Silva et al., *Estudo & Debate*, tabela 2; FGV/Agroanalysis). Em 1981/82 a Índia ultrapassou o Brasil; em 1983/84 a China também, ligeiramente. Desde então a série só desce: 26% em 1982, 10% em 1992, 1% em 2012 (Silva et al., tabela 2).
 
@@ -226,13 +226,17 @@ Que o único ensaio de envelhecimento por umidade do conjunto mostrou o adesivo 
 
 Que os painéis de partículas de *Bambusa vulgaris* com PU de óleo de rícino não atingiram os valores mínimos da NBR 14810, e que os próprios autores restringiram o uso a mobiliário e ambientes protegidos (Parte 5.1; José e Beraldo 2010).
 
+Que em bambu laminado colado de *Dendrocalamus asper* o PU de mamona superou o PVA em penetração interfacial e módulo de ruptura, mas não reduziu de modo estatisticamente significativo a absorção de água em 168 horas, que chegou a 64,53% (Nabizadeh 2025), e que o revestimento de PU de mamona sobre OSB amareleceu intensamente sob exposição natural de seis meses e radiação ultravioleta, sem impedir queda do módulo de elasticidade (Lopes Júnior et al. 2026).
+
+Que painéis de partículas de *Dendrocalamus giganteus* reforçados com lâminas externas unidirecionais e 15% de PU de mamona alcançaram 137 a 150 MPa de módulo de ruptura em bancada (Zaia et al. 2015), e que embora o PU de mamona aglutine resíduos de pinus tratados com CCB ou CCA (Bertolini 2011; Bertolini et al. 2014), o polímero não neutraliza preservantes químicos nem dispõe de ensaios de lixiviação nessas obras.
+
 ### 9.2 O que não se pode afirmar
 
 Que o PU de mamona é "biocompatível" sem qualificar o modelo, a formulação e o período. Que é osteointegrável em qualquer sítio. Que tem eficácia clínica em humanos. Que dura mais que o material convencional em serviço, porque ninguém mediu. Que é livre de emissão ou de impacto ambiental, porque ninguém mediu. Que a transferência de tecnologia entre a USP e a linha do Kryptonite aconteceu, porque não há documento. E que o Brasil é soberano na cadeia inteira, porque importa o óleo.
 
 ### 9.3 As lacunas, nomeadas
 
-Primeira, durabilidade em serviço de painéis, compósitos e revestimentos de PU de mamona: o que existe é câmara de umidade de 30 dias e envelhecimento natural de 1 a 2 anos entre 62 e 80% de umidade relativa; falta intempérie, sol e ciclagem. Segunda, comparação em unidade funcional com material convencional. Terceira, conformidade normativa em edição vigente, por laboratório acreditado. Quarta, comportamento ao fogo do componente bambu-PU. Quinta, desempenho acústico de barreira instalada. Sexta, emissão, ciclo de vida e resíduo de processo. Sétima, custo industrial e capacidade de produção. Oitava, a variável que explicaria a diferença entre coelho e cão, carga, sítio, forma, espécie e teor de carbonato, isolada em um protocolo único.
+Primeira, durabilidade em serviço de painéis, compósitos e revestimentos de PU de mamona em uso externo prolongado: os ensaios existentes cobrem câmara de umidade de 30 dias (Napolitano et al. 2024) e seis meses de exposição natural em OSB de balsa com perda de rigidez e amarelecimento sob radiação ultravioleta (Lopes Júnior et al. 2026); falta exposição plurianual em colmo natural de bambu revestido. Segunda, comparação em unidade funcional com material convencional. Terceira, conformidade normativa em edição vigente, por laboratório acreditado. Quarta, comportamento ao fogo do componente bambu-PU. Quinta, desempenho acústico de barreira instalada. Sexta, emissão, ciclo de vida e resíduo de processo. Sétima, custo industrial e capacidade de produção. Oitava, a variável que explicaria a diferença entre coelho e cão, carga, sítio, forma, espécie e teor de carbonato, isolada em um protocolo único.
 
 ### 9.4 O que este texto não é
 
@@ -240,7 +244,7 @@ Não é um ensaio, não é uma meta-análise e não foi escrito como revisão si
 
 ## Nota de autoria, assistência e responsabilidade
 
-Texto de Fabio F. Resck. A pergunta, a seleção do que entra, a tese e a decisão sobre o que se afirma são do autor, que responde pelo texto. A leitura das obras, a conferência de cada número e a redação foram feitas com auxílio de agente de IA, sujeitas a revisão humana.
+Texto de Fabio Takwara. A pergunta, a seleção do que entra, a tese e a decisão sobre o que se afirma são do autor, que responde pelo texto. A leitura das obras, a conferência de cada número e a redação foram feitas com auxílio de agente de IA, sujeitas a revisão humana.
 
 **Sobre as fontes.** Cada número citado foi conferido contra a obra disponível, com nome, ano e, quando útil, página ou seção. O que não pôde ser lido em texto integral é declarado como tal, e não é usado para atribuir resultado.
 

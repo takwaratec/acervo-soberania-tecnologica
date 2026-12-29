@@ -1,7 +1,7 @@
 ---
 tipo_documental: indice
 estado_documental: em-revisao-documental
-data_revisao: 2026-12-16
+data_revisao: 2026-12-29
 responsavel_curadoria: Fabio Takwara
 ---
 
@@ -14,7 +14,7 @@ Esta gaveta reúne literatura acadêmica e documentação técnica sobre poliure
 1. **Estudo de caso nacional — Chierice, IQSC-USP São Carlos e a linha Kryptonite:** corpus de pesquisa biomédica, histórico-científica, patentária e regulatória centrada nas investigações iniciadas na USP São Carlos sob liderança do Prof. Dr. Gilberto Orivaldo Chierice e suas ramificações em odontologia, ortopedia, cardiologia, cirurgia plástica e tecnologia internacional. O estudo de caso é cabível (ato de 16/12/2026).
 2. **Materiais lignocelulósicos e construção civil:** estudos de matrizes, compósitos com fibras vegetais (bambu, bagaço, madeira, casca de mamona), adesivos para painéis particulados/OSB, impermeabilização, documentação técnica de produtos e laudos laboratoriais.
 
-**Herança e reprocessamento.** O corpus desta gaveta foi produzido pela R1 (PU-COMP-BIO-R1 e a vertente lignocelulósica) e é herdado pela R4, que o reprocessa e incrementa: a custódia no Drive ainda não foi feita; as referências dos artigos já fichados que não estão custodiadas serão buscadas (inclusive na pesquisa externa); re-extração, OCR quando necessário, fichas com citação literal e página, tabelas transcritas, curadoria pelo motor e auditoria interna. Nada homologado.
+**Herança e reprocessamento.** O corpus inicial desta gaveta foi produzido pela R1 (PU-COMP-BIO-R1 e a vertente lignocelulósica) e reprocessado pela R4. Em 24/12/2026 a custódia no Google Drive pessoal foi reconciliada (36/36 PDFs conferidos por SHA-256) e em 29/12/2026 foram fechadas as 21 fichas herdadas sem âncora de página, sanadas as 2 fichas marcadas indevidamente como homologadas e incorporadas 7 novas fichas R4 (fontes recuperadas localmente, literatura aberta 2025–2026 e handoff do PR #480), todas com custódia verificada no Drive pessoal. Nenhuma peça está homologada; a homologação depende de auditoria independente e decisão humana.
 
 Os tipos documentais são mantidos rigorosamente separados: teses, dissertações e artigos formam o núcleo de análise científica; relatórios clínicos e séries cirúrgicas representam evidência pré-clínica/clínica proporcional; fichas de produto registram apenas declarações do fabricante; e laudos ou certificados sustentam exclusivamente a amostra ensaiada. A presença ou ausência de DOI não substitui essa classificação.
 
@@ -89,6 +89,17 @@ Os estudos desta seção fundamentam a síntese crítica dos **Cadernos de Revis
 - [Resina PU de mamona na construção civil — Silva (1996, histórico)](silva-1996-resina-pu-mamona-construcao.md)
 - [PU de mamona com partículas de bambu — Marinho et al. (2013)](marinho-pu-mamona-bambu-polimeros.md)
 - [Propriedades elétrica, dielétrica e piezoelétrica de PU de mamona — Costa (2022)](costa-2022-propriedades-eletricas-pu-mamona.md)
+- [Compósito de baixa densidade de PU de óleo de mamona e carvão de bambu — Chen & Tai (2018)](chen-tai-2018-castor-oil-polyurethane-bamboo-charcoal.md)
+- [Compósitos de espuma de poliuretano reforçada com fibra de bambu — Mohd Radzi Ali et al. (2026)](mohd-radzi-ali-et-al-2026-bamboo-fibre-polyurethane-foam.md)
+- [Painéis de partículas de *Bambusa vulgaris* com PU de óleo de rícino — José & Beraldo (2010)](jose-beraldo-2010-bambusa-vulgaris-pu-ricino.md)
+- [Painéis sanduíche de alumínio e anéis de *Bambusa tuldoides* com PU de mamona sob umidade — Napolitano et al. (2024)](napolitano-2024-paineis-sanduiche-bambu-pu-mamona-umidade.md)
+- [Bambu laminado colado (*Dendrocalamus asper*) com PVA e PU de mamona — Nabizadeh (2025)](usp-2025-bambu-laminado-colado-pu-mamona.md)
+- [Revestimentos de cera de abelha e PU de mamona na durabilidade e cor de OSB — Lopes Júnior et al. (2026)](ciencia-florestal-2026-revestimento-pu-mamona-osb.md)
+- [Painéis de partículas de bambu *Dendrocalamus giganteus* e lâminas com PU de mamona — Zaia et al. (2015)](zaia-et-al-2015-paineis-particulas-bambu-pu-mamona.md)
+- [Painéis de partículas de *Pinus* tratado com CCB e PU de mamona — Bertolini (2011)](bertolini-2011-paineis-pinus-ccb-pu-mamona.md)
+- [Painéis de partículas de *Pinus* tratado com CCA e PU de mamona — Bertolini et al. (2014)](bertolini-et-al-2014-paineis-pinus-cca-pu-mamona.md)
+- [A Revolução Verde da Mamona — Cangemi, Santos & Claro Neto (2010)](cangemi-santos-claro-neto-2010-revolucao-verde-mamona.md)
+- [Síntese de poliuretanos modificados por óleo de mamona para materiais energéticos — Rocha et al. (2013)](rocha-et-al-2013-pu-mamona-materiais-energeticos.md)
 
 ### 2.3. Documentação técnica e comercial
 
@@ -121,10 +132,12 @@ A lacuna correspondente é a **L5** do [mapa de lacunas](mapa-de-lacunas.md); a 
 
 ## 4. Reprocessamento R4 do corpus herdado
 
-O corpus foi herdado da R1 e está em reprocessamento pela R4. O inventário verificado e a fila estão no mapa:
+O corpus herdado da R1 teve seu reprocessamento documental concluído em 29/12/2026, com registro integral da trajetória:
 
-- [Mapa de reprocessamento — 16/12/2026](MAPA_DE_REPROCESSAMENTO_PU_VEGETAL_20261216.md) — 42 arquivos `.md` (41 herdados + 1 tese), 36 fichas com PDF custodiado localmente (36 de 36), 1.981 páginas medidas; 21 fichas sem âncora de página, 0 de 36 com claims, 2 fichas homologadas sem claims, 1 PDF com padding e hash divergente; custódia no Drive pendente.
-- [Recorte medido (lista, não número)](RECORTE_PU_VEGETAL_R1.json) — um item por arquivo, com `sha256`, `bytes`, `tipo_documental`, `estado_documental` e o PDF custodiado correspondente.
+- [Mapa de reprocessamento — 16/12/2026](MAPA_DE_REPROCESSAMENTO_PU_VEGETAL_20261216.md) — diagnóstico inicial (42 arquivos `.md`, 36 fichas com PDF local, 21 sem âncora de página, 2 homologadas sem claims, custódia no Drive pendente naquela data).
+- [Recorte medido (lista, não número)](RECORTE_PU_VEGETAL_R1.json) — inventário inicial com `sha256`, `bytes`, `tipo_documental`, `estado_documental` e PDF correspondente.
+- [Custódia reconciliada — 24/12/2026](NOTA_CUSTODIA_RECONCILIADA_20261224.md) — confirmação por `rclone hashsum sha256` dos 36/36 PDFs no Google Drive pessoal.
+- [Custódia, varredura local, busca recente e fechamento R4 — 29/12/2026](CUSTODIA_RODADA_HOMOLOGACAO_20261229.md) — fechamento das 21 fichas sem âncora (36/36 ancoradas), correção das 2 fichas `homologado-documentalmente`, varredura local, busca OpenAlex 2024–2026, 7 novas fichas R4 e custódia verificada em `pu-vegetal-20261229/`.
 
 ---
 
