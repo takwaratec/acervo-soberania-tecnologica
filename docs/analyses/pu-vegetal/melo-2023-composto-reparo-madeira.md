@@ -63,7 +63,7 @@ Mobiliza a literatura sobre anatomia, densidade, secagem e classes de umidade de
 > Os resultados abaixo reproduzem fielmente os valores declarados no PDF, acompanhados de notas de conferência curatorial quando há anomalias nos dados originais.
 
 - **Granulometria e umidade do MPPE:** o particulado concentrou-se nas frações mais finas (22,80% na peneira rotulada "300 mm", 31,37% na de "150 mm" e 35,86% no fundo; Tabela 9, p. 84), com módulo de finura de `2,11` (classificado como fino por analogia à NBR 7211, p. 87) e teor de umidade medido de 10% (corrigido para 12%, Tabela 10, p. 87).
-- **Composição química por FRX e fases por DRX (Tabela 12, pp. 89–91):** o MPPE apresentou elevados teores de óxidos derivados do preservante CCA — **`Cr2O3` (30,02%)**, **`As2O3` (14,58%)** e **`CuO` (7,30%)** — além de `SiO2` (12,03%), `Fe2O3` (11,35%), `CaO` (11,25%), `Al2O3` (8,03%), `K2O` (2,69%), `SO3` (1,83%), `TiO2` (0,76%) e `ZnO` (0,16%). O DRX identificou fases cristalinas de `SiO2` e carbeto de silício (`SiC`), este atribuído pelo autor à contaminação por grãos abrasivos das lixas (pp. 90–91).
+- **Composição química por FRX e fases por DRX (Tabela 12, pp. 89–91):** a análise elementar/semi-quantitativa por FRX reportou elevados percentuais relativos de óxidos **`Cr2O3` (30,02%)**, **`As2O3` (14,58%)** e **`CuO` (7,30%)** — que o autor interpreta como compatíveis com resíduos de madeira tratada com preservante CCA — além de `SiO2` (12,03%), `Fe2O3` (11,35%), `CaO` (11,25%), `Al2O3` (8,03%), `K2O` (2,69%), `SO3` (1,83%), `TiO2` (0,76%) e `ZnO` (0,16%). Ressalva-se que a identificação elementar por FRX não equivale à comprovação direta da especiação química nem ao teor absoluto de preservante CCA na massa total da madeira, embora sustente alerta ambiental e ocupacional concreto. O DRX identificou fases cristalinas de `SiO2` e carbeto de silício (`SiC`), este atribuído pelo autor à contaminação por grãos abrasivos das lixas (pp. 90–91).
 - **Resistência à compressão — Grupo 1 (compósitos puros `MPPE+RPM`, Figura 31 e Tabela 13, p. 94):**
   - `CP1` (60% RPM): **1,68 MPa** (deformação máxima 35 mm);
   - `CP2` (70% RPM): **1,44 MPa** (deformação máxima 38 mm);
@@ -81,7 +81,7 @@ Mobiliza a literatura sobre anatomia, densidade, secagem e classes de umidade de
 ## 7. Avaliação crítica
 
 **Contribuições relevantes (leitura curatorial):**
-- Documenta um caso real de aplicação da resina `Imperveg AGT 1315` em oficina madeireira e revela um **risco toxicológico e ocupacional concreto** no reaproveitamento de resíduos de madeira tratada: a presença expressiva de cromo (`Cr2O3` 30,02%) e arsênio (`As2O3` 14,58%) oriundos do preservante CCA no pó de lixamento (pp. 89–90).
+- Documenta um caso real de aplicação da resina `Imperveg AGT 1315` em oficina madeireira e levanta um **alerta toxicológico e ocupacional concreto** no reaproveitamento de resíduos de madeira tratada: a detecção elementar por FRX de elevados percentuais relativos de cromo (`Cr2O3` 30,02%), arsênio (`As2O3` 14,58%) e cobre (`CuO` 7,30%), interpretados pelo autor como compatíveis com resíduos de preservante CCA no pó de lixamento (pp. 89–90; sem especiação química direta nem quantificação absoluta do preservante na madeira).
 - Reproduz integralmente a ficha técnica da `Imperveg AGT 1315` no Anexo 1 (p. 112), útil para rastreabilidade de parâmetros de fabricante.
 
 **Anomalias metrológicas e limitações graves identificadas na conferência do PDF:**
@@ -93,7 +93,7 @@ Mobiliza a literatura sobre anatomia, densidade, secagem e classes de umidade de
 
 ## 8. Inserção no estado da arte e relações científicas
 
-Na frente `PU-VEGETAL`, Melo (2023) soma-se a [lopes-2020-composto-bagaco-cana.md](file:///Users/fabiotakwara/Documents/GitHub/_worktrees/pu-vegetal-homologacao-r4-20261229/docs/analyses/pu-vegetal/lopes-2020-composto-bagaco-cana.md) pelo uso da mesma resina comercial bicomponente `Imperveg AGT 1315` (razão 1:1,5) com resíduos lignocelulósicos. Sua principal contribuição específica ao Acervo não está nos números mecânicos (comprometidos por `n = 1` e anomalias metrológicas), mas na evidência qualitativa de trabalhabilidade/fluidez da `AGT 1315` em preenchimento de cavidades e no alerta analítico (FRX/DRX) sobre contaminação por CCA e abrasivos em pó de madeira industrial.
+Na frente `PU-VEGETAL`, Melo (2023) soma-se a [lopes-2020-composto-bagaco-cana.md](lopes-2020-composto-bagaco-cana.md) pelo uso da mesma resina comercial bicomponente `Imperveg AGT 1315` (razão 1:1,5) com resíduos lignocelulósicos. Sua principal contribuição específica ao Acervo não está nos números mecânicos (comprometidos por `n = 1` e anomalias metrológicas), mas na evidência qualitativa de trabalhabilidade/fluidez da `AGT 1315` em preenchimento de cavidades e no alerta analítico (FRX/DRX) sobre contaminação por CCA e abrasivos em pó de madeira industrial.
 
 ## 9. Limites e o que não se afirma
 

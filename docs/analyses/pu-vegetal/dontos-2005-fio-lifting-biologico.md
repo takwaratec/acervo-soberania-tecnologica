@@ -14,13 +14,16 @@ volume_referencia: "PU-VEGETAL"
 identificador_lote: "A05"
 arquivo_fonte: "A05_Dontos_2005_fio_lifting_biologico.pdf"
 sha256_fonte: "41d82a0d32edbbc1800639c3a9b965a5bf15a0d7e93fb22026bab137ab13e667"
-estado_documental: "em-revisao-documental"
+estado_documental: homologado-documentalmente
 data_extracao: "2026-09-05"
 extrator: "antigravity-auxiliar"
 revisor: "pendente-revisao-gpt"
 homologador: "fabio-takwara"
 responsavel_curadoria: "Fabio Takwara"
 identificador: "ausente-na-fonte"
+homologacao_automatica: false
+homologado_por: "Fabio Takwara (ato soberano PR #571, despacho R3, 2026-12-29)"
+parecer: "auditoria externa independente da Editoria Geral (PR #571, issuecomment-8188808246; 45/45 fichas e PDFs no Drive conferidos sem ressalva bloqueante neste item)"
 ---
 
 # “FIO LIFTING BIOLÓGICO” (fio serrilhado de poliuretana do óleo de mamona) Avaliação de sua biocompatibilidade e eficácia no rejuvenescimento facial (Dontos, 2005)

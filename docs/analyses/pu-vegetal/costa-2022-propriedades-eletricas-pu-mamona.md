@@ -11,7 +11,7 @@ programa: "Programa de Pós-Graduação em Ciência dos Materiais"
 identificador: "c2d2559b-9617-4164-84d7-9ddb807f2a8b (Repositório Institucional UNESP)"
 doi: "não declarado na fonte"
 issn: "não declarado na fonte"
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
 frente_referencia: PU-VEGETAL
 fonte_primaria: "PDF integral de 88 páginas lido diretamente com PyMuPDF 1.26.0; SHA-256 f07a0f9411662a16ab806fd3a0bd5fdb7b7bb154cdee036beeb1edec12625ee4"
 hash_sha256: f07a0f9411662a16ab806fd3a0bd5fdb7b7bb154cdee036beeb1edec12625ee4
@@ -20,6 +20,9 @@ custodia_drive: "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/pu-vegetal-2
 data_revisao: 2026-12-29
 responsavel_curadoria: "Fabio Takwara"
 nota_escopo: "Usada na frente PU-VEGETAL apenas para caracterização elétrica/dielétrica da matriz polimérica de PU de mamona; não é aplicação construtiva."
+homologacao_automatica: false
+homologado_por: "Fabio Takwara (ato soberano PR #571, despacho R3, 2026-12-29)"
+parecer: "auditoria externa independente da Editoria Geral (PR #571, issuecomment-8188808246; 45/45 fichas e PDFs no Drive conferidos sem ressalva bloqueante neste item)"
 ---
 
 # Propriedades elétrica, dielétrica e piezoelétrica de compósito 1-3 de poliuretano de óleo de mamona com PZT e MWCNT

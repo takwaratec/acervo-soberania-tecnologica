@@ -6,7 +6,7 @@ cliente: "Imperveg Comércio e Prestação de Serviços Ltda."
 ano: 2010
 identificador_tecnico: "Certificado LCP10-000227; OS 869/1193-0; amostra LCP100267"
 doi: "não se aplica (certificado de ensaio laboratorial)"
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
 frente_referencia: PU-VEGETAL
 fonte_primaria: "PDF integral de 4 páginas lido diretamente com PyMuPDF 1.26.0; SHA-256 2b111ec7176c5ceb50479aeb301a0c55373140b636152f85469b051859b15526"
 hash_sha256: 2b111ec7176c5ceb50479aeb301a0c55373140b636152f85469b051859b15526
@@ -14,6 +14,9 @@ pacote_fonte_privado: "pu-vegetal-2026-07-14/ensaio-2010-ul94-lcp10-000227/origi
 custodia_drive: "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/pu-vegetal-20261218/"
 data_revisao: 2026-12-29
 responsavel_curadoria: "Fabio Takwara"
+homologacao_automatica: false
+homologado_por: "Fabio Takwara (ato soberano PR #571, despacho R3, 2026-12-29)"
+parecer: "auditoria externa independente da Editoria Geral (PR #571, issuecomment-8188808246; 45/45 fichas e PDFs no Drive conferidos sem ressalva bloqueante neste item)"
 ---
 
 # Certificado LCP10-000227 — Ensaio de flamabilidade UL 94 V da amostra LCP100267

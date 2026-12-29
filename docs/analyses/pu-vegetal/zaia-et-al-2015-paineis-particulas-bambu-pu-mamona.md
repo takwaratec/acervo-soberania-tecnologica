@@ -11,7 +11,7 @@ autores:
 ano: 2015
 veiculo: "BioResources, v. 10, n. 1, pp. 1424–1433, 2015"
 doi: "ausente no PDF custodiado (BioResources 10(1), 1424–1433, 2015)"
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
 frente_referencia: PU-VEGETAL
 handoff_origem: "PR #480 (BAMBU-PASSIVO-AMBIENTAL -> PU-VEGETAL, fonte V03)"
 fonte_primaria: "PDF integral de 10 páginas (pp. 1424–1433 do periódico, texto nativo extraído com PyMuPDF); custodiado no pacote R4_20261224"
@@ -21,6 +21,9 @@ custodia_drive: "handoff PR #480 (V03_zaia-et-al-2015-bioresources-bambu-particu
 data_revisao: 2026-12-29
 responsavel_curadoria: "Fabio Takwara"
 assistencia_documental: "agente de IA, sujeito a revisao humana"
+homologacao_automatica: false
+homologado_por: "Fabio Takwara (ato soberano PR #571, despacho R3, 2026-12-29)"
+parecer: "auditoria externa independente da Editoria Geral (PR #571, issuecomment-8188808246; 45/45 fichas e PDFs no Drive conferidos sem ressalva bloqueante neste item)"
 ---
 
 # Painéis de partículas de *Dendrocalamus giganteus* reforçados com lâminas de bambu e PU de mamona (*BioResources*, 2015)

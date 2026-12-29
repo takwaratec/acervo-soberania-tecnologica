@@ -10,7 +10,7 @@ veiculo: "Polymers, v. 10, n. 10, art. 1100"
 doi: 10.3390/polym10101100
 source_url: https://doi.org/10.3390/polym10101100
 licenca: "CC BY 4.0 (declarada na p. 12)"
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
 frente_referencia: PU-VEGETAL
 fonte_primaria: "PDF integral de 12 páginas lido diretamente com PyMuPDF 1.26.0; SHA-256 818ab95ff7248086645ccb7a68924e50e866080832c973004deaee59ef79a0ac"
 hash_sha256: 818ab95ff7248086645ccb7a68924e50e866080832c973004deaee59ef79a0ac
@@ -18,6 +18,9 @@ pacote_fonte_privado: "DOM-HAB-R1/03_originais/P03-01_Castor_Oil_PU_Bamboo_Charc
 custodia_drive: "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/pu-vegetal-20261218/"
 data_revisao: 2026-12-29
 responsavel_curadoria: "Fabio Takwara"
+homologacao_automatica: false
+homologado_por: "Fabio Takwara (ato soberano PR #571, despacho R3, 2026-12-29)"
+parecer: "auditoria externa independente da Editoria Geral (PR #571, issuecomment-8188808246; 45/45 fichas e PDFs no Drive conferidos sem ressalva bloqueante neste item)"
 ---
 
 # Resina poliuretana à base de óleo de mamona para compósitos de baixa densidade com carvão de bambu

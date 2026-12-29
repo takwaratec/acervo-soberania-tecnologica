@@ -8,7 +8,7 @@ ano: 2025
 instituicao: "Faculdade de Zootecnia e Engenharia de Alimentos (FZEA), Universidade de São Paulo (USP), Pirassununga-SP"
 tipo_trabalho: "Dissertação (Mestrado em Ciências — Engenharia e Ciência de Materiais)"
 doi: "10.11606/d.74.2025.tde-03092026-115157"
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
 frente_referencia: PU-VEGETAL
 fonte_primaria: "PDF integral de 84 páginas (versão corrigida, texto nativo extraído com PyMuPDF); custodiado localmente e no Google Drive"
 pacote_fonte_privado: "_privado/fontes-documentais/pu-vegetal-2026-12-29/usp-2025-glued-laminated-bamboo-castor-pu.pdf"
@@ -17,6 +17,9 @@ custodia_drive: "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/pu-vegetal-2
 data_revisao: 2026-12-29
 responsavel_curadoria: "Fabio Takwara"
 assistencia_documental: "agente de IA, sujeito a revisao humana"
+homologacao_automatica: false
+homologado_por: "Fabio Takwara (ato soberano PR #571, despacho R3, 2026-12-29)"
+parecer: "auditoria externa independente da Editoria Geral (PR #571, issuecomment-8188808246; 45/45 fichas e PDFs no Drive conferidos sem ressalva bloqueante neste item)"
 ---
 
 # Bambu laminado colado (*Dendrocalamus asper*) com PU de óleo de mamona versus PVA (FZEA-USP, 2025)

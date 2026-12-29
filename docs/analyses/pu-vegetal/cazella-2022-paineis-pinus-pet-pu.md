@@ -9,7 +9,7 @@ instituicao: "Universidade Estadual Paulista (UNESP) — Faculdade de Engenharia
 programa: "Programa de Pós-Graduação em Engenharia Civil (Especialidade: Estruturas)"
 identificador: "Dissertação de Mestrado — UNESP Ilha Solteira (sem DOI ou ISBN declarados no PDF)"
 doi: "não declarado na fonte"
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
 frente_referencia: PU-VEGETAL
 fonte_primaria: "PDF integral de 107 páginas lido diretamente com PyMuPDF 1.26.0; SHA-256 76b1720a4a7379507f76ed5738c676b8178907e53b3fff0ec261fcebdc8aa637"
 hash_sha256: 76b1720a4a7379507f76ed5738c676b8178907e53b3fff0ec261fcebdc8aa637
@@ -17,6 +17,9 @@ pacote_fonte_privado: "pu-vegetal-2026-07-14/2022-cazella-paineis-pinus-pet/orig
 custodia_drive: "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/pu-vegetal-20261218/"
 data_revisao: 2026-12-29
 responsavel_curadoria: "Fabio Takwara"
+homologacao_automatica: false
+homologado_por: "Fabio Takwara (ato soberano PR #571, despacho R3, 2026-12-29)"
+parecer: "auditoria externa independente da Editoria Geral (PR #571, issuecomment-8188808246; 45/45 fichas e PDFs no Drive conferidos sem ressalva bloqueante neste item)"
 ---
 
 # Painéis aglomerados de *Pinus elliottii* e PET reciclado com adesivo poliuretano de óleo de mamona

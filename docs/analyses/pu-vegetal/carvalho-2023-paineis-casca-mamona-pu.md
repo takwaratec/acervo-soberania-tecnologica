@@ -9,7 +9,7 @@ instituicao: "Universidade de São Paulo (USP) — Escola Superior de Agricultur
 programa: "Programa de Pós-Graduação em Recursos Florestais (Opção: Tecnologia de Produtos Florestais)"
 identificador: "Dissertação de Mestrado — USP/ESALQ (sem DOI ou ISBN declarados no PDF)"
 doi: "não declarado na fonte"
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
 frente_referencia: PU-VEGETAL
 fonte_primaria: "PDF integral de 74 páginas lido diretamente com PyMuPDF 1.26.0; SHA-256 4db1e8a5dbc8179bde64349f08a9f7e7bb6264967353e6a76cc50a5cedffef00"
 hash_sha256: 4db1e8a5dbc8179bde64349f08a9f7e7bb6264967353e6a76cc50a5cedffef00
@@ -17,6 +17,9 @@ pacote_fonte_privado: "pu-vegetal-2026-07-14/2023-carvalho-paineis-casca-mamona/
 custodia_drive: "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/pu-vegetal-20261218/"
 data_revisao: 2026-12-29
 responsavel_curadoria: "Fabio Takwara"
+homologacao_automatica: false
+homologado_por: "Fabio Takwara (ato soberano PR #571, despacho R3, 2026-12-29)"
+parecer: "auditoria externa independente da Editoria Geral (PR #571, issuecomment-8188808246; 45/45 fichas e PDFs no Drive conferidos sem ressalva bloqueante neste item)"
 ---
 
 # Painéis particulados de casca de mamona aglutinados com poliuretano à base de óleo de mamona

@@ -29,7 +29,7 @@ responsavel_curadoria: "Fabio Takwara"
 
 # Biocompatibilidade do polímero da mamona comparada ao implante de titânio para corações artificiais. Estudo experimental em cobaias (Kubrusly et al., 2012)
 
-> **Síntese:** Artigo científico original publicado no terceiro trimestre de 2012 na *Revista Brasileira de Cirurgia Cardiovascular* (RBCCV / Brazilian Journal of Cardiovascular Surgery), de autoria de Luiz Fernando Kubrusly e equipe do Instituto Denton Cooley (CEVITA) e da Pontifícia Universidade Católica do Paraná (PUCPR). O trabalho investigou a biocompatibilidade do polímero derivado de óleo de mamona (*Ricinus communis*) como candidato a biomaterial de carcaça para dispositivos de assistência circulatória mecânica (corações artificiais / bombas ventriculares implantáveis, especificamente o projeto K-pump), visando à redução drástica de peso em comparação ao aço e titânio. O desenho experimental foi intervencionista, randomizado e pareado intra-animal, utilizando 32 cobaias (*Cavia porcellus*) divididas em quatro grupos de oito animais ($n=8$), sacrificados aos 7, 15, 30 e 60 dias de pós-operatório. Em cada animal foram implantados, no espaço retroperitoneal (escolhido por analogia anatômica com as cavidades pericárdica e pleural), um disco de poliuretana vegetal de 5 mm de diâmetro por 3 mm de espessura em um hemicorpo e um disco idêntico de titânio comercial grau 2 (Neodent) no hemicorpo contralateral. A avaliação histológica quantitativa e semiquantitativa (HE e Tricrômico de Masson) analisou histiócitos, neutrófilos, linfócitos, células gigantes e o grau de fibrose periprotética. A análise estatística (testes de Mann-Whitney, Fisher e Kruskal-Wallis) indicou ausência de diferença estatisticamente significativa ($p > 0,05$) na resposta inflamatória tecidual e na espessura de fibrose entre o polímero de mamona e o titânio nos desfechos e intervalos temporais avaliados, com tendência comum à regressão do infiltrado celular com o tempo e ausência de degradação estrutural do polímero. Os autores interpretam o resultado como biocompatibilidade semelhante à do titânio no modelo retroperitoneal; curatorialmente, ressalva-se que $p > 0,05$ não demonstra equivalência estatística formal nem não inferioridade. Documentalmente, o artigo constitui a primeira menção explícita no lote da empresa fabricante Poliquil (Araraquara, SP), cujos dirigentes Antonio Carlos e Marcos Vianna doaram a resina e forneceram os implantes; Gilberto Orivaldo Chierice figura exclusivamente como autor citado em referência bibliográfica sobre aplicações industriais do óleo.
+> **Síntese:** Artigo científico original publicado no terceiro trimestre de 2012 na *Revista Brasileira de Cirurgia Cardiovascular* (RBCCV / Brazilian Journal of Cardiovascular Surgery), de autoria de Luiz Fernando Kubrusly, Yorgos Luiz Santos de Salles Graça, Enéas Eduardo Sucharski, Ana Cristina Lira Sobral, Marcia Olandoski e Fernando Bermudez Kubrusly (Instituto Denton Cooley / CEVITA, Faculdade Evangélica do Paraná e PUCPR). O trabalho investigou a biocompatibilidade do polímero derivado de óleo de mamona (*Ricinus communis*) como candidato a biomaterial de carcaça para dispositivos de assistência circulatória mecânica (corações artificiais / bombas ventriculares implantáveis, especificamente o projeto K-pump), visando à redução drástica de peso em comparação ao aço e titânio. O desenho experimental foi intervencionista, randomizado e pareado intra-animal, utilizando 32 cobaias (*Cavia porcellus*, 250–300 g, média 289,15 ± 17,47 g) divididas em quatro grupos de oito animais ($n=8$), eutanasiados em câmara de gás de $\text{CO}_2$ aos **7 (Grupo A), 20 (Grupo B), 30 (Grupo C) e 40 dias (Grupo D)** de pós-operatório (pp. 392, 394). Em cada animal foram implantados, no espaço retroperitoneal, um disco de poliuretana vegetal de 5 mm de diâmetro por 3 mm de espessura em um hemicorpo e um disco idêntico de titânio comercial grau 2 (Neodent) no hemicorpo contralateral. A avaliação histológica (HE e Tricrômico de Masson) analisou histiócitos, neutrófilos, linfócitos, células gigantes e a fibrose peri-implante. A análise estatística (testes de Wilcoxon, Kruskal-Wallis e teste binomial, p. 396) indicou ausência de diferença estatisticamente significativa ($p > 0,05$) na resposta inflamatória celular e na frequência de fibrose acentuada entre o polímero de mamona e o titânio em todos os quatro intervalos avaliados (7, 20, 30 e 40 dias; fibrose: $p = 0,500$ nos grupos A e C; $p = 1$ nos grupos B e D, com maior quantidade de fibrose observada nos grupos de 30 e 40 dias, pp. 396–398), sem observação aos 60 dias. Os autores interpretam o resultado como biocompatibilidade semelhante à do titânio no modelo retroperitoneal; curatorialmente, ressalva-se que $p > 0,05$ não demonstra equivalência estatística formal nem não inferioridade. Documentalmente, o artigo constitui a menção explícita no lote da empresa fabricante Poliquil (Araraquara, SP), cujos dirigentes Antonio Carlos e Marcos Vianna doaram a resina e forneceram os implantes; Gilberto Orivaldo Chierice figura exclusivamente como autor citado em referência bibliográfica sobre aplicações industriais do óleo.
 
 ---
 
@@ -64,7 +64,7 @@ O artigo organiza-se nas seguintes seções:
 - **Introdução (páginas 393-394):** Epidemiologia da insuficiência cardíaca congestiva avançada, escassez de transplantes cardíacos alógenos, evolução dos dispositivos de assistência circulatória (DAC / corações artificiais mecânicos), limitação de peso dos componentes metálicos (aço e titânio), histórico de uso da poliuretana de mamona em odontologia e ortopedia, e proposição do ensaio comparativo pareado retroperitoneal contra o titânio.
 - **Métodos (páginas 394-396):**
   - *Aspectos éticos:* Parecer nº 4277/11 do Comitê de Ética em Pesquisas da Sociedade Evangélica Beneficente de Curitiba, fundamentado na Lei 6.638/1979.
-  - *Amostra e grupos:* 32 cobaias (*Cavia porcellus*), pareamento intra-animal (Pm em um lado, Ti no contralateral), eutanásias aos 7 dias (Grupo A), 15 dias (Grupo B), 30 dias (Grupo C) e 60 dias (Grupo D), com 8 animais por tempo.
+  - *Amostra e grupos:* 32 cobaias (*Cavia porcellus*), pareamento intra-animal (Pm em um lado, Ti no contralateral), eutanásias em câmara de gás de $\text{CO}_2$ aos 7 dias (Grupo A), 20 dias (Grupo B), 30 dias (Grupo C) e 40 dias (Grupo D), com 8 animais por tempo (p. 394).
   - *Biomateriais e confecção:* Discos de 5 mm x 3 mm; resina fornecida pela Poliquil moldada em seringas plásticas de 1 mL; discos de titânio grau 2 usinados em torno pela empresa Neodent. Antissepsia em álcool 70º por 15 min.
   - *Técnica cirúrgica:* Anestesia geral com cetamina (40 mg/kg) e xilazina (5 mg/kg) intraperitoneal, laparotomia mediana, dissecção do espaço retroperitoneal e implantação bilateral profunda; sutura em planos com náilon 4-0.
   - *Processamento histopatológico:* Fixação em formol neutro a 10% por 72 h, inclusão em parafina, cortes de 4 $\mu$m corados por HE e Tricrômico de Masson; quantificação de histiócitos, neutrófilos, linfócitos, células gigantes e mensuração semiquantitativa da fibrose capsular (graus discreto, moderado e acentuado).
@@ -102,13 +102,13 @@ O artigo mobiliza quatro frentes conceituais:
 ## 5. Metodologia
 
 ### 5.1 Delineamento Experimental e Animais
-- **Espécie e Amostra:** 32 cobaias machos adultas (*Cavia porcellus*), pesando entre 400 e 600 gramas.
+- **Espécie e Amostra:** 32 cobaias machos (*Cavia porcellus*), com 4 a 6 meses de vida, pesando entre 250 e 300 gramas (média 289,15 ± 17,47 g, p. 394).
 - **Desenho Pareado Intra-Animal:** Cada animal serviu como seu próprio controle, recebendo simultaneamente um disco de polímero de mamona (Pm) no retroperitônio de um hemicorpo e um disco de titânio (Ti) no retroperitônio contralateral. Esse delineamento minimizou o viés de variabilidade biológica interindividual.
-- **Grupos Experimentais:** 4 grupos homogêneos de 8 cobaias ($n=8$), diferenciados exclusivamente pelo tempo decorrido até a eutanásia:
+- **Grupos Experimentais:** 4 grupos homogêneos de 8 cobaias ($n=8$), diferenciados exclusivamente pelo tempo decorrido até a eutanásia (p. 394):
   - *Grupo A:* 7 dias ($n=8$);
-  - *Grupo B:* 15 dias ($n=8$);
+  - *Grupo B:* 20 dias ($n=8$);
   - *Grupo C:* 30 dias ($n=8$);
-  - *Grupo D:* 60 dias ($n=8$).
+  - *Grupo D:* 40 dias ($n=8$).
 - **Aprovação Ética:** Parecer nº `4277/11` da Comissão de Ética em Pesquisas da Sociedade Evangélica Beneficente de Curitiba (FEPAR).
 
 ### 5.2 Biomateriais e Fabricação
@@ -127,27 +127,24 @@ O artigo mobiliza quatro frentes conceituais:
 Anestesia geral intraperitoneal com cloridrato de cetamina (40 mg/kg) e cloridrato de xilazina (5 mg/kg). Laparotomia longitudinal mediana de ~3 cm; incisão peritonial bilateral na goteira parietocólica, dissecção romba do espaço virtual retroperitoneal e acomodação dos corpos de prova diretamente em contato com a fáscia subperitoneal. Fechamento da parede abdominal por planos com náilon monofilamentar 4-0.
 
 ### 5.4 Histologia e Estatística
-Eutanásia em câmara fechada com éter etílico nos tempos pré-determinados. Excisão em bloco da parede retroperitoneal contendo o implante; fixação em formalina neutra a 10% por 72 h; abertura lateral para remoção suave dos discos metálicos e poliméricos para não danificar o micrótomo; cortes histológicos de 4 $\mu$m corados por Hematoxilina-Eosina (para contagem celular inflamatória) e Tricrômico de Masson (para espessura e densidade de colágeno/fibrose). Quantificação celular realizada em 10 campos de maior aumento (400x) por lâmina. Tratamento estatístico pelos testes não-paramétricos de Mann-Whitney (comparação Pm vs. Ti), Fisher (análise de contingência da fibrose) e Kruskal-Wallis (evolução temporal), com nível de significância de 5% ($p < 0,05$).
+Eutanásia em câmara de gás de $\text{CO}_2$ nos tempos pré-determinados (7, 20, 30 e 40 dias, p. 394). Excisão em bloco da parede retroperitoneal contendo o implante; cortes histológicos corados por Hematoxilina-Eosina (para contagem celular inflamatória) e Tricrômico de Masson (para fibrose peri-implante). Tratamento estatístico pelo teste não-paramétrico de **Wilcoxon** (comparação pareada Pm vs. Ti em variáveis quantitativas), **Kruskal-Wallis** (comparação entre os quatro grupos de tempo) e **teste binomial** (variáveis qualitativas dicotômicas da fibrose entre Pm e Ti em cada grupo), com nível de significância de 5% ($p < 0,05$, p. 396).
 
 ---
 
 ## 6. Principais achados
 
 ### 6.1 Análise Celular Inflamatória (Pm vs. Ti)
-- **Histiócitos (Macrófagos):** Presentes em moderada densidade no início (7 e 15 dias) em ambos os materiais, sofrendo declínio gradual aos 30 e 60 dias. Não houve diferença estatisticamente significante entre o polímero de mamona e o titânio em nenhum dos grupos (Grupo A: $p = 0,278$; Grupo B: $p = 0,645$; Grupo C: $p = 0,959$; Grupo D: $p = 0,574$).
-- **Neutrófilos:** Resposta neutrofílica aguda concentrada aos 7 dias em ambos os materiais, decaindo rapidamente para níveis mínimos aos 15, 30 e 60 dias. Sem diferença significante entre Pm e Ti (Grupo A: $p = 0,328$; Grupo B: $p = 0,382$; Grupo C: $p = 0,317$; Grupo D: $p = 0,317$).
-- **Linfócitos:** Infiltrado linfocítico discreto a moderado ao redor da cápsula fibrosa, sem diferença estatisticamente significativa entre os dois implantes nos períodos avaliados (Grupo A: $p = 0,105$; Grupo B: $p = 0,505$; Grupo C: $p = 0,130$; Grupo D: $p = 0,721$; lembrando que $p > 0,05$ não demonstra equivalência formal).
-- **Células Gigantes:** Ausentes ou extremamente raras em ambos os grupos. Nos poucos campos onde foram identificadas esparsamente, não houve predomínio estatístico de nenhum material (Grupo A: $p = 0,317$; Grupo B: $p = 1,000$; Grupo C: $p = 1,000$; Grupo D: $p = 0,317$).
+- **Histiócitos, Neutrófilos, Linfócitos e Células Gigantes (pp. 396–397, Figuras 2–5):** em todos os quatro intervalos temporais avaliados (7, 20, 30 e 40 dias), a comparação pareada pelo teste de Wilcoxon entre o polímero de mamona (Pm) e o titânio (Ti) indicou **ausência de diferença estatisticamente significativa** ($p > 0,05$) nas contagens celulares inflamatórias. Na comparação entre os quatro grupos ao longo do tempo (Kruskal-Wallis), observou-se redução das células inflamatórias ao longo dos períodos estudados tanto para Pm quanto para Ti ($p < 0,05$, p. 396). Ressalva curatorial: $p > 0,05$ não demonstra equivalência estatística formal nem não inferioridade.
 
-### 6.2 Análise da Fibrose Capsular Peri-Implante
-A coloração de Tricrômico de Masson revelou formação de membrana conjuntiva fibrosa ao redor de ambos os discos, com predomínio de grau acentuado/moderado aos 7, 15 e 30 dias e adelgaçamento/organização aos 60 dias. Pelo teste exato de Fisher, a frequência de graus de fibrose entre Pm e Ti não diferiu significantemente em nenhum tempo:
-- Grupo A (7 dias): $p = 1,000$;
-- Grupo B (15 dias): $p = 1,000$;
-- Grupo C (30 dias): $p = 0,500$;
-- Grupo D (60 dias): $p = 1,000$.
+### 6.2 Análise da Fibrose Capsular Peri-Implante (pp. 396–398, Figura 6)
+A coloração de Tricrômico de Masson avaliou a frequência de fibrose peri-implante dicotomizada (grau não acentuado vs. acentuado). Ao contrário da regressão descrita em versões anteriores da ficha, os autores relatam **maior quantidade de fibrose nos dois últimos grupos (30 e 40 dias de pós-operatório)** (p. 398), com tendência semelhante nos dois materiais. Pelo teste binomial (pp. 396–397), a frequência de fibrose acentuada entre Pm e Ti não apresentou diferença estatisticamente significativa em nenhum dos quatro tempos:
+- Grupo A (7 dias): Pm 3 casos (37,5%) vs. Ti 6 casos (75%), $p = 0,500$;
+- Grupo B (20 dias): $p = 1$;
+- Grupo C (30 dias): Pm 7 casos (87,5%) vs. Ti 6 casos (75%), $p = 0,500$;
+- Grupo D (40 dias): $p = 1$ (com 5 casos de grau acentuado e 3 de grau não acentuado — 37,5% — em cada material).
 
 ### 6.3 Estabilidade e Integridade Estrutural
-Os corpos de prova de poliuretana vegetal recuperados aos 60 dias não apresentaram sinais macroscópicos de deformação, fragmentação, erosão de bordas ou amolecimento. Microscopicamente, a interface tecidual mostrou-se estável, sem resíduos de degradação tóxica.
+Os corpos de prova de poliuretana vegetal avaliados até o 40º dia não apresentaram sinais de degradação estrutural ou rejeição macroscópica no modelo retroperitoneal (não houve observação aos 60 dias neste estudo; a menção a 60 dias na p. 398 refere-se a estudo citado em camundongos de outros autores).
 
 ---
 
@@ -167,7 +164,7 @@ Os corpos de prova de poliuretana vegetal recuperados aos 60 dias não apresenta
 3. **Ausência de Contato com Sangue Circulante:** O ensaio avaliou a reação peri-implante no espaço retroperitoneal estático; não foram investigadas propriedades hemocompatíveis, potencial trombogênico ou hemólise sob regime de fluxo sanguíneo pulsátil.
 
 #### Limitações Curatoriais e Epistemológicas de Governança
-1. **Horizonte Temporal Curto (60 dias):** Para dispositivos de assistência mecânica definitiva (que operam durante meses ou anos in vivo), o seguimento de 60 dias representa apenas avaliação prévia de fase subaguda.
+1. **Horizonte Temporal Curto (40 dias):** Para dispositivos de assistência mecânica definitiva (que operam durante meses ou anos in vivo), o seguimento de 40 dias representa apenas avaliação prévia de fase aguda/subaguda.
 2. **Esterilização por Álcool a 70º:** Os autores utilizaram imersão em álcool 70º por 15 minutos para esterilização/antissepsia dos corpos de prova, método não validado para dispositivos médicos implantáveis permanentes segundo normas ANVISA/ISO.
 3. **Omissão da Formulação Numérica do Polímero:** O artigo não declara a fração mássica de poliol e pré-polímero nem detalha aditivos ou catalisadores da resina fornecida pela Poliquil, registrando apenas que o material dispensou catalisadores com metais pesados.
 4. **Ausência de Ensaios Mecânicos de Fadiga:** O artigo projeta a substituição da carcaça metálica pelo polímero, mas não executa testes de fadiga dinâmica, resistência ao cisalhamento ou permeabilidade a gases/líquidos in vitro.
@@ -178,7 +175,7 @@ Os corpos de prova de poliuretana vegetal recuperados aos 60 dias não apresenta
 
 O trabalho de Kubrusly et al. (2012, A09) é um documento singular no acervo da poliuretana de mamona:
 1. **Transição do Campo Ósseo/Odontológico para a Cirurgia Cardiovascular:** Enquanto a ampla maioria do corpus (A01, A05, A06, A07, A08) concentrou-se em defeitos ósseos, enxertos de calvária ou tecidos faciais, A09 investiga pioneiramente a aplicação da poliuretana de mamona em engenharia de corações artificiais e dispositivos de assistência circulatória mecânica.
-2. **Ausência de Diferença Estatisticamente Significativa frente ao Titânio Comercial:** Ao registrar ausência de diferença estatisticamente significativa ($p > 0,05$) nos perfis inflamatórios e fibróticos frente ao titânio grau 2 nos desfechos e tempos testados (7 a 60 dias, $n = 32$, desenho pareado no retroperitônio), o estudo oferece evidência experimental de tolerância tecidual local compatível no modelo avaliado — sem demonstrar equivalência estatística formal nem não inferioridade.
+2. **Ausência de Diferença Estatisticamente Significativa frente ao Titânio Comercial:** Ao registrar ausência de diferença estatisticamente significativa ($p > 0,05$) nos perfis inflamatórios e na frequência de fibrose frente ao titânio grau 2 nos desfechos e tempos testados (7, 20, 30 e 40 dias, $n = 32$, desenho pareado no retroperitônio), o estudo oferece evidência experimental de tolerância tecidual local compatível no modelo avaliado — sem demonstrar equivalência estatística formal nem não inferioridade.
 3. **Rastreabilidade Histórica da Poliquil:** A menção expressa à Poliquil (Araraquara, SP) e aos dirigentes Antonio Carlos e Marcos Vianna estabelece o elo documental soberano entre a química acadêmica de São Carlos e a produção de polímeros médicos no interior paulista.
 4. **Papel de Gilberto Orivaldo Chierice:** Chierice figura exclusivamente como autor de referência bibliográfica citada sobre a agroindústria da mamona, confirmando a difusão da tecnologia para grupos cirúrgicos independentes no Brasil sem necessidade de coautoria ou intervenção direta de Chierice na condução da pesquisa.
 
@@ -186,7 +183,7 @@ O trabalho de Kubrusly et al. (2012, A09) é um documento singular no acervo da 
 
 ## Referência ABNT
 
-KUBRUSLY, Luiz Fernando; OLIVEIRA, Bernardo Campos de; SANTOS, Carlos Eduardo de Paula; OLIVEIRA, Eduardo Silva de; BARROS, Marcus Vinicius Ribas de; BRANDALIZE, Maria Luiza; MARTINS, Celso de Paula. Biocompatibilidade do polímero da mamona comparada ao implante de titânio para corações artificiais. Estudo experimental em cobaias. **Revista Brasileira de Cirurgia Cardiovascular**, v. 27, n. 3, p. 392-400, jul./set. 2012. DOI: 10.5935/1678-9741.20120067.
+KUBRUSLY, Luiz Fernando; GRAÇA, Yorgos Luiz Santos de Salles; SUCHARSKI, Enéas Eduardo; SOBRAL, Ana Cristina Lira; OLANDOSKI, Marcia; KUBRUSLY, Fernando Bermudez. Biocompatibilidade do polímero da mamona comparada ao implante de titânio para corações artificiais. Estudo experimental em cobaias. **Revista Brasileira de Cirurgia Cardiovascular**, v. 27, n. 3, p. 392-400, jul./set. 2012. DOI: 10.5935/1678-9741.20120067.
 
 ---
 

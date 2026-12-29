@@ -15,13 +15,16 @@ volume_referencia: "PU-VEGETAL"
 identificador_lote: "B08"
 arquivo_fonte: "B08_Ignacio_Mazzer_Barbieri_Chierice_2002_caes.pdf"
 sha256_fonte: "0fa131035317c963903660a75c26e5b2e4c05eb38efe3b235520fefc1db2ec23"
-estado_documental: "em-revisao-documental"
+estado_documental: homologado-documentalmente
 data_extracao: "2026-09-05"
 extrator: "antigravity-auxiliar"
 revisor: "pendente-revisao-gpt"
 homologador: "fabio-takwara"
 identificador: "ausente-na-fonte"
 responsavel_curadoria: "Fabio Takwara"
+homologacao_automatica: false
+homologado_por: "Fabio Takwara (ato soberano PR #571, despacho R3, 2026-12-29)"
+parecer: "auditoria externa independente da Editoria Geral (PR #571, issuecomment-8188808246; 45/45 fichas e PDFs no Drive conferidos sem ressalva bloqueante neste item)"
 ---
 
 # Utilização da Poliuretana da Mamona nas Formas Compacta e Porosa no Preenchimento de Falha Óssea: Estudo Experimental em Cães (Ignácio, Mazzer, Barbieri & Chierice, 2002)

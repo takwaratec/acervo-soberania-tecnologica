@@ -7,7 +7,7 @@ orientacao: "Correia, Ludmila de Araújo"
 ano: 2020
 veiculo: "Relatório final de pesquisa de Iniciação Científica — Centro Universitário de Brasília (UniCEUB)"
 identificador: "ausente na fonte (relatório institucional sem DOI, ISBN ou ISSN)"
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
 frente_referencia: PU-VEGETAL
 fonte_primaria: "PDF integral de 83 páginas (texto nativo extraído com PyMuPDF); SHA-256: 2a231df80125c09ce94bb41263b626afc45b50165092c211f6faa23d10a86f45"
 pacote_fonte_privado: "_privado/fontes-documentais/reintegracao-2026-07-22/2020-pereira-painel-acustico/original.pdf"
@@ -15,6 +15,9 @@ custodia_drive: "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/pu-vegetal-2
 data_revisao: 2026-12-29
 responsavel_curadoria: "Fabio Takwara"
 assistencia_documental: "agente de IA, sujeito a revisão humana"
+homologacao_automatica: false
+homologado_por: "Fabio Takwara (ato soberano PR #571, despacho R3, 2026-12-29)"
+parecer: "auditoria externa independente da Editoria Geral (PR #571, issuecomment-8188808246; 45/45 fichas e PDFs no Drive conferidos sem ressalva bloqueante neste item)"
 ---
 
 # Painel acústico de baixo custo e impacto ambiental para espaços abertos — Pereira (2020)

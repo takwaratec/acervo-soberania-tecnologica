@@ -8,7 +8,7 @@ ano: 2011
 instituicao: "Programa de Pós-Graduação Interunidades em Ciência e Engenharia de Materiais (EESC/IFSC/IQSC), Universidade de São Paulo (USP), São Carlos-SP"
 tipo_trabalho: "Dissertação (Mestrado em Ciência e Engenharia de Materiais)"
 doi: "ausente no PDF custodiado"
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
 frente_referencia: PU-VEGETAL
 handoff_origem: "PR #480 (BAMBU-PASSIVO-AMBIENTAL -> PU-VEGETAL, fonte V01)"
 fonte_primaria: "PDF integral de 129 páginas (128 f. numeradas, texto nativo extraído com PyMuPDF); custodiado no pacote R4_20261224"
@@ -18,6 +18,9 @@ custodia_drive: "handoff PR #480 (V01_bertolini-2011-usp-mestrado-ccb-pinus-part
 data_revisao: 2026-12-29
 responsavel_curadoria: "Fabio Takwara"
 assistencia_documental: "agente de IA, sujeito a revisao humana"
+homologacao_automatica: false
+homologado_por: "Fabio Takwara (ato soberano PR #571, despacho R3, 2026-12-29)"
+parecer: "auditoria externa independente da Editoria Geral (PR #571, issuecomment-8188808246; 45/45 fichas e PDFs no Drive conferidos sem ressalva bloqueante neste item)"
 ---
 
 # Chapas de partículas de *Pinus* sp. tratado com CCB e resina PU de mamona (USP São Carlos, 2011)

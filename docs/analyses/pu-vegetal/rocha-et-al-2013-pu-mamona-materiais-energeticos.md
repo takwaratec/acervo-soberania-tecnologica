@@ -10,7 +10,7 @@ autores:
 ano: 2013
 veiculo: "Química Nova, v. 36, n. 6, pp. 793–799, 2013"
 doi: "ausente no PDF custodiado (Química Nova v. 36, n. 6, 2013)"
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
 frente_referencia: PU-VEGETAL
 fonte_primaria: "PDF integral de 7 páginas (pp. 793–799 da revista, texto nativo extraído com PyMuPDF); custodiado na extração mamona-20261216"
 pacote_fonte_privado: "_privado/governanca-operacional/extracoes/pu-vegetal/mamona-20261216/rocha-2013-quimicanova-pu-mamona-energeticos.pdf"
@@ -19,6 +19,9 @@ custodia_drive: "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/pu-vegetal-2
 data_revisao: 2026-12-29
 responsavel_curadoria: "Fabio Takwara"
 assistencia_documental: "agente de IA, sujeito a revisao humana"
+homologacao_automatica: false
+homologado_por: "Fabio Takwara (ato soberano PR #571, despacho R3, 2026-12-29)"
+parecer: "auditoria externa independente da Editoria Geral (PR #571, issuecomment-8188808246; 45/45 fichas e PDFs no Drive conferidos sem ressalva bloqueante neste item)"
 ---
 
 # Síntese de poliuretanos modificados por óleo de mamona para materiais energéticos (ITA, 2013)

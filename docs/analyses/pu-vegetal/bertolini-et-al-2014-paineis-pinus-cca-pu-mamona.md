@@ -9,7 +9,7 @@ autores:
 ano: 2014
 veiculo: "Revista Árvore, Viçosa-MG, v. 38, n. 2, pp. 339–346, 2014"
 doi: "ausente no PDF custodiado (Revista Árvore v. 38, n. 2, 2014)"
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
 frente_referencia: PU-VEGETAL
 handoff_origem: "PR #480 (BAMBU-PASSIVO-AMBIENTAL -> PU-VEGETAL, fonte V02)"
 fonte_primaria: "PDF integral de 8 páginas (pp. 339–346 da revista, texto nativo extraído com PyMuPDF); custodiado no pacote R4_20261224"
@@ -19,6 +19,9 @@ custodia_drive: "handoff PR #480 (V02_bertolini-et-al-2014-rev-arvore-cca-pinus-
 data_revisao: 2026-12-29
 responsavel_curadoria: "Fabio Takwara"
 assistencia_documental: "agente de IA, sujeito a revisao humana"
+homologacao_automatica: false
+homologado_por: "Fabio Takwara (ato soberano PR #571, despacho R3, 2026-12-29)"
+parecer: "auditoria externa independente da Editoria Geral (PR #571, issuecomment-8188808246; 45/45 fichas e PDFs no Drive conferidos sem ressalva bloqueante neste item)"
 ---
 
 # Painéis de partículas de *Pinus* sp. tratado com CCA e resina PU de mamona (*Revista Árvore*, 2014)

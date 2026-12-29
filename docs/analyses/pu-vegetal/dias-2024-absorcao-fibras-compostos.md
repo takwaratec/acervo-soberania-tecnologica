@@ -9,7 +9,7 @@ instituicao: "Universidade de São Paulo (USP) — Faculdade de Arquitetura e Ur
 programa: "Programa de Pós-Graduação em Arquitetura e Urbanismo (Área: Tecnologia da Arquitetura)"
 identificador: "Tese de Doutorado — USP/FAU (sem DOI ou ISBN declarados no PDF)"
 doi: "não declarado na fonte"
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
 frente_referencia: PU-VEGETAL
 fonte_primaria: "PDF integral de 145 páginas lido diretamente com PyMuPDF 1.26.0; SHA-256 99cac9854f9f14097e7ced37fdf78ac7c9fdb4e30a7c514543b5c716f1b77568"
 hash_sha256: 99cac9854f9f14097e7ced37fdf78ac7c9fdb4e30a7c514543b5c716f1b77568
@@ -17,6 +17,9 @@ pacote_fonte_privado: "pu-vegetal-2026-07-14/2024-dias-absorcao-fibras/original.
 custodia_drive: "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/pu-vegetal-20261218/"
 data_revisao: 2026-12-29
 responsavel_curadoria: "Fabio Takwara"
+homologacao_automatica: false
+homologado_por: "Fabio Takwara (ato soberano PR #571, despacho R3, 2026-12-29)"
+parecer: "auditoria externa independente da Editoria Geral (PR #571, issuecomment-8188808246; 45/45 fichas e PDFs no Drive conferidos sem ressalva bloqueante neste item)"
 ---
 
 # Absorção de água de fibras vegetais brasileiras e compósitos de poliuretano vegetal para áreas externas

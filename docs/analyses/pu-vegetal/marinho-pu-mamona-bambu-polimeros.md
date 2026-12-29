@@ -33,7 +33,7 @@ data_revisao: 2026-07-31
 responsavel_curadoria: Fabio Takwara
 ---
 
-> **Síntese:** Artigo técnico-científico (Polímeros, vol. 23, n. 2, p. 201-205, 2013) que produz e caracteriza compósitos de resina poliuretana à base de óleo de mamona (POLIBOND, da Cequil) com partículas de bambu *Dendrocalamus giganteus* (10, 15 e 20% de PU em peso, prensados a 90 °C e 6,25 MPa). O aumento do teor de resina reduziu teor de umidade (9,9% → 8,8%), absorção de água (68,3% → 22,9%) e inchamento (16,3% → 12,3%), elevou a dureza Shore D (65,8 → 67,7) e a termogravimetria indicou interação química entre bambu e PU na polimerização in situ. O objetivo declarado é aproveitar resíduos da manufatura do bambu com uma resina sem compostos orgânicos voláteis.
+> **Síntese:** Artigo técnico-científico (Polímeros, vol. 23, n. 2, p. 201-205, 2013) que produz e caracteriza compósitos de resina poliuretana à base de óleo de mamona (POLIBOND, da Cequil) com partículas de bambu *Dendrocalamus giganteus* (10, 15 e 20% de PU em peso, prensados a 90 °C e 6,25 MPa — sem amostra controle livre de resina). Entre os teores de 10%, 15% e 20% de resina, a absorção máxima de água caiu de 68,3% (10%) para 33,7% (15%) e 22,9% (20%), a dureza Shore D variou de 65,8 para 67,7, e a termogravimetria indicou interação química entre bambu e PU na polimerização in situ; para teor de umidade (9,9% → 8,8%) e inchamento (16,3% → 12,3%), os próprios autores declararam não haver diferença estatisticamente significativa. Os autores justificam o estudo pelo aproveitamento de resíduos de bambu com uma resina que descrevem como livre de compostos orgânicos voláteis (COVs), embora o artigo não realize ensaio de emissão de COVs.
 
 # Ficha: Marinho et al. (2013) — Compósito de PU de mamona com partículas de bambu
 
@@ -54,11 +54,11 @@ responsavel_curadoria: Fabio Takwara
 
 ## 2. Estrutura e organização
 
-Artigo experimental com: introdução (motivação ambiental: polímeros biodegradáveis e sem COV), descrição dos materiais (PU bicomponente POLIBOND da Cequil/Araraquara-SP; bambu *Dendrocalamus giganteus* com 4 anos, do Laboratório de Processamento de Madeira da UNESP-Bauru), métodos (preparo do PU, partículas, compósito, densidade, inchamento, umidade, absorção, dureza Shore D, MEV, termogravimetria), resultados e discussão (Tabela 1 com propriedades físicas; micrografias MEV; curvas TG/DTG), conclusão e referências.
+Artigo experimental com: introdução (motivação ambiental declarada pelos autores: polímeros biodegradáveis e descritos como livres de COVs, sem ensaio de emissões no estudo), descrição dos materiais (PU bicomponente POLIBOND da Cequil/Araraquara-SP; bambu *Dendrocalamus giganteus* com 4 anos, do Laboratório de Processamento de Madeira da UNESP-Bauru), métodos (preparo do PU, partículas, compósito, densidade, inchamento, umidade, absorção, dureza Shore D, MEV, termogravimetria), resultados e discussão (Tabela 1 com propriedades físicas; micrografias MEV; curvas TG/DTG), conclusão e referências.
 
 ## 3. Problema e perguntas de pesquisa
 
-A maioria dos polímeros usados em compósitos é derivada de petroquímicos e contém compostos orgânicos voláteis (COVs), tóxicos, cancerígenos e mutagênicos. O bambu é um material lignocelulósico renovável, leve, resistente e de baixo custo, mas gera resíduos de manufatura. A pergunta central: é viável produzir um compósito aproveitando resíduos de bambu com uma resina poliuretana de óleo de mamona (sem COV), avaliando propriedades físicas e térmicas em diferentes percentuais de resina?
+A maioria dos polímeros usados em compósitos é derivada de petroquímicos e contém compostos orgânicos voláteis (COVs), tóxicos, cancerígenos e mutagênicos. O bambu é um material lignocelulósico renovável, leve, resistente e de baixo custo, mas gera resíduos de manufatura. A pergunta central formulada pelos autores: é viável produzir um compósito aproveitando resíduos de bambu com uma resina poliuretana de óleo de mamona (apresentada na introdução como livre de COVs, sem que emissões voláteis sejam ensaiadas no artigo), avaliando propriedades físicas e térmicas em diferentes percentuais de resina (10%, 15% e 20%)?
 
 ## 4. Referencial teórico
 
@@ -97,7 +97,7 @@ A maioria dos polímeros usados em compósitos é derivada de petroquímicos e c
 
 **Potencialidades:**
 - Confirma experimentalmente a hipótese de impermeabilização gradual das partículas lignocelulósicas pelo PU de mamona (redução de absorção e umidade), dado relevante para compósitos bambu-PU em ambientes úmidos;
-- Combina reforço lignocelulósico residual com resina sem COV, alinhado à linha bioeconomia/uso de resíduos do Acervo;
+- Combina reforço lignocelulósico residual com resina de óleo de mamona (apresentada pelos autores como isenta de COVs, afirmação não medida experimentalmente neste artigo), alinhado à linha de uso de resíduos do Acervo;
 - Termogravimetria com parâmetros reprodutíveis (taxa, atmosfera, faixa) e identificação de eventos térmicos por componente.
 
 **Limitações:**

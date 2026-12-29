@@ -12,7 +12,7 @@ ano: 2026
 veiculo: "Ciência Florestal, Santa Maria, v. 36, e88003, pp. 1–19, 2026"
 doi: "10.5902/1980509888003"
 licenca: "CC BY 4.0 (declarada na p. 1)"
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
 frente_referencia: PU-VEGETAL
 fonte_primaria: "PDF integral de 19 páginas (texto nativo extraído com PyMuPDF); custodiado localmente e no Google Drive"
 pacote_fonte_privado: "_privado/fontes-documentais/pu-vegetal-2026-12-29/ciencia-florestal-2026-beeswax-castor-pu-osb-durability.pdf"
@@ -21,6 +21,9 @@ custodia_drive: "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/pu-vegetal-2
 data_revisao: 2026-12-29
 responsavel_curadoria: "Fabio Takwara"
 assistencia_documental: "agente de IA, sujeito a revisao humana"
+homologacao_automatica: false
+homologado_por: "Fabio Takwara (ato soberano PR #571, despacho R3, 2026-12-29)"
+parecer: "auditoria externa independente da Editoria Geral (PR #571, issuecomment-8188808246; 45/45 fichas e PDFs no Drive conferidos sem ressalva bloqueante neste item)"
 ---
 
 # Revestimentos de PU de óleo de mamona e cera de abelha em painéis OSB sob envelhecimento natural e acelerado (*Ciência Florestal*, 2026)

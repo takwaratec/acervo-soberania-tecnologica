@@ -1,6 +1,6 @@
 ---
 tipo_documental: ficha-academica
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
 fonte_primaria: PDF integral conferido (175 páginas)
 historico: true
 titulo: "Contribuição ao estudo da utilização da resina poliuretana a base de óleo de mamona na construção civil"
@@ -29,6 +29,9 @@ palavras_chave:
   - construção civil
 data_revisao: 2026-07-31
 responsavel_curadoria: Fabio Takwara
+homologacao_automatica: false
+homologado_por: "Fabio Takwara (ato soberano PR #571, despacho R3, 2026-12-29)"
+parecer: "auditoria externa independente da Editoria Geral (PR #571, issuecomment-8188808246; 45/45 fichas e PDFs no Drive conferidos sem ressalva bloqueante neste item)"
 ---
 
 > **Síntese:** Dissertação pioneira (EESC-USP, 1996, defesa em 29/02/1996) sobre o uso da resina poliuretana à base de óleo de mamona na construção civil, cobrindo quatro modalidades: impregnação de matrizes de cimento (detalhada), concreto resina (massa específica normal e baixa), sistemas de impermeabilização de coberturas e uso como adesivo. Os ensaios mostraram ganhos expressivos nas argamassas impregnadas (absorção de água reduzida em cerca de 98%, resistência à abrasão cerca de 70% maior, compressão até ~2x), boa resistência química frente a meios agressivos e manutenção da alcalinidade da matriz. Documento digitalizado de scan antigo, com OCR imperfeito; trechos de tabelas estão ilegíveis no scan e não foram reconstruídos por inferência.

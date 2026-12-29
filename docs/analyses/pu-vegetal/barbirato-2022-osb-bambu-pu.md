@@ -157,7 +157,7 @@ mecânicas até um ótimo; T3 (12%) apresentou o melhor conjunto físico-mecâni
 **Potencialidades:**
 - Estudo de OSB com *Dendrocalamus asper* + resina PU de óleo de mamona, com resina sem formaldeído;
 - Artigo OA com DOI resolvido, licença CC BY-NC 4.0 e ORCIDs completos — fonte verificável;
-- Dados numéricos por tratamento com COV e ANOVA (Tukey) — solidez estatística;
+- Dados numéricos por tratamento com coeficiente de variação (COV, não confundir com compostos orgânicos voláteis) e ANOVA (Tukey) — solidez estatística;
 - Aderência direta ao eixo PU vegetal (bambu + PU de mamona), complementando as fichas de painéis
 existentes (Marinho 2013; Carvalho 2023; Cazella 2022; Silva Neto 2026).
 
