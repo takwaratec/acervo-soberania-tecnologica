@@ -11,19 +11,19 @@ identificador: "sem-doi-registrado"
 paginas: "14 no PDF"
 estado_documental: em-revisao-documental
 homologacao_automatica: false
-versao: 2
+versao: 3
 data_revisao: 2026-12-28
-responsavel_curadoria: Fabio F. Resck
+responsavel_curadoria: Fabio Takwara
 assistencia_documental: "agente de IA, sujeito a revisao humana"
 gaveta: bambu-tratamento
 frente: BAMBU-TRATAMENTO
-fonte_primaria: "FONTE.md = OCR integral de 14 paginas de PDF SEM camada de texto (tesseract 300 dpi, psm 3, idioma eng); o texto lido NAO e camada de texto do original, e nome proprio, numero, unidade e simbolo podem estar corrompidos pelo OCR; conferencia visual pontual realizada em 2026-12-28 nas paginas 1-3 do PDF (folio 44-45)"
+fonte_primaria: "PDF integral custodiado (14 paginas, sem camada de texto nativa; OCR tesseract 300 dpi confrontado por conferencia visual integral das paginas 1-14, Tabela 1 e figuras 1-13 em 2026-12-28)"
 pacote_fonte_privado: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/liese-2009-anais/liese-1994-palestra-perkitny-bambu-rattan-impregnacao-polimeros.pdf"
 hash_sha256: "5eda503ce56df93a6cda64d22bfdd0229b561f760d74b2c3ffa09261f4878868"
 hash_verificado_em: "2026-12-28"
 extracao: "/tmp/lote_tratamento/lote2/pacotes/liese-1994-perkitny-impregnacao-polimeros/FONTE.md"
 extracao_sha256: "f039e50416991e400eb790c33e1ad66efe76e20e5faadcfa35aafb26226682fd"
-declaracao_ia: "ficha produzida com assistencia de IA a partir de leitura integral da extracao da obra custodiada; conferencia humana pendente"
+declaracao_ia: "ficha produzida com assistencia de IA e conferida visualmente pagina a pagina (pp. 1-14, Tabela 1 e figuras 1-13) sobre o PDF custodiado em 2026-12-28; avaliacao residual independente e homologacao soberana pendentes"
 ---
 
 # Liese (1994): a anatomia do colmo decide o que a impregnação com monômero pode fazer — e o que ela custa
@@ -85,9 +85,9 @@ E Liese tira daí a consequência que interessa a quem espera ganho de proprieda
 > certainly reduce water uptake and oxygen supply for a fungal attack, but the
 > effect on technological properties will be less." (PDF p. 9; fólio 51)
 
-O nó é o segundo gargalo, e aqui a obra é explícita sobre o que **não** sabe. A extração OCR registra a passagem com as palavras coladas e o hífen quebrado no fim da linha, e é assim que se cita:
+O nó é o segundo gargalo, e aqui a obra é explícita sobre o que **não** sabe (na conferência visual do fólio 48, o espaçamento normal entre palavras confirma-se; o hífen duplo na quebra de linha está no impresso):
 
-> "At the nodes,however,only fewvessels ran straight-
+> "At the nodes, however, only few vessels ran straight-
 > -through into the following internode." (PDF p. 6; fólio 48)
 
 Segue-se a admissão de lacuna, que é o achado mais honesto da peça:
@@ -118,19 +118,17 @@ Esse é o vocabulário que reaparece na seção prática como fator de custo:
 
 (`vaccum`, no original OCR, é *vacuum*.) Para o caso de tratar só a base da vara — o trecho em contato com o solo — Liese relata a proposta de Lawniczak: cilindro vertical com o monômero em nível baixo, e lembra que plantas de pressão semelhantes já são usadas em preservação de madeira (PDF p. 12, fólio 54).
 
-A Tabela 1 (PDF p. 5, fólio 47) é o coração comparativo, e o OCR a destruiu em parte. O cabeçalho sai como uma fileira de traços sem sentido, e a linha das coníferas perde as unidades:
+A Tabela 1 (PDF p. 5, fólio 47), *Structural indications for the penetrability of wood materials mean values*, foi conferida integralmente na imagem do original custodiado em 2026-12-28, sanando a corrupção do OCR anterior:
 
-> "Softwood tracheids
-> _~70 = | =
-> Cewki drewna iglastego tad 40 =50 34 mn" (PDF p. 5; fólio 47)
+| Material | Lumina (%) | Tangential diameter (µm) | Length |
+|---|---|---|---|
+| Softwood tracheids (*Cewki drewna iglastego*) | `60 – 70` | `40 – 50` | `3 – 4 mm` |
+| Hardwood — diffuse-porous vessels (*rozpierzchłonaczyniowe*) | `20 – 30` | `50 – 100` | `30 – 60 cm` |
+| Hardwood — ring-porous vessels (*pierścieniowonaczyniowe*) | `15 – 30` | `200 – 350` | `3 – 10 m` |
+| Bamboo vessels (*Naczynia bambusa*) | `5 – 19` | `100 – 200` | `30 – 60 cm` |
+| Rattan vessels (*Naczynia rotangu*) | `15 – 20` | `150 – 500` | `?` |
 
-Leio essa linha, fora das aspas e com dúvida declarada, como cerca de 40–50 µm de diâmetro tangencial e 3–4 mm de comprimento — é reconstrução, não transcrição. As linhas de bambu e rotim, porém, saem utilizáveis:
-
-> "Bamboo vessels |
-> Naczynia bambusa 5-19 100 — 200 | 30 — 60 cm
-> Rattan vesscls 15 — 20 150 — 500 ?" (PDF p. 5; fólio 47)
-
-O `?` no comprimento do rotim é da obra: ela não declara esse dado. O `5-19` do lúmen do bambu é suspeito, porque o texto corrido fala em 3–5% e 6–12% de área de vasos — provável fusão de colunas pelo OCR. `vesscls` é OCR de *vessels*.
+O `?` no comprimento do rotim é da obra: ela não declara esse dado. A conferência visual confirmou que `5 – 19` na coluna *Lumina (%)* dos vasos de bambu está **efetivamente impresso** na Tabela 1 (não é fusão de colunas pelo OCR), embora o texto corrido fale em `3–5%` e `6–12%` (fólio 50) e `5–10%` (fólio 53), sugerindo provável gralha tipográfica do periódico para `5–10`; o valor permanece registrado sem emenda silenciosa. Na linha de *Rattan*, o original imprime corretamente `Rattan vessels`.
 
 O rotim é o contraponto: mais poroso, vasos em orientação espiral com anastomoses, e por isso o líquido se dispersa melhor do que no bambu, onde os vasos correm retos e só se conectam no nó (PDF p. 11, fólio 53). A proporção de vasos é a medida dessa diferença:
 
@@ -156,9 +154,9 @@ Todos os números abaixo são **anatômicos ou estimativas de mercado**; a obra 
 - **20–25% / 30–35% / ~45%** — fibras / parênquima / feixes vasculares no rotim (estimativa *cum grano salis*) — PDF p. 11; fólio 53.
 - **150–500 µm** de diâmetro — vasos de rotim (Tabela 1) — PDF p. 5; fólio 47.
 - **100–200 µm** de diâmetro tangencial e **30–60 cm** de comprimento — vasos de bambu (Tabela 1) — PDF p. 5; fólio 47.
-- **5–19** (lúmen, unidade não impressa) — vasos de bambu na Tabela 1; número **duvidoso**, o OCR pode ter fundido duas colunas — PDF p. 5; fólio 47.
-- **40–50 µm** de diâmetro tangencial e **3–4 mm** de comprimento — traqueídeos de conífera (linha da Tabela 1 corrompida pelo OCR; leitura provável, não literal) — PDF p. 5; fólio 47.
-- **100 µm** de diâmetro tangencial e **~30 cm** de comprimento — vasos de folhosa difusa (Fagus, Populus); **200–350 µm** e **3–10 m** em folhosa anelar — PDF p. 5; fólio 47.
+- **5–19%** (*Lumina %*, Tabela 1) — vasos de bambu na Tabela 1; valor **efetivamente impresso no original**, embora divergente do texto corrido (`3–5%`, `6–12%` e `5–10%`, provável gralha tipográfica do periódico) — PDF p. 5; fólio 47.
+- **60–70%** (*Lumina %*), **40–50 µm** de diâmetro tangencial e **3–4 mm** de comprimento — traqueídeos de conífera (Tabela 1 conferida visualmente) — PDF p. 5; fólio 47.
+- **20–30%** (*Lumina %*), **50–100 µm** (Tabela 1; texto cita ~100 µm) e **30–60 cm** (Tabela 1; texto cita ~30 cm) — vasos de folhosa difusa (*Fagus*, *Populus*); **15–30%**, **200–350 µm** (texto cita ~300 µm) e **3–10 m** em folhosa anelar — PDF p. 5; fólio 47.
 - **8% / 12% / 24% / 31% / 34%** — área de vasos no corte transversal de *Quercus robur*, *Fraxinus excelsior*, *Betula pendula*, *Fagus silvatica* e *Populus nigra*, respectivamente — PDF p. 5; fólio 47.
 - **1.200 espécies / 70 gêneros** — bambu; entrenós de **10 cm a 100–150 cm**; colmo até **~30 m** — PDF p. 6; fólio 48.
 - **13 gêneros / ~600 espécies** — rotim; diâmetro de **0,5 cm a 15 cm**; comprimento de **0,5 m a mais de 100 m** — PDF p. 9; fólio 51.
@@ -202,25 +200,24 @@ O que **não** se transfere: os números de mercado (20 milhões de varas, 250 m
 
 ## Limite desta ficha
 
-- **O texto é OCR, não camada de texto.** Todo o FONTE.md foi obtido por tesseract 300 dpi, psm 3, idioma inglês, sobre um PDF sem camada textual. Nome próprio, número, unidade e símbolo podem estar corrompidos, e alguns estão: `Licse` por Liese no endereço dos autores (PDF p. 14; fólio 56), `S51` por 51 no cabeçalho (PDF p. 9), `fialds` por *fields* (PDF p. 3), `vaccum` por *vacuum* (PDF p. 12), `clarifed` por *clarified* (PDF p. 9), `processess` por *processes* (PDF p. 1), `nile` por *nil*, `pm`/`um`/`xm` por µm (PDF p. 5), `vesscls` por *vessels* (PDF p. 5). As citações acima preservam o erro dentro das aspas; a palavra provável vai fora delas, quando vai.
-- **Tabela 1 está parcialmente ilegível.** Cabeçalho e linha das coníferas saíram destruídos; a linha de bambu traz `5-19` num campo onde o texto corrido fala de 3–5% e 6–12%, o que sugere colunas fundidas. Tratei o valor como duvidoso e não o usei em nenhuma conclusão.
-- **As 13 figuras não foram lidas.** Fig. 1–13 aparecem só como legendas (PDF p. 4, 7, 8, 10); a extração não contém as imagens, e a página 7 é quase toda lixo de OCR de uma prancha rotacionada. Nenhuma afirmação desta ficha depende do conteúdo gráfico.
-- **Falta o eixo quantitativo que o brief pede.** A obra não dá ganho de propriedade nem retenção. Isso não é omissão da ficha: é o que o documento é. Uma ficha que exibisse um percentual de aumento de resistência a partir desta fonte estaria inventando.
-- **Não há dados de custo em unidade monetária**, nem de toxidade ou resíduo além da menção qualitativa ao estireno e à resina fenólica. Nenhum valor de lixiviação, emissão ou classe de risco é declarado.
-- **Datação e paginação**: ano 1994 impresso no cabeçalho e a linha `Received in May 1994` (PDF p. 12, fólio 54); o fólio impresso corre de 44 (PDF p. 2) a 56 (PDF p. 14), com offset de +42; a página 1 não traz fólio.
-- Pendente: conferência humana contra o PDF e decisão editorial sobre publicar a ficha citando um texto OCR sem confronto visual das tabelas e das páginas 4–14.
+- **Conferência visual integral concluída (pp. 1–14, 2026-12-28).** O PDF original custodiado (14 páginas, SHA-256 `5eda503ce56df93a6cda64d22bfdd0229b561f760d74b2c3ffa09261f4878868`) não possui camada de texto nativa; todas as 14 páginas, a Tabela 1 e as 13 figuras foram conferidas visualmente em imagem, distinguindo gralhas já presentes no impresso original (`processess`, p. 1; `fialds`, p. 3; `almost nile`, p. 5; `clarifed`, p. 9; `vaccum`, p. 12) de antigos artefatos de OCR já sanados (o endereço final imprime corretamente `Prof. Dr. Dr. h.c. Walter Liese`, fólio 56; o cabeçalho da p. 9 imprime `51`; a Tabela 1 imprime `Rattan vessels` e unidades explícitas).
+- **Tabela 1 e figuras 1–13 conferidas.** A Tabela 1 (fólio 47) foi transcrita integralmente do original; permanece apenas a divergência interna do próprio impresso (`5–19%` na tabela versus `3–5%`, `6–12%` e `5–10%` no texto corrido). As figuras 1–13 foram inspecionadas (micrografias anatômicas de madeira, bambu e rotim, Figs. 1–8 e 10–13; gráfico de barras de tipos celulares por entrenó em rotim, Fig. 9, fólio 51) e não contradizem o texto.
+- **Distinção entre preservantes em geral, boro e polímeros.** O alerta de Liese no fólio 44 (PDF p. 2) refere-se à preocupação ambiental com tóxicos (*toxicants*) na proteção de madeira e bambu e à destinação segura de resíduos tratados em geral como motivação para considerar tratamentos não tóxicos (impregnação por polímeros); o boro aparece apenas na p. 9 (fólio 51) como exemplo de mistura difusível usada em deslocamento de seiva. Não se deve atribuir a Liese (1994) um alerta restrito ao boro nem resultados experimentais de toxicidade ou destinação.
+- **Falta o eixo quantitativo de desempenho e retenção.** A obra não dá ganho de propriedade nem retenção de polímero, nem valores de custo monetário, lixiviação, emissão ou classe de risco além da menção qualitativa a estireno e resina fenólica.
+- **Datação, paginação e referências:** ano `1994` impresso no cabeçalho da p. 1 (`FOLIA FORESTALIA POLONICA, Seria B, zeszyt 25, 1994`), palestra de `April 11, 1994` e linha `Received in May 1994` (PDF p. 12, fólio 54); o fólio impresso corre de `44` (PDF p. 2) a `56` (PDF p. 14), com offset de `+42`; 31 referências bibliográficas conferidas nas pp. 13–14 (fólios 55–56), seguidas de resumo em polonês (*Streszczenie*).
+- **Estado documental:** conferência visual integral concluída em 2026-12-28; permanece `em-revisao-documental` aguardando avaliação residual independente e ato soberano expresso de homologação de Fabio Takwara.
 
-## Conferência visual pontual — PDF p. 1–3 / fólio 44 (B01, 2026-12-28)
+## Conferência visual integral — PDF pp. 1–14 (B01 + conclusão documental PR #565, 2026-12-28)
 
-Em 28 de dezembro de 2026, sob o despacho terminal B01 (`ALMANAKE_PASSIVO_AMBIENTAL_SANEAMENTO_DOCUMENTAL_TERMINAL_R4`, PR Web #37), foi realizada conferência visual direta sobre a imagem do PDF custodiado (14 páginas, SHA-256 conferido: `5eda503ce56df93a6cda64d22bfdd0229b561f760d74b2c3ffa09261f4878868`):
+Em 28 de dezembro de 2026, sob o despacho terminal B01 (`ALMANAKE_PASSIVO_AMBIENTAL_SANEAMENTO_DOCUMENTAL_TERMINAL_R4`, PR Web #37) e o despacho interfrentes do PR #565 (`#issuecomment-8169845345`), foi concluída a conferência visual direta sobre todas as 14 páginas do PDF custodiado (SHA-256 conferido: `5eda503ce56df93a6cda64d22bfdd0229b561f760d74b2c3ffa09261f4878868`):
 
 - **Cabeçalho e metadados (PDF p. 1, fólio não impresso):** confirmados `FOLIA FORESTALIA POLONICA`, `Seria B, zeszyt 25, 1994`, título `BIOLOGICAL ASPECTS OF BAMBOO AND RATTAN FOR QUALITY IMPROVEMENT BY POLYMER IMPREGNATION*`, autor `Walter Liese`, `Chair of Wood Biology, University Hamburg, Germany`, e nota de rodapé de palestra em `April 11, 1994` (`Agricultural University of Poznań`).
 - **Âncora verificada (PDF p. 2, fólio 44, 3º parágrafo):** confirmada literalmente, sem erro de OCR, a passagem:
   > "Due to the increasing environmental concern about the use of toxicants for the protection of timber and bamboo and the awareness about the safe disposal of treated residues all possibilities for nontoxic treatments are to be considered."
 - **Contexto imediato (PDF p. 2, fólio 44, 2º–3º parágrafos):** Liese observa que bambu e rotim têm baixa resistência natural à deterioração biológica por não formarem cerne (*"heartwood"*), razão pela qual a preservação química costuma ser vista como única saída; em seguida, posiciona a impregnação por polímeros sob a motivação ambiental acima.
-- **Resultado e delimitação:** a passagem confirma que Liese (1994) relaciona a busca por tratamentos não tóxicos à crescente preocupação ambiental com tóxicos (*toxicants*) na proteção de madeira e bambu e à consciência sobre a destinação segura de resíduos tratados (*safe disposal of treated residues*). O texto **não** mede impactos de destinação, **não** estabelece primazia histórica absoluta e **não** apresenta resultados experimentais de eficácia ou imobilização.
-- **Estado da ficha preservado:** esta leitura pontual cobriu apenas PDF pp. 1–3 (fólios 44–45) e **não** substitui a conferência integral da Tabela 1, das figuras 1–13 nem das páginas 4–14; portanto, a ficha inteira permanece em `em-revisao-documental`, sem declaração de homologação integral.
+- **Páginas 4–14 (fólios 46–56):** conferidas a Tabela 1 (fólio 47), as figuras 1–13 (pp. 4, 7, 8, 9, 10), as passagens sobre nós (pp. 6–7), proporção de vasos e difusão de boro (pp. 8–9), rotim (pp. 9–11), consequências práticas, custos e nichos europeus (pp. 11–12), as 31 referências e o endereço do autor (pp. 13–14).
+- **Resultado e delimitação:** a ficha tem lastro visual integral para a citação literal de 1994 (fólio 44) e para toda a síntese anatômica/programática, distinguindo o alerta sobre preservantes em geral de afirmações sobre boro ou impregnação por polímeros. O texto **não** mede impactos de destinação, **não** estabelece primazia histórica absoluta e **não** apresenta resultados experimentais de eficácia ou imobilização. Submetida a avaliação residual independente e homologação expressa de Fabio Takwara.
 
 ## Autoria, assistência e responsabilidade
 
-Ficha preparada por assistência de IA a partir da leitura integral da extração OCR custodiada no pacote, com curadoria de Fabio F. Resck e conferência humana pendente. A seleção interpretativa, a perspectiva e a responsabilidade pela versão publicada permanecem com o autor.
+Ficha preparada com assistência de IA e conferida visualmente página a página (pp. 1–14) sobre o PDF custodiado, sob curadoria de Fabio Takwara. A avaliação residual independente e a decisão de homologação permanecem humanas e expressas.
