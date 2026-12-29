@@ -29,6 +29,7 @@ import os
 import re
 import subprocess
 import sys
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -251,6 +252,23 @@ def http_multipart(ctx: Contexto, url: str, *, token: str, caminho: Path,
         raise ErroConexao(f"falha de conexão no upload de {nome_arquivo}: {type(e).__name__}")
 
 
+def http_get_com_retry(ctx: Contexto, url: str, *, tentativas: int = 3, espera: float = 1.0, timeout: int = 30):
+    """GET com repetição em falhas transitórias (429/5xx/rede). Nunca repete escrita."""
+    ultimo = None
+    for i in range(tentativas):
+        try:
+            return http_json(ctx, "GET", url, timeout=timeout)
+        except ErroHTTP as e:
+            ultimo = e
+            if e.status not in (429, 500, 502, 503, 504):
+                raise
+        except ErroConexao as e:
+            ultimo = e
+        if i + 1 < tentativas:
+            time.sleep(espera * (i + 1))
+    raise ultimo
+
+
 # ----------------------------------------------------------------- credenciais
 
 def token_keychain(servico: str, conta: str) -> str:
@@ -335,13 +353,14 @@ def validar_autorizacao(auth: dict, *, acao: str, payload: dict, psha: str,
     if deposito_id is not None and str(auth.get("deposito_id") or "") != str(deposito_id):
         raise ErroAutorizacao("autorização de publicação não cobre este depósito")
     val = auth.get("validade_ate")
-    if val:
-        try:
-            limite = datetime.strptime(val, "%Y-%m-%d").date()
-        except ValueError:
-            raise ErroAutorizacao("validade_ate deve ser YYYY-MM-DD")
-        if datetime.now(timezone.utc).date() > limite:
-            raise ErroAutorizacao("autorização expirada")
+    if not val:
+        raise ErroAutorizacao("autorização sem validade_ate (YYYY-MM-DD obrigatório)")
+    try:
+        limite = datetime.strptime(str(val), "%Y-%m-%d").date()
+    except ValueError:
+        raise ErroAutorizacao("validade_ate deve ser YYYY-MM-DD")
+    if datetime.now(timezone.utc).date() > limite:
+        raise ErroAutorizacao("autorização expirada")
 
 
 def validar_conteudo(metadados: dict, arquivos: list, raiz: Path) -> list[str]:
@@ -495,7 +514,7 @@ def chave_idempotencia(payload: dict, psha: str) -> str:
 
 def _orcid_works_doi(base_orcid: str, orcid: str) -> list[str]:
     url = base_orcid.rstrip("/") + f"/{orcid}/works"
-    _, d = http_json(None, "GET", url, timeout=30)
+    _, d = http_get_com_retry(None, url, timeout=30)
     out = []
     for g in (d.get("group") or []):
         for ws in (g.get("work-summary") or [])[:1]:
@@ -559,7 +578,7 @@ def _orcid_do_registro(rec: dict) -> list[str]:
 
 
 def _datacite_creadores(ctx: Contexto, doi: str) -> dict:
-    _, d = http_json(ctx, "GET", ctx.url(ctx.base_datacite, f"/dois/{urllib.parse.quote(doi, safe='')}"), timeout=30)
+    _, d = http_get_com_retry(ctx, ctx.url(ctx.base_datacite, f"/dois/{urllib.parse.quote(doi, safe='')}"), timeout=30)
     attrs = (d.get("data") or {}).get("attributes") or {}
     orcs = []
     for c in (attrs.get("creators") or []):
@@ -1128,6 +1147,9 @@ def montar_parser() -> argparse.ArgumentParser:
     p.add_argument("--orcid", default=ORCID_CANONICO)
     p.add_argument("--orcid-historico", default=ORCID_HISTORICO)
     p.add_argument("--saida", default=None)
+    p.add_argument("--usar-token-leitura", action="store_true")
+    p.add_argument("--servico-keychain-leitura", default=None)
+    p.add_argument("--conta-keychain", default="fabiotakwara")
     return ap
 
 
@@ -1199,8 +1221,7 @@ def main(argv: list[str] | None = None) -> int:
                 if dup:
                     raise ErroDuplicidade(f"depósito remoto equivalente já existe: id={dup.get('id')}")
             plano["modo"] = "SIMULACAO_SEM_ESCRITA"
-            caminho = gravar_recibo(ctx, "SIMULACAO_DEPOSITO", payload["objeto"], plano)
-            plano["recibo"] = str(caminho)
+            plano["recibo"] = None
             print(json.dumps(plano, ensure_ascii=False, indent=1))
             return 0
         if args.cmd == "depositar":
@@ -1244,7 +1265,11 @@ def main(argv: list[str] | None = None) -> int:
             return 0
         if args.cmd == "integracao":
             orcids = [args.orcid, args.orcid_historico]
-            res = inventariar(ctx, token=None, orcids=orcids)
+            token = None
+            if args.usar_token_leitura or args.servico_keychain_leitura:
+                token = resolver_token("leitura", args.servico_keychain_leitura, args.conta_keychain,
+                                       base_url=ctx.base_zenodo)
+            res = inventariar(ctx, token=token, orcids=orcids)
             res = {"gerado_utc": res["gerado_utc"], "orcids": res["orcids"],
                    "integracao_datacite_orcid": res["integracao_datacite_orcid"],
                    "zenodo": res["zenodo"], "datacite": res["datacite"]}

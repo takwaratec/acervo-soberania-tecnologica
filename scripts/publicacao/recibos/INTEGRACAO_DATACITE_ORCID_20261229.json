@@ -2,9 +2,9 @@
  "schema": "TAKWARATEC_PUBLICACAO_R1",
  "acao": "INTEGRACAO_DATACITE_ORCID",
  "objeto": "0000-0001-8815-3885",
- "gerado_utc": "2026-12-29T05:15:31Z",
+ "gerado_utc": "2026-12-29T05:21:40Z",
  "resultado": {
-  "gerado_utc": "2026-12-29T05:15:31Z",
+  "gerado_utc": "2026-12-29T05:21:40Z",
   "orcids": {
    "0000-0001-8815-3885": {
     "orcid": "0000-0001-8815-3885",
@@ -41,9 +41,9 @@
    "registros_com_orcid_historico": 6
   },
   "zenodo": {
-   "registros": 26,
+   "registros": 28,
    "publicados": 26,
-   "rascunhos": 0,
+   "rascunhos": 2,
    "publicados_orcid_canonico": 19,
    "publicados_orcid_historico": 6,
    "sem_orcid": 1

@@ -296,6 +296,7 @@ def auth_deposito(manifesto: dict, *, acao="depositar", **over):
         "autorizada_por": "FABIO_SOBERANO",
         "ato": "Autorizo teste com autorização literal do soberano.",
         "em": "2026-12-29",
+        "validade_ate": "2027-12-31",
     }
     a.update(over)
     return a
@@ -373,6 +374,18 @@ class TestRegras(BaseTest):
         self.assertTrue(any("segredo" in e for e in erros))
         self.assertTrue(any("e-mail" in e for e in erros))
 
+    def test_autorizacao_exige_validade_e_respeita_expiracao(self):
+        payload = P.montar_payload(self.manifesto)
+        psha = P.payload_sha256(payload)
+        auth = auth_deposito(self.manifesto)
+        sem_val = dict(auth)
+        sem_val.pop("validade_ate")
+        with self.assertRaises(P.ErroAutorizacao):
+            P.validar_autorizacao(sem_val, acao="depositar", payload=payload, psha=psha)
+        expirada = dict(auth, validade_ate="2020-01-01")
+        with self.assertRaises(P.ErroAutorizacao):
+            P.validar_autorizacao(expirada, acao="depositar", payload=payload, psha=psha)
+
     def test_escrita_recusa_http_fora_de_loopback(self):
         with self.assertRaises(P.ErroSeguranca):
             P.validar_base_escrita("http://example.invalid", permitir_teste=False)
@@ -382,26 +395,28 @@ class TestRegras(BaseTest):
 
 class TestSimulacao(BaseTest):
     def test_simular_cli_nao_faz_escrita(self):
+        import contextlib
+        import io
         self.estado.reset()
-        psha = P.payload_sha256(P.montar_payload(self.manifesto))
         auth = auth_deposito(self.manifesto)
         man = self.raiz / "manifesto.json"
         aut = self.raiz / "auth.json"
         man.write_text(json.dumps(self.manifesto), encoding="utf-8")
         aut.write_text(json.dumps(auth), encoding="utf-8")
-        rc = P.main(["simular", "--base-url", self.base, "--raiz", str(self.raiz),
-                     "--recibos-dir", str(self.raiz / "recibos"), "--estado-dir", str(self.raiz / "estado"),
-                     "--manifesto", str(man), "--autorizacao", str(aut)])
+        buf = io.StringIO()
+        with contextlib.redirect_stdout(buf):
+            rc = P.main(["simular", "--base-url", self.base, "--raiz", str(self.raiz),
+                         "--recibos-dir", str(self.raiz / "recibos"), "--estado-dir", str(self.raiz / "estado"),
+                         "--manifesto", str(man), "--autorizacao", str(aut)])
         self.assertEqual(rc, 0)
         # simulação não toca o servidor: zero requisições
         self.assertEqual(self.estado.requisicoes, [])
-        # e o plano declara o publish como proibido neste comando
-        recibos = list((self.raiz / "recibos").glob("*simulacao*.json"))
-        self.assertEqual(len(recibos), 1)
-        texto = recibos[0].read_text(encoding="utf-8")
+        # e não grava arquivo algum em recibos/estado
+        self.assertFalse((self.raiz / "recibos").exists() and any((self.raiz / "recibos").iterdir()))
+        self.assertFalse((self.raiz / "estado").exists() and any((self.raiz / "estado").iterdir()))
+        texto = buf.getvalue()
+        self.assertIn("SIMULACAO_SEM_ESCRITA", texto)
         self.assertIn("proibido_neste_comando", texto)
-        self.assertIn(psha, texto)
-        self.assertNotIn("TOKEN_", texto)
 
 
 class TestDeposito(BaseTest):

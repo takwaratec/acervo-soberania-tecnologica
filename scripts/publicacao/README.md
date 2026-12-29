@@ -20,7 +20,8 @@ depósito (rascunho), publicação e reconciliação. **Não** cria servidor, ba
    com `objeto`, `versao`, `payload_sha256` (hash canônico do payload do manifesto),
    `autorizada_por=FABIO_SOBERANO` e o `ato` literal. Mudou um byte do manifesto, muda o hash e
    a autorização deixa de valer. `publicar` exige também `deposito_id`.
-4. **Sem duplicidade.** Antes de criar rascunho o CLI verifica (a) estado local por chave de
+4. **Dry-run puro.** `simular` não chama a rede de escrita e não grava arquivo: imprime o plano no stdout. Recibos só são gravados pelos comandos que executam consulta/operação real.
+5. **Sem duplicidade.** Antes de criar rascunho o CLI verifica (a) estado local por chave de
    idempotência e (b) registros remotos do próprio usuário por título+versão ou URL de
    proveniência. Falha de conexão depois do POST deixa o estado em `INCERTO`; a retomada
    (`--retomar`) reconcilia com o remoto e **não** repete o POST.
@@ -44,7 +45,7 @@ python3 scripts/publicacao/publicacao.py inventariar \
   --saida INVENTARIO_ORCID_ZENODO_R1_20261229.json
 
 # 2) estado da integração DataCite–ORCID
-python3 scripts/publicacao/publicacao.py integracao --saida INTEGRACAO_DATACITE_ORCID_20261229.json
+python3 scripts/publicacao/publicacao.py integracao --usar-token-leitura --servico-keychain-leitura zenodo-codex --conta-keychain fabiotakwara --saida INTEGRACAO_DATACITE_ORCID_20261229.json
 
 # 3) preparar o payload canônico e o hash
 python3 scripts/publicacao/publicacao.py preparar --manifesto manifesto.json --saida payload.json
@@ -116,7 +117,7 @@ depósito, sem segredo, e-mail ou caminho local/privado; `sha256` e existência 
 }
 ```
 
-Para `publicar`, `acao` deve ser `"publicar"` e incluir `"deposito_id": "<id>"`.
+Para `publicar`, `acao` deve ser `"publicar"` e incluir `"deposito_id": "<id>"`. `validade_ate` é obrigatório (YYYY-MM-DD); autorização vencida ou sem data é recusada.
 
 ## Segurança, credenciais e recuperação
 

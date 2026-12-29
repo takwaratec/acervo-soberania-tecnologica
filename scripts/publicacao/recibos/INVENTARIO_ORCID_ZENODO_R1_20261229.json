@@ -2,10 +2,10 @@
  "schema": "TAKWARATEC_PUBLICACAO_R1",
  "acao": "INVENTARIO_ORCID_ZENODO",
  "objeto": "ORCID-ZENODO-R1",
- "gerado_utc": "2026-12-29T05:14:31Z",
+ "gerado_utc": "2026-12-29T05:20:21Z",
  "resultado": {
   "schema": "TAKWARATEC_PUBLICACAO_R1",
-  "gerado_utc": "2026-12-29T05:14:31Z",
+  "gerado_utc": "2026-12-29T05:20:21Z",
   "orcids": {
    "0000-0001-8815-3885": {
     "orcid": "0000-0001-8815-3885",
@@ -43,12 +43,12 @@
    "sem_orcid": 1
   },
   "datacite": {
-   "conferidos": 25,
+   "conferidos": 26,
    "divergencias_orcid": []
   },
   "integracao_datacite_orcid": {
    "estado": "AUTO_UPDATE_INATIVO_OU_PENDENTE",
-   "dois_datacite_com_orcid_canonico": 18,
+   "dois_datacite_com_orcid_canonico": 19,
    "obras_no_orcid_canonico": 0,
    "dois_canonicos_presentes_no_orcid": 0,
    "registros_com_orcid_historico": 6
@@ -346,7 +346,10 @@
      "0000-0001-8815-3885"
     ],
     "license": "cc-by-4.0",
-    "datacite_erro": "HTTP 503: <html><head><meta name='viewport' content='width=device-width, initial-scale=1'></head><body><h2>This website "
+    "datacite_orcid": [
+     "0000-0001-8815-3885"
+    ],
+    "datacite_publisher": "Zenodo"
    },
    {
     "id": 21520009,
