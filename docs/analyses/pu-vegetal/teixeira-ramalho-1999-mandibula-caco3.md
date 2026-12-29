@@ -13,13 +13,16 @@ volume_referencia: "PU-VEGETAL"
 identificador_lote: "B06"
 arquivo_fonte: "B06_Teixeira_Ramalho_1999_mandibula_CaCO3.pdf"
 sha256_fonte: "bdaec906f88d1d167ef73e275725688fedeac5a21a15c924a328bf1993fd8e98"
-estado_documental: "em-revisao-documental"
+estado_documental: homologado-documentalmente
 data_extracao: "2026-09-05"
 extrator: "antigravity-auxiliar"
-revisor: "pendente-revisao-gpt"
+revisor: "Editoria Geral / Sol (PR #571, 2026-12-29)"
 homologador: "fabio-takwara"
 identificador: "ausente-na-fonte"
 responsavel_curadoria: "Fabio Takwara"
+homologacao_automatica: false
+homologado_por: "Fabio Takwara (ato soberano PR #571, issuecomment-8201315873, 2026-12-29)"
+parecer: "Editoria Geral / Sol (matriz 8194094587; B01-B03 PASS 8196793376 e 8201315873)"
 ---
 
 # Reação à Resina Vegetal de Mamona durante o Processo de Reparo em Defeitos Ósseos Induzidos no Corpo da Mandíbula (Teixeira & Ramalho, 1999)

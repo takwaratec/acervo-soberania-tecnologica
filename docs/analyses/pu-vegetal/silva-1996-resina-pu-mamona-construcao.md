@@ -1,6 +1,6 @@
 ---
 tipo_documental: ficha-academica
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
 fonte_primaria: PDF integral conferido (175 páginas)
 historico: true
 titulo: "Contribuição ao estudo da utilização da resina poliuretana a base de óleo de mamona na construção civil"
@@ -29,6 +29,9 @@ palavras_chave:
   - construção civil
 data_revisao: 2026-07-31
 responsavel_curadoria: Fabio Takwara
+homologacao_automatica: false
+homologado_por: "Fabio Takwara (ato soberano PR #571, issuecomment-8201315873, 2026-12-29)"
+parecer: "Editoria Geral / Sol (matriz 8194094587; B01-B03 PASS 8196793376 e 8201315873)"
 ---
 
 > **Síntese:** Dissertação pioneira (EESC-USP, 1996, defesa em 29/02/1996) sobre o uso da resina poliuretana à base de óleo de mamona na construção civil, cobrindo quatro modalidades: impregnação de matrizes de cimento (detalhada), concreto resina (massa específica normal e baixa), sistemas de impermeabilização de coberturas e uso como adesivo. Os ensaios mostraram ganhos expressivos nas argamassas impregnadas (absorção de água reduzida em cerca de 98%, resistência à abrasão cerca de 70% maior, compressão até ~2x), boa resistência química frente a meios agressivos e manutenção da alcalinidade da matriz. Documento digitalizado de scan antigo, com OCR imperfeito; trechos de tabelas estão ilegíveis no scan e não foram reconstruídos por inferência.
@@ -80,7 +83,7 @@ O concreto de cimento Portland é poroso e suscetível à penetração de água 
 > Os itens abaixo são afirmações da fonte, não validações da curadoria.
 
 **Impregnação:**
-- O ganho de polímero foi maior nos traços com menor conteúdo de cimento: acréscimo superior a 100% (traço 1:4), acima de 25% (1:3) e cerca de 13% (1:2), com incremento proporcional de resistência;
+- O incremento de resistência à compressão após impregnação foi maior nos traços com menor conteúdo de cimento: acréscimo superior a 100% no traço 1:4 (18,3 → 39,1 MPa, +113,7%), acima de 25% no traço 1:3 (30,1 → 38,2 MPa, +26,9%) e cerca de 13%–14% no traço 1:2 (50,9 → 58,1 MPa, +14,1%), conforme Tabela 10 (p. 94) e Seção 7.1 (p. 138); os valores numéricos de ganho percentual de polímero da Tabela 11 (p. 95) não são legíveis na camada OCR do PDF escaneado e permanecem não transcritos;
 - A maior resistência à compressão dos impregnados chegou a cerca de 2x a dos não impregnados (p. 143); tração >55% nos traços 1:3 e 1:4; módulo de deformação ligeiramente superior;
 - Absorção de água reduzida em média ~98% (até 99% no traço mais rico) — capilares e microfissuras preenchidos pela resina (p. 139);
 - Abrasão: aumento médio de ~70% na resistência à perda de massa por desgaste (100 e 200 rotações), atribuído à ancoragem pasta-agregado promovida pela resina (p. 139-140);

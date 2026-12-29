@@ -13,17 +13,19 @@ volume_referencia: "PU-VEGETAL"
 identificador_lote: "A10"
 arquivo_fonte: "A10_FDA_K091382_Kryptonite.pdf"
 sha256_fonte: "4685ffdfe047c6c60ebfd538af4d647cb1dc06ff0dab0334e4bd671b40f6cc12"
-estado_documental: "em-revisao-documental"
+estado_documental: "homologado-documentalmente"
 data_extracao: "2026-09-05"
 extrator: "antigravity-auxiliar"
-revisor: "pendente-revisao-gpt"
+revisor: "Editoria Geral / Sol (PR #571, 2026-12-29)"
 homologador: "fabio-takwara"
 responsavel_curadoria: "Fabio Takwara"
+homologado_por: "Fabio Takwara (ato soberano PR #571, issuecomment-8201315873, 2026-12-29)"
+parecer: "Editoria Geral / Sol (matriz 8194094587; B01-B03 PASS 8196793376 e 8201315873)"
 ---
 
 # 510(k) Premarket Notification K091382: Kryptonite Bone Cement (FDA / Doctors Research Group, 2009)
 
-> **Síntese:** Documento regulatório oficial emitido em 16 de novembro de 2009 pelo *Center for Devices and Radiological Health* (CDRH) da *Food and Drug Administration* (FDA), agência regulatória dos Estados Unidos, concedendo liberação de comercialização pré-mercado (*510(k) Clearance*) sob o número K091382 para o produto *Kryptonite Bone Cement*, fabricado pela empresa norte-americana Doctors Research Group, Inc. (Southbury, CT). O dispositivo é formalmente enquadrado como cimento resinoso para reparação de defeitos cranianos (*21 CFR 882.5300, código de produto GXP, Classe II*), com determinação de equivalência substancial aos cimentos acrílicos de polimetilmetacrilato (PMMA) predicados de mercado. Quimicamente, o documento descreve três componentes: mistura líquida de pré-polímero de isocianato, poliol poliéster líquido e carbonato de cálcio em pó. Essa descrição permite comparação tecnológica com formulações brasileiras de poliuretanas e materiais derivados de óleo vegetal, mas não demonstra identidade material, genealogia institucional, licenciamento ou transferência de tecnologia entre essas linhas. O sumário relata resultados de testes de biocompatibilidade, estabilidade e tolerabilidade óssea em coelhos, além de propriedades de manuseio e exotermia comparáveis aos predicados, sem constituir aprovação científica de superioridade. A carta de liberação impôs advertência obrigatória de rotulagem (*warning*) restringindo o emprego em aumentos vertebrais (*Vertebral Body Augmentation / vertebroplastia*) por ausência de avaliação clínica das propriedades mecânicas para suporte de carga. Documentalmente, nem Chierice nem a Universidade de São Paulo nem o óleo de mamona são nomeados no sumário do FDA; a relação com a pesquisa brasileira permanece comparativa e não demonstrada como transferência ou derivação.
+> **Síntese:** Documento regulatório oficial emitido em 16 de novembro de 2009 pelo *Center for Devices and Radiological Health* (CDRH) da *Food and Drug Administration* (FDA), agência regulatória dos Estados Unidos, concedendo liberação de comercialização pré-mercado (*510(k) Clearance*) sob o número K091382 para o produto *Kryptonite Bone Cement*, fabricado pela empresa norte-americana Doctors Research Group, Inc. (Southbury, CT). O dispositivo é formalmente enquadrado como cimento resinoso para reparação de defeitos cranianos (*21 CFR 882.5300, código de produto GXP, Classe II*), com determinação de equivalência substancial aos cimentos acrílicos de polimetilmetacrilato (PMMA) predicados de mercado. Quimicamente, o documento descreve três componentes: mistura líquida de pré-polímero de isocianato, poliol poliéster líquido e carbonato de cálcio em pó. Essa descrição permite comparação tecnológica com formulações brasileiras de poliuretanas e materiais derivados de óleo vegetal, mas não demonstra identidade material, genealogia institucional, licenciamento ou transferência de tecnologia entre essas linhas. O sumário relata resultados de testes de biocompatibilidade, estabilidade e tolerabilidade óssea em coelhos, além de propriedades de manuseio e exotermia comparáveis aos predicados, sem constituir aprovação científica de superioridade. A carta de liberação impôs advertência obrigatória de rotulagem (*warning*, Seção 513(i)(1)(E) do *Act*, PDF p. 3) declarando que a segurança e a eficácia do dispositivo não foram estabelecidas para uso em aumento do corpo vertebral (*Vertebral Body Augmentation*) e que suas propriedades mecânicas não foram avaliadas clinicamente e podem não ser adequadas para aplicações de suporte de carga — limite regulatório histórico de rotulagem, sem constituir proibição absoluta de vertebroplastia. Documentalmente, nem Chierice nem a Universidade de São Paulo nem o óleo de mamona são nomeados no sumário do FDA; a relação com a pesquisa brasileira permanece comparativa e não demonstrada como transferência ou derivação.
 
 ---
 
@@ -107,7 +109,7 @@ O FDA concluiu pela equivalência substancial do dispositivo para a indicação 
 O FDA identificou risco relevante de emprego do cimento em indicações fora de bula (*off-label*) que poderiam causar danos severos aos pacientes. Em decorrência disso, determinou como condição mandatória de liberação a inclusão de advertência em destaque, negrito e caixa visível em todas as embalagens, bulas e manuais:
 > *"The safety and effectiveness of this device have not been established for use in Vertebral Body Augmentation. The mechanical properties of this device have not been clinically evaluated and may not be adequate for load bearing applications."*
 
-A advertência proíbe expressamente a alegação de uso do produto para vertebroplastia ou aumentos estruturais sob carga corpórea até a submissão de novo processo 510(k).
+A advertência obriga a informar explicitamente em rotulagem (em negrito e próximo ao nome comercial, PDF p. 3) que a segurança e a eficácia do produto não foram estabelecidas para aumento do corpo vertebral (*Vertebral Body Augmentation*) e que suas propriedades mecânicas não foram avaliadas clinicamente para suporte de carga — registrando esse limite regulatório histórico fielmente, sem convertê-lo em proibição absoluta de vertebroplastia.
 
 ---
 
@@ -121,7 +123,7 @@ A advertência proíbe expressamente a alegação de uso do produto para vertebr
 ### Limitações
 
 #### Limitações Declaradas no Documento Regulatório
-1. **Restrição Mandatória de Carga Mecânica:** Ausência de avaliação clínica de propriedades mecânicas para suporte de carga, com veto formal da agência para aplicações vertebrais.
+1. **Advertência Obrigatória de Rotulagem sobre Carga Mecânica e Uso Vertebral:** Advertência histórica obrigatória (Seção 513(i)(1)(E), PDF p. 3) declarando que a segurança e a eficácia do dispositivo não foram estabelecidas para aumento do corpo vertebral (*Vertebral Body Augmentation*) e que suas propriedades mecânicas não foram avaliadas clinicamente e podem não ser adequadas para aplicações de suporte de carga — limite regulatório de rotulagem que não constitui proibição geral nem autorização de uso clínico.
 2. **Indicação Cirúrgica Estrita:** Indicação limitada a defeitos cranianos, com advertência sobre aplicações sujeitas a solicitações biomecânicas de sustentação esquelética.
 
 #### Limitações Curatoriais e Epistemológicas de Governança

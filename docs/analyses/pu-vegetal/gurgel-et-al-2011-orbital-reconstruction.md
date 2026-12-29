@@ -16,13 +16,16 @@ volume_referencia: "PU-VEGETAL"
 identificador_lote: "C01"
 arquivo_fonte: "C01_Gurgel_etal_2011_orbital_reconstruction.pdf"
 sha256_fonte: "1ec41962dbd4cbe0cb3088fe9fb6cfbffada65be2faa0483cadb8d799487aa4b"
-estado_documental: "em-revisao-documental"
+estado_documental: homologado-documentalmente
 data_extracao: "2026-09-05"
 extrator: "antigravity-auxiliar"
-revisor: "pendente-revisao-gpt"
+revisor: "Editoria Geral / Sol (PR #571, 2026-12-29)"
 homologador: "fabio-takwara"
 identificador: "ausente-na-fonte"
 responsavel_curadoria: "Fabio Takwara"
+homologacao_automatica: false
+homologado_por: "Fabio Takwara (ato soberano PR #571, issuecomment-8201315873, 2026-12-29)"
+parecer: "Editoria Geral / Sol (matriz 8194094587; B01-B03 PASS 8196793376 e 8201315873)"
 ---
 
 # Ricinus Communis Membrane for Orbital Reconstruction (Gurgel et al., 2011)

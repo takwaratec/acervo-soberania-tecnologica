@@ -9,12 +9,16 @@ periodico: "Ambiente Construído, v. 10, n. 4, p. 259-266"
 doi: 10.1590/S1678-86212010000400018
 issn: 1678-8621
 instituicao: "Universidade Estadual de Campinas (Unicamp) — FEAGRI"
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
+homologacao_automatica: false
+homologado_por: "Fabio Takwara (decisão soberana no PR #571, 2026-12-29)"
+parecer: "auditoria independente Teco em auditoria_interna_teco/PARECER.md (ressalvas atendidas nos PRs #490 e #523), custódia Drive verificada em pu-vegetal-20261229 (SHA-256 70c98782...) e conferência da Editoria Geral no PR #571"
 fonte_primaria: "PDF integral de 8 páginas do SciELO (v. 10, n. 4, p. 259-266, out./dez. 2010); texto nativo extraído com PyMuPDF; citações com página do PDF"
 pacote_fonte_privado: "_privado/fontes-documentais/pu-vegetal-2026-12-24/jose-beraldo-2010-bambusa-vulgaris-pu-ricino.pdf"
 hash_sha256: "70c98782643c068ab28759923c6fac4d7ae67a151534b2f568d30ef07cfcc375"
-data_revisao: 2026-12-24
-responsavel_curadoria: "Fabio F. Resck"
+custodia_drive: "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/pu-vegetal-20261229/jose-beraldo-2010-bambusa-vulgaris-pu-ricino.pdf"
+data_revisao: 2026-12-29
+responsavel_curadoria: "Fabio Takwara"
 assistencia_documental: "agente de IA, sujeito a revisao humana"
 ---
 
@@ -22,8 +26,11 @@ assistencia_documental: "agente de IA, sujeito a revisao humana"
 
 > **Síntese:** O artigo avalia a fabricação de painéis de partículas homogêneas de *Bambusa vulgaris*
 > com resina poliuretana bicomponente de óleo de rícino (mamona), nos teores de 5%, 10% e 15% em
-> massa. Conclui que 10% e 15% são estatisticamente equivalentes e superiores a 5%, mas que **os
-> painéis não atingem os valores mínimos exigidos pela NBR 14810** e que, por isso, as aplicações
+> massa. Na comparação de Tukey reportada pelos autores, 10% e 15% não apresentaram diferença
+> estatisticamente significativa nos desfechos em que permaneceram no mesmo grupo estatístico
+> (densidade, MOR e compressão), sendo superiores a 5% onde demonstrado (sem confundir ausência de
+> significância com equivalência formal nem generalizar entre desfechos), mas **os
+> painéis não atingem os valores mínimos exigidos pela NBR 14810** e, por isso, as aplicações
 > ficam restritas a mobiliário e ambientes protegidos de intempéries. É o único trabalho do
 > subconjunto brasileiro que mede aglomerado de *Bambusa vulgaris* com PU de mamona em todo o
 > conjunto normativo — e o resultado é negativo para uso externo.

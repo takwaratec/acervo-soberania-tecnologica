@@ -1,7 +1,7 @@
 ---
 tipo_documental: indice
 estado_documental: em-revisao-documental
-data_revisao: 2026-12-16
+data_revisao: 2026-12-29
 responsavel_curadoria: Fabio Takwara
 ---
 
@@ -14,7 +14,7 @@ Esta gaveta reúne literatura acadêmica e documentação técnica sobre poliure
 1. **Estudo de caso nacional — Chierice, IQSC-USP São Carlos e a linha Kryptonite:** corpus de pesquisa biomédica, histórico-científica, patentária e regulatória centrada nas investigações iniciadas na USP São Carlos sob liderança do Prof. Dr. Gilberto Orivaldo Chierice e suas ramificações em odontologia, ortopedia, cardiologia, cirurgia plástica e tecnologia internacional. O estudo de caso é cabível (ato de 16/12/2026).
 2. **Materiais lignocelulósicos e construção civil:** estudos de matrizes, compósitos com fibras vegetais (bambu, bagaço, madeira, casca de mamona), adesivos para painéis particulados/OSB, impermeabilização, documentação técnica de produtos e laudos laboratoriais.
 
-**Herança e reprocessamento.** O corpus desta gaveta foi produzido pela R1 (PU-COMP-BIO-R1 e a vertente lignocelulósica) e é herdado pela R4, que o reprocessa e incrementa: a custódia no Drive ainda não foi feita; as referências dos artigos já fichados que não estão custodiadas serão buscadas (inclusive na pesquisa externa); re-extração, OCR quando necessário, fichas com citação literal e página, tabelas transcritas, curadoria pelo motor e auditoria interna. Nada homologado.
+**Herança e reprocessamento.** O corpus inicial desta gaveta foi produzido pela R1 (PU-COMP-BIO-R1 e a vertente lignocelulósica) e reprocessado pela R4. Em 24/12/2026 a custódia no Google Drive pessoal foi reconciliada (36/36 PDFs conferidos por SHA-256) e em 29/12/2026 foram fechadas as 21 fichas herdadas sem âncora de página, sanadas as 2 fichas marcadas indevidamente como homologadas e incorporadas 7 novas fichas R4 (fontes recuperadas localmente, literatura aberta 2025–2026 e handoff do PR #480), todas com custódia verificada no Drive pessoal. Por ato soberano terminal no PR #571 (`issuecomment-8201315873`, após `PASS_B01_B02_B03` pela Editoria Geral), todos os **45 objetos-fonte citados** (40 fichas científicas/acadêmicas — preservadas byte a byte as duas homologações prévias `napolitano-2024` e `jose-beraldo-2010` — e 5 fontes de classes documentais próprias), bem como a **síntese canônica v6** e seu **espelho determinístico**, encontram-se `homologado-documentalmente`, conforme a [reconciliação nominal terminal (v6)](RECONCILIACAO_HOMOLOGACAO_PU_VEGETAL_20261229.md).
 
 Os tipos documentais são mantidos rigorosamente separados: teses, dissertações e artigos formam o núcleo de análise científica; relatórios clínicos e séries cirúrgicas representam evidência pré-clínica/clínica proporcional; fichas de produto registram apenas declarações do fabricante; e laudos ou certificados sustentam exclusivamente a amostra ensaiada. A presença ou ausência de DOI não substitui essa classificação.
 
@@ -38,18 +38,18 @@ TOTAL_CORROBORATION_ONLY=2
 
 | ID | Título da Obra | Ano | Tipo Documental | Aplicação / Domínio | Nível de Evidência | Papel de G. O. Chierice | Ficha no Acervo | Estado Documental |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **A01** | *Caracterização química, térmica e mecânica de poliuretanas elastoméricas baseadas em materiais oleoquímicos* | 1992 | Dissertação de Mestrado (IFQSC-USP, 125 p.) | Matriz elastomérica pura | In Vitro / Físico-química | Orientador acadêmico e Presidente da banca examinadora | [araujo-1992-pu-oleoquimicos.md](araujo-1992-pu-oleoquimicos.md) | em-revisao-documental |
-| **A05** | *“FIO LIFTING BIOLÓGICO” (fio serrilhado de poliuretana do óleo de mamona) Avaliação de sua biocompatibilidade e eficácia no rejuvenescimento facial* | 2005 | Dissertação de Mestrado (Interunidades EESC/FMRP/IQSC-USP, 92 p.) | Sustentação dérmica / Rejuvenescimento facial | Pré-clínico animal (camundongos, $n=15$) e Clínico humano (série aberta, $n=15$) | Orientador acadêmico | [dontos-2005-fio-lifting-biologico.md](dontos-2005-fio-lifting-biologico.md) | em-revisao-documental |
-| **A06** | *Implante de Resina Poliuretana Vegetal em Cranioplastia - Estudo Experimental em Coelhos* | 2003 | Artigo científico (*Rev. Soc. Bras. Cir. Plást.*) | Cranioplastia / Reparação craniana | Pré-clínico (pequenos animais: coelhos, $n=31$) | Ausente nominalmente (`CHIERICE_NOT_PRESENT=YES`; fornecimento USP São Carlos) | [frascino-braile-2003-cranioplastia.md](frascino-braile-2003-cranioplastia.md) | em-revisao-documental |
-| **A07** | *ESTUDOS DE FENÔMENOS DE OSTEOGÊNESE EM IMPLANTES DE POLÍMERO VEGETAL* | 2011 | Tese de Doutorado (IQSC-USP / FORP-USP, 58 p.) | Osteogênese / Implante intramedular | Pré-clínico (pequenos animais: coelhos, $n=44$) | Orientador acadêmico principal | [saran-2011-osteogenese.md](saran-2011-osteogenese.md) | em-revisao-documental |
-| **A08** | *Castor oil polymer induces bone formation with high matrix metalloproteinase-2 expression* | 2014 | Artigo científico (*J. Biomed. Mater. Res. Part A*) | Biomineralização / Reparo ósseo e perfil MMP-2/MMP-9 | Pré-clínico (pequenos animais: coelhos, $n=44$) | Coautor formal (segundo autor) | [saran-et-al-2014-mmp2.md](saran-et-al-2014-mmp2.md) | em-revisao-documental |
-| **A09** | *Biocompatibilidade do polímero da mamona comparada ao implante de titânio para corações artificiais. Estudo experimental em cobaias* | 2012 | Artigo científico (*Rev. Bras. Cir. Cardiovasc.*) | Assistência circulatória mecânica / Carcaça de coração artificial | Pré-clínico (pequenos animais: cobaias, $n=32$, pareado com titânio) | Citado exclusivamente em referência bibliográfica (Ref. 10) | [kubrusly-et-al-2012-coracoes-artificiais.md](kubrusly-et-al-2012-coracoes-artificiais.md) | em-revisao-documental |
-| **A10** | *510(k) Premarket Notification K091382: Kryptonite Bone Cement* | 2009 | Documento regulatório oficial (FDA 510(k), CDRH) | Cranioplastia / Cimento ósseo cranial | Regulatório pré-mercado Classe II (EUA) | Ausente nominalmente (`CHIERICE_NOT_PRESENT=YES`) | [fda-k091382-kryptonite.md](fda-k091382-kryptonite.md) | em-revisao-documental |
-| **A12** | *US Patent 8,338,498 B2: Polymeric bone defect filler* | 2012 | Patente de Invenção (USPTO) | Preenchimento de falhas ósseas sem suporte de carga | Propriedade industrial / Formulação tripartite com grânulos pré-curados | Ausente nominalmente (`CHIERICE_NOT_PRESENT=YES`) | [patente-us-8338498-kryptonite.md](patente-us-8338498-kryptonite.md) | em-revisao-documental |
-| **B06** | *Reação à resina vegetal de mamona durante o processo de reparo em defeitos ósseos induzidos no corpo da mandíbula* | 1999 | Artigo científico (*Rev. Odontol. UNESP*) | Reparo ósseo mandibular com carga mineral ($CaCO_3$) | Pré-clínico (pequenos animais: ratos, $n=60$) | Citado em notas de rodapé de comunicação pessoal (1996, 1997) | [teixeira-ramalho-1999-mandibula-caco3.md](teixeira-ramalho-1999-mandibula-caco3.md) | em-revisao-documental |
-| **B07** | *Reação à resina vegetal de mamona sem carbonato de cálcio durante o processo de reparo em defeitos ósseos induzidos no corpo da mandíbula* | 1999 | Artigo científico (*Rev. Odontol. UNESP*) | Reparo ósseo mandibular sem carga mineral ($CaCO_3$ ausente) | Pré-clínico (pequenos animais: ratos, $n=40$) | Citado em nota de rodapé de comunicação pessoal (1997) | [teixeira-kuramae-ramalho-1999-mandibula-sem-caco3.md](teixeira-kuramae-ramalho-1999-mandibula-sem-caco3.md) | em-revisao-documental |
-| **B08** | *Utilização da poliuretana da mamona nas formas compacta e porosa no preenchimento de falha óssea: estudo experimental em cães* | 2002 | Artigo científico (*Rev. Bras. Ortop.*) | Ortopedia / Falhas corticais e metafisárias sob carga | Pré-clínico (grandes animais: cães, $n=42$) | Coautor formal (quarto autor; Resp. Setor Polímeros IQSC-USP) | [ignacio-et-al-2002-falha-ossea-caes.md](ignacio-et-al-2002-falha-ossea-caes.md) | em-revisao-documental |
-| **C01** | *Ricinus communis membrane for orbital reconstruction* | 2011 | Relato de casos clínicos (*BJORL*) | Cirurgia craniomaxilofacial / Assoalho e parede orbitária | Clínico humano (relato de 2 casos clínicos) | Ausente nominalmente (`CHIERICE_NOT_PRESENT=YES`) | [gurgel-et-al-2011-orbital-reconstruction.md](gurgel-et-al-2011-orbital-reconstruction.md) | em-revisao-documental |
+| **A01** | *Caracterização química, térmica e mecânica de poliuretanas elastoméricas baseadas em materiais oleoquímicos* | 1992 | Dissertação de Mestrado (IFQSC-USP, 125 p.) | Matriz elastomérica pura | In Vitro / Físico-química | Orientador acadêmico e Presidente da banca examinadora | [araujo-1992-pu-oleoquimicos.md](araujo-1992-pu-oleoquimicos.md) | homologado-documentalmente |
+| **A05** | *“FIO LIFTING BIOLÓGICO” (fio serrilhado de poliuretana do óleo de mamona) Avaliação de sua biocompatibilidade e eficácia no rejuvenescimento facial* | 2005 | Dissertação de Mestrado (Interunidades EESC/FMRP/IQSC-USP, 92 p.) | Sustentação dérmica / Rejuvenescimento facial | Pré-clínico animal (camundongos, $n=15$) e Clínico humano (série aberta, $n=15$) | Orientador acadêmico | [dontos-2005-fio-lifting-biologico.md](dontos-2005-fio-lifting-biologico.md) | homologado-documentalmente |
+| **A06** | *Implante de Resina Poliuretana Vegetal em Cranioplastia - Estudo Experimental em Coelhos* | 2003 | Artigo científico (*Rev. Soc. Bras. Cir. Plást.*) | Cranioplastia / Reparação craniana | Pré-clínico (pequenos animais: coelhos, $n=31$) | Ausente nominalmente (`CHIERICE_NOT_PRESENT=YES`; fornecimento USP São Carlos) | [frascino-braile-2003-cranioplastia.md](frascino-braile-2003-cranioplastia.md) | homologado-documentalmente |
+| **A07** | *ESTUDOS DE FENÔMENOS DE OSTEOGÊNESE EM IMPLANTES DE POLÍMERO VEGETAL* | 2011 | Tese de Doutorado (IQSC-USP / FORP-USP, 58 p.) | Osteogênese / Implante intramedular | Pré-clínico (pequenos animais: coelhos, $n=44$) | Orientador acadêmico principal | [saran-2011-osteogenese.md](saran-2011-osteogenese.md) | homologado-documentalmente |
+| **A08** | *Castor oil polymer induces bone formation with high matrix metalloproteinase-2 expression* | 2014 | Artigo científico (*J. Biomed. Mater. Res. Part A*) | Biomineralização / Reparo ósseo e perfil MMP-2/MMP-9 | Pré-clínico (pequenos animais: coelhos, $n=44$) | Coautor formal (segundo autor) | [saran-et-al-2014-mmp2.md](saran-et-al-2014-mmp2.md) | homologado-documentalmente |
+| **A09** | *Biocompatibilidade do polímero da mamona comparada ao implante de titânio para corações artificiais. Estudo experimental em cobaias* | 2012 | Artigo científico (*Rev. Bras. Cir. Cardiovasc.*) | Assistência circulatória mecânica / Carcaça de coração artificial | Pré-clínico (pequenos animais: cobaias, $n=32$, pareado com titânio) | Citado exclusivamente em referência bibliográfica (Ref. 10) | [kubrusly-et-al-2012-coracoes-artificiais.md](kubrusly-et-al-2012-coracoes-artificiais.md) | homologado-documentalmente |
+| **A10** | *510(k) Premarket Notification K091382: Kryptonite Bone Cement* | 2009 | Documento regulatório oficial (FDA 510(k), CDRH) | Cranioplastia / Cimento ósseo cranial | Regulatório pré-mercado Classe II (EUA) | Ausente nominalmente (`CHIERICE_NOT_PRESENT=YES`) | [fda-k091382-kryptonite.md](fda-k091382-kryptonite.md) | homologado-documentalmente |
+| **A12** | *US Patent 8,338,498 B2: Polymeric bone defect filler* | 2012 | Patente de Invenção (USPTO) | Preenchimento de falhas ósseas sem suporte de carga | Propriedade industrial / Formulação tripartite com grânulos pré-curados | Ausente nominalmente (`CHIERICE_NOT_PRESENT=YES`) | [patente-us-8338498-kryptonite.md](patente-us-8338498-kryptonite.md) | homologado-documentalmente |
+| **B06** | *Reação à resina vegetal de mamona durante o processo de reparo em defeitos ósseos induzidos no corpo da mandíbula* | 1999 | Artigo científico (*Rev. Odontol. UNESP*) | Reparo ósseo mandibular com carga mineral ($CaCO_3$) | Pré-clínico (pequenos animais: ratos, $n=60$) | Citado em notas de rodapé de comunicação pessoal (1996, 1997) | [teixeira-ramalho-1999-mandibula-caco3.md](teixeira-ramalho-1999-mandibula-caco3.md) | homologado-documentalmente |
+| **B07** | *Reação à resina vegetal de mamona sem carbonato de cálcio durante o processo de reparo em defeitos ósseos induzidos no corpo da mandíbula* | 1999 | Artigo científico (*Rev. Odontol. UNESP*) | Reparo ósseo mandibular sem carga mineral ($CaCO_3$ ausente) | Pré-clínico (pequenos animais: ratos, $n=40$) | Citado em nota de rodapé de comunicação pessoal (1997) | [teixeira-kuramae-ramalho-1999-mandibula-sem-caco3.md](teixeira-kuramae-ramalho-1999-mandibula-sem-caco3.md) | homologado-documentalmente |
+| **B08** | *Utilização da poliuretana da mamona nas formas compacta e porosa no preenchimento de falha óssea: estudo experimental em cães* | 2002 | Artigo científico (*Rev. Bras. Ortop.*) | Ortopedia / Falhas corticais e metafisárias sob carga | Pré-clínico (grandes animais: cães, $n=42$) | Coautor formal (quarto autor; Resp. Setor Polímeros IQSC-USP) | [ignacio-et-al-2002-falha-ossea-caes.md](ignacio-et-al-2002-falha-ossea-caes.md) | homologado-documentalmente |
+| **C01** | *Ricinus communis membrane for orbital reconstruction* | 2011 | Relato de casos clínicos (*BJORL*) | Cirurgia craniomaxilofacial / Assoalho e parede orbitária | Clínico humano (relato de 2 casos clínicos) | Ausente nominalmente (`CHIERICE_NOT_PRESENT=YES`) | [gurgel-et-al-2011-orbital-reconstruction.md](gurgel-et-al-2011-orbital-reconstruction.md) | homologado-documentalmente |
 
 ### 1.3. Documentos de Corroboração Institucional (Sem Ficha Própria)
 
@@ -89,6 +89,17 @@ Os estudos desta seção fundamentam a síntese crítica dos **Cadernos de Revis
 - [Resina PU de mamona na construção civil — Silva (1996, histórico)](silva-1996-resina-pu-mamona-construcao.md)
 - [PU de mamona com partículas de bambu — Marinho et al. (2013)](marinho-pu-mamona-bambu-polimeros.md)
 - [Propriedades elétrica, dielétrica e piezoelétrica de PU de mamona — Costa (2022)](costa-2022-propriedades-eletricas-pu-mamona.md)
+- [Compósito de baixa densidade de PU de óleo de mamona e carvão de bambu — Chen & Tai (2018)](chen-tai-2018-castor-oil-polyurethane-bamboo-charcoal.md)
+- [Compósitos de espuma de poliuretano reforçada com fibra de bambu — Mohd Radzi Ali et al. (2026)](mohd-radzi-ali-et-al-2026-bamboo-fibre-polyurethane-foam.md)
+- [Painéis de partículas de *Bambusa vulgaris* com PU de óleo de rícino — José & Beraldo (2010)](jose-beraldo-2010-bambusa-vulgaris-pu-ricino.md)
+- [Painéis sanduíche de alumínio e anéis de *Bambusa tuldoides* com PU de mamona sob umidade — Napolitano et al. (2024)](napolitano-2024-paineis-sanduiche-bambu-pu-mamona-umidade.md)
+- [Bambu laminado colado (*Dendrocalamus asper*) com PVA e PU de mamona — Nabizadeh (2025)](usp-2025-bambu-laminado-colado-pu-mamona.md)
+- [Revestimentos de cera de abelha e PU de mamona na durabilidade e cor de OSB — Lopes Júnior et al. (2026)](ciencia-florestal-2026-revestimento-pu-mamona-osb.md)
+- [Painéis de partículas de bambu *Dendrocalamus giganteus* e lâminas com PU de mamona — Zaia et al. (2015)](zaia-et-al-2015-paineis-particulas-bambu-pu-mamona.md)
+- [Painéis de partículas de *Pinus* tratado com CCB e PU de mamona — Bertolini (2011)](bertolini-2011-paineis-pinus-ccb-pu-mamona.md)
+- [Painéis de partículas de *Pinus* tratado com CCA e PU de mamona — Bertolini et al. (2014)](bertolini-et-al-2014-paineis-pinus-cca-pu-mamona.md)
+- [A Revolução Verde da Mamona — Cangemi, Santos & Claro Neto (2010)](cangemi-santos-claro-neto-2010-revolucao-verde-mamona.md)
+- [Síntese de poliuretanos modificados por óleo de mamona para materiais energéticos — Rocha et al. (2013)](rocha-et-al-2013-pu-mamona-materiais-energeticos.md)
 
 ### 2.3. Documentação técnica e comercial
 
@@ -115,16 +126,21 @@ Documento da agenda de pesquisa do autor, agora dentro desta gaveta (ato do sobe
 
 - [Tese autoral — espuma expansiva de PU vegetal dentro do colmo natural de bambu, com feixe de ripas ou taliscas (16/12/2026)](TESE_AUTORAL_ESPUMA_NO_COLMO_20261216.md)
 
-A lacuna correspondente é a **L5** do [mapa de lacunas](mapa-de-lacunas.md); a referência mais próxima é [Wei et al. (2022)](wei-et-al-2022-tubos-bambu-espuma-pu.md), que usou tubo reconstituído com epóxi e espuma petroquímica — não colmo natural, não espuma vegetal. É hipótese, não resultado.
+A lacuna correspondente é a **L5** do [mapa de lacunas](mapa-de-lacunas.md); a referência mais próxima é [Wei et al. (2022)](wei-et-al-2022-tubos-bambu-espuma-pu.md), que usou tubo reconstituído com epóxi e espuma rígida de PU sem origem de poliol declarada — não colmo natural, nem evidência de espuma vegetal. É hipótese, não resultado.
 
 ---
 
 ## 4. Reprocessamento R4 do corpus herdado
 
-O corpus foi herdado da R1 e está em reprocessamento pela R4. O inventário verificado e a fila estão no mapa:
+O corpus herdado da R1 teve seu reprocessamento documental concluído em 29/12/2026, com registro integral da trajetória:
 
-- [Mapa de reprocessamento — 16/12/2026](MAPA_DE_REPROCESSAMENTO_PU_VEGETAL_20261216.md) — 42 arquivos `.md` (41 herdados + 1 tese), 36 fichas com PDF custodiado localmente (36 de 36), 1.981 páginas medidas; 21 fichas sem âncora de página, 0 de 36 com claims, 2 fichas homologadas sem claims, 1 PDF com padding e hash divergente; custódia no Drive pendente.
-- [Recorte medido (lista, não número)](RECORTE_PU_VEGETAL_R1.json) — um item por arquivo, com `sha256`, `bytes`, `tipo_documental`, `estado_documental` e o PDF custodiado correspondente.
+- [Mapa de reprocessamento — 16/12/2026](MAPA_DE_REPROCESSAMENTO_PU_VEGETAL_20261216.md) — diagnóstico inicial (42 arquivos `.md`, 36 fichas com PDF local, 21 sem âncora de página, 2 homologadas sem claims, custódia no Drive pendente naquela data).
+- [Recorte medido (lista, não número)](RECORTE_PU_VEGETAL_R1.json) — inventário inicial com `sha256`, `bytes`, `tipo_documental`, `estado_documental` e PDF correspondente.
+- [Custódia reconciliada — 24/12/2026](NOTA_CUSTODIA_RECONCILIADA_20261224.md) — confirmação por `rclone hashsum sha256` dos 36/36 PDFs no Google Drive pessoal.
+- [Custódia, varredura local, busca recente e fechamento R4 — 29/12/2026](CUSTODIA_RODADA_HOMOLOGACAO_20261229.md) — fechamento das 21 fichas sem âncora (36/36 ancoradas), correção das 2 fichas `homologado-documentalmente`, varredura local, busca OpenAlex 2024–2026, 7 novas fichas R4 e custódia verificada em `pu-vegetal-20261229/`.
+- [Reconciliação nominal de homologação documental — 29/12/2026](RECONCILIACAO_HOMOLOGACAO_PU_VEGETAL_20261229.md) — inventário nominal de todos os objetos da gaveta, estados documentais, cobertura de auditoria independente, encaminhamento interfrentes (Art. 11.9) e pendências residuais.
+- [Encaminhamento interfrentes Art. 11.9 para MAMONA-AGROENERGIA — 29/12/2026](ENCAMINHAMENTO_ART11_9_MAMONA_AGROENERGIA_20261229.md) — solicitação pontual de validação documental das séries econômicas e de comércio exterior da mamona, sem extrapolar `write_scope`.
+- [Pacote de Auditoria Externa (Sol) — 29/12/2026](PACOTE_AUDITORIA_SOL_PU_VEGETAL_20261229.md) — inventário determinístico dos 45 objetos citados (40 fichas científicas/acadêmicas + 5 não científicas) com SHA-256 das fichas e PDFs, caminhos `_privado/` e custódia no Google Drive pessoal, para auditoria exclusiva do Sol pelo ChatGPT.
 
 ---
 
@@ -143,9 +159,11 @@ Capítulo de contexto (16/12/2026): a planta e o óleo que dão origem a este PU
 
 ---
 
-## 6. Estado da arte em prosa (edição de leitura)
+## 6. Estado da arte em prosa (versão canônica única em Markdown)
 
-- [Poliuretano de óleo de mamona: o que a literatura mede, o que ela repete e o que ainda não sabe](LEITURA_estado-da-arte-pu-vegetal.md) — texto de leitor final, com o capítulo da mamona como apêndice; o HTML único está em [LEITURA_estado-da-arte-pu-vegetal.html](LEITURA_estado-da-arte-pu-vegetal.html).
+- **Fonte canônica única de leitura integral:** [Poliuretano de óleo de mamona: o que a literatura mede, o que ela repete e o que ainda não sabe](LEITURA_estado-da-arte-pu-vegetal.md) (`versao: 6`, `estado_documental: homologado-documentalmente`, unificada com saneamentos R3/R4 e bibliografia ABNT completa `[1]`–`[42]`; contabilizada separadamente dos 45 objetos-fonte).
+- **Espelho textual determinístico para compatibilidade de navegação (`mkdocs.yml`):** [estado-da-arte.md](estado-da-arte.md) (`versao: 6`, `estado_documental: homologado-documentalmente`, corpo idêntico byte a byte à versão canônica; não constitui versão concorrente).
+- **Artefatos HTML históricos (não atualizados nesta rodada):** `LEITURA_estado-da-arte-pu-vegetal.html` e `PACOTE_PU_VEGETAL_HTML.html` permanecem como registros históricos de geração anterior e **não representam** a versão canônica unificada em Markdown até futura integração autorizada.
 
 ---
 

@@ -110,7 +110,7 @@ Este mapa organiza sistematicamente **o que o Acervo não sabe ou o que a litera
 - **Fichas que evidenciam a lacuna:** [certificado-ul94-imperveg-2010](certificado-ul94-imperveg-2010.md); [ficha-tecnica-mamonex-rd70](ficha-tecnica-mamonex-rd70.md).
 
 ### L5 — Preenchimento de colmos naturais de bambu com espuma vegetal
-- **Descrição:** O estudo de [wei-et-al-2022-tubos-bambu-espuma-pu](wei-et-al-2022-tubos-bambu-espuma-pu.md) utilizou tubos reconstituídos com epóxi e espuma petroquímica, não colmos naturais com diafragmas nem espuma vegetal.
+- **Descrição:** O estudo de [wei-et-al-2022-tubos-bambu-espuma-pu](wei-et-al-2022-tubos-bambu-espuma-pu.md) utilizou tubos reconstituídos com epóxi e espuma rígida de PU sem origem de poliol declarada, não colmos naturais com diafragmas nem espuma vegetal demonstrada.
 - **Por que importa:** A hipótese de reforço interno de colmos naturais de bambu com resina expansiva vegetal (MAMONEX RD70) carece de validação experimental direta.
 - **Que evidência faltaria:** Ensaios de compressão axial em colmos naturais com nós preenchidos com espuma de PU de mamona, com medição de adesão e modos de falha.
 - **Fichas que evidenciam a lacuna:** [wei-et-al-2022-tubos-bambu-espuma-pu](wei-et-al-2022-tubos-bambu-espuma-pu.md); [ficha-tecnica-mamonex-rd70](ficha-tecnica-mamonex-rd70.md).

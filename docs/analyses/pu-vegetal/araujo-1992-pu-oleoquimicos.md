@@ -1,6 +1,6 @@
 ---
 tipo_documental: ficha-academica
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
 fonte_primaria: PDF integral conferido (125 páginas)
 historico: true
 titulo: "Caracterização química, térmica e mecânica de poliuretanas elastoméricas baseadas em materiais oleoquímicos"
@@ -32,6 +32,9 @@ palavras_chave:
   - propriedades mecânicas
 data_revisao: 2026-09-05
 responsavel_curadoria: Fabio Takwara
+homologacao_automatica: false
+homologado_por: "Fabio Takwara (ato soberano PR #571, issuecomment-8201315873, 2026-12-29)"
+parecer: "Editoria Geral / Sol (matriz 8194094587; B01-B03 PASS 8196793376 e 8201315873)"
 ---
 
 > **Síntese:** Dissertação de mestrado (IFQSC-USP, defesa em 05/05/1992) orientada por Gilberto Orivaldo Chierice, dedicada à caracterização físico-química de quatro tipos de elastômeros poliuretanos derivados de óleo de mamona. O trabalho realizou caracterização química, térmica e mecânica de materiais, sem ensaios biológicos, celulares, animais ou humanos. As formulações utilizaram uma blenda 1:1 de dois polióis (Poliol "A", sintetizado no laboratório, e Poliol "B"/Resitel 001) com prepolímero de óleo de mamona e TDI (15% de -NCO livre), variando as proporções de 1:1 a 1:4. O documento relata retrospectivamente que o laboratório iniciou em 1983 pesquisas de polióis para o setor de telecomunicações (Sistema Telebrás), gerando as resinas Resitel 001 e 002. A aplicação médica é registrada estritamente como perspectiva futura (cogitação de uso como biopolímero e material de implante). O documento não cita a empresa Poliquil, não cita depósitos de patentes e não realiza validação experimental de biocompatibilidade.

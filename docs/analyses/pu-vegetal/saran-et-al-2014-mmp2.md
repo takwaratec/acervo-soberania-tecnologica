@@ -18,12 +18,15 @@ volume_referencia: "PU-VEGETAL"
 identificador_lote: "A08"
 arquivo_fonte: "A08_Saran_etal_2014_MMP2.pdf"
 sha256_fonte: "f0737dba9a86ca3c75897f3e0d9e67ece173399aa74b7b8a27786be815876cfe"
-estado_documental: "em-revisao-documental"
+estado_documental: homologado-documentalmente
 data_extracao: "2026-09-05"
 extrator: "antigravity-auxiliar"
-revisor: "pendente-revisao-gpt"
+revisor: "Editoria Geral / Sol (PR #571, 2026-12-29)"
 homologador: "fabio-takwara"
 responsavel_curadoria: "Fabio Takwara"
+homologacao_automatica: false
+homologado_por: "Fabio Takwara (ato soberano PR #571, issuecomment-8201315873, 2026-12-29)"
+parecer: "Editoria Geral / Sol (matriz 8194094587; B01-B03 PASS 8196793376 e 8201315873)"
 ---
 
 # Castor oil polymer induces bone formation with high matrix metalloproteinase-2 expression (Saran et al., 2014)
@@ -141,7 +144,7 @@ Anestesia geral endovenosa com nembutal sódico (25 mg/kg) pela veia marginal da
 - **MMP-2 (Upregulation Significativa):**
   - O grupo com implante exibiu aumento estatisticamente significante de cerca de 20 pontos percentuais na porcentagem de osteócitos positivos para MMP-2 em relação ao período inicial pré-fresagem e ao grupo controle sem polímero ($p < 0,05$).
   - Esse patamar elevado manteve-se uniforme e estatisticamente estável aos 90, 120 e 150 dias pós-implantação ($p > 0,05$ entre os períodos experimentais).
-  - No grupo controle (apenas fresagem), a expressão de MMP-2 permaneceu inalterada e equivalente aos níveis basais em todos os períodos ($p > 0,05$).
+  - No grupo controle (apenas fresagem), a expressão de MMP-2 não apresentou diferença estatisticamente significativa em relação ao período inicial nos tempos avaliados ($p > 0,05$; ressalva-se que ausência de diferença significativa não demonstra equivalência formal nem invariabilidade absoluta).
 - **MMP-9 (Expressão Basal Inalterada):**
   - A porcentagem de células positivas para MMP-9 não apresentou diferença estatisticamente significante entre o grupo com polímero e o grupo controle de fresagem aos 90, 120 e 150 dias ($p > 0,05$).
   - A ausência de elevação de MMP-9 confirma histologicamente que a presença da poliuretana vegetal não desencadeou reabsorção osteoclástica agressiva nem resposta inflamatória lítica.
