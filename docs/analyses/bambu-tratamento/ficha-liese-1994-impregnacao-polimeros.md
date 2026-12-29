@@ -11,16 +11,16 @@ identificador: "sem-doi-registrado"
 paginas: "14 no PDF"
 estado_documental: em-revisao-documental
 homologacao_automatica: false
-versao: 1
-data_revisao: 2026-12-08
+versao: 2
+data_revisao: 2026-12-28
 responsavel_curadoria: Fabio F. Resck
 assistencia_documental: "agente de IA, sujeito a revisao humana"
 gaveta: bambu-tratamento
 frente: BAMBU-TRATAMENTO
-fonte_primaria: "FONTE.md = OCR integral de 14 paginas de PDF SEM camada de texto (tesseract 300 dpi, psm 3, idioma eng); o texto lido NAO e camada de texto do original, e nome proprio, numero, unidade e simbolo podem estar corrompidos pelo OCR"
+fonte_primaria: "FONTE.md = OCR integral de 14 paginas de PDF SEM camada de texto (tesseract 300 dpi, psm 3, idioma eng); o texto lido NAO e camada de texto do original, e nome proprio, numero, unidade e simbolo podem estar corrompidos pelo OCR; conferencia visual pontual realizada em 2026-12-28 nas paginas 1-3 do PDF (folio 44-45)"
 pacote_fonte_privado: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/liese-2009-anais/liese-1994-palestra-perkitny-bambu-rattan-impregnacao-polimeros.pdf"
 hash_sha256: "5eda503ce56df93a6cda64d22bfdd0229b561f760d74b2c3ffa09261f4878868"
-hash_verificado_em: "2026-12-08"
+hash_verificado_em: "2026-12-28"
 extracao: "/tmp/lote_tratamento/lote2/pacotes/liese-1994-perkitny-impregnacao-polimeros/FONTE.md"
 extracao_sha256: "f039e50416991e400eb790c33e1ad66efe76e20e5faadcfa35aafb26226682fd"
 declaracao_ia: "ficha produzida com assistencia de IA a partir de leitura integral da extracao da obra custodiada; conferencia humana pendente"
@@ -208,7 +208,18 @@ O que **não** se transfere: os números de mercado (20 milhões de varas, 250 m
 - **Falta o eixo quantitativo que o brief pede.** A obra não dá ganho de propriedade nem retenção. Isso não é omissão da ficha: é o que o documento é. Uma ficha que exibisse um percentual de aumento de resistência a partir desta fonte estaria inventando.
 - **Não há dados de custo em unidade monetária**, nem de toxidade ou resíduo além da menção qualitativa ao estireno e à resina fenólica. Nenhum valor de lixiviação, emissão ou classe de risco é declarado.
 - **Datação e paginação**: ano 1994 impresso no cabeçalho e a linha `Received in May 1994` (PDF p. 12, fólio 54); o fólio impresso corre de 44 (PDF p. 2) a 56 (PDF p. 14), com offset de +42; a página 1 não traz fólio.
-- Pendente: conferência humana contra o PDF e decisão editorial sobre publicar a ficha citando um texto OCR sem confronto visual das tabelas.
+- Pendente: conferência humana contra o PDF e decisão editorial sobre publicar a ficha citando um texto OCR sem confronto visual das tabelas e das páginas 4–14.
+
+## Conferência visual pontual — PDF p. 1–3 / fólio 44 (B01, 2026-12-28)
+
+Em 28 de dezembro de 2026, sob o despacho terminal B01 (`ALMANAKE_PASSIVO_AMBIENTAL_SANEAMENTO_DOCUMENTAL_TERMINAL_R4`, PR Web #37), foi realizada conferência visual direta sobre a imagem do PDF custodiado (14 páginas, SHA-256 conferido: `5eda503ce56df93a6cda64d22bfdd0229b561f760d74b2c3ffa09261f4878868`):
+
+- **Cabeçalho e metadados (PDF p. 1, fólio não impresso):** confirmados `FOLIA FORESTALIA POLONICA`, `Seria B, zeszyt 25, 1994`, título `BIOLOGICAL ASPECTS OF BAMBOO AND RATTAN FOR QUALITY IMPROVEMENT BY POLYMER IMPREGNATION*`, autor `Walter Liese`, `Chair of Wood Biology, University Hamburg, Germany`, e nota de rodapé de palestra em `April 11, 1994` (`Agricultural University of Poznań`).
+- **Âncora verificada (PDF p. 2, fólio 44, 3º parágrafo):** confirmada literalmente, sem erro de OCR, a passagem:
+  > "Due to the increasing environmental concern about the use of toxicants for the protection of timber and bamboo and the awareness about the safe disposal of treated residues all possibilities for nontoxic treatments are to be considered."
+- **Contexto imediato (PDF p. 2, fólio 44, 2º–3º parágrafos):** Liese observa que bambu e rotim têm baixa resistência natural à deterioração biológica por não formarem cerne (*"heartwood"*), razão pela qual a preservação química costuma ser vista como única saída; em seguida, posiciona a impregnação por polímeros sob a motivação ambiental acima.
+- **Resultado e delimitação:** a passagem confirma que Liese (1994) relaciona a busca por tratamentos não tóxicos à crescente preocupação ambiental com tóxicos (*toxicants*) na proteção de madeira e bambu e à consciência sobre a destinação segura de resíduos tratados (*safe disposal of treated residues*). O texto **não** mede impactos de destinação, **não** estabelece primazia histórica absoluta e **não** apresenta resultados experimentais de eficácia ou imobilização.
+- **Estado da ficha preservado:** esta leitura pontual cobriu apenas PDF pp. 1–3 (fólios 44–45) e **não** substitui a conferência integral da Tabela 1, das figuras 1–13 nem das páginas 4–14; portanto, a ficha inteira permanece em `em-revisao-documental`, sem declaração de homologação integral.
 
 ## Autoria, assistência e responsabilidade
 
