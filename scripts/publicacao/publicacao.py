@@ -525,8 +525,8 @@ def _orcid_works_doi(base_orcid: str, orcid: str) -> list[str]:
 
 
 def _orcid_resumo(base_orcid: str, orcid: str) -> dict:
-    _, p = http_json(None, "GET", f"{base_orcid.rstrip('/')}/{orcid}/person", timeout=30)
-    _, w = http_json(None, "GET", f"{base_orcid.rstrip('/')}/{orcid}/works", timeout=30)
+    _, p = http_get_com_retry(None, f"{base_orcid.rstrip('/')}/{orcid}/person", timeout=30)
+    _, w = http_get_com_retry(None, f"{base_orcid.rstrip('/')}/{orcid}/works", timeout=30)
     works = 0
     for g in (w.get("group") or []):
         works += len(g.get("work-summary") or [])

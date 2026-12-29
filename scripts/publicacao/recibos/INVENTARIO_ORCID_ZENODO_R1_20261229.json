@@ -2,10 +2,10 @@
  "schema": "TAKWARATEC_PUBLICACAO_R1",
  "acao": "INVENTARIO_ORCID_ZENODO",
  "objeto": "ORCID-ZENODO-R1",
- "gerado_utc": "2026-12-29T05:20:21Z",
+ "gerado_utc": "2026-12-29T05:24:46Z",
  "resultado": {
   "schema": "TAKWARATEC_PUBLICACAO_R1",
-  "gerado_utc": "2026-12-29T05:20:21Z",
+  "gerado_utc": "2026-12-29T05:24:46Z",
   "orcids": {
    "0000-0001-8815-3885": {
     "orcid": "0000-0001-8815-3885",

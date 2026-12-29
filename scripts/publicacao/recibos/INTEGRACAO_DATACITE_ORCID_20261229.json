@@ -2,9 +2,9 @@
  "schema": "TAKWARATEC_PUBLICACAO_R1",
  "acao": "INTEGRACAO_DATACITE_ORCID",
  "objeto": "0000-0001-8815-3885",
- "gerado_utc": "2026-12-29T05:21:40Z",
+ "gerado_utc": "2026-12-29T05:25:27Z",
  "resultado": {
-  "gerado_utc": "2026-12-29T05:21:40Z",
+  "gerado_utc": "2026-12-29T05:25:27Z",
   "orcids": {
    "0000-0001-8815-3885": {
     "orcid": "0000-0001-8815-3885",
