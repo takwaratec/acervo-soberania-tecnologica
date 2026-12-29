@@ -8,7 +8,7 @@ autores:
 ano: 2010
 veiculo: "Química Nova na Escola, v. 32, n. 1, pp. 3–8, fev. 2010"
 doi: "ausente na fonte primária (periódico ISSN 0104-8899 / e-ISSN 2175-2699)"
-estado_documental: homologado-documentalmente
+estado_documental: em-revisao-documental
 frente_referencia: PU-VEGETAL
 fonte_primaria: "PDF integral de 6 páginas (pp. 3–8 da revista, texto nativo extraído com PyMuPDF); recuperado da varredura local e custodiado no Google Drive"
 pacote_fonte_privado: "_privado/fontes-documentais/pu-vegetal-2026-12-29/cangemi-santos-claro-neto-2010-revolucao-verde-mamona.pdf"

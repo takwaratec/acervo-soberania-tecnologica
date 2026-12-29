@@ -15,7 +15,7 @@ volume_referencia: "PU-VEGETAL"
 identificador_lote: "B08"
 arquivo_fonte: "B08_Ignacio_Mazzer_Barbieri_Chierice_2002_caes.pdf"
 sha256_fonte: "0fa131035317c963903660a75c26e5b2e4c05eb38efe3b235520fefc1db2ec23"
-estado_documental: homologado-documentalmente
+estado_documental: em-revisao-documental
 data_extracao: "2026-09-05"
 extrator: "antigravity-auxiliar"
 revisor: "pendente-revisao-gpt"

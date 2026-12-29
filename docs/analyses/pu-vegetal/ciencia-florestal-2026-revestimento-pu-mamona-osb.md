@@ -12,7 +12,7 @@ ano: 2026
 veiculo: "Ciência Florestal, Santa Maria, v. 36, e88003, pp. 1–19, 2026"
 doi: "10.5902/1980509888003"
 licenca: "CC BY 4.0 (declarada na p. 1)"
-estado_documental: homologado-documentalmente
+estado_documental: em-revisao-documental
 frente_referencia: PU-VEGETAL
 fonte_primaria: "PDF integral de 19 páginas (texto nativo extraído com PyMuPDF); custodiado localmente e no Google Drive"
 pacote_fonte_privado: "_privado/fontes-documentais/pu-vegetal-2026-12-29/ciencia-florestal-2026-beeswax-castor-pu-osb-durability.pdf"

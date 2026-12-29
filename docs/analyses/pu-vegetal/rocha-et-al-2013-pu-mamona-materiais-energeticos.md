@@ -10,7 +10,7 @@ autores:
 ano: 2013
 veiculo: "Química Nova, v. 36, n. 6, pp. 793–799, 2013"
 doi: "ausente no PDF custodiado (Química Nova v. 36, n. 6, 2013)"
-estado_documental: homologado-documentalmente
+estado_documental: em-revisao-documental
 frente_referencia: PU-VEGETAL
 fonte_primaria: "PDF integral de 7 páginas (pp. 793–799 da revista, texto nativo extraído com PyMuPDF); custodiado na extração mamona-20261216"
 pacote_fonte_privado: "_privado/governanca-operacional/extracoes/pu-vegetal/mamona-20261216/rocha-2013-quimicanova-pu-mamona-energeticos.pdf"

@@ -13,7 +13,7 @@ volume_referencia: "PU-VEGETAL"
 identificador_lote: "A06"
 arquivo_fonte: "A06_Frascino_Braile_2003_cranioplastia.pdf"
 sha256_fonte: "cbb347382370a2b13676e9ad1b23ec9cddf84795ac34a39884c3ae98f91147c1"
-estado_documental: homologado-documentalmente
+estado_documental: em-revisao-documental
 data_extracao: "2026-09-05"
 extrator: "antigravity-auxiliar"
 revisor: "pendente-revisao-gpt"

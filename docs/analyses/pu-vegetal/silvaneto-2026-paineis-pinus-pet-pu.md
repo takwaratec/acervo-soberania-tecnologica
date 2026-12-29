@@ -12,7 +12,7 @@ doi: "não declarado na fonte"
 identificador: "df08ef56-dc35-4771-94f7-2daebe0e1ee0 (Repositório Institucional UNESP)"
 endpoint_pdf: "https://repositorio.unesp.br/server/api/core/bitstreams/f577707a-988e-462f-9bca-2a299f490c2f/content"
 pagina_registro: "https://repositorio.unesp.br/entities/publication/df08ef56-dc35-4771-94f7-2daebe0e1ee0"
-estado_documental: homologado-documentalmente
+estado_documental: em-revisao-documental
 frente_referencia: PU-VEGETAL
 fonte_primaria: "PDF integral de 99 páginas (texto nativo extraído com PyMuPDF); SHA-256: 6fe8f1380ea450722f563c37060eca7346444467cdb1396411bbad71a60700f2; tabelas, estatísticas e micrografias conferidas contra o PDF"
 pacote_fonte_privado: "_privado/fontes-academicas/2026-silvaneto-paineis-pinus-pet-pu/original.pdf"

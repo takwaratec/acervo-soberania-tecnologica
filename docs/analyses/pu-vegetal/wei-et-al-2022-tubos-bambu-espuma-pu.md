@@ -11,7 +11,7 @@ ano: 2022
 veiculo: "Polymers 2022, 14(10), 2006"
 doi: "10.3390/polym14102006"
 licenca: "CC BY 4.0 (declarada na p. 1)"
-estado_documental: homologado-documentalmente
+estado_documental: em-revisao-documental
 frente_referencia: PU-VEGETAL
 fonte_primaria: "PDF integral de 18 páginas (texto nativo extraído com PyMuPDF); SHA-256: 5babdf623d4f93c0d2d6fa26743ff56f2e001d7c29c022258e624186199996d4; tabelas, equações e resultados conferidos contra o PDF"
 pacote_fonte_privado: "_privado/fontes-documentais/caderno-02-2026-07-20/wei-et-al-2022-foam-filled-bamboo/original.pdf"

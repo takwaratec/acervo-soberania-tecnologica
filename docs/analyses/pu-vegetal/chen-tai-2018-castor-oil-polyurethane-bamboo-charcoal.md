@@ -10,7 +10,7 @@ veiculo: "Polymers, v. 10, n. 10, art. 1100"
 doi: 10.3390/polym10101100
 source_url: https://doi.org/10.3390/polym10101100
 licenca: "CC BY 4.0 (declarada na p. 12)"
-estado_documental: homologado-documentalmente
+estado_documental: em-revisao-documental
 frente_referencia: PU-VEGETAL
 fonte_primaria: "PDF integral de 12 páginas lido diretamente com PyMuPDF 1.26.0; SHA-256 818ab95ff7248086645ccb7a68924e50e866080832c973004deaee59ef79a0ac"
 hash_sha256: 818ab95ff7248086645ccb7a68924e50e866080832c973004deaee59ef79a0ac

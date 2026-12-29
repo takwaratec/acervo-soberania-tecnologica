@@ -4,7 +4,7 @@ titulo: "MAMONEX® RD70 — resina expansiva rígida de poliuretano vegetal"
 entidade_responsavel: "IMPERVEG® Polímeros Indústria e Comércio Ltda - EPP (Aguaí – SP; rodapé gráfico da p. 1)"
 ano: "s.d."
 identificador_tecnico: "Produto MAMONEX® RD70; ficha comercial de 1 página sem data, número de revisão ou código de lote declarados"
-estado_documental: homologado-documentalmente
+estado_documental: em-revisao-documental
 frente_referencia: PU-VEGETAL
 fonte_primaria: "Ficha técnica comercial do fabricante em PDF (1 página, texto nativo extraído com PyMuPDF); SHA-256: 2f99c9079723f1f55faa326cb89ca79fc7ab92e06454d875d7bf778ea0ce3820"
 pacote_fonte_privado: "_privado/fontes-documentais/pu-vegetal-2026-07-14/produto-mamonex-rd70/original.pdf"

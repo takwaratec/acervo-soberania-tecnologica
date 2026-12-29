@@ -9,7 +9,7 @@ instituicao: "Universidade Estadual Paulista (UNESP) — Faculdade de Engenharia
 programa: "Programa de Pós-Graduação em Engenharia Civil (Especialidade: Estruturas)"
 identificador: "Dissertação de Mestrado — UNESP Ilha Solteira (sem DOI ou ISBN declarados no PDF)"
 doi: "não declarado na fonte"
-estado_documental: homologado-documentalmente
+estado_documental: em-revisao-documental
 frente_referencia: PU-VEGETAL
 fonte_primaria: "PDF integral de 107 páginas lido diretamente com PyMuPDF 1.26.0; SHA-256 76b1720a4a7379507f76ed5738c676b8178907e53b3fff0ec261fcebdc8aa637"
 hash_sha256: 76b1720a4a7379507f76ed5738c676b8178907e53b3fff0ec261fcebdc8aa637

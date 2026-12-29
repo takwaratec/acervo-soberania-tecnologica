@@ -8,7 +8,7 @@ ano: 2025
 instituicao: "Faculdade de Zootecnia e Engenharia de Alimentos (FZEA), Universidade de São Paulo (USP), Pirassununga-SP"
 tipo_trabalho: "Dissertação (Mestrado em Ciências — Engenharia e Ciência de Materiais)"
 doi: "10.11606/d.74.2025.tde-03092026-115157"
-estado_documental: homologado-documentalmente
+estado_documental: em-revisao-documental
 frente_referencia: PU-VEGETAL
 fonte_primaria: "PDF integral de 84 páginas (versão corrigida, texto nativo extraído com PyMuPDF); custodiado localmente e no Google Drive"
 pacote_fonte_privado: "_privado/fontes-documentais/pu-vegetal-2026-12-29/usp-2025-glued-laminated-bamboo-castor-pu.pdf"

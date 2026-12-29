@@ -1,6 +1,6 @@
 ---
 tipo_documental: ficha-academica
-estado_documental: homologado-documentalmente
+estado_documental: em-revisao-documental
 fonte_primaria: PDF integral conferido (125 páginas)
 historico: true
 titulo: "Caracterização química, térmica e mecânica de poliuretanas elastoméricas baseadas em materiais oleoquímicos"

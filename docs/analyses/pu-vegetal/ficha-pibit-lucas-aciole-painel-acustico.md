@@ -7,7 +7,7 @@ orientacao: "Correia, Ludmila de Araújo"
 ano: 2020
 veiculo: "Relatório final de pesquisa de Iniciação Científica — Centro Universitário de Brasília (UniCEUB)"
 identificador: "ausente na fonte (relatório institucional sem DOI, ISBN ou ISSN)"
-estado_documental: homologado-documentalmente
+estado_documental: em-revisao-documental
 frente_referencia: PU-VEGETAL
 fonte_primaria: "PDF integral de 83 páginas (texto nativo extraído com PyMuPDF); SHA-256: 2a231df80125c09ce94bb41263b626afc45b50165092c211f6faa23d10a86f45"
 pacote_fonte_privado: "_privado/fontes-documentais/reintegracao-2026-07-22/2020-pereira-painel-acustico/original.pdf"

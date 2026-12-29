@@ -7,7 +7,7 @@ orientacao: "Weber, Juliana Kloss"
 ano: 2015
 veiculo: "Trabalho de Conclusão de Curso (Bacharelado em Química Tecnológica com ênfase em Ambiental) — Universidade Tecnológica Federal do Paraná (UTFPR), Curitiba"
 identificador: "ausente na fonte (TCC institucional sem DOI, ISBN ou ISSN)"
-estado_documental: homologado-documentalmente
+estado_documental: em-revisao-documental
 frente_referencia: PU-VEGETAL
 fonte_primaria: "PDF integral de 55 páginas (texto nativo extraído com PyMuPDF); SHA-256: 44d8f681e3b76527bd2b4e15e6f19becfc3915e7f7628aecc3c4fa3227b5bc3e"
 pacote_fonte_privado: "_privado/fontes-academicas/fila-1-7/07-leithold-2015-biodegradacao/original.pdf"

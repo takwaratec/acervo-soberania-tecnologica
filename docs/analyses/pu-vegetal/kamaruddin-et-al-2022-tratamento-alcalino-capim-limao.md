@@ -12,7 +12,7 @@ ano: 2022
 veiculo: "Polymers, v. 14, n. 14, art. 2769"
 doi: 10.3390/polym14142769
 licenca: "CC BY 4.0 (declarada na p. 1)"
-estado_documental: homologado-documentalmente
+estado_documental: em-revisao-documental
 frente_referencia: PU-VEGETAL
 fonte_primaria: "PDF integral de 26 páginas (texto nativo extraído com PyMuPDF); SHA-256: 8ab9891582da7fd87b24bb8238f87aa30492dd5fae1246fcacf7bdf0fff9afb5"
 pacote_fonte_privado: "_privado/fontes-academicas/revisao-89/2022-kamaruddin-alkali-lemongrass-composite/original.pdf"

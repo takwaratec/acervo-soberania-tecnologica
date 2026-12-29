@@ -6,7 +6,7 @@ cliente: "Imperveg Comércio e Prestação de Serviços Ltda."
 ano: 2010
 identificador_tecnico: "Certificado LCP10-000227; OS 869/1193-0; amostra LCP100267"
 doi: "não se aplica (certificado de ensaio laboratorial)"
-estado_documental: homologado-documentalmente
+estado_documental: em-revisao-documental
 frente_referencia: PU-VEGETAL
 fonte_primaria: "PDF integral de 4 páginas lido diretamente com PyMuPDF 1.26.0; SHA-256 2b111ec7176c5ceb50479aeb301a0c55373140b636152f85469b051859b15526"
 hash_sha256: 2b111ec7176c5ceb50479aeb301a0c55373140b636152f85469b051859b15526

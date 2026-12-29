@@ -11,7 +11,7 @@ autores:
 ano: 2015
 veiculo: "BioResources, v. 10, n. 1, pp. 1424–1433, 2015"
 doi: "ausente no PDF custodiado (BioResources 10(1), 1424–1433, 2015)"
-estado_documental: homologado-documentalmente
+estado_documental: em-revisao-documental
 frente_referencia: PU-VEGETAL
 handoff_origem: "PR #480 (BAMBU-PASSIVO-AMBIENTAL -> PU-VEGETAL, fonte V03)"
 fonte_primaria: "PDF integral de 10 páginas (pp. 1424–1433 do periódico, texto nativo extraído com PyMuPDF); custodiado no pacote R4_20261224"

@@ -9,7 +9,7 @@ instituicao: "Universidade Estadual Paulista (UNESP), Faculdade de Engenharia de
 tipo: dissertacao
 doi: "não declarado na fonte"
 identificador: "dissertação de mestrado em Engenharia Civil (Área: Estruturas); sem DOI ou ISBN declarado no PDF"
-estado_documental: homologado-documentalmente
+estado_documental: em-revisao-documental
 frente_referencia: PU-VEGETAL
 fonte_primaria: "PDF integral de 78 páginas (numeração interna até p. 77; texto nativo extraído com PyMuPDF); SHA-256: 97f672c4fa435d758446d3ae700aa46f4ea65dfdae4098d83c4b58faa96ae9f0; tabelas e resultados conferidos contra o PDF"
 pacote_fonte_privado: "_privado/fontes-documentais/pu-vegetal-2026-07-14/2019-oliveira-paineis-eucalipto-couro/original.pdf"

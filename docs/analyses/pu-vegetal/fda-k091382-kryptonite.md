@@ -121,7 +121,7 @@ A advertência obriga a informar explicitamente em rotulagem (em negrito e próx
 ### Limitações
 
 #### Limitações Declaradas no Documento Regulatório
-1. **Restrição Mandatória de Carga Mecânica:** Ausência de avaliação clínica de propriedades mecânicas para suporte de carga, com veto formal da agência para aplicações vertebrais.
+1. **Advertência Obrigatória de Rotulagem sobre Carga Mecânica e Uso Vertebral:** Advertência histórica obrigatória (Seção 513(i)(1)(E), PDF p. 3) declarando que a segurança e a eficácia do dispositivo não foram estabelecidas para aumento do corpo vertebral (*Vertebral Body Augmentation*) e que suas propriedades mecânicas não foram avaliadas clinicamente e podem não ser adequadas para aplicações de suporte de carga — limite regulatório de rotulagem que não constitui proibição geral nem autorização de uso clínico.
 2. **Indicação Cirúrgica Estrita:** Indicação limitada a defeitos cranianos, com advertência sobre aplicações sujeitas a solicitações biomecânicas de sustentação esquelética.
 
 #### Limitações Curatoriais e Epistemológicas de Governança

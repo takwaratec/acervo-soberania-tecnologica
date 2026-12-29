@@ -11,7 +11,7 @@ programa: "Programa de Pós-Graduação em Ciência dos Materiais"
 identificador: "c2d2559b-9617-4164-84d7-9ddb807f2a8b (Repositório Institucional UNESP)"
 doi: "não declarado na fonte"
 issn: "não declarado na fonte"
-estado_documental: homologado-documentalmente
+estado_documental: em-revisao-documental
 frente_referencia: PU-VEGETAL
 fonte_primaria: "PDF integral de 88 páginas lido diretamente com PyMuPDF 1.26.0; SHA-256 f07a0f9411662a16ab806fd3a0bd5fdb7b7bb154cdee036beeb1edec12625ee4"
 hash_sha256: f07a0f9411662a16ab806fd3a0bd5fdb7b7bb154cdee036beeb1edec12625ee4

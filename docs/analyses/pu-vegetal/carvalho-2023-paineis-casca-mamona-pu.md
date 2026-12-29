@@ -9,7 +9,7 @@ instituicao: "Universidade de São Paulo (USP) — Escola Superior de Agricultur
 programa: "Programa de Pós-Graduação em Recursos Florestais (Opção: Tecnologia de Produtos Florestais)"
 identificador: "Dissertação de Mestrado — USP/ESALQ (sem DOI ou ISBN declarados no PDF)"
 doi: "não declarado na fonte"
-estado_documental: homologado-documentalmente
+estado_documental: em-revisao-documental
 frente_referencia: PU-VEGETAL
 fonte_primaria: "PDF integral de 74 páginas lido diretamente com PyMuPDF 1.26.0; SHA-256 4db1e8a5dbc8179bde64349f08a9f7e7bb6264967353e6a76cc50a5cedffef00"
 hash_sha256: 4db1e8a5dbc8179bde64349f08a9f7e7bb6264967353e6a76cc50a5cedffef00

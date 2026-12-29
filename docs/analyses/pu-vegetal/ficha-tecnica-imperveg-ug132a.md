@@ -4,7 +4,7 @@ titulo: "IMPERVEG® UG 132 A — resina impermeabilizante de poliuretano vegetal
 entidade_responsavel: "Imperveg Polímeros Indústria e Comércio Ltda."
 ano: "s.d."
 identificador_tecnico: "Produto IMPERVEG® UG 132 A; ficha comercial de 1 página sem data, número de revisão ou código de lote declarados"
-estado_documental: homologado-documentalmente
+estado_documental: em-revisao-documental
 frente_referencia: PU-VEGETAL
 fonte_primaria: "Ficha técnica comercial do fabricante em PDF (1 página, texto nativo extraído com PyMuPDF); SHA-256: a314a9fb6aa7bf78a738fe33aabc4cd613c805a4327917c677bc43fda30e3100"
 pacote_fonte_privado: "_privado/fontes-documentais/pu-vegetal-2026-07-14/produto-imperveg-ug132a/original.pdf"

@@ -15,7 +15,7 @@ volume_referencia: "PU-VEGETAL"
 identificador_lote: "A12"
 arquivo_fonte: "A12_US8338498_polymeric_bone_defect_filler.pdf"
 sha256_fonte: "ca611c4997313ccb6cd7f8d2f619ad2a5003772cc27e7442b5d06dc0059c1994"
-estado_documental: homologado-documentalmente
+estado_documental: em-revisao-documental
 data_extracao: "2026-09-05"
 extrator: "antigravity-auxiliar"
 revisor: "pendente-revisao-gpt"

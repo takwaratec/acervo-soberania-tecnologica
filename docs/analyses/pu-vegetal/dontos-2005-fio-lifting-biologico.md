@@ -14,7 +14,7 @@ volume_referencia: "PU-VEGETAL"
 identificador_lote: "A05"
 arquivo_fonte: "A05_Dontos_2005_fio_lifting_biologico.pdf"
 sha256_fonte: "41d82a0d32edbbc1800639c3a9b965a5bf15a0d7e93fb22026bab137ab13e667"
-estado_documental: homologado-documentalmente
+estado_documental: em-revisao-documental
 data_extracao: "2026-09-05"
 extrator: "antigravity-auxiliar"
 revisor: "pendente-revisao-gpt"

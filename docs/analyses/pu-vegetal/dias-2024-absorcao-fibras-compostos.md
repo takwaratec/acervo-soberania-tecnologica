@@ -9,7 +9,7 @@ instituicao: "Universidade de São Paulo (USP) — Faculdade de Arquitetura e Ur
 programa: "Programa de Pós-Graduação em Arquitetura e Urbanismo (Área: Tecnologia da Arquitetura)"
 identificador: "Tese de Doutorado — USP/FAU (sem DOI ou ISBN declarados no PDF)"
 doi: "não declarado na fonte"
-estado_documental: homologado-documentalmente
+estado_documental: em-revisao-documental
 frente_referencia: PU-VEGETAL
 fonte_primaria: "PDF integral de 145 páginas lido diretamente com PyMuPDF 1.26.0; SHA-256 99cac9854f9f14097e7ced37fdf78ac7c9fdb4e30a7c514543b5c716f1b77568"
 hash_sha256: 99cac9854f9f14097e7ced37fdf78ac7c9fdb4e30a7c514543b5c716f1b77568

@@ -1,6 +1,6 @@
 ---
 tipo_documental: ficha-academica
-estado_documental: homologado-documentalmente
+estado_documental: em-revisao-documental
 fonte_primaria: PDF integral conferido (175 páginas)
 historico: true
 titulo: "Contribuição ao estudo da utilização da resina poliuretana a base de óleo de mamona na construção civil"

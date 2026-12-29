@@ -9,7 +9,7 @@ autores:
 ano: 2014
 veiculo: "Revista Árvore, Viçosa-MG, v. 38, n. 2, pp. 339–346, 2014"
 doi: "ausente no PDF custodiado (Revista Árvore v. 38, n. 2, 2014)"
-estado_documental: homologado-documentalmente
+estado_documental: em-revisao-documental
 frente_referencia: PU-VEGETAL
 handoff_origem: "PR #480 (BAMBU-PASSIVO-AMBIENTAL -> PU-VEGETAL, fonte V02)"
 fonte_primaria: "PDF integral de 8 páginas (pp. 339–346 da revista, texto nativo extraído com PyMuPDF); custodiado no pacote R4_20261224"

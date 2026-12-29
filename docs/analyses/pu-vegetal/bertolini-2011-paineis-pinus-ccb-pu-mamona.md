@@ -8,7 +8,7 @@ ano: 2011
 instituicao: "Programa de Pós-Graduação Interunidades em Ciência e Engenharia de Materiais (EESC/IFSC/IQSC), Universidade de São Paulo (USP), São Carlos-SP"
 tipo_trabalho: "Dissertação (Mestrado em Ciência e Engenharia de Materiais)"
 doi: "ausente no PDF custodiado"
-estado_documental: homologado-documentalmente
+estado_documental: em-revisao-documental
 frente_referencia: PU-VEGETAL
 handoff_origem: "PR #480 (BAMBU-PASSIVO-AMBIENTAL -> PU-VEGETAL, fonte V01)"
 fonte_primaria: "PDF integral de 129 páginas (128 f. numeradas, texto nativo extraído com PyMuPDF); custodiado no pacote R4_20261224"
