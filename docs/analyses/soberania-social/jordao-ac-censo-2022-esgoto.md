@@ -1,6 +1,8 @@
 ---
 tipo_documental: ficha-academica
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
+homologacao_automatica: false
+homologado_por: "Fabio Takwara (ato soberano expresso em 2026-12-28)"
 gaveta: soberania-social
 frente: SOBERANIA-SOCIAL
 titulo: "Jordão (AC) no Censo 2022: esgotamento sanitário domicílio por domicílio, a partir dos agregados municipais do IBGE"
@@ -8,13 +10,13 @@ autoria: "curadoria do eixo, sobre planilha oficial do IBGE"
 ano: 2026
 veiculo: "recorte municipal dos agregados por município do Censo Demográfico 2022, variáveis V00309 a V00316"
 identificador: "IBGE, Censo 2022, agregados por município, características do domicílio parte 2"
-arquivo_caminho: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/madeira-bambu-politica-2026-12-06/ibge-censo2022-agregados-municipios-dom2.xlsx"
+arquivo_nome: "ibge-censo2022-agregados-municipios-dom2.xlsx"
 arquivo_sha256: "2777896ed11719ec681c0f4f95b6176b31f9d72f709477ed32fcd2adaeee0211"
 arquivo_paginas: 1
 ancoragem: "planilha"
 natureza_da_evidencia: "contagem oficial de domicilios por tipo de esgotamento, municipio de Jordao, Censo 2022"
 regime_de_custodia: "dado publico do IBGE; planilha em custodia privada do eixo"
-data_revisao: 2026-12-06
+data_revisao: 2026-12-28
 responsavel_curadoria: Fabio Takwara
 nota_de_ancora: "a ancora e a variavel da planilha (V00309 a V00316) e a linha do municipio 1200328, nao uma pagina; a planilha tem uma linha por municipio"
 ---
@@ -46,8 +48,9 @@ Rede geral mais fossa ligada à rede dá 66 domicílios, ou **3,4 por cento**. F
 banheiro, chega-se a 1.805 domicílios, ou **94,2 por cento** do total, em solução que não é coleta com
 afastamento adequado.
 
-O contraste com o país está medido na mesma base. No Brasil, 62,5 por cento da população era atendida por coleta
-de esgoto em 2022, e no Norte eram 22,8 por cento. Jordão está abaixo do piso regional por larga margem.
+Para referência, o Censo mede o Brasil e o Norte em população (62,5 por cento e 22,8 por cento da população com coleta
+de esgoto em 2022, IBGE 2024, p. 45), e não em domicílios. A base de Jordão aqui é de domicílios; os percentuais não
+são comparáveis diretamente e o contraste fica apenas como ordem de grandeza regional.
 
 ## 3. O que este recorte NÃO prova
 
@@ -64,13 +67,13 @@ pessoas em programa de transferência no município.
 
 ## 4. Por que este dado serve ao eixo
 
-Jordão é o ponto onde as três camadas do problema se encontram no mesmo lugar. A floresta pública ao redor é
-vendida em bolsa com prazo de 37 anos. O município tem rede de esgoto em 3,4 por cento dos domicílios. E a maior parte dos
-domicílios resolve o esgoto com buraco no chão.
+Jordão ilustra, no Acre, o déficit de esgotamento medido pelo Censo 2022 em municípios amazônicos: 3,4 por cento dos
+domicílios ligados à rede e a maior parte em fossa rudimentar ou sem banheiro.
 
-Isso não estabelece relação causal, e o texto não estabelece. O que se pode dizer é que o ativo que o Estado
-leiloou e o serviço que o Estado não prestou estão no mesmo território, e que não há, neste corpus, registro de que
-o retorno do primeiro tenha financiado o segundo. A ausência de registro não é prova de que não financiou.
+A Flona do Jatuarana, objeto de concessão leiloada na B3, fica em Apuí, no Amazonas, e não no município de Jordão. A
+associação que importa aqui é regional, entre concessões florestais amazônicas e déficit de saneamento na
+Amazônia, e não a de um mesmo território. Nada nesta ficha estabelece relação causal nem registra o destino de
+receitas de concessão.
 
 ## 5. Citação utilizável
 
@@ -78,4 +81,5 @@ o retorno do primeiro tenha financiado o segundo. A ausência de registro não �
   1200328);
 - rede mais fossa ligada à rede igual a 3,4 por cento (calculado das mesmas variáveis);
 - 94,2 por cento em solução precária (calculado das mesmas variáveis);
-- contraste com 62,5 por cento no país e 22,8 por cento no Norte (IBGE 2024, p. 45).
+- referência regional em população, não comparável diretamente a domicílios: 62,5 por cento no país e 22,8 por cento no
+  Norte (IBGE 2024, p. 45).

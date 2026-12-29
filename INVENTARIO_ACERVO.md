@@ -58,7 +58,7 @@
 
 ## Limites da contagem
 
-- Uma ficha só é considerada documentalmente homologada após conferência humana do PDF, da autoria, do identificador e das oito seções.
+- Uma ficha só é considerada documentalmente homologada após conferência humana do PDF, da autoria, do identificador ou da proveniência e da estrutura analítica R4 pertinente ao objeto.
 - A presença automática das seções 1–8 não atesta qualidade, fidelidade ou validade científica.
 - Índices, perfis, textos institucionais e estados da arte são documentos do acervo, mas não devem ser anunciados como fichas científicas.
 - PDFs privados, quarentena, extrações integrais e materiais ignorados pelo Git não entram nesta contagem pública.

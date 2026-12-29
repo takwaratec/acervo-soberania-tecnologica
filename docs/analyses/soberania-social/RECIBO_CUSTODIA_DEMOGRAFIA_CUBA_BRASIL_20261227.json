@@ -1,0 +1,56 @@
+{
+  "schema": "SOBERANIA-SOCIAL/RECIBO_CUSTODIA_DEMOGRAFIA_CUBA_BRASIL/1",
+  "frente": "SOBERANIA-SOCIAL",
+  "gaveta": "soberania-social",
+  "data": "2026-12-27",
+  "motivo": "custodia obrigatoria R4 para sustentar a camada comparativa demografica Cuba x Brasil no paragrafo de Machin Sosa et al. (2012) em ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V13.md",
+  "destino_canonico": "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/soberania-social-auditoria-20261205/pdf/",
+  "metodo": "download oficial local em /tmp, conferencia de texto/paginas com PyMuPDF, upload via rclone copy --checksum, readback de hash SHA-256 e Drive ID via rclone hashsum SHA256 e rclone lsjson, e remocao do temporario local apos readback positivo",
+  "arquivos": [
+    {
+      "obra": "IBGE (2023) — Censo Demografico 2022: Populacao e domicilios — primeiros resultados",
+      "arquivo": "ibge-censo-2022-populacao-e-domicilios-primeiros-resultados.pdf",
+      "url_origem": "https://biblioteca.ibge.gov.br/visualizacao/livros/liv102011.pdf",
+      "drive_id": "1DKTgovYU5BAW4eGhPlJUssAeuh_oZ8FT",
+      "bytes": 4451068,
+      "paginas_pdf": 75,
+      "sha256_local": "5a69cf122fb16c5fc954ffc2a7e1c071a1ea79bb9ddf5c21fa614b1c9d7a8b89",
+      "sha256_drive": "5a69cf122fb16c5fc954ffc2a7e1c071a1ea79bb9ddf5c21fa614b1c9d7a8b89",
+      "sha256_confere": true,
+      "paginas_conferidas": {
+        "p_impressa_30_pdf_35": "populacao recenseada 2022 = 203 062 512 habitantes",
+        "p_impressa_31_pdf_36_tabela_1": "01.08.2010 = 190 755 799; 01.08.2022 = 203 062 512",
+        "p_impressa_35_pdf_40_tabela_5": "Brasil 2010 = 190 755 799; Brasil 2022 = 203 062 512"
+      },
+      "numeros_conferidos": {
+        "brasil_2010": 190755799,
+        "brasil_2022": 203062512
+      }
+    },
+    {
+      "obra": "Naciones Unidas (2015) — CRPD/C/CUB/1 (Informe inicial de Cuba, 19 set. 2014), com resultados finais do Censo de Poblacion y Viviendas 2012 (ONEI)",
+      "arquivo": "onu-crpd-cuba-2015-censo-2012.pdf",
+      "url_origem": "https://digitallibrary.un.org/nanna/record/1315829/files/CRPD_C_CUB_1-ES.pdf?withWatermark=0&withMetadata=0&registerDownload=1&version=1",
+      "drive_id": "1cxu-ADbhXZFvgXkDIfxe28kVpUJRzES5",
+      "bytes": 564390,
+      "paginas_pdf": 60,
+      "sha256_local": "119bd4564bc75e1194b9acbe858079ab0eebdfdbfa1966a537bc26ee9854748f",
+      "sha256_drive": "119bd4564bc75e1194b9acbe858079ab0eebdfdbfa1966a537bc26ee9854748f",
+      "sha256_confere": true,
+      "paginas_conferidas": {
+        "p_impressa_5_pdf_5_par_9": "superficie 110.922 Km2",
+        "p_impressa_5_pdf_5_par_11": "11.167.325 habitantes segundo resultados finales del Censo de Poblacion y Viviendas efectuado en el ano 2012 por la Oficina Nacional de Estadisticas e Informacion; poblacion urbana 75,6%"
+      },
+      "numeros_conferidos": {
+        "cuba_2012": 11167325,
+        "cuba_area_km2": 110922,
+        "cuba_populacao_urbana_pct": 75.6
+      }
+    }
+  ],
+  "nota_de_origem": "O PDF direto do Informe Nacional no portal onei.gob.cu retornou HTTP 404 em 2026-12-27; utilizou-se o informe oficial da Republica de Cuba a ONU (CRPD/C/CUB/1, 2015), depositado na UN Digital Library, que reporta integralmente os resultados finais do Censo 2012 da ONEI.",
+  "o_que_esta_custodia_nao_prova": [
+    "equivalencia proporcional aritmetica e exercicio de escala demografica, nao projecao nem transposicao institucional",
+    "comparacao nao mede estruturas fundiarias nem politicas agrarias contemporaneas pos-2012"
+  ]
+}

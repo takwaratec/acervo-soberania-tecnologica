@@ -69,7 +69,7 @@ https://aspta.redelivre.org.br/files/2017/03/2-livro_METODO-DE-ANALISE-DE-AGROEC
 - extrair conceitos centrais;
 - registrar instrumentos de coleta e analise;
 - relacionar com bambu, biomassa e residuos apenas como aplicacao potencial;
-- nao afirmar validacao para tecnologias TTR.
+- nao afirmar validacao para proposta autoral ou tecnologia sem evidencia especifica da fonte.
 
 ---
 

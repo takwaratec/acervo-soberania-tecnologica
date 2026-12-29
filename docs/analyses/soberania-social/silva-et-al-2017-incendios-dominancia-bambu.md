@@ -1,6 +1,8 @@
 ---
 tipo_documental: ficha-academica
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
+homologacao_automatica: false
+homologado_por: "Fabio Takwara (ato soberano expresso em 2026-12-28)"
 gaveta: soberania-social
 frente: SOBERANIA-SOCIAL
 titulo: "Incêndios florestais como fator de mudança na dominância do bambu em florestas abertas no leste do Acre"
@@ -8,13 +10,13 @@ autoria: "Sonaira Souza da Silva; Paulo Mauricio Lima de Alencastro Graça; Izay
 ano: 2017
 veiculo: "XVIII Simpósio Brasileiro de Sensoriamento Remoto, Santos-SP, 28 a 31 de maio de 2017, p. 5605-5611, SBSR/INPE"
 identificador: "ISBN 978-85-17-00088-1"
-arquivo_caminho: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/sonaira-silva/2017-sbsr-incendios-dominancia-bambu.pdf"
+arquivo_nome: "2017-sbsr-incendios-dominancia-bambu.pdf"
 arquivo_sha256: "a53970f5b1bcdc2920662f54163bb22c2d9714b9ce47790cdad9ccc9dd762a39"
 arquivo_paginas: 8
 ancoragem: "pdf_bloco"
 natureza_da_evidencia: "artigo academico empirico de sensoriamento remoto e inventario florestal"
 regime_de_custodia: "acesso aberto em anais do SBSR; copia em custodia privada do eixo"
-data_revisao: 2026-12-06
+data_revisao: 2026-12-28
 responsavel_curadoria: Fabio Takwara
 ---
 # Incêndios florestais e dominância do bambu no leste do Acre

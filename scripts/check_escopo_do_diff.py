@@ -225,6 +225,7 @@ def escopo_do_registro(registro_dir, frente):
             reg = json.load(fh)
     except Exception as e:
         raise MedicaoFalhou(f"registro de '{frente}' ilegível: {e}")
+    repo_proprio = str(reg.get("repo") or "").strip().casefold()
     escopos = [_prefixo(e) for e in (reg.get("write_scope") or []) if isinstance(e, str) and e.strip()]
     if not escopos:
         raise MedicaoFalhou(f"frente '{frente}' não declara write_scope: sem gaveta não há escopo")
@@ -243,6 +244,9 @@ def escopo_do_registro(registro_dir, frente):
             with open(p, encoding="utf-8") as fh:
                 r = json.load(fh)
         except Exception:
+            continue
+        repo_outro = str(r.get("repo") or "").strip().casefold()
+        if repo_proprio and repo_outro and repo_proprio != repo_outro:
             continue
         # A13.3: frente que não disputa escopo não colide. `ABSORVIDA` tem write_scope vazio — e escopo
         # vazio "contém" tudo pela regra de prefixo, o que transformava toda absorvida num falso positivo
@@ -383,12 +387,15 @@ def main(argv=None):
     # A9.4 — o commit pode tocar o próprio registro; não pode reescrever os campos que decidem o
     # que ele mesmo pode escrever. Mede o registro da frente DECLARADA, que é o ataque real (P5):
     # a frente ampliando o próprio write_scope e levando outro caminho no mesmo diff.
+    escopo_antes = []
     if a.frente and registro_proprio:
         rel = registro_proprio.replace(os.sep, "/")
         if any(rel in it["paths"] for it in itens):
             try:
                 na_base = registro_na_base(base_sha, rel)
                 if na_base is not None:
+                    escopo_antes = [_prefixo(e) for e in (na_base.get("write_scope") or [])
+                                    if isinstance(e, str) and e.strip()]
                     # O QUE SERÁ COMMITADO, não o que está no disco. Em --staged o índice e a árvore de
                     # trabalho podem divergir, e ler o disco deixa passar exatamente a fuga: `git add` do
                     # registro ampliado, disco revertido ao original, commit leva a ampliação e o gate
@@ -479,6 +486,35 @@ def main(argv=None):
     except MedicaoFalhou as e:
         print(f"NAO_MEDIDO {e}")
         return 2
+
+    # A9.5 — o mantenedor pode publicar a cópia exata do registro canônico, inclusive uma emenda
+    # de write_scope. A9.4 continua recusando autorrevisão: a exceção só vale quando o diff contém
+    # exatamente o JSON da frente declarada e o MANIFESTO, e a prova de bytes acima passou.
+    paths_diff = {p.replace(os.sep, "/") for it in itens for p in it["paths"]}
+    mirror_paths = set()
+    if manifesto_rel in manifesto_concedido:
+        try:
+            mirror = json.loads(_bytes_da_arvore(manifesto_rel, a.staged).decode("utf-8"))
+            mirror_dir = os.path.dirname(manifesto_rel).replace(os.sep, "/")
+            mirror_paths = {f"{mirror_dir}/{nome}" for nome in (mirror.get("arquivos") or {})}
+        except (MedicaoFalhou, OSError, ValueError, AttributeError):
+            mirror_paths = set()
+    paths_fora_do_mirror_e_do_escopo_anterior = {
+        p for p in paths_diff
+        if p != manifesto_rel and p not in mirror_paths
+        and not any(dentro(p, [escopo]) for escopo in escopo_antes)
+    }
+    sync_registro_exato = (
+        bool(alteracao_do_registro)
+        and mantenedor == str(a.frente or "").strip().upper()
+        and toca_proprio
+        and manifesto_rel in manifesto_concedido
+        and not manifesto_ilegal
+        and registro_proprio.replace(os.sep, "/") in paths_diff
+        and not paths_fora_do_mirror_e_do_escopo_anterior
+    )
+    if sync_registro_exato:
+        alteracao_do_registro.clear()
 
     resultado = {
         "base": a.base, "base_sha": base_sha[:12], "ref": a.ref, "permitido": a.permitir,

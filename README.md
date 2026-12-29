@@ -63,18 +63,9 @@ O conteúdo público está em `docs/analyses/`:
 
 ## Método documental
 
-As fichas seguem um protocolo próprio de oito seções, com revisão humana, conferência da fonte integral e regras de rastreabilidade documental:
+As fichas seguem o Método R4 de Fichamento, com revisão humana, conferência da fonte integral e regras de rastreabilidade documental. A cobertura é adaptável à natureza da fonte e contempla, quando pertinente, identidade/proveniência, objeto, referencial, método, evidências, limites, curadoria e relações científicas. A antiga contagem de oito títulos permanece apenas como indicador histórico do inventário, não como requisito de redação.
 
-1. dados gerais;
-2. estrutura e organização;
-3. problema e perguntas;
-4. referencial;
-5. metodologia;
-6. achados;
-7. avaliação crítica;
-8. inserção no estado da arte.
-
-Uma ficha só pode ser homologada documentalmente quando a fonte integral foi conferida, a autoria e o identificador público foram verificados quando existentes — ou a proveniência acadêmica/técnica foi confirmada quando não há DOI, ISBN ou ISSN —, e as oito seções têm conteúdo substantivo. Consulte [`GOVERNANCA_DOCUMENTAL.md`](GOVERNANCA_DOCUMENTAL.md) e [`docs/metodologia.md`](docs/metodologia.md).
+Uma ficha só pode ser homologada documentalmente quando a fonte integral foi conferida, a autoria e o identificador público foram verificados quando existentes — ou a proveniência acadêmica/técnica foi confirmada quando não há DOI, ISBN ou ISSN —, e a estrutura analítica R4 adaptada ao objeto tem conteúdo substantivo. Consulte [`GOVERNANCA_DOCUMENTAL.md`](GOVERNANCA_DOCUMENTAL.md) e [`docs/metodologia.md`](docs/metodologia.md).
 
 ## Estados e níveis de evidência
 
