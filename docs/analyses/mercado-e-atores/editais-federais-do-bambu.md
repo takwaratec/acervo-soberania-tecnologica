@@ -1,6 +1,8 @@
 ---
 tipo_documental: instrumento-de-pesquisa
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
+homologacao_automatica: false
+homologado_por: "Fabio Takwara (ato soberano expresso em 2026-12-29, PR #574)"
 versao: 3
 titulo: "O dinheiro que já foi posto no bambu: os editais federais, a verba estadual do Acre e o que continua fora da vista"
 data_revisao: 2026-12-13

@@ -1,6 +1,8 @@
 ---
 tipo_documental: ficha-cientifica
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
+homologacao_automatica: false
+homologado_por: "Fabio Takwara (ato soberano expresso em 2026-12-29, PR #574)"
 fonte_primaria: "base bruta do Comex Stat (MDIC), arquivos anuais de exportação e importação 2020-2025 + NCM"
 identificador: "https://comexstat.mdic.gov.br/"
 proveniencia: "15 arquivos custodiados com sha256 em CUSTODIA_COMEX/REGISTRO_CUSTODIA.json; ~118 MB por ano de bruto; recorte por lista de 18 NCM de bambu"
@@ -86,8 +88,7 @@ mais em proporção (×3,44) e continua **88 vezes menor** que a importação em
 
 ## 7. Avaliação crítica e limitações
 
-**O que a base faz bem:** é oficial, anual, auditável e comparável — seis anos com os mesmos códigos. Mede **valor e peso**, o que permite a pergunta
-que o valor sozinho não permite: **a que preço por quilo**.
+**O que a base faz bem:** é oficial, anual e auditável ao longo de seis anos (2020–2025), com ampliação de 17 códigos ativos (2020–2022) para 18 (2023–2025) pela entrada no fluxo de `4418.91.00`. Mede **valor FOB e peso líquido**, permitindo calcular o preço médio por quilo de cada código e acompanhar a redução da razão importação/exportação (de 136:1 em 2020 para 87,7:1 em 2025), ainda que o desequilíbrio permaneça muito grande.
 
 **Limites que a ficha declara:**
 
@@ -96,17 +97,16 @@ que o valor sozinho não permite: **a que preço por quilo**.
 - **Preço por quilo agrega produtos heterogêneos** — comparar US$ 1,56/kg com US$ 3,80/kg compara pautas diferentes, não competitividade nem valor agregado do mesmo produto.
 - **Peso bruto e líquido não são a mesma coisa**: a base traz quilo líquido, e embalagem fica fora.
 - **Nada aqui diz quem importa** — não há importador na base pública.
-- **A série de 2025 cobre os 12 meses completos** (`CO_MES` 1 a 12 conferido por script em `IMP_2025.csv`).
+- **Cobertura temporal de 2025:** a conferência por script sobre `IMP_2025.csv` confirmou os 12 meses completos (`CO_MES` 1 a 12) para a importação; a cobertura mensal individual de `EXP_2025.csv` não foi reprocessada nesta rodada e fica declarada sem extrapolar além do verificado.
 
 ## 8. Inserção no estado da arte
 
 É a **segunda fonte primária do eixo** e a única em valor. Serve a quatro usos:
 
-1. **Medir o déficit** — US$ 41,9 milhões em 2025, o dobro de 2020.
-2. **Mostrar a composição** — o país compra obra acabada, não matéria-prima: **84,6%** do valor está em obras e artigos de mesa e cozinha (4421.91, 4419.19, 4419.11 e 4419.12).
-3. **Cruzar com a tese** — Lima (2019) mostra, pela Tabela 15 (p. 207), que a demanda é por atributo técnico **independente de origem**; esta base é a
-   tradução em valor disso.
-4. **Sustentar a pergunta de política**: se o produto entra pronto a US$ 1,56/kg e sai a US$ 3,80/kg, a leitura mais provável, e não a conclusão do recorte, é que o gargalo está na indústria e não no mercado.
+1. **Medir o déficit** — US$ 41,9 milhões em 2025 (mais que o dobro de 2020), mesmo com a razão importação/exportação caindo de 136:1 para 87,7:1.
+2. **Mostrar a composição** — predominam largamente bens transformados ou manufaturados (**96,2%** em 11 NCM, com destaque para os quatro códigos de obras e artigos de mesa/cozinha, que somam **84,6%**), frente a **3,8%** em matéria-prima ou insumo semiacabado (6 NCM), sem equiparar todo o recorte a produto acabado.
+3. **Cruzar com a tese** — Lima (2019, Tabela 15, p. 207) registra demanda por atributo técnico **independente de origem**; esta base traduz esse quadro em fluxos aduaneiros.
+4. **Sustentar a pergunta de política**: com a importação concentrada em manufaturados a US$ 1,56/kg e a exportação em pequena escala a US$ 3,80/kg, abre-se uma hipótese coerente sobre gargalos de capacidade industrial e logística — sem que o recorte aduaneiro prove causalidade ou meça o mercado interno.
 
 **O que ela não sustenta:** produção nacional, mercado interno, número de empregos, ou que todo bambu do país esteja contabilizado.
 

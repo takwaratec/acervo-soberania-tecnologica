@@ -1,6 +1,8 @@
 ---
 tipo_documental: instrumento-de-pesquisa
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
+homologacao_automatica: false
+homologado_por: "Fabio Takwara (ato soberano expresso em 2026-12-29, PR #574)"
 titulo: "Mapa de lacunas — mercado e atores do bambu"
 data_revisao: 2026-12-29
 responsavel_curadoria: Fabio Takwara

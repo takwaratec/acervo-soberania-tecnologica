@@ -1,6 +1,8 @@
 ---
 tipo_documental: instrumento-de-pesquisa
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
+homologacao_automatica: false
+homologado_por: "Fabio Takwara (ato soberano expresso em 2026-12-29, PR #574)"
 titulo: "Raio-x das entidades nacionais e estaduais de bambu: BambuSC, BambuBR, RBB, AproBambu/ABRAFIBRAS e Ebiobambu"
 data_revisao: 2026-12-29
 responsavel_curadoria: Fabio Takwara
@@ -54,7 +56,7 @@ de naturezas diferentes**, e o do registro público não corresponde ao que a p�
 
 | documento | BambuSC | BambuBR | RBB |
 |---|---|---|---|
-| **Estatuto** | **sim** — PDF de **8 páginas, 15.849 caracteres**, versão 2025 | **página existe**, conteúdo não extraído nesta rodada | **página existe**, conteúdo não extraído nesta rodada |
+| **Estatuto** | **sim** — PDF de **8 páginas, 15.849 caracteres**, versão 2025 | **página existe** (não extraída na rodada inicial de 13/12; texto integral de 18.835 caracteres lido posteriormente em [registro-publico-entidades-cnpj-cnae.md](registro-publico-entidades-cnpj-cnae.md)) | **página existe**, conteúdo não extraído nesta rodada |
 | **Dados no Mapa das OSC (IPEA)** | não consultado | **sim** — CNPJ 36.690.138/0001-07, sede Lucélia-SP, fundada em 2018, presidente **Juliana Cortez Barbosa** (desde 07/12/2021), **CNAE de pesquisa e desenvolvimento**, estatuto **"Não informado"** | não consultado |
 | **Regimento interno** | **sim** — PDF datado de 08/12/2020, disponível para download | não localizado | não localizado |
 | **Diretoria nomeada** | sim (seção Diretoria) | sim | **sim, com nomes e titulação** |
@@ -64,8 +66,7 @@ de naturezas diferentes**, e o do registro público não corresponde ao que a p�
 | **Publicações próprias** | **sim** — apostilas, cartilhas, livros, recomendações | não | **sim** — anais do SNB, Revista Bambu, dissertações e teses |
 | **Prestação de contas / atas** | **não publicada** | não publicada | não publicada |
 
-**Nenhuma das três publica atas de assembleia ou prestação de contas.** A BambuSC publica o **estatuto completo e o regimento interno**, que é o padrão
-de transparência mais alto dos três — e ainda assim **não publica o que decide**.
+**Não localizei, nas fontes consultadas nesta rodada**, atas de assembleia ou prestações de contas publicadas por nenhuma das três organizações. A BambuSC publica o **estatuto completo e o regimento interno**, que é o padrão de transparência documental mais alto entre as três — ainda assim, sem quadro social ou atas localizados nas páginas consultadas.
 
 ## 3. Alcance medido, número por número
 
@@ -110,9 +111,7 @@ página de Facebook da entidade.**
   madura, a outra é fraca";
 - **em produção científica**, a **RBB** lidera, e não é pouco: anais de seminário nacional, revista própria, teses.
 
-**E o dado que unifica as três:** **nenhuma publica número de associados, nenhuma publica atas, nenhuma publica contas.** As três se apresentam como
-representantes da cadeia e **nenhuma consegue provar quantos representa.** Isso é a mesma lacuna que a tese de Lima (2019) mediu por outro caminho:
-**informalidade e ausência de instrumento de aferição**.
+**E o dado comum nas fontes consultadas:** não foram localizados número de associados, atas de assembleia nem prestações de contas publicados por nenhuma das entidades analisadas. Elas se apresentam como representantes da cadeia, mas **não há, nos materiais consultados, dado verificável sobre quantos associados cada uma representa** — a mesma dificuldade de aferição encontrada por Lima (2019) por outro caminho.
 
 ## 6. O que falta, e é obtenível
 
@@ -139,7 +138,7 @@ nas redes sociais Instagram e Facebook"*. E a página inicial **linka perfis de 
 
 - **Instagram não foi medido**: os três perfis exigem login. **Não estimei por inferência.**
 - **LinkedIn não foi medido**: idem.
-- **Estatuto e regimento da BambuBR e da RBB não foram lidos** — as páginas existem e não foram abertas nesta rodada.
+- **Estatuto da BambuBR e da RBB:** na coleta inicial de 13/12/2026, ambas as páginas não haviam sido extraídas; posteriormente, o texto integral do estatuto da BambuBR foi lido e analisado em [registro-publico-entidades-cnpj-cnae.md](registro-publico-entidades-cnpj-cnae.md), permanecendo o da RBB não localizado.
 - **"Não localizado" significa isso** — não significa que não exista.
 - **Os números de seguidores são de uma leitura, num dia.** Rede social muda; a data vale tanto quanto o número.
 

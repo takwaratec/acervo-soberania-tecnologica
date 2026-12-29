@@ -1,6 +1,8 @@
 ---
 tipo_documental: ficha-cientifica
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
+homologacao_automatica: false
+homologado_por: "Fabio Takwara (ato soberano expresso em 2026-12-29, PR #574)"
 fonte_primaria: "notícia técnica (Remade/O Papel, 2005); pronunciamento no Senado Federal (2006); reportagem da Folha de S.Paulo (2008); Cadastro Nacional de CNPJ; monitoramento de recuperação judicial"
 identificador: "sem DOI; fontes listadas uma a uma na seção 1"
 proveniencia: "5 documentos de origem custodiados em 01-mercado-e-atores/externo/ (REMADE 2005, Senado 2006, Folha 2008, Movimento Economico 2025, BambuSC historia do bambu)"
@@ -68,7 +70,7 @@ frente: MERCADO-E-ATORES
 - **clientes** (McDonald's, Unilever, Natura, Nestlé);
 - **mercado externo** (20% a 30% da produção da Portela).
 
-**E fecharam.** O motivo declarado pela empresa em reportagem de 2008 é **logística**: custo de escoar produção e de trazer matéria-prima — trata-se de motivo atribuído pela própria empresa na imprensa, não de causa exclusiva demonstrada por auditoria contábil independente.
+**E fecharam.** O motivo declarado pela empresa em reportagem de 2008 especificamente para a operação maranhense (Itapagé) é **logística**: custo de escoar produção e de trazer matéria-prima — trata-se de motivo atribuído pela própria empresa na imprensa, não de causa exclusiva demonstrada por auditoria contábil independente.
 
 **E é o contraponto que o resto do corpus não tem.** Lima (2019) mede 222 iniciativas confirmadas, de micro e pequeno porte, com 6 pessoas em média e 18 de 22 sem financiamento. Este documento mostra que **havia indústria acima da microescala** — com a Itapagé já fechada desde dezembro de 2005 quando o campo de Lima foi feito (2014–2016), enquanto a Cepasa (PE) ainda operava até comunicar encerramento temporário em **2017**. Além disso, conforme a ficha incremental [bioenergia-industrial-bambu-mato-grosso-fs.md](bioenergia-industrial-bambu-mato-grosso-fs.md), uma frente industrial contemporânea de biomassa cativa em Mato Grosso reintroduz escala privada fora do setor de celulose.
 

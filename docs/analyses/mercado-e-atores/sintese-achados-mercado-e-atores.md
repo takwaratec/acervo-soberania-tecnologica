@@ -1,6 +1,8 @@
 ---
 tipo_documental: sintese-critica
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
+homologacao_automatica: false
+homologado_por: "Fabio Takwara (ato soberano expresso em 2026-12-29, PR #574)"
 titulo: "Mercado e atores do bambu: os achados do eixo, em uma leitura"
 data_revisao: 2026-12-29
 responsavel_curadoria: Fabio Takwara
@@ -24,9 +26,9 @@ consegue provar que representa.** A síntese abaixo não repete método: diz o q
 
 **Itapagé (Coelho Neto-MA, 1973)** e **Portela/Cepasa (Jaboatão dos Guararapes-PE, 1971)** tinham **capacidades declaradas em notícia técnica de 2005** que somavam **12,5 mil toneladas por mês** de papel e celulose de fibra de bambu (não produção anual medida), com **25 a 30 mil hectares** de *Bambusa vulgaris* reportados em 2008, **clientes multinacionais** (McDonald's, Unilever, Natura, Nestlé) e **20 a 30% da produção da Portela exportada**.
 
-**Fecharam** — a do Maranhão em **dezembro de 2005**, a de Pernambuco com comunicado de encerramento em **2017** — e **as duas estão em recuperação judicial**. O motivo declarado pela empresa em reportagem de 2008 foi **"alto custo de escoamento da produção e de trazer a matéria-prima até a fábrica"** (motivo atribuído pela empresa na imprensa, não causa exclusiva demonstrada). Em sentido complementar, a ficha incremental [bioenergia-industrial-bambu-mato-grosso-fs.md](bioenergia-industrial-bambu-mato-grosso-fs.md) registra uma frente contemporânea de biomassa cativa em Mato Grosso (~13 mil ha anunciados pela FS para caldeiras de etanol de milho, fora do recorte do Comex Stat).
+**Fecharam** — a do Maranhão em **dezembro de 2005**, a de Pernambuco com comunicado de encerramento em **2017** — e **as duas estão em recuperação judicial**. O motivo declarado pela empresa em reportagem de 2008 especificamente para a operação maranhense foi **"alto custo de escoamento da produção e de trazer a matéria-prima até a fábrica"** (motivo atribuído pela empresa na imprensa, não causa exclusiva demonstrada). Como pista atribuída mantida em revisão documental (não prova homologada), ver também [bioenergia-industrial-bambu-mato-grosso-fs.md](bioenergia-industrial-bambu-mato-grosso-fs.md).
 
-**Cronologia precisa com Lima (2019):** quando o levantamento nacional foi a campo (**2014–2016**), a Itapagé (MA) já estava fechada há cerca de uma década, mas a Cepasa (PE) ainda operava (só comunicou encerramento em 2017). O campo registrou **222 iniciativas confirmadas, menos de cem produtivas, 6 pessoas em média, 38% de base comunitária e 18 de 22 sem nenhum financiamento** (Lima 2019, p. 90–95, 195–201).
+**Cronologia precisa com Lima (2019):** quando o levantamento nacional foi a campo (**2014–2016**), a Itapagé (MA) já estava fechada há cerca de uma década, mas a Cepasa (PE) ainda operava (só comunicou encerramento em 2017). O campo registrou **222 iniciativas confirmadas** (98 produtivas, 124 de PD&I; 189 no Brasil; média de 6 pessoas; ~38% de base comunitária no setor produtivo) e, no recorte das **22 iniciativas entrevistadas**, **18 relataram não ter acessado financiamento, incentivo ou subsídio** (Lima 2019, p. 90–95, 195–201) — achado sobre o grupo entrevistado que não comprova inexistência de financiamento produtivo em todo o país.
 
 ## 3. As entidades existem, são cinco, e nenhuma prova quantos representa
 
@@ -49,17 +51,18 @@ bambu, nem de estrutura, nem de muda.** Quem planta cai em madeira; quem constr�
 
 **Consequência técnica:** **não existe número oficial de empresas de bambu no Brasil.** Os **3.021 estabelecimentos ativos** no CNAE misto funcionam como **limite superior dentro daquele código específico** — e não como piso nem teto da cadeia inteira, pois agrupa bambu, vime, palha e cortiça e deixa de fora quem se cadastra em silvicultura ou construção civil.
 
-## 5. O gargalo que duas fontes independentes apontam
+## 5. O gargalo apontado nas fontes consultadas
 
-- **Lima (2019, p. 233):** a Lei 12.484/2011 tem *"pouca ou nenhuma influência … devido a falta da regulamentação"*;
-- **relatório interno de 2025:** *"a lei ainda aguarda regulamentação mais de uma década depois"*;
-- **Folha (2008) e o relatório de 2025, independentes:** **logística de colheita e transporte** como o gargalo.
+- **Lima (2019, p. 233):** percepção registrada em campo de que a Lei 12.484/2011 teve *"pouca ou nenhuma influência … devido a falta da regulamentação"*;
+- **Folha de S.Paulo (04/09/2008):** motivo atribuído pela empresa ao fechamento da fábrica maranhense — custo de escoamento da produção e de transporte da matéria-prima.
 
-**Duas travas, não uma: a regulação que não desce e a logística que não fecha.** Nenhuma das duas é técnica, e as duas dependem de decisão pública, ainda que o corpus não meça o efeito de nenhuma delas.
+*(Nota: o relatório interno de prospecção de 2025, `ecossistema-do-bambu-relatorio-takwara-2025.md`, permanece em revisão documental e não é usado aqui como medição independente.)*
+
+**Duas restrições recorrentes nas fontes homologadas: ausência de regulamentação percebida em campo e gargalo logístico declarado na operação maranhense**, sem que o corpus meça econometricamente o peso causal de cada uma.
 
 ## 6. O que a gaveta prova, o que ela mede e o que ela não sabe
 
-**PROVADO por documento oficial ou primário:** as duas fábricas existiram e encerraram atividades (com registro de recuperação judicial); **quatro CNPJs localizados** (ABRAFIBRAS, BambuSC, BambuBR e Ebiobambu — pois a RBB não tem CNPJ localizado); o CNAE único de produção; o preço por quilo do comércio; os estatutos da BambuSC e da BambuBR; o déficit ano a ano (2020–2025, 12 meses completos em 2025).
+**PROVADO por documento oficial ou primário:** as duas fábricas existiram e encerraram atividades (com registro de recuperação judicial); **quatro CNPJs localizados** (ABRAFIBRAS, BambuSC, BambuBR e Ebiobambu — pois a RBB não tem CNPJ localizado); o CNAE único de produção (`1629-3/02`); os fluxos e preços médios por quilo do comércio exterior (2020–2025, com 12 meses completos conferidos em `IMP_2025.csv`); os estatutos da BambuSC e da BambuBR; o déficit ano a ano.
 
 **MEDIDO com fonte declarada, e a fonte é de segunda mão:** os seguidores (leitura de rede social num dia); as cifras de 2019 (tese); as capacidades das
 fábricas (notícia de 2005); os 25-30 mil hectares (reportagem de 2008).
@@ -69,12 +72,11 @@ existem; quantos empregos a cadeia gera hoje; e quem importa o bambu que entra.
 
 ## 7. O que isso significa para quem vai decidir
 
-**O mercado existe e está sendo atendido de fora.** Um país que importa **US$ 42 milhões** em produto acabado de bambu e exporta **meio milhão** importa produto acabado em valor 87,7 vezes maior que o valor exportado, sem que a base permita afirmar consumo final interno. As fontes do eixo apontam **custo de produção e logística** como restrição, e a base de comércio não mede nenhuma das duas.
+**O fluxo de importação existe e é crescente.** O Brasil importou **US$ 42,4 milhões** em itens de bambu em 2025 e exportou **US$ 483 mil** (razão que caiu de 136:1 em 2020 para 87,7:1 em 2025, mantendo desequilíbrio muito grande), sem que a base aduaneira permita afirmar o tamanho do consumo final interno nem a capacidade produtiva instalada.
 
-**A representação é frágil e mensurável.** Cinco entidades, **três naturezas jurídicas diferentes**, **nenhuma com quadro social público** e a maior
-delas com **3.700 seguidores**. Para uma política nacional, isso significa que **não há interlocutor com mandato provado** — e a ausência de mandato verificável coexiste com o atraso regulatório, sem que o corpus demonstre que ela o causou.
+**A representação carece de dados verificáveis.** Cinco organizações mapeadas, **três CNAEs distintos entre as registradas**, **sem quadro social publicado localizado nas fontes consultadas** e alcance modesto em redes. Para uma política nacional, isso significa que **não há interlocutor com mandato demonstrado nas fontes abertas**.
 
-**E a escala industrial já foi operada na celulose (com capacidade declarada em 2005 de 12,5 mil t/mês somadas no Nordeste) e hoje reaparece em bioenergia cativa em Mato Grosso.** As duas restrições mais recorrentes registradas nas fontes são regulamentação e logística.
+**E a escala industrial já foi operada na celulose** (capacidades declaradas em notícia de 2005 de 12,5 mil t/mês somadas no Nordeste, não produção anual medida). Pistas recentes sobre bioenergia cativa em Mato Grosso e destino fundiário de terras no Maranhão permanecem em revisão documental como perspectivas abertas.
 
 ## 8. O que fica como perguntas, para o próximo passo
 

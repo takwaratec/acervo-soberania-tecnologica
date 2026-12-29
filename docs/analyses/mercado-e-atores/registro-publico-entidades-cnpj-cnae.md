@@ -1,6 +1,8 @@
 ---
 tipo_documental: instrumento-de-pesquisa
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
+homologacao_automatica: false
+homologado_por: "Fabio Takwara (ato soberano expresso em 2026-12-29, PR #574)"
 titulo: "Registro público das entidades de bambu: CNPJ, CNAE e onde o estatuto está de fato"
 data_revisao: 2026-12-29
 responsavel_curadoria: Fabio Takwara
@@ -122,8 +124,7 @@ home. **Quatro é o que ela mostra; não é o quadro social.**
 
 ## 7. O que este documento resolve e o que fica aberto
 
-**Resolve:** onde o estatuto está de fato (site, não IPEA); que existe **um único CNAE** com bambu na produção; que **não existe CNAE de plantio**; que a
-BambuBR **tem obrigação estatutária de publicar balanço e ele não aparece nos materiais consultados desta gaveta**; e que a **RBB não tem CNPJ localizado**.
+**Resolve:** onde o estatuto está de fato (site, não IPEA); que existe **um único CNAE** com bambu na produção (`1629-3/02`); que **não existe CNAE de plantio**; que o art. 14 do estatuto da BambuBR exige **aprovação anual de balanço e contas em assembleia ordinária**, sem que atas ou demonstrativos tenham sido localizados nas fontes consultadas (o que não prova obrigação estatutária de publicação online nem descumprimento interno); e que a **RBB não tem CNPJ localizado**.
 
 **Fica aberto, com o motivo:** número de associados de cada entidade (**NÃO DIVULGADO**, por decisão de não formular pedido); CNPJ da RBB (**NÃO ENCONTRADO** — não é
 *inexistente*);

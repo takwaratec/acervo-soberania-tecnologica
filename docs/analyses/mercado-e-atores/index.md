@@ -1,6 +1,8 @@
 ---
 tipo_documental: indice
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
+homologacao_automatica: false
+homologado_por: "Fabio Takwara (ato soberano expresso em 2026-12-29, PR #574)"
 titulo: "Mercado e atores — bambu no Brasil"
 data_revisao: 2026-12-29
 responsavel_curadoria: Fabio Takwara
@@ -66,6 +68,7 @@ nativo — e não mede regulamentação — isso é o eixo da política.
 - [Fomento público, crédito rural e instância setorial (2024–2026)](fomento-credito-rural-camara-setorial-2024-2026.md) · `instrumento-de-pesquisa`
 - [Pacote de auditoria externa GPT Sol v2](PACOTE_AUDITORIA_SOL_MERCADO_E_ATORES_v2.md) · `instrumento-de-pesquisa`
 - [Ata candidata de homologação documental nominal (29/12/2026)](ATA_CANDIDATA_HOMOLOGACAO_20261229.md) · `instrumento-de-pesquisa`
+- [**Ata de homologação documental (29/12/2026)**](ATA_DE_HOMOLOGACAO_20261229.md) · `instrumento-de-pesquisa`
 
 ## O número que resume a gaveta
 
