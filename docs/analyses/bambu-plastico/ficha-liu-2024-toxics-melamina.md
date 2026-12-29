@@ -16,12 +16,13 @@ instituicao: "Toxics (MDPI)"
 identificador: "doi:10.3390/toxics12020143"
 paginas: "15 no PDF"
 licenca: "CC BY 4.0 (declarada no PDF, p. 1)"
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
+homologado_por: "Fabio Takwara (ato soberano expresso — PR #546, 2026-12-27/2026-12-29)"
 homologacao_automatica: false
 versao: 1
-data_revisao: 2026-12-23
+data_revisao: 2026-12-29
 responsavel_curadoria: Fabio Takwara
-assistencia_documental: "agente de IA, sujeito a revisao humana"
+assistencia_documental: "agente de IA; conferência editorial e homologação documental soberana por Fabio Takwara (PR #546, 2026-12-27/2026-12-29)"
 gaveta: bambu-plastico
 frente: BAMBU-PLASTICO
 fonte_primaria: "PDF integral, 15 páginas com camada de texto (artigo de acesso aberto CC BY 4.0)"
@@ -29,7 +30,7 @@ fonte_url: "https://www.mdpi.com/2305-6304/12/2/143/pdf"
 pacote_fonte_privado: "_privado/fontes-documentais/bambu-plastico-20261223/liu-2024-toxics-12-143.pdf"
 hash_sha256: "90a7090605c861414fe46f874c5ece71277ec51c322c12a1afbf12dd2830cd4a"
 extracao: "_privado/fontes-documentais/bambu-plastico-20261223/_texto/liu-2024-toxics-12-143.txt"
-declaracao_ia: "ficha produzida com assistencia de IA a partir da leitura da extração (15 páginas); conferencia humana pendente"
+declaracao_ia: "ficha produzida com assistencia de IA a partir da leitura da extração (15 páginas); homologada documentalmente por ato soberano expresso de Fabio Takwara (PR #546, 2026-12-27/2026-12-29)"
 ---
 
 # Liu et al. (2024): migração de melamina de louça de melamina, bambu e palha de trigo na China

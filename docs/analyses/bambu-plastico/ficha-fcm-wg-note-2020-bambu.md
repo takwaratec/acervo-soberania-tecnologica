@@ -10,12 +10,13 @@ veiculo: "Nota de discussão do grupo de peritos, Bruxelas, 23 de junho de 2020 
 instituicao: "Comissão Europeia, DG SANTE"
 identificador: "url:https://food.ec.europa.eu/system/files/2021-06/cs_fcm_meeting-ind_20200623_en.pdf"
 paginas: "4 no PDF"
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
+homologado_por: "Fabio Takwara (ato soberano expresso — PR #546, 2026-12-27/2026-12-29)"
 homologacao_automatica: false
 versao: 1
-data_revisao: 2026-12-23
+data_revisao: 2026-12-29
 responsavel_curadoria: Fabio Takwara
-assistencia_documental: "agente de IA, sujeito a revisao humana"
+assistencia_documental: "agente de IA; conferência editorial e homologação documental soberana por Fabio Takwara (PR #546, 2026-12-27/2026-12-29)"
 gaveta: bambu-plastico
 frente: BAMBU-PLASTICO
 fonte_primaria: "PDF integral, 4 páginas com camada de texto"
@@ -23,7 +24,7 @@ fonte_url: "https://food.ec.europa.eu/system/files/2021-06/cs_fcm_meeting-ind_20
 pacote_fonte_privado: "_privado/fontes-documentais/bambu-plastico-20261223/fcm-wg-note-20200623.pdf"
 hash_sha256: "0f6e09fc4b9d7da02995b2a287bd21187780101bf22fb9264010b99be5fc841c"
 extracao: "_privado/fontes-documentais/bambu-plastico-20261223/_texto/fcm-wg-note-20200623.txt"
-declaracao_ia: "ficha produzida com assistencia de IA a partir da leitura da extração; conferencia humana pendente"
+declaracao_ia: "ficha produzida com assistencia de IA a partir da leitura da extração; homologada documentalmente por ato soberano expresso de Fabio Takwara (PR #546, 2026-12-27/2026-12-29)"
 ---
 
 # Grupo de Peritos FCM da UE (2020): «não existe base legal»

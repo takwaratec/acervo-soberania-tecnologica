@@ -1,12 +1,12 @@
 {
   "schema": "TAKWARATEC_R4_REGISTRO_CONFERENCIA_INCREMENTAL_R1",
   "frente": "BAMBU-PLASTICO",
-  "estado": "r4_reconciliado_com_19_fichas_submetidas_gb_pendente_e_auditoria_residual_pendente",
-  "data": "2026-12-26",
+  "estado": "r4_reconciliado_com_19_fichas_homologadas_individualmente_e_gb_18580_pendente",
+  "data": "2026-12-29",
   "base_remota": "a3767222982f2c15862d8ef91c405b5a65e825d6",
   "merge_commit": "dc193f8330f3c741ec6e29ccab1427fa84af8c30",
-  "decisao_soberana": "homologacao_da_sintese_r3_aprovada_e_incorporada_a_main",
-  "head_avaliado": "0608782d96421a5d6059fd923676b6fa19a977b7",
+  "decisao_soberana": "homologacao_da_sintese_r3_aprovada_pr540_e_homologacao_individual_19_fichas_aprovada_pr546",
+  "head_avaliado": "e808d2b1b5744a06dc3956965bf085c8a4e7f9a9",
   "linhas_reconciliadas": [
     "PR #493",
     "PR #539"
@@ -39,22 +39,21 @@
   ],
   "ressalva_instrumental": "A conferência R4 mede fidelidade documental e suficiência da síntese; não substitui auditoria independente, revisão humana ou homologação. A ressalva instrumental registrada nos PRs #534 e #535 permanece vigente.",
   "evidencia_conferencia_independente_incremental": {
-    "resultado": "PARTIAL",
+    "resultado": "PASS_NO_ESCOPO_VERIFICADO",
     "evidencias_localizadas": [
       "docs/analyses/bambu-plastico/auditoria_interna_teco/PARECER_TECO_R1.md",
+      "docs/analyses/bambu-plastico/NOTA_TECO_R1_ACATAMENTO.md",
       "docs/analyses/bambu-plastico/INSTRUMENTO_DE_AUDITORIA.md",
       "docs/analyses/bambu-plastico/AUDITORIA_SOL_BAMBU-PLASTICO_MANIFEST_R3_0bd8b7a7.json",
-      "docs/analyses/bambu-plastico/AUDITORIA_SOL_BAMBU-PLASTICO_HASHES_RESPONSE_R3_0bd8b7a7.json"
+      "docs/analyses/bambu-plastico/AUDITORIA_SOL_BAMBU-PLASTICO_HASHES_RESPONSE_R3_0bd8b7a7.json",
+      "docs/analyses/bambu-plastico/manifesto-custodia-nanocelulose-r1.json",
+      "docs/analyses/bambu-plastico/registro-conferencia-nanocelulose-r1.json",
+      "https://github.com/takwaratec/acervo-soberania-tecnologica/pull/546#issuecomment-8119009260",
+      "https://github.com/takwaratec/acervo-soberania-tecnologica/pull/546#issuecomment-8172614915"
     ],
-    "resultado_efetivo": "Teco R1 aprovou com ressalvas a camada anterior e declarou não cobrir as três fichas novas, a correlação nem o texto final. O pacote Sol R3 localizado é instrumento, manifesto e resposta de hashes; não há parecer independente incremental final para o estado da arte R3 após as alterações terminais.",
-    "pendencia_objetiva": "Parecer independente terminal sobre as 19 fichas submetidas, a equivalência Markdown/HTML, a bibliografia restaurada, o quadro comparativo e os trechos editoriais novos; Teco R1 e os manifestos Sol não cobrem esse escopo residual.",
-    "nao_repetido": true,
-    "escopo_residual": [
-      "19 fichas submetidas à decisão soberana",
-      "equivalência Markdown/HTML",
-      "bibliografia ABNT restaurada",
-      "quadro comparativo e agenda após as alterações"
-    ]
+    "resultado_efetivo": "Parecer terminal de regência em 2026-12-27 (HEAD e808d2b1b5744a06dc3956965bf085c8a4e7f9a9, #issuecomment-8119009260) emitiu PASS_NO_ESCOPO_REMOTO_VERIFICADO sobre os oito arquivos alterados, Liu et al. Tabela 3 (14/39, 1/43, 0/54 ensaios), 25 referências, equivalência 46 parágrafos/24 células e 19 fichas elegíveis, somado a Teco R1, manifestos/hashes Sol R3 (39 objetos, 34 fontes, 28 textos) e custódia/conferência R4 nanocelulose (5/5 fontes, 59/59 R3). Decisão soberana expressa em 2026-12-27 e GOAL terminal em 2026-12-29 (#issuecomment-8172614915) determinaram a homologação individual das 19 fichas e o merge do PR #546 sem repetir auditorias.",
+    "pendencia_objetiva": "Nenhuma pendência bloqueante para as 19 fichas elegíveis; limitações científicas e metodológicas de cada fonte preservadas integralmente. GB 18580-2025 permanece referência bibliográfica pendente de acesso integral, fora do denominador de 19.",
+    "nao_repetido": true
   },
   "unidades_incrementais": [
     {
@@ -157,9 +156,8 @@
     }
   ],
   "fichas_individuais": {
-    "decisao": "submeter_19_fichas_com_evidencia_integral_a_decisao_soberana",
+    "decisao": "19_fichas_homologadas_individualmente_por_ato_soberano_expresso",
     "homologacao_automatica": false,
-    "estado_documental_preservado": "em-revisao-documental",
     "regra": "19 fichas com evidência integral ou acesso documental suficiente seguem para decisão soberana individual; GB 18580-2025 permanece como referência bibliográfica pendente e não integra o denominador integral.",
     "fichas": [
       {
@@ -169,7 +167,8 @@
         "suficiencia": "PASS_COM_LIMITACAO",
         "evidencia": "Nota institucional; fixa não conformidade e comercialização no escopo espanhol; não é ensaio independente de todas as formulações.",
         "pendencia": "decisão humana sobre o alcance regulatório",
-        "decisao": "aguarda_decisao_soberana"
+        "decisao": "homologado_documentalmente_por_ato_soberano",
+        "ato_homologacao": "PR #546 (#issuecomment-8119009260 e #issuecomment-8172614915); ATA_DE_HOMOLOGACAO_20261229.md"
       },
       {
         "arquivo": "docs/analyses/bambu-plastico/ficha-anvisa-qa-materiais-contato-2020.md",
@@ -178,7 +177,8 @@
         "suficiencia": "PASS_COM_LIMITACAO",
         "evidencia": "Q76 e limites de contato com alimentos; documento orientativo, não autorização de bambu.",
         "pendencia": "decisão humana sobre uso como referência normativa",
-        "decisao": "aguarda_decisao_soberana"
+        "decisao": "homologado_documentalmente_por_ato_soberano",
+        "ato_homologacao": "PR #546 (#issuecomment-8119009260 e #issuecomment-8172614915); ATA_DE_HOMOLOGACAO_20261229.md"
       },
       {
         "arquivo": "docs/analyses/bambu-plastico/ficha-anvisa-rdc-56-2012.md",
@@ -187,7 +187,8 @@
         "suficiencia": "PASS_COM_LIMITACAO",
         "evidencia": "Lista positiva e limites de formaldeído/melamina com localizadores p. 13 e p. 18; não nomeia bambu.",
         "pendencia": "decisão humana sobre a interpretação do silêncio normativo",
-        "decisao": "aguarda_decisao_soberana"
+        "decisao": "homologado_documentalmente_por_ato_soberano",
+        "ato_homologacao": "PR #546 (#issuecomment-8119009260 e #issuecomment-8172614915); ATA_DE_HOMOLOGACAO_20261229.md"
       },
       {
         "arquivo": "docs/analyses/bambu-plastico/ficha-anvisa-rdc-589-2021.md",
@@ -196,7 +197,8 @@
         "suficiencia": "PASS_COM_LIMITACAO",
         "evidencia": "Texto oficial da alteração normativa capturado em HTML; escopo jurídico delimitado ao ato.",
         "pendencia": "conferência humana do enquadramento final",
-        "decisao": "aguarda_decisao_soberana"
+        "decisao": "homologado_documentalmente_por_ato_soberano",
+        "ato_homologacao": "PR #546 (#issuecomment-8119009260 e #issuecomment-8172614915); ATA_DE_HOMOLOGACAO_20261229.md"
       },
       {
         "arquivo": "docs/analyses/bambu-plastico/ficha-bfr-2026-faq-melamina-bambu.md",
@@ -205,7 +207,8 @@
         "suficiencia": "PASS_COM_LIMITACAO",
         "evidencia": "FAQ integral com resultados de Bamboo Ware, MFR e formaldeído; amostra e condições da fonte limitam extrapolação.",
         "pendencia": "decisão humana sobre suficiência para a síntese",
-        "decisao": "aguarda_decisao_soberana"
+        "decisao": "homologado_documentalmente_por_ato_soberano",
+        "ato_homologacao": "PR #546 (#issuecomment-8119009260 e #issuecomment-8172614915); ATA_DE_HOMOLOGACAO_20261229.md"
       },
       {
         "arquivo": "docs/analyses/bambu-plastico/ficha-borges-2018-papel-sackraft.md",
@@ -214,7 +217,8 @@
         "suficiencia": "PASS_COM_LIMITACAO",
         "evidencia": "Artigo integral; morfologia, composição, cozimento, rendimento e kappa recuperados; folha final não foi ensaiada.",
         "pendencia": "não há impedimento documental além da limitação experimental declarada",
-        "decisao": "aguarda_decisao_soberana"
+        "decisao": "homologado_documentalmente_por_ato_soberano",
+        "ato_homologacao": "PR #546 (#issuecomment-8119009260 e #issuecomment-8172614915); ATA_DE_HOMOLOGACAO_20261229.md"
       },
       {
         "arquivo": "docs/analyses/bambu-plastico/ficha-casalini-2023-embalagem-ativa-framboesa.md",
@@ -223,7 +227,8 @@
         "suficiencia": "PASS_COM_LIMITACAO",
         "evidencia": "Artigo integral, tabelas, controles e condições; matriz é NFC de eucalipto, não bambu; migração/toxicologia não medidas.",
         "pendencia": "decisão humana sobre transferência metodológica",
-        "decisao": "aguarda_decisao_soberana"
+        "decisao": "homologado_documentalmente_por_ato_soberano",
+        "ato_homologacao": "PR #546 (#issuecomment-8119009260 e #issuecomment-8172614915); ATA_DE_HOMOLOGACAO_20261229.md"
       },
       {
         "arquivo": "docs/analyses/bambu-plastico/ficha-ce-bamboozling-2022.md",
@@ -232,7 +237,8 @@
         "suficiencia": "PASS_COM_LIMITACAO",
         "evidencia": "Ação oficial e Q&A integral; 748/644/104/580 preservados com denominadores; não é avaliação de risco por produto.",
         "pendencia": "decisão humana sobre alcance comercial",
-        "decisao": "aguarda_decisao_soberana"
+        "decisao": "homologado_documentalmente_por_ato_soberano",
+        "ato_homologacao": "PR #546 (#issuecomment-8119009260 e #issuecomment-8172614915); ATA_DE_HOMOLOGACAO_20261229.md"
       },
       {
         "arquivo": "docs/analyses/bambu-plastico/ficha-comex-4ncm-2020-2025.md",
@@ -241,7 +247,8 @@
         "suficiencia": "PASS_COM_LIMITACAO",
         "evidencia": "Consulta API e quatro NCM preservadas; códigos não identificam composição material de cada item.",
         "pendencia": "decisão humana sobre uso como indicador de circulação",
-        "decisao": "aguarda_decisao_soberana"
+        "decisao": "homologado_documentalmente_por_ato_soberano",
+        "ato_homologacao": "PR #546 (#issuecomment-8119009260 e #issuecomment-8172614915); ATA_DE_HOMOLOGACAO_20261229.md"
       },
       {
         "arquivo": "docs/analyses/bambu-plastico/ficha-efsa-2019-fcm96.md",
@@ -250,7 +257,8 @@
         "suficiencia": "PASS_COM_LIMITACAO",
         "evidencia": "Texto integral XML acessível; critérios e conclusões recuperados, sem paginação impressa na cópia.",
         "pendencia": "localizadores devem permanecer por seção/XML, não por página inventada",
-        "decisao": "aguarda_decisao_soberana"
+        "decisao": "homologado_documentalmente_por_ato_soberano",
+        "ato_homologacao": "PR #546 (#issuecomment-8119009260 e #issuecomment-8172614915); ATA_DE_HOMOLOGACAO_20261229.md"
       },
       {
         "arquivo": "docs/analyses/bambu-plastico/ficha-fcm-wg-note-2020-bambu.md",
@@ -259,7 +267,8 @@
         "suficiencia": "PASS_COM_LIMITACAO",
         "evidencia": "Nota integral do grupo FCM; fixa a posição regulatória no escopo da reunião, não demonstra toxicidade de cada produto.",
         "pendencia": "decisão humana sobre alcance normativo",
-        "decisao": "aguarda_decisao_soberana"
+        "decisao": "homologado_documentalmente_por_ato_soberano",
+        "ato_homologacao": "PR #546 (#issuecomment-8119009260 e #issuecomment-8172614915); ATA_DE_HOMOLOGACAO_20261229.md"
       },
       {
         "arquivo": "docs/analyses/bambu-plastico/ficha-fsa-uk-2024-bambu-plastico.md",
@@ -268,7 +277,8 @@
         "suficiencia": "PASS_COM_LIMITACAO",
         "evidencia": "Orientação oficial integral; descreve compósito, uso alimentar e alegações; não é ensaio experimental.",
         "pendencia": "decisão humana sobre peso como fonte institucional",
-        "decisao": "aguarda_decisao_soberana"
+        "decisao": "homologado_documentalmente_por_ato_soberano",
+        "ato_homologacao": "PR #546 (#issuecomment-8119009260 e #issuecomment-8172614915); ATA_DE_HOMOLOGACAO_20261229.md"
       },
       {
         "arquivo": "docs/analyses/bambu-plastico/ficha-gb-18580-2025.md",
@@ -286,7 +296,8 @@
         "suficiencia": "PASS_COM_LIMITACAO",
         "evidencia": "Resultados oficiais de laboratório: 3/20 e concentrações de formaldeído; condições detalhadas são as publicadas na página.",
         "pendencia": "decisão humana sobre suficiência do registro laboratorial",
-        "decisao": "aguarda_decisao_soberana"
+        "decisao": "homologado_documentalmente_por_ato_soberano",
+        "ato_homologacao": "PR #546 (#issuecomment-8119009260 e #issuecomment-8172614915); ATA_DE_HOMOLOGACAO_20261229.md"
       },
       {
         "arquivo": "docs/analyses/bambu-plastico/ficha-lin-2022-nanocelulose-residuo-broto.md",
@@ -295,7 +306,8 @@
         "suficiencia": "PASS_COM_LIMITACAO",
         "evidencia": "Artigo integral; rota, dimensões, potencial zeta, cristalinidade e retenções recuperados; alimento e escala não demonstrados.",
         "pendencia": "decisão humana sobre aplicação em embalagem",
-        "decisao": "aguarda_decisao_soberana"
+        "decisao": "homologado_documentalmente_por_ato_soberano",
+        "ato_homologacao": "PR #546 (#issuecomment-8119009260 e #issuecomment-8172614915); ATA_DE_HOMOLOGACAO_20261229.md"
       },
       {
         "arquivo": "docs/analyses/bambu-plastico/ficha-liu-2024-toxics-melamina.md",
@@ -304,7 +316,8 @@
         "suficiencia": "PASS_COM_LIMITACAO",
         "evidencia": "Artigo integral; amostra de Xangai, condições e 35,90%/0,17 mg/dm² preservados; não permite extrapolação nacional.",
         "pendencia": "decisão humana sobre alcance externo da amostra",
-        "decisao": "aguarda_decisao_soberana"
+        "decisao": "homologado_documentalmente_por_ato_soberano",
+        "ato_homologacao": "PR #546 (#issuecomment-8119009260 e #issuecomment-8172614915); ATA_DE_HOMOLOGACAO_20261229.md"
       },
       {
         "arquivo": "docs/analyses/bambu-plastico/ficha-ue-2023-1442-revogacao-fcm96.md",
@@ -313,7 +326,8 @@
         "suficiencia": "PASS_COM_LIMITACAO",
         "evidencia": "Regulamento oficial e anexo recuperados; PDF em inglês não capturado, texto espanhol oficial preservado.",
         "pendencia": "decisão humana sobre forma de citação multilíngue",
-        "decisao": "aguarda_decisao_soberana"
+        "decisao": "homologado_documentalmente_por_ato_soberano",
+        "ato_homologacao": "PR #546 (#issuecomment-8119009260 e #issuecomment-8172614915); ATA_DE_HOMOLOGACAO_20261229.md"
       },
       {
         "arquivo": "docs/analyses/bambu-plastico/ficha-ue-2025-2240-transicao-fcm96.md",
@@ -322,7 +336,8 @@
         "suficiencia": "PASS_COM_LIMITACAO",
         "evidencia": "Medidas transitórias e datas recuperadas do PDF oficial; não cria autorização geral para bambu.",
         "pendencia": "decisão humana sobre atualização regulatória",
-        "decisao": "aguarda_decisao_soberana"
+        "decisao": "homologado_documentalmente_por_ato_soberano",
+        "ato_homologacao": "PR #546 (#issuecomment-8119009260 e #issuecomment-8172614915); ATA_DE_HOMOLOGACAO_20261229.md"
       },
       {
         "arquivo": "docs/analyses/bambu-plastico/ficha-zhang-2020-nanofibrilas-bambu.md",
@@ -331,7 +346,8 @@
         "suficiencia": "PASS_COM_LIMITACAO",
         "evidencia": "Artigo integral; separação de tecidos, ângulos de contato, diâmetros e tração recuperados; não mede barreira nem migração.",
         "pendencia": "decisão humana sobre suficiência para filmes",
-        "decisao": "aguarda_decisao_soberana"
+        "decisao": "homologado_documentalmente_por_ato_soberano",
+        "ato_homologacao": "PR #546 (#issuecomment-8119009260 e #issuecomment-8172614915); ATA_DE_HOMOLOGACAO_20261229.md"
       },
       {
         "arquivo": "docs/analyses/bambu-plastico/ficha-zhang-2024-lcnf-filmes.md",
@@ -340,17 +356,22 @@
         "suficiencia": "PASS_COM_LIMITACAO",
         "evidencia": "Artigo integral; ciclos, rendimentos, diâmetros, resistência e ensaio antimicrobiano recuperados; escala contínua não demonstrada.",
         "pendencia": "decisão humana sobre suficiência para embalagem",
-        "decisao": "aguarda_decisao_soberana"
+        "decisao": "homologado_documentalmente_por_ato_soberano",
+        "ato_homologacao": "PR #546 (#issuecomment-8119009260 e #issuecomment-8172614915); ATA_DE_HOMOLOGACAO_20261229.md"
       }
     ],
     "denominador_evidencias_integrais": 19,
-    "fonte_pendente": "docs/analyses/bambu-plastico/ficha-gb-18580-2025.md"
+    "fonte_pendente": "docs/analyses/bambu-plastico/ficha-gb-18580-2025.md",
+    "homologado_por": "Fabio Takwara (PR #546, 2026-12-27/2026-12-29)",
+    "estado_documental_19_elegiveis": "homologado-documentalmente",
+    "estado_documental_gb_18580": "em-revisao-documental"
   },
   "veredictos": {
-    "custodia": "reutilizada",
-    "fidelidade": "PARTIAL — parecer independente incremental específico não localizado",
-    "suficiencia": "PARTIAL — parecer independente incremental específico não localizado",
-    "homologacao": "19 fichas submetidas em bloco à decisão soberana; GB 18580-2025 preservada como referência pendente; nenhuma homologação automática"
+    "custodia": "reutilizada_e_verificada",
+    "fidelidade": "PASS_NO_ESCOPO_VERIFICADO (Teco R1 + Sol R3 + R4 nanocelulose + Parecer terminal de regência #issuecomment-8119009260)",
+    "suficiencia": "PASS_COM_LIMITACOES_PRESERVADAS",
+    "homologacao": "19/19 fichas elegíveis homologadas individualmente por ato soberano expresso de Fabio Takwara (PR #546, 2026-12-27/2026-12-29); GB 18580-2025 preservada como referência pendente (NAO_MEDIDO)"
   },
-  "nota": "A reconciliação editorial e os veredictos individuais não substituem parecer independente terminal nem decisão soberana. GB 18580-2025 permanece NAO_MEDIDO quanto ao corpo da norma."
+  "nota": "Homologação individual registrada por ato soberano expresso de Fabio Takwara (PR #546, #issuecomment-8119009260 e #issuecomment-8172614915), preservando integralmente as limitações científicas de cada ficha. GB 18580-2025 permanece NAO_MEDIDO quanto ao corpo da norma.",
+  "ata_homologacao": "docs/analyses/bambu-plastico/ATA_DE_HOMOLOGACAO_20261229.md"
 }

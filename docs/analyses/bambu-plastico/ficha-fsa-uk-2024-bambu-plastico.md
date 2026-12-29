@@ -10,12 +10,13 @@ veiculo: "FSA — blog oficial, 30 de julho de 2024"
 instituicao: "Food Standards Agency, Reino Unido"
 identificador: "url:https://food.blog.gov.uk/2024/07/30/what-are-bamboo-plastic-composites-and-why-they-shouldnt-be-used-for-food-or-drink/"
 paginas: "página HTML capturada"
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
+homologado_por: "Fabio Takwara (ato soberano expresso — PR #546, 2026-12-27/2026-12-29)"
 homologacao_automatica: false
 versao: 1
-data_revisao: 2026-12-23
+data_revisao: 2026-12-29
 responsavel_curadoria: Fabio Takwara
-assistencia_documental: "agente de IA, sujeito a revisao humana"
+assistencia_documental: "agente de IA; conferência editorial e homologação documental soberana por Fabio Takwara (PR #546, 2026-12-27/2026-12-29)"
 gaveta: bambu-plastico
 frente: BAMBU-PLASTICO
 fonte_primaria: "página HTML capturada"
@@ -23,7 +24,7 @@ fonte_url: "https://food.blog.gov.uk/2024/07/30/what-are-bamboo-plastic-composit
 pacote_fonte_privado: "_privado/fontes-documentais/bambu-plastico-20261223/25_fsa_uk_blog_2024_bamboo.html"
 hash_sha256: "8bc9ac11bcf660d2b95cffbddfaf5c9fe04f2fc437a14f5c299486bdf6123c51"
 extracao: "_privado/fontes-documentais/bambu-plastico-20261223/_texto/25_fsa_uk_blog_2024_bamboo.txt"
-declaracao_ia: "ficha produzida com assistencia de IA a partir da leitura da extração; conferencia humana pendente"
+declaracao_ia: "ficha produzida com assistencia de IA a partir da leitura da extração; homologada documentalmente por ato soberano expresso de Fabio Takwara (PR #546, 2026-12-27/2026-12-29)"
 ---
 
 # FSA (Reino Unido, 2024): compósitos plásticos de bambu

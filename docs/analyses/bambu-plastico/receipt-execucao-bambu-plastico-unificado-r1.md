@@ -2,9 +2,9 @@
 tipo_documental: instrumento-de-pesquisa
 estado_documental: homologado-documentalmente
 titulo: "Receipt — reconciliação terminal R4 da gaveta bambu, plástico e biomateriais"
-data_revisao: 2026-12-26
+data_revisao: 2026-12-29
 responsavel_curadoria: Fabio Takwara
-assistencia_documental: "agente de IA; homologação soberana registrada no merge dc193f8330f3c741ec6e29ccab1427fa84af8c30; conferência independente incremental parcial"
+assistencia_documental: "agente de IA; homologação soberana da síntese R3 no merge dc193f8330f3c741ec6e29ccab1427fa84af8c30; parecer terminal de regência (#issuecomment-8119009260) e homologação individual das 19 fichas (PR #546, 2026-12-27/2026-12-29)"
 gaveta: bambu-plastico
 frente: BAMBU-PLASTICO
 ---
@@ -28,7 +28,7 @@ O estado da arte R3 foi homologado por decisão soberana e incorporado à `main`
 
 ## Inventário preservado e decisão das fichas
 
-Foram preservados os 15 documentos do eixo Bamboo Ware/regulação, as cinco fichas R4 de biomateriais, os manifestos e o adendo EFSA/UE, os pareceres e selos existentes e o pacote de auditoria Sol R3. As 20 fichas foram individualizadas no registro incremental com veredictos próprios de fidelidade e suficiência. Dezenove fichas são elegíveis à decisão soberana de homologação, com as limitações científicas específicas registradas individualmente. GB 18580-2025 permanece como referência bibliográfica pendente de acesso integral, fora do corpus de evidências integrais e fora do denominador de 19; o encerramento da etapa não depende da obtenção dessa norma. Nenhuma ficha foi homologada automaticamente.
+Foram preservados os 15 documentos do eixo Bamboo Ware/regulação, as cinco fichas R4 de biomateriais, os manifestos e o adendo EFSA/UE, os pareceres e selos existentes e o pacote de auditoria Sol R3. As 20 fichas foram individualizadas no registro incremental com veredictos próprios de fidelidade e suficiência. Por ato soberano expresso de Fabio Takwara (PR #546, `#issuecomment-8119009260` e `#issuecomment-8172614915`, [`ATA_DE_HOMOLOGACAO_20261229.md`](ATA_DE_HOMOLOGACAO_20261229.md)), **19/19 fichas elegíveis foram homologadas documentalmente de forma individual**, preservadas as limitações científicas específicas de cada uma. GB 18580-2025 permanece como referência bibliográfica pendente de acesso integral (`em-revisao-documental`), fora do corpus de evidências integrais e fora do denominador de 19; o encerramento da etapa não depende da obtenção dessa norma. Nenhuma ficha foi homologada automaticamente.
 
 A lista individual contém BfR, Comissão Europeia, grupo FCM, Liu, ANVISA (três documentos), GB 18580, LGL Bayern, Comex Stat, AESAN, FSA, EFSA, dois regulamentos da União Europeia, Borges, Zhang (2020), Lin, Casalini e Zhang (2024). As cinco referências correlatas permanecem apenas como leitura cruzada.
 
@@ -42,11 +42,11 @@ O HTML foi regenerado como edição integral de leitura contínua do Almanakê, 
 
 A equivalência programática entre Markdown e HTML comparou integralmente a prosa e registrou **46 parágrafos, 24 células comparativas, 25 referências, 294 ocorrências numéricas e nenhuma aba: PASS**. O HTML contínuo utiliza a identidade tipográfica do padrão Almanakê de 24/12/2026.
 
-## Conferência independente terminal
+## Conferência independente terminal e ato soberano (27–29/12/2026)
 
-O resultado efetivo permanece **PARTIAL**. O parecer Teco R1 localizado registra aprovação com ressalvas da camada anterior e declara que não cobre as três fichas novas, a correlação nem o texto final. O pacote Sol R3 localizado contém instrumento, manifesto e resposta de hashes, mas não há parecer independente terminal específico para as 19 fichas elegíveis, o quadro comparativo, a bibliografia restaurada, a equivalência Markdown/HTML e os trechos editoriais novos. Essa pendência é registrada sem repetir auditorias ou converter a ausência em PASS.
+O **parecer terminal de regência** registrado em 27/12/2026 ([PR #546 `#issuecomment-8119009260`](https://github.com/takwaratec/acervo-soberania-tecnologica/pull/546#issuecomment-8119009260), sobre `HEAD=e808d2b1b5744a06dc3956965bf085c8a4e7f9a9`) emitiu `RESULT=PASS_NO_ESCOPO_REMOTO_VERIFICADO` para os oito arquivos alterados — Liu et al. (2024) Tabela 3 (`14/39`, `1/43` e `0/54` ensaios de migração; médias `0,17`/`0,07`/`<0,01 mg/dm²`), 25 referências ABNT, equivalência de 46 parágrafos e 24 células comparativas, HTML contínuo e 19 fichas elegíveis — somando-se aos pareceres e manifestos válidos anteriores (`PARECER_TECO_R1.md`, `NOTA_TECO_R1_ACATAMENTO.md`, `AUDITORIA_SOL_BAMBU-PLASTICO_MANIFEST_R3_0bd8b7a7.json` / `HASHES_RESPONSE_R3`, `manifesto-custodia-nanocelulose-r1.json` e `registro-conferencia-nanocelulose-r1.json`).
 
-Não houve novo download, extração, custódia ou auditoria de fonte válida. Huang et al. (2024) e as demais fontes pendentes continuam candidatas.
+Em 29/12/2026, o **GOAL terminal soberano** ([PR #546 `#issuecomment-8172614915`](https://github.com/takwaratec/acervo-soberania-tecnologica/pull/546#issuecomment-8172614915)) determinou concluir a homologação individual das 19 fichas elegíveis e efetuar o merge do PR #546 na `main`, sem reabrir pesquisas, repetir auditorias ou regenerar HTML. Huang et al. (2024), GB 18580-2025 e demais fontes candidatas continuam pendentes, sem promoção por resumo.
 
 ## Verificações desta rodada
 
@@ -56,24 +56,19 @@ Não houve novo download, extração, custódia ou auditoria de fonte válida. H
 - A ressalva instrumental dos PRs #534 e #535 permanece nos instrumentos: registro não substitui auditoria independente, revisão humana ou homologação.
 - Decisão soberana e commit de merge reconciliados no registro R4: `dc193f8330f3c741ec6e29ccab1427fa84af8c30`.
 
-## Pendências reais
+## Pendências residuais não bloqueantes
 
-- Não foi localizado parecer independente incremental específico para as 19 fichas submetidas, a correlação e os trechos editoriais terminais; o registro permanece `PARTIAL`.
-- A decisão soberana das 19 fichas ainda é necessária. GB 18580-2025 permanece como referência bibliográfica pendente de acesso integral, fora do denominador, e não condiciona o encerramento documental.
+- `ficha-gb-18580-2025.md`: permanece como referência bibliográfica pendente de acesso integral (`em-revisao-documental`, `NAO_MEDIDO`), fora do denominador de 19 fichas integrais e declarada não bloqueante por decisão soberana.
 - Huang et al. (2024) e demais fontes candidatas continuam pendentes, sem promoção por resumo.
-
-## Decisão necessária
-
-O PR está editorialmente reconciliado. A homologação individual das 19 fichas elegíveis depende de parecer independente residual favorável e decisão soberana explícita; o merge depende da autorização soberana. A referência GB 18580-2025 não integra esse denominador e não condiciona o encerramento.
 
 ## Encerramento
 
 **FRENTE:** BAMBU-PLASTICO
-**RESULT:** BLOCKED — reconciliação editorial terminal concluída; homologação integral impedida por auditoria independente residual e decisão soberana
-**FICHAS_HOMOLOGADAS:** 0; 19 fichas submetidas à decisão soberana, sem promoção automática
-**PENDÊNCIAS_REAIS:** parecer independente terminal residual; decisão soberana das 19 fichas; autorização soberana de merge
-**CONFERÊNCIA_INDEPENDENTE:** PARTIAL, evidência anterior reutilizada sem repetição
+**RESULT:** PASS — 19/19 fichas elegíveis homologadas individualmente por ato soberano expresso (`ATA_DE_HOMOLOGACAO_20261229.md`); pronto para merge autorizado do PR #546 e conferência da `main`
+**FICHAS_HOMOLOGADAS:** 19/19 elegíveis (`ficha-gb-18580-2025.md` preservada fora do denominador como referência pendente)
+**PENDÊNCIAS_NÃO_BLOQUEANTES:** GB 18580-2025 (corpo pago não acessado); fontes candidatas da agenda
+**CONFERÊNCIA_INDEPENDENTE:** PASS_NO_ESCOPO_VERIFICADO (Teco R1 + Sol R3 + R4 nanocelulose + Parecer terminal de regência `#issuecomment-8119009260`, sem repetição de auditorias)
 **PR:** #546
-**COMMIT_BASE:** `dc193f8330f3c741ec6e29ccab1427fa84af8c30`
-**HOMOLOGAÇÃO:** síntese R3 preservada como homologada; homologação individual não registrada
-**NEXT:** parecer independente residual e decisão soberana; depois AGENDA-PROPOSITIVA-BAMBU-PLASTICO
+**COMMIT_BASE:** `dc193f8330f3c741ec6e29ccab1427fa84af8c30` (reconciliado com `origin/main` em `8b118f05`)
+**HOMOLOGAÇÃO:** síntese R3 (PR #540) + 19 fichas individuais (PR #546, `ATA_DE_HOMOLOGACAO_20261229.md`)
+**STOP:** ENTREGA_DOCUMENTAL_TERMINAL_A_REGENCIA_ALMANAKE

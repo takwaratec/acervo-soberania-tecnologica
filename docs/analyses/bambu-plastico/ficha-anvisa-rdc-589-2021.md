@@ -8,12 +8,13 @@ veiculo: "Diário Oficial da União, 22/12/2021, ed. 240, seção 1, p. 298"
 instituicao: "ANVISA — Diretoria Colegiada"
 identificador: "url:https://in.gov.br/web/dou/-/resolucao-rdc-n-589-de-20-de-dezembro-de-2021-369277867"
 paginas: "página do DOU capturada em HTML; o texto dos artigos está na página"
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
+homologado_por: "Fabio Takwara (ato soberano expresso — PR #546, 2026-12-27/2026-12-29)"
 homologacao_automatica: false
 versao: 1
-data_revisao: 2026-12-23
+data_revisao: 2026-12-29
 responsavel_curadoria: Fabio Takwara
-assistencia_documental: "agente de IA, sujeito a revisao humana"
+assistencia_documental: "agente de IA; conferência editorial e homologação documental soberana por Fabio Takwara (PR #546, 2026-12-27/2026-12-29)"
 gaveta: bambu-plastico
 frente: BAMBU-PLASTICO
 fonte_primaria: "página do DOU (HTML) com o texto da resolução"
@@ -21,7 +22,7 @@ fonte_url: "https://in.gov.br/web/dou/-/resolucao-rdc-n-589-de-20-de-dezembro-de
 pacote_fonte_privado: "_privado/fontes-documentais/bambu-plastico-20261223/anvisa-rdc-589-2021.html"
 hash_sha256: "860da93249b15e977f41853bed0b112b9840ff8b97cb43c4415bd36e89a468e4"
 extracao: "_privado/fontes-documentais/bambu-plastico-20261223/_texto/anvisa-rdc-589-2021.txt"
-declaracao_ia: "ficha produzida com assistencia de IA a partir do texto capturado; conferencia humana pendente"
+declaracao_ia: "ficha produzida com assistencia de IA a partir do texto capturado; homologada documentalmente por ato soberano expresso de Fabio Takwara (PR #546, 2026-12-27/2026-12-29)"
 ---
 
 # ANVISA — RDC nº 589, de 20/12/2021
