@@ -669,6 +669,19 @@ class TestReconciliacao(BaseTest):
         self.assertTrue(res["verificacao_arquivos"]["ok"], res["verificacao_arquivos"])
         self.assertIn(md.name, res["verificacao_arquivos"]["arquivos"])
 
+    def test_reconciliar_rejeita_checksum_invalido(self):
+        doi = "10.5281/zenodo.2000"
+        self._semear(doi, [P.ORCID_CANONICO], [doi])
+        md = self.raiz / self.manifesto["arquivos"][0]["caminho"]
+        self.estado.registros[2000]["files"] = [{
+            "id": "f1", "filename": md.name, "filesize": md.stat().st_size,
+            "checksum": "nao-e-md5",
+        }]
+        self.estado.publico_files_lista = True
+        res = P.reconciliar(self.ctx, doi=doi, manifesto=self.manifesto)
+        self.assertFalse(res["verificacao_arquivos"]["ok"])
+        self.assertTrue(any("checksum inválido" in e for e in res["verificacao_arquivos"]["erros"]))
+
 
 class TestReciboEInventario(BaseTest):
     def test_recibo_nao_contem_segredo(self):

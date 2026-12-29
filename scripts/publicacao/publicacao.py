@@ -1077,13 +1077,16 @@ def reconciliar(ctx: Contexto, *, doi: str | None = None, deposito: str | None =
             if nome not in esperados:
                 erros.append(f"arquivo inesperado no registro: {nome}")
                 continue
-            if local and local.exists() and md5_remoto:
-                if md5_arquivo(local) != md5_remoto:
-                    erros.append(f"md5 divergente para {nome}")
-                else:
-                    encontrados[nome] = {"md5": md5_remoto, "sha256_local": sha256_arquivo(local)}
+            if not local or not local.exists():
+                erros.append(f"arquivo local ausente para conferência: {nome}")
+                continue
+            if not md5_remoto:
+                erros.append(f"checksum inválido para {nome}")
+                continue
+            if md5_arquivo(local) != md5_remoto:
+                erros.append(f"md5 divergente para {nome}")
             else:
-                encontrados[nome] = {"md5": md5_remoto}
+                encontrados[nome] = {"md5": md5_remoto, "sha256_local": sha256_arquivo(local)}
         for nome in esperados:
             if nome not in entradas:
                 erros.append(f"arquivo ausente no registro público: {nome}")
