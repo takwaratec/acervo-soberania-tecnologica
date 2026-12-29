@@ -1,7 +1,8 @@
 ---
 schema: ACERVO_ESTADO_DA_ARTE
 tipo_documental: estado-da-arte
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
+homologado_por: "Fabio Takwara (ato soberano expresso em 2026-12-29)"
 homologacao_automatica: false
 idioma: en
 traducao_de: "docs/analyses/bambu-passivo-ambiental/LEITURA_estado-da-arte-passivo-ambiental.md"
@@ -18,7 +19,7 @@ versao: 1
 data_revisao: 2026-12-28
 gaveta: bambu-passivo-ambiental
 frente: BAMBU-PASSIVO-AMBIENTAL
-declaracao_ia: "Full English translation assisted by artificial intelligence from the homologated Portuguese edition (v6, SHA-256 2cb057130739695555227c43638aae3c2040c4b27d127d1ecde43a76ea3b4c1d) under human editorial direction; awaiting review and express sovereign homologation by Fabio Takwara."
+declaracao_ia: "Full English translation assisted by artificial intelligence from the homologated Portuguese edition (v6, SHA-256 2cb057130739695555227c43638aae3c2040c4b27d127d1ecde43a76ea3b4c1d) under human editorial direction; homologated by express sovereign act of Fabio Takwara on 2026-12-29."
 ---
 
 # Boron-Preserved Bamboo: An Environmental Liability Across Generations
