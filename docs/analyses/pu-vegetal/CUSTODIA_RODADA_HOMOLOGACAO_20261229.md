@@ -26,7 +26,7 @@ Nesta rodada (29/12/2026), todas as **21 fichas** foram lidas diretamente contra
 - **Correções factuais críticas reveladas pela conferência direta nos PDFs:**
   - `leithold-2015-biodegradacao-bioespumas.md`: corrigidos título real, curso/campus (Química Tecnológica, UTFPR Curitiba), orientação (Profa. Dra. Juliana Kloss Weber) e duração real do ensaio ASTM G160 (30, 60 e 90 dias, não apenas 30 dias).
   - `silvaneto-2026-paineis-pinus-pet-pu.md`: identificada inversão no Resumo/Abstract ("10% PET e 25% PUR") frente à Metodologia e Conclusão (**65% Pinus, 25% PET e 10% PUR**).
-  - `wei-et-al-2022-tubos-bambu-espuma-pu.md` e `mohd-radzi-ali-et-al-2026-bamboo-fibre-polyurethane-foam.md`: demarcado explicitamente que os PDFs **não declaram origem vegetal/mamona** para as espumas de PU avaliadas.
+  - `wei-et-al-2022-tubos-bambu-espuma-pu.md` e `mohd-radzi-ali-et-al-2026-bamboo-fibre-polyurethane-foam.md`: demarcado explicitamente que os PDFs **não declaram a origem do poliol/espuma** (sem converter ausência de declaração de mamona em prova de origem petroquímica, nem em evidência de PU vegetal).
   - `melo-2023-composto-reparo-madeira.md`: registrado achado de preservante CCA no FRX/DRX e anomalias metrológicas da fonte original (densidade 31,25–62,50 g/cm³, `n = 1` nas peças de madeira).
 
 ## 2. Varredura de diretórios locais por fontes perdidas
@@ -38,7 +38,7 @@ Foram varridos `_privado/`, `Acervo_Takwara_Custodia/`, `TRIAGEM BRUTA/`, `UnB/`
 - **Integrada a partir de extração local já custodiada (nova ficha):**
   - `Rocha et al. (2013)` — *Síntese de poliuretanos modificados por óleo de mamona empregados em materiais energéticos*, *Química Nova*, v. 36, n. 6, pp. 793–799 (já em `_privado/governanca-operacional/extracoes/pu-vegetal/mamona-20261216/` e no Drive `pu-vegetal-20261218/`).
 - **Handoff do PR #480 (`BAMBU-PASSIVO-AMBIENTAL`) integrado (3 novas fichas):**
-  - `Bertolini (2011)` (V01), `Bertolini et al. (2014)` (V02) e `Zaia et al. (2015)` (V03), preservando o limite acatado de que o PU vegetal não neutraliza preservantes CCB/CCA e que a destinação de resíduo tratado compete à frente emissora. `Lopes et al. (2021)` (V04) não foi duplicado, conforme decisão do plano, por derivar de `lopes-2020-osb-residuos-bambu.md` (relação registrada na ficha).
+  - `Bertolini (2011)` (V01), `Bertolini et al. (2014)` (V02) e `Zaia et al. (2015)` (V03), registrando que a aglutinação de resíduos tratados com CCB/CCA foi ensaiada mecanicamente, mas a neutralização química e a contenção de lixiviação não foram demonstradas, e que a destinação de resíduo tratado compete à frente emissora. `Lopes et al. (2021)` (V04) não foi duplicado, conforme decisão do plano, por derivar de `lopes-2020-osb-residuos-bambu.md` (relação registrada na ficha).
 - **Materiais locais triados e mantidos fora do corpus primário:** notas secundárias/relatórios não acadêmicos na pasta `UnB/.../Imperveg/` (`Pesquisa Imperveg 2026.pdf`, `Imperveg_ Brasil vs UEl.pdf`, `Biopolímeros, Bambu e Construções Resilientes.pdf`, notícia `2023-Estudo Propõe Bambu e Mamona na Construção Civil.pdf`) e artigo de resina epóxi-TPU petroquímica em `ago_27_VOCs/` (Liu et al.).
 
 ## 3. Consulta à literatura recente (OpenAlex, 2024–2026)

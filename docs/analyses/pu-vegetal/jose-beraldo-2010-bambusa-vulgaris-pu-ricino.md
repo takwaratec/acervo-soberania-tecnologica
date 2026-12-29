@@ -9,12 +9,16 @@ periodico: "Ambiente Construído, v. 10, n. 4, p. 259-266"
 doi: 10.1590/S1678-86212010000400018
 issn: 1678-8621
 instituicao: "Universidade Estadual de Campinas (Unicamp) — FEAGRI"
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
+homologacao_automatica: false
+homologado_por: "Fabio Takwara (decisão soberana no PR #571, 2026-12-29)"
+parecer: "auditoria independente Teco em auditoria_interna_teco/PARECER.md (ressalvas atendidas nos PRs #490 e #523), custódia Drive verificada em pu-vegetal-20261229 (SHA-256 70c98782...) e conferência da Editoria Geral no PR #571"
 fonte_primaria: "PDF integral de 8 páginas do SciELO (v. 10, n. 4, p. 259-266, out./dez. 2010); texto nativo extraído com PyMuPDF; citações com página do PDF"
 pacote_fonte_privado: "_privado/fontes-documentais/pu-vegetal-2026-12-24/jose-beraldo-2010-bambusa-vulgaris-pu-ricino.pdf"
 hash_sha256: "70c98782643c068ab28759923c6fac4d7ae67a151534b2f568d30ef07cfcc375"
-data_revisao: 2026-12-24
-responsavel_curadoria: "Fabio F. Resck"
+custodia_drive: "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/pu-vegetal-20261229/jose-beraldo-2010-bambusa-vulgaris-pu-ricino.pdf"
+data_revisao: 2026-12-29
+responsavel_curadoria: "Fabio Takwara"
 assistencia_documental: "agente de IA, sujeito a revisao humana"
 ---
 

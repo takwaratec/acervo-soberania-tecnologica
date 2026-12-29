@@ -13,12 +13,15 @@ ano: 2024
 veiculo: "Advances in Bamboo Science 9 (2024) 100115"
 doi: 10.1016/j.bamboo.2024.100115
 licenca: "CC BY-NC-ND 4.0 (declarada na p. 1)"
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
+homologacao_automatica: false
+homologado_por: "Fabio Takwara (decisão soberana no PR #571, 2026-12-29)"
+parecer: "auditoria independente Teco em auditoria_interna_teco/PARECER_PU-VEGETAL_R1.md (ressalva ALTO 0,4 mm sanada no PR #485) e PARECER.md (PR #523), mais conferência da Editoria Geral no PR #571"
 fonte_primaria: "PDF integral de 12 páginas; texto nativo extraído com PyMuPDF 1.24.14; citações com página conferidas contra a extração"
 pacote_fonte_privado: "_privado/fontes-documentais/advance-bamboo-science-collection/Vol9/"
 hash_pdf: "ver MANIFESTO_BAMBOO_SCIENCE_254.json (item Vol9/Moisture-ageing-effects-on-the-mechanical-performance-of-eco_2024_Advances-i.pdf)"
-data_revisao: 2026-12-24
-responsavel_curadoria: "Fabio F. Resck"
+data_revisao: 2026-12-29
+responsavel_curadoria: "Fabio Takwara"
 assistencia_documental: "agente de IA, sujeito a revisao humana"
 ---
 

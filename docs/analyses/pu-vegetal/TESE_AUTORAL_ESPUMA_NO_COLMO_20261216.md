@@ -31,7 +31,7 @@ A lacuna está registrada no [mapa de lacunas](mapa-de-lacunas.md), **L5 — Pre
 bambu com espuma vegetal**:
 
 - o estudo de [Wei et al. (2022)](wei-et-al-2022-tubos-bambu-espuma-pu.md) usou **tubos reconstituídos** com
-  lâminas de bambu e **epóxi**, preenchidos com **espuma rígida petroquímica** (densidade média 31,5 kg/m³);
+  lâminas de bambu e **epóxi**, preenchidos com **espuma rígida de PU sem origem de poliol declarada** (densidade média 31,5 kg/m³);
   não usou colmo natural, não usou diafragmas, não usou espuma vegetal;
 - a hipótese de reforço interno de colmos naturais com resina expansiva vegetal (MAMONEX RD70) **carece de
   validação experimental direta**;
@@ -60,15 +60,14 @@ bambu com espuma vegetal**:
    feixe de ripas/taliscas; com e sem nós.
 2. Modos de falha e aderência espuma–parede interna; influência dos diafragmas.
 3. Densidade e expansão da espuma (MAMONEX RD70) e o efeito da umidade do colmo na cura.
-4. Comparação com a referência da literatura — Wei et al. (2022) para o tubo reconstituído e a espuma
-   petroquímica, sem transferência direta de números.
+4. Comparação com a referência da literatura — Wei et al. (2022) para o tubo reconstituído com epóxi e espuma de PU de origem não declarada, sem transferência direta de números.
 
 ## 5. O que esta tese NÃO afirma
 
 - Não afirma que a espuma dentro do colmo natural já foi ensaiada — a busca não localizou estudo com ripas
   ou taliscas + espuma em colmo natural.
 - Não transfere para o colmo natural o ganho de carga de pico de Wei et al. (2022): lá o tubo é de lâminas de
-  bambu com epóxi, a espuma é petroquímica, e a ruptura ficou mais abrupta em parte das configurações.
+  bambu com epóxi, a origem do poliol da espuma não é declarada, e a ruptura ficou mais abrupta em parte das configurações.
 - Não afirma que a espuma de PU de mamona é inócua, nem que o produto comercial está conforme a norma
   (ver L4, L9).
 

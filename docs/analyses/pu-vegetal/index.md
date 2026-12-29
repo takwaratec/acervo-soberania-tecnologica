@@ -14,7 +14,7 @@ Esta gaveta reúne literatura acadêmica e documentação técnica sobre poliure
 1. **Estudo de caso nacional — Chierice, IQSC-USP São Carlos e a linha Kryptonite:** corpus de pesquisa biomédica, histórico-científica, patentária e regulatória centrada nas investigações iniciadas na USP São Carlos sob liderança do Prof. Dr. Gilberto Orivaldo Chierice e suas ramificações em odontologia, ortopedia, cardiologia, cirurgia plástica e tecnologia internacional. O estudo de caso é cabível (ato de 16/12/2026).
 2. **Materiais lignocelulósicos e construção civil:** estudos de matrizes, compósitos com fibras vegetais (bambu, bagaço, madeira, casca de mamona), adesivos para painéis particulados/OSB, impermeabilização, documentação técnica de produtos e laudos laboratoriais.
 
-**Herança e reprocessamento.** O corpus inicial desta gaveta foi produzido pela R1 (PU-COMP-BIO-R1 e a vertente lignocelulósica) e reprocessado pela R4. Em 24/12/2026 a custódia no Google Drive pessoal foi reconciliada (36/36 PDFs conferidos por SHA-256) e em 29/12/2026 foram fechadas as 21 fichas herdadas sem âncora de página, sanadas as 2 fichas marcadas indevidamente como homologadas e incorporadas 7 novas fichas R4 (fontes recuperadas localmente, literatura aberta 2025–2026 e handoff do PR #480), todas com custódia verificada no Drive pessoal. Nenhuma peça está homologada; a homologação depende de auditoria independente e decisão humana.
+**Herança e reprocessamento.** O corpus inicial desta gaveta foi produzido pela R1 (PU-COMP-BIO-R1 e a vertente lignocelulósica) e reprocessado pela R4. Em 24/12/2026 a custódia no Google Drive pessoal foi reconciliada (36/36 PDFs conferidos por SHA-256) e em 29/12/2026 foram fechadas as 21 fichas herdadas sem âncora de página, sanadas as 2 fichas marcadas indevidamente como homologadas e incorporadas 7 novas fichas R4 (fontes recuperadas localmente, literatura aberta 2025–2026 e handoff do PR #480), todas com custódia verificada no Drive pessoal. Duas fichas científicas com auditoria independente Teco concluída (`napolitano-2024` e `jose-beraldo-2010`) foram homologadas documentalmente por ato soberano no PR #571; os demais itens permanecem em revisão documental conforme a [reconciliação nominal de homologação](RECONCILIACAO_HOMOLOGACAO_PU_VEGETAL_20261229.md).
 
 Os tipos documentais são mantidos rigorosamente separados: teses, dissertações e artigos formam o núcleo de análise científica; relatórios clínicos e séries cirúrgicas representam evidência pré-clínica/clínica proporcional; fichas de produto registram apenas declarações do fabricante; e laudos ou certificados sustentam exclusivamente a amostra ensaiada. A presença ou ausência de DOI não substitui essa classificação.
 
@@ -126,7 +126,7 @@ Documento da agenda de pesquisa do autor, agora dentro desta gaveta (ato do sobe
 
 - [Tese autoral — espuma expansiva de PU vegetal dentro do colmo natural de bambu, com feixe de ripas ou taliscas (16/12/2026)](TESE_AUTORAL_ESPUMA_NO_COLMO_20261216.md)
 
-A lacuna correspondente é a **L5** do [mapa de lacunas](mapa-de-lacunas.md); a referência mais próxima é [Wei et al. (2022)](wei-et-al-2022-tubos-bambu-espuma-pu.md), que usou tubo reconstituído com epóxi e espuma petroquímica — não colmo natural, não espuma vegetal. É hipótese, não resultado.
+A lacuna correspondente é a **L5** do [mapa de lacunas](mapa-de-lacunas.md); a referência mais próxima é [Wei et al. (2022)](wei-et-al-2022-tubos-bambu-espuma-pu.md), que usou tubo reconstituído com epóxi e espuma rígida de PU sem origem de poliol declarada — não colmo natural, nem evidência de espuma vegetal. É hipótese, não resultado.
 
 ---
 
@@ -138,6 +138,7 @@ O corpus herdado da R1 teve seu reprocessamento documental concluído em 29/12/2
 - [Recorte medido (lista, não número)](RECORTE_PU_VEGETAL_R1.json) — inventário inicial com `sha256`, `bytes`, `tipo_documental`, `estado_documental` e PDF correspondente.
 - [Custódia reconciliada — 24/12/2026](NOTA_CUSTODIA_RECONCILIADA_20261224.md) — confirmação por `rclone hashsum sha256` dos 36/36 PDFs no Google Drive pessoal.
 - [Custódia, varredura local, busca recente e fechamento R4 — 29/12/2026](CUSTODIA_RODADA_HOMOLOGACAO_20261229.md) — fechamento das 21 fichas sem âncora (36/36 ancoradas), correção das 2 fichas `homologado-documentalmente`, varredura local, busca OpenAlex 2024–2026, 7 novas fichas R4 e custódia verificada em `pu-vegetal-20261229/`.
+- [Reconciliação nominal de homologação documental — 29/12/2026](RECONCILIACAO_HOMOLOGACAO_PU_VEGETAL_20261229.md) — inventário nominal de todos os objetos da gaveta, estados documentais, cobertura de auditoria independente, encaminhamento interfrentes (Art. 11.9) e pendências residuais.
 
 ---
 
@@ -156,9 +157,11 @@ Capítulo de contexto (16/12/2026): a planta e o óleo que dão origem a este PU
 
 ---
 
-## 6. Estado da arte em prosa (edição de leitura)
+## 6. Estado da arte em prosa (versão canônica única em Markdown)
 
-- [Poliuretano de óleo de mamona: o que a literatura mede, o que ela repete e o que ainda não sabe](LEITURA_estado-da-arte-pu-vegetal.md) — texto de leitor final, com o capítulo da mamona como apêndice; o HTML único está em [LEITURA_estado-da-arte-pu-vegetal.html](LEITURA_estado-da-arte-pu-vegetal.html).
+- **Fonte canônica única de leitura integral:** [Poliuretano de óleo de mamona: o que a literatura mede, o que ela repete e o que ainda não sabe](LEITURA_estado-da-arte-pu-vegetal.md) (`versao: 4`, unificada com saneamento B01–B05 e bibliografia ABNT completa `[1]`–`[42]`).
+- **Espelho textual determinístico para compatibilidade de navegação (`mkdocs.yml`):** [estado-da-arte.md](estado-da-arte.md) (corpo idêntico byte a byte à versão canônica; não constitui versão concorrente).
+- **Artefatos HTML históricos (não atualizados nesta rodada):** `LEITURA_estado-da-arte-pu-vegetal.html` e `PACOTE_PU_VEGETAL_HTML.html` permanecem como registros históricos de geração anterior e **não representam** a versão canônica unificada em Markdown até futura integração autorizada.
 
 ---
 

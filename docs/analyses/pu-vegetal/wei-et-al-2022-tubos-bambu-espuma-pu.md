@@ -28,7 +28,7 @@ assistencia_documental: "agente de IA, sujeito a revisao humana"
 > **resina epóxi** — nas condições vazia e preenchida com **espuma rígida de poliuretano (PU)** de
 > densidade média 31,50 kg/m³ (pp. 1–6). **Demarcação obrigatória sobre a química do PU:** o artigo
 > **não declara origem vegetal nem uso de óleo de mamona** para a espuma de PU; trata-se de espuma
-> rígida de PU convencional/comercial (presumivelmente sintética/petroquímica, sem identificação de
+> rígida de PU cuja origem do poliol/espuma não é declarada no artigo (sem identificação de origem vegetal ou de óleo de mamona, mas sem que a ausência de declaração constitua prova de origem petroquímica)
 > poliol vegetal ou fabricante no PDF, pp. 3–5), não devendo ser confundida com espuma de PU de
 > óleo de mamona. O preenchimento elevou a carga última média entre 2,5 % e 40,8 % e a tensão de
 > pico entre 11,0 % e 37,1 % (pp. 7, 9), sem alterar a rigidez inicial (~9,0–9,1 GPa, p. 9), mas
@@ -46,7 +46,7 @@ assistencia_documental: "agente de IA, sujeito a revisao humana"
 | **DOI** | [10.3390/polym14102006](https://doi.org/10.3390/polym14102006) (p. 1) |
 | **Licença** | CC BY 4.0 (p. 1) |
 | **Fonte analisada** | PDF integral de 18 páginas (6.754.615 bytes; SHA-256 `5babdf623d4f93c0d2d6fa26743ff56f2e001d7c29c022258e624186199996d4`), texto nativo conferido integralmente |
-| **Natureza da espuma de PU** | **Espuma rígida de PU convencional (sem declaração de origem vegetal/bio-based ou óleo de mamona no PDF)**; componentes misturados em partes iguais com expansão natural por 10 min; densidade teórica 30,0–40,0 kg/m³, densidade média medida 31,50 kg/m³ (pp. 3–5). **Não é PU de mamona.** |
+| **Natureza da espuma de PU** | **Espuma rígida de PU cuja origem do poliol não é declarada no PDF** (sem declaração de origem vegetal/bio-based ou óleo de mamona, sem converter essa ausência em prova de origem petroquímica); componentes misturados em partes iguais com expansão natural por 10 min; densidade teórica 30,0–40,0 kg/m³, densidade média medida 31,50 kg/m³ (pp. 3–5). |
 | **Matriz e reforço do tubo** | Lâminas unidirecionais de bambu moso prensadas e carbonizadas (espessura nominal 0,5 mm) impregnadas com **resina epóxi** (pp. 2, 4–5). **Não é colmo natural de bambu.** |
 
 ## 2. Estrutura e organização
@@ -162,9 +162,7 @@ do tubo (pp. 2, 4, 12, 16).
 - **Distância em relação a colmos naturais de bambu e PU vegetal:**
   1. Os tubos são **compósitos engenheirados de lâminas carbonizadas + resina epóxi**, sem nós,
      diafragmas, conicidade, umidade natural ou variabilidade anatômica de colmos integrais.
-  2. A espuma de PU usada **não é PU de óleo de mamona** (sem qualquer menção a base vegetal no
-     artigo) e possui densidade muito baixa (31,50 kg/m³), distinta de espumas estruturais de maior
-     densidade (como a MAMONEX RD70, declarada comercialmente em faixa superior).
+  2. A origem química do poliol da espuma de PU **não é declarada no artigo** (ausência de menção a óleo de mamona ou base vegetal, sem que isso demonstre origem petroquímica) e a espuma possui densidade muito baixa (31,50 kg/m³), distinta de espumas estruturais de maior densidade (como a MAMONEX RD70, declarada comercialmente em faixa superior).
   3. Os corpos de prova são curtos (H = 100 e 200 mm, R = 2), sob compressão axial centrada
      quase-estática, sem avaliação de flambagem global de pilares esbeltos, flexão, ligações,
      umidade aprisionada, expansão in situ dentro de colmo natural, envelhecimento ou fogo.
@@ -175,19 +173,17 @@ do tubo (pp. 2, 4, 12, 16).
 
 ## 8. Inserção no estado da arte
 
-Na frente `PU-VEGETAL`, Wei et al. (2022) atua como **referência mecânica análoga (não-vegetal)**
+Na frente `PU-VEGETAL`, Wei et al. (2022) atua como **referência mecânica análoga de tubos engenheirados com epóxi e espuma de PU de origem não declarada**
 para o mecanismo de interação tubo de bambu–espuma rígida de PU sob compressão axial. Sua
-contribuição não está na química do polímero (que aqui é epóxi no tubo e espuma de PU convencional
+contribuição não está na química do polímero (que aqui emprega epóxi no tubo e espuma de PU sem origem de poliol declarada
 no núcleo), mas na demonstração experimental de que o preenchimento com espuma altera o modo de
 falha (suprimindo flambagem para dentro, porém induzindo ruptura frágil e reduzindo `CFE` em paredes
-mais finas). Em protocolos futuros com colmos naturais e espumas de PU vegetal, impõe-se monitorar
+mais finas). Distingue-se, assim, da hipótese autoral de preencher colmos naturais com espuma de PU vegetal. Em protocolos futuros com colmos naturais e espumas de PU vegetal, impõe-se monitorar
 explicitamente fragilidade pós-pico, relação espessura/diâmetro e capacidade de deformação.
 
 ## 9. Limites e o que não se afirma
 
-- **Não se afirma que Wei et al. (2022) utilizou PU vegetal ou PU de óleo de mamona:** o artigo
-  utiliza espuma rígida de PU convencional (sem declaração de origem vegetal) e resina epóxi na
-  matriz do tubo.
+- **Não se afirma que Wei et al. (2022) utilizou PU vegetal ou PU de óleo de mamona, tampouco se afirma origem petroquímica como fato provado:** a origem do poliol da espuma não é declarada no artigo, e a matriz do tubo engenheirado é de resina epóxi.
 - **Não se afirma que o preenchimento com espuma melhora universalmente tubos de bambu:** em tubos
   com 10 camadas (e parte dos de 15 camadas em D = 100 mm), a energia absorvida e a eficiência de
   esmagamento diminuíram, e a ruptura tornou-se mais frágil.
