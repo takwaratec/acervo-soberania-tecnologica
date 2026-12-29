@@ -9,7 +9,8 @@ instituicao: "Chair of Wood Biology, University Hamburg, Germany"
 veiculo: "Folia Forestalia Polonica, Seria B, zeszyt 25 — texto de palestra proferida na Faculty for Wood Technology, Agricultural University of Poznan, em 11 de abril de 1994"
 identificador: "sem-doi-registrado"
 paginas: "14 no PDF"
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
+homologado_por: "Fabio Takwara (ato soberano expresso em 2026-12-28)"
 homologacao_automatica: false
 versao: 3
 data_revisao: 2026-12-28
