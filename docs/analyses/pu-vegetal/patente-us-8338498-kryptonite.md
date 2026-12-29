@@ -121,7 +121,7 @@ O documento relata ensaios comparativos dos Exemplos 1 a 7 contra o controle sem
 A patente possui 16 reivindicações outorgadas:
 - **Reivindicação Independente 1:** Protege um preenchedor de defeito ósseo compreendendo partículas granulares de poliuretana com diâmetros entre 0,8 mm e 1,6 mm na concentração de 50% a 70% em massa (ou 65% a 90% em volume) dispersas em um aglutinante de poliuretana de substancialmente a mesma composição química, formando uma estrutura porosa com porosidade interconectada superior a 30% do volume total.
 - **Reivindicação Independente 2:** Protege estrutura idêntica à da Reivindicação 1, diferenciando-se pela faixa granulométrica ampliada das partículas granulares entre 1,6 mm e 3,2 mm.
-- **Reivindicações Dependentes 3 a 16:** Especificam que o aglutinante é substancialmente líquido e biocompatível (Reivindicações 3, 4, 10 e 11) e descrevem caráter adesivo ao osso (Reivindicações 7 e 14); que as partículas granulares são porosas (Reivindicações 6 e 13); que a porosidade favorece o crescimento ósseo (Reivindicações 5 e 12); e estipulam condições reivindicatórias de desempenho mecânico — tensão de tração superior a 1,5 MPa (Reivindicações 8 e 15) e resistência ao escoamento em compressão superior a 3,0 MPa (Reivindicações 9 e 16) — com natureza estritamente patentária, não constituindo certificação nem validação clínica.
+- **Reivindicações Dependentes 3 a 16:** Reivindicam biocompatibilidade das partículas e do aglutinante (Reivindicações 3 e 10); aglutinante substancialmente líquido (Reivindicações 4 e 11); caráter adesivo (Reivindicações 7 e 14); partículas granulares porosas (Reivindicações 6 e 13); porosidade interconectada descrita como genericamente adequada à promoção do crescimento ósseo (Reivindicações 5 e 12 — enunciado reivindicatório, não demonstração clínica de crescimento); e condições reivindicatórias de desempenho mecânico com tensão de tração superior a 1,5 MPa (Reivindicações 8 e 15) e resistência ao escoamento em compressão superior a 3,0 MPa (Reivindicações 9 e 16) — todas com natureza estritamente patentária, não constituindo certificação nem validação clínica.
 
 ---
 
@@ -135,11 +135,12 @@ A patente possui 16 reivindicações outorgadas:
 ### Limitações
 
 #### Limitações Declaradas no Documento
-1. As propriedades mecânicas de tração (~2 MPa) e compressão (~3 MPa) enquadram o produto como preenchedor de falhas sem suporte de carga esquelética principal, não sendo indicado para substituição cortical estrutural em ossos longos sob flexão.
+1. A patente relata ensaios comparativos de bancada em configurações exemplificadas específicas (incluindo dureza Shore D não mensurável nos Exemplos 4 a 7, PDF p. 21, col. 16) e não apresenta ensaios clínicos nem validação mecânica estrutural em uso humano.
 
 #### Limitações Curatoriais e Epistemológicas de Governança
-1. **Omissão de Autores e Instituições Brasileiras:** Embora cite na revisão bibliográfica o artigo de Pereira-Júnior et al. (2007) da FMRP/USP, a patente não reconhece vínculo de inventorship, licença ou copropriedade com Gilberto Orivaldo Chierice, Salvador Claro Neto ou a Universidade de São Paulo.
-2. **Incerteza sobre a Cadeia de Suprimento da Matéria-Prima:** A patente não revela a procedência comercial ou geográfica do poliol de mamona empregado (se importado do Brasil ou de outro produtor internacional).
+1. **Alcance Mecânico dos Ensaios Relatados (interpretação curatorial):** Os valores de bancada relatados nas configurações exemplificadas (tração da ordem de 1,5–2,0 MPa; escoamento em compressão > 3,0 MPa) limitam-se às formulações e ensaios descritos na patente e não demonstram desempenho para aplicações de suporte de carga estrutural — leitura curatorial sem atribuir ao texto patentário uma contraindicação clínica categórica sem âncora.
+2. **Omissão de Autores e Instituições Brasileiras:** Embora cite na revisão bibliográfica o artigo de Pereira-Júnior et al. (2007) da FMRP/USP, a patente não reconhece vínculo de inventorship, licença ou copropriedade com Gilberto Orivaldo Chierice, Salvador Claro Neto ou a Universidade de São Paulo.
+3. **Incerteza sobre a Cadeia de Suprimento da Matéria-Prima:** A patente não revela a procedência comercial ou geográfica do poliol de mamona empregado (se importado do Brasil ou de outro produtor internacional).
 
 ---
 
