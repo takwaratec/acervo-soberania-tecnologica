@@ -150,7 +150,7 @@ Os corpos de prova de poliuretana vegetal avaliados até o 40º dia não apresen
 ## 7. Avaliação crítica
 
 ### Potencialidades
-1. **Delineamento Pareado Intra-Animal Elegante:** O uso de 32 cobaias com Pm em um flanco e Ti no flanco contralateral elimina o viés de variabilidade biológica individual de resposta cicatricial, conferindo alto poder estatístico aos testes comparativos.
+1. **Delineamento Pareado Intra-Animal:** O uso de 32 cobaias com Pm em um flanco (direito) e Ti no flanco contralateral (esquerdo) reduz a variabilidade biológica interanimal na resposta cicatricial, embora não elimine outros vieses potenciais nem demonstre poder estatístico formal.
 2. **Controle Ativo com Padrão-Ouro Comercial:** A comparação direta contra discos de titânio grau 2 usinados pela Neodent oferece um padrão de excelência clínica e biomédica de altíssima exigência regulatória.
 3. **Mapeamento Explícito da Cadeia Produtiva:** O artigo documenta nominalmente o fornecimento do polímero de mamona pela empresa `Poliquil` (Araraquara, SP, p. 395), com agradecimentos aos senhores Antonio Carlos Rossi e Alexandre Guillen (p. 399), contribuindo para a rastreabilidade histórica do material no setor biomédico nacional.
 4. **Visão Translacional de Engenharia Médica:** Proposta concreta de redução de massa no dispositivo ventricular K-pump (de 194 g em aço e 85–95 g em titânio para **em torno de 50 g** com polímero de mamona, p. 399), demonstrando a motivação tecnológica do projeto.

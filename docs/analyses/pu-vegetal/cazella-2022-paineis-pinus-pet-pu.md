@@ -18,8 +18,6 @@ custodia_drive: "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/pu-vegetal-2
 data_revisao: 2026-12-29
 responsavel_curadoria: "Fabio Takwara"
 homologacao_automatica: false
-homologado_por: "Fabio Takwara (ato soberano PR #571, despacho R3, 2026-12-29)"
-parecer: "auditoria externa independente da Editoria Geral (PR #571, issuecomment-8188808246; 45/45 fichas e PDFs no Drive conferidos sem ressalva bloqueante neste item)"
 ---
 
 # Painéis aglomerados de *Pinus elliottii* e PET reciclado com adesivo poliuretano de óleo de mamona
@@ -78,7 +76,7 @@ O estudo investiga o desempenho físico, mecânico e microestrutural de painéis
 ### 6.2 Principais efeitos verificados (Tabelas 19 a 21, pp. 78–98)
 
 - **Ganho de desempenho em `M50P 50PET10` frente à referência sem PET (`M100P 0PET10`):** aumento de **112,79 % no MOR**, **65,64 % no MOE** e **200 % na TP**, com queda drástica do inchamento 24 h (de 29,81 % para 3,88 %) e da absorção 24 h (de 78,40 % para 9,73 %) (pp. 74, 78, 81, 83).
-- **Equivalência com metade do adesivo:** `M50P 50PET5` (5 % PUR) atingiu valores muito próximos aos de `M70P 30PET10` (10 % PUR) em MOR (19,44 vs. 19,74 MPa), MOE (2427,14 vs. 2558,94 MPa) e TP (0,89 vs. 0,89 MPa), ambos classificados como **P4** na ABNT NBR 14810-2 e **H-2** na ANSI A208.1 (pp. 79, 81, 83, 85–87, 98).
+- **Desempenho próximo com metade do adesivo (nas condições das misturas testadas):** `M50P 50PET5` (5 % PUR) atingiu valores muito próximos aos de `M70P 30PET10` (10 % PUR) em MOR (19,44 vs. 19,74 MPa), MOE (2427,14 vs. 2558,94 MPa) e TP (0,89 vs. 0,89 MPa), ambos classificados como **P4** na ABNT NBR 14810-2 e **H-2** na ANSI A208.1 (pp. 79, 81, 83, 85–87, 98), preservadas as diferenças de composição entre as misturas.
 - **Análise estatística (Tukey 5 %, Tabela 21, p. 88):** o teor de PET (50 % vs. 30 %) influenciou significativamente todas as sete propriedades; o teor de PUR (10 % vs. 5 %) não alterou significativamente densidade nem umidade, mas melhorou significativamente I24h, A24h, MOR, MOE e TP.
 - **Microscopia (lupa 16× e MEV, Figuras 33–37, pp. 89–95, 98):** o PET não fundiu a 110 °C, mas exibiu comportamento flexível/dúctil (próximo à $T_g$), preenchendo vazios entre partículas de madeira; as formulações com 10 % de PUR apresentaram melhor envelopamento das partículas de *Pinus* e PET do que as de 5 % de PUR (pp. 90, 96–98).
 

@@ -22,8 +22,6 @@ revisor: "pendente-revisao-gpt"
 homologador: "fabio-takwara"
 responsavel_curadoria: "Fabio Takwara"
 homologacao_automatica: false
-homologado_por: "Fabio Takwara (ato soberano PR #571, despacho R3, 2026-12-29)"
-parecer: "auditoria externa independente da Editoria Geral (PR #571, issuecomment-8188808246; 45/45 fichas e PDFs no Drive conferidos sem ressalva bloqueante neste item)"
 ---
 
 # US Patent 8,338,498 B2: Polymeric bone defect filler (Deslauriers et al. / Doctors Research Group, 2012)
@@ -93,7 +91,7 @@ A Doctors Research Group propôs um compósito híbrido particulado: produzir gr
 
 ## 4. Formulação química quantitativa revelada
 
-Diferentemente de grande parte dos artigos acadêmicos que omitem valores exatos, a patente US 8.338.498 B2 fornece a formulação quantitativa completa do sistema *Kryptonite™*:
+Diferentemente de grande parte dos artigos acadêmicos que omitem valores exatos, a patente US 8.338.498 B2 descreve uma formulação preferencial exemplificada no texto patentário (o que não demonstra identidade química integral com toda formulação comercial do produto *Kryptonite™* nem constitui validação clínica):
 1. **Componente Pré-polímero (Prepolymer Component):**
    - Fração mássica no exemplo de referência: 40% da formulação total (composto por 30% em massa total de diisocianato de difenilmetano polimérico aromático [pMDI] e 10% em massa total de poliol derivado de óleo de mamona).
 2. **Componente Poliol (Polyol Component):**
@@ -107,14 +105,14 @@ Diferentemente de grande parte dos artigos acadêmicos que omitem valores exatos
 
 ---
 
-## 5. Propriedades físicas e mecânicas demonstradas
+## 5. Propriedades físicas e mecânicas relatadas nos exemplos da patente
 
-O documento relata ensaios comparativos padronizados dos Exemplos 1 a 7 contra o controle sem partículas:
-- **Redução de Exotermia:** O pico de temperatura durante a cura caiu de patamares potencialmente nocivos para valores confortavelmente suportados pelo organismo, reduzindo-se proporcionalmente ao aumento da concentração de partículas pré-curadas.
+O documento relata ensaios comparativos dos Exemplos 1 a 7 contra o controle sem partículas (resultados experimentais de bancada no âmbito do pedido patentário, não validação clínica):
+- **Redução de Exotermia (relativa ao controle):** Nos exemplos da patente, o pico de temperatura durante a cura diminuiu em relação ao controle sem partículas proporcionalmente ao aumento da concentração de partículas pré-curadas — redução relativa que **não demonstra**, por si só, temperatura clinicamente segura em uso humano.
 - **Porosidade Interconectada:** A porosidade interconectada, medida por infiltração de fluidos sob sonicação, superou 30% do volume total nos grupos de alta concentração de partículas, enquanto os cimentos convencionais apresentavam predominantemente poros oclusos.
 - **Tensão de Escoamento à Compressão:** Mensurada segundo a norma ASTM D695, superou 3,0 MPa na maioria das configurações curadas.
 - **Resistência à Tração:** Corpos de prova em formato de haltere tracionados a 12,7 mm/min exibiram tensão de ruptura superior a 1,5 a 2,0 MPa.
-- **Dureza:** Aferida por durômetro Shore D, demonstrou endurecimento cirúrgico operacional comparável ao cimento controle nas primeiras horas.
+- **Dureza Shore D (PDF p. 21, col. 16, Figs. 23–25):** Aferida por durômetro Shore D nos exemplos iniciais comparados ao controle, mas **não foi mensurável nos Exemplos 4 a 7** (PDF p. 21, col. 16), delimitando qualquer conclusão sobre o endurecimento do conjunto das formulações exemplificadas.
 
 ---
 
@@ -123,7 +121,7 @@ O documento relata ensaios comparativos padronizados dos Exemplos 1 a 7 contra o
 A patente possui 16 reivindicações outorgadas:
 - **Reivindicação Independente 1:** Protege um preenchedor de defeito ósseo compreendendo partículas granulares de poliuretana com diâmetros entre 0,8 mm e 1,6 mm na concentração de 50% a 70% em massa (ou 65% a 90% em volume) dispersas em um aglutinante de poliuretana de substancialmente a mesma composição química, formando uma estrutura porosa com porosidade interconectada superior a 30% do volume total.
 - **Reivindicação Independente 2:** Protege estrutura idêntica à da Reivindicação 1, diferenciando-se pela faixa granulométrica ampliada das partículas granulares entre 1,6 mm e 3,2 mm.
-- **Reivindicações Dependentes 3 a 16:** Especificam que o aglutinante é substancialmente líquido, biocompatível e adesivo ao osso (Reivindicações 3, 4, 7, 10, 11, 14); que as partículas granulares são porosas (Reivindicações 6 e 13); que a porosidade favorece o crescimento ósseo (Reivindicações 5 e 12); e fixam parâmetros de desempenho mecânico com tensão de tração superior a 1,5 MPa (Reivindicações 8 e 15) e resistência ao escoamento em compressão superior a 3,0 MPa (Reivindicações 9 e 16).
+- **Reivindicações Dependentes 3 a 16:** Especificam que o aglutinante é substancialmente líquido e biocompatível (Reivindicações 3, 4, 10 e 11) e descrevem caráter adesivo ao osso (Reivindicações 7 e 14); que as partículas granulares são porosas (Reivindicações 6 e 13); que a porosidade favorece o crescimento ósseo (Reivindicações 5 e 12); e estipulam condições reivindicatórias de desempenho mecânico — tensão de tração superior a 1,5 MPa (Reivindicações 8 e 15) e resistência ao escoamento em compressão superior a 3,0 MPa (Reivindicações 9 e 16) — com natureza estritamente patentária, não constituindo certificação nem validação clínica.
 
 ---
 
@@ -132,7 +130,7 @@ A patente possui 16 reivindicações outorgadas:
 ### Potencialidades
 1. **Transparência na Composição Química:** É o documento mais explícito de todo o lote no tocante às proporções quantitativas dos componentes (30% pMDI, 40% poliol de mamona total, 30% $CaCO_3$ com partículas < 10 $\mu$m e catalisador de estanho), oferecendo padrão paramétrico objetivo para cotejo com os trabalhos acadêmicos brasileiros.
 2. **Solução Tecnológica Engenhosa para Limitações Clínicas:** A reincorporação de grânulos pré-curados resolve de forma elegante os três gargalos históricos dos cimentos poliuretânicos *in situ*: exotermia excessiva, expansão gasosa volumétrica e baixa porosidade interconectada.
-3. **Conexão Direta com Produto Comercial Internacional:** Identifica expressamente o vínculo com a marca *Kryptonite™*, comercializada internacionalmente pela Doctors Research Group.
+3. **Vínculo Corporativo com a Requerente (sem extrapolar 510(k) ou transferência tecnológica):** Atribuída à mesma empresa requerente (Doctors Research Group, Inc.) da liberação pré-mercado FDA 510(k) K091382 (A10), sem extrapolar a liberação 510(k) para validação clínica geral nem presumir identidade integral da formulação comercial, licenciamento ou transferência de tecnologia a partir da USP.
 
 ### Limitações
 

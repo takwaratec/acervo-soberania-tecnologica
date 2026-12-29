@@ -25,8 +25,6 @@ revisor: "pendente-revisao-gpt"
 homologador: "fabio-takwara"
 responsavel_curadoria: "Fabio Takwara"
 homologacao_automatica: false
-homologado_por: "Fabio Takwara (ato soberano PR #571, despacho R3, 2026-12-29)"
-parecer: "auditoria externa independente da Editoria Geral (PR #571, issuecomment-8188808246; 45/45 fichas e PDFs no Drive conferidos sem ressalva bloqueante neste item)"
 ---
 
 # Castor oil polymer induces bone formation with high matrix metalloproteinase-2 expression (Saran et al., 2014)
@@ -144,7 +142,7 @@ Anestesia geral endovenosa com nembutal sódico (25 mg/kg) pela veia marginal da
 - **MMP-2 (Upregulation Significativa):**
   - O grupo com implante exibiu aumento estatisticamente significante de cerca de 20 pontos percentuais na porcentagem de osteócitos positivos para MMP-2 em relação ao período inicial pré-fresagem e ao grupo controle sem polímero ($p < 0,05$).
   - Esse patamar elevado manteve-se uniforme e estatisticamente estável aos 90, 120 e 150 dias pós-implantação ($p > 0,05$ entre os períodos experimentais).
-  - No grupo controle (apenas fresagem), a expressão de MMP-2 permaneceu inalterada e equivalente aos níveis basais em todos os períodos ($p > 0,05$).
+  - No grupo controle (apenas fresagem), a expressão de MMP-2 não apresentou diferença estatisticamente significativa em relação ao período inicial nos tempos avaliados ($p > 0,05$; ressalva-se que ausência de diferença significativa não demonstra equivalência formal nem invariabilidade absoluta).
 - **MMP-9 (Expressão Basal Inalterada):**
   - A porcentagem de células positivas para MMP-9 não apresentou diferença estatisticamente significante entre o grupo com polímero e o grupo controle de fresagem aos 90, 120 e 150 dias ($p > 0,05$).
   - A ausência de elevação de MMP-9 confirma histologicamente que a presença da poliuretana vegetal não desencadeou reabsorção osteoclástica agressiva nem resposta inflamatória lítica.

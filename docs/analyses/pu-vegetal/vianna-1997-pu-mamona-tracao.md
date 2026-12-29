@@ -19,8 +19,6 @@ data_revisao: 2026-12-29
 responsavel_curadoria: "Fabio Takwara"
 assistencia_documental: "agente de IA, sujeito a revisao humana"
 homologacao_automatica: false
-homologado_por: "Fabio Takwara (ato soberano PR #571, despacho R3, 2026-12-29)"
-parecer: "auditoria externa independente da Editoria Geral (PR #571, issuecomment-8188808246; 45/45 fichas e PDFs no Drive conferidos sem ressalva bloqueante neste item)"
 ---
 
 # Tração de elastômero de poliuretana de óleo de mamona para luvas de soquetes protéticos
@@ -33,8 +31,8 @@ parecer: "auditoria externa independente da Editoria Geral (PR #571, issuecommen
 > (`Plastazote`), com e sem alma de quatro camadas de malha tubular de poliamida (`Perlon`) (pp. 7,
 > 24, 29, 33 do PDF). Nas condições ensaiadas (n = 4 por grupo), a PU pura apresentou a menor
 > resistência à tração (335,7 kPa) e o menor módulo de elasticidade (0,36 MPa — maior flexibilidade),
-> estatisticamente equivalente à espuma de borracha (508,2 kPa); com a alma de malha tubular
-> (`PU/AL`), a tensão máxima saltou para 2.128,5 kPa (equivalente ao silicone puro, 2.315,0 kPa) e o
+> sem diferença estatisticamente significativa em relação à espuma de borracha (508,2 kPa); com a alma de malha tubular
+> (`PU/AL`), a tensão máxima saltou para 2.128,5 kPa (sem diferença estatisticamente significativa frente ao silicone puro, 2.315,0 kPa; ressalva-se que ausência de diferença significativa não constitui teste formal de equivalência) e o
 > módulo subiu para 3,21 MPa, com redução do alongamento de 105,27 % para 68,40 % (pp. 41–46 do
 > PDF). *(Nota de paginação: como o PDF digitalizado possui 71 páginas digitais cuja numeração difere
 > em +13 páginas da numeração impressa do miolo, as referências indicam `p. X [PDF p. Y]`.)*

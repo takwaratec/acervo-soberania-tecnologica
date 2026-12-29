@@ -21,8 +21,6 @@ homologador: "fabio-takwara"
 identificador: "ausente-na-fonte"
 responsavel_curadoria: "Fabio Takwara"
 homologacao_automatica: false
-homologado_por: "Fabio Takwara (ato soberano PR #571, despacho R3, 2026-12-29)"
-parecer: "auditoria externa independente da Editoria Geral (PR #571, issuecomment-8188808246; 45/45 fichas e PDFs no Drive conferidos sem ressalva bloqueante neste item)"
 ---
 
 # Implante de Resina Poliuretana Vegetal em Cranioplastia - Estudo Experimental em Coelhos (Frascino & Braile, 2003)
