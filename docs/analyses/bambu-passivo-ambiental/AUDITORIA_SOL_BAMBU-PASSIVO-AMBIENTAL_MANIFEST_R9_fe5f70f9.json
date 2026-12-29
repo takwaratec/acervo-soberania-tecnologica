@@ -1,0 +1,31 @@
+{
+  "schema": "TAKWARATEC_R4_AUDIT_MANIFEST_R1",
+  "versao": "2.0.0",
+  "manifest_id": "BAMBU-PASSIVO-AMBIENTAL-ACATAMENTO-RESIDUAL-20261228-R9",
+  "status": "ABERTO",
+  "gerado_utc": "2026-12-29T02:47:51Z",
+  "tipo": "DELTA_ACATAMENTO_RESIDUAL_PR566",
+  "frente": "bambu-passivo-ambiental",
+  "autoridade": "FABIO_TAKWARA — acatamento das ressalvas do parecer residual independente PR #566, 2026-12-28",
+  "alvo_branch": "antigravity/bambu-passivo-saneamento-b02-20261228",
+  "alvo_commit": "fe5f70f92eb38a1870ae2f53c0f1bf40e84f9bb4",
+  "head_web_preservado": "8eb9bcf55868179d7d398226749bb414a8d7fab8",
+  "arquivos_do_delta": [
+    {
+      "path": "docs/analyses/bambu-passivo-ambiental/LEITURA_estado-da-arte-passivo-ambiental.md",
+      "bytes": 40566,
+      "sha256": "2c73a10d767b1f3151d0b2cbe5c35f4e5f2654ce7dee12308e206a182e10c15a"
+    },
+    {
+      "path": "docs/analyses/bambu-passivo-ambiental/NOTA_R7_SANEAMENTO_B01_B02_20261228.md",
+      "bytes": 3416,
+      "sha256": "363f992cceb8653a467817d92045bbce98070c44f4515b9474e15bb428c02a17"
+    },
+    {
+      "path": "docs/analyses/bambu-passivo-ambiental/NOTA_R8_SANEAMENTO_EDITORIAL_DOCUMENTAL_20261228.md",
+      "bytes": 6069,
+      "sha256": "f38ae5e9bdf1a18307de0d0355494eabf8edfaaaee1f34790c4608aa5eb0e2f1"
+    }
+  ],
+  "homologacao_automatica": false
+}
