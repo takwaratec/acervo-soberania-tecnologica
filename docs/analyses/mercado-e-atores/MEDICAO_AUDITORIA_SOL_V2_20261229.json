@@ -2,7 +2,7 @@
   "schema": "ACERVO_MEDICAO_AUDITORIA_SOL_V2",
   "frente": "MERCADO-E-ATORES",
   "auditor_externo_designado": "Editoria Geral (GPT Sol)",
-  "goal": "PR574_MERCADO_E_ATORES_FECHAMENTO_AUTORAL_DOCUMENTAL_TERMINAL_R4",
+  "goal": "PR574_MERCADO_E_ATORES_AJUSTE_FINAL_MERGE_R4",
   "data": "2026-12-29",
   "branch": "antigravity/mercado-e-atores-homologacao-r4-20261229",
   "total_arquivos_medidos": 40,
@@ -59,8 +59,8 @@
     },
     {
       "path": "docs/analyses/mercado-e-atores/abertura-executiva.md",
-      "bytes": 8146,
-      "sha256": "c7ac28565f4b96bf704679b7a369fa5ddc70c193bafd2611f9772e36f5699e81"
+      "bytes": 8399,
+      "sha256": "dfd1bf061b569cd953ed2fba3cd83f706d95b7c27da741ac63e6e4c979f17849"
     },
     {
       "path": "docs/analyses/mercado-e-atores/auditoria_interna_teco/ACATAMENTO_R1_20261225.md",
@@ -124,8 +124,8 @@
     },
     {
       "path": "docs/analyses/mercado-e-atores/estado-da-arte-mercado-e-atores.md",
-      "bytes": 22199,
-      "sha256": "bf4fdaa6f33df3f1da80bcd3bc9c89822085fdd45249a08b7bfea95622b440dd"
+      "bytes": 22224,
+      "sha256": "d2a5b2d820e0e3a5c03ed9e697ce951964580deba5a5fabe2211b5ab7085812c"
     },
     {
       "path": "docs/analyses/mercado-e-atores/fomento-credito-rural-camara-setorial-2024-2026.md",
@@ -139,8 +139,8 @@
     },
     {
       "path": "docs/analyses/mercado-e-atores/index.md",
-      "bytes": 9368,
-      "sha256": "dacf65d4f3d20764a918edaebf8e16fa49c345d05a911825afa869db48af9b98"
+      "bytes": 9477,
+      "sha256": "c4dd4a1e75d2dfa53bd964537534e3e2e94fde0afca6b2ce35eb3a1c89c7331d"
     },
     {
       "path": "docs/analyses/mercado-e-atores/instituicoes-e-empresas-com-bambu.md",
@@ -194,8 +194,8 @@
     },
     {
       "path": "docs/analyses/mercado-e-atores/sintese-achados-mercado-e-atores.md",
-      "bytes": 9493,
-      "sha256": "9f9a1ae931c5e6de3da470a751ebcf6c4a8de28f3aa7f33da2abc208ab405bf5"
+      "bytes": 9549,
+      "sha256": "07c570d10f3220f292c58fba99e7b1a883e0e74a22db498db1ed9c0349049338"
     },
     {
       "path": "docs/analyses/mercado-e-atores/tabocal-em-concessao-florestal-p4.md",

@@ -64,8 +64,7 @@ importador.
 
 **Sustenta** quatro decisões. Pedir oficialmente a execução dos instrumentos de fomento, porque os órgãos sabem e a lacuna é de publicação. Incluir
 o bambu no instrumento de classificação de atividades, porque hoje **não existe CNAE de plantio, de estrutura nem de muda**, e sem código o
-produtor entra como outro produto. Tratar a **normatização e a avaliação de conformidade** como etapa anterior ao fomento, porque o dossiê mede que
-não há norma que garanta serviço. E apoiar **logística de colheita e transporte**, restrição que duas fontes independentes apontam.
+produtor entra como outro produto. Tratar o **aprimoramento da normalização e da avaliação de conformidade** como etapa articulada ao fomento — reconhecendo que existem normas técnicas estruturais identificadas em catálogo (cuja leitura integral não foi realizada neste acervo) e lacunas específicas de avaliação de conformidade fora do uso estrutural, sem declarar vazio normativo absoluto nem garantia automática de desempenho. E apoiar **logística de colheita e transporte**, restrição que duas fontes independentes apontam.
 
 **Não sustenta** quatro decisões. Não sustenta afirmar o tamanho do mercado interno. Não sustenta afirmar que o déficit decorre da falta de
 regulamentação. Não sustenta estimar benefício de programa de plantio, porque não há produtividade nem área confirmada. E **não sustenta escolher
