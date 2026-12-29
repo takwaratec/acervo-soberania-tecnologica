@@ -6,9 +6,10 @@ titulo: "A verba que o titular pode provar, do orçamento à prestação de cont
 data_revisao: 2026-12-13
 responsavel_curadoria: Fabio Takwara
 gaveta: mercado-e-atores
-frente: VARREDURA-EDITAIS
+frente: MERCADO-E-ATORES
 metodo: "documentos privados do titular, recebidos e custodiados sem alteracao; nenhum dado de fonte aberta soma-se a eles sem declaração"
 proveniencia: "externo/verbas-progrupos/ com sha256 no REGISTRO_CUSTODIA_PROGRUPOS.json, 8 arquivos (5 distintos e 3 duplicatas byte a byte), incluindo a planilha de prestação de contas parcial"
+hash_sha256: "a1577457a9b912d312bf113891c0124ad3f0452661885aa8cc75f1710fb21421"
 ---
 
 # A verba que o titular pode provar

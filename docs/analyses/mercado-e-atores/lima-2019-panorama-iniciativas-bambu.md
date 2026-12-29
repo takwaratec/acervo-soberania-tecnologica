@@ -1,6 +1,8 @@
 ---
 tipo_documental: ficha-cientifica
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
+homologacao_automatica: false
+homologado_por: "Fabio Takwara (ato soberano expresso em 2026-12-29, PR #574)"
 fonte_primaria: PDF integral conferido (375 páginas; campo de 2014 a 2016)
 identificador: "tese de doutorado, Unicamp — sem DOI registrado"
 proveniencia: "acervo-soberania-tecnologica/_privado/fontes-academicas/2019-lima-bambus-nativos-brasil/original.pdf; sha256 a58ab235a126547e29a3ca498df5f8ac4b1a9717b891ddeb5682ee7098d0a809; 9.276.845 bytes"

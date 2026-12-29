@@ -1,22 +1,21 @@
 ---
-tipo_documental: estado-da-arte
+tipo_documental: instrumento-de-pesquisa
 estado_documental: em-revisao-documental
-titulo: "Patentes de bambu no INPI: a base aberta responde a porta P1"
-data_revisao: 2026-12-16
-responsavel_curadoria: Fabio F. Resck
+titulo: "Patentes de bambu no INPI: levantamento integral na base de dados abertos"
+data_revisao: 2026-12-29
+responsavel_curadoria: Fabio Takwara
 gaveta: mercado-e-atores
-frente: BAMBU-POLITICA
-gate_do_roteiro: "P1, propriedade intelectual: há depositante brasileiro em bambu no INPI, e a China abriu as patentes?"
+frente: MERCADO-E-ATORES
 publico_alvo: "leitor brasileiro; tomadores de decisão na regulamentação da Lei 12.484/2011"
 declaracao_ia: "produção assistida por inteligência artificial, com leitura de base oficial e conferência por script"
 ---
 
-# Patentes de bambu no INPI: a base aberta responde a porta P1
+# Patentes de bambu no INPI: levantamento integral na base de dados abertos
 
-A porta P1 do roteiro ficou parada porque a busca do pePI derrubava a sessão (6 detalhes lidos de 110).
-O caminho certo, como o próprio roteiro apontou, era a base aberta de patentes do INPI. Foi percorrido: os
+O levantamento na consulta web do pePI interrompia a sessão após poucos registros (6 detalhes lidos de 110).
+O caminho metodológico confiável foi a base aberta de patentes do INPI: os
 arquivos de patentes do portal **dadosabertos.inpi.gov.br** (extração de 12/12/2026, 5 arquivos, 1,6 GB)
-foram baixados, e o universo inteiro foi lido por script.
+foram baixados e processados integralmente por script.
 
 ## 1. O universo
 
@@ -100,7 +99,6 @@ incentivo a patenteamento deveria olhar para esses 91 e não para a tese de "Chi
 
 ---
 
-**Fontes custodiadas** (sha256 em `REGISTRO_CUSTODIA_P1.json`, no acervo privado):
-INPI Dados Abertos, portal `dadosabertos.inpi.gov.br`, arquivos `PATENTES_CONTEUDO.csv`,
-`PATENTES_DADOS_BIBLIOGRAFICOS.csv`, `PATENTES_DEPOSITANTES.csv`, `PATENTES_DESPACHOS.csv`,
-`PATENTES_CLASSIFICACAO_IPC.csv`; e o derivado `P1_PATENTES_BAMBU_TITULO.json` (91 processos).
+## Referências
+
+- BRASIL. Instituto Nacional da Propriedade Industrial (INPI). *Portal de Dados Abertos — Patentes* (`PATENTES_CONTEUDO.csv`, `PATENTES_DADOS_BIBLIOGRAFICOS.csv`, `PATENTES_DEPOSITANTES.csv`, `PATENTES_DESPACHOS.csv`, `PATENTES_CLASSIFICACAO_IPC.csv`), extração de 12/12/2026. Disponível em: https://dadosabertos.inpi.gov.br/. Custódia privada com `sha256` em `REGISTRO_CUSTODIA_P1.json` e derivado `P1_PATENTES_BAMBU_TITULO.json` (91 processos).

@@ -6,7 +6,7 @@ titulo: "O bambuzeiro e o crédito: o caso de Planalto, no Rio Grande do Sul, e 
 data_revisao: 2026-12-13
 responsavel_curadoria: Fabio Takwara
 gaveta: mercado-e-atores
-frente: VARREDURA-EDITAIS
+frente: MERCADO-E-ATORES
 metodo: "verificação nominal em fonte aberta; nenhuma confirmação com o titular; nenhum dado bancário"
 proveniencia: "externo/editais/BAMBUSC_KA_HA.html, MONGABAY_BAMBU_2025.html, ELOIDEMAR_BAMBU_2016.html, CAMARA_COMISSAO_AGRI_BAMBU.html, PRONAF_RS_BAMBU_2015.html"
 ---

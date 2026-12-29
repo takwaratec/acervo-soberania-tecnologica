@@ -1,6 +1,8 @@
 ---
 tipo_documental: instrumento-de-pesquisa
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
+homologacao_automatica: false
+homologado_por: "Fabio Takwara (ato soberano expresso em 2026-12-29, PR #574)"
 titulo: "Escopo da frente MERCADO-E-ATORES: o que o eixo mede, com que corpus e com que lacuna"
 data_revisao: 2026-12-13
 responsavel_curadoria: Fabio Takwara

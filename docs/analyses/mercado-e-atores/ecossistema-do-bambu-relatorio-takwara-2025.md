@@ -8,7 +8,8 @@ proveniencia: "/Users/fabiotakwara/Documents/BAMBUBR/Ecossistema do Bambu no Bra
 data_revisao: 2026-12-13
 responsavel_curadoria: Fabio Takwara
 gaveta: mercado-e-atores
-frente: VARREDURA-ATORES
+frente: MERCADO-E-ATORES
+hash_sha256: "58cc537fb835e09c807622c57883012f7171b68d2181a49bbbc27872e27623e8"
 ---
 
 # O documento que já existe, e o que ele resolve

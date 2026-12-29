@@ -1,14 +1,17 @@
 ---
 tipo_documental: instrumento-de-pesquisa
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
+homologacao_automatica: false
+homologado_por: "Fabio Takwara (ato soberano expresso em 2026-12-29, PR #574)"
 versao: 3
 titulo: "O dinheiro que já foi posto no bambu: os editais federais, a verba estadual do Acre e o que continua fora da vista"
 data_revisao: 2026-12-13
 responsavel_curadoria: Fabio Takwara
 gaveta: mercado-e-atores
-frente: VARREDURA-EDITAIS
+frente: MERCADO-E-ATORES
 metodo: "busca em fonte aberta; edital e resultado de 2008 lidos no original do CNPq, com texto extraído; relação de habilitação da Finep de 2024 lida no PDF original; sem acesso a sistema interno de fomento"
 proveniencia: "externo/editais/ com sha256 no REGISTRO_CUSTODIA_EDITAIS.json, 42 arquivos; inclui CNPQ_CHAMADA_25_2008.pdf, CNPQ_RESULTADO_25_2008.pdf e FINEp_CTAGRO_2024.pdf"
+hash_sha256: "07419beb8588a69c8312d89c69d9ce6b68738cd2d25cb65050745acc27e2932e"
 ---
 
 # O dinheiro que já foi posto no bambu

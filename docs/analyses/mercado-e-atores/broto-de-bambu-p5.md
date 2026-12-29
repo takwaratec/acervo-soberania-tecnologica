@@ -1,17 +1,16 @@
 ---
-tipo_documental: estado-da-arte
+tipo_documental: instrumento-de-pesquisa
 estado_documental: em-revisao-documental
-titulo: "Broto de bambu: o que o Brasil regula, o que a Codex fixa, e o que o MAPA não tem"
-data_revisao: 2026-12-16
-responsavel_curadoria: Fabio F. Resck
+titulo: "Broto de bambu: o que o Brasil regula, o que o Codex fixa e o que falta no MAPA"
+data_revisao: 2026-12-29
+responsavel_curadoria: Fabio Takwara
 gaveta: mercado-e-atores
-frente: BAMBU-POLITICA
-gate_do_roteiro: "P5, broto de bambu: existe norma de identidade e qualidade para o broto, e há produto registrado?"
+frente: MERCADO-E-ATORES
 publico_alvo: "leitor brasileiro; tomadores de decisão na regulamentação da Lei 12.484/2011"
 declaracao_ia: "produção assistida por inteligência artificial, com leitura de norma oficial e conferência por script"
 ---
 
-# Broto de bambu: o que o Brasil regula, o que a Codex fixa, e o que o MAPA não tem
+# Broto de bambu: o que o Brasil regula, o que o Codex fixa e o que falta no MAPA
 
 ## 1. O que existe no Brasil
 
@@ -21,10 +20,7 @@ Pecíolos", com **limite de 0,20 mg/kg** após lavagem. É o que a norma faz: **
 limite de contaminante**. Não é reconhecimento de comestibilidade, não é norma de identidade e qualidade, não
 é autorização sanitária de comercialização.
 
-**MAPA.** A pesquisa aberta e a leitura do **Compêndio de Produtos Vegetais** (332 páginas) e da legislação de
-produtos vegetais acham **zero "bambu" e zero "broto de bambu"**: não existe padrão oficial de classificação
-nem padrão de identidade e qualidade aprovado para broto de bambu. **Não há, nesta leitura, norma de
-identidade e qualidade brasileira para broto de bambu.**
+**MAPA.** A pesquisa aberta e a leitura do **Compêndio de Produtos Vegetais** (332 páginas) e da legislação consultada neste recorte acham **zero "bambu" e zero "broto de bambu"**: não foi localizada, no corpus consultado, norma oficial de classificação ou padrão de identidade e qualidade aprovado para broto de bambu. Essa ausência limita-se ao corpus consultado e **não autoriza inferir proibição sanitária ou alimentar** da comercialização do broto.
 
 **DOU (2026).** A busca de "broto de bambu" no DOU de 2026 não devolve norma nova. A pesquisa do in.gov.br
 estava em manutenção e a busca alternativa devolveu zero; ausência **procurada em fonte em transição**, e
@@ -48,8 +44,8 @@ vender fresco.
 
 Não há padrão oficial de classificação para broto de bambu no MAPA (seção 1); a classificação vegetal só é
 obrigatória para produto **que tem padrão oficial** (Lei 9.972/2000). Sem norma de identidade, o produtor
-não tem a norma para cumprir. **Não localizei registro de produto de broto de bambu no MAPA**, e o
-caminho para verificar (consulta a produto do MAPA) não foi percorrido por mí. Isso é o que falta.
+não tem a norma para cumprir. **Não foi localizado registro de produto de broto de bambu no MAPA**, e o
+caminho para verificar (consulta direta a produtos registrados no MAPA) não foi percorrido nesta rodada. Isso é o que falta.
 
 ## 4. O que o decreto pode dizer
 
@@ -62,5 +58,9 @@ caminho para verificar (consulta a produto do MAPA) não foi percorrido por mí.
 
 ---
 
-**Fontes custodiadas** (sha256 em `REGISTRO_CUSTODIA_P4_P5.json`, no acervo privado): ANVISA IN 160/2022
-(limites de contaminante); Compêndio de Produtos Vegetais, MAPA (332 p.); Codex CXS 241-2003 (2015).
+## Referências
+
+- BRASIL. Agência Nacional de Vigilância Sanitária (ANVISA). *Instrução Normativa nº 160, de 1º de julho de 2022* (estabelece os limites máximos tolerados de contaminantes em alimentos — broto de bambu *Bambusa vulgaris* em "Hastes Jovens e Pecíolos", 0,20 mg/kg).
+- BRASIL. Lei nº 9.972, de 25 de maio de 2000 (institui a classificação de produtos vegetais, subprodutos e resíduos de valor econômico).
+- BRASIL. Ministério da Agricultura e Pecuária (MAPA). *Compêndio de Produtos Vegetais* (332 p.).
+- CODEX ALIMENTARIUS (FAO/OMS). *Standard for Canned Bamboo Shoots — CXS 241-2003* (adotada em 2003, emendada em 2015). Custódia privada com `sha256` em `REGISTRO_CUSTODIA_P4_P5.json`.

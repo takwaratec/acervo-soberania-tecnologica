@@ -1,17 +1,16 @@
 ---
-tipo_documental: estado-da-arte
+tipo_documental: instrumento-de-pesquisa
 estado_documental: em-revisao-documental
-titulo: "Tabocal em concessão florestal: o edital novo não o nomeia, e o que isso não prova"
-data_revisao: 2026-12-16
-responsavel_curadoria: Fabio F. Resck
+titulo: "Tabocal em concessão florestal federal: análise dos editais do Serviço Florestal Brasileiro"
+data_revisao: 2026-12-29
+responsavel_curadoria: Fabio Takwara
 gaveta: mercado-e-atores
-frente: BAMBU-POLITICA
-gate_do_roteiro: "P4, concessão florestal e tabocal: o Serviço Florestal enquadra tabocal como floresta pública sob manejo em algum edital?"
+frente: MERCADO-E-ATORES
 publico_alvo: "leitor brasileiro; tomadores de decisão na regulamentação da Lei 12.484/2011"
 declaracao_ia: "produção assistida por inteligência artificial, com leitura de edital oficial e conferência por script"
 ---
 
-# Tabocal em concessão florestal: o edital não o nomeia, e o que isso não prova
+# Tabocal em concessão florestal federal: o edital não o nomeia, e o que isso não prova
 
 ## 1. O que foi lido
 
@@ -38,7 +37,7 @@ O Anexo 6 é o anexo onde os produtos aparecem, e é por ele que o enquadramento
 A **definição de PFNM adotada é de espécie arbórea ou arbustiva** o bambu (gramínea, colmo) não entra nessa definição. E o produto só é explorável **se previsto no Plano de Restauração Florestal** e, para
 espécies protegidas, "desde que não seja vedada a sua exploração por regulamentação específica".
 
-**A pergunta da P4 é respondida no que se lê:** o edital brasileiro não nomeia o tabocal; ele não está
+**A pergunta central é respondida no que se lê:** o edital brasileiro não nomeia o tabocal; ele não está
 entre os produtos. **O que isso NÃO prova:** que o SFB não possa admiti-lo. O próprio anexo diz que o
 regime é o do PRF; e o SFB não publica um "não" sobre bambu, e não há documento de negativa. A resposta
 formal é do órgão, e o silêncio do edital é um achado sobre este edital, não sobre o SFB.
@@ -54,13 +53,12 @@ formal é do órgão, e o silêncio do edital é um achado sobre este edital, n�
 
 ## 4. O que isso significa para o decreto
 
-P4 é a porta mais barata de resolver com um pedido de informação, não com busca. Até lá, o que se pode
+Esta lacuna é a mais simples de resolver por pedido formal de informação (e-SIC), não por busca adicional. Até lá, o que se pode
 dizer ao decisor é factual: **os editais de concessão federais publicados entre 2024 e 2026 não nomeiam
 formação com bambu**, e o regime de PFNM do edital de Altamira exige **espécie arbórea ou arbustiva**. Se
-o regulamento quer que o tabocal entre em concessão, precisa abrir a porta, e a lacuna está declarada.
+o regulamento quer que o tabocal entre em concessão, precisa abrir explicitamente esse enquadramento, e a lacuna está declarada.
 
----
+## Referências
 
-**Fontes custodiadas** (sha256 em `REGISTRO_CUSTODIA_P4_P5.json`, no acervo privado): proposta de edital de
-Altamira (02/09/2026, 54 p.), Anexo 1 (6 p.), Anexo 2 (19 p.), Anexo 6 (2 p.); edital de Jatuarana e os
-outros da rodada anterior.
+- BRASIL. Serviço Florestal Brasileiro (SFB). *Proposta de Edital de Concessão Florestal da Floresta Nacional de Altamira* (02/09/2026, 54 p.), *Anexo 1* (6 p.), *Anexo 2* (19 p.) e *Anexo 6 — Produtos e serviços passíveis de exploração* (2 p.). Custódia privada com `sha256` em `REGISTRO_CUSTODIA_P4_P5.json`.
+- BRASIL. Serviço Florestal Brasileiro (SFB). *Editais de concessão florestal de Jatuarana, Mulata, Pau-Rosa, Iquiri e Gleba Castanho* (levantamento documental 2024–2026).

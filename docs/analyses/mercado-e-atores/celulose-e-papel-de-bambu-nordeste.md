@@ -1,10 +1,12 @@
 ---
 tipo_documental: ficha-cientifica
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
+homologacao_automatica: false
+homologado_por: "Fabio Takwara (ato soberano expresso em 2026-12-29, PR #574)"
 fonte_primaria: "notícia técnica (Remade/O Papel, 2005); pronunciamento no Senado Federal (2006); reportagem da Folha de S.Paulo (2008); Cadastro Nacional de CNPJ; monitoramento de recuperação judicial"
 identificador: "sem DOI; fontes listadas uma a uma na seção 1"
 proveniencia: "5 documentos de origem custodiados em 01-mercado-e-atores/externo/ (REMADE 2005, Senado 2006, Folha 2008, Movimento Economico 2025, BambuSC historia do bambu)"
-data_revisao: 2026-12-13
+data_revisao: 2026-12-29
 responsavel_curadoria: Fabio Takwara
 gaveta: mercado-e-atores
 frente: MERCADO-E-ATORES
@@ -68,9 +70,9 @@ frente: MERCADO-E-ATORES
 - **clientes** (McDonald's, Unilever, Natura, Nestlé);
 - **mercado externo** (20% a 30% da produção da Portela).
 
-**E fecharam.** O motivo declarado pela empresa é **logística**: custo de escoar produção e de trazer matéria-prima. **É a restrição que a empresa declarou, e ela é de infraestrutura, não de material nem de processo.**
+**E fecharam.** O motivo declarado pela empresa em reportagem de 2008 especificamente para a operação maranhense (Itapagé) é **logística**: custo de escoar produção e de trazer matéria-prima — trata-se de motivo atribuído pela própria empresa na imprensa, não de causa exclusiva demonstrada por auditoria contábil independente.
 
-**E é o contraponto que o resto do corpus não tem.** Lima (2019) mede 222 iniciativas confirmadas, todas de micro e pequeno porte, com 6 pessoas em média e 18 de 22 sem financiamento. Este documento mostra que **havia indústria acima da microescala** — e que ela **não existia mais quando o levantamento foi feito, em 2014-2016**. É uma das razões pelas quais o panorama de 2019 encontrou só microescala: **a escala média tinha quebrado**.
+**E é o contraponto que o resto do corpus não tem.** Lima (2019) mede 222 iniciativas confirmadas, de micro e pequeno porte, com 6 pessoas em média e 18 de 22 sem financiamento. Este documento mostra que **havia indústria acima da microescala** — com a Itapagé já fechada desde dezembro de 2005 quando o campo de Lima foi feito (2014–2016), enquanto a Cepasa (PE) ainda operava até comunicar encerramento temporário em **2017**. Além disso, conforme a ficha incremental [bioenergia-industrial-bambu-mato-grosso-fs.md](bioenergia-industrial-bambu-mato-grosso-fs.md), uma frente industrial contemporânea de biomassa cativa em Mato Grosso reintroduz escala privada fora do setor de celulose.
 
 ## 6. Avaliação crítica e limitações
 
@@ -88,9 +90,17 @@ frente: MERCADO-E-ATORES
 
 É a **terceira fonte primária do eixo** e a única que dá **escala industrial**. Serve a quatro usos:
 
-1. **Contrapor ao retrato de microescala** — a cadeia teve fábrica de 6 mil t/mês e 30 mil hectares plantados.
-2. **Localizar o gargalo** — a empresa declarou **logística**, não tecnologia nem mercado.
-3. **Explicar o panorama de 2019** — quando Lima foi a campo (2014-2016), a indústria de porte já havia quebrado.
-4. **Servir de pergunta ao decreto** — se a matéria-prima continua plantada e a indústria fechou, **o que aconteceu com o ativo?**
+1. **Contrapor ao retrato de microescala** — a cadeia teve fábricas com capacidade declarada em notícia de 2005 de 6 mil e 6,5 mil t/mês (não produção anual medida) e 25 a 30 mil hectares plantados reportados em 2008.
+2. **Localizar o gargalo declarado** — a empresa atribuiu o fechamento em 2008 a custos de **logística**, sem demonstração contábil independente de causalidade exclusiva.
+3. **Contextualizar o panorama de 2019** — quando Lima foi a campo (2014–2016), a Itapagé (MA) já havia fechado em 2005, enquanto a Cepasa (PE) só comunicou encerramento em 2017.
+4. **Servir de pergunta ao decreto** — ver o desdobramento fundiário de 2026 em [grupo-joao-santos-pgfn-incra-terras-2026.md](grupo-joao-santos-pgfn-incra-terras-2026.md).
 
-**O que ela não sustenta:** que a indústria ainda opera; que a produção era das cifras declaradas; ou que o fracasso decorreu de deficiência técnica.
+**O que ela não sustenta:** que a indústria de celulose ainda opera; que a produção efetiva correspondia às capacidades declaradas na notícia de 2005; ou que o encerramento decorreu de causa única demonstrada.
+
+## Referências
+
+- REMADE / O PAPEL (SBS). Notícia técnica sobre a produção de papel e celulose de *Bambusa vulgaris* nas fábricas Portela (PE) e Itapagé (MA) do Grupo João Santos, 22/11/2005.
+- BRASIL. Senado Federal. *Pronunciamento do Senador João Alberto Souza (PMDB-MA) em plenário sobre o fechamento da Itapagé em Coelho Neto (MA)*, 16/02/2006.
+- FOLHA DE S.PAULO. Reportagem especial sobre Coelho Neto (MA), os 25–30 mil hectares de bambu e o fechamento da Itapagé, 04/09/2008.
+- KLEINE, H. J. *Um pouco da história do bambu no Brasil*. Associação Catarinense do Bambu (BambuSC).
+- MOVIMENTO ECONÔMICO. Reportagem sobre a homologação do plano de recuperação judicial do Grupo João Santos pela 15ª Vara Cível do TJPE (processo `0169521-37.2022.8.17.2001`), 08/02/2025.

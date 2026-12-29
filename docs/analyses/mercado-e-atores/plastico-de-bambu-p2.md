@@ -1,20 +1,18 @@
 ---
-tipo_documental: estado-da-arte
+tipo_documental: instrumento-de-pesquisa
 estado_documental: em-revisao-documental
-titulo: "O plástico de bambu: o que a fonte aberta alcança, e o que não alcança"
-data_revisao: 2026-12-15
-responsavel_curadoria: Fabio F. Resck
+titulo: "Utensílios de resina com pó de bambu: evidência sanitária, marco regulatório e lacunas"
+data_revisao: 2026-12-29
+responsavel_curadoria: Fabio Takwara
 gaveta: mercado-e-atores
-frente: BAMBU-POLITICA
-gate_do_roteiro: "P2, plástico de bambu (a laminação usa formaldeído, qual é o tratamento na ponta e qual é o destino do resíduo)"
+frente: MERCADO-E-ATORES
 publico_alvo: "leitor brasileiro; tomadores de decisão na regulamentação da Lei 12.484/2011"
 declaracao_ia: "produção assistida por inteligência artificial, com conferência de fonte por trecho literal e sha256"
 ---
 
-# O plástico de bambu: a leitura aberta, sem aquisição
+# Utensílios de resina com pó de bambu: evidência sanitária e marco regulatório
 
-Este é o fechamento da porta P2 do roteiro, com o que a fonte aberta alcança e sem comprar nada. O que
-é pago fica declarado como não adquirido, e o que couber à autoridade fazer.
+Este levantamento reúne o que as fontes públicas abertas permitem comprovar sobre utensílios de resina melamina-formaldeído com carga de pó de bambu em contato com alimentos, distinguindo-os claramente de produtos de **bambu maciço**. Para a síntese homologada e o mapeamento completo das 19 fichas técnicas do tema (incluindo regulamentos europeus 2023/1442 e 2025/2240 e avaliação EFSA), remeter à gaveta dedicada em [estado-da-arte-bambu-plastico-unificado-r1.md](../bambu-plastico/estado-da-arte-bambu-plastico-unificado-r1.md) (homologada em [ATA_DE_HOMOLOGACAO_20261229.md](../bambu-plastico/ATA_DE_HOMOLOGACAO_20261229.md)). O que depende de norma paga ou ato de autoridade sanitária fica declarado como não adquirido.
 
 ## 1. O que o nome "bambu" esconde no produto de mesa
 
@@ -117,7 +115,12 @@ positiva da RDC 56/2012; e propor, no Comex, **desdobramento de NCM** para separ
 
 ---
 
-**Fontes custodiadas** (sha256 em `REGISTRO_CUSTODIA_P2.json`, no acervo privado): Baviera/LGL 2018;
-Comissão Europeia, "Bamboozling" 2022; nota do grupo de trabalho de FCM, 23/06/2020; BfR, FAQ de
-17/07/2026; ANVISA, perguntas e respostas de 2020, p. 40-41; ANVISA RDC 589/2021; ficha oficial da
-GB 18580-2025; Liu et al. 2024, *Toxics* 12:143; recorte Comex de 2020 a 2025.
+## Referências
+
+- ANVISA. *Resolução de Diretoria Colegiada (RDC) nº 56, de 16 de novembro de 2012* (lista positiva de monômeros e substâncias para embalagens e equipamentos plásticos em contato com alimentos); *RDC nº 589/2021*; e *Perguntas e Respostas sobre Materiais em Contato com Alimentos* (2020, p. 40–41).
+- BAVARIAN HEALTH AND FOOD SAFETY AUTHORITY (LGL). *Ensaios de migração de formaldeído e melamina em utensílios anunciados como bambu*, 2018.
+- BUNDESINSTITUT FÜR RISIKOBEWERTUNG (BfR). *FAQ sobre artigos de melamina com carga de bambu ("bamboo ware")*, 17/07/2026.
+- CHINA. *GB 18580-2025 — Interior decorating and refurbishing materials: Limit of formaldehyde emission of wood-based panels and finishing products*, publicada em 30/05/2025, vigente desde 01/06/2026 (ficha catalográfica oficial; texto pago não adquirido).
+- COMISSÃO EUROPEIA. *Coordinated Control Plan "Bamboozling"* (abr/2022) e *Nota do Grupo de Trabalho de Materiais em Contato com Alimentos (FCM)*, 23/06/2020.
+- LIU, Y. et al. Migration of melamine from bamboo-fiber and melamine tableware sampled in Shanghai. *Toxics*, v. 12, n. 2, p. 143, fev. 2024.
+- BRASIL. MDIC. *Comex Stat — Recorte de 2020 a 2025 para artigos de mesa, cozinha e louça descartável de bambu*. Custódia privada com `sha256` em `REGISTRO_CUSTODIA_P2.json`.
