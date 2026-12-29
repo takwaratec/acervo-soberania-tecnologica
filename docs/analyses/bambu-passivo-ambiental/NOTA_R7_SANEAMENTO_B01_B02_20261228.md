@@ -1,6 +1,6 @@
 ---
-schema: ACERVO_NOTA_RODADA_R1
-tipo_documental: nota-operacional
+schema: ACERVO_NOTA_R1
+tipo_documental: sintese-critica
 titulo: "Nota R7 — saneamento documental terminal B01/B02 (2026-12-28)"
 gaveta: bambu-passivo-ambiental
 frente: BAMBU-PASSIVO-AMBIENTAL
