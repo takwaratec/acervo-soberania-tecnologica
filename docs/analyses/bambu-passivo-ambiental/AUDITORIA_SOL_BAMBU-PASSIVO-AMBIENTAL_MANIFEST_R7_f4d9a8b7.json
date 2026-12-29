@@ -1,0 +1,51 @@
+{
+  "schema": "TAKWARATEC_R4_AUDIT_MANIFEST_R1",
+  "versao": "2.0.0",
+  "manifest_id": "BAMBU-PASSIVO-AMBIENTAL-SANEAMENTO-TERMINAL-20261228-R7",
+  "status": "ABERTO",
+  "gerado_utc": "2026-12-29T00:37:00Z",
+  "tipo": "DELTA_CONTEUDO_TERMINAL",
+  "frente": "bambu-passivo-ambiental",
+  "goal_id": "ALMANAKE_PASSIVO_AMBIENTAL_SANEAMENTO_DOCUMENTAL_TERMINAL_R4",
+  "pr_referencia_web": "https://github.com/takwaratec/TakwaraTec-Acervo-Web/pull/37#issuecomment-8168328096",
+  "autoridade": "FABIO_TAKWARA (soberano) — saneamento documental terminal B01/B02, 2026-12-28",
+  "alvo_branch": "antigravity/bambu-passivo-saneamento-b02-20261228",
+  "alvo_commit": "f4d9a8b77a6dc9ae361ec075790199addb677758",
+  "selo_anterior_preservado": {
+    "rodada": "R6",
+    "alvo_commit": "ac067bcec5b672120ef03e5fa568c67773b17026",
+    "ata_homologacao_preservada": "docs/analyses/bambu-passivo-ambiental/ATA_DE_HOMOLOGACAO_20261224.md",
+    "homologacao_automatica_estendida": false
+  },
+  "referencia_inter_frentes_b01": {
+    "frente_titular": "BAMBU-TRATAMENTO",
+    "branch_candidata": "antigravity/bambu-tratamento-liese-1994-b01-20261228",
+    "commit_candidato": "04a14b7e01a9718fbe07384417e196d888f9775a",
+    "ficha_path": "docs/analyses/bambu-tratamento/ficha-liese-1994-impregnacao-polimeros.md",
+    "ficha_git_blob_sha": "3b22462b3d957311d5efd3909734ae43aa15f789",
+    "ficha_estado_documental": "em-revisao-documental",
+    "pdf_custodiado_sha256": "5eda503ce56df93a6cda64d22bfdd0229b561f760d74b2c3ffa09261f4878868",
+    "ancora_verificada": "PDF p. 2 / folio 44, 3o paragrafo (leitura visual direta confirmada; pp. 4-14 e Tabela 1 nao conferidas nesta rodada)"
+  },
+  "arquivos_do_delta": [
+    {
+      "path": "docs/analyses/bambu-passivo-ambiental/LEITURA_estado-da-arte-passivo-ambiental.md",
+      "bytes": 43335,
+      "sha256": "a68d92ade2dfb03bbfd3b47b11230b2ed89e09f26dd006d0ce2644f1f494b28f",
+      "git_blob_sha": "727b5e660fa98d35e96d15bc532614a7f171e879"
+    },
+    {
+      "path": "docs/analyses/bambu-passivo-ambiental/NOTA_R7_SANEAMENTO_B01_B02_20261228.md",
+      "bytes": 3424,
+      "sha256": "eae611796c1477619b1559320ae3838903a160ccc9f11017d665194c765d9283",
+      "git_blob_sha": "6f9e897c5785e89ba90a821a16b874bc5494b0fa"
+    }
+  ],
+  "ata_anterior_intacta": {
+    "path": "docs/analyses/bambu-passivo-ambiental/ATA_DE_HOMOLOGACAO_20261224.md",
+    "bytes": 6768,
+    "sha256": "c320631d0f95b167920451284fe3abe38e1e4d3f066a901b72a771ffa700fad5",
+    "git_blob_sha": "0502387d8d57a4982bad12bc8d5a671d1f91b205"
+  },
+  "homologacao_automatica": false
+}

@@ -1,0 +1,23 @@
+{
+  "schema": "TAKWARATEC_R4_HASHES_RESPONSE_R1",
+  "manifest_id": "BAMBU-PASSIVO-AMBIENTAL-SANEAMENTO-TERMINAL-20261228-R7",
+  "commit_alvo": "f4d9a8b77a6dc9ae361ec075790199addb677758",
+  "manifest_path_lido": "docs/analyses/bambu-passivo-ambiental/AUDITORIA_SOL_BAMBU-PASSIVO-AMBIENTAL_MANIFEST_R7_f4d9a8b7.json",
+  "sha256_do_manifesto": "01b78d3b6294d70b0d0ec0b9f0394033a265a0bcae3e10b3a5a0dd9ddf1ef320",
+  "gerado_utc": "2026-12-29T00:37:00Z",
+  "itens_delta_verificados": [
+    {
+      "path": "docs/analyses/bambu-passivo-ambiental/LEITURA_estado-da-arte-passivo-ambiental.md",
+      "bytes": 43335,
+      "sha256": "a68d92ade2dfb03bbfd3b47b11230b2ed89e09f26dd006d0ce2644f1f494b28f",
+      "git_blob_sha": "727b5e660fa98d35e96d15bc532614a7f171e879"
+    },
+    {
+      "path": "docs/analyses/bambu-passivo-ambiental/NOTA_R7_SANEAMENTO_B01_B02_20261228.md",
+      "bytes": 3424,
+      "sha256": "eae611796c1477619b1559320ae3838903a160ccc9f11017d665194c765d9283",
+      "git_blob_sha": "6f9e897c5785e89ba90a821a16b874bc5494b0fa"
+    }
+  ],
+  "pdf_liese_1994_custodia_verificada_sha256": "5eda503ce56df93a6cda64d22bfdd0229b561f760d74b2c3ffa09261f4878868"
+}
