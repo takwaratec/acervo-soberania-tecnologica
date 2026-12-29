@@ -1055,7 +1055,19 @@ def reconciliar(ctx: Contexto, *, doi: str | None = None, deposito: str | None =
     verificacao_arquivos = None
     if manifesto and registro:
         esperados = {Path(a["caminho"]).name: a["sha256"] for a in (manifesto.get("arquivos") or [])}
-        entradas = ((registro.get("files") or {}).get("entries") or {}) if isinstance(registro.get("files"), dict) else {}
+        files_obj = registro.get("files")
+        if isinstance(files_obj, dict):
+            entradas = files_obj.get("entries") or {}
+        elif isinstance(files_obj, list):
+            entradas = {}
+            for f in files_obj:
+                if isinstance(f, dict):
+                    nome = f.get("filename") or f.get("key") or f.get("name")
+                    if nome:
+                        entradas[nome] = {"checksum": f.get("checksum"),
+                                          "size": f.get("size") or f.get("filesize")}
+        else:
+            entradas = {}
         encontrados = {}
         erros = []
         for nome, info in entradas.items():
