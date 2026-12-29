@@ -1,0 +1,28 @@
+{
+  "schema": "ACERVO_MEDICAO_ATUALIZACAO_R4",
+  "frente": "BAMBU-POLITICA",
+  "data": "2026-12-29",
+  "base_homologada_preservada": {
+    "pr_564_merge": "c1f3cfb9afa1c4d245b2497b0dd2686bd8227be3",
+    "pr_567_adendo_v41_merge": "8b118f055bf794e51b4c71ca652ac02a996a7c3e",
+    "blob_pt_v41": "3f6df94f93e630572f199f72cf08c40e014bbdf9"
+  },
+  "goal_referencia": "https://github.com/takwaratec/acervo-soberania-tecnologica/pull/567#issuecomment-8201105751",
+  "arquivos": [
+    {
+      "arquivo": "docs/analyses/regulamentacao-lei-bambu/estado-da-arte-regulamentacao-lei-bambu.md",
+      "bytes": 74782,
+      "sha256": "0ea25d054ba59f811104b6f29027c199263530d06df1d5c83112cf29b092129f"
+    },
+    {
+      "arquivo": "docs/analyses/regulamentacao-lei-bambu/REGISTRO_BUSCA_EXTERNA_POLITICA_20261229.md",
+      "bytes": 5726,
+      "sha256": "93747ec5f391bc75671b5245609408b1ebad2e84bf48471cf4e377d12c05d947"
+    },
+    {
+      "arquivo": "docs/analyses/regulamentacao-lei-bambu/PARECER_DIFERENCAS_BAMBU_POLITICA_V42_20261229.md",
+      "bytes": 5987,
+      "sha256": "add0a0ea7964738d8005626aa6bbf694eb4efaa69a0db7ec9edcddd79baaea7b"
+    }
+  ]
+}
