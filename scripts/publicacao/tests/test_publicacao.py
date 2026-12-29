@@ -682,6 +682,21 @@ class TestReconciliacao(BaseTest):
         self.assertFalse(res["verificacao_arquivos"]["ok"])
         self.assertTrue(any("checksum inválido" in e for e in res["verificacao_arquivos"]["erros"]))
 
+    def test_reconciliar_rejeita_sha256_local_divergente_do_manifesto(self):
+        doi = "10.5281/zenodo.2000"
+        self._semear(doi, [P.ORCID_CANONICO], [doi])
+        md = self.raiz / self.manifesto["arquivos"][0]["caminho"]
+        md.write_text("# Artigo\n\nConteúdo local alterado após o manifesto.\n", encoding="utf-8")
+        conteudo = md.read_bytes()
+        self.estado.registros[2000]["files"] = [{
+            "id": "f1", "filename": md.name, "filesize": len(conteudo),
+            "checksum": hashlib.md5(conteudo).hexdigest(),
+        }]
+        self.estado.publico_files_lista = True
+        res = P.reconciliar(self.ctx, doi=doi, manifesto=self.manifesto)
+        self.assertFalse(res["verificacao_arquivos"]["ok"])
+        self.assertTrue(any("sha256 divergente" in e for e in res["verificacao_arquivos"]["erros"]))
+
 
 class TestReciboEInventario(BaseTest):
     def test_recibo_nao_contem_segredo(self):
