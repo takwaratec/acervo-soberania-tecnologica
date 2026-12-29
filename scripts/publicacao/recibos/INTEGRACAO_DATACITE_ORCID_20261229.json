@@ -1,0 +1,56 @@
+{
+ "schema": "TAKWARATEC_PUBLICACAO_R1",
+ "acao": "INTEGRACAO_DATACITE_ORCID",
+ "objeto": "0000-0001-8815-3885",
+ "gerado_utc": "2026-12-29T05:02:20Z",
+ "resultado": {
+  "gerado_utc": "2026-12-29T05:02:20Z",
+  "orcids": {
+   "0000-0001-8815-3885": {
+    "orcid": "0000-0001-8815-3885",
+    "nome": "Fabio Takwara",
+    "bio_presente": true,
+    "keywords": [],
+    "urls": 0,
+    "obras_publicas": 0,
+    "doi_obras": []
+   },
+   "0009-0002-6044-2583": {
+    "orcid": "0009-0002-6044-2583",
+    "nome": "Fabio Takwara",
+    "bio_presente": false,
+    "keywords": [
+     "sustentabilidade",
+     "bambu",
+     "justiça climática"
+    ],
+    "urls": 2,
+    "obras_publicas": 3,
+    "doi_obras": [
+     "10.5281/zenodo.17225868",
+     "10.5281/zenodo.17229601",
+     "10.5281/zenodo.17253772"
+    ]
+   }
+  },
+  "integracao_datacite_orcid": {
+   "estado": "AUTO_UPDATE_INATIVO_OU_PENDENTE",
+   "dois_datacite_com_orcid_canonico": 19,
+   "obras_no_orcid_canonico": 0,
+   "dois_canonicos_presentes_no_orcid": 0,
+   "registros_com_orcid_historico": 6
+  },
+  "zenodo": {
+   "registros": 26,
+   "publicados": 26,
+   "rascunhos": 0,
+   "publicados_orcid_canonico": 19,
+   "publicados_orcid_historico": 6,
+   "sem_orcid": 1
+  },
+  "datacite": {
+   "conferidos": 26,
+   "divergencias_orcid": []
+  }
+ }
+}
