@@ -9,8 +9,8 @@ data_revisao: 2026-12-29
 responsavel_curadoria: "Fabio Takwara"
 assistencia_documental: "agente de IA, sujeito a revisao humana"
 declaracao_ia: "reconciliacao nominal terminal v6 apos ato soberano de homologacao PR #571 (issuecomment-8201315873; B01-B03 PASS); registra os 45 objetos citados (40 cientificos/academicos + 5 classes proprias) e os 2 Markdown da sintese v6 homologados, preservando byte a byte as 2 homologacoes previas e os HTMLs historicos"
-titulo: "Reconciliação nominal de homologação documental — PU-VEGETAL — Fechamento Terminal v6 (29/12/2026)"
-versao: 6
+titulo: "Reconciliação nominal de homologação documental — PU-VEGETAL — Fechamento Terminal v7 (29/12/2026)"
+versao: 7
 ---
 
 # Reconciliação nominal de homologação documental — PU-VEGETAL (Fechamento Terminal v6, 29/12/2026)
@@ -40,16 +40,21 @@ Este instrumento registra o fechamento documental terminal da gaveta `docs/analy
 
 ---
 
-## 2. Desfecho da conferência dirigida da triagem numérica (item 1 do GOAL `8201315873`)
+## 2. Reconciliação da rastreabilidade numérica (157 candidatos da matriz `8194094587` e tabela das 6 fontes)
 
-A verificação dirigida das fichas com maior número de candidatos não normalizados na triagem inicial (`8194094587`) diretamente contra os PDFs custodiados em `_privado/` confirmou **zero erro material remanescente** na síntese v6 e nas fichas:
-- **`barbirato-2022` (8/8):** falsos positivos de formatação (separador de milhar `.` em português vs. `1845`..`8393` sem separador no PDF).
-- **`leithold-2015` (10/10):** falsos positivos de formatação (números de onda FTIR em $\text{cm}^{-1}$ com `.` de milhar vs. `1230`..`3080` no PDF).
-- **`saran-2011` (17/17):** títulos de seção (`5.1`..`6.3`) e arredondamentos de 2 casas decimais dos percentuais do PDF (`20,67`..`65,67%`, `1,37`..`2,88%`).
-- **`usp-2025` (9/9):** arredondamentos exatos de 2 casas da **Tabela 9 (PDF p. 64)**: 0 s água `73.799 → 73,80°`, PU `76.904 → 76,90°`, PVA `74.3975 → 74,40°`; 60 s PU `16.718 → 16,72°`, PVA `31.738 → 31,74°`; 180 s água `2.389 → 2,39°`, PU `12.684 → 12,7°`, PVA `30.5955 → 30,60°`.
-- **`dias-2024` (valores citados na síntese v6):** confirmados na **Figura 68 (PDF p. 120)** — fração de vazios de `28,91%` (`28,9%`, PU/piaçava) a `40,58%` (`40,6%`, PU/malva) — e na **p. 123** (PU puro `0,24%` após 168 h).
-- **`naccache` (10/10):** derivações curatoriais explicitamente assinaladas na ficha (`~17,6%–19,0%`, `~21,4%–24,6%`, `~1,5%–1,7%`, `~1,5%–2,7%` sobre a tabela de massas da p. 7; volume geométrico `15 × 3 × 1,5 cm = ~67,5 cm³` na p. 10).
-- **`oliveira-2019` (7/7) e `silvaneto-2026` (9/9):** separador de milhar `.`, malha de peneira `4,36 mm`, densidade `952,1 kg/m³` e variações derivadas explicitamente anotadas a partir da Tabela 17 (`+0,72 p.p.`, `−1,56 p.p.`, `−3,82 p.p.`, `+33,7%`, `+46,6%`, `+84,1%`).
+Na matriz independente `8194094587`, dos 2.436 candidatos numéricos triados inicialmente, 157 não tiveram correspondência normalizada automática. As diferenças de contagem entre a matriz inicial (`8194094587`) e o recibo `8201485497` decorreram exclusivamente de critério sintático de tokenização: o recibo `8201485497` reportou apenas tokens com separador decimal/milhar (`\d+[.,]\d+`), excluindo inteiros/metadados (`SHA-256`, tamanho em bytes, códigos de norma quebrados em linha) e incluindo inteiros com ponto de milhar (ex.: `1.401`, `1.873`, `2.254` em Silva Neto 2026, já normalizados pela matriz inicial).
+
+A reconciliação integral das seis fontes com divergência de contagem ou contagem omitida, conferida diretamente contra os PDFs custodiados em `_privado/`, demonstra **zero erro material científico** (todos os 157 candidatos iniciais distribuem-se entre separadores de milhar, arredondamentos de 1–2 casas decimais, derivações curatoriais explícitas, títulos de seção, quebras de linha em norma e metadados de custódia):
+
+| Fonte | Matriz `8194094587` | Recibo `8201485497` | Reconciliação exata e âncoras no PDF custodiado | Erro material |
+|---|---:|---:|---|---:|
+| **Leithold 2015** (`original.pdf`, 55 p.) | 13 | 10 | **10** bandas FTIR com `.` de milhar (`1.230`..`3.080` cm⁻¹ vs. sem ponto no PDF) + **3** não decimais/metadados: complemento explícito `~83%` (`100% − 17%`, Fig. 20, p. 38), `256` (`SHA-256`) e metadado de extensão. | 0 |
+| **Saran 2011** (`A07_Saran_2011_osteogenese.pdf`, 58 p.) | 20 | 17 | **11** percentuais arredondados a 2 casas do PDF (`20,67`..`65,67%`, `1,37`..`2,88%`) + **6** números de seção (`5.1`..`6.3`) + **3** metadados de custódia/lote (`SHA-256`, datas). | 0 |
+| **USP 2025 / Nabizadeh** (`usp-2025-glued-laminated-bamboo-castor-pu.pdf`, 84 p.) | 11 | 9 | **9** decimais da **Tabela 9 (PDF p. 64)** e pp. 61–62 arredondados a 1–2 casas (`73.799 → 73,80°`; `74.3975 → 74,40°`; `16.718 → 16,72°`; `31.738 → 31,74°`; `2.389 → 2,39°`; `12.684 → 12,7°`; `30.5955 → 30,6°`/`30,60°`; `9,84`) + **2** metadados (`3.124.992` bytes, `20261229`/`SHA-256`). | 0 |
+| **Oliveira 2019** (`original.pdf`, 78 p.) | 10 | 7 | **5** inteiros com `.` de milhar (`1.470`, `1.617` = soma curatorial `735+735+147` da Tab. 2 p. 47, `1.714`, `1.910`, `2.649`) + **2** decimais (`4,36 mm` malha; `952,1 kg/m³` arredondamento de `952,07`/`952,074` no PDF) + **3** não decimais/metadados (`DIN 68761` quebrado como `DIN 68` no PDF, `2.772.603` bytes, `SHA-256`). | 0 |
+| **Silva Neto 2026** (`original.pdf`, 99 p.) | 6 | 9 | Recibo incluiu **3** MOEs com `.` de milhar (`1.401`, `1.873`, `2.254` MPa, já normalizados na matriz); os **6** candidatos da matriz são **100% variações derivadas explicitamente anotadas a partir da Tabela 17 (pp. 83–84)**: `+0,72 p.p.`, `−1,56 p.p.`, `−3,82 p.p.`, `+33,7%`, `+46,6%`, `+84,1%` (metadados: `4771` UUID UNESP, `5.012.570` bytes). | 0 |
+| **Dias 2024** (`original.pdf`, 145 p.) | 12 | *(omitida)* | Contagem agora explicitamente reconciliada contra o PDF integral (145 p.): vazios citados na síntese v6 confirmados na **Fig. 68 (p. 120)** (`28,91% → 28,9%` PU/piaçava; `40,58% → 40,6%` PU/malva) e **p. 123** (`0,24%` PU puro em 168 h); perímetros na tabela de fibras (L71, L75) com arredondamento de 0,1 µm frente à **p. 130** (`174,9` vs. `174,8 µm` Malva; `220,8` vs. `220,7 µm` Rami; áreas `1.383`/`2.358` vs. `1.382`/`2.357` µm²); demais itens são separadores `.` e metadados (`19.304.861` bytes, `SHA-256`, `PyMuPDF 1.26.0`). | 0 |
+| **Demais fontes conferidas** (`barbirato-2022` 8/8; `naccache` 10/10) | 18 | 18 | `barbirato-2022`: 8/8 separadores `.` de milhar (`1.845`..`8.393` MPa); `naccache`: 10/10 derivações curatoriais explícitas sobre a tabela de massas (p. 7) e volume geométrico `15 × 3 × 1,5 cm = ~67,5 cm³` (p. 10). | 0 |
 
 ---
 
