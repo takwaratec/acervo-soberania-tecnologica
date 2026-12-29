@@ -9,7 +9,8 @@ instituicao: "São Paulo State University (UNESP), Institute of Science and Tech
 veiculo: "Brazilian Journal of Science, 4(4), 13-28, 2025"
 identificador: "10.14295/bjs.v4i4.719"
 paginas: "16 no PDF"
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
+homologado_por: "Fabio Takwara (ato soberano expresso em 2026-12-28)"
 homologacao_automatica: false
 versao: 2
 data_revisao: 2026-12-28

@@ -11,7 +11,8 @@ instituicao: "Chair for Wood Biology, Hamburg University (Alemanha)"
 veiculo: "não identificado na fonte — texto da Cátedra de Biologia da Madeira (Univ. de Hamburgo); não é a Academy Lecture do IUFRO World Congress 1986 (Ljubljana), que tratou de Research on Bamboo (p. 1)"
 identificador: "sem-doi-registrado"
 paginas: "5 no PDF"
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
+homologado_por: "Fabio Takwara (ato soberano expresso em 2026-12-28)"
 homologacao_automatica: false
 versao: 2
 data_revisao: 2026-12-28
