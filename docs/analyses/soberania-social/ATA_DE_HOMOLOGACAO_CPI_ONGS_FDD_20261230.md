@@ -1,3 +1,19 @@
+---
+schema: ACERVO_ATA_HOMOLOGACAO_R1
+tipo_documental: documento-institucional
+titulo: "Ata de homologação — CPI das ONGs e FDD, v6 (2026-12-30)"
+gaveta: soberania-social
+frente: SOBERANIA-SOCIAL
+estado_documental: homologado-documentalmente
+autoridade: soberano (Fabio Takwara)
+data: 2026-12-30
+responsavel_curadoria: Fabio Takwara
+assistencia_documental: "agente de IA, sujeito a revisao humana"
+homologacao_automatica: false
+versao: 1
+data_revisao: 2026-12-30
+---
+
 # Ata de homologação documental — CPI das ONGs e FDD, v6
 
 - **Data:** 30/12/2026
