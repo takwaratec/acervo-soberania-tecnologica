@@ -18,9 +18,13 @@ Esta gaveta **absorve a gaveta `fundamentos`** (ato do soberano de 2026-12-17; a
 
 ## Estado da arte
 
-- [Estado da arte — Soberania Social, v13](ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V13.md) — a versão corrente e **homologada documentalmente em 25/12/2026** ([ata](ATA_DE_HOMOLOGACAO_20261225.md)), em prosa (53 obras), abre o informativo Almanakê Takwara e responde à regulamentação da Lei do Bambu; Darcy Ribeiro fundador da UnB e Edgar Morin na abertura, com leitura direta em [HTML](ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V13.html).
+- [Estado da arte — Soberania Social, v13](ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V13.md) — a versão corrente, em prosa (72 entradas bibliográficas), homologada em 28/12/2026 ([ata](ATA_DE_HOMOLOGACAO_20261228.md)) e **em revisão documental desde 30/12/2026**, com traduções em [inglês](traducoes/ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V13_EN.md), [alemão](traducoes/ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V13_DE.md) e [neerlandês](traducoes/ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V13_NL.md); abre o informativo Almanakê Takwara e responde à regulamentação da Lei do Bambu; Darcy Ribeiro fundador da UnB e Edgar Morin na abertura, com leitura direta em [HTML](ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V13.html) (edição de 25/12/2026, anterior às ampliações).
 - [Estado da arte — Soberania Social, v12](ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V12.md) — versão de 16/12/2026 (53 obras, bibliografia conferida nas duas direções), com leitura direta em [HTML](ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V12.html).
 - Versões anteriores, com o HTML ao lado: [v11](ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V11.md), [v10](ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V10.md), [v9](ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V9.md) e [a primeira versão](ESTADO_DA_ARTE_SOBERANIA_SOCIAL.md).
+
+## Bioeconomia (30/12/2026) — v13
+
+- [brasil-2026-pndbio-bioeconomia.md](brasil-2026-pndbio-bioeconomia.md) — PNDBio 2026–2035 e Resolução CNBio nº 7/2025: verificação textual sobre o bambu e meta de concessões florestais (em revisão documental).
 
 ## Custódia de fonte web (20/12/2026) — v13
 
