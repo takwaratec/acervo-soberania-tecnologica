@@ -1,0 +1,59 @@
+{
+  "frente": "BAMBU-POLITICA",
+  "subproduto": "Anexo — Frente Parlamentar Mista em Apoio ao Bambu (ID 54497)",
+  "data_custodia_utc": "2026-12-30T00:46:36Z",
+  "responsavel_curadoria": "Fabio Takwara",
+  "total_artefatos": 5,
+  "artefatos": [
+    {
+      "id": "FPB-F01",
+      "titulo": "REQ 1542/2023, Ata de Fundação (03/05/2023), Estatuto (11/05/2023), Conferência de Assinaturas (16/06/2023) e Despacho de Registro (15/06/2023) — Frente Parlamentar Mista em Apoio ao Bambu (ID 54497)",
+      "tipo": "fonte-primaria-oficial",
+      "arquivo": "54497-integra.pdf",
+      "url_origem": "https://www.camara.leg.br/internet/deputado/Frente_Parlamentar/54497-integra.pdf",
+      "bytes": 3745732,
+      "sha256": "3ae4f295a505462106b17bdfc24f1bfaefcf17d15e52077cf2b464ccf10376dd"
+    },
+    {
+      "id": "FPB-F02",
+      "titulo": "API de Dados Abertos da Câmara dos Deputados — Metadados e tramitação da Frente 54497",
+      "tipo": "fonte-primaria-oficial",
+      "arquivo": "camara_api_frente_54497.json",
+      "url_origem": "https://dadosabertos.camara.leg.br/api/v2/frentes/54497",
+      "http_status": 200,
+      "http_date": "Wed, 30 Dec 2026 00:42:21 GMT",
+      "bytes": 1652,
+      "sha256": "677e89cb2bd4ad2ff92ab7911f955a04e0af6fa181ef2e3c9ae6fa6fd53ee604"
+    },
+    {
+      "id": "FPB-F03",
+      "titulo": "API de Dados Abertos da Câmara dos Deputados — Lista integral de 199 membros deputados da Frente 54497",
+      "tipo": "fonte-primaria-oficial",
+      "arquivo": "camara_api_frente_54497_membros.json",
+      "url_origem": "https://dadosabertos.camara.leg.br/api/v2/frentes/54497/membros",
+      "http_status": 200,
+      "http_date": "Wed, 30 Dec 2026 00:42:22 GMT",
+      "bytes": 82713,
+      "sha256": "99776af2fc88e5ee2629efa932e56042a6b8780a81b2b031b6eeb4f58ea922de"
+    },
+    {
+      "id": "FPB-F05",
+      "titulo": "Consolidação dos 513 deputados federais eleitos para a 58ª Legislatura (eleições de 04/10/2026, baseada na totalização TSE) — snapshot de conferência",
+      "tipo": "consolidacao-secundaria-conferida",
+      "nota_limite": "A API de Dados Abertos da Câmara ainda não publicou o endpoint idLegislatura=58 em 29/12/2026; consolidado para cruzamento nominal com conferência manual de variantes de urna.",
+      "arquivo": "wikipedia_58a_legislatura_20261229.wikitext",
+      "url_origem": "https://pt.wikipedia.org/wiki/Lista_de_deputados_federais_do_Brasil_da_58.%C2%AA_legislatura",
+      "bytes": 138784,
+      "sha256": "aa85892608f26bf67fa38c32f0bfe176773be3ece3972638c2117436131b8428"
+    },
+    {
+      "id": "FPB-F06",
+      "titulo": "Cruzamento verificado: 199 membros da Frente 54497 (57ª Legislatura) × 513 eleitos da 58ª Legislatura (104 reeleitos)",
+      "tipo": "derivado-analitico-reprodutivel",
+      "arquivo": "cruzamento_reeleitos_2027.json",
+      "bytes": 19217,
+      "sha256": "f8c5c7939f787d7ff0b926dbe346036b58c765697d01957013524addb453f852"
+    }
+  ],
+  "custodia_local_referencia": "_privado/custodia-bambu-politica-frente-20261229/"
+}
