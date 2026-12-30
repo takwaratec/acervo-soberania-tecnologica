@@ -1,11 +1,12 @@
 ---
 tipo_documental: estado-da-arte
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
+estado_anterior: em-revisao-documental
 homologacao_automatica: false
-homologado_por: "Fabio Takwara (ato soberano expresso em 2026-12-28)"
+homologado_por: "Fabio Takwara (ato soberano expresso em 2026-12-30: dispensa de novo parecer externo e delegação da conferência final; ATA_DE_HOMOLOGACAO_20261230.md)"
 idioma: de
 traducao_de: "docs/analyses/soberania-social/ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V13.md"
-versao_origem_sha256: "33b415ef3c6979b5d958d256d6ce7aefcae5c6f3702ab7716ad0d0183a13b437"
+versao_origem_sha256: "83f8a261be048a0c8c91266bb2ac8137cd9e882c76602ebff15ce5c8b0f8e095"
 editoria: Fundamentos
 vinheta: Soberania Social
 autoria_publica: Fabio Takwara
@@ -13,14 +14,14 @@ titulo: "Soziale Souveränität: Ungleichheit als Problem der Herausbildung, des
 subtitulo: "Von der indigenen Kritik der Ungleichheit zum Aufbau kollektiver Autonomie im brasilianischen Territorium"
 markdown_integral: "https://github.com/takwaratec/acervo-soberania-tecnologica/blob/main/docs/analyses/soberania-social/traducoes/ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V13_DE.md"
 data_revisao: 2026-12-30
-revisao_em_curso: "revisão de 30/12/2026 aprovada por Fabio Takwara (P01–P04 e F01–F19), atualizada conforme o texto PT aprovado por Fabio Takwara na mesma data; aguarda homologação"
+revisao_concluida: "revisão de 30/12/2026 aprovada por Fabio Takwara (P01–P04 e F01–F19), atualizada conforme o texto PT aprovado por Fabio Takwara na mesma data; homologada em 30/12/2026"
 responsavel_curadoria: Fabio Takwara
 gaveta: soberania-social
 frente: SOBERANIA-SOCIAL
-recorte: "zitierfähiges Korpus der Achse in fortlaufender Prosa, von den Ursprüngen der Ungleichheitskritik bis zur zeitgenössischen sozialökologischen Auseinandersetzung, mit 74 abgeglichenen bibliografischen Einträgen (70 mit Lesenotizen im Acervo verknüpft und 3 zitierte Referenzen ohne eigene Lesenotiz) sowie gesondert ausgewiesenen Hilfs- und biografischen Quellen"
+recorte: "zitierfähiges Korpus der Achse in fortlaufender Prosa, von den Ursprüngen der Ungleichheitskritik bis zur zeitgenössischen sozialökologischen Auseinandersetzung, mit 74 abgeglichenen bibliografischen Einträgen (70 mit Lesenotizen im Acervo verknüpft und 4 zitierte Referenzen ohne eigene Lesenotiz) sowie gesondert ausgewiesenen Hilfs- und biografischen Quellen"
 natureza_declarada: "interpretative Synthese, beschränkt auf das kuratierte Korpus; die Werkauswahl ergab sich nicht aus einer systematischen Datenbankrecherche, wobei für spezifische Fragestellungen eine gezielte bibliometrische Abfrage in einer offenen Datenbank (OpenAlex) durchgeführt wurde"
 tecnologia_propria: "keine: dieser Forschungsstand schlägt weder ein eigenes System noch eine eigene Komponente oder ein eigenes Versuchsprotokoll vor"
-declaracao_ia: "Deutsche Übersetzung mit KI-Unterstützung auf Grundlage der homologierten portugiesischen Ausgabe (SHA-256 200ef658...); dokumentarisch homologiert durch ausdrücklichen souveränen Akt von Fabio Takwara am 28.12.2026 (ATA_DE_HOMOLOGACAO_20261228.md)"
+declaracao_ia: "Deutsche Übersetzung mit KI-Unterstützung auf Grundlage der homologierten portugiesischen Ausgabe (SHA-256 83f8a261...); dokumentarisch homologiert durch ausdrücklichen souveränen Akt von Fabio Takwara am 30.12.2026 (ATA_DE_HOMOLOGACAO_20261230.md)"
 ---
 
 # Soziale Souveränität: Ungleichheit als Problem der Herausbildung, des Territoriums und der Politik

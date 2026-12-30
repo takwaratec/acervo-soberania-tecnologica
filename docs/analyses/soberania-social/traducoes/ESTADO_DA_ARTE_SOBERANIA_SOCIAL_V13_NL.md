@@ -1,11 +1,12 @@
 ---
 tipo_documental: estado-da-arte
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
+estado_anterior: em-revisao-documental
 homologacao_automatica: false
-homologado_por: "Fabio Takwara (ato soberano expresso em 2026-12-28)"
+homologado_por: "Fabio Takwara (ato soberano expresso em 2026-12-30: dispensa de novo parecer externo e delegação da conferência final; ATA_DE_HOMOLOGACAO_20261230.md)"
 idioma: nl
 traducao_de: "docs/analyses/soberania-social/ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V13.md"
-versao_origem_sha256: "33b415ef3c6979b5d958d256d6ce7aefcae5c6f3702ab7716ad0d0183a13b437"
+versao_origem_sha256: "83f8a261be048a0c8c91266bb2ac8137cd9e882c76602ebff15ce5c8b0f8e095"
 editoria: Fundamentos
 vinheta: Soberania Social
 autoria_publica: Fabio Takwara
@@ -13,14 +14,14 @@ titulo: "Sociale soevereiniteit: ongelijkheid als vraagstuk van vorming, territo
 subtitulo: "Van de inheemse kritiek op ongelijkheid tot de opbouw van collectieve autonomie op Braziliaans grondgebied"
 markdown_integral: "https://github.com/takwaratec/acervo-soberania-tecnologica/blob/main/docs/analyses/soberania-social/traducoes/ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V13_NL.md"
 data_revisao: 2026-12-30
-revisao_em_curso: "revisão de 30/12/2026 aprovada por Fabio Takwara (P01–P04 e F01–F19), atualizada conforme o texto PT aprovado por Fabio Takwara na mesma data; aguarda homologação"
+revisao_concluida: "revisão de 30/12/2026 aprovada por Fabio Takwara (P01–P04 e F01–F19), atualizada conforme o texto PT aprovado por Fabio Takwara na mesma data; homologada em 30/12/2026"
 responsavel_curadoria: Fabio Takwara
 gaveta: soberania-social
 frente: SOBERANIA-SOCIAL
-recorte: "citeerbaar corpus van deze onderzoekslijn in doorlopend proza, van de oorsprong van de kritiek op ongelijkheid tot de hedendaagse sociaal-ecologische confrontatie, met 74 geharmoniseerde bibliografische ingangen (70 gekoppeld aan leesnotities in het Archief en 3 aangehaalde referenties zonder eigen leesnotitie) en afzonderlijke hulp- en biografische bronnen"
+recorte: "citeerbaar corpus van deze onderzoekslijn in doorlopend proza, van de oorsprong van de kritiek op ongelijkheid tot de hedendaagse sociaal-ecologische confrontatie, met 74 geharmoniseerde bibliografische ingangen (70 gekoppeld aan leesnotities in het Archief en 4 aangehaalde referenties zonder eigen leesnotitie) en afzonderlijke hulp- en biografische bronnen"
 natureza_declarada: "interpretatieve synthese beperkt tot het beheerde corpus; de selectie van de werken vloeide niet voort uit een systematische zoekopdracht in bibliografische databanken, hoewel voor specifieke vragen een gerichte bibliometrische raadpleging in een open databank (OpenAlex) is uitgevoerd"
 tecnologia_propria: "geen: deze stand van de wetenschap stelt geen eigen systeem, component of experimenteel protocol voor"
-declaracao_ia: "Nederlandse vertaling met AI-ondersteuning op basis van de gehomologeerde Portugese uitgave (SHA-256 200ef658...); documentair gehomologeerd bij uitdrukkelijke soevereine akte van Fabio Takwara op 28-12-2026 (ATA_DE_HOMOLOGACAO_20261228.md)"
+declaracao_ia: "Nederlandse vertaling met AI-ondersteuning op basis van de gehomologeerde Portugese uitgave (SHA-256 83f8a261...); documentair gehomologeerd bij uitdrukkelijke soevereine akte van Fabio Takwara op 30-12-2026 (ATA_DE_HOMOLOGACAO_20261230.md)"
 ---
 
 # Sociale soevereiniteit: ongelijkheid als vraagstuk van vorming, territorium en politiek

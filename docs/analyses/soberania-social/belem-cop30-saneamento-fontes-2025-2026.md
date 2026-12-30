@@ -1,8 +1,10 @@
 ---
 schema: ACERVO_FICHA_R1
 tipo_documental: instrumento-de-pesquisa
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
+estado_anterior: em-revisao-documental
 homologacao_automatica: false
+homologado_por: "Fabio Takwara (ato soberano expresso em 2026-12-30: dispensa de novo parecer externo e delegação da conferência final; ATA_DE_HOMOLOGACAO_20261230.md)"
 versao: 1
 data_revisao: 2026-12-30
 data_acesso: 2026-12-30
@@ -94,7 +96,7 @@ São, em maioria, reportagens. Registram fatos, denúncias e respostas, sem valo
 
 - **Estado da arte [Soberania Social](ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V13.md):** sustenta a leitura autoral sobre a COP 30 e o item sobre o que se sabe depois da conferência.
 - **Outras fontes:** complementa [Transparência Internacional – Brasil (2025)](transparencia-internacional-2025-cop30-belem.md), [Vieira et al. (2025)](vieira-et-al-2025-cop30-belem-rbdu.md) e o [Ranking do Saneamento 2026](trata-brasil-2026-ranking-saneamento.md).
-- **Situação documental:** em revisão; aguarda homologação de Fabio Takwara.
+- **Situação documental:** homologada em 30/12/2026 (`ATA_DE_HOMOLOGACAO_20261230.md`).
 
 ## 6. Fontes e custódia
 

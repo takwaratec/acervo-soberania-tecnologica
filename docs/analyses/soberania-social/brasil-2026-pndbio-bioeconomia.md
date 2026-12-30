@@ -1,8 +1,10 @@
 ---
 schema: ACERVO_FICHA_R1
 tipo_documental: documento-institucional
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
+estado_anterior: em-revisao-documental
 homologacao_automatica: false
+homologado_por: "Fabio Takwara (ato soberano expresso em 2026-12-30: dispensa de novo parecer externo e delegação da conferência final; ATA_DE_HOMOLOGACAO_20261230.md)"
 versao: 1
 data_revisao: 2026-12-30
 gaveta: soberania-social
@@ -26,7 +28,7 @@ pacote_fonte_privado: "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/sobera
 recibo_custodia: "RECIBO_CUSTODIA_BELEM_PNDBIO_JATUARANA_20261230.json"
 responsavel_curadoria: Fabio Takwara
 assistencia_documental: "agente de IA, sujeito a revisao humana"
-declaracao_ia: "ficha produzida por agente de IA com extração automática do texto integral e leitura dos trechos citados; não houve leitura corrida das 233 páginas; aguarda homologação de Fabio Takwara"
+declaracao_ia: "ficha produzida por agente de IA com extração automática do texto integral e leitura dos trechos citados; não houve leitura corrida das 233 páginas"
 ---
 
 # Plano Nacional de Desenvolvimento da Bioeconomia (PNDBio) 2026–2035
@@ -75,7 +77,7 @@ Também sem ocorrência: anexos I a V da Resolução nº 8 e Resoluções nº 9 
 
 - **Estado da arte [Soberania Social](ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V13.md):** sustenta a crítica à ausência do bambu na política de bioeconomia.
 - **Outras fontes:** complementa o [Decreto nº 12.044/2024](brasil-2024-decreto-12044-estrategia-bioeconomia.md), a [Lei nº 12.484/2011](brasil-2011-lei-12484-pnmcb.md) e o [edital de Jatuarana](edital-jatuarana-2025-concessao-florestal.md).
-- **Situação documental:** em revisão; aguarda homologação de Fabio Takwara.
+- **Situação documental:** homologada em 30/12/2026 (`ATA_DE_HOMOLOGACAO_20261230.md`).
 
 ## 6. Referência ABNT e custódia
 

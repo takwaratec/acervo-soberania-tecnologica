@@ -1,9 +1,9 @@
 ---
 tipo_documental: estado-da-arte
-estado_documental: em-revisao-documental
-estado_anterior: homologado-documentalmente
+estado_documental: homologado-documentalmente
+estado_anterior: em-revisao-documental
 homologacao_automatica: false
-homologado_por: "Fabio Takwara (ato soberano expresso em 2026-12-28)"
+homologado_por: "Fabio Takwara (ato soberano expresso em 2026-12-30: dispensa de novo parecer externo e delegação da conferência final; ATA_DE_HOMOLOGACAO_20261230.md)"
 edicao_publica: "edição de leitura R1.2 (Manual de Redação Takwara, PR #310, merge 189629cd), saneada nos apontamentos A01–A09 da auditoria externa (PR #549), homologada em 27/12/2026 (ATA_DE_HOMOLOGACAO_20261227.md, snapshot e013ec59) e reaberta em 27/12/2026 para ampliação substantiva da seção de bioeconomia, concessões florestais na B3, indicadores do Acre e crítica política autoral (homologada documentalmente por ato soberano expresso de Fabio Takwara em 28/12/2026 — ATA_DE_HOMOLOGACAO_20261228.md)"
 editoria: Fundamentos
 vinheta: Soberania Social
@@ -12,7 +12,7 @@ titulo: "Soberania social: a desigualdade como problema de formação, de territ
 subtitulo: "Da crítica indígena à desigualdade à construção da autonomia coletiva no território brasileiro"
 markdown_integral: "https://github.com/takwaratec/acervo-soberania-tecnologica/blob/main/docs/analyses/soberania-social/ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V13.md"
 data_revisao: 2026-12-30
-revisao_em_curso: "revisão de 30/12/2026 aprovada por Fabio Takwara (P01–P04 e F01–F19) e leitura crítica integral da mesma data (C1–C8 e M1–M8), com o caso de Belém atualizado por aprovação do autor; texto PT aprovado por Fabio Takwara em 30/12/2026 para homologação, com ajustes de navegação e de uma atribuição de fonte posteriores à leitura"
+revisao_concluida: "revisão de 30/12/2026 aprovada por Fabio Takwara (P01–P04 e F01–F19) e leitura crítica integral da mesma data (C1–C8 e M1–M8), com o caso de Belém atualizado por aprovação do autor; texto PT aprovado por Fabio Takwara em 30/12/2026 para homologação, com ajustes de navegação e de uma atribuição de fonte posteriores à leitura; revisão encerrada e homologada em 30/12/2026"
 responsavel_curadoria: Fabio Takwara
 parecer: "v13 homologada em 25/12/2026 (ATA_DE_HOMOLOGACAO_20261225.md) e reconfirmada em 27/12/2026 após saneamento A01–A09 do PR #549 (ATA_DE_HOMOLOGACAO_20261227.md, snapshot e013ec59); saneada nas auditorias externas R1–R3 do PR #553, com Carvalho et al. (2013) homologado no PR #556 e Altamira delimitada, e homologada documentalmente em 28/12/2026 (ATA_DE_HOMOLOGACAO_20261228.md) após ampliação da seção 'A bioeconomia e a floresta em pé' com 4 novas fichas R4 custodiadas (RECIBO_CUSTODIA_BIOECONOMIA_ACRE_20261227.json) e 5 fichas já presentes no Acervo"
 gaveta: soberania-social

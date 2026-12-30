@@ -1,10 +1,10 @@
 ---
 schema: ACERVO_FICHA_R1
 tipo_documental: documento-institucional
-estado_documental: em-revisao-documental
-estado_anterior: homologado-documentalmente
+estado_documental: homologado-documentalmente
+estado_anterior: em-revisao-documental
 homologacao_automatica: false
-homologado_por: "Fabio Takwara (ato soberano expresso em 2026-12-28)"
+homologado_por: "Fabio Takwara (ato soberano expresso em 2026-12-30: dispensa de novo parecer externo e delegação da conferência final; ATA_DE_HOMOLOGACAO_20261230.md)"
 gaveta: soberania-social
 frente: SOBERANIA-SOCIAL
 titulo: "Edital de Licitação para Concessão Florestal, Concorrência nº 01/2025 — Floresta Nacional do Jatuarana"
@@ -82,7 +82,7 @@ A operação não é desmatamento: é a licitação, em bolsa, do direito de exp
 
 - **Estado da arte [Soberania Social](ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V13.md):** sustenta o trecho sobre o leilão na B3, o prazo de 37 anos e a ausência do bambu no anexo de produtos.
 - **Outras fontes:** complementa o [PNDBio 2026–2035](brasil-2026-pndbio-bioeconomia.md), a [Lei nº 12.484/2011](brasil-2011-lei-12484-pnmcb.md) e [Free et al. (2014)](free-et-al-2014-mogno-idade-diametro.md).
-- **Situação documental:** homologada em 28/12/2026 e reaberta em 30/12/2026 por acréscimo substantivo; aguarda nova homologação de Fabio Takwara.
+- **Situação documental:** homologada em 28/12/2026 e reaberta em 30/12/2026 por acréscimo substantivo; homologada novamente em 30/12/2026 (`ATA_DE_HOMOLOGACAO_20261230.md`).
 
 ## 6. Referência ABNT e custódia
 

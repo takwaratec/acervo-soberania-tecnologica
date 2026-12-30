@@ -18,18 +18,18 @@ Esta gaveta **absorve a gaveta `fundamentos`** (ato do soberano de 2026-12-17; a
 
 ## Estado da arte
 
-- [Estado da arte — Soberania Social, v13](ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V13.md) — a versão corrente, em prosa (74 entradas bibliográficas), homologada em 28/12/2026 ([ata](ATA_DE_HOMOLOGACAO_20261228.md)) e **em revisão documental desde 30/12/2026**, com traduções em [inglês](traducoes/ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V13_EN.md), [alemão](traducoes/ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V13_DE.md) e [neerlandês](traducoes/ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V13_NL.md); abre o informativo Almanakê Takwara e responde à regulamentação da Lei do Bambu; Darcy Ribeiro fundador da UnB e Edgar Morin na abertura, com leitura direta em [HTML](ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V13.html) (edição de 25/12/2026, anterior às ampliações).
+- [Estado da arte — Soberania Social, v13](ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V13.md) — a versão corrente, em prosa (74 entradas bibliográficas), homologada em 30/12/2026 ([ata](ATA_DE_HOMOLOGACAO_20261230.md)), com traduções em [inglês](traducoes/ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V13_EN.md), [alemão](traducoes/ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V13_DE.md) e [neerlandês](traducoes/ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V13_NL.md); abre o informativo Almanakê Takwara e responde à regulamentação da Lei do Bambu; Darcy Ribeiro fundador da UnB e Edgar Morin na abertura, com leitura direta em [HTML](ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V13.html) (edição de 25/12/2026, anterior às ampliações).
 - [Estado da arte — Soberania Social, v12](ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V12.md) — versão de 16/12/2026 (53 obras, bibliografia conferida nas duas direções), com leitura direta em [HTML](ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V12.html).
 - Versões anteriores, com o HTML ao lado: [v11](ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V11.md), [v10](ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V10.md), [v9](ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V9.md) e [a primeira versão](ESTADO_DA_ARTE_SOBERANIA_SOCIAL.md).
 
 ## Bioeconomia (30/12/2026) — v13
 
-- [brasil-2026-pndbio-bioeconomia.md](brasil-2026-pndbio-bioeconomia.md) — PNDBio 2026–2035 e Resolução CNBio nº 7/2025: verificação textual sobre o bambu e meta de concessões florestais (em revisão documental).
+- [brasil-2026-pndbio-bioeconomia.md](brasil-2026-pndbio-bioeconomia.md) — PNDBio 2026–2035 e Resolução CNBio nº 7/2025: verificação textual sobre o bambu e meta de concessões florestais (homologada em 30/12/2026).
 
 ## Belém e a COP 30 (30/12/2026) — v13
 
-- [trata-brasil-2026-ranking-saneamento.md](trata-brasil-2026-ranking-saneamento.md) — Ranking do Saneamento 2026, ano-base 2024: Belém em 94º lugar (em revisão documental).
-- [belem-cop30-saneamento-fontes-2025-2026.md](belem-cop30-saneamento-fontes-2025-2026.md) — imprensa, respostas oficiais e Censo 2022 sobre favelas (em revisão documental).
+- [trata-brasil-2026-ranking-saneamento.md](trata-brasil-2026-ranking-saneamento.md) — Ranking do Saneamento 2026, ano-base 2024: Belém em 94º lugar (homologada em 30/12/2026).
+- [belem-cop30-saneamento-fontes-2025-2026.md](belem-cop30-saneamento-fontes-2025-2026.md) — imprensa, respostas oficiais e Censo 2022 sobre favelas (homologada em 30/12/2026).
 
 ## Custódia de fonte web (20/12/2026) — v13
 

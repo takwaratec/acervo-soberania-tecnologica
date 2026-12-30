@@ -1,11 +1,12 @@
 ---
 tipo_documental: estado-da-arte
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
+estado_anterior: em-revisao-documental
 homologacao_automatica: false
-homologado_por: "Fabio Takwara (ato soberano expresso em 2026-12-28)"
+homologado_por: "Fabio Takwara (ato soberano expresso em 2026-12-30: dispensa de novo parecer externo e delegação da conferência final; ATA_DE_HOMOLOGACAO_20261230.md)"
 idioma: en
 traducao_de: "docs/analyses/soberania-social/ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V13.md"
-versao_origem_sha256: "33b415ef3c6979b5d958d256d6ce7aefcae5c6f3702ab7716ad0d0183a13b437"
+versao_origem_sha256: "83f8a261be048a0c8c91266bb2ac8137cd9e882c76602ebff15ce5c8b0f8e095"
 editoria: Fundamentos
 vinheta: Soberania Social
 autoria_publica: Fabio Takwara
@@ -13,14 +14,14 @@ titulo: "Social Sovereignty: Inequality as a Problem of Formation, Territory, an
 subtitulo: "From the Indigenous critique of inequality to the construction of collective autonomy in Brazilian territory"
 markdown_integral: "https://github.com/takwaratec/acervo-soberania-tecnologica/blob/main/docs/analyses/soberania-social/traducoes/ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V13_EN.md"
 data_revisao: 2026-12-30
-revisao_em_curso: "revisão de 30/12/2026 aprovada por Fabio Takwara (P01–P04 e F01–F19), atualizada conforme o texto PT aprovado por Fabio Takwara na mesma data; aguarda homologação"
+revisao_concluida: "revisão de 30/12/2026 aprovada por Fabio Takwara (P01–P04 e F01–F19), atualizada conforme o texto PT aprovado por Fabio Takwara na mesma data; homologada em 30/12/2026"
 responsavel_curadoria: Fabio Takwara
 gaveta: soberania-social
 frente: SOBERANIA-SOCIAL
-recorte: "citable corpus of this axis read in prose, from the origins of the critique of inequality to contemporary socio-environmental struggles, with 74 reconciled bibliographic entries (70 linked to reading notes in the Archive and 3 cited references without standalone notes) and auxiliary/biographical sources listed separately"
+recorte: "citable corpus of this axis read in prose, from the origins of the critique of inequality to contemporary socio-environmental struggles, with 74 reconciled bibliographic entries (70 linked to reading notes in the Archive and 4 cited references without standalone notes) and auxiliary/biographical sources listed separately"
 natureza_declarada: "interpretive synthesis restricted to the archived corpus; the selection of works did not result from a systematic search in bibliographic databases, although specific questions relied on targeted bibliometric queries in an open database (OpenAlex)"
 tecnologia_propria: "none: this state-of-the-art review does not propose any system, component, or proprietary experimental protocol"
-declaracao_ia: "English translation assisted by AI from the homologated Portuguese edition (SHA-256 200ef658...); homologated by express sovereign act of Fabio Takwara on 2026-12-28 (ATA_DE_HOMOLOGACAO_20261228.md)"
+declaracao_ia: "English translation assisted by AI from the homologated Portuguese edition (SHA-256 83f8a261...); homologated by express sovereign act of Fabio Takwara on 2026-12-30 (ATA_DE_HOMOLOGACAO_20261230.md)"
 ---
 
 # Social Sovereignty: Inequality as a Problem of Formation, Territory, and Politics

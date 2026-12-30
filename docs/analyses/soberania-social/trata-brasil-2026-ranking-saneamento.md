@@ -1,8 +1,10 @@
 ---
 schema: ACERVO_FICHA_R1
 tipo_documental: documento-institucional
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
+estado_anterior: em-revisao-documental
 homologacao_automatica: false
+homologado_por: "Fabio Takwara (ato soberano expresso em 2026-12-30: dispensa de novo parecer externo e delegação da conferência final; ATA_DE_HOMOLOGACAO_20261230.md)"
 versao: 1
 data_revisao: 2026-12-30
 gaveta: soberania-social
@@ -68,7 +70,7 @@ declaracao_ia: "ficha produzida com assistência de IA; leitura dirigida aos dad
 
 - **Estado da arte [Soberania Social](ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V13.md):** sustenta o item sobre o déficit de saneamento em Belém e o dado de Rio Branco.
 - **Outras fontes:** complementa o [registro das fontes sobre Belém depois da COP 30](belem-cop30-saneamento-fontes-2025-2026.md) e o [Censo 2022](ibge-censo-2022-caracteristicas-domicilios.md).
-- **Situação documental:** em revisão; aguarda homologação de Fabio Takwara.
+- **Situação documental:** homologada em 30/12/2026 (`ATA_DE_HOMOLOGACAO_20261230.md`).
 
 ## 6. Referência ABNT e custódia
 
