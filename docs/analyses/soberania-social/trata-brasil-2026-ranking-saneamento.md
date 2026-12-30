@@ -21,9 +21,10 @@ fonte_url_tabela: "https://tratabrasil.org.br/wp-content/uploads/2026/03/Tabela-
 hash_sha256: "3c8a55cd651a74bbe14065f691577c917c33989b63c6ea2b3eb8152d94c20c90"
 hash_sha256_tabela: "7f0655cc951aff3feb50d70cb9adf864107fe657e11e1864e373fbb9a37ae392"
 hash_verificado_em: "2026-12-30"
-custodia: "cópia local; custódia no Drive pendente"
+pacote_fonte_privado: "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/soberania-social-auditoria-20261205/pdf/belem-cop30-20261230/"
+recibo_custodia: "RECIBO_CUSTODIA_BELEM_PNDBIO_JATUARANA_20261230.json"
 responsavel_curadoria: Fabio Takwara
-declaracao_ia: "ficha produzida com assistência de IA; leitura dirigida aos dados de Belém e à base do ranking, não leitura integral do relatório"
+declaracao_ia: "ficha produzida com assistência de IA; leitura dirigida aos dados de Belém e Rio Branco e à base do ranking, não leitura integral do relatório"
 ---
 
 # Ranking do Saneamento 2026 (Instituto Trata Brasil; GO Associados, 2026)
@@ -32,7 +33,7 @@ declaracao_ia: "ficha produzida com assistência de IA; leitura dirigida aos dad
 
 **Fato da fonte.** Edição de 2026 do ranking que classifica os 100 municípios mais populosos do Brasil em saneamento. São dois arquivos oficiais: o relatório de divulgação, que traz os percentuais em quadros, e a tabela completa, que traz apenas notas e posições (tabela, PDF pp. 1–2).
 
-**Escopo desta ficha.** Leitura dirigida aos dados de Belém e à base do ranking. As páginas citadas são as do PDF.
+**Escopo desta ficha.** Leitura dirigida aos dados de Belém e de Rio Branco e à base do ranking. As páginas citadas são as do PDF.
 
 ## 2. Método da fonte
 
@@ -40,7 +41,7 @@ declaracao_ia: "ficha produzida com assistência de IA; leitura dirigida aos dad
 
 **Interpretação curatorial.** O ano-base é anterior à conclusão das obras da COP 30, realizada em novembro de 2025.
 
-## 3. Resultados principais: Belém
+## 3. Resultados principais: Belém e Rio Branco
 
 | Indicador | Valor | Localização |
 |---|---:|---|
@@ -54,6 +55,8 @@ declaracao_ia: "ficha produzida com assistência de IA; leitura dirigida aos dad
 | Investimento total, 2020 a 2024 | R$ 552,05 milhões | relatório, Quadros 3 e 12, pp. 4 e 11 |
 | Nota total | 3,25 | tabela, p. 2 |
 
+**Rio Branco (AC).** Ocupa a 98ª posição em 2026 (97ª em 2025), com 25,07% de atendimento total de esgoto e 44,53% no indicador de tratamento (relatório, Quadros 3 e 12, pp. 4 e 11).
+
 ## 4. Limites e condições de transferência
 
 - A edição **não mede** o efeito das obras concluídas para a COP 30.
@@ -63,7 +66,7 @@ declaracao_ia: "ficha produzida com assistência de IA; leitura dirigida aos dad
 
 ## 5. Relações científicas e destino editorial
 
-- **Estado da arte [Soberania Social](ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V13.md):** sustenta o item sobre o déficit de saneamento em Belém.
+- **Estado da arte [Soberania Social](ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V13.md):** sustenta o item sobre o déficit de saneamento em Belém e o dado de Rio Branco.
 - **Outras fontes:** complementa o [registro das fontes sobre Belém depois da COP 30](belem-cop30-saneamento-fontes-2025-2026.md) e o [Censo 2022](ibge-censo-2022-caracteristicas-domicilios.md).
 - **Situação documental:** em revisão; aguarda homologação de Fabio Takwara.
 
@@ -71,4 +74,4 @@ declaracao_ia: "ficha produzida com assistência de IA; leitura dirigida aos dad
 
 INSTITUTO TRATA BRASIL. **Ranking do Saneamento 2026**: relatório de divulgação e tabela completa. São Paulo: Instituto Trata Brasil; GO Associados, mar. 2026.
 
-**Custódia:** cópias locais conferidas por SHA-256 (hashes no cabeçalho); cópia no Drive pendente.
+**Custódia:** PDFs no Drive pessoal, conferidos por SHA-256 (hashes no cabeçalho; recibo `RECIBO_CUSTODIA_BELEM_PNDBIO_JATUARANA_20261230.json`).

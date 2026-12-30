@@ -16,6 +16,8 @@ arquivo_sha256: "1fa9752940258d1b5f46bc9e8acc29b4b2ff5e04b89446a56ce848aea5bba77
 arquivo_paginas: 48
 ancoragem: "pdf_bloco"
 natureza_da_evidencia: "documento licitatorio oficial de concessao florestal"
+pacote_fonte_privado: "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/soberania-social-auditoria-20261205/pdf/jatuarana-20261230/"
+recibo_custodia: "RECIBO_CUSTODIA_BELEM_PNDBIO_JATUARANA_20261230.json"
 regime_de_custodia: "documento publico; copia em custodia privada do eixo"
 data_revisao: 2026-12-30
 responsavel_curadoria: Fabio Takwara
@@ -86,4 +88,4 @@ A operação não é desmatamento: é a licitação, em bolsa, do direito de exp
 
 SERVIÇO FLORESTAL BRASILEIRO. **Edital de Licitação para Concessão Florestal, Concorrência nº 01/2025 — Floresta Nacional do Jatuarana**. Brasília, DF: SFB, 2025.
 
-**Custódia:** versão original em custódia privada do eixo (hash no cabeçalho). Versão alterada e anexos em cópia local, conferidos por SHA-256; cópia no Drive pendente.
+**Custódia:** versão original em custódia privada do eixo (hash no cabeçalho). Versão alterada e anexos no Drive pessoal, conferidos por SHA-256 (recibo `RECIBO_CUSTODIA_BELEM_PNDBIO_JATUARANA_20261230.json`).

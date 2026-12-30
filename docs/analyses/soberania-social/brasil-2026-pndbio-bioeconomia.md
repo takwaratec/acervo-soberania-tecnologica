@@ -22,7 +22,8 @@ fonte_url: "https://www.gov.br/mma/pt-br/centrais-de-conteudo/publicacoes/bioeco
 hash_sha256: "2e3de04e533ab20470586fa43bef2d3a393ab0c83df7a89f23322a2a1e9f84f6"
 hash_verificado_em: "2026-12-30"
 arquivo_bytes: 6683005
-custodia: "pendente — PDF oficial baixado e conferido por SHA-256; cópia no Drive pessoal ainda não realizada"
+pacote_fonte_privado: "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/soberania-social-auditoria-20261205/pdf/pndbio-20261230/"
+recibo_custodia: "RECIBO_CUSTODIA_BELEM_PNDBIO_JATUARANA_20261230.json"
 responsavel_curadoria: Fabio Takwara
 assistencia_documental: "agente de IA, sujeito a revisao humana"
 declaracao_ia: "ficha produzida por agente de IA com extração automática do texto integral e leitura dos trechos citados; não houve leitura corrida das 233 páginas; aguarda homologação de Fabio Takwara"
@@ -82,4 +83,4 @@ BRASIL. Comissão Nacional de Bioeconomia. **Resolução CNBio nº 7, de 7 de no
 
 BRASIL. Ministério do Meio Ambiente e Mudança do Clima; Ministério do Desenvolvimento, Indústria, Comércio e Serviços; Ministério da Fazenda. **Plano Nacional de Desenvolvimento da Bioeconomia**: 2026-2035. Brasília, DF: MMA, 2026.
 
-**Custódia:** cópia local conferida por SHA-256; cópia no Drive pendente.
+**Custódia:** PDFs no Drive pessoal, conferidos por SHA-256 (recibo `RECIBO_CUSTODIA_BELEM_PNDBIO_JATUARANA_20261230.json`).

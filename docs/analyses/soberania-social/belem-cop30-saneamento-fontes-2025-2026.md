@@ -13,7 +13,9 @@ gaveta: soberania-social
 frente: SOBERANIA-SOCIAL
 titulo: "Belém e a COP 30: registro das fontes sobre saneamento, Nova Doca, Vila da Barca e Estação do Una (2025–2026)"
 fonte_primaria: "sete páginas de imprensa e de governo e três consultas à API de dados agregados do IBGE"
-custodia: "capturas em cópia local; custódia no Drive pendente; os textos não são reproduzidos por direito autoral"
+pacote_fonte_privado: "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/soberania-social-auditoria-20261205/pdf/belem-cop30-20261230/"
+recibo_custodia: "RECIBO_CUSTODIA_BELEM_PNDBIO_JATUARANA_20261230.json"
+custodia: "capturas no Drive pessoal; os textos não são reproduzidos por direito autoral"
 hash_verificado_em: "2026-12-30"
 responsavel_curadoria: Fabio Takwara
 declaracao_ia: "registro produzido com assistência de IA a partir das páginas capturadas"
@@ -106,4 +108,4 @@ São, em maioria, reportagens. Registram fatos, denúncias e respostas, sem valo
 
 INSTITUTO BRASILEIRO DE GEOGRAFIA E ESTATÍSTICA. **Censo Demográfico 2022**: tabelas 4709, 9883 e 9887. Rio de Janeiro: IBGE. Acesso em: 30 dez. 2026.
 
-**Custódia:** capturas em cópia local, conferidas por SHA-256; cópia no Drive pendente.
+**Custódia:** capturas no Drive pessoal, conferidas por SHA-256 (recibo `RECIBO_CUSTODIA_BELEM_PNDBIO_JATUARANA_20261230.json`).
