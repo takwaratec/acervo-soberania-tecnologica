@@ -61,11 +61,11 @@ A metodologia cobre conversão térmica (pirólise ou gaseificação) de biomass
 
 ## 4. Requisitos e limites selecionados (com página)
 
-- **Durabilidade:** 200 anos; H:Corg ≤ 0,4 na Track 1 e ≤ 0,5 nas Tracks 2 e 3; a faixa 0,5–0,7 só é creditável com petrografia (reflectância média R_o ≥ 2 %) (pp. 2, 11, 46).
+- **Durabilidade:** 200 anos; H:Corg ≤ 0,4 na Track 1 e ≤ 0,5 nas Tracks 2 e 3; a faixa 0,5–0,7 só é creditável com petrografia (R_o ≥ 2 %), rota disponível só às Tracks 2 e 3 — a Track 1 usa exclusivamente a rota de 200 anos (pp. 2, 11, 21, 46).
 - **Eficiência:** NCER ≥ 5 (carbono estocado dividido pelas emissões da atividade) em cada período de monitoramento (p. 18).
 - **Reversão:** depósito em buffer ou cancelamento, com taxa mínima de 2,5 % (p. 54).
 - **Exclusões:** carvão ativado com iodo > 500 mg/g e coke metalúrgico não são elegíveis; emissões de produtos inelegíveis não podem ser alocadas por massa ou economia (p. 18).
-- **Biomassa:** seis módulos (F1–F6); o F5 — Purpose-Grown Biomass (Track 3 only) — nomeia expressamente o bambu: «Crops cultivated specifically for biochar production (e.g., Miscanthus, Bamboo, Short Rotation Coppice)», com espécie nativa da região ou esterilidade confirmada e só em terra degradada (Anexo 1, A 1.3.5, p. 104; salvaguarda de terra degradada p. 105).
+- **Biomassa:** seis módulos (F1–F6); o F5 — Purpose-Grown Biomass (Track 3 only) — nomeia expressamente o bambu: «Crops cultivated specifically for biochar production (e.g., Miscanthus, Bamboo, Short Rotation Coppice)», com espécie nativa da região ou esterilidade confirmada e só em terra degradada, marginal ou contaminada, fora de agricultura ou pastagem produtiva a partir de 31/12/2020 (Anexo 1, A 1.3.5, p. 104).
 
 ## 5. Limites declarados e limites da ficha
 
