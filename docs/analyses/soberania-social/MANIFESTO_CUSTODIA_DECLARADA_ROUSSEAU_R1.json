@@ -1,0 +1,57 @@
+{
+ "schema": "TAKWARATEC_CUSTODIA_DECLARADA_SOBERANIA_SOCIAL_ROUSSEAU_R1",
+ "frente": "SOBERANIA-SOCIAL",
+ "declarado_em": "2026-11-30",
+ "declarado_por": "assistencia_documental_ia_sujeita_a_revisao_humana",
+ "ato": "aquisicao e custodia declarada das duas obras de Rousseau, aprovadas pelo soberano em 2026-11-30",
+ "autorizacao": "o soberano autorizou baixar as duas, o Discurso sobre a Desigualdade e o Contrato Social",
+ "destino_canonico": "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/lote-SOBERANIA-SOCIAL-rousseau-20261130",
+ "fonte_de_origem": "https://fr.wikisource.org — Wikisource frances, dominio publico",
+ "nota_de_via": "O Project Gutenberg devolveu HTTP 503 (manutencao) nas tres URLs tentadas. A via usada foi a API do Wikisource frances (action=parse), que devolve o texto sem o menu de navegacao. Registro da via porque fonte trocada em silencio e procedencia perdida.",
+ "classificacao_no_eixo": "componente teorico — e o adversario que Graeber & Wengrow contestam",
+ "totais": {
+  "obras": 2,
+  "bytes": 521315,
+  "chars": 494571
+ },
+ "itens": [
+  {
+   "arquivo": "rousseau-1755-discurso-desigualdade.txt",
+   "titulo": "Discours sur l'origine et les fondements de l'inégalité parmi les hommes",
+   "autor": "Jean-Jacques Rousseau",
+   "ano_original": "1755",
+   "edicao": "Wikisource FR — edição de 1762 para o Contrato; texto estabelecido para o Discurso",
+   "idioma": "fr",
+   "bytes": 251942,
+   "sha256": "8514d038b3e476516192963dbd23617a52a15f73e290a04c9d99a581e8ded0e4",
+   "chars": 238498,
+   "fonte": "https://fr.wikisource.org",
+   "licenca": "domínio público (autor morto em 1778)",
+   "status_acesso": "aberto_baixado",
+   "categoria_no_eixo": "componente teórico",
+   "papel": "o adversário que Graeber & Wengrow contestam; e a origem do argumento da desigualdade como fundação",
+   "nota": "Gutenberg devolveu 503 (manutenção); a via foi a API do Wikisource francês. Texto limpo por API, sem menu.",
+   "md5": "e3f183475fda74ad19e856eca410d39d",
+   "md5_remoto": "e3f183475fda74ad19e856eca410d39d"
+  },
+  {
+   "arquivo": "rousseau-1762-contrato-social.txt",
+   "titulo": "Du contrat social; ou, Principes du droit politique",
+   "autor": "Jean-Jacques Rousseau",
+   "ano_original": "1762",
+   "edicao": "Wikisource FR — edição de 1762 para o Contrato; texto estabelecido para o Discurso",
+   "idioma": "fr",
+   "bytes": 269373,
+   "sha256": "b432c809eceff9a0f2446c82481dad8a37ee1bfcd3ffd0a646862b39df76b751",
+   "chars": 256073,
+   "fonte": "https://fr.wikisource.org",
+   "licenca": "domínio público (autor morto em 1778)",
+   "status_acesso": "aberto_baixado",
+   "categoria_no_eixo": "componente teórico",
+   "papel": "o adversário que Graeber & Wengrow contestam; e a origem do argumento da desigualdade como fundação",
+   "nota": "Gutenberg devolveu 503 (manutenção); a via foi a API do Wikisource francês. Texto limpo por API, sem menu.",
+   "md5": "40cebbcb235b599560cc64cff51d32ee",
+   "md5_remoto": "40cebbcb235b599560cc64cff51d32ee"
+  }
+ ]
+}
