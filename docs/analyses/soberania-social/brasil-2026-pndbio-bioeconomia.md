@@ -30,15 +30,21 @@ declaracao_ia: "ficha produzida por agente de IA com extração automática do t
 
 # Plano Nacional de Desenvolvimento da Bioeconomia (PNDBio) 2026–2035
 
-## 1. Identidade e objeto
+## 1. Identidade documental, proveniência e objeto
 
-**Fato da fonte.** Plano publicado por MMA, MDIC e Ministério da Fazenda no âmbito da Estratégia Nacional de Bioeconomia (Decreto nº 12.044/2024). Organiza-se em três eixos, oito missões, 21 metas e 185 ações estratégicas. A folha de créditos traz João Paulo Ribeiro Capobianco como ministro do Meio Ambiente (PDF, p. 2); Marina Silva assina uma das cartas de apresentação como ex-ministra. Ela participou do lançamento público, em 1º de abril de 2026, ainda apresentada como ministra ([Agência Brasil](https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-04/governo-apresenta-plano-para-desenvolver-bioeconomia-no-pais)), e deixou a pasta no mesmo dia. A presidência da Comissão Nacional de Bioeconomia (CNBio) é rotativa entre MDIC, MMA e Fazenda (PDF, p. 5).
+**Fato da fonte.** Plano publicado por MMA, MDIC e Ministério da Fazenda no âmbito da Estratégia Nacional de Bioeconomia (Decreto nº 12.044/2024; PDF, p. 24). Organiza-se em três eixos, oito missões, 21 metas e 185 ações estratégicas (PDF, p. 65). A folha de créditos traz João Paulo Ribeiro Capobianco como ministro do Meio Ambiente (PDF, p. 2); Marina Silva assina uma das cartas de apresentação como ex-ministra (PDF, p. 17). Ela participou do lançamento público, em 1º de abril de 2026, ainda apresentada como ministra ([Agência Brasil](https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-04/governo-apresenta-plano-para-desenvolver-bioeconomia-no-pais)), e deixou a pasta no mesmo dia ([InfoMoney](https://www.infomoney.com.br/politica/marina-deixa-ministerio-do-meio-ambiente-e-se-prepara-para-disputar-senado-por-sp/)). A presidência da Comissão Nacional de Bioeconomia (CNBio) é rotativa entre MDIC, MMA e Fazenda (PDF, p. 5).
 
-**Atos anteriores ao plano.** A Resolução CNBio nº 7, de 7 de novembro de 2025, propõe missões, ações estratégicas e indicadores. A Resolução CNBio nº 8, de 5 de março de 2026, aprova as metas e altera os anexos.
+**Atos anteriores ao plano.** A Resolução CNBio nº 7, de 7 de novembro de 2025, propõe missões, ações estratégicas e indicadores (PDF, p. 1). A Resolução CNBio nº 8, de 5 de março de 2026, aprova as metas e altera os anexos.
 
-## 2. Verificação textual sobre o bambu
+## 2. Método de conferência
 
-**Fato da fonte.** Busca no texto extraído por «bambu», «taboca», «taquara», «Guadua» e «12.484»:
+Busca no texto extraído de cada documento, com leitura dos trechos citados. As páginas quase sem texto extraível foram vistas como imagem. Não houve leitura corrida das 233 páginas.
+
+## 3. Resultados
+
+### 3.1 Verificação textual sobre o bambu
+
+**Resultado da conferência.** Busca no texto extraído por «bambu», «taboca», «taquara», «Guadua» e «12.484»:
 
 | Documento | Páginas | SHA-256 | Ocorrências |
 |---|---:|---|---:|
@@ -51,20 +57,29 @@ Também sem ocorrência: anexos I a V da Resolução nº 8 e Resoluções nº 9 
 
 **O silêncio não é exclusivo do bambu.** No plano, «açaí», «castanha», «eucalipto» e «borracha» também têm 0 ocorrências; «babaçu», «cacau», «mandioca» e «soja» têm 1 cada. O texto trabalha com categorias gerais, como biomassa e sociobiodiversidade.
 
-## 3. Concessões florestais
+### 3.2 Concessões florestais
 
 **Fato da fonte.** A meta 8.4 prevê 5,28 milhões de hectares de florestas públicas federais concedidas para manejo florestal sustentável até 2035 (p. 91 impressa; PDF, p. 92).
 
 **Interpretação curatorial.** O plano não cita a Lei nº 12.484/2011, embora cite outras leis setoriais. Isso mostra ausência de articulação expressa com a política do bambu, não exclusão deliberada nem ausência de ações com bambu na execução.
 
-## 4. Limites
+## 4. Limites e condições de transferência
 
 - Os «cadernos auxiliares» citados pelo plano não foram localizados nem examinados.
 - A busca é textual: não detecta menção dentro de imagem fora das páginas inspecionadas.
 - A execução do plano não foi avaliada.
+- A ausência das palavras autoriza dizer que o plano **não menciona** o bambu. Não autoriza dizer que o proíbe ou que nenhuma ação o alcança.
 
-## 5. Referências
+## 5. Relações científicas e destino editorial
+
+- **Estado da arte [Soberania Social](ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V13.md):** sustenta a crítica à ausência do bambu na política de bioeconomia.
+- **Outras fontes:** complementa o [Decreto nº 12.044/2024](brasil-2024-decreto-12044-estrategia-bioeconomia.md), a [Lei nº 12.484/2011](brasil-2011-lei-12484-pnmcb.md) e o [edital de Jatuarana](edital-jatuarana-2025-concessao-florestal.md).
+- **Situação documental:** em revisão; aguarda homologação de Fabio Takwara.
+
+## 6. Referência ABNT e custódia
 
 BRASIL. Comissão Nacional de Bioeconomia. **Resolução CNBio nº 7, de 7 de novembro de 2025**. Diário Oficial da União, Brasília, DF, n. 218, seção 1, 14 nov. 2025.
 
 BRASIL. Ministério do Meio Ambiente e Mudança do Clima; Ministério do Desenvolvimento, Indústria, Comércio e Serviços; Ministério da Fazenda. **Plano Nacional de Desenvolvimento da Bioeconomia**: 2026-2035. Brasília, DF: MMA, 2026.
+
+**Custódia:** cópia local conferida por SHA-256; cópia no Drive pendente.

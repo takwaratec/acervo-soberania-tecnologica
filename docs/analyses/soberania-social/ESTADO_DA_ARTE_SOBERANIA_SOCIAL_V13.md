@@ -12,7 +12,7 @@ titulo: "Soberania social: a desigualdade como problema de formação, de territ
 subtitulo: "Da crítica indígena à desigualdade à construção da autonomia coletiva no território brasileiro"
 markdown_integral: "https://github.com/takwaratec/acervo-soberania-tecnologica/blob/main/docs/analyses/soberania-social/ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V13.md"
 data_revisao: 2026-12-30
-revisao_em_curso: "revisão de 30/12/2026 aprovada por Fabio Takwara (P01–P04 e F01–F19) e leitura crítica integral da mesma data (C1–C8 e M1–M8), com o caso de Belém atualizado por aprovação do autor; texto resultante aguarda leitura do autor e homologação"
+revisao_em_curso: "revisão de 30/12/2026 aprovada por Fabio Takwara (P01–P04 e F01–F19) e leitura crítica integral da mesma data (C1–C8 e M1–M8), com o caso de Belém atualizado por aprovação do autor; texto PT aprovado por Fabio Takwara em 30/12/2026 para homologação, com ajustes de navegação e de uma atribuição de fonte posteriores à leitura"
 responsavel_curadoria: Fabio Takwara
 parecer: "v13 homologada em 25/12/2026 (ATA_DE_HOMOLOGACAO_20261225.md) e reconfirmada em 27/12/2026 após saneamento A01–A09 do PR #549 (ATA_DE_HOMOLOGACAO_20261227.md, snapshot e013ec59); saneada nas auditorias externas R1–R3 do PR #553, com Carvalho et al. (2013) homologado no PR #556 e Altamira delimitada, e homologada documentalmente em 28/12/2026 (ATA_DE_HOMOLOGACAO_20261228.md) após ampliação da seção 'A bioeconomia e a floresta em pé' com 4 novas fichas R4 custodiadas (RECIBO_CUSTODIA_BIOECONOMIA_ACRE_20261227.json) e 5 fichas já presentes no Acervo"
 gaveta: soberania-social
@@ -29,8 +29,6 @@ declaracao_ia: "produção assistida por inteligência artificial; seleção das
 
 *Fundamentos · Soberania Social* — por **Fabio Takwara**.
 
-[Edição integral em Markdown](https://github.com/takwaratec/acervo-soberania-tecnologica/blob/main/docs/analyses/soberania-social/ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V13.md), disponível para leitura, pesquisa e uso em ferramentas de inteligência artificial.
-
 No fim do século XVI, o ensaísta francês Michel de Montaigne relata o espanto de três indígenas tupinambás diante da corte francesa: tinham visto homens cheios e abarrotados de toda sorte de bens enquanto seus semelhantes mendigavam às portas, magros e famintos, e achavam estranho que aqueles necessitados suportassem tamanha desigualdade sem tomar os outros pelo pescoço nem incendiar as casas ([MONTAIGNE, 1580, ensaio 30](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/fundamentos/montaigne-1580-ensaios/)). A cena chega mediada pela escrita de um nobre europeu, e tanto a data quanto o lugar do encontro são discutidos na literatura histórica ([DELA BANDERA, 2025, p. 55](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/soberania-social/dela-bandera-2025-tupinamba-wendat/)). Ainda assim, a pergunta que ela lança permanece inteira: por que naturalizamos a desigualdade?
 
 A resposta não se esgota na distribuição de renda. A desigualdade descreve condições e relações de distribuição; o problema mais fundo diz respeito à capacidade de uma sociedade decidir sobre as condições materiais da própria existência. É nessa chave que adoto a definição de soberania social que orienta este eixo:
@@ -40,6 +38,8 @@ A resposta não se esgota na distribuição de renda. A desigualdade descreve co
 A definição tem quatro elementos, e cada um fecha um atalho. Participar das decisões exclui a autonomia concedida de fora. Apropriar-se criticamente do conhecimento exclui a transferência de técnica que não se compreende. Produzir e manter os meios exclui o acesso que depende de quem produza por outro. Transformar o território sem subordinação e sem transferir risco exclui a solução que resolve para um lado e cobra do outro.
 
 Convém marcar também o que ela **não** afirma, porque a palavra soberania convida ao exagero. Ela não pressupõe autossuficiência absoluta, não propõe isolamento econômico e não dispensa as responsabilidades do poder público. Soberania social, aqui, é capacidade coletiva de decidir — não ausência de Estado. Por isso formação científica e tecnológica entra como questão social, e não apenas educacional. Um material renovável não é necessariamente acessível a quem precisa dele, e a existência territorial de um recurso não garante domínio técnico sobre ele. Onde o corpus reunido mede desigualdade (condição), o texto registra o dado; onde permite ver capacidade de agir e decidir, mostra; onde não permite, a lacuna fica declarada.
+
+<a id="sec-tese"></a>
 
 ## A tese e o percurso
 
@@ -51,18 +51,33 @@ Soberania Social abre o informativo socioambiental ALMANAKÊ TAKWARA, na editori
 
 O argumento avança em seis movimentos: o deslocamento do olhar em Montaigne e a crítica ameríndia; o problema da legitimidade em Rousseau; a economia dependente em Furtado e Marini; a formação histórica, a política e o território em Darcy Ribeiro, Florestan Fernandes e Milton Santos; a escola e a apropriação crítica do conhecimento em Paulo Freire; e o presente medido — violência, urbanização, saneamento, habitação, reforma agrária, grandes obras na Amazônia (incluindo o caso da COP 30 em Belém), bioeconomia e concessões florestais, resíduos químicos e aparato de controle.
 
-**Sumário da leitura**
+<a id="indice"></a>
 
-- [O espanto de Montaigne e a crítica ameríndia](#o-espanto-de-montaigne-e-a-critica-amerindia)
-- [Rousseau e o problema da legitimidade](#rousseau-e-o-problema-da-legitimidade)
-- [A economia que não generaliza o excedente](#a-economia-que-nao-generaliza-o-excedente)
-- [A formação, a política e o território](#a-formacao-a-politica-e-o-territorio)
-- [A escola e a palavra: Paulo Freire](#a-escola-e-a-palavra-paulo-freire)
-- [O presente medido e o cenário socioambiental](#o-presente-medido-e-o-cenario-socioambiental)
-- [O que estas obras oferecem à regulamentação da Lei do Bambu](#o-que-estas-obras-oferecem-a-regulamentacao-da-lei-do-bambu)
-- [O que estas obras não autorizam afirmar](#o-que-estas-obras-nao-autorizam-afirmar)
-- [Encerramento: onde estamos, na visão do autor](#encerramento-onde-estamos-na-visao-do-autor)
-- [Bibliografia](#bibliografia)
+**Índice**
+
+- [O espanto de Montaigne e a crítica ameríndia](#sec-montaigne)
+    - [Kondiaronk, o chefe wendat que discutiu com a Europa](#sec-kondiaronk)
+    - [A linhagem brasileira](#sec-linhagem-brasileira)
+- [Rousseau e o problema da legitimidade](#sec-rousseau)
+- [A economia que não generaliza o excedente](#sec-economia)
+- [A formação, a política e o território](#sec-formacao)
+- [A escola e a palavra: Paulo Freire](#sec-paulo-freire)
+- [O presente medido e o cenário socioambiental](#sec-presente-medido)
+    - [A violência e a urbanização](#sec-violencia-urbanizacao)
+    - [O esgoto que não chega](#sec-esgoto)
+    - [A casa que se entrega e o que acontece depois](#sec-casa)
+    - [A reforma agrária e a organização local](#sec-reforma-agraria)
+    - [As grandes obras e o que elas deixam](#sec-grandes-obras)
+    - [A bioeconomia e a floresta em pé](#sec-bioeconomia)
+    - [A matéria, o resíduo e a técnica](#sec-materia-residuo)
+    - [O aparato, o dinheiro e o controle](#sec-aparato)
+- [O que estas obras oferecem à regulamentação da Lei do Bambu](#sec-lei-do-bambu)
+- [O que estas obras não autorizam afirmar](#sec-nao-autorizam)
+- [Encerramento: onde estamos, na visão do autor](#sec-encerramento)
+- [Bibliografia](#sec-bibliografia)
+    - [Fontes auxiliares e registros biográficos](#sec-fontes-auxiliares)
+
+<a id="sec-montaigne"></a>
 
 ## O espanto de Montaigne e a crítica ameríndia
 
@@ -78,6 +93,10 @@ Vale desfazer um equívoco comum sobre o «horror» mencionado no capítulo. Mon
 
 O arco crítico aberto por Montaigne chega ao debate contemporâneo em [*O despertar de tudo*](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/soberania-social/graeber-wengrow-2021-dawn-of-everything/), do antropólogo americano **David Graeber** (1961–2020) e do arqueólogo britânico **David Wengrow** (n. 1972). É a obra mais controvertida do corpus: os autores argumentam que a crítica indígena foi levada a sério na Europa e abalou suas certezas ([GRAEBER; WENGROW, 2021, pp. 5 e 31](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/soberania-social/graeber-wengrow-2021-dawn-of-everything/)), e que a narrativa das etapas do progresso foi criada, em grande parte, para neutralizá-la ([GRAEBER; WENGROW, 2021, p. 32](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/soberania-social/graeber-wengrow-2021-dawn-of-everything/)). Sustentam também que, durante a maior parte da história, as pessoas agiram como atores políticos conscientes, montando e desmontando hierarquias ([GRAEBER; WENGROW, 2021, pp. 86 e 115](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/soberania-social/graeber-wengrow-2021-dawn-of-everything/)).
 
+[↑ Voltar ao índice](#indice)
+
+<a id="sec-kondiaronk"></a>
+
 ### Kondiaronk, o chefe wendat que discutiu com a Europa
 
 Kondiaronk (c. 1649–2 de agosto de 1701) — também registrado como Gaspar Soiaga, Souoias, Sastaretsi e, pelos franceses, «Le Rat» (o rato-almiscarado) — não é figura decorativa e tem existência histórica documentada fora do texto literário em que aparece. Segundo o verbete biográfico do [*Dictionary of Canadian Biography*](https://www.biographi.ca/en/bio/kondiaronk_2E.html), foi chefe hereditário do povo wendat (chamado huron no século XVII) em Michilimackinac, nos Grandes Lagos; destacou-se na década de 1680 diante da ameaça iroquesa, liderou a facção pró-francesa na vitória de 1697 no lago Erie e persuadiu delegações indígenas a participar do congresso final de Montreal que resultou na Grande Paz de 1701, morrendo durante uma epidemia antes da assinatura do tratado.
@@ -87,6 +106,10 @@ O pensamento atribuído a Kondiaronk chega pela mediação literária do aristoc
 O texto original de 1704 acrescenta força retórica à síntese dos comentadores. Na página 99, o próprio europeu concede que «a propriedade de bens é a fonte de uma infinidade de paixões, das quais vocês estão isentos» ([LAHONTAN, 1704, p. 99](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/soberania-social/lahontan-1704-dialogues-avec-un-sauvage/)). Na página 96, Adario resume: «nós nunca somos ricos nem pobres, e é nisso que a nossa felicidade está acima de todas as suas riquezas» ([LAHONTAN, 1704, p. 96](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/soberania-social/lahontan-1704-dialogues-avec-un-sauvage/)). Na página 41, descreve a liberdade hurona «sem leis, sem prisões e sem torturas», vivida «sob as leis do instinto», depois de acusar os juízes de decidirem contra a consciência por interesse e antecipar a réplica do europeu ([LAHONTAN, 1704, pp. 40–41](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/soberania-social/lahontan-1704-dialogues-avec-un-sauvage/)).
 
 A distinção documental aqui é decisiva: os *Dialogues* são um diálogo filosófico escrito por Lahontan, que compõe as duas vozes; nenhuma página autoriza afirmar que temos transcrição literal das palavras de Kondiaronk. Ao mesmo tempo, o filósofo **Mauro Dela Bandera** demonstra que a suposição de mera invenção europeia tampouco se sustenta: fontes jesuítas como Lejeune (década de 1630), Lallemant (1644) e Charlevoix atestam a eloquência e a capacidade argumentativa dos chefes huronianos e de Kondiaronk em particular ([DELA BANDERA, 2025, p. 59](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/soberania-social/dela-bandera-2025-tupinamba-wendat/)). A conclusão rigorosa é a de Dela Bandera: os diálogos referem-se a agentes e argumentos reais — sem excluir fabulação literária —, sendo igualmente insustentável tomá-los como transcrição direta ou negar que tais debates existiram ([DELA BANDERA, 2025, p. 66](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/soberania-social/dela-bandera-2025-tupinamba-wendat/)). Ao aproximar essa recusa da noção de processos cismogênicos de Graeber e Wengrow ([DELA BANDERA, 2025, pp. 57 e 65](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/soberania-social/dela-bandera-2025-tupinamba-wendat/)), o debate mostra que a organização igualitária pode ser lida como escolha política deliberada. Daí tiro uma conclusão que é minha: a desigualdade atual também é construção política, não destino.
+
+[↑ Voltar ao índice](#indice)
+
+<a id="sec-linhagem-brasileira"></a>
 
 ### A linhagem brasileira
 
@@ -98,6 +121,10 @@ A tese de que a crítica moderna da desigualdade tem filiação ameríndia foi f
 
 Duas ressalvas de edição ficam anotadas: as páginas de Arinos pertencem à 2ª edição (1976) e não se transportam ao original de 1937; e o manifesto de Oswald é citado por transcrição digital do texto de 1928, sem inferência sobre a materialidade tipográfica da revista.
 
+[↑ Voltar ao índice](#indice)
+
+<a id="sec-rousseau"></a>
+
 ## Rousseau e o problema da legitimidade
 
 **Jean-Jacques Rousseau** (1712–1778), genebrino radicado na França, músico, copista e filósofo, transforma o espanto de Montaigne em problema de fundação política. Ele não mede desigualdade empírica; fornece o critério normativo para julgar se um poder respeita ou viola a liberdade de quem é governado.
@@ -108,6 +135,10 @@ Em [*Do contrato social*](https://takwaratec.github.io/acervo-soberania-tecnolog
 
 A leitura adotada aqui extrai um critério preciso — e marca seu limite: a legitimidade de uma política não se mede só pelo bem entregue, mas por não instituir dependência pessoal ou institucional de uns sobre outros. Isso não autoriza o Estado a impor uma concepção única de vida boa em nome da vontade geral; a coação legítima, nessa interpretação, existe para impedir a subordinação compulsória, não para tutelar a existência.
 
+[↑ Voltar ao índice](#indice)
+
+<a id="sec-economia"></a>
+
 ## A economia que não generaliza o excedente
 
 **Celso Furtado** (1920–2004), economista paraibano, criou e dirigiu a Superintendência do Desenvolvimento do Nordeste (Sudene, 1959–1964) e foi ministro do Planejamento no governo João Goulart (1962–1963) e da Cultura (1986–1988), conforme verbete do CPDOC/FGV ([verbetes biográficos custodiados](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/soberania-social/biografias-dos-autores-fontes/)). Em [*Formação Econômica do Brasil*](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/soberania-social/furtado-1959-formacao-economica-do-brasil/) (1959; 32ª ed., 2003), Furtado analisa o subdesenvolvimento não como etapa atrasada a superar por simples crescimento, mas como forma econômica específica moldada pela inserção dependente. A síntese mais direta dessa tese aparece no prefácio da 32ª edição, escrito pelo economista **Plínio de Arruda Sampaio Jr.** (Unicamp), que define o subdesenvolvimento como «o produto de uma situação histórica, que divide o mundo em uma estrutura centro-periferia, e de uma opção política, que subordina o processo de incorporação do progresso técnico ao objetivo de copiar os estilos de vida das economias centrais» ([SAMPAIO JR., 2003, p. 6 do prefácio](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/soberania-social/furtado-1959-formacao-economica-do-brasil/)) — formulação do prefaciador sobre Furtado, não frase literal do autor.
@@ -115,6 +146,10 @@ A leitura adotada aqui extrai um critério preciso — e marca seu limite: a leg
 Do corpo do livro, a chave é a origem da ocupação econômica das terras americanas como episódio da expansão comercial europeia, e não como resultado de pressão demográfica interna ([FURTADO, 2003 [1959], cap. 1](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/soberania-social/furtado-1959-formacao-economica-do-brasil/)). A economia nasce voltada à demanda metropolitana, e essa assimetria de origem produz estruturas que sobrevivem à independência: o problema brasileiro não é falta de riqueza, mas o modo como ela se organiza e para quem.
 
 **Ruy Mauro Marini** (1932–1997), cientista social mineiro formado em Administração Pública pela FGV e exilado no México após 1964, aprofunda esse mecanismo em [*Dialéctica de la dependencia*](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/soberania-social/marini-1973-dialectica-da-dependencia/) (1973). Para Marini, o problema imposto pelo intercâmbio desigual à América Latina não é apenas contrabalançar a transferência de valor no comércio externo, mas compensar uma perda de mais-valia — e essa compensação ocorre no plano da produção interna, pela superexploração do trabalho, isto é, pelo pagamento abaixo do valor da força de trabalho ([MARINI, 1973, p. 26](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/soberania-social/marini-1973-dialectica-da-dependencia/)). Onde Furtado identifica o excedente que não se generaliza, Marini aponta o corpo trabalhador sobre o qual ele é recuperado.
+
+[↑ Voltar ao índice](#indice)
+
+<a id="sec-formacao"></a>
 
 ## A formação, a política e o território
 
@@ -127,6 +162,10 @@ Três interpretações clássicas brasileiras impedem que a desigualdade seja re
 **Milton Santos** (1926–2001), geógrafo baiano, exilado durante a ditadura (1964–1977), professor em Paris e Prêmio Vautrin Lud de 1994 ([verbetes biográficos custodiados](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/soberania-social/biografias-dos-autores-fontes/)), introduz a escala do território em [*Por uma outra globalização*](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/fundamentos/santos-2001-outra-globalizacao/) (6ª ed., 2001). Ao distinguir a globalização como fábula, perversidade e possibilidade ([SANTOS, 2001, p. 17](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/fundamentos/santos-2001-outra-globalizacao/)), mostra que a perversidade sistêmica decorre da adesão desenfreada à competição imposta pelas chamadas ações hegemônicas — as decisões das grandes empresas e dos Estados que concentram os novos meios técnicos e ditam as regras do jogo ([SANTOS, 2001, p. 38](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/fundamentos/santos-2001-outra-globalizacao/)). O território não é suporte neutro, mas espaço usado: cada grande empresa dominante atua sobre uma parcela dele e arrasta, a partir de suas metas, o comportamento do restante ([SANTOS, 2001, p. 78](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/fundamentos/santos-2001-outra-globalizacao/)).
 
 Juntos, Darcy, Florestan e Milton Santos retiram três atalhos frequentes: a desigualdade não é falha recente, não é descuido de planejador e não é mera incompetência administrativa. É um processo histórico, político e territorial que intervenções setoriais alcançam apenas em parte.
+
+[↑ Voltar ao índice](#indice)
+
+<a id="sec-paulo-freire"></a>
 
 ## A escola e a palavra: Paulo Freire
 
@@ -144,7 +183,13 @@ Também aqui importa saber que edição se lê. **Moacir Gadotti**, diretor do I
 
 Limite do corpus: nenhuma obra reunida mede diretamente taxas contemporâneas de alfabetização, evasão escolar ou impacto causal de programas educacionais na produção científica nacional. O vínculo entre educação dialogada e capacidade científica permanece argumento autoral, não medição empírica do corpus.
 
+[↑ Voltar ao índice](#indice)
+
+<a id="sec-presente-medido"></a>
+
 ## O presente medido e o cenário socioambiental
+
+<a id="sec-violencia-urbanizacao"></a>
 
 ### A violência e a urbanização
 
@@ -154,11 +199,19 @@ O [*Atlas da Violência 2024*](https://takwaratec.github.io/acervo-soberania-tec
 
 **Raquel Rolnik** (n. 1956), arquiteta e urbanista da FAU-USP e ex-relatora especial da ONU para o direito à moradia adequada (2008–2014), acrescenta um resultado negativo incômodo para a gestão convencional: cruzando rankings de regulação urbanística e exclusão territorial em 118 municípios paulistas com mais de 20 mil habitantes pesquisados em 1997–1998, não encontra associação entre presença de planejamento urbanístico e menor grau de exclusão territorial ([ROLNIK, 1999, p. 105](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/politica-habitacional/rolnik-1999-exclusao-territorial-violencia/)). O achado vale estritamente para esse universo investigado, não como lei universal.
 
+[↑ Voltar ao índice](#indice)
+
+<a id="sec-esgoto"></a>
+
 ### O esgoto que não chega
 
 Antes da casa, vem a rede. O Censo Demográfico de 2022 sobre [*Características dos domicílios*](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/soberania-social/ibge-censo-2022-caracteristicas-domicilios/) registra que 62,5% da população brasileira vivia em domicílios atendidos por coleta de esgoto — somando a ligação direta à rede geral ou pluvial (58,3%, ou 117,8 milhões de pessoas) e a fossa séptica ou fossa filtro ligada à rede (4,2%) ([INSTITUTO BRASILEIRO DE GEOGRAFIA E ESTATÍSTICA, 2024, p. 43](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/soberania-social/ibge-censo-2022-caracteristicas-domicilios/)). Somando a fossa séptica não ligada à rede, a cobertura alcança 75,7% da população, deixando **24,3%** em soluções classificadas como precárias — categoria agregada que reúne **19,4%** em fossa rudimentar ou buraco e os **4,9%** restantes em outras formas precárias (como vala, rio, lago, córrego ou mar, além dos 0,6% da população residente em domicílios sem banheiro nem sanitário) ([INSTITUTO BRASILEIRO DE GEOGRAFIA E ESTATÍSTICA, 2024, pp. 44–45](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/soberania-social/ibge-censo-2022-caracteristicas-domicilios/)). Mesmo entre os atendidos por rede, há um limite que precisa ficar marcado: **rede coletora não significa tratamento de efluentes**. O Censo mede se o esgoto é coletado e afastado do domicílio, não se recebe tratamento antes de atingir corpos d'água.
 
 A desigualdade regional desse recorte é explícita na fonte: 86,1% da população do Sudeste contava com coleta de esgoto contra 22,8% no Norte, com extremos entre São Paulo (90,8%) e Amapá (10,9%) ([INSTITUTO BRASILEIRO DE GEOGRAFIA E ESTATÍSTICA, 2024, p. 45](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/soberania-social/ibge-censo-2022-caracteristicas-domicilios/)). Na minha leitura — interpretação autoral sobre o dado, e não medição do Censo —, quase um quarto da população exposta a formas heterogêneas de esgotamento precário (fossas rudimentares, valas, lançamento direto em corpos d'água ou ausência de banheiro) constitui a primeira linha de vulnerabilidade diante de chuvas extremas, e desmente a ideia de que o problema habitacional se reduza a erguer paredes sem terreno, drenagem e infraestrutura.
+
+[↑ Voltar ao índice](#indice)
+
+<a id="sec-casa"></a>
 
 ### A casa que se entrega e o que acontece depois
 
@@ -174,6 +227,10 @@ Na habitação, o corpus reúne medições diretas de pós-ocupação.
 
 Quatro outros estudos completam o quadro da avaliação pós-ocupação: **Pablo Rangel** e **Carlos Formoso** propõem avaliar a qualidade técnica das áreas comuns, onde se concentram manifestações patológicas ([RANGEL; FORMOSO, 2020, p. 171](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/avaliacao-pos-ocupacao/rangel-2020-metodo-avaliacao-areas-comuns-his/)); **Eduardo Francisco Schäfer** e **Fernanda Paes de Barros Gomide** avaliam o conjunto Moradias União Ferroviária (Curitiba) quanto à promessa de salubridade pós-remoção ([SCHÄFER; GOMIDE, 2014, p. 155](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/percecao-social/souza-2014-apo-moradias-uniao-ferroviaria/)); **Deyvid Monteiro** e **Carlos Formoso** medem percepção de valor em empreendimentos sociais e apontam o descompasso entre o que o usuário recebe e o que técnicos e organizações projetavam ([MONTEIRO; FORMOSO, 2022, p. 153](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/percecao-social/monteiro-2022-metodo-percepcao-valor-his/)); e **João Paulo Abreu** e colegas medem a construtibilidade de projetos sociais e apontam que seus problemas reduzem a eficiência e prejudicam o propósito de baixo custo, diante de um déficit estimado em seis milhões de moradias ([ABREU et al., 2025, p. 2](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/avaliacao-pos-ocupacao/abreu-2025-benchmarking-construtibilidade-his/)).
 
+[↑ Voltar ao índice](#indice)
+
+<a id="sec-reforma-agraria"></a>
+
 ### A reforma agrária e a organização local
 
 Na reforma agrária, a capacidade de ação dos sujeitos aparece documentada em campo.
@@ -183,6 +240,10 @@ Na reforma agrária, a capacidade de ação dos sujeitos aparece documentada em 
 **Braulio Machín Sosa** e colegas sistematizam o Movimento Agrário de Camponês a Camponês em Cuba: mais de 100 mil famílias incorporadas em pouco mais de uma década — mais de um terço das mais de 250 mil economias familiares camponesas do país, com 110 mil famílias plenamente incorporadas —, promotores subindo de 1,6 mil para 11.935 entre 2002 e 2008 e práticas agroecológicas presentes em 46% a 72% da área camponesa ([MACHÍN SOSA et al., 2012](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/reforma-agraria-agrofloresta/machin-sosa-et-al-2012-revolucao-agroecologica/)).
 
 No plano técnico-produtivo, **Andrew Miccolis** e colegas mostram, no Cerrado e na Caatinga, que a restauração ecológica com sistemas agroflorestais só se sustenta quando atende às necessidades das famílias dentro das regras do Código Florestal ([MICCOLIS et al., 2016, pp. 12–13](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/reforma-agraria-agrofloresta/miccolis-et-al-2016-restauracao-ecologica-safs/)). **Paulo Petersen** e colegas (AS-PTA) oferecem um método econômico-ecológico que mede o que a contabilidade convencional oculta: trabalho doméstico, participação social e relações de gênero ([PETERSEN et al., 2017, pp. 15–27](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/reforma-agraria-agrofloresta/petersen-et-al-2017-metodo-analise-agroecossistemas/)). A revista *Agriculturas* alerta para o risco inverso: projetos externos que criam associações partindo do pressuposto de que não há organização prévia no campo podem destruir redes locais já existentes ([AGRICULTURAS, 2007, pp. 18, 21, 24 e 28](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/reforma-agraria-agrofloresta/agriculturas-2007-organizacoes-locais-desenvolvimento/)). Em sentido positivo, o projeto Reflorestamento Econômico Consorciado e Adensado (RECA), em Ponta do Abunã ([RECA, 2016, p. 4](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/reforma-agraria-agrofloresta/reca-fgv-2016-conexao-local/)), e os agricultores nipo-brasileiros de Tomé-Açu ([BARROS; HOMMA, 2009, p. 1](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/reforma-agraria-agrofloresta/tome-acu-barros-homma-2009-percepcao/)) documentam sistemas adaptados ao mercado e ao clima sem abandonar a lógica familiar.
+
+[↑ Voltar ao índice](#indice)
+
+<a id="sec-grandes-obras"></a>
 
 ### As grandes obras e o que elas deixam
 
@@ -201,9 +262,13 @@ A Amazônia e o padrão brasileiro de grandes empreendimentos aparecem sob três
 
 Aqui faço uma **leitura política minha**. Houve obra de saneamento, e não só vitrine: o governo do Pará anunciou drenagem e urbanização em 13 canais, 11 deles na periferia, com mais de meio milhão de beneficiados. Mas, quando se conta apenas a coleta de esgoto, a estimativa publicada em 2025 caía para 40 mil pessoas, cerca de 3% da população de Belém, cidade em que 57% dos moradores vivem em favelas e comunidades urbanas ([registro das fontes sobre Belém](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/soberania-social/belem-cop30-saneamento-fontes-2025-2026/)).
 
-A Nova Doca, em área nobre, resume o contraste. A estação projetada para bombear o seu esgoto foi destinada à Vila da Barca, comunidade cujas palafitas não tinham esgoto tratado. O governo afirma que nenhum material fica ali e que tudo segue para a Estação do Una. É essa a estação que, segundo *O Liberal*, não funcionava mais de um ano depois de inaugurada, e o sindicato dos urbanitários denuncia o lançamento de dejetos sem tratamento na Baía do Guajará ([registro das fontes sobre Belém](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/soberania-social/belem-cop30-saneamento-fontes-2025-2026/)).
+A Nova Doca, em área nobre, resume o contraste. A estação projetada para bombear o seu esgoto foi destinada à Vila da Barca, comunidade cujas palafitas não tinham esgoto tratado. O governo afirma que nenhum material fica ali e que tudo segue para a Estação do Una. É essa a estação que, segundo *O Liberal*, não funcionava mais de um ano depois de inaugurada e lançava dejetos sem tratamento na Baía do Guajará; o sindicato dos urbanitários denuncia o abandono da obra ([registro das fontes sobre Belém](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/soberania-social/belem-cop30-saneamento-fontes-2025-2026/)).
 
 Não encontrei registro de que esse esgoto tenha invadido casas. Mas, numa cidade de marés e chuvas fortes, obra entregue às pressas deixa o risco com quem mora mais perto da água. É a *retirada triunfal* de Scott em versão amazônica: um palácio construído contra uma população desassistida.
+
+[↑ Voltar ao índice](#indice)
+
+<a id="sec-bioeconomia"></a>
 
 ### A bioeconomia e a floresta em pé
 
@@ -233,6 +298,10 @@ No mesmo estado em que o bambu está presente em três quartos da cobertura flor
 
 Aqui assumo uma **crítica política pessoal**, de minha autoria e não das fontes. **Marina Silva**, [nascida em Rio Branco (AC)](https://www25.senado.leg.br/web/senadores/senador/-/perfil/59), chefiou o Ministério do Meio Ambiente e Mudança do Clima de janeiro de 2023 a [1º de abril de 2026](https://www.infomoney.com.br/politica/marina-deixa-ministerio-do-meio-ambiente-e-se-prepara-para-disputar-senado-por-sp/). Nesse período referendou o Decreto nº 12.044/2024, defendeu publicamente a [concessão da Flona do Jatuarana](https://agenciagov.ebc.com.br/noticias/202505/tres-empresas-vencem-leilao-para-manejo-sustentavel-da-floresta-do-jatuarana) e, no dia em que deixou a pasta, [lançou o PNDBio](https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-04/governo-apresenta-plano-para-desenvolver-bioeconomia-no-pais) ao lado do vice-presidente Geraldo Alckmin. Acho difícil não ver contradição quando uma das mais conhecidas lideranças ambientais brasileiras, nascida em um estado onde o bambu aparece em três quartos da cobertura florestal, referenda um decreto de bioeconomia e lança um plano nacional que não mencionam o bambu nem a lei de 2011, e defende uma concessão de 37 anos cujo anexo de produtos não o nomeia, embora o inventário da área registre sua presença. Essa crítica se limita às peças analisadas. Decreto e plano são genéricos e também deixam de nomear outras espécies importantes; o anexo do edital não proíbe o bambu; e não demonstro ausência de ações econômicas com bambu no conjunto da política de bioeconomia. O que critico é que uma política específica, em lei desde 2011, não tenha sido sequer citada. Os indicadores sociais do Acre reunidos acima são dados distintos, que não atribuo à gestão do MMA.
 
+[↑ Voltar ao índice](#indice)
+
+<a id="sec-materia-residuo"></a>
+
 ### A matéria, o resíduo e a técnica
 
 Produzir e manter os meios materiais da existência envolve também a matéria de que se faz a casa — inclusive a substituição de madeira por bambu tratado para durabilidade. Mas essa escolha carrega uma pergunta inescapável: o que acontece com a química que protege o material?
@@ -249,6 +318,10 @@ O risco do efluente já foi medido no Brasil: em dissertação na Universidade F
 
 No plano normativo, o Brasil dispõe de normas gerais de resíduos e de preservação de madeira — entre elas a NBR 10004 (ABNT), a Instrução Normativa 05/92 (Ibama), a Portaria Interministerial 292/89, a Portaria Normativa 151/97 e a Nota Técnica 01/2023 (IEMA-ES). Contudo, **nas fontes normativas examinadas nesta curadoria**, não foi localizada norma brasileira especificamente dedicada ao resíduo de bambu tratado nem ato normativo expresso que estenda por escrito o regime da madeira ao bambu ([LIESE, s. d., ficha seção 5.1](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/bambu-tratamento/liese-1986-preservation-bamboo-service/)). Substituir madeira sem governar a química preservante pode transferir o risco ambiental para quem produz e descarta localmente; todavia, como não foi realizada aqui a conferência da origem industrial dos solventes, preservantes e acabamentos vendidos no Brasil, a hipótese de dependência química externa fica registrada apenas como hipótese declarada, não como medição.
 
+[↑ Voltar ao índice](#indice)
+
+<a id="sec-aparato"></a>
+
 ### O aparato, o dinheiro e o controle
 
 Três fontes iluminam o aparato público de planejamento, repasse e controle.
@@ -258,6 +331,10 @@ O guia de análise de políticas públicas de **Antonio Lassance** (Ipea) regist
 O [*Relatório final da CPI das ONGs*](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/soberania-social/cpi-ongs-relatorio-final-2023/) (Senado Federal, 2023) — peça parlamentar de investigação com tese declarada, e não estudo estatístico independente — registra e descreve questionamentos sobre o fluxo de recursos públicos e estrangeiros dirigidos à Amazônia. Citando dados secundários de pobreza por unidade da federação, aponta que entre nove estados com mais da metade da população em situação de pobreza, três estão na Amazônia Legal: Maranhão (58,9%), Amazonas (56,7%) e Acre (52,9%) ([SENADO FEDERAL, 2023, p. 210](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/soberania-social/cpi-ongs-relatorio-final-2023/)). Quanto a volumes financeiros, o relatório declara que um grupo de organizações opera com «somas que chegam à casa dos bilhões de reais» ([SENADO FEDERAL, 2023, p. 97](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/soberania-social/cpi-ongs-relatorio-final-2023/)), sem apresentar série consolidada, recorte temporal ou fonte agregada. O documento descreve o que aponta e registra recomendações do TCU ao BNDES (Acórdão 1107/2023), mas não prova desvio agregado, não estabelece causalidade com a pobreza regional e não produz série financeira inexistente.
 
 No controle de fundos públicos, **Vitor Hugo Trindade Silva** e colegas observam que a maioria do conselho gestor do Fundo de Defesa de Direitos Difusos é composta por representantes governamentais ([SILVA et al., 2024](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/soberania-social/silva-et-al-2024-fundo-direitos-difusos-ec127/)). A **Emenda Constitucional nº 127/2022** alterou o art. 5º da Emenda Constitucional nº 109 para autorizar que o superávit financeiro de fundos públicos do Poder Executivo fosse destinado ao pagamento do piso da enfermagem nos exercícios de 2023 a 2027, ressalvados os saldos do esforço de arrecadação de servidores civis e militares ([BRASIL, 2022](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/soberania-social/silva-et-al-2024-fundo-direitos-difusos-ec127/)). Autorização orçamentária não equivale a vinculação, e vinculação não equivale a execução.
+
+[↑ Voltar ao índice](#indice)
+
+<a id="sec-lei-do-bambu"></a>
 
 ## O que estas obras oferecem à regulamentação da Lei do Bambu
 
@@ -281,6 +358,10 @@ Cada frente de pesquisa do [Acervo Soberania Tecnológica](https://takwaratec.gi
 
 As frentes não se encontram no mesmo estágio documental. Botânica, bambu e plástico, passivo ambiental, poliuretano vegetal, mercado e atores, cooperação Brasil–China e regulamentação da Lei do Bambu têm estados da arte concluídos. As demais avançam em ritmos diferentes; política habitacional, percepção social, avaliação pós-ocupação e grandes obras na Amazônia dispõem, por ora, de fichas de leitura e sínteses parciais.
 
+[↑ Voltar ao índice](#indice)
+
+<a id="sec-nao-autorizam"></a>
+
 ## O que estas obras não autorizam afirmar
 
 - **Que a violência prova causalmente a desigualdade.** O *Atlas* mede razão entre taxas ([CERQUEIRA; BUENO, 2024, pp. 52–58](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/soberania-social/ipea-atlas-violencia-2024/)), não causalidade.
@@ -294,6 +375,10 @@ As frentes não se encontram no mesmo estágio documental. Botânica, bambu e pl
 - **Que participação social isolada garante êxito universal.** Pereira et al. ([2023, p. 19](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/grandes-obras-amazonia/pereira-2023-governanca-megaprojetos-amazonia/)) identificaram a participação efetiva como possível condição suficiente nos dois planos amazônicos comparados, não como lei geral.
 - **Que a cadeia química do bambu tratado no Brasil é comprovadamente externa.** Essa possibilidade permanece hipótese declarada, não medida.
 - **Que Montaigne, Rousseau ou Graeber e Wengrow medem o Brasil contemporâneo.** Oferecem critério e crítica histórica, não dado empírico brasileiro.
+
+[↑ Voltar ao índice](#indice)
+
+<a id="sec-encerramento"></a>
 
 ## Encerramento: onde estamos, na visão do autor
 
@@ -318,6 +403,10 @@ Fecho o arco retomando *O despertar de tudo*, de **David Graeber** e **David Wen
 Minha aposta autoral é que a democratização do acesso ao método científico — rastreio, conferência documental, declaração de lacunas e disposição de corrigir — permite hoje, com uso ético e metódico de ferramentas de inteligência artificial, produzir pesquisa documental e material didático complexo compreensível a qualquer pessoa. Essa democratização, porém, não substitui nem elimina a necessidade de formação especializada, validação técnica independente e infraestrutura laboratorial ou institucional nas atividades científicas e experimentais que delas dependem. Acesso à produção de conhecimento, validação científica e habilitação profissional são dimensões distintas.
 
 Por isso este encerramento não pede confiança cega: pede verificação.
+
+[↑ Voltar ao índice](#indice)
+
+<a id="sec-bibliografia"></a>
 
 ## Bibliografia
 
@@ -471,6 +560,10 @@ As 74 entradas numeradas abaixo reúnem as obras, artigos e documentos instituci
 
 [74] WOOD JR., Thomaz; MORAIS, Dafne Oliveira Carlos de. Grandes Obras na Amazônia: engajando atores sociais para promoção do desenvolvimento sustentável. **Revista de Administração Contemporânea**, v. 25, n. 4, 2021. [Ficha de leitura](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/grandes-obras-amazonia/wood-2021-caso-ensino-grandes-obras/).
 
+[↑ Voltar ao índice](#indice)
+
+<a id="sec-fontes-auxiliares"></a>
+
 ### Fontes auxiliares e registros biográficos
 
 Referências usadas para identificação biográfica, contextualização histórica, notícia de fatos recentes ou remissão interna a outra frente do Acervo (fora da contagem de fichas científicas do corpus):
@@ -483,3 +576,5 @@ Referências usadas para identificação biográfica, contextualização histór
 - **Belém depois da COP 30:** [registro das fontes de imprensa, das respostas oficiais e do dado do Censo 2022 sobre favelas](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/soberania-social/belem-cop30-saneamento-fontes-2025-2026/).
 - **Nota auxiliar sobre Montaigne e os tupinambás:** [Os tupinambá na França e o horror de Montaigne](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/soberania-social/os-tupinamba-em-rouen-e-o-horror-de-montaigne/).
 - **Estado da arte de regulamentação da Lei do Bambu (revisão de 7 de dezembro de 2026):** [A odisseia da regulamentação da Lei do Bambu](https://takwaratec.github.io/acervo-soberania-tecnologica/analyses/regulamentacao-lei-bambu/estado-da-arte-regulamentacao-lei-bambu/).
+
+[↑ Voltar ao índice](#indice)
