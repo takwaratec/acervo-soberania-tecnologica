@@ -1,7 +1,9 @@
 ---
 tipo_documental: estado-da-arte
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
+estado_anterior: em-revisao-documental
 homologacao_automatica: false
+autorizacao_homologacao: "FABIO_SOBERANO — autorização expressa em 2026-12-29 após parecer Sol (PR #584, acatamento R01–R04)"
 idioma: en
 traducao_de: "docs/analyses/cooperacao-brasil-china/estado-da-arte-em-prosa-v6.md"
 versao_origem_sha256: "2a70e2697216d24e7daec42e737b83d41a197476e11054a6e201d2f53c5cb01a"
