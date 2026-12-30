@@ -1,14 +1,17 @@
 ---
 schema: ACERVO_TESE_AUTORAL
 tipo_documental: instrumento-de-pesquisa
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
 homologacao_automatica: false
-data_revisao: 2026-12-16
-responsavel_curadoria: Fabio F. Resck
+data_revisao: 2026-12-29
+responsavel_curadoria: Fabio Takwara
 frente: PU-VEGETAL
 gaveta: pu-vegetal
 titulo: "Tese autoral — espuma expansiva de PU vegetal dentro do colmo natural de bambu, com feixe de ripas ou taliscas"
+natureza_declarada: "agenda de pesquisa autoral — hipótese de trabalho sem validação experimental direta; não constitui fonte científica nem evidência probatória"
 assistencia_documental: "agente de IA, sujeito a revisao humana"
+homologado_por: "Fabio Takwara (ato soberano GOAL PU_VEGETAL_HOMOLOGACAO_EN_AGENDA_AUTORAL_R4, 2026-12-29)"
+parecer: "homologada especificamente como agenda de pesquisa autoral (fora da contagem dos 45 objetos-fonte científicos/técnicos)"
 ---
 
 # Tese autoral — espuma expansiva de PU vegetal dentro do colmo natural de bambu

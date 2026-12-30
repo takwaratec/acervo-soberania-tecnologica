@@ -124,7 +124,7 @@ O artigo de Kamaruddin et al. não estuda poliuretano nem bambu. Permanece nesta
 
 Documento da agenda de pesquisa do autor, agora dentro desta gaveta (ato do soberano de 16/12/2026: "a agenda do PU espuma, ela entraria na gaveta do PU vegetal. Isso entraria como uma tese autoral"):
 
-- [Tese autoral — espuma expansiva de PU vegetal dentro do colmo natural de bambu, com feixe de ripas ou taliscas (16/12/2026)](TESE_AUTORAL_ESPUMA_NO_COLMO_20261216.md)
+- [Tese autoral — espuma expansiva de PU vegetal dentro do colmo natural de bambu, com feixe de ripas ou taliscas (16/12/2026)](TESE_AUTORAL_ESPUMA_NO_COLMO_20261216.md) (`estado_documental: homologado-documentalmente` especificamente como agenda de pesquisa autoral; fora da contagem dos 45 objetos-fonte e sem força probatória experimental)
 
 A lacuna correspondente é a **L5** do [mapa de lacunas](mapa-de-lacunas.md); a referência mais próxima é [Wei et al. (2022)](wei-et-al-2022-tubos-bambu-espuma-pu.md), que usou tubo reconstituído com epóxi e espuma rígida de PU sem origem de poliol declarada — não colmo natural, nem evidência de espuma vegetal. É hipótese, não resultado.
 
@@ -163,6 +163,7 @@ Capítulo de contexto (16/12/2026): a planta e o óleo que dão origem a este PU
 
 - **Fonte canônica única de leitura integral:** [Poliuretano de óleo de mamona: o que a literatura mede, o que ela repete e o que ainda não sabe](LEITURA_estado-da-arte-pu-vegetal.md) (`versao: 6`, `estado_documental: homologado-documentalmente`, unificada com saneamentos R3/R4 e bibliografia ABNT completa `[1]`–`[42]`; contabilizada separadamente dos 45 objetos-fonte).
 - **Espelho textual determinístico para compatibilidade de navegação (`mkdocs.yml`):** [estado-da-arte.md](estado-da-arte.md) (`versao: 6`, `estado_documental: homologado-documentalmente`, corpo idêntico byte a byte à versão canônica; não constitui versão concorrente).
+- **Tradução inglesa integral (candidata em conferência independente):** [Castor oil polyurethane: what the literature measures, what it repeats, and what it still does not know](LEITURA_estado-da-arte-pu-vegetal_EN.md) (`versao: 6`, `estado_documental: em-revisao-documental`, vinculada ao SHA-256 `fe4e40a4635a` do Markdown canônico PT; aguarda parecer independente antes da promoção).
 - **Artefatos HTML históricos (não atualizados nesta rodada):** `LEITURA_estado-da-arte-pu-vegetal.html` e `PACOTE_PU_VEGETAL_HTML.html` permanecem como registros históricos de geração anterior e **não representam** a versão canônica unificada em Markdown até futura integração autorizada.
 
 ---
