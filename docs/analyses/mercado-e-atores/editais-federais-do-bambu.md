@@ -1,9 +1,9 @@
 ---
 tipo_documental: instrumento-de-pesquisa
-estado_documental: homologado-documentalmente
+estado_documental: em-revisao-documental
+versao: 4
+versao_anterior: "v3 (homologada documentalmente em 2026-12-29, PR #574, snapshot eae8dbbb)"
 homologacao_automatica: false
-homologado_por: "Fabio Takwara (ato soberano expresso em 2026-12-29, PR #574)"
-versao: 3
 titulo: "O dinheiro que já foi posto no bambu: os editais federais, a verba estadual do Acre e o que continua fora da vista"
 data_revisao: 2026-12-13
 responsavel_curadoria: Fabio Takwara
@@ -127,3 +127,22 @@ Um último dado, que sustenta o pedido. A **associação catarinense** publica o
 nome do coordenador. O **CNPq** publica a lista de nomes sem os valores. A **fundação acreana** publica a notícia dos seis projetos sem os nomes.
 Nenhum dos três publica a execução. A memória da política está dividida entre as entidades que a pleitearam e os órgãos que a financiaram, e a
 parte que interessa ao controle, que é o dinheiro, não está em nenhuma delas.
+
+## Matriz de degraus de execução financeira e limites de observação
+
+| Instrumento | Ano | Anunciado / Teto | Aprovado / Habilitado | Contratado (termo) | Desembolsado (pago) |
+|---|---|---|---|---|---|
+| Chamada CNPq nº 25/2008 (CT-Agro) | 2008 | Teto R\$ 1.800.000,00 | 12 projetos listados (sem valor individual) | **Não publicado** nas fontes consultadas | **Não publicado** nas fontes consultadas |
+| Chamada MCTI/CNPq nº 66/2013 | 2013 | Referência R\$ 6.000.000,00 | Lista nominal **não localizada** na busca aberta | **Não publicado** | **Não publicado** |
+| Edital Fapac / CVT Bambu (Acre) | 2017 | 6 propostas até R\$ 31.600,00 cada | Notícia anuncia seleção (sem lista nominal) | Sem prova pública de assinatura | **Não publicado** |
+| Anúncio EMBRAPII (uso comercial do bambu) | 2020 | R\$ 5.000.000,00 não reembolsáveis | Modalidade sob demanda em unidades credenciadas (sem lista pública) | **Não publicado** | **Não publicado** |
+| Chamada MCTI/Finep/CT-Agro 01/2024 | 2024 | — | Proposta 2679/24 (R\$ 2.999.848,30) **não habilitada** | Não se aplica | Não se aplica |
+
+**Condições de observação:** levantamento em fontes públicas abertas realizado em dezembro de 2026, sem acesso a sistemas internos de fomento (CNPq, Finep, Fapac, EMBRAPII). A ausência de publicação de termos e desembolsos impede auditar execução, mas não comprova inexistência de financiamento produtivo ou acadêmico em outras linhas.
+
+## Referências
+
+- BRASIL. CNPq. *Edital MCT/CNPq/CT-Agro nº 25/2008* (`cnpq-chamada-25-2008-edital.txt`, `sha256: 07419beb8588a69c8312d89c69d9ce6b68738cd2d25cb65050745acc27e2932e`) e *Resultado — Lista de contemplados* (`cnpq-resultado-25-2008-contemplados.txt`, `sha256: f4d2ebe451a16f5a0f6956f8a0e7fcda1bc78de89d3d17c1b145080743cc3553`).
+- BRASIL. FINEP / MCTI. *Chamada Pública MCTI/Finep/CT-Agro 01/2024 — Resultado de habilitação*, 30/10/2024 (`finep-ctagro-2024-resultado.txt`, `sha256: 261003f8cdb3bbec0b63fa4aa4c5bc9034c8ab9e6760c015808b6932371e495e`).
+- ACRE. FAPAC / SECT / FUNTAC. *Edital de apoio a pesquisas estratégicas — CVT Bambu* (`acre-edital-pesquisas-bambu-2017.html`, `sha256: 6f12c1cdce137feba7e36cb68cc86e5f898cb6d47a34dcdb9bcd1a0af8ae0d55`; `acre-investe-projetos-bambu.html`, `sha256: ef9b1eaa77168d13b42508872e9d22b1c59187f5718b7c8f2d696698f88199c1`).
+- EMBRAPII. *Anúncio de recursos não reembolsáveis (R\$ 5 milhões) para inovação em bambu*, 02/12/2020 (`embrapii-5mi-bambu-2020.html`, `sha256: aa0d4ada4f863ac3dc383c4559f336c4598e159b6f39dadff66bf50e6a791e16`). Custódia canônica em `gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/mercado-e-atores-sol-20261214/`.

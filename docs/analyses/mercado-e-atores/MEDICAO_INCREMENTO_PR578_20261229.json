@@ -1,0 +1,57 @@
+{
+  "schema": "ACERVO_MEDICAO_INCREMENTO_R4",
+  "frente": "MERCADO-E-ATORES",
+  "pr": 578,
+  "goal": "MERCADO_E_ATORES_INCREMENTO_FICHAS_R4",
+  "base_homologada_preservada": "eae8dbbbc1c02d6842cfb83d198c1f8d264c777a",
+  "data": "2026-12-29",
+  "branch": "editoria/mercado-e-atores-incremento-fichas-r4-20261229",
+  "total_arquivos_delta": 9,
+  "arquivos": [
+    {
+      "path": "docs/analyses/mercado-e-atores/GOAL_INCREMENTO_FICHAS_R4_20261229.md",
+      "bytes": 9736,
+      "sha256": "941a62afa8d7672c7f89d25373e5dd8637d8542ba33ea59091f8a9430665a868"
+    },
+    {
+      "path": "docs/analyses/mercado-e-atores/celulose-e-papel-de-bambu-nordeste.md",
+      "bytes": 12740,
+      "sha256": "55a5a8ddb97bfc3c87c4e200b03e8020293ae6a25f159906ed04f41aabc70e3e"
+    },
+    {
+      "path": "docs/analyses/mercado-e-atores/comex-2020-2025-bambu-por-ncm.md",
+      "bytes": 12595,
+      "sha256": "efffd1e44f79bf40da4e50bb10b2db38f5bc11890d54667dfd40b80e9cdd06b4"
+    },
+    {
+      "path": "docs/analyses/mercado-e-atores/editais-federais-do-bambu.md",
+      "bytes": 13963,
+      "sha256": "03930d71d74a7e0493ab8afac47519f167ec7d9c45b21289b2ca17f008f00fee"
+    },
+    {
+      "path": "docs/analyses/mercado-e-atores/estado-da-arte-mercado-e-atores.md",
+      "bytes": 24199,
+      "sha256": "e27f634053dc8ce497242373b8f1440fa35ad80390e694580742978bcd3cf352"
+    },
+    {
+      "path": "docs/analyses/mercado-e-atores/index.md",
+      "bytes": 9552,
+      "sha256": "cd13d341c5e955f4ac8c59687b7bf976cf0a370b9a80c85d875fd3cbd848e1ad"
+    },
+    {
+      "path": "docs/analyses/mercado-e-atores/lima-2019-panorama-iniciativas-bambu.md",
+      "bytes": 21012,
+      "sha256": "d932477e951f329ff0fa091eb3f62850d9f1e8bcb13f9c1b9668b29c60a3ee1f"
+    },
+    {
+      "path": "docs/analyses/mercado-e-atores/raio-x-entidades-bambusc-bambubr-rbb.md",
+      "bytes": 13822,
+      "sha256": "425dcae267f2dc717511460a3a8c9d554b69fa2e85f3f72d966ff6ca277eda5e"
+    },
+    {
+      "path": "docs/analyses/mercado-e-atores/registro-publico-entidades-cnpj-cnae.md",
+      "bytes": 13217,
+      "sha256": "ceefe8f2a878b09e1c96ee4b2fca357dcc3f74ff6eb8022031ef44ff402f8445"
+    }
+  ]
+}

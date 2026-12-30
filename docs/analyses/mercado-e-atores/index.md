@@ -1,8 +1,9 @@
 ---
 tipo_documental: indice
-estado_documental: homologado-documentalmente
+estado_documental: em-revisao-documental
+versao: 2
+versao_anterior: "v1 (homologada documentalmente em 2026-12-29, PR #574, snapshot eae8dbbb)"
 homologacao_automatica: false
-homologado_por: "Fabio Takwara (ato soberano expresso em 2026-12-29, PR #574)"
 titulo: "Mercado e atores — bambu no Brasil"
 data_revisao: 2026-12-29
 responsavel_curadoria: Fabio Takwara
@@ -25,8 +26,8 @@ nativo — e não mede regulamentação — isso é o eixo da política.
 
 | fonte | mede | janela | limitação central |
 |---|---|---|---|
-| Lima (2019) | atores, escala, financiamento, efeito da lei | **2014-2016** | sete anos de defasagem; nenhum levantamento posterior |
-| Comex Stat (MDIC) | valor e peso de exportação e importação | **2020-2025** | bambu não tem NCM próprio; o recorte por 18 códigos é **piso, não total** |
+| Aline Lopes e Lima (2019) | atores, escala, financiamento e **percepções sobre a influência da lei** (sem estabelecer causalidade) | **2014–2016** | defasagem de 10 a 12 anos do campo (defesa em 2019); nenhum levantamento nacional posterior no corpus consultado |
+| Comex Stat (MDIC) | valor FOB e peso líquido de mercadorias (EXP e IMP) | **2020-2025** | 18 NCM no período (em 2025: 17 IMP = 11 transformados + 6 insumos; `4418.91.00` só EXP) é **piso, não total**; peso líquido pode incluir resinas/adesivos/polímeros e não mede biomassa |
 
 ## O que esta gaveta NÃO mede
 
@@ -66,6 +67,10 @@ nativo — e não mede regulamentação — isso é o eixo da política.
 - [Escala industrial contemporânea: bioenergia cativa em Mato Grosso](bioenergia-industrial-bambu-mato-grosso-fs.md) · `instrumento-de-pesquisa`
 - [Normalização técnica (ABNT e ISO/TC 296), estudo INBAR e ponte com Louredo (2025)](normalizacao-abnt-iso-inbar-mercado-bambu.md) · `instrumento-de-pesquisa`
 - [Fomento público, crédito rural e instância setorial (2024–2026)](fomento-credito-rural-camara-setorial-2024-2026.md) · `instrumento-de-pesquisa`
+- [Audiência Pública CAPADR — Regulamentação da Lei nº 12.484/2011 (REQ nº 243/2025, Evento nº 80452)](ficha-camara-capadr-req-243-2025-audiencia-pnmcb.md) · `documento-institucional`
+- [Registro de custódia canônica — lote de fontes primárias (29/12/2026)](REGISTRO_CUSTODIA_FONTES_PRIMARIAS_20261229.md) · `instrumento-de-pesquisa`
+- [Subsídios científicos e referências cruzadas para Política e Regulamentação (BAMBU-POLITICA)](SUBSIDIOS_CRUZADOS_BAMBU_POLITICA_20261229.md) · `instrumento-de-pesquisa`
+- [Parecer de diferenças — consolidação R4 (PR #574 + #578 + #579, F01–F16)](PARECER_DIFERENCAS_CONSOLIDACAO_R4_20261229.md) · `instrumento-de-pesquisa`
 - [Pacote de auditoria externa GPT Sol v2](PACOTE_AUDITORIA_SOL_MERCADO_E_ATORES_v2.md) · `instrumento-de-pesquisa`
 - [Ata candidata de homologação documental nominal (29/12/2026)](ATA_CANDIDATA_HOMOLOGACAO_20261229.md) · `instrumento-de-pesquisa`
 - [**Ata de homologação documental (29/12/2026)**](ATA_DE_HOMOLOGACAO_20261229.md) · `instrumento-de-pesquisa`
@@ -99,4 +104,4 @@ Bambu e de Fibras Naturais*, CNPJ ativo em São Paulo, CNAE **patronal**.
 
 **Ebiobambu (2002)**: CNPJ `07.353.416/0001-32`, registrada no levantamento cadastral em [registro-publico-entidades-cnpj-cnae.md](registro-publico-entidades-cnpj-cnae.md), sem alcance social medido nem quadro social publicado.
 
-**E o dado que as cinco têm em comum: não localizei, nas fontes consultadas, número de associados, atas de assembleia ou prestação de contas publicados.** A vinculação entre AproBambu e o CNPJ da ABRAFIBRAS permanece classificada como **provável**. O art. 14 do estatuto da BambuBR exige a aprovação anual de balanço e contas em assembleia ordinária; a ausência desses documentos nas fontes consultadas não prova obrigação de publicação online nem descumprimento estatutário, mas confirma que nenhuma das cinco entidades demonstra publicamente quantos associados representa — a mesma lacuna de aferição registrada em Lima (2019).
+**E o dado que as cinco têm em comum: não localizei, nas fontes consultadas, número de associados, atas de assembleia ou prestação de contas publicados.** A vinculação entre AproBambu e o CNPJ da ABRAFIBRAS permanece classificada como **provável**. O art. 14 do estatuto da BambuBR exige a aprovação anual de balanço e contas em assembleia ordinária; a ausência desses documentos nas fontes consultadas não prova obrigação de publicação online nem descumprimento estatutário. Da mesma forma, a presença das entidades em audiências públicas federais (como a CAPADR de 16/12/2025) demonstra **interlocução parlamentar e presença institucional**, não **mandato representativo verificado** — e o número de seguidores não mede legitimidade nem ilegitimidade, mantendo aberta a mesma lacuna de aferição de quadro social registrada em Lima (2019).
