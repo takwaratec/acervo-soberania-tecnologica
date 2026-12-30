@@ -904,7 +904,8 @@
    "literal_conferido_na_pagina": true,
    "grandeza": "emprego da industria de painel",
    "valor": "26 mil empregos em 200 fabricas",
-   "eixo": "brasil-china"
+   "eixo": "brasil-china",
+   "ressalva": "volumes por fábrica incompatíveis com a produção nacional de 150-200 mil m3/ano da p. 159; não usados no texto desde a v5.1"
   },
   {
    "id": "BRC-U26",
@@ -1121,6 +1122,35 @@
    "grandeza": "instrumento CAF mencionado pelo MDA",
    "valor": "Cadastro Nacional da Agricultura Familiar (3,8 milhoes de cadastros / 7 milhoes de CPFs segundo declaracao)",
    "eixo": "politica"
+  },
+  {
+   "id": "POL-U45",
+   "obra": "Audiencia publica 80452 (Camara, 16/12/2025)",
+   "locutor": "Hans Jürgen Kleine",
+   "arquivo": "audi_80452_limpo.txt",
+   "sha256_fonte": "fd44ccb4c98425b3700c8343b0ff55a3ef9ed27310a3f2928303b865cf3abf6d",
+   "paginas_no_pdf": 0,
+   "pagina_pdf": null,
+   "linhas_transcricao": "108",
+   "literal": "pelo que sabemos, ficou encalhado na Casa Civil",
+   "literal_conferido_na_pagina": true,
+   "grandeza": "relato de participante (Hans Jürgen Kleine)",
+   "valor": "decreto encalhado na Casa Civil, sem confirmação documental",
+   "eixo": "politica"
+  },
+  {
+   "id": "BRC-U35",
+   "obra": "INBAR, Bamboo People and the Environment v.3 (Engineering and Utilization), 1996 — Zhu Huan-Ming, Bamboo-based Boards in China",
+   "classe": "FONTE_PRIMARIA",
+   "arquivo": "BRCN-03_INBAR_v3_engineering_and_utilization_1996.pdf",
+   "sha256_fonte": "4478892730cc169c0d79494ee0d644edf450734bde8606e36fb138c6ba683af9",
+   "paginas_no_pdf": 338,
+   "pagina_pdf": 160,
+   "literal": "the 200 factories in China provides employ- ment to about 26 000 people",
+   "literal_conferido_na_pagina": true,
+   "grandeza": "emprego total nas fábricas de painéis",
+   "valor": "26.000 pessoas em 200 fábricas",
+   "eixo": "brasil-china"
   }
  ]
 }
