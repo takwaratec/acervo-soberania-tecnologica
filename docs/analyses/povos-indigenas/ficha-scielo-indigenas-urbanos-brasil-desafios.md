@@ -2,7 +2,7 @@
 tipo_documental: ficha-cientifica
 estado_documental: em-revisao-documental
 titulo: "Silva, I. G. S. et al. (2026), Indígenas Urbanos no Brasil: desafios, políticas públicas e perspectivas decoloniais"
-data_revisao: 2026-12-16
+data_revisao: 2026-12-26
 responsavel_curadoria: Fabio F. Resck
 gaveta: povos-indigenas
 frente: POVOS-INDIGENAS
@@ -45,3 +45,12 @@ Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`
 Lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`, documento `scielo-indigenas-urbanos-brasil-desafios.pdf`, 23 páginas, 536 blocos, 434 âncoras de corpo. Unidades: **9 ACEITA**, 404 REVISAR, 21 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_scielo-indigenas-urbanos-brasil-desafios.pdf.json` (delivery_id `3a73cad34d5e210974ad09197260f228216eabfeeb4732e31962b25b3c68e849`).
 
 Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-povos-indigenas-atualizacao-20261216/fontes/scielo-indigenas-urbanos-brasil-desafios/original.pdf`; sha256 do PDF `fef1ad66ddae0302f91ae883c4975a55cbdbf115b2b7f85837b7d0da59ac8e91`.
+## Apropriação analítica R4
+
+Silva et al. discutem indígenas urbanos por meio de revisão crítica de dados censitários, políticas públicas e perspectivas decoloniais. A questão é como reconhecer direitos quando a presença indígena ocorre fora de Terras oficialmente reconhecidas.
+
+O texto combina o dado nacional de 2022 — mais da metade da população indígena em contexto urbano — com a crítica à política que associa indigenidade à aldeia. Saúde, educação, moradia, documentação e participação aparecem como problemas de reconhecimento institucional, não como simples déficit de adaptação dos sujeitos.
+
+Como revisão e perspectiva, o artigo não substitui levantamento local e seus percentuais devem ser remetidos ao IBGE. Não há observação de Ceilândia. A ficha deve usar o argumento para orientar pesquisa participativa urbana, sem inventar um perfil local (SILVA et al., 2026).
+
+O artigo organiza a crítica em torno da insuficiência de políticas desenhadas para uma oposição aldeia/cidade. Saúde, educação, moradia, documentação, participação e reconhecimento identitário aparecem como dimensões articuladas, mas o texto depende de dados secundários e de uma posição decolonial explícita. Seu resultado é uma agenda de política pública e pesquisa, não uma estimativa nova de população. A ficha deve separar os percentuais herdados do IBGE das proposições dos autores e preservar a heterogeneidade dos povos urbanos.

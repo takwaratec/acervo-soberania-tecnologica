@@ -2,7 +2,7 @@
 tipo_documental: ficha-cientifica
 estado_documental: em-revisao-documental
 titulo: "Silva (2018), Povos indígenas e direito à terra"
-data_revisao: 2026-12-16
+data_revisao: 2026-12-26
 responsavel_curadoria: Fabio F. Resck
 gaveta: povos-indigenas
 frente: POVOS-INDIGENAS
@@ -39,3 +39,8 @@ Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-20261216-R1` como `19-si
 Lote `LOTE-MTCC-POVOS-INDIGENAS-20261216-R1`, documento `19-silva2018-direito-terra-scielo.pdf`, 21 páginas, 160 blocos, 123 âncoras de corpo. Unidades: **2 ACEITA**, 114 REVISAR, 7 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_19-silva2018-direito-terra-scielo.pdf.json` (delivery_id `aa570622bd8b8e7a3b4194fb7abedd4a624cf071875cadb01dcc6f9319bc7c24`).
 
 Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-povos-indigenas-20261216/fontes/19-silva2018-direito-terra-scielo/original.pdf`; sha256 do PDF `28e085e17a4cb3c3e10891bfa900a3aac258210e067d960d181e73443526fedc`.
+## Apropriação analítica R4
+
+Silva examina a contradição entre o direito originário à terra, a Constituição de 1988 e a persistência de expropriação, conflitos e violência. O artigo é análise jurídico-social argumentativa, não levantamento de casos. A terra aparece como condição de reprodução coletiva, e a demora demarcatória como parte do problema político. A conclusão é crítica à possibilidade de emancipação dentro de uma ordem que mantém a expropriação. Não há evidência específica de Ceilândia; a contribuição é conceitual e histórica (SILVA, 2018).
+
+O resumo identifica pesquisa bibliográfica e documental, e o desenvolvimento percorre a história fundiária, o aldeamento, a política indigenista e as afirmações legais do direito à terra. A autora usa a teoria social crítica para relacionar latifúndio, exploração de recursos, expulsões e ruptura da relação entre povo e território. O texto não codifica uma amostra de decisões ou conflitos; seus resultados são uma interpretação histórica das condições de expropriação. A leitura deve respeitar essa natureza e não apresentar sua conclusão política como estatística de violência.

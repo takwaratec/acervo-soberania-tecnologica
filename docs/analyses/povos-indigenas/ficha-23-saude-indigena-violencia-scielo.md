@@ -2,7 +2,7 @@
 tipo_documental: ficha-cientifica
 estado_documental: em-revisao-documental
 titulo: "Saúde indígena no Brasil: reflexões sobre violência"
-data_revisao: 2026-12-16
+data_revisao: 2026-12-26
 responsavel_curadoria: Fabio F. Resck
 gaveta: povos-indigenas
 frente: POVOS-INDIGENAS
@@ -39,3 +39,8 @@ Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-20261216-R1` como `23-sa
 Lote `LOTE-MTCC-POVOS-INDIGENAS-20261216-R1`, documento `23-saude-indigena-violencia-scielo.pdf`, 22 páginas, 874 blocos, 708 âncoras de corpo. Unidades: **7 ACEITA**, 685 REVISAR, 16 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_23-saude-indigena-violencia-scielo.pdf.json` (delivery_id `95a77725608b0958e2ebfde5537398cbe605b34f4a4b2cd8e298ca9320dc045f`).
 
 Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-povos-indigenas-20261216/fontes/23-saude-indigena-violencia-scielo/original.pdf`; sha256 do PDF `ea048bb4ff67ae116402231791a1c7cd5f9e8dcece165db635a961c3a12962b4`.
+## Apropriação analítica R4
+
+O artigo liga violência, território e saúde indígena, criticando a separação entre assistência biomédica e conflito fundiário. A revisão usa determinação social e participação para mostrar como racismo, desproteção e imposição de modelos de cuidado produzem efeitos coletivos. Não estima efeitos nem substitui SIASI ou estudos de campo. É fonte conceitual para interpretar mortalidade e desassistência, sem evidência direta para Ceilândia (TEIXEIRA; MAINBOURG; BRASIL, 2019).
+
+O desenho combina trabalho de campo intensivo em atenção primária em Terras Indígenas, análise de documentos de políticas públicas, observação participante de reuniões e entrevistas com indígenas, gestores e trabalhadores. Os autores distinguem violência simbólica nas interações de cuidado e violência estrutural nas negociações políticas: o Estado reconhece formalmente autoridade indígena, mas a desconsidera na prática decisória. Essa dupla escala é a contribuição substantiva do artigo. A ficha deve corrigir a referência e não atribuir ao texto resultados epidemiológicos que ele não mediu (TEIXEIRA; SILVA, 2019).

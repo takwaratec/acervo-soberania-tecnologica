@@ -2,7 +2,7 @@
 tipo_documental: ficha-cientifica
 estado_documental: em-revisao-documental
 titulo: "CIMI, Relatório Violência contra os Povos Indígenas do Brasil — 2015"
-data_revisao: 2026-12-16
+data_revisao: 2026-12-26
 responsavel_curadoria: Fabio F. Resck
 gaveta: povos-indigenas
 frente: POVOS-INDIGENAS
@@ -39,3 +39,12 @@ Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-20261216-R1` como `15-ci
 Lote `LOTE-MTCC-POVOS-INDIGENAS-20261216-R1`, documento `15-cimi-2015.pdf`, 176 páginas, 6368 blocos, 2091 âncoras de corpo. Unidades: **11 ACEITA**, 1326 REVISAR, 754 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_15-cimi-2015.pdf.json` (delivery_id `31886934e95ff8ea9c68938d6f26c6a7d57395c24c487011f92ad8f85f54ba0b`).
 
 Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-povos-indigenas-20261216/fontes/15-cimi-2015/original.pdf`; sha256 do PDF `ab2774814e579e345db59526679434bb77817f72e9ef0cb79554dd1da85ca888`.
+## Apropriação analítica R4
+
+O relatório de 2015 organiza assassinatos, ameaças, invasões e omissões em casos documentados. A contextualização mostra relações entre conflito territorial e violência pessoal, mas o documento não estima risco relativo. A seleção depende de registros e da possibilidade de confirmação pela rede do CIMI; por isso, o silêncio de uma categoria é indeterminado. Deve ser usado como linha histórica, não como diagnóstico urbano atual (CIMI, 2016).
+
+As tabelas estaduais e os relatos de caso cumprem funções diferentes: as primeiras permitem localizar e contar registros; os segundos explicam a sequência de conflito, ameaça, resistência e resposta pública. A conclusão política do relatório denuncia a continuidade da violência, mas a curadoria não deve convertê-la em tendência quantitativa sem comparar regras de inclusão com outras edições. A fonte é especialmente útil para memória e historicização, não para preencher lacunas contemporâneas.
+
+Os números do sumário mostram a escala e a heterogeneidade do registro: 654 terras indígenas tinham pendências administrativas; na violência contra a pessoa foram registrados 54 assassinatos, 36 deles em Mato Grosso do Sul, além de 12 ameaças de morte e 18 homicídios culposos. Esses totais não são equivalentes a incidência: o relatório combina dados oficiais, registros regionais e narrativas de casos, e a categoria de homicídio culposo inclui ocorrências como atropelamentos. A concentração estadual é, portanto, um achado descritivo do banco daquele ano, não uma comparação de risco entre povos.
+
+O caso de Ñhanderu Marangatu evidencia um mecanismo que a tabela não captura sozinha: apesar da homologação anterior, a área permanecia sob posse não indígena, e a mobilização territorial foi seguida de convocação pública contra a comunidade e do assassinato de Simeão Vilhalva. A obra interpreta essa sequência como efeito da distância entre reconhecimento formal e posse efetiva. A leitura crítica deve preservar a atribuição: a explicação é a interpretação política do CIMI, enquanto o fato documental é a cadeia de eventos narrada e a fonte indicada para cada registro. Não há amostra urbana nem variável que permita transportar o resultado para Ceilândia.

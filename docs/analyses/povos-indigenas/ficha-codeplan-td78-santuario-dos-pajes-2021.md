@@ -2,7 +2,7 @@
 tipo_documental: ficha-cientifica
 estado_documental: em-revisao-documental
 titulo: "Queiroz, P. T. Q.; Codeplan, Texto para Discussão 78 (2021): Patrimônio-territorial indígena na era urbana latino-americana — o Santuário dos Pajés, DF"
-data_revisao: 2026-12-16
+data_revisao: 2026-12-27
 responsavel_curadoria: Fabio F. Resck
 gaveta: povos-indigenas
 frente: POVOS-INDIGENAS
@@ -45,3 +45,12 @@ Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`
 Lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`, documento `codeplan-td78-santuario-dos-pajes-2021.pdf`, 59 páginas, 607 blocos, 283 âncoras de corpo. Unidades: **38 ACEITA**, 227 REVISAR, 18 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_codeplan-td78-santuario-dos-pajes-2021.pdf.json` (delivery_id `8e04bede94e106df730f088d693f6081a7646205ebd335d917b44fe8852049b5`).
 
 Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-povos-indigenas-atualizacao-20261216/fontes/codeplan-td78-santuario-dos-pajes-2021/original.pdf`; sha256 do PDF `2400fafb4c1a62f1fe7dfad873e5297086692de52fa0e4888903a9d4a7a5c7a2`.
+## Apropriação analítica R4
+
+Queiroz e a Codeplan analisam o Santuário dos Pajés como patrimônio-territorial indígena em Brasília. A abordagem histórica e territorial mostra que lote, urbanização e infraestrutura não esgotam o significado do lugar, onde memória, parentesco, ritual e resistência produzem patrimônio vivo. É estudo local, não diagnóstico censitário do DF; sua contribuição é oferecer mecanismo para investigar presença indígena urbana. Não há base para transferir o caso a Ceilândia sem pesquisa própria (QUEIROZ; CODEPLAN, 2021).
+
+O conceito de patrimônio-territorial é o dispositivo analítico que organiza a obra: a territorialidade não depende apenas de registro fundiário, mas de práticas, memória, espiritualidade e apropriação coletiva. O conflito com o Setor Noroeste é lido como choque entre essa territorialização e a lógica imobiliária modernista de Brasília. O estudo produz uma interpretação situada e oferece documentação histórica do caso; não estima o número de indígenas urbanos, não avalia a PDAD e não pode ser usado para preencher a lacuna demográfica de Ceilândia.
+
+O método combina revisão bibliográfica e documental, visitas ao Santuário, indicação de pontos pelos próprios moradores, marcação das coordenadas em QGIS, imagens de satélite do Google Earth e entrevistas semiestruturadas (pp. 10–11). A participação dos habitantes não aparece apenas como fonte de depoimento: ela orienta a seleção dos patrimônios-territoriais cartografados. O resultado é uma leitura espacial e histórica do avanço do bairro Noroeste sobre o território, não uma medição censitária ou um levantamento probabilístico.
+
+Na conclusão, o estudo sustenta que a resistência e a organização comunitária mantêm o patrimônio-territorial mesmo sob pressão da urbanização; a disputa envolve memória, espiritualidade e reconhecimento, além do perímetro (pp. 52–53). A força da obra está em mostrar mecanismos de apagamento e resistência que estatísticas domiciliares não captam. Seu limite é igualmente definido: um caso localizado, com campo e cartografia participativa próprios, não autoriza generalização para Ceilândia ou para todos os indígenas urbanos do Distrito Federal.

@@ -2,7 +2,7 @@
 tipo_documental: ficha-cientifica
 estado_documental: em-revisao-documental
 titulo: "Motta, A. V. M.; Lima, A. H. M. (2016), Sonhos e desejos da infância Guarani do Pico do Jaraguá, São Paulo"
-data_revisao: 2026-12-16
+data_revisao: 2026-12-26
 responsavel_curadoria: Fabio F. Resck
 gaveta: povos-indigenas
 frente: POVOS-INDIGENAS
@@ -45,3 +45,8 @@ Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`
 Lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`, documento `scielo-sonhos-infancia-guarani-jaragua.pdf`, 16 páginas, 230 blocos, 99 âncoras de corpo. Unidades: **2 ACEITA**, 73 REVISAR, 24 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_scielo-sonhos-infancia-guarani-jaragua.pdf.json` (delivery_id `33743fd38abd597e453094b185e73a718681e3e71880f42c929a8434af21ab73`).
 
 Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-povos-indigenas-atualizacao-20261216/fontes/scielo-sonhos-infancia-guarani-jaragua/original.pdf`; sha256 do PDF `5faaba396549721a9179431fafc489e0e5b98ee8e6153a9bf011849eae88d5dc`.
+## Apropriação analítica R4
+
+Motta e Lima escutam sonhos e desejos de crianças Guarani do Pico do Jaraguá. A infância aparece como lugar de produção de conhecimento, articulando imaginação, família, território e futuro. O estudo qualitativo não mede saúde mental, não representa crianças indígenas urbanas e não tem recorte de Ceilândia. Sua contribuição é preservar agência infantil e mostrar como a cidade e a memória Guarani são reelaboradas por crianças (MOTTA; LIMA, 2016).
+
+O material foi produzido em convívio etnográfico iniciado em 2006–2007, com desenhos livres e coloridos, músicas e conversas sobre futuro; o artigo lê as imagens sem reduzi-las a teste psicológico. Água, terra cultivável, mata e liberdade coexistem com casa, carro, televisão e computador. O resultado é uma ideia de bem-viver que não cabe na oposição tradicional/moderno: as crianças imaginam natureza e cidade em continuidade. A interpretação depende do vínculo de campo e da leitura autoral das imagens, portanto não deve ser convertida em preferência de todas as crianças Guarani.

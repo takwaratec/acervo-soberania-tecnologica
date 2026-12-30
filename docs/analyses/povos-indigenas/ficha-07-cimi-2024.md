@@ -2,7 +2,7 @@
 tipo_documental: ficha-cientifica
 estado_documental: em-revisao-documental
 titulo: "CIMI, Relatório Violência contra os Povos Indígenas do Brasil — 2024"
-data_revisao: 2026-12-16
+data_revisao: 2026-12-26
 responsavel_curadoria: Fabio F. Resck
 gaveta: povos-indigenas
 frente: POVOS-INDIGENAS
@@ -39,3 +39,8 @@ Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-20261216-R1` como `07-ci
 Lote `LOTE-MTCC-POVOS-INDIGENAS-20261216-R1`, documento `07-cimi-2024.pdf`, 261 páginas, 5344 blocos, 3447 âncoras de corpo. Unidades: **37 ACEITA**, 2421 REVISAR, 989 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_07-cimi-2024.pdf.json` (delivery_id `8bd782aeb36eaee0070a32a7923e908dd609507d245b5dff29cf62cbcc45e27c`).
 
 Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-povos-indigenas-20261216/fontes/07-cimi-2024/original.pdf`; sha256 do PDF `8aecb76edd5edee138d9a245cf08828ee667143f8d700953e52b540b5e458ff3`.
+## Apropriação analítica R4
+
+O relatório CIMI 2024 documenta casos por unidade federativa e por três campos de violência: pessoa, patrimônio e omissão estatal. A rede de coleta combina relatos, imprensa, organizações e bases administrativas; portanto, trata-se de registro documental de ocorrências, não de amostra probabilística. As tabelas estaduais só são comparáveis quando se preservam categoria, fonte e denominador. Sua contribuição é contextualizar invasões, agressões e desassistência; sua limitação é a cobertura desigual e a revisão posterior de bases. Não há recorte de Ceilândia (CIMI, 2025).
+
+O resumo de 2024 mantém a separação entre casos de desassistência geral, educação, saúde, álcool e drogas e mortes por desassistência, além dos capítulos de violência patrimonial e pessoal. Essa decomposição mostra por que “omissão” não é um resultado único: cada coluna tem regra e unidade própria. A publicação registra casos estaduais e notas sobre bases como SIM e SIASI, com datas de extração; uma atualização posterior pode alterar o número sem que o relatório anterior esteja “errado”. A leitura científica, portanto, acompanha a nota metodológica de cada tabela e não apenas o total do resumo.

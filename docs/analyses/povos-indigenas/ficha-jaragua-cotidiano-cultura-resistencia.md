@@ -2,7 +2,7 @@
 tipo_documental: ficha-cientifica
 estado_documental: em-revisao-documental
 titulo: "Oliveira, R. S.; Papali, M. A.; Gomes, C. (2021), Cotidiano, cultura e resistência: Terra Indígena Guarani do Pico do Jaraguá-SP"
-data_revisao: 2026-12-16
+data_revisao: 2026-12-26
 responsavel_curadoria: Fabio F. Resck
 gaveta: povos-indigenas
 frente: POVOS-INDIGENAS
@@ -45,3 +45,8 @@ Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`
 Lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`, documento `jaragua-cotidiano-cultura-resistencia.pdf`, 16 páginas, 182 blocos, 142 âncoras de corpo. Unidades: **2 ACEITA**, 125 REVISAR, 15 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_jaragua-cotidiano-cultura-resistencia.pdf.json` (delivery_id `93193519883d5b23d4f23445aa2ddc14549bd3b3aaa4ba8daa684b22b8c7d78a`).
 
 Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-povos-indigenas-atualizacao-20261216/fontes/jaragua-cotidiano-cultura-resistencia/original.pdf`; sha256 do PDF `243224c69ce40748f259f75c8cb8d993286a06368e7c705b782520deccb63336`.
+## Apropriação analítica R4
+
+O estudo do Pico do Jaraguá acompanha cotidiano, cultura e resistência Guarani dentro da metrópole paulistana. A abordagem qualitativa e territorial mostra que presença urbana não dissolve territorialidade; produz conflitos de visibilidade, acesso e reconhecimento. É caso situado, não retrato de todos os indígenas urbanos nem de Ceilândia. Sua contribuição é oferecer mecanismos para ler circulação, memória e resistência junto aos dados censitários (OLIVEIRA; PAPALI; GOMES, 2021).
+
+O cotidiano é o nível empírico que permite ao artigo fugir de duas reduções: a terra como polígono administrativo e a cidade como espaço de assimilação. Práticas culturais, relações com o entorno, disputas de reconhecimento e resistência aparecem como formas concretas de produzir território. O estudo de caso não informa quantos indígenas vivem em São Paulo nem mede políticas públicas; sua riqueza está na descrição localizada. A ficha deve usá-lo para qualificar o Censo, não para substituir sua escala.

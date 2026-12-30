@@ -2,7 +2,7 @@
 tipo_documental: ficha-cientifica
 estado_documental: em-revisao-documental
 titulo: "Teixeira, P.; Mainbourg, E. M. T.; Brasil, M. (2009), Migração do povo indígena Sateré-Mawé em dois contextos urbanos distintos na Amazônia"
-data_revisao: 2026-12-16
+data_revisao: 2026-12-26
 responsavel_curadoria: Fabio F. Resck
 gaveta: povos-indigenas
 frente: POVOS-INDIGENAS
@@ -45,3 +45,8 @@ Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`
 Lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`, documento `scielo-migracao-satere-mawe.pdf`, 16 páginas, 339 blocos, 133 âncoras de corpo. Unidades: **6 ACEITA**, 119 REVISAR, 8 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_scielo-migracao-satere-mawe.pdf.json` (delivery_id `bc42b68dfeebd61e688881577183b71c2a2acd13360bc93a252f3a704c1d068a`).
 
 Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-povos-indigenas-atualizacao-20261216/fontes/scielo-migracao-satere-mawe/original.pdf`; sha256 do PDF `7ed1e257ade537ffd5a40d79461d7384d7c92095db19db711e0c5a8bd9fc5ba4`.
+## Apropriação analítica R4
+
+Teixeira, Mainbourg e Brasil comparam a migração Sateré-Mawé em dois contextos urbanos amazônicos. A comparação qualitativa mostra que migração não é assimilação uniforme: redes, parentesco, trabalho e acesso a serviços variam conforme a cidade. O estudo é localizado e não representa todos os Sateré-Mawé ou Ceilândia. Sua força é manter os contextos distintos e evidenciar estratégias de reprodução social (TEIXEIRA; MAINBOURG; BRASIL, 2009).
+
+O artigo usa o Censo 2000 para localizar domicílios e seleciona migrantes Sateré-Mawé em cidades próximas à terra indígena e em Manaus; informa 998 pessoas recenseadas na população estudada e analisa 570 migrantes, dos quais quase 80% nasceram em terra indígena ou área rural próxima. A concentração de jovens — 71% com menos de 25 anos — e os motivos declarados de mudança ajudam a distinguir migração por estudo, trabalho e serviços de uma narrativa de abandono cultural. Esses números são do desenho e do período do artigo, não devem ser atualizados como se fossem Censo 2022.

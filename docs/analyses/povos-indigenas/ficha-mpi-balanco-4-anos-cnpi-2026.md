@@ -2,7 +2,7 @@
 tipo_documental: ficha-cientifica
 estado_documental: em-revisao-documental
 titulo: "Governo Federal, Balanço de quatro anos da gestão na 8ª Reunião do CNPI (2026)"
-data_revisao: 2026-12-16
+data_revisao: 2026-12-26
 responsavel_curadoria: Fabio F. Resck
 gaveta: povos-indigenas
 frente: POVOS-INDIGENAS
@@ -45,3 +45,8 @@ Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`
 Lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`, documento `mpi-balanco-4-anos-cnpi-2026.pdf`, 5 páginas, 126 blocos, 78 âncoras de corpo. Unidades: **0 ACEITA**, 72 REVISAR, 6 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_mpi-balanco-4-anos-cnpi-2026.pdf.json` (delivery_id `af212d0fb21ba3f6f8ec7980ebd12afcd0a13ff86d38c586fe5f18473583476c`).
 
 Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-povos-indigenas-atualizacao-20261216/fontes/mpi-balanco-4-anos-cnpi-2026/original.pdf`; sha256 do PDF `2ef5cf16d0bd2cbd84f007bc8014eb3c2cdbd181525018b5b5b79c38d38b76e5`.
+## Apropriação analítica R4
+
+O balanço apresentado ao CNPI sintetiza quatro anos de gestão a partir de uma arena de participação e controle social. Registra prioridades, compromissos e entregas, mas não é avaliação independente de impacto. Números de reuniões, programas ou atos devem ser reconferidos na fonte de origem e separados da avaliação dos representantes indígenas. O documento contextualiza governança nacional; não produz evidência direta sobre Ceilândia (BRASIL, 2026).
+
+O CNPI é importante como lugar de interlocução, mas o balanço é uma peça de comunicação política: seleciona marcos e organiza a narrativa de gestão. Para uma leitura R4, cada entrega precisa ser ligada ao ato, programa ou relatório que a sustenta, e cada demanda indígena precisa ser distinguida da resposta governamental. A fonte não fornece desenho para avaliar implementação em diferentes povos ou regiões; sua contribuição é mapear a agenda e as responsabilidades declaradas.

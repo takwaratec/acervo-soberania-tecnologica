@@ -2,7 +2,7 @@
 tipo_documental: ficha-cientifica
 estado_documental: em-revisao-documental
 titulo: "Ministério dos Povos Indígenas, Relatório de Gestão Integrado 2025"
-data_revisao: 2026-12-16
+data_revisao: 2026-12-26
 responsavel_curadoria: Fabio F. Resck
 gaveta: povos-indigenas
 frente: POVOS-INDIGENAS
@@ -46,3 +46,12 @@ Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`
 Lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`, documento `mpi-relatorio-gestao-integrado-2025.pdf`, 84 páginas com texto (PDF de 85), 1764 blocos, 681 âncoras de corpo. Unidades: **1 ACEITA**, 595 REVISAR, 85 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_mpi-relatorio-gestao-integrado-2025.pdf.json` (delivery_id `5cf0e4f4f591cbe674dcfed50f21249e41f223d5a4c62aff7e5a60492f2e7636`).
 
 Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-povos-indigenas-atualizacao-20261216/fontes/mpi-relatorio-gestao-integrado-2025/original.pdf`; sha256 do PDF `bee4e05697bd978142ec6db77a6698a66f4193fcca5a3a89b6b65907f8e30ec9`.
+## Apropriação analítica R4
+
+O relatório integrado 2025 organiza planejamento, governança, execução e resultados do MPI, permitindo ver a política indigenista como coordenação intersetorial. Indicadores de processo não são indicadores de impacto: entregas e pactuações não medem, sozinhas, segurança territorial ou qualidade do serviço. A agregação nacional e a posição institucional limitam a crítica independente. Não sustenta diagnóstico de Ceilândia (MPI, 2025).
+
+O formato integrado aproxima planejamento, orçamento, riscos, ações e resultados em uma mesma prestação de contas. Essa arquitetura é útil para localizar onde demarcação, proteção e políticas sociais são atribuídas, mas pode ocultar diferenças territoriais ao agregar os dados. A ficha deve conferir se cada indicador é produto, resultado ou impacto e registrar quando o relatório apenas anuncia uma iniciativa. A ausência de uma avaliação externa é um limite substantivo da fonte.
+
+O capítulo de ações explicita os indicadores divulgados pela gestão: proteção de 27,5 milhões de hectares, redução anunciada de 96% do garimpo na Terra Indígena Yanomami, quedas de desmatamento de 99,5% na Apyterewa, 95% na Trincheira Bacajá e 99,6% na Karipuna, além de mais de R$ 700 milhões em prejuízos associados a atividades ilícitas. O relatório não apresenta, nessa síntese, desenho contrafactual, série completa de denominadores ou auditoria externa que permita converter essas porcentagens em avaliação de impacto; elas devem permanecer como resultados reportados pelo órgão.
+
+O enquadramento do PPA é conceitualmente relevante: o Programa 1617 vincula demarcação e gestão territorial a posse plena, sustentabilidade, integridade, soberania alimentar e justiça socioambiental; o Programa 5838 liga direitos pluriétnicos a serviços culturalmente adequados e protagonismo. O relatório ainda define povos isolados, povos de recente contato, desintrusão, território e marco temporal, revelando a gramática administrativa que orienta a ação estatal. Essa definição institucional ajuda a analisar políticas, mas não substitui conceitos produzidos pelos povos nem avaliação independente da implementação. O texto reconhece restrições orçamentárias e insuficiência de servidores, limites que afetam a capacidade explicativa dos resultados apresentados.

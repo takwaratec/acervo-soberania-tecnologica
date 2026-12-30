@@ -2,7 +2,7 @@
 tipo_documental: ficha-cientifica
 estado_documental: em-revisao-documental
 titulo: "Oliveira, R. S.; Zanetti, V. R.; Gomes, C. (2022), Apropriação e expropriação das terras indígenas na cidade de São Paulo"
-data_revisao: 2026-12-16
+data_revisao: 2026-12-26
 responsavel_curadoria: Fabio F. Resck
 gaveta: povos-indigenas
 frente: POVOS-INDIGENAS
@@ -45,3 +45,8 @@ Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`
 Lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`, documento `scielo-apropriacao-expropriacao-terras-indigenas-sp.pdf`, 21 páginas com texto (PDF de 22), 258 blocos, 140 âncoras de corpo. Unidades: **3 ACEITA**, 127 REVISAR, 10 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_scielo-apropriacao-expropriacao-terras-indigenas-sp.pdf.json` (delivery_id `293a4ec123a8e67888b9951a0c6f4a896d8f13b6c4bfcb39f1a27cde9044b9dd`).
 
 Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-povos-indigenas-atualizacao-20261216/fontes/scielo-apropriacao-expropriacao-terras-indigenas-sp/original.pdf`; sha256 do PDF `742cd1174eee390cd6d4ba0b216dfd987536eb5ca33c5055f1372165ca460069`.
+## Apropriação analítica R4
+
+O artigo reconstrói apropriação e expropriação de terras indígenas em São Paulo, ligando história urbana, direito e experiências Guarani. Mostra que a cidade produz apagamento por uso do solo, pressão imobiliária e reconhecimento seletivo, enquanto a resistência reinscreve presença e território. É estudo de caso, não medida da população paulistana ou brasileira. Sua contribuição é analítica e não deve ser transplantada a Ceilândia sem pesquisa própria (OLIVEIRA; ZANETTI; GOMES, 2022).
+
+O argumento histórico mostra que a urbanização não sucede a expropriação como um período neutro: ela pode ser o mecanismo que reclassifica e valoriza o solo depois de deslocar seus ocupantes. A análise de São Paulo combina território indígena, política urbana e memória, produzindo uma explicação para a persistência de conflitos mesmo em áreas densamente urbanizadas. O texto não oferece amostragem nem quantifica a população Guarani; seus resultados são mecanismos e narrativas de caso.

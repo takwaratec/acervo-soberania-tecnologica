@@ -2,7 +2,7 @@
 tipo_documental: indice
 estado_documental: em-revisao-documental
 titulo: "Povos indígenas: demarcação, violência e o indígena urbano"
-data_revisao: 2026-12-16
+data_revisao: 2026-12-27
 responsavel_curadoria: Fabio F. Resck
 gaveta: povos-indigenas
 frente: POVOS-INDIGENAS
@@ -15,7 +15,7 @@ Gaveta da frente POVOS-INDIGENAS. Objeto declarado: a distância entre o discurs
 ## Recorte e cobertura declarada
 
 - Eixos: violência · fundiário · indígena urbano.
-- Cobertura declarada no registro da frente em 06/12/2026: violência COBERTO; fundiário PARCIAL; indígena urbano **LACUNA**. Após a atualização de 16/12/2026: indígena urbano passa a PARCIAL (IBGE urbano/rural, Pajés, Jaraguá, 8 estudos), sem Ceilândia; fundiário segue PARCIAL com a série FUNAI/MPI 2023-2026.
+- Cobertura revisada em 27/12/2026: violência **COBERTO** por séries documentais (sem taxa populacional); fundiário **PARCIAL**, com estatísticas administrativas, estudos e fontes jurídicas primárias; indígena urbano **PARCIAL**, com Censo e estudos de caso. Ceilândia tem PDAD 2013, 2015 e 2021: as edições de 2013 e 2021 suprimem a categoria indígena por insuficiência amostral; 2015 divulga 120 pessoas. Não há perfil contemporâneo específico de indígenas em Ceilândia.
 - Não entra nesta gaveta: debate antropológico sobre identidade e etnografia; as obras de referência literária (Kopenawa, Krenak, Potiguar) são objeto de pesquisa separada.
 
 ## Corpus custodiado e fichas do lote MTCC R38
@@ -78,11 +78,35 @@ Busca externa de 16/12/2026: 18 documentos novos custodiados em `_privado/govern
 
 **Nota sobre `paginas`:** no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`, o campo `paginas` de `LOTE.json`, `CUSTODIA.json` e dos selos conta a última página **com texto** (o extrator descarta blocos vazios). Em dois documentos isso difere do total físico do PDF: MPI RGI 2025 (PDF 85, última é contracapa ilustrada sem texto → lote 84) e SciELO SP 2022 (PDF 22, última em branco → lote 21). Nenhuma âncora nem citação usa página além do último texto; a divergência é de nomenclatura do campo, registrada pelo Teco r8/r9.
 
-**Lacunas que permanecem:** o número de "20 homologadas" confere com a série do MPI (13 até 2024 + 7 em 2025 = 20); o eixo indígena urbano tem dado oficial e estudos de caso em Brasília (Pajés) e São Paulo (Jaraguá), mas não tem Ceilândia; o CNDH segue sem custódia (403).
+## Fontes complementares incorporadas até 27/12/2026
+
+O corpus possui **48 fichas**: 43 fontes originais dos lotes MTCC R38 e cinco fontes complementares. As fichas adicionais são:
+
+- `ficha-codeplan-pdad-ceilandia-2013.md` — PDAD Ceilândia 2013; a Tabela 5.4 suprime a estimativa indígena por insuficiência amostral.
+- `ficha-codeplan-pdad-ceilandia-2015.md` — PDAD Ceilândia 2015; 120 pessoas indígenas estimadas, com recortes locais descritos na ficha.
+- `ficha-codeplan-pdad-ceilandia-2021.md` — PDAD Ceilândia 2021; Tabela A.7 suprime a estimativa indígena; PDF oficial de 137 páginas e hash conferido.
+- `ficha-lei-14701-2023.md` — Lei 14.701/2023; versão atualizada oficial em PDF custodiada no Drive R4 e identificada por SHA-256.
+- `ficha-stf-re-1017365-tema-1031.md` — Tema 1.031/RE 1.017.365; ficha versionada com a URL oficial de repercussão geral e localizadores do voto publicado pelo STF.
+
+Os PDFs da PDAD Ceilândia 2013, 2015 e 2021, além do texto oficial atualizado da Lei 14.701/2023, estão sob custódia em `gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/POVOS-INDIGENAS/complementar-20261227/`; `rclone check --one-way` confirmou os três PDFs PDAD e o PDF da Lei. O acórdão do STF permanece referenciado pela página oficial e por ficha versionada; o endpoint não forneceu o PDF ao executor (HTTP 403), portanto a ficha não declara hash nem cópia binária custodiada para o acórdão.
+
+**Lacunas que permanecem:** o número de “20 homologadas” confere com a série do MPI (13 até 2024 + 7 em 2025 = 20). O eixo indígena urbano tem dado oficial e estudos de caso em Brasília (Pajés), São Paulo (Jaraguá) e Ceilândia. As PDADs 2013 e 2021 não divulgam estimativa indígena; a PDAD 2015 registra 120 pessoas em seu recorte amostral. Esses resultados não formam uma série comparável e não descrevem as condições atuais de uma população indígena local. O CNDH segue sem custódia (403), embora tenha sido localizado um relatório público alternativo para aquisição e conferência.
+
+## Estado da arte
+
+- `estado-da-arte-em-prosa.md` — **A demarcação que não fecha e o indígena que a cidade não vê**: o fechamento da frente; reúne o que os dois lotes medem sobre demarcação, violência e indígena urbano, corrige as formulações que a fonte não sustenta e propõe a formulação de decisão.
+- `estado-da-arte-em-prosa.html` — a peça de leitura gerada do `.md` por `gerar_html_estado_da_arte.py` (CSS do molde `bambu-botanica`, zero requisição externa).
+
+## Estado R4 da revisão científica
+
+- 43/43 fichas reabertas contra os PDFs custodiados e receberam análise específica por obra, com remoção dos preenchimentos padronizados; selos, hashes e extrações anteriores foram preservados.
+- O aprofundamento não equivale a homologação: a auditoria independente deve verificar fidelidade aos PDFs, proporcionalidade da apropriação e correspondência entre citações e referências.
+- A lacuna direta sobre Ceilândia permanece declarada em termos de precisão e perfil, embora as três edições PDAD relevantes estejam agora fichadas e custodiadas quando há PDF oficial disponível. A PDAD 2013 e a PDAD 2021 suprimem a categoria por insuficiência amostral; nenhuma pode ser usada como estimativa zero.
+- O marco temporal permanece dependente de fontes jurídicas primárias atualizadas; a ficha analítica não substitui Constituição, STF, Lei 14.701/2023 ou atos posteriores.
 
 ## Lacunas declaradas
 
 - **ISA, Terras Indígenas no Brasil (mapa 2024)**: incorporado ao lote nesta rodada (uma página; 2.312 blocos, 37 âncoras de corpo, 0 ACEITA).
 - **CNDH**: devolveu 403 no portal gov.br; não custodiado.
 - **Funai geoprocessamento**: portal, não é PDF.
-- **Indígena urbano (abertura, 06/12/2026)**: nenhuma fonte custodiada na abertura. Coberto parcialmente pela atualização de 16/12/2026 (IBGE situação urbana/rural; Codeplan TD 78 e TCC UnB sobre os Pajés; 8 artigos SciELO; Jaraguá); Ceilândia segue sem fonte.
+- **Indígena urbano**: cobertura parcial, com Censo urbano/rural, Santuário dos Pajés, Jaraguá e estudos de caso; Ceilândia está documentada pelas PDADs 2013, 2015 e 2021, mas a informação indígena é suprimida em duas edições e a terceira não mede condições específicas.

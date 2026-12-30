@@ -2,7 +2,7 @@
 tipo_documental: ficha-cientifica
 estado_documental: em-revisao-documental
 titulo: "Aqui não é igual aldeia: encontros entre indígenas do TI Xingu na cidade de Canarana (2023)"
-data_revisao: 2026-12-16
+data_revisao: 2026-12-26
 responsavel_curadoria: Fabio F. Resck
 gaveta: povos-indigenas
 frente: POVOS-INDIGENAS
@@ -45,3 +45,8 @@ Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`
 Lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`, documento `scielo-aqui-nao-e-igual-aldeia-xingu.pdf`, 22 páginas, 294 blocos, 208 âncoras de corpo. Unidades: **4 ACEITA**, 191 REVISAR, 13 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_scielo-aqui-nao-e-igual-aldeia-xingu.pdf.json` (delivery_id `f2da71c0ad107ae941bc5fa4059ee77bb74a4c2486ad2afcacd45a253acf2c8a`).
 
 Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-povos-indigenas-atualizacao-20261216/fontes/scielo-aqui-nao-e-igual-aldeia-xingu/original.pdf`; sha256 do PDF `20232c0ab85072f1266a76b41bf420e3eb6b78ec3b7af92cd6e62b46a622ec71`.
+## Apropriação analítica R4
+
+O estudo sobre indígenas do Xingu em Canarana investiga deslocamento, encontro e diferença entre aldeia e cidade por abordagem qualitativa. Mostra que circulação para estudar, trabalhar ou acessar serviços não elimina território de origem; produz negociações de identidade e redes. O caso não representa indígenas urbanos nem Ceilândia e não deve ser usado como estatística. Sua contribuição é formular hipóteses sobre mobilidade e serviços (AQUI NÃO É IGUAL ALDEIA..., 2023).
+
+O artigo observa a cidade de Canarana como lugar de encontro entre indígenas do TIX, trabalhadores, serviços e instituições. A diferença expressa no título é uma categoria dos próprios encontros: postos de trabalho, “cargos”, consumo e relações urbanas não repetem a vida na aldeia. O resultado é uma descrição de regimes de circulação e alteridade, não uma escala de urbanização. A fonte ajuda a construir perguntas sobre mobilidade e reconhecimento, mas não autoriza generalização para o DF.

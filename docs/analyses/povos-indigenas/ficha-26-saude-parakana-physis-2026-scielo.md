@@ -2,7 +2,7 @@
 tipo_documental: ficha-cientifica
 estado_documental: em-revisao-documental
 titulo: "Determinação social da saúde Parakanã e grandes empreendimentos (2026)"
-data_revisao: 2026-12-16
+data_revisao: 2026-12-26
 responsavel_curadoria: Fabio F. Resck
 gaveta: povos-indigenas
 frente: POVOS-INDIGENAS
@@ -39,3 +39,12 @@ Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-20261216-R1` como `26-sa
 Lote `LOTE-MTCC-POVOS-INDIGENAS-20261216-R1`, documento `26-saude-parakana-physis-2026-scielo.pdf`, 28 páginas, 270 blocos, 138 âncoras de corpo. Unidades: **14 ACEITA**, 112 REVISAR, 12 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_26-saude-parakana-physis-2026-scielo.pdf.json` (delivery_id `a3e32ca9e33ef46c78965175e0b947e157bae63d3b1eb3bdc9c2e2e2ab0f18da`).
 
 Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-povos-indigenas-20261216/fontes/26-saude-parakana-physis-2026-scielo/original.pdf`; sha256 do PDF `47cf05fe7670f125c7a46707b35434b0abe1bcd89f7edf7f1ee03b875d557e32`.
+## Apropriação analítica R4
+
+O artigo analisa a determinação social da saúde Parakanã em relação a grandes empreendimentos, violência territorial e resistência. É pesquisa documental qualitativa, retrospectiva e exploratória, baseada em 25 documentos oficiais e institucionais relativos ao povo; não é inquérito clínico.
+
+O resultado é processual: estradas, hidrelétricas, reassentamentos, compensações e mudanças no território reorganizam alimentação, mobilidade, relações sociais e acesso ao cuidado. A resistência indígena aparece como prática política de proteção e continuidade, não como variável cultural externa. A obra articula determinação social e colonialidade para mostrar por que indicadores de saúde não podem ser separados da política territorial.
+
+O recorte Parakanã e a dependência de documentos institucionais limitam transferência. Não há evidência direta para Ceilândia. A ficha deve preservar a especificidade do povo e conferir cada afirmação ao documento citado (TEIXEIRA et al., 2026).
+
+O artigo analisou 25 documentos produzidos entre 1980 e 2023, submetidos à análise de conteúdo com base na determinação social da saúde e na ecologia política. Os resultados são organizados em quatro eixos: violência territorial e desestruturação socioespacial por Tucuruí e outros empreendimentos; vulnerabilização epidemiológica e doenças transmissíveis; mobilização e resistência comunitária; e contradições das políticas compensatórias. Essa estrutura explicita como a conclusão foi produzida: adoecimento e morte não são separados de obras, território e direitos. Como estudo documental, depende do que os arquivos registram e não substitui indicadores clínicos ou a voz direta de todas as aldeias.

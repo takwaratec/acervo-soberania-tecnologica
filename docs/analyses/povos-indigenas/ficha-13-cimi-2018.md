@@ -2,7 +2,7 @@
 tipo_documental: ficha-cientifica
 estado_documental: em-revisao-documental
 titulo: "CIMI, Relatório Violência contra os Povos Indígenas do Brasil — 2018"
-data_revisao: 2026-12-16
+data_revisao: 2026-12-26
 responsavel_curadoria: Fabio F. Resck
 gaveta: povos-indigenas
 frente: POVOS-INDIGENAS
@@ -39,3 +39,12 @@ Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-20261216-R1` como `13-ci
 Lote `LOTE-MTCC-POVOS-INDIGENAS-20261216-R1`, documento `13-cimi-2018.pdf`, 156 páginas, 5925 blocos, 2089 âncoras de corpo. Unidades: **15 ACEITA**, 1376 REVISAR, 698 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_13-cimi-2018.pdf.json` (delivery_id `a6a07fbae50d45f549e67ea3d2bce4603e37c9f71023a1116678e27988e32e64`).
 
 Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-povos-indigenas-20261216/fontes/13-cimi-2018/original.pdf`; sha256 do PDF `dba86529a216dc18c629d367acfbb8d816cff94c7216f7b875d3c30e9674513b`.
+## Apropriação analítica R4
+
+O relatório de 2018 reúne violência contra a pessoa, contra o patrimônio e por omissão estatal. A obra é uma série de documentação de ocorrências, com contexto narrativo e resumo estadual, não um painel populacional. Ela permite acompanhar mecanismos de conflito e desassistência, mas mudanças de fontes e cobertura limitam comparações anuais. Não há observação local de Ceilândia; qualquer uso quantitativo deve preservar categoria, ano e denominador (CIMI, 2019).
+
+O valor histórico da edição está em conservar a transição entre registros de conflito fundiário, invasão e agressão pessoal numa conjuntura específica. As tabelas não são apenas anexos: são a forma de classificação que define o universo visível do relatório. A leitura deve acompanhar notas, fontes e casos descritos, distinguindo ocorrência documentada de estimativa da realidade. Essa distinção evita usar a série como se fosse boletim policial completo ou estatística de população exposta.
+
+Na discussão de 2018, o relatório vincula os registros de violência a invasões, exploração minerária, desmatamento e insuficiência de serviços, com destaque narrativo para Roraima e Mato Grosso do Sul. A obra interpreta o conjunto como deterioração da política indigenista, mas não produz um modelo que separe efeitos de território, orçamento, cobertura jornalística ou contexto estadual. Seu resultado principal é documental: tornar visíveis ocorrências, atores, lugares e respostas públicas em categorias comparáveis apenas com cautela.
+
+Essa edição é particularmente útil para conectar os três eixos da frente porque trata demarcação, proteção territorial, assassinatos, suicídios e saúde em uma mesma arquitetura. A conexão é analítica e não uma prova de causalidade. O relatório tampouco mede população indígena urbana ou deslocamentos entre terra e cidade; por isso, não pode ser usado para explicar Ceilândia. A limitação não reduz seu valor histórico, mas delimita o que a série pode responder sem ser combinada a Censo, pesquisa qualitativa e documentação local.

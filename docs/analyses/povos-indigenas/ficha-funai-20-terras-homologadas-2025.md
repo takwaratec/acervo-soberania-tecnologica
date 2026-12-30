@@ -2,7 +2,7 @@
 tipo_documental: ficha-cientifica
 estado_documental: em-revisao-documental
 titulo: "FUNAI, Com mais quatro homologações, sobe para 20 o número de terras indígenas homologadas pelo presidente Lula"
-data_revisao: 2026-12-16
+data_revisao: 2026-12-26
 responsavel_curadoria: Fabio F. Resck
 gaveta: povos-indigenas
 frente: POVOS-INDIGENAS
@@ -45,3 +45,8 @@ Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`
 Lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`, documento `funai-20-terras-homologadas-2025.pdf`, 5 páginas, 86 blocos, 33 âncoras de corpo. Unidades: **0 ACEITA**, 30 REVISAR, 3 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_funai-20-terras-homologadas-2025.pdf.json` (delivery_id `6a19c48971a5d8413a67513ae80624216187b2643b8326791e60886d1bd92bb9`).
 
 Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-povos-indigenas-atualizacao-20261216/fontes/funai-20-terras-homologadas-2025/original.pdf`; sha256 do PDF `b7b36a736a12c316430a9b95f8ab1531657a410986a5a0d0ec278366592043ae`.
+## Apropriação analítica R4
+
+A notícia registra quatro homologações e o total de 20 terras homologadas no governo. Seu objeto é o ato administrativo e seu significado político, não o conjunto da demarcação. Homologar é etapa decisiva, mas não elimina automaticamente invasões, pendências registrais ou conflitos. Como comunicação institucional, a peça não avalia impacto independente nem trata Ceilândia; deve ser lida com os atos oficiais e as fases processuais (FUNAI, 2025).
+
+O texto deve ser situado na cadeia demarcatória: terras homologadas já atravessaram identificação, declaração e decisão presidencial; a notícia não informa que uma área nova foi criada nem que todas as pendências de proteção foram resolvidas. A contagem de 20 é um resultado administrativo acumulado sob o governo, não fluxo anual comparável sem datas e sem a lista completa de processos. A ficha usa a fonte para linha do tempo e responsabilidade institucional, não para medir segurança territorial.

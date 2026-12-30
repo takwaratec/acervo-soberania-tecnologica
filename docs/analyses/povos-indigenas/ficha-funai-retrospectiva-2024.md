@@ -2,7 +2,7 @@
 tipo_documental: ficha-cientifica
 estado_documental: em-revisao-documental
 titulo: "FUNAI, Retrospectiva 2024: com retomada da política indigenista, Funai contribui com cinco homologações e 11 declarações de limites"
-data_revisao: 2026-12-16
+data_revisao: 2026-12-26
 responsavel_curadoria: Fabio F. Resck
 gaveta: povos-indigenas
 frente: POVOS-INDIGENAS
@@ -46,3 +46,8 @@ Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`
 Lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`, documento `funai-retrospectiva-2024.pdf`, 6 páginas, 83 blocos, 37 âncoras de corpo. Unidades: **0 ACEITA**, 34 REVISAR, 3 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_funai-retrospectiva-2024.pdf.json` (delivery_id `fd6c250822165581260da24cf0c01687e8c9a3fae692ae7a338467cb470f194b`).
 
 Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-povos-indigenas-atualizacao-20261216/fontes/funai-retrospectiva-2024/original.pdf`; sha256 do PDF `1a41b8422f47a8b7a558c69603f30992aa3d5a7c29bfdabdd5fb606c3eab430a`.
+## Apropriação analítica R4
+
+A retrospectiva organiza resultados da Funai em 2024, destacando cinco homologações e onze declarações de limites. Como prestação de contas, seleciona entregas e ações do órgão. A leitura deve separar produto administrativo de efeito territorial: atos não medem redução de invasões, capacidade de fiscalização ou qualidade do serviço. Sua utilidade é a linha de tempo e a identificação de processos; a limitação é a ausência de avaliação independente e de denominadores de demanda (FUNAI, 2024).
+
+A retrospectiva é útil para reconciliar atos de fases diferentes: declarações de limites não são homologações, e homologações não são registros cartoriais finais em todos os sentidos. O texto apresenta ações de proteção territorial, gestão ambiental e direitos, mas não oferece contrafactual ou avaliação de resultados. A ficha deve manter a distinção entre o que o órgão fez, o que a notícia afirma sobre a retomada da política e o que ainda precisaria ser medido no território.

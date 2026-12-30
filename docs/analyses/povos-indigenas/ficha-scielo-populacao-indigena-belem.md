@@ -2,7 +2,7 @@
 tipo_documental: ficha-cientifica
 estado_documental: em-revisao-documental
 titulo: "Ponte, L. A. S. X. (2009), A população indígena da cidade de Belém, Pará: alguns modos de sociabilidade"
-data_revisao: 2026-12-16
+data_revisao: 2026-12-26
 responsavel_curadoria: Fabio F. Resck
 gaveta: povos-indigenas
 frente: POVOS-INDIGENAS
@@ -45,3 +45,8 @@ Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`
 Lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`, documento `scielo-populacao-indigena-belem.pdf`, 15 páginas, 186 blocos, 144 âncoras de corpo. Unidades: **10 ACEITA**, 124 REVISAR, 10 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_scielo-populacao-indigena-belem.pdf.json` (delivery_id `f07026e335c5e5b6ff026477338d686c6f33ebea1a1ae1ec5f70a5308fced0db`).
 
 Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-povos-indigenas-atualizacao-20261216/fontes/scielo-populacao-indigena-belem/original.pdf`; sha256 do PDF `1484d5598b11b3be09220d8244a85ea82df1314fc7f98244d922813a20f77c42`.
+## Apropriação analítica R4
+
+Ponte investiga a população indígena de Belém e seus modos de sociabilidade, tratando a cidade como espaço de relações e pertencimento. A pesquisa qualitativa mostra que invisibilidade estatística e visibilidade social não coincidem: redes familiares, trabalho e associações sustentam presença indígena. O recorte não permite generalizar nem diagnostica Ceilândia; deve ser atualizado pelo Censo 2022 e por pesquisa local (PONTE, 2009).
+
+O campo combinou levantamento bibliográfico e documental, observação direta em reuniões e eventos e entrevistas com formulários abertos e questionários; a autora registra a dificuldade de localizar indígenas por bairro e recorreu a espaços de encontro, UFPA e instituições. Essa escolha produz conhecimento sobre sociabilidade e organização, mas não uma amostra espacial representativa de Belém. A conclusão — políticas públicas pouco estendidas aos indígenas citadinos — é uma interpretação situada no período da pesquisa e precisa ser reconferida para o presente.

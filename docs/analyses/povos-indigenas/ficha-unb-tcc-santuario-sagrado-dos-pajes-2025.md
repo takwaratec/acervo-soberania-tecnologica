@@ -2,7 +2,7 @@
 tipo_documental: ficha-cientifica
 estado_documental: em-revisao-documental
 titulo: "Veríssimo, F. T. G. (2025), Monografia (UnB): Onde as retas se curvam — o Santuário Sagrado dos Pajés e as disputas territoriais no Setor Noroeste"
-data_revisao: 2026-12-16
+data_revisao: 2026-12-27
 responsavel_curadoria: Fabio F. Resck
 gaveta: povos-indigenas
 frente: POVOS-INDIGENAS
@@ -45,3 +45,12 @@ Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`
 Lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`, documento `unb-tcc-santuario-sagrado-dos-pajes-2025.pdf`, 73 páginas, 1903 blocos, 1555 âncoras de corpo. Unidades: **6 ACEITA**, 1468 REVISAR, 81 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_unb-tcc-santuario-sagrado-dos-pajes-2025.pdf.json` (delivery_id `e6e187bf3195ee2e77c76c6b74bb308ad03a2082b749dca3148ea11757e28746`).
 
 Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-povos-indigenas-atualizacao-20261216/fontes/unb-tcc-santuario-sagrado-dos-pajes-2025/original.pdf`; sha256 do PDF `18364fd144776f8783565e1018dfddca06b8933595c12337b7b614a2abf21be9`.
+## Apropriação analítica R4
+
+A monografia investiga disputas territoriais do Santuário Sagrado dos Pajés no Setor Noroeste. A pesquisa qualitativa e documental acompanha como mapas, normas, obras e discursos tornam ilegível uma territorialidade expressa em memória, ritual e circulação. O caso demonstra uma forma urbana de expropriação e resistência, mas não mede a população indígena do DF nem as condições de Ceilândia. Deve orientar perguntas sobre reconhecimento, urbanização e direito à cidade (VERÍSSIMO, 2025).
+
+O resumo explicita três operações: reconstruir a territorialização conduzida pelo Pajé Santxiê Tapuya e a presença Fulni-ô/Tapuya no Planalto Central; examinar criticamente o Setor Noroeste como “bairro ecológico”; e acompanhar cartografias, perímetros e registros técnicos como instrumentos de poder. A monografia é também uma posição situada, escrita por integrante da comunidade e autor do TCC; essa posição não reduz sua validade, mas exige separar testemunho, análise sociológica e inferência da curadoria. O resultado é uma leitura da disputa como urbanística, jurídica e simbólica, não apenas como conflito de propriedade.
+
+O capítulo conclusivo formula o achado central: mapas e poligonais não são neutros, pois podem comprimir ou expandir no papel a existência territorial, enquanto a cartografia etnográfica registra rituais, caminhos e lugares de memória (p. 67). A obra articula revisão bibliográfica, análise documental e cartografia crítica, somadas à vivência declarada do autor no território (pp. 9–10). O resultado não é uma prova de extensão fundiária nem um censo de moradores; é uma interpretação situada da disputa entre a cartografia estatal/empresarial e a territorialidade sagrada.
+
+Na conclusão, o Santuário é apresentado como território de memória, espiritualidade e resistência que tensiona a produção do espaço brasiliense e a própria definição de “bairro ecológico” (pp. 65–68). A posição autoral é parte do método e deve ser lida como tal: ela fornece conhecimento situado e memória comunitária, mas não substitui perícia antropológica, procedimento demarcatório ou levantamento estatístico. A ficha não transpõe esse mecanismo para Ceilândia; usa-o como hipótese qualitativa sobre reconhecimento urbano, a ser testada com participação local.

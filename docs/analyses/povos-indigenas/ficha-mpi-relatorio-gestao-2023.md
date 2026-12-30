@@ -2,7 +2,7 @@
 tipo_documental: ficha-cientifica
 estado_documental: em-revisao-documental
 titulo: "Ministério dos Povos Indígenas, Relatório de Gestão 2023"
-data_revisao: 2026-12-16
+data_revisao: 2026-12-26
 responsavel_curadoria: Fabio F. Resck
 gaveta: povos-indigenas
 frente: POVOS-INDIGENAS
@@ -45,3 +45,8 @@ Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`
 Lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`, documento `mpi-relatorio-gestao-2023.pdf`, 134 páginas, 2384 blocos, 826 âncoras de corpo. Unidades: **1 ACEITA**, 699 REVISAR, 126 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_mpi-relatorio-gestao-2023.pdf.json` (delivery_id `07e98940278feb825344402b0a85e9a057820b402bc23716b3e9ac4b0758b7b4`).
 
 Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-povos-indigenas-atualizacao-20261216/fontes/mpi-relatorio-gestao-2023/original.pdf`; sha256 do PDF `2e1463c1dd09b376f0da521da31495d35f2f6248ba26eaf0a882a074ab2dfb26`.
+## Apropriação analítica R4
+
+O Relatório de Gestão 2023 descreve estrutura, programas, orçamento e resultados do MPI. Sua unidade de análise é a ação governamental, não uma amostra de povos. Metas e execução financeira documentam capacidade institucional, mas não provam melhora de vida ou redução de violência. A perspectiva é autorrelatada e deve ser cruzada com IBGE, CIMI, FUNAI e avaliações independentes. Não há recorte específico de Ceilândia (MPI, 2024).
+
+O relatório permite reconstruir competências, programas, governança e indicadores de entrega no primeiro ciclo do ministério, mas sua prestação de contas não contém pesquisa de recepção pelos povos. A diferença entre execução e impacto é central: uma ação orçamentária pode ter sido realizada sem resolver a barreira territorial ou cultural que motivou a política. A ficha deve extrair responsabilidades e metas como elementos de pesquisa, e não tratá-los como prova de eficácia.

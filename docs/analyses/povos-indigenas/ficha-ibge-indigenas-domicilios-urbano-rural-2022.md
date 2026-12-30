@@ -2,7 +2,7 @@
 tipo_documental: ficha-cientifica
 estado_documental: em-revisao-documental
 titulo: "IBGE, Indígenas: principais características das pessoas e dos domicílios por situação urbana ou rural (Censo 2022)"
-data_revisao: 2026-12-16
+data_revisao: 2026-12-26
 responsavel_curadoria: Fabio F. Resck
 gaveta: povos-indigenas
 frente: POVOS-INDIGENAS
@@ -46,3 +46,8 @@ Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`
 Lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`, documento `ibge-indigenas-domicilios-urbano-rural-2022.pdf`, 94 páginas, 1074 blocos, 176 âncoras de corpo. Unidades: **1 ACEITA**, 158 REVISAR, 17 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_ibge-indigenas-domicilios-urbano-rural-2022.pdf.json` (delivery_id `024d6ce035a9721ab30abf012d3893d6fe51524054540214a6644206159a32a9`).
 
 Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-povos-indigenas-atualizacao-20261216/fontes/ibge-indigenas-domicilios-urbano-rural-2022/original.pdf`; sha256 do PDF `643914168535f04c1815cfd8fb9c49b5561b22efb39ef23ccef3845e3b7e1c81`.
+## Apropriação analítica R4
+
+A publicação do IBGE detalha pessoas e domicílios indígenas segundo situação urbana ou rural, com indicadores de infraestrutura e composição domiciliar. Sua contribuição é materializar a categoria indígena urbana, mantendo a distinção entre urbano e fora de Terra Indígena. As tabelas não explicam trajetórias, discriminação ou adequação cultural dos serviços e não oferecem diagnóstico de Ceilândia sem tabulação específica. Cada indicador deve ser citado com seu denominador e recorte geográfico (IBGE, 2022).
+
+O volume permite comparar características de pessoas e domicílios por situação urbana/rural e por localização dentro/fora de Terras Indígenas. Essa matriz é a principal contribuição: mostra que a desigualdade pode estar no domicílio, no acesso a saneamento, na escolarização e na composição familiar, e não apenas na posição do mapa. A leitura exige conferir a população de referência de cada tabela e a possibilidade de célula não divulgada por sigilo. Médias nacionais não informam as condições de uma família ou bairro de Ceilândia.

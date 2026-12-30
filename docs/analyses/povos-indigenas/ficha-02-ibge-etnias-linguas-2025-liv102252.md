@@ -2,7 +2,7 @@
 tipo_documental: ficha-cientifica
 estado_documental: em-revisao-documental
 titulo: "IBGE, Etnias e Línguas Indígenas — características sociodemográficas (2025)"
-data_revisao: 2026-12-16
+data_revisao: 2026-12-26
 responsavel_curadoria: Fabio F. Resck
 gaveta: povos-indigenas
 frente: POVOS-INDIGENAS
@@ -39,3 +39,8 @@ Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-20261216-R1` como `02-ib
 Lote `LOTE-MTCC-POVOS-INDIGENAS-20261216-R1`, documento `02-ibge-etnias-linguas-2025-liv102252.pdf`, 18 páginas, 1035 blocos, 86 âncoras de corpo. Unidades: **0 ACEITA**, 45 REVISAR, 41 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_02-ibge-etnias-linguas-2025-liv102252.pdf.json` (delivery_id `e9216bfa2cd990989aa2a73b09ff13338900972d5231bfebed7858bd6a4c125f`).
 
 Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-povos-indigenas-20261216/fontes/02-ibge-etnias-linguas-2025-liv102252/original.pdf`; sha256 do PDF `c87334ba88e83b8759235fbd86aaff1c0f99d4cc5613c1304298858a06a3500d`.
+## Apropriação analítica R4
+
+O folder do IBGE resume os resultados de 2022 sobre etnias e línguas e remete aos volumes integrais. Registra 1.694.836 pessoas indígenas, 391 etnias e 295 línguas, além da distribuição urbana/rural. Sua função é orientar a leitura, não substituir o questionário e as tabelas completas. “Urbano” mede localização do domicílio; não mede assimilação, proficiência linguística ou pertencimento. Para Ceilândia, é contexto nacional, não evidência local (IBGE, 2025).
+
+O material explica a diferença entre o quesito de cor ou raça, a pergunta “se considera indígena” e as classificações de etnia e língua. O aumento observado entre 2010 e 2022 não deve ser tratado como variação demográfica pura, porque a abertura controlada da pergunta foi ampliada. A tabela por região e UF permite observar concentração territorial, mas o folder não informa todas as decisões de coleta, não resposta e tratamento estatístico; por isso remete às publicações integrais. A contribuição é de síntese e comunicação, enquanto a ficha deve preservar o estatuto secundário do folder dentro do corpus oficial.
