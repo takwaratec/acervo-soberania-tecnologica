@@ -1,8 +1,9 @@
 ---
 tipo_documental: instrumento-de-pesquisa
-estado_documental: homologado-documentalmente
+estado_documental: em-revisao-documental
+versao: 2
+versao_anterior: "v1 (homologada documentalmente em 2026-12-29, PR #574, snapshot eae8dbbb)"
 homologacao_automatica: false
-homologado_por: "Fabio Takwara (ato soberano expresso em 2026-12-29, PR #574)"
 titulo: "Raio-x das entidades nacionais e estaduais de bambu: BambuSC, BambuBR, RBB, AproBambu/ABRAFIBRAS e Ebiobambu"
 data_revisao: 2026-12-29
 responsavel_curadoria: Fabio Takwara
@@ -140,7 +141,7 @@ nas redes sociais Instagram e Facebook"*. E a página inicial **linka perfis de 
 - **LinkedIn não foi medido**: idem.
 - **Estatuto da BambuBR e da RBB:** na coleta inicial de 13/12/2026, ambas as páginas não haviam sido extraídas; posteriormente, o texto integral do estatuto da BambuBR foi lido e analisado em [registro-publico-entidades-cnpj-cnae.md](registro-publico-entidades-cnpj-cnae.md), permanecendo o da RBB não localizado.
 - **"Não localizado" significa isso** — não significa que não exista.
-- **Os números de seguidores são de uma leitura, num dia.** Rede social muda; a data vale tanto quanto o número.
+- **Os números de seguidores são de uma leitura, num dia (13/12/2026).** Rede social muda; a data de observação acompanha o número. Alcance digital, cadastro jurídico (CNPJ/CNAE), transparência estatutária e mandato de representação são dimensões distintas e não equivalentes.
 
 ## Referências
 
