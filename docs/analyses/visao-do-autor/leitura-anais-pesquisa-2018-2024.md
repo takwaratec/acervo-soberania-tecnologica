@@ -22,7 +22,7 @@ Eu falo aqui do que existe: as estruturas que montei, os cursos que dei, o forno
 
 ## A base do que eu sei
 
-Sete cadernos, públicos e depositados no Zenodo, são a base consolidada do meu conhecimento em 2026: "Cadernos de Revisão Ecológica e Soberania Tecnológica", meus, em português e em inglês, sob CC-BY-4.0, todos assinados por Fabio Takwara (ORCID 0009-0002-6044-2583). Eles são a consolidação do que eu sei sobre o bambu, escrita a partir de vinte anos de ofício e de curadoria documental. Tudo o que digo neste relato tem neles a sua formulação mais completa. A bibliografia completa está no fim do texto.
+Sete cadernos, públicos e depositados no Zenodo, são a base consolidada do meu conhecimento em 2026: "Cadernos de Revisão Ecológica e Soberania Tecnológica", meus, em português e em inglês, sob CC-BY-4.0, todos assinados por Fabio Takwara (ORCID 0000-0001-8815-3885). Eles são a consolidação do que eu sei sobre o bambu, escrita a partir de vinte anos de ofício e de curadoria documental. Tudo o que digo neste relato tem neles a sua formulação mais completa. A bibliografia completa está no fim do texto.
 
 ## O que eu tenho e como eu cheguei lá
 

@@ -5,7 +5,7 @@ numero: 1
 titulo: Preservação do bambu sob perspectiva socioecológica — eficácia, durabilidade, toxicidade e circularidade dos tratamentos
 subtitulo_zenodo: Prova de conceito analítica e documental (maturidade da agenda de pesquisa) e agenda experimental para seleção informada de tratamentos preservativos
 autor: Fabio Takwara
-orcid_autor: 0009-0002-6044-2583
+orcid_autor: 0000-0001-8815-3885
 ano: 2026
 versao: 1.2
 estado_documental: publicado-no-zenodo
@@ -25,7 +25,7 @@ financiamento: Esta publicação foi preparada no âmbito de proposta de financi
 ## Eficácia, durabilidade, toxicidade e circularidade dos tratamentos
 
 **Fabio Takwara**  
-[ORCID 0009-0002-6044-2583](https://orcid.org/0009-0002-6044-2583)  
+[ORCID 0000-0001-8815-3885](https://orcid.org/0000-0001-8815-3885)  
 *Cadernos de Revisão Ecológica e Soberania Tecnológica, n. 1 — versão 1.2, 3 ago. 2026*  
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21778046.svg)](https://doi.org/10.5281/zenodo.21778046)

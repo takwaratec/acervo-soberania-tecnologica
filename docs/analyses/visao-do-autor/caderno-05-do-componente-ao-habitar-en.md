@@ -4,7 +4,7 @@ series: Notebooks on Ecological Revision and Technological Sovereignty
 number: 5
 title: From conforming component to living space — diagnosis, ATHIS, adaptability, and post-occupancy evaluation
 author: Fabio Takwara
-author_orcid: 0009-0002-6044-2583
+author_orcid: 0000-0001-8815-3885
 year: 2026
 version: 1.0
 data_revisao: 2026-07-23
@@ -25,7 +25,7 @@ responsavel_curadoria: 'Fabio Takwara'
 ## Diagnosis, ATHIS, adaptability, and post-occupancy evaluation
 
 **Fabio Takwara**  
-[ORCID 0009-0002-6044-2583](https://orcid.org/0009-0002-6044-2583)  
+[ORCID 0000-0001-8815-3885](https://orcid.org/0000-0001-8815-3885)  
 *Notebooks on Ecological Revision and Technological Sovereignty, n. 5 — version 1.0, July 23, 2026*  
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21515383.svg)](https://doi.org/10.5281/zenodo.21515383)
