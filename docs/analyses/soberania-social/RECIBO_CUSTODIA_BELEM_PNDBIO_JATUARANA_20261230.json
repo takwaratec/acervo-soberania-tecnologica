@@ -1,0 +1,195 @@
+{
+ "recibo": "RECIBO_CUSTODIA_BELEM_PNDBIO_JATUARANA_20261230",
+ "data": "2026-12-30",
+ "autorizacao": "Fabio Takwara, 2026-12-30",
+ "destino": "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/soberania-social-auditoria-20261205/pdf",
+ "verificacao": "rclone check: 0 diferenças, 31 arquivos (hash informado pelo Drive)",
+ "itens": [
+  {
+   "arquivo": "belem-cop30-20261230/agpa.html",
+   "bytes": 85376,
+   "sha256": "c4183a43f2d55937e623ead7848ade8adc621dd3c2b053fcd337690e28743137",
+   "drive_id": "13wXQ3aUc1F7qA70EAzzNFuBTO8S2fwtV"
+  },
+  {
+   "arquivo": "belem-cop30-20261230/alma.html",
+   "bytes": 309161,
+   "sha256": "cb2c05b26e5d1cd515f05c09135b56519f6766f61b282515c0d38171d29017e8",
+   "drive_id": "1lw3Jas5X5TkxeY1IyAZV1OGQDAcVHWYl"
+  },
+  {
+   "arquivo": "belem-cop30-20261230/bdf.html",
+   "bytes": 207019,
+   "sha256": "7213e69c0c920fd82e727f06f0870333edfebe34530859dc75b6dc856db82163",
+   "drive_id": "167yDLcyg8R23IK7oFmCnwdkc5FQQZPDx"
+  },
+  {
+   "arquivo": "belem-cop30-20261230/fav.json",
+   "bytes": 6245,
+   "sha256": "00b72feec1a045c7346db8ef38da217364a956c6d09b3c15b0dc5e8581cf8c4e",
+   "drive_id": "1d4VsdYE7FPE9QMzZCfrGWIAbtODtiSOw"
+  },
+  {
+   "arquivo": "belem-cop30-20261230/favn.json",
+   "bytes": 254,
+   "sha256": "557fa22f35fef4efac8f5f18d33a90134828fe9bae0b4c5f3a1954dad5844efc",
+   "drive_id": "1t1axF0cF0n2cwu54TbGJ6rlrZ7B08dB3"
+  },
+  {
+   "arquivo": "belem-cop30-20261230/fpe.html",
+   "bytes": 148821,
+   "sha256": "c00d048380b1a3b82a21c7ad6f3f5e1a94f431e0fb3b31a56b5f9c4fcd19b879",
+   "drive_id": "1cHOthqV8mVCToIiJMbvvtwge8CRtgIxU"
+  },
+  {
+   "arquivo": "belem-cop30-20261230/lib.html",
+   "bytes": 304572,
+   "sha256": "4075a477d641113d45e2b53cdf97e9d1f3694c1888ed36efeda202010e54ec40",
+   "drive_id": "1E0dECRGIGa-AjGQ00ZKs875hdHTyz-nO"
+  },
+  {
+   "arquivo": "belem-cop30-20261230/pop.json",
+   "bytes": 236,
+   "sha256": "bbd3f970f4a5bfec5224f4aaf2e7490eb05dd2a04fb221d2ef479fb1011666ec",
+   "drive_id": "1afw4WI-cIn8tecVmZhTVvwel-w8ukRHf"
+  },
+  {
+   "arquivo": "belem-cop30-20261230/pub.html",
+   "bytes": 254416,
+   "sha256": "95fcd01947d1cb70322533eb0f67a8717eee7672993e54f0540487318a68e668",
+   "drive_id": "1PiTwiNTwAEblsHuw4TSNt8dX2Kp4zpMf"
+  },
+  {
+   "arquivo": "belem-cop30-20261230/release.pdf",
+   "bytes": 1366749,
+   "sha256": "3c8a55cd651a74bbe14065f691577c917c33989b63c6ea2b3eb8152d94c20c90",
+   "drive_id": "1zokZOGewQwcKaJc80wFxB_GESXJT8c-J"
+  },
+  {
+   "arquivo": "belem-cop30-20261230/tabela2026.pdf",
+   "bytes": 114666,
+   "sha256": "7f0655cc951aff3feb50d70cb9adf864107fe657e11e1864e373fbb9a37ae392",
+   "drive_id": "1VQ6dK0M0Prbo1aEV0xkuOkunOAywk586"
+  },
+  {
+   "arquivo": "belem-cop30-20261230/terra.html",
+   "bytes": 160422,
+   "sha256": "48bd6db4b409f62c20deb12b2867e705006ad3590ae221d464bfb07bb297405a",
+   "drive_id": "1Sqkl-41Ec6adad9VTJe6RRqC-FM2I-Hj"
+  },
+  {
+   "arquivo": "jatuarana-20261230/01-edital-jatuarana_20250131.pdf",
+   "bytes": 568015,
+   "sha256": "1fa9752940258d1b5f46bc9e8acc29b4b2ff5e04b89446a56ce848aea5bba775",
+   "drive_id": "1HkiKx0chgLtfwojZhGx-1cUfhcVMInd7"
+  },
+  {
+   "arquivo": "jatuarana-20261230/anexo-13_minuta-contrato_jaturara_20250131.pdf",
+   "bytes": 763267,
+   "sha256": "79e0e11dc34e2547c7e6f4090696fd42049a00f2fbfa321f55ac0f6545112f9a",
+   "drive_id": "1k7I197jiDiiTdh4sMqouqh1U2qaM-ZkC"
+  },
+  {
+   "arquivo": "jatuarana-20261230/anexo-14_inventario-florestal_jatuarana_20250131.pdf",
+   "bytes": 1396370,
+   "sha256": "7aca2dc9b283fe2cddfb038a8c7174c390221cc5748b94921a6143d2c6171477",
+   "drive_id": "1E5nCTXId4IAwXhwlV7-8cEgBssA-rL9w"
+  },
+  {
+   "arquivo": "jatuarana-20261230/anexo-18-glossario-20250131.pdf",
+   "bytes": 195783,
+   "sha256": "c5515364267090b9a7dd0d64322feb0bfe6b0298e7622456b0e1c8b4dc7cad4f",
+   "drive_id": "1J40sLj_TfNaF8XsHKDTHRStDtkbUvlw1"
+  },
+  {
+   "arquivo": "jatuarana-20261230/anexo-2_caracterizacao-das-umfs_20250131.pdf",
+   "bytes": 2480871,
+   "sha256": "27cfb4e27c5b30dc7664059f861b4a3d017fdae948ffc89438f5f036583fbd5b",
+   "drive_id": "1VxNYEFHFgHJ0jBonWtwXdLxybnoB8wyE"
+  },
+  {
+   "arquivo": "jatuarana-20261230/anexo-3_contextualizacao-ambiental_20250131.pdf",
+   "bytes": 3254140,
+   "sha256": "b558672c53f5dec55ce8c20c4dfe64a8f022e0b934f16700ce9c5b88bc890366",
+   "drive_id": "1oD9kmC_kXc3g9rAdYnjqzkOcQAh5Jnax"
+  },
+  {
+   "arquivo": "jatuarana-20261230/anexo-6_produtos-passiveis-de-exploracao_20250131.pdf",
+   "bytes": 145688,
+   "sha256": "682253e9e366f8bc0d9ad020d3ed0b9804d26aa3142397dff2987b7953e28203",
+   "drive_id": "1aCR8ZBH1oPNgVTy2ho_gVmMuwluh-48G"
+  },
+  {
+   "arquivo": "jatuarana-20261230/edital_concessao_flona_jatuarana_alterado-em_05_05_2025.pdf",
+   "bytes": 563906,
+   "sha256": "4c16a33d59d1e64bf1b44d85ff40e358b7784f2ed0e0392f9707a17f50339d1b",
+   "drive_id": "14juY2-sTeQk9Y-M1ZNMpsNKEgkcIQIIV"
+  },
+  {
+   "arquivo": "pndbio-20261230/a1.pdf",
+   "bytes": 200989,
+   "sha256": "a9c23e2fe64d80d07bf973ae88b698360863908bd811b4e037f7aac591355026",
+   "drive_id": "1VY7_b4oahExoeKRq_htZQlv3ZcAC13c8"
+  },
+  {
+   "arquivo": "pndbio-20261230/anexo-ii-resolucao-cnbio-no-8-snicbio-2247550.pdf",
+   "bytes": 187919,
+   "sha256": "79ca66687d1ca5607cd78e82e98e5dff85685bf5879421fb480d3f23a9a627aa",
+   "drive_id": "1gPWvNS1uWBiWoCeqYTTfY-Qmnx_qM68v"
+  },
+  {
+   "arquivo": "pndbio-20261230/anexo-v-capitulo_8___a_bioeconomia_e_o_sncti_final_editado.pdf",
+   "bytes": 376295,
+   "sha256": "87eba653cdfaa506a1232882d750296b13a70977416d9b86da8d8a4b987aff7c",
+   "drive_id": "1pDwnmFleqW4H-sxdVlNXYuDbzR8j_SuK"
+  },
+  {
+   "arquivo": "pndbio-20261230/completa-resolucao-cnbio-no-7-de-07-de-novembro-de-2025.pdf",
+   "bytes": 854645,
+   "sha256": "202266f8e61b1c531cd92f70a1d27b41c2941992bc53e8c713a792a78749d986",
+   "drive_id": "14E3d0MUAp4dp8Uih4UVeLOHMR3cgPy2z"
+  },
+  {
+   "arquivo": "pndbio-20261230/plano.pdf",
+   "bytes": 6683005,
+   "sha256": "2e3de04e533ab20470586fa43bef2d3a393ab0c83df7a89f23322a2a1e9f84f6",
+   "drive_id": "1ByanUcCqdqwcefQhkLF8PmDOgGv4aYhB"
+  },
+  {
+   "arquivo": "pndbio-20261230/resolucao-cnbio-no-10-de-18-de-junho-de-2026.pdf",
+   "bytes": 100609,
+   "sha256": "333ae24a1d4401da7a103c977446ec9a57cb686be87e1a76fa91cf9db2cbcc23",
+   "drive_id": "1wvasz_f1z-5E_J0n6KJtC_SLIE3xdrDt"
+  },
+  {
+   "arquivo": "pndbio-20261230/resolucao-cnbio-no-8-_anexo-iii_financiamento-pndbio.pdf",
+   "bytes": 4112771,
+   "sha256": "83649faa4840fb716e460d323fe7fd7de52ace5ad6cd7b6190dbddf639b8826b",
+   "drive_id": "1fCG_OTOKx6QcV5T2DdY5UKHgOHP9BDmN"
+  },
+  {
+   "arquivo": "pndbio-20261230/resolucao-cnbio-no-8-de-5-de-marco-de-2026x.pdf",
+   "bytes": 149259,
+   "sha256": "38554d132353a9b9ac8f68817d8304b57b4c61f1aad32b92f7678affcc69aec5",
+   "drive_id": "1BfTA1Gayl3vxyUw4V8JY-2JdCYzxBT98"
+  },
+  {
+   "arquivo": "pndbio-20261230/resolucao-cnbio-no-8_anexo-iv_-impactos-esperados-do-pndbio-ate-2035.pdf",
+   "bytes": 2169970,
+   "sha256": "c17adde679899119a1cf6f5c06854c04819528abf07b177ea2d8b206c4ac07e8",
+   "drive_id": "1OxgthqkpwZh62gFyGeFDYSms53bI0bZa"
+  },
+  {
+   "arquivo": "pndbio-20261230/resolucao-cnbio-no-9-de-18-de-junho-de-2026.pdf",
+   "bytes": 885329,
+   "sha256": "efd3e4d586bde08e66856ac44f193180a27364f49f5ab33affc9285cb7fd93e3",
+   "drive_id": "1HdzssyVlXjUMNvsZ_OA4Jr85eE4xYmrJ"
+  },
+  {
+   "arquivo": "pndbio-20261230/resumo.pdf",
+   "bytes": 11513681,
+   "sha256": "3a3fac36cb78db786c74b2d19aa94b038b81f5a52b8b872114373d89b052912b",
+   "drive_id": "1veUWQNtheMWLZuso4FRgg7Zc4F2cVUWW"
+  }
+ ]
+}

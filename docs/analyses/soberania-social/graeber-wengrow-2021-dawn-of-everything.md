@@ -18,7 +18,7 @@ status_licenca: NAO_AUTORIZADA
 regime_de_custodia: pagina-de-original
 regime_probatorio: "exemplar PDF ode_B.pdf (712 p.) com paginação impressa; offset -16 entre o marcador do extrato e a página impressa, conferido em três capítulos"
 regime_de_uso: "análise interna; nenhum derivado em docs/ público"
-data_revisao: 2026-12-04
+data_revisao: 2026-12-30
 responsavel_curadoria: Fabio Takwara
 natureza: componente-teorico
 ---
@@ -68,9 +68,8 @@ como ausência de desenvolvimento.
 **Cap. 6 — Jardins de Adonis (p. 226).** O surgimento da agricultura como experimento social
 deliberado, e não como queda necessária; as primeiras cidades mostram planejamento sem realeza.
 
-**Cap. 7 — A ecologia da liberdade (p. 265).** Como horizontes de fuga — a possibilidade de sair —
-limitam o poder dos que governam. É o conceito operacional do livro: poder que precisa de
-fronteira fechada para se tornar tirania.
+**Cap. 7 — A ecologia da liberdade (PDF p. 265).** A dispersão e a adoção seletiva da agricultura no
+Neolítico, da Europa Central à Oceania. (Descrição corrigida em 30/12/2026: ver §9.)
 
 **Cap. 8 — Cidades imaginárias (p. 292).** Urbanismo sem Estado: cidades neolíticas com
 infraestrutura, praça e decisão coletiva, sem palácio nem exército permanente.
@@ -90,8 +89,8 @@ determinista, com atenção à escolha política.
 
 ## 3. Conceitos operacionais
 
-- **Horizonte de fuga** (cap. 7): a possibilidade de sair — para outra terra, outro grupo — é o
-  que limita o poder de quem governa. Poder sobre pessoas exige fechar essa saída.
+- **Três liberdades básicas** (pp. 362, 426 e 503 impressas): ir embora, desobedecer e criar ou
+  transformar relações sociais. Substitui o rótulo «horizonte de fuga», que não é dos autores (§9).
 - **Sazonalidade da hierarquia** (cap. 3): o mesmo grupo pode alternar arranjos conforme a
   estação; hierarquia não é propriedade cultural fixa.
 - **Três dimensões do Estado** (cap. 10): soberania, burocracia e política carismática não são a
@@ -159,3 +158,11 @@ completo em `PROVA_CITACOES_ODE.json`.
 **Componente teórico.** Entra no arcabouço e dele se derivam conceitos operacionais nomeados
 acima. É citável para sustentar afirmação de quadro, com âncora — e sob a restrição de licença do
 §5, que impede uso público.
+
+## 9. Correção de 30/12/2026
+
+Conferência no exemplar custodiado (`arquivo_sha256` do cabeçalho), por busca textual em todo o PDF e leitura das páginas indicadas:
+
+- **«Horizonte de fuga» não é conceito do livro.** As ocorrências de *horizon* que foram lidas têm outro sentido (na p. 265 impressa, o «Lapita horizon» arqueológico). O que os autores formulam são três liberdades: «(1) the freedom to move away or relocate from one's surroundings; (2) the freedom to ignore or disobey commands issued by others; and (3) the freedom to shape entirely new social realities» (p. 503).
+- **As páginas do §2 são do arquivo PDF, não impressas.** A página impressa é a do PDF menos 16: o capítulo 2, por exemplo, abre na PDF p. 43, impressa 27.
+- **Páginas impressas conferidas para citação:** crítica indígena, pp. 5 e 31; narrativa do progresso «invented largely for the purpose of neutralizing the threat of indigenous critique», p. 32; atores políticos conscientes, p. 86; hierarquias montadas e desmontadas, p. 115; soberania e burocracia como princípios do Estado moderno, p. 366; origens históricas separadas, p. 367; liberdade de ir embora diante dos impérios, p. 446; três liberdades, p. 503.
