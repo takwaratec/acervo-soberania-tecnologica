@@ -1,42 +1,45 @@
 ---
 tipo_documental: sintese-critica
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
+estado_anterior: em-revisao-documental
+data_homologacao: 2026-12-30
+homologado_por: "Fabio Takwara (ato soberano expresso em 2026-12-30: dispensa de novo parecer externo e delegação da conferência final)"
 homologacao_automatica: false
 editoria: "A Política"
-vinheta: "Anexo · Frente Parlamentar do Bambu"
+vinheta: "Frente Parlamentar do Bambu"
 autoria_publica: Fabio Takwara
-titulo: "Frente Parlamentar do Bambu: composição partidária, reeleição para 2027 e regras de participação"
-subtitulo: "Raio-X documental da Frente Parlamentar Mista em Apoio ao Bambu (ID 54497) na 57ª Legislatura, renovação eleitoral para a 58ª Legislatura e limites legais para a sociedade civil"
+titulo: "Frente Parlamentar do Bambu: quem a compõe até o início de 2027 e quem foi reeleito"
+subtitulo: "Os 199 deputados da legislatura 2023–2027, os 104 reeleitos em outubro de 2026 e as regras de participação da sociedade civil"
 gaveta: regulamentacao-lei-bambu
 frente: BAMBU-POLITICA
 ano: 2026
-versao: 1
-data_revisao: 2026-12-29
+versao: 2
+data_revisao: 2026-12-30
 responsavel_curadoria: Fabio Takwara
-escopo: "levantamento documental da Frente Parlamentar Mista em Apoio ao Bambu (ID 54497) a partir da API de Dados Abertos da Câmara dos Deputados, do REQ 1542/2023 (Ata de Fundação, Estatuto, Conferência de Assinaturas e Despacho de Registro), do Ato da Mesa nº 69/2005 e do cruzamento com os 513 deputados federais eleitos em 4 de outubro de 2026 para a 58ª Legislatura (2027–2031)"
+escopo: "levantamento documental da Frente Parlamentar Mista em Apoio ao Bambu (ID 54497) a partir da API de Dados Abertos da Câmara dos Deputados, do REQ 1542/2023 (Ata de Fundação, Estatuto, Conferência de Assinaturas e Despacho de Registro), do Ato da Mesa nº 69/2005 e do cruzamento com a base oficial de candidaturas e resultados do Tribunal Superior Eleitoral para as eleições de 2026"
 registro_custodia: "docs/analyses/regulamentacao-lei-bambu/CUSTODIA_FRENTE_PARLAMENTAR_BAMBU_20261229.json"
-declaracao_ia: "produção assistida por inteligência artificial sob curadoria de Fabio Takwara, com coleta direta na API de Dados Abertos da Câmara dos Deputados, leitura do PDF oficial do Estatuto (REQ 1542/2023) e conferência nominal do cruzamento eleitoral de 2026; sujeito a revisão e homologação humana"
+declaracao_ia: "produção assistida por inteligência artificial sob curadoria de Fabio Takwara, com coleta direta na API de Dados Abertos da Câmara dos Deputados, leitura do PDF oficial do Estatuto (REQ 1542/2023) e cruzamento por nome civil e data de nascimento com a base do TSE; revisão e homologação humanas"
 ---
 
-# Frente Parlamentar do Bambu: composição partidária, reeleição para 2027 e regras de participação
+# Frente Parlamentar do Bambu: quem a compõe até o início de 2027 e quem foi reeleito
 
-*A Política · Anexo documental* — por **Fabio Takwara**.
+*A Política* — por **Fabio Takwara**.
 
-Este anexo complementa o estado da arte sobre a regulamentação da Lei do Bambu com o levantamento documental da **Frente Parlamentar Mista em Apoio ao Bambu — Frente do Bambu** (registro `54497` na Câmara dos Deputados). Reunimos aqui a composição partidária verificada de seus 199 deputados federais na 57ª Legislatura (2023–2027), o balanço nominal de quantos se reelegeram para a 58ª Legislatura (2027–2031), as competências e ritos fixados em seu Estatuto e os limites jurídicos que regem recursos públicos, missões e participação da sociedade civil.
+A **Frente Parlamentar Mista em Apoio ao Bambu**, a Frente do Bambu, reúne 199 deputados federais na legislatura que termina em 31 de janeiro de 2027. Nas eleições de outubro de 2026, **104 deles foram reeleitos para a Câmara**. Outros oito foram eleitos senadores e dois, governadores. Este texto traz a lista nominal, por partido e estado, e explica o que a Frente pode fazer, como se participa dela e por que precisará ser registrada de novo em 2027.
 
 ## 1. Identificação institucional e vigência
 
 A Frente Parlamentar Mista em Apoio ao Bambu foi fundada em 3 de maio de 2023, no gabinete 872 do Anexo III da Câmara dos Deputados, sob a liderança do deputado federal **Giovani Cherini (PL-RS)**, eleito presidente da Frente. O estatuto foi assinado em 11 de maio de 2023 e o **Requerimento nº 1542/2023** foi protocolado em 16 de maio de 2023 com base no artigo 15, incisos I e VIII, do Regimento Interno da Câmara dos Deputados e no **Ato da Mesa nº 69, de 10 de novembro de 2005**. Após a conferência de assinaturas pela Secretaria-Geral da Mesa, o presidente da Câmara, Arthur Lira, determinou o registro e a publicação em 15 de junho de 2023.
 
-Embora o artigo 1º do Estatuto declare que a Frente funcionará por tempo indeterminado, o próprio artigo 6º limita o mandato da Coordenação Colegiada ao término da legislatura em curso (31 de janeiro de 2027). Pelo Ato da Mesa nº 69/2005, o registro formal de toda frente parlamentar encerra-se ao final da legislatura. Para continuar ativa na 58ª Legislatura (2027–2031), a Frente precisará protocolar novo requerimento com apoio de ao menos um terço dos membros do Poder Legislativo federal.
+Embora o artigo 1º do Estatuto declare que a Frente funcionará por tempo indeterminado, o próprio artigo 6º limita o mandato da Coordenação Colegiada ao término da legislatura em curso (31 de janeiro de 2027). A Câmara informa que o registro de toda frente parlamentar é extinto ao final da legislatura e que novos pedidos podem ser apresentados na seguinte. O Ato da Mesa nº 69/2005 exige a adesão de pelo menos um terço dos membros do Poder Legislativo federal, o que equivale a **198 dos 594 parlamentares**. Os 104 deputados reeleitos e os oito membros eleitos senadores somam 112: mesmo que todos voltem a aderir, ainda serão necessárias outras 86 assinaturas.
 
-Por se tratar de frente mista, o histórico administrativo da Câmara registra também a adesão de **cinco senadores** ao longo da legislatura: três confirmados na fundação em maio de 2023 (**Carlos Portinho**, **Jayme Campos** e **Paulo Paim**), um incluído em novembro de 2023 e outro em fevereiro de 2026, além de uma inclusão adicional de deputado confirmada em março de 2026. O cadastro eletrônico aberto de membros da Câmara publica exclusivamente os **199 deputados federais**.
+Por se tratar de frente mista, o histórico administrativo da Câmara registra também a adesão de **cinco senadores** ao longo da legislatura: três confirmados em maio de 2023 (**Carlos Portinho**, **Jayme Campos** e **Paulo Paim**), um incluído em novembro de 2023 e outro em fevereiro de 2026, além de uma inclusão adicional de deputado confirmada em março de 2026. O cadastro eletrônico aberto de membros da Câmara publica exclusivamente os **199 deputados federais**.
 
 ## 2. Composição partidária na 57ª Legislatura (199 deputados)
 
-Na verificação realizada em 29 de dezembro de 2026 diretamente na API de Dados Abertos da Câmara dos Deputados, a Frente soma exatamente **199 deputados federais** (199 identificadores únicos, sem duplicidades). A filiação partidária registrada na lista da Frente coincide integralmente com o cadastro atual da 57ª Legislatura, distribuindo-se por **18 partidos políticos** e **um parlamentar sem partido**.
+Na consulta de 30 de dezembro de 2026 aos dados abertos da Câmara, a Frente soma **199 deputados federais**. O partido indicado é o do cadastro atual da Câmara, que pode ser diferente do partido em que o deputado estava quando assinou a adesão, em 2023. Os membros distribuem-se por **18 partidos políticos** e **um parlamentar sem partido**.
 
-A composição revela forte concentração em legendas de direita e centro-direita: o **PL** reúne sozinho **61 membros (30,65%)**, e os cinco maiores partidos da Frente (**PL, UNIÃO, REPUBLICANOS, PP e PSD**) concentram **129 dos 199 deputados (64,82%)**. No campo de centro-esquerda e esquerda, **PT (14), PSB (8), PDT (6), PV (3), PCdoB (1) e PSOL (1)** somam **33 parlamentares (16,58%)**.
+A composição é ampla, mas concentrada: o **PL** reúne sozinho **61 membros (30,65%)**, e os cinco maiores partidos da Frente (**PL, UNIÃO, REPUBLICANOS, PP e PSD**) concentram **129 dos 199 deputados (64,82%)**. No campo de centro-esquerda e esquerda, **PT (14), PSB (8), PDT (6), PV (3), PCdoB (1) e PSOL (1)** somam **33 parlamentares (16,58%)**.
 
 | Partido | Membros na Frente | Participação (%) |
 |---|---:|---:|
@@ -83,13 +86,21 @@ A composição revela forte concentração em legendas de direita e centro-direi
 - **PSOL (1):** Sâmia Bomfim (SP).
 - **S.PART. (1):** Chiquinho Brazão (RJ).
 
-*Nota de cadastro:* a relação da Câmara conserva os 199 deputados que integraram a Frente na 57ª Legislatura, inclusive parlamentares que posteriormente se licenciaram, assumiram prefeituras em 2024, perderam o mandato ou faleceram.
+*Nota:* a relação da Câmara conserva os 199 deputados que integraram a Frente na 57ª Legislatura, inclusive suplentes que deixaram o exercício e parlamentares que assumiram prefeituras, deixaram o mandato ou faleceram.
 
-## 3. Renovação eleitoral: quantos foram reeleitos para 2027
+## 3. As eleições de 2026: os reeleitos para o mandato que começa em 2027
 
-Nas eleições gerais de 4 de outubro de 2026, **104 dos 199 deputados da Frente (52,26%)** foram reeleitos para a 58ª Legislatura da Câmara dos Deputados (2027–2031). Os outros **95 membros (47,74%)** não integram a lista dos 513 deputados federais eleitos para 2027 — seja por não terem obtido vaga, por terem disputado outros cargos (Senado ou governos estaduais), por terem assumido mandatos municipais em 2024, por não terem concorrido, por perda de mandato ou por falecimento.
+Nas eleições de 4 de outubro de 2026, **104 dos 199 deputados da Frente (52,26%)** foram reeleitos para a Câmara. O novo mandato começa em 1º de fevereiro de 2027 e vai até 31 de janeiro de 2031. O coordenador da Frente, **Giovani Cherini (PL-RS)**, está entre os reeleitos.
 
-O coordenador da Frente, **Giovani Cherini (PL-RS)**, foi reeleito. Todos os 104 parlamentares reeleitos conquistaram o novo mandato pelas mesmas siglas que constam no cadastro atual da 57ª Legislatura, observadas as federações partidárias de 2026.
+Os outros 95 tiveram destinos diferentes:
+
+- **Oito foram eleitos senadores:** Bia Kicis (PL-DF), Domingos Sávio (PL-MG), Dr. Fernando Máximo (PL-RO), Evair Vieira de Melo (REPUBLICANOS-ES), José Medeiros (PL-MT), Júlio Cesar (PSD-PI), Marcel van Hattem (NOVO-RS) e Nicoletti (PL-RR).
+- **Dois foram eleitos governadores:** Vicentinho Júnior (PSDB-TO) e Zucco (PL-RS).
+- **Um foi eleito primeiro suplente de senador:** Júnior Mano (PSB-CE).
+- **Sessenta e seis** tiveram candidatura registrada em 2026 e não constam como eleitos, entre eles os que ficaram como suplentes de deputado federal.
+- **Dezoito** não aparecem na base de candidaturas de 2026.
+
+A tabela agrupa os reeleitos pelo partido do cadastro atual da Câmara. Em um caso ele difere da legenda da eleição: **Marreca Filho (MA)** consta como PODE no cadastro e foi eleito pelo PRD.
 
 | Partido | Reeleitos para 2027 | Membros na Frente (57ª) | Taxa de reeleição |
 |---|---:|---:|---:|
@@ -123,7 +134,7 @@ O coordenador da Frente, **Giovani Cherini (PL-RS)**, foi reeleito. Todos os 104
 - **UNIÃO (7/20):** Coronel Ulysses (AC), Defensor Stélio Dener (RR), Delegado Marcelo Freitas (MG), Fausto Jr. (AM), Luiz Carlos Busato (RS), Pedro Lucas Fernandes (MA), Yandra Moura (SE).
 - **PSD (6/15):** Célio Studart (CE), Daniel Agrobom (GO), Fernanda Pessoa (CE), Lucas Redecker (RS), Paulo Alexandre Barbosa (SP), Raimundo Santos (PA).
 - **PT (6/14):** Camila Jara (MS), Carlos Veras (PE), Leonardo Monteiro (MG), Lindbergh Farias (RJ), Maria do Rosário (RS), Padre João (MG).
-- **PODE (5/9):** Felipe Becari (SP), Felipe Francischini (PR), Marreca Filho (MA), Renata Abreu (SP), Rodrigo Gambale (SP).
+- **PODE (5/9):** Felipe Becari (SP), Felipe Francischini (PR), Marreca Filho (MA; eleito pelo PRD), Renata Abreu (SP), Rodrigo Gambale (SP).
 - **PSB (3/8):** Andreia Siqueira (PA), Felipe Carreras (PE), Idilvan Alencar (CE).
 - **PSDB (3/6):** Juninho do Pneu (RJ), Luciano Vieira (RJ), Marcelo Queiroz (RJ).
 - **PDT (1/6):** Félix Mendonça Júnior (BA).
@@ -131,52 +142,52 @@ O coordenador da Frente, **Giovani Cherini (PL-RS)**, foi reeleito. Todos os 104
 - **SOLIDARIEDADE (1/3):** Aureo Ribeiro (RJ).
 - **PCdoB (1/1):** Márcio Jerry (MA).
 - **PSOL (1/1):** Sâmia Bomfim (SP).
-- **NOVO (0/2), AVANTE (0/1), PRD (0/1) e S.PART. (0/1):** nenhum reeleito para a Câmara.
+- **NOVO (0/2), AVANTE (0/1), PRD (0/1) e S.PART. (0/1):** nenhum membro reeleito para a Câmara.
 
-*Nota metodológica:* como a API de Dados Abertos da Câmara ainda não havia publicado o endpoint da 58ª Legislatura em 29 de dezembro de 2026, o cruzamento comparou os 199 registros oficiais de `frentes/54497/membros` com a consolidação completa dos 513 deputados eleitos em 4 de outubro de 2026. Foram conferidas manualmente treze variações de nome de urna (como *Roberto Duarte* / *Roberto Duarte Jr.*, *Pezenti* / *Rafael Pezenti* e *Delegado Paulo Bilynskyj* / *Del. Paulo Bilynskyj*) e descartados homônimos ou familiares eleitos (*Eduardo Bolsonaro* ≠ *Renato Bolsonaro*; *Washington Quaquá* ≠ *Diego Quaqua*; *Júnior Mano* ≠ *Giordanna Mano*; *José Rocha* ≠ *Manuel Rocha*).
+*Como a lista foi feita:* cada um dos 199 membros foi procurado, por nome civil e data de nascimento, na base de candidaturas do Tribunal Superior Eleitoral gerada em 30 de dezembro de 2026, que já traz a situação final de cada candidato. Foram contados como reeleitos os que aparecem como eleitos para deputado federal. A diplomação e a posse podem alterar a composição efetiva da Câmara, por renúncia, licença ou decisão judicial.
 
 ## 4. Rito de participação, estrutura e competências
 
-O Estatuto da Frente do Bambu (assinado em 11 de maio de 2023) estabelece uma governança em três instâncias (artigos 3º e 4º):
+O Estatuto da Frente do Bambu, de 11 de maio de 2023, prevê três instâncias (artigo 4º):
 
 1. **Assembleia-Geral:** integrada pelos parlamentares filiados à Frente.
-2. **Conselho Executivo:** composto por um Presidente (obrigatoriamente Deputado Federal, responsável perante a Mesa da Câmara por todas as informações prestadas), um Vice-Presidente e um Secretário.
-3. **Conselho Consultivo:** integrado por membros da sociedade civil representantes das doze áreas elencadas no parágrafo único do artigo 1º (*agricultura, construção civil, indústria da moda, arte, gastronomia, saúde, artesanato, móveis, decoração, paisagismo, produção de papel e bioenergia*), com teto de **até dois integrantes por área de atuação**.
+2. **Conselho Executivo:** composto por um Presidente (deputado federal, responsável pelas informações prestadas à Mesa da Câmara), um Vice-Presidente e um Secretário.
+3. **Conselho Consultivo:** integrado por representantes da sociedade civil nas doze áreas elencadas no parágrafo único do artigo 1º (*agricultura, construção civil, indústria da moda, arte, gastronomia, saúde, artesanato, móveis, decoração, paisagismo, produção de papel e bioenergia*), com teto de **até dois integrantes por área de atuação**.
 
 Para ingressar na Frente, representantes de entidades da sociedade civil precisam solicitar inscrição e ter o pedido homologado pela maioria do Conselho Executivo (artigo 3º e artigo 5º, alínea *g*). O Conselho Consultivo pode participar dos debates e apresentar iniciativas e propostas, mas a deliberação formal cabe à Coordenação Colegiada (artigo 4º, § 4º). Qualquer membro pode submeter demandas, observações e propostas de atividades à Coordenação Colegiada a qualquer momento (artigo 4º, § 5º).
 
 Entre as finalidades estatutárias (artigo 2º) figuram o acompanhamento e a proposição de matérias legislativas sobre o bambu, a atuação pela regulamentação da **Lei nº 12.484/2011 (Política Nacional de Incentivo ao Manejo Sustentado e ao Cultivo do Bambu)**, a realização de seminários e encontros, o diálogo com universidades, centros de pesquisa e entidades representativas, o estímulo à criação de frentes estaduais nas Assembleias Legislativas e o apoio a cadeias produtivas e recuperação de áreas degradadas. Ao Conselho Executivo (artigo 5º) compete representar a Frente perante entidades públicas e privadas, convocar reuniões, planejar atividades, **constituir e organizar delegações**, examinar estudos e pareceres, propor alterações estatutárias, homologar novos membros e resolver casos omissos.
 
-Como registro de fidelidade documental, observa-se que o texto protocolado do Estatuto (p. 4 do PDF oficial) apresenta um resquício redacional de outra frente do mesmo coordenador no inciso II do artigo 2º (*"inclusão de Terapias Integrativas nos Programas de Saúde Públicos e Privados"*), ao passo que a Ata de Fundação (p. 2) traz no mesmo inciso o texto voltado ao bambu na agricultura, construção civil, merenda escolar, agricultura familiar e preços mínimos da Conab.
+Há uma discrepância nos documentos. O Estatuto protocolado (p. 4) traz, no inciso II do artigo 2º, um texto alheio ao bambu (*"inclusão de Terapias Integrativas nos Programas de Saúde Públicos e Privados"*). Na Ata de Fundação (p. 2), o mesmo inciso trata da inclusão do bambu nas áreas agrícolas e florestais, na construção civil, na merenda escolar, na agricultura familiar e nos preços mínimos da Conab. O novo registro, em 2027, é a ocasião para corrigir o Estatuto.
 
-Do ponto de vista regimental, uma frente parlamentar **não possui poder legislativo deliberativo próprio**: ela não vota projetos de lei nem emite pareceres regimentais vinculantes como uma Comissão Permanente. Sua eficácia depende da articulação política e das iniciativas protocoladas pelos mandatos individuais que a compõem.
+Uma frente parlamentar **não vota projetos de lei nem emite parecer**, como faz uma comissão permanente. Sua força está na articulação política e nas iniciativas apresentadas pelos mandatos que a compõem.
 
 ## 5. Reuniões, missões, recursos públicos e custos da sociedade civil
 
 As reuniões da Frente são convocadas pelo Presidente (artigo 4º, § 3º) ou pelo Conselho Executivo (artigo 5º, alínea *b*), sem periodicidade mínima nem quórum formal definidos no Estatuto. Da mesma forma, o texto prevê que o Conselho Executivo pode constituir delegações, mas não define rito próprio de aprovação nem dotação financeira para missões.
 
-O enquadramento orçamentário e administrativo é ditado pelo **Ato da Mesa nº 69/2005** da Câmara dos Deputados:
+O **Ato da Mesa nº 69/2005**, que criou o registro das frentes, define o que elas podem pedir à Câmara:
 
-- **Ausência de orçamento próprio:** o registro de uma frente parlamentar não cria pessoa jurídica (CNPJ), não gera dotação orçamentária, não autoriza contratação de servidores pagos pela Casa e não institui verba de gabinete específica nem fundo de viagens.
-- **Espaço físico sem ônus:** a Frente registrada pode requerer salas de comissões e auditórios da Câmara para reuniões e eventos, desde que sem prejuízo aos trabalhos legislativos regulares e sem ônus para a instituição.
-- **Entidades externas (artigo 7º do Estatuto):** o Estatuto faculta à Frente criar, manter ou participar de entidades e instituições com finalidades afins, ouvida a Coordenação Colegiada — mecanismo usualmente empregado por frentes parlamentares que se apoiam em institutos ou associações privadas mantidas com recursos externos, fora do orçamento da Câmara.
+- **Espaço físico:** a frente registrada pode requerer o uso de espaço da Câmara para reuniões. O pedido é decidido pela Mesa e só pode ser atendido se não interferir nos trabalhos da Casa nem implicar **contratação de pessoal ou fornecimento de passagens aéreas** (artigo 4º).
+- **Divulgação:** as atividades são divulgadas pela TV Câmara, pela Rádio Câmara, pelo Jornal da Câmara e pela página da Câmara na internet (artigo 5º).
+- **Orçamento:** o Ato não prevê verba para as frentes. A justificação diz que a intenção foi limitar ao máximo o uso de recursos públicos para atendê-las.
 
-No tocante aos **membros da sociedade civil**, as regras são inequívocas:
+O Estatuto permite ainda que a Frente crie, mantenha ou participe de entidades com finalidades iguais ou similares, ouvida a Coordenação Colegiada (artigo 7º).
 
-- **Soldo ou remuneração:** **não existe.** A participação no Conselho Consultivo ou em grupos de trabalho da Frente é estritamente voluntária e honorífica, sem soldo, jeton, pró-labore ou vínculo funcional com o Congresso Nacional.
-- **Ajuda de custo, passagens e diárias:** **não há custeio público pela Frente.** Quando solicitados ou convidados a comparecer a reuniões, seminários ou encontros promovidos pela Frente Parlamentar em Brasília, representantes da sociedade civil participam **sem ônus para a Câmara dos Deputados**. Despesas de deslocamento, hospedagem e alimentação correm por conta do próprio participante, da entidade, universidade ou instituição que representa, ou de eventual apoio privado externo. A Cota para o Exercício da Atividade Parlamentar (CEAP) vincula-se ao mandato individual do deputado e não serve como ajuda de custo a membros externos da Frente.
-- **Distinção quanto às Comissões da Câmara:** a única hipótese regular de custeio de passagem aérea pela Câmara para um convidado externo da sociedade civil ocorre fora da Frente, quando o expositor é convidado formalmente para **audiência pública de uma Comissão Permanente ou Temporária**, mediante requerimento aprovado e autorização da Presidência da Casa.
+Para quem participa pela **sociedade civil**, isso significa que não há, no Estatuto nem no Ato da Mesa, previsão de remuneração, diária, passagem ou ajuda de custo. Quem quiser integrar o Conselho Consultivo ou comparecer a uma reunião em Brasília deve contar com recursos próprios ou da entidade que representa.
 
-## 6. Fontes custodiadas e referências
+## 6. Fontes
 
-Os documentos primários e o cruzamento nominal que sustentam este anexo estão custodiados no acervo documental da frente `BAMBU-POLITICA`, com selos de integridade registrados em `CUSTODIA_FRENTE_PARLAMENTAR_BAMBU_20261229.json`:
+CÂMARA DOS DEPUTADOS. **Ato da Mesa nº 69, de 10 de novembro de 2005**. Cria o registro de Frentes Parlamentares na Câmara dos Deputados. Disponível em: <https://www2.camara.leg.br/legin/int/atomes/2005/atodamesa-69-10-novembro-2005-539350-publicacaooriginal-37793-cd-mesa.html>. Acesso em: 30 dez. 2026.
 
-| ID | Fonte | Origem oficial / tipo | SHA-256 (primeiros 16 hex) |
-|---|---|---|---|
-| `FPB-F01` | REQ 1542/2023, Ata de Fundação (03/05/2023), Estatuto (11/05/2023), Conferência de Assinaturas (16/06/2023) e Despacho de Registro (15/06/2023) | [Câmara dos Deputados — `54497-integra.pdf`](https://www.camara.leg.br/internet/deputado/Frente_Parlamentar/54497-integra.pdf) (fonte primária oficial) | `3ae4f295a5054621` |
-| `FPB-F02` | Metadados e histórico de tramitação da Frente 54497 (coleta em 29/12/2026) | [API de Dados Abertos da Câmara — `/frentes/54497`](https://dadosabertos.camara.leg.br/api/v2/frentes/54497) (fonte primária oficial) | `677e89cb2bd4ad2f` |
-| `FPB-F03` | Relação integral dos 199 deputados federais membros da Frente 54497 (coleta em 29/12/2026) | [API de Dados Abertos da Câmara — `/frentes/54497/membros`](https://dadosabertos.camara.leg.br/api/v2/frentes/54497/membros) (fonte primária oficial) | `99776af2fc88e5ee` |
-| `FPB-F05` | Consolidação dos 513 deputados federais eleitos para a 58ª Legislatura (04/10/2026) | [Lista da 58ª Legislatura](https://pt.wikipedia.org/wiki/Lista_de_deputados_federais_do_Brasil_da_58.%C2%AA_legislatura) (consolidação secundária conferida) | `aa85892608f26bf6` |
-| `FPB-F06` | Cruzamento nominal reprodutível (199 membros × 513 eleitos = 104 reeleitos) | Derivado analítico custodiado (`cruzamento_reeleitos_2027.json`) | `f8c5c7939f787d7f` |
+CÂMARA DOS DEPUTADOS. **Frente Parlamentar Mista em Apoio ao Bambu — Frente do Bambu**: dados e histórico do registro 54497. Dados Abertos. Disponível em: <https://dadosabertos.camara.leg.br/api/v2/frentes/54497>. Acesso em: 30 dez. 2026.
 
-Norma geral citada no requerimento de registro (`FPB-F01`, p. 1): **Câmara dos Deputados, Ato da Mesa nº 69, de 10 de novembro de 2005**, e **Regimento Interno da Câmara dos Deputados** (art. 15, I e VIII).
+CÂMARA DOS DEPUTADOS. **Frente Parlamentar Mista em Apoio ao Bambu — Frente do Bambu**: relação de membros. Dados Abertos. Disponível em: <https://dadosabertos.camara.leg.br/api/v2/frentes/54497/membros>. Acesso em: 30 dez. 2026.
+
+CÂMARA DOS DEPUTADOS. **Frentes e grupos parlamentares**. Disponível em: <https://www2.camara.leg.br/deputados/frentes-e-grupos-parlamentares>. Acesso em: 30 dez. 2026.
+
+CÂMARA DOS DEPUTADOS. **Requerimento nº 1542/2023**: registro da Frente Parlamentar Mista em Apoio ao Bambu, com ata de fundação, estatuto, conferência de assinaturas e despacho. Brasília, 2023. Disponível em: <https://www.camara.leg.br/internet/deputado/Frente_Parlamentar/54497-integra.pdf>. Acesso em: 29 dez. 2026.
+
+TRIBUNAL SUPERIOR ELEITORAL. **Candidatos — 2026**: base de candidaturas e situação de totalização. Portal de Dados Abertos do TSE, arquivo gerado em 30 dez. 2026. Disponível em: <https://cdn.tse.jus.br/estatistica/sead/odsele/consulta_cand/consulta_cand_2026.zip>. Acesso em: 30 dez. 2026.
+
+Fabio Takwara.

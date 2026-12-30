@@ -3,7 +3,7 @@
   "subproduto": "Anexo — Frente Parlamentar Mista em Apoio ao Bambu (ID 54497)",
   "data_custodia_utc": "2026-12-30T00:46:36Z",
   "responsavel_curadoria": "Fabio Takwara",
-  "total_artefatos": 5,
+  "total_artefatos": 7,
   "artefatos": [
     {
       "id": "FPB-F01",
@@ -53,6 +53,23 @@
       "arquivo": "cruzamento_reeleitos_2027.json",
       "bytes": 19217,
       "sha256": "f8c5c7939f787d7ff0b926dbe346036b58c765697d01957013524addb453f852"
+    },
+    {
+      "id": "FPB-F07",
+      "titulo": "TSE — candidatos 2026 com situação de totalização (gerado em 30/12/2026)",
+      "tipo": "fonte-primaria-oficial",
+      "arquivo": "consulta_cand_2026_tse_20261230.zip",
+      "bytes": 3684510,
+      "sha256": "fe7fc459564067e19bb9673a8684bf493c256fc414dcf9d12ba14fe97b72a535",
+      "url_origem": "https://cdn.tse.jus.br/estatistica/sead/odsele/consulta_cand/consulta_cand_2026.zip"
+    },
+    {
+      "id": "FPB-F08",
+      "titulo": "Cruzamento 199 membros × TSE por nome civil e data de nascimento: 104 reeleitos, os mesmos de FPB-F06",
+      "tipo": "derivado-analitico-reprodutivel",
+      "arquivo": "cruzamento_tse_20261230.json",
+      "bytes": 33970,
+      "sha256": "8641db0e283874d727d84be1744659fb2b75204549c1177788a2173a4d1f57b6"
     }
   ],
   "custodia_local_referencia": "_privado/custodia-bambu-politica-frente-20261229/"
