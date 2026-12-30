@@ -7,11 +7,11 @@ estado_documental: em-revisao-documental
 homologacao_automatica: false
 gaveta: soberania-social
 frente: SOBERANIA-SOCIAL
-versao: 3
-data_revisao: 2026-12-24
+versao: 5
+data_revisao: 2026-12-29
 responsavel_curadoria: Fabio Takwara
 assistencia_documental: "agente de IA, sujeito a revisao humana"
-escopo: "estado da arte em prosa — corpus da CPI das ONGs (Senado) com o recorte do FDD; material custodiado em 2026-12-18"
+escopo: "estado da arte em prosa — corpus da CPI das ONGs (Senado) com o recorte do FDD; custódia original (18/12/2026) e incremento documental primário (29/12/2026)"
 natureza_declarada: "relatório dos apanhados em prosa, restrito ao corpus custodiado — CPI das ONGs com o recorte do FDD; não é estado da arte de literatura nem síntese de busca sistemática"
 estrutura: "Parte I em prosa (sem tabelas) · Parte II glossário técnico · Parte III bibliografia ABNT NBR 6023"
 publico: "leitor não especialista em direito público ou contabilidade pública; servidor e parlamentar que recebe o dossiê"
@@ -100,6 +100,30 @@ Comissão, que se separe o joio do trigo" (p. 15). O
 trecho sobre interesses ocultos, tráfico e espionagem apoia-se em declaração de um general, transcrita entre
 aspas dentro do relatório (p. 97), e não em documento. Citar isso como achado medido seria transformar
 depoimento em dado.
+
+### O contraditório dentro da própria CPI: o Voto em Separado
+
+A leitura do relatório aprovado não se sustenta sem o contraponto produzido dentro da mesma comissão. O
+**Voto em Separado** apresentado pelo senador **Beto Faro (PT-PA)**, registro **SF/23974.77742-90** (**77
+páginas**), propôs a rejeição integral do relatório final (p. 77) e registrou objeções de método e de prova
+que delimitam o alcance do inquérito parlamentar.
+
+Segundo o voto vencido, o requerimento de criação (RQS 292/2023) carecia de fato determinado, sem nomear
+entidades ou convênios específicos sob suspeita, e incorreu em imprecisão técnica ao tratar ONGs e OSCIPs como
+categorias separadas (p. 4). Na condução das audiências, o documento aponta que até a **13ª audiência** não
+havia sido ouvido representante de nenhuma ONG, que representantes de entidades foram ouvidos em apenas **5 de
+30 reuniões** e que **nenhum representante de controle interno ou do Tribunal de Contas da União foi ouvido**
+(pp. 67–68).
+
+No mérito financeiro, o voto em separado registra que o BNDES disponibilizou à comissão cerca de **32 mil
+registros** — entre notas fiscais, comprovantes de pagamento e extratos — sem que a CPI realizasse auditoria
+aprofundada de convênios individuais nem examinasse a aplicação prática da Lei nº 13.019/2014 (Marco
+Regulatório das Organizações da Sociedade Civil) (pp. 69–70). Contesta ainda o pedido de indiciamento do
+presidente do ICMBio, Mauro Oliveira Pires, por ausência de materialidade para o crime de corrupção passiva
+(art. 317 do Código Penal), e critica a inclusão de temas estranhos ao requerimento de criação, como mineração
+em terras indígenas e regras de licenciamento ambiental (pp. 74–76). Para este dossiê, o cotejo entre o
+relatório aprovado e o voto em separado confirma um ponto comum a ambos: a CPI discutiu transparência e
+governança, mas não produziu auditoria conclusiva de desvio de recursos públicos.
 
 ### O quadro de transparência: doze entidades, quarenta e oito células, e o que ele não mede
 
@@ -287,13 +311,16 @@ Estas são grandezas de espécie diferente do superávit acumulado que a ata do 
 2008 e 2025): uma é destinação indicada em portarias de maio de 2026; o outro é estoque contábil acumulado —
 não se compara um com o outro, e não há demonstração de que os R$ 180,3 mi sejam parcela contábil daquele
 estoque.
-A fonte é o **RIC 1772/2026** (Câmara dos Deputados, Dep. Zé Vitor, 10/06/2026) — requerimento parlamentar de
+A fonte dos valores por fundo é o **RIC 1772/2026** (Câmara dos Deputados, Dep. Zé Vitor, 10/06/2026) — requerimento parlamentar de
 informações; a **justificação do próprio requerimento** (pp. 4–5) registra que as portarias destinaram "25% do
 superávit" de cada fundo ao Plano Nacional sobre Mudança do Clima. Não há resposta anexa no documento
 disponibilizado; não é resposta do Ministério da Fazenda nem comprovante de transferência financeira. *Nota de
-precisão:* a justificação não explicita sobre qual base incide o percentual de 25% — se superávit do exercício
-de 2025 ou acumulado —, e esse detalhe depende da Portaria 1.464/2026, ainda não obtida na íntegra; não inferir
-base sem a portaria.
+precisão:* o fundamento constitucional desse percentual consta do **art. 5º da Emenda Constitucional nº 136,
+de 9 de setembro de 2025**, que fixa expressamente a base em **até 25% do superávit financeiro das fontes de
+recursos vinculados dos fundos públicos do Poder Executivo da União, apurado ao final de cada exercício**
+(entre 2025 e 2030), com devolução gradativa a partir de **2031** (§ 1º) e regulamentação pelo Ministério da
+Fazenda (§ 2º). A íntegra das Portarias STN/MF 1.260/2026 e 1.464/2026, que trazem o detalhamento operacional
+por fundo, segue como lacuna declarada.
 
 **A precisão que protege o texto.** A Portaria 1.464/2026 não abate dívida diretamente. Destina ao
 Ministério da Fazenda (UG 170639) para **financiamento reembolsável**, com o BNDES como agente financeiro, e
@@ -328,15 +355,20 @@ para projetos.
 a distinção é essencial: (1) **contingenciamento crônico (até 2020)** — o Relatório de Gestão FDD 2014, documento
 oficial do Ministério da Justiça, diz que "o orçamento disponível equivale a 3% do que foi arrecadado pelo
 CFDD no exercício de 2014" (fólio 22, PDF p. 25); em 14 anos, de R$ 4,65 bi arrecadados, apenas **R$ 789,4 milhões** foram
-empenhados, menos de 20% (Lacerda Junior, UFPA/NAEA, 2023); (2) **EC 109/2021**, que abriu a desvinculação do
-superávit de fundos públicos para amortização de dívida (2021–2022) — e, segundo informação não verificada
-nesta investigação, sem fonte intermediária localizada no corpus, a representação contra ela foi julgada
-improcedente pelo TCU (Acórdão 4113/2023, 1ª Câmara), que teria classificado o FDD como fundo público do
-Poder Executivo; (3) **EC 127/2022**, que redirecionou o superávit dos fundos, entre 2023 e 2027, ao piso salarial da
+empenhados, menos de 20% (Eliaquim Possidônio de Lacerda Junior, UFPA/NAEA, 2023, referência em lacuna de PDF); (2) **EC 109/2021**, que abriu a desvinculação do
+superávit de fundos públicos para amortização de dívida (2021–2022) — no **Acórdão 4113/2023 da 1ª Câmara do
+TCU** (TC **007.400/2022-5**, sessão de **30/05/2023**, Ata 16/2023, rel. Min.-Subst. Augusto Sherman), o
+Tribunal registrou, com base no Inquérito Civil **1.34.001.007283/2021-18** (PR-SP) e na Nota Técnica nº
+23/2021 CGPFF/DPPDD/SENACON/MJ, que o FDD arrecadou **R$ 4.650.836.611,97** entre 2008 e 2021 e teve
+**R$ 3.198.177.688,74** utilizados após a EC 109/2021 (pp. 1 e 6), e julgou **improcedente** a representação
+do Ministério Público junto ao TCU (item 9.1, pp. 7–8), classificando o FDD como fundo público do Poder
+Executivo (art. 1º da Lei 9.008/1995) sujeito ao art. 5º da EC 109/2021; (3) **EC 127/2022**, que redirecionou o superávit dos fundos, entre 2023 e 2027, ao piso salarial da
 enfermagem; (4) **LC 211/2024**, que nomeia expressamente o FDD entre os fundos cujo superávit pode amortizar
-dívida, de 2025 a 2030; (5) **EC 136/2025**, invocada pelas portarias de maio de 2026 como fundamento da
-destinação excepcional e temporária de recursos de fundos públicos — é o instrumento constitucional que
-sustenta o ato administrativo, e ainda não foi analisada neste corpo: lacuna declarada.
+dívida, de 2025 a 2030; (5) **EC 136/2025**, de **9 de setembro de 2025**, cujo **art. 5º** autoriza que, de
+2025 a 2030, até **25%** do superávit financeiro apurado ao final de cada exercício em fundos públicos do Poder
+Executivo federal seja destinado a projetos estratégicos ou a financiamento reembolsável climático, com
+devolução gradativa a partir de **2031** (§ 1º) e regulamentação pelo Ministério da Fazenda (§ 2º) — base
+constitucional das portarias de maio de 2026.
 
 **A consequência argumentativa:** não se sustenta dizer que "o governo atual desviou o fundo". O esvaziamento
 é anterior e multipartidário. O que a LC 211/2024 fez foi **converter uma prática administrativa em autorização
@@ -353,17 +385,18 @@ Superendividados) — seleção de entes públicos para implantação ou aperfei
 superendividados. Em 2022 houve edital de outro objeto: seleção de organização da sociedade civil para compor
 o CFDD.
 
-**O que se pode afirmar:** não há chamamento em andamento em 29/11/2026; e não se localizou, neste corpus,
-chamamento **geral** de seleção de projetos do fundo — o último localizado nessa espécie é de 2020. **O que
-não se pode afirmar:** que não houve chamamento algum entre 2021 e 2026 — houve dois, temáticos, em 2023. A
-página "Seleções Anteriores", que fecharia a série, não foi capturada como artefato; a ausência de chamamento
-geral no período é lacuna declarada, não fato medido.
+**O que se pode afirmar:** não há chamamento em andamento em 29/11/2026; e a captura da página oficial
+**"Seleções Anteriores"** do FDD no portal do MJSP, realizada em **29/12/2026**, confirma a série publicada:
+editais temáticos em **2023** (NAS — Superendividados e PRONASCI 2), seleção de OSC para o CFDD em **2022**,
+seleções gerais estaduais e federais em **2020**, seleções em **2019** e **2018**, e **nenhuma seleção listada
+para 2024, 2025 ou 2026**. **O que não se pode afirmar:** que não houve chamamento algum entre 2021 e 2026 —
+houve dois, temáticos, em 2023.
 
 Na Ata da 286ª Reunião do CFDD (26/06/2025), o diretor do DPPDD informa ao Conselho que o Departamento
 "também está sendo demandado para viabilizar lançamento de editais de chamamento público" e lista quatro
 propostas sugeridas — ou seja: em junho de 2025, o edital ainda era intenção. **O paradoxo:** o fundo arrecada
-recorde, acumula R$ 7,3 bi de superávit e não abriu chamamento geral no período localizado (o último é de
-2020) — e o superávit tem destino legal definido fora da reparação.
+recorde, acumula R$ 7,3 bi de superávit e não registra chamamento geral após 2020 na página oficial de
+seleções — enquanto o superávit tem destino legal definido fora da reparação.
 
 ### Os oito projetos de lei, e o que o Congresso fez com o principal
 
@@ -376,8 +409,10 @@ para 6 meses** (emenda do senador Sergio Moro); e, pela Emenda nº 1, também de
 ser obrigatória apenas para o uso de recursos públicos, com sigilo garantido para recursos privados**,
 ressalvadas exceções legais (organizações religiosas, sindicatos, cooperativas, sociedades limitadas,
 partidos). A Emenda nº 4 passou a exigir "remuneração em pecúnia" para qualificar o agente público alcançado
-pela vedação, o que exclui funções eventuais como jurado e mesário. E desde **28/03/2025 está na CCJ sem
-relator designado**.
+pela vedação, o que exclui funções eventuais como jurado e mesário. Desde **28/03/2025** a matéria aguarda
+distribuição de relatoria na **CCJ**, onde recebeu a **Emenda nº 6** (autoria do senador Ciro Nogueira) em
+**23/04/2025**; em **22/12/2026**, o registro oficial do Senado anotou que a proposição continua a tramitar
+nos termos do art. 332 do Regimento Interno, ainda sem relator designado.
 
 *Nota de contagem:* a Agência Senado noticiou "seis projetos legislativos" em 12/12/2023. Os oito autuados
 incluem proposições acrescidas por aditamento ao relatório. Citar as duas contagens com a explicação evita a
@@ -408,10 +443,11 @@ nº 9, de 11/10/2017) é anterior à proposta e não lista a UnB. **Não é font
 proponente.** O caso entra como **proposta apresentada, sem desfecho documentado** — não como projeto aprovado.
 
 **O que o caso ilustra:** um projeto de soberania tecnológica — bambu como cadeia produtiva, tratamento de
-água, saneamento, habitação, formação de 500 famílias em vulnerabilidade — apresentado a um fundo cuja
-finalidade legal é exatamente essa, num momento em que o fundo arrecadava e empenhava entre ~10% e ~26% da
-dotação inicial (2020–2026). **O que não ilustra:** que a retirada de R$ 180 milhões em 2026 tenha causado a não execução deste projeto. O problema é
-anterior e estrutural — a série orçamentária em custódia (2019–2026) mostra 88,3% de empenho em 2019 e uma
+água, saneamento, habitação, formação de 500 famílias em vulnerabilidade — apresentado em **15/10/2018** a um
+fundo cuja finalidade legal é a reparação socioambiental, e cuja série orçamentária subsequente disponível em
+custódia (**2020–2026**) mostra empenho entre ~10% e ~26% da dotação inicial. **O que não ilustra:** que a
+retirada de R$ 180 milhões em 2026 tenha causado a não execução de uma proposta protocolada em 2018. O problema
+é anterior e estrutural — a série orçamentária em custódia (2019–2026) mostra 88,3% de empenho em 2019 e uma
 queda para 11,0% em 2020, que se repete em 2021; a série de 2018 não está em disco e não se afirma aquele
 exercício.
 **Afirmar causalidade direta é o erro que derruba o dossiê.**
@@ -419,13 +455,17 @@ exercício.
 ### O limite do conjunto, e o que a legislação 2027 pode fazer
 
 **Não se afirma crime.** O enquadramento defensável é **esvaziamento da função legal do fundo**, com apoio
-doutrinário — não condenação judicial. *Informação não verificada nesta investigação:* que o TCU tenha julgado
-improcedente a representação e que o TRF-3 tenha validado a incorporação de R$ 3.198.177.688,74 do FDD ao
-Tesouro (com o MPF tentando reverter e a AGU vencendo) não tem fonte intermediária localizada no corpus nem
-inteiro teor em custódia. **Os números da CT-CGE são declaração em ata**, não
-execução orçamentária certificada. **A ausência de chamamento em andamento** é o estado da página em 08/07/2026; não
-prova inexistência de chamamento em todo o período (houve dois, temáticos, em 2023). **O Caderno 2 está incompleto**: falta a consolidação financeira por entidade.
-Hash de cada artefato no inventário; hash não homologa conteúdo.
+doutrinário e normativo — não condenação judicial. No plano do controle externo, o **Acórdão 4113/2023 da 1ª
+Câmara do TCU** (TC 007.400/2022-5, pp. 1, 6–8) julgou improcedente a representação do Ministério Público junto
+ao TCU sobre a utilização de R$ 3.198.177.688,74 do FDD após a EC 109/2021, enquadrando o FDD como fundo
+público do Poder Executivo. *Informação não verificada nesta investigação:* o acórdão do TCU não menciona
+decisão do TRF-3, e nenhuma decisão judicial específica do TRF-3 sobre essa incorporação foi localizada com
+número de processo e inteiro teor em custódia; trata-se de lacuna declarada, não de fato demonstrado. **Os
+números da CT-CGE são declaração em ata**, não execução orçamentária certificada. **A ausência de chamamento em
+andamento** é o estado da página em 08/07/2026, complementado pela captura de **"Seleções Anteriores"** em
+29/12/2026 (que confirma os dois editais temáticos de 2023 e ausência de seleções listadas em 2024–2026). **O
+Caderno 2 está incompleto**: falta a consolidação financeira por entidade. Hash de cada artefato no inventário;
+hash não homologa conteúdo.
 
 Da pergunta de controle decorrem **quatro proposições** que o dossiê entrega à legislatura:
 
@@ -459,16 +499,20 @@ no mundo**: busca em sistema não é inventário exaustivo do Legislativo.
 
 ### O que estas obras juntas revelam
 
-Os dois corpos deste texto têm em comum um problema de **controle**, não de substância: **o recurso sai de
-onde foi carimbado para outro destino, e — nos documentos lidos — não se localizou registro de
-responsabilização pelo trajeto.** Os regimes são distintos — o FDD arrecada por condenação e multa; as
-entidades, por financiamento privado e convênios — e este texto não demonstra equivalência entre eles. No
-FDD, o não-aplicar virou autorização legal no art. 2º da LC 211/2024 — o dinheiro arrecadado por condenações
-tem, por lei, destino fora da reparação, e a série orçamentária mostra empenho entre ~10% e ~26% da dotação
-inicial entre 2020 e 2026 (49,1% da atualizada em 2025; o campo "valor executado" da API, entre 2% e 8% da LOA).
-Nas entidades, a comissão mediu **fluxo e transparência** — quatro entidades receberam, em 2021-2022, entre
-R$ 17,7 e R$ 69,5 milhões por ano, com predominância estrangeira medida, e uma em cada três não publicou nem
-relatório nem demonstrações num dos dois anos —, mas **não calculou desvio nem deixou de aplicar** em nenhuma.
+Os dois corpos deste texto têm em comum um problema de **controle e transparência**, e não uma equivalência de
+regime jurídico ou de destino financeiro. Os regimes são distintos — o FDD arrecada por condenação judicial e
+multa; as entidades civis operam por financiamento privado, fundos socioambientais e convênios — e este texto
+não afirma equivalência entre eles nem atribui mudança indevida de destinação às organizações analisadas pela
+CPI.
+
+No **FDD**, a destinação legal do superávit fora da reparação é fenômeno específico do fundo e ganhou
+autorização normativa expressa no art. 2º, inciso I, da LC 211/2024 e no art. 5º da EC 136/2025, enquanto a
+série orçamentária mostra empenho entre ~10% e ~26% da dotação inicial entre 2020 e 2026 (49,1% da atualizada
+em 2025; o campo "valor executado" da API, entre 2% e 8% da LOA). Nas **entidades**, a comissão mediu **fluxo e
+transparência** — quatro entidades receberam, em 2021–2022, entre R$ 17,7 e R$ 69,5 milhões por ano, com
+predominância estrangeira medida, e quatro das doze não publicaram relatório nem demonstrações nos dois anos —,
+mas **não calculou desvio nem comprovou inexecução** em nenhuma, ponto que o próprio Voto em Separado (pp.
+68–70) também sublinha.
 
 O que a CPI sustenta e este texto usa: **existe fluxo bilionário para a região, com controle frágil, e a
 pobreza sobre a qual ele opera é medida por instituto de pesquisa citado em nota (p. 210)**. O que ela não
@@ -477,19 +521,20 @@ desigualdade, a obra serve como descrição do aparato de repasse, e nada além 
 
 ### O que a busca externa encontrou fora do corpus
 
-Quatro documentos pertinentes ao tema não estão no corpus citado, e isso é deliberado: entrar no texto exige
-leitura, e leitura de resumo não sustenta afirmação. Declarar a existência e declarar a ausência da leitura é o
-que separa uma lista de referências de um índice de intenções.
+Quatro conjuntos de documentos pertinentes ao tema permanecem fora da custódia integral, e isso é declarado em
+vez de preenchido por inferência: entrar no texto como prova exige leitura direta do documento.
 
-A **Portaria STN/MF nº 1.464/2026** na íntegra é o primeiro deles: é o ato que destina R$ 118,5 mi do FDD a
-financiamento reembolsável (21/05/2026), a URL do DOU retorna 404, e o valor está confirmado pelo RIC
-1772/2026; o ato deve ser baixado antes de citar, porque é ele que fixa a base do percentual de 25%. O
-**Acórdão 4113/2023 do TCU** (1ª Câmara) — cuja menção é informação não verificada nesta investigação, sem
-fonte intermediária localizada no corpus — fundamenta o enquadramento e deve ser lido na íntegra antes de
-citar. Os **relatórios de gestão do FDD 2021–2025**, documentos oficiais do
-Ministério da Justiça, dariam a execução por ação 00YA e o comparativo com os exercícios anteriores. E as
-**atas do CFDD de 2024–2026** mostrariam quantos projetos foram deliberados por reunião — quatro de cerca de
-trinta estão em custódia.
+A íntegra das **Portarias STN/MF nº 1.260/2026 e nº 1.464/2026** é o primeiro conjunto: embora o art. 5º da
+EC 136/2025 (já custodiada) fixe a base constitucional de até 25% do superávit apurado ao final de cada
+exercício, os valores por fundo seguem apoiados na justificação do RIC 1772/2026 e dependem do texto completo
+no DOU para conferência direta. O segundo ponto é a eventual **decisão judicial do TRF-3** sobre a incorporação
+de recursos do FDD: diferentemente do Acórdão 4113/2023 do TCU (agora custodiado e verificado), não há número
+de processo nem inteiro teor judicial em custódia, de modo que essa referência permanece estritamente como
+lacuna documental, sem sustentar a tese deste texto. O terceiro conjunto são os **relatórios de gestão do FDD
+2021–2025**, que dariam a execução aberta por ação 00YA. O quarto são as **atas restantes do CFDD de
+2024–2026** (quatro de cerca de trinta estão em custódia) e o PDF integral da dissertação de **Eliaquim
+Possidônio de Lacerda Junior** (UFPA/NAEA, 2023), cujos metadados foram corrigidos mas cujo arquivo permanece
+pendente de coleta.
 
 ## PARTE II. Glossário técnico
 
@@ -556,6 +601,15 @@ parte da baixa destinação em outras áreas.
 pública o superávit financeiro de cinco fundos, entre eles o **FDD (inciso I)**. É a norma que converte a
 prática de esvaziamento em autorização expressa.
 
+**EC nº 136/2025, art. 5º.** Emenda Constitucional de 9 de setembro de 2025 que autoriza, entre 2025 e 2030,
+destinar até **25%** do superávit financeiro das fontes vinculadas dos fundos públicos do Poder Executivo
+federal, apurado ao final de cada exercício, a projetos estratégicos ou financiamento reembolsável climático,
+com devolução gradativa a partir de **2031** (§ 1º).
+
+**Acórdão 4113/2023-TCU-1ª Câmara.** Decisão do Tribunal de Contas da União (TC 007.400/2022-5, sessão de
+30/05/2023, rel. Min.-Subst. Augusto Sherman) que julgou improcedente representação do MPTCU sobre o uso de
+**R$ 3.198.177.688,74** do FDD após a EC 109/2021, enquadrando o FDD como fundo público do Poder Executivo.
+
 **RIC 1772/2026.** Requerimento de Informação da Câmara (Dep. Zé Vitor, 10/06/2026) cuja justificação (pp. 4–5)
 tabula as portarias STN de maio de 2026 — fonte formal dos **R$ 180,3 mi** do FDD e dos **17 fundos**; é
 requerimento parlamentar, não comprovante de transferência financeira; não há resposta anexa no documento.
@@ -597,8 +651,10 @@ AGÊNCIA SENADO. **Notícia de 12 de dezembro de 2023 sobre o relatório final d
 projetos legislativos" e o número de diligências. Brasília: Agência Senado, 2023. [LACUNA · citada por indicação
 do inventário; título da página não declarado no inventário; página não está na custódia deste corpo]
 
-ALMEIDA, Rodrigo de. **Relação entre patrimônio, pobreza e política pública em direitos difusos**. v. 12, 2024.
-*Revista de Direito Difuso*. [EXTERNA · resumo lido]
+BRASIL. **Emenda Constitucional nº 136, de 9 de setembro de 2025**. Altera a Constituição Federal, o Ato das
+Disposições Constitucionais Transitórias e a Emenda Constitucional nº 113/2021, e dá outras providências.
+Brasília, DF: Congresso Nacional, 2025. Art. 5º, §§ 1º e 2º. [PASS · texto do Planalto,
+`ec-136-2025-planalto.html`, sha256 `1dbf64fa…`]
 
 BRASIL. **Lei Complementar nº 211, de 30 de dezembro de 2024**. Dispõe sobre a amortização da dívida pública do
 superávit financeiro de fundos públicos e dá outras providências. Brasília, DF: Presidência da República, 2024.
@@ -638,8 +694,10 @@ FUNDO DE DEFESA DE DIREITOS DIFUSOS (BRASIL). **Relatório de Gestão do Fundo d
 exercício 2014**. Brasília: Ministério da Justiça, 2014. 53 p. [PASS · `MJSP-RelatorioGestao2014.pdf`, sha256
 `4819890d…`]
 
-LACERDA JUNIOR, D. **Análise da execução orçamentária do Fundo de Defesa de Direitos Difusos**. Belém:
-UFPA/NAEA, 2023. [LACUNA · citado por indicação do inventário; PDF não está na custódia deste corpo]
+LACERDA JUNIOR, Eliaquim Possidônio de. **A Governança do Fundo de Defesa de Direitos Difusos e o Papel do
+Ministério Público Federal**. 2023. Dissertação (Mestrado em Gestão Pública) — Núcleo de Altos Estudos
+Amazônicos, Universidade Federal do Pará, Belém, 2023. [LACUNA · autoria e título verificados no catálogo da
+UFPA; PDF integral não está na custódia deste corpo]
 
 MINISTÉRIO DA JUSTIÇA E SEGURANÇA PÚBLICA. **Ata da 10ª Reunião da Comissão Técnica do Comitê de Governança
 Estratégica (CT-CGE)**, realizada em 28 de outubro de 2025, item 5. Documento SEI 33636461. Brasília: MJSP,
@@ -657,6 +715,10 @@ de 26 de novembro de 2025. Brasília: MJSP, 2025. [PASS · `CFDD_Ata-291_2025-11
 MINISTÉRIO DA JUSTIÇA E SEGURANÇA PÚBLICA. **Ata da 293ª Reunião Ordinária do Conselho Federal Gestor (CFDD)**,
 de 29 de janeiro de 2026. Brasília: MJSP, 2026. [PASS · `CFDD_Ata-293_2026-01-29.pdf`]
 
+MINISTÉRIO DA JUSTIÇA E SEGURANÇA PÚBLICA. **Página 'Seleções Anteriores' do FDD**: histórico oficial de
+editais (2018–2023; sem seleções listadas em 2024–2026); captura em 29 dez. 2026. [PASS ·
+`mjsp-fdd-selecoes-anteriores.html`, sha256 `b17203de…`]
+
 MINISTÉRIO DA JUSTIÇA E SEGURANÇA PÚBLICA. **Página 'Seleções em andamento' do FDD**: resposta 'Não há',
 atualizada em 08/07/2026; captura em 29 nov. 2026. [PASS · `CAPTURA_selecoes-em-andamento_2026-11-29.txt`]
 
@@ -665,16 +727,21 @@ PORTARIA STN/MF nº 1.260, de 6 de maio de 2026. Destina recursos do FNMC. **Di�
 
 PORTARIA STN/MF nº 1.464, de 21 de maio de 2026. Destina superávit a financiamento reembolsável (BNDES).
 **Diário Oficial da União**, 2026. [LACUNA · URL do DOU retorna 404; valor do FDD (R$ 118,5 mi) confirmado pelo
-RIC 1772/2026; fixa a base do percentual de 25%]
+RIC 1772/2026; base constitucional de 25% fixada pelo art. 5º da EC 136/2025]
 
 SENADO FEDERAL. **Comissão 2597 — CPI das ONGs**: página de comissão. Brasília: Senado Federal, 2026.
 [PASS · snapshot `senado_comissao_2597_CPI-ONGs.html`]
 
+SENADO FEDERAL. **CPI das ONGs — Voto em Separado**. Autoria: Sen. Beto Faro (PT-PA). Brasília: Senado
+Federal, dez. 2023. 77 p. Registro SF/23974.77742-90. [PASS · `cpi-ongs-voto-em-separado-beto-faro-2023.pdf`,
+sha256 `0fe1bb67…`]
+
 SENADO FEDERAL. **Emendas da CTFC (1 a 5) ao PL nº 6.047/2023**. Brasília: Senado Federal, 2025. 11 p.
 [PASS · `PL6047-2023_emendas-CTFC-1a5.pdf`]
 
-SENADO FEDERAL. **Matéria do PL nº 6.047/2023**: consulta à tramitação. Brasília: Senado Federal, 2026.
-[PASS · snapshot `senado_materia_PL-6047-2023.html`]
+SENADO FEDERAL. **Matéria e movimentações do PL nº 6.047/2023**: consulta à tramitação (API Dados Abertos,
+código 161630). Brasília: Senado Federal, 29 dez. 2026. [PASS · `senado_materia_PL-6047-2023.html`,
+`senado-pl-6047-2023-api.xml` e `senado-pl-6047-2023-movimentacoes.xml`, sha256 `6883033c…`]
 
 SENADO FEDERAL. **Notas taquigráficas da 32ª reunião da CPI das ONGs**, de 12 de dezembro de 2023. Brasília:
 Senado Federal, 2023. [LACUNA · citadas por indicação do inventário; arquivo de notas não está na custódia deste
@@ -718,33 +785,37 @@ sha256 `d1cb7d8c…`]
 SENADO FEDERAL. **RQS nº 292/2023**: consulta à tramitação. Brasília: Senado Federal, 2026.
 [PASS · snapshot `senado_materia_RQS-292-2023.html`]
 
-TAKWARA, F. F. **Anais da Pesquisa 2018–2024**, fluxo LaPeCFaS. Brasília, s.d. [PASS · registro do próprio
+TAKWARA, Fabio. **Anais da Pesquisa 2018–2024**, fluxo LaPeCFaS. Brasília, s.d. [PASS · registro do próprio
 autor — a única fonte da frase 'aprovado no mérito técnico pelo Conselho, porém sem alocação orçamentária ou
 liberação de verbas'; é relato do proponente, não fonte independente]
+
+TRIBUNAL DE CONTAS DA UNIÃO. **Acórdão nº 4.113/2023 — Primeira Câmara** (TC 007.400/2022-5, Ata 16/2023,
+sessão de 30 maio 2023, Rel. Min.-Subst. Augusto Sherman). Brasília: TCU, 2023. 8 p. [PASS ·
+`tcu-acordao-4113-2023-1c-completo.pdf`, sha256 `cdf7f4da…`, e `tcu-acordao-4113-2023-api.json`]
 
 ## Lacunas de referência declaradas
 
 **O corpus traz lacunas reais**, e a lacuna é declarada aqui em vez de preenchida com estimativa.
 
-1. **Portaria STN/MF nº 1.464/2026 (íntegra):** a URL do DOU retorna 404; o valor é do RIC 1772/2026. É o ato que
-   fixa a base do percentual de 25% — sem ele, não se afirma a base.
-2. **Acórdão 4113/2023 do TCU e decisão do TRF-3:** informação não verificada nesta investigação — fonte
-   intermediária não localizada no corpus; o termo "4113" não ocorre no extrato do relatório da CPI, e o
-   inteiro teor não está em custódia.
-3. **Relatórios de gestão do FDD 2021–2025:** dariam a execução por ação 00YA, não levantada por unidade
+1. **Portarias STN/MF nº 1.260/2026 e nº 1.464/2026 (íntegra no DOU):** a base constitucional de até 25% do
+   superávit apurado ao final de cada exercício foi comprovada pelo art. 5º da EC 136/2025 (custodiada); os
+   valores discriminados por fundo seguem apoiados na justificação do RIC 1772/2026 até obtenção da íntegra.
+2. **Decisão específica do TRF-3 sobre o FDD:** diferentemente do Acórdão 4113/2023 do TCU (agora custodiado e
+   verificado), não há número de processo nem inteiro teor judicial do TRF-3 em custódia.
+3. **Relatórios de gestão do FDD 2021–2025:** dariam a execução aberta por ação 00YA, não levantada por unidade
    orçamentária.
-4. **Atas do CFDD de 2024–2026:** quatro de ~30 em custódia.
-5. **EC 136/2025:** invocada pelas portarias de maio de 2026; ainda não analisada neste corpo.
-6. **Comprovante do PEAC 60224:** ata do CFDD, processo SEI ou LAI ao MJSP — o caso segue como proposta
-   apresentada, sem desfecho documentado.
-7. **Página 'Seleções Anteriores' do FDD:** fecharia a prova de ausência de chamamento no período; não foi
-   capturada.
+4. **Atas do CFDD de 2024–2026:** quatro de ~30 em custódia; e **PDF integral de Lacerda Junior (UFPA/NAEA,
+   2023)** pendente de coleta.
+5. **Comprovante oficial do PEAC 60224:** ata do CFDD, processo SEI ou LAI ao MJSP — o caso segue como proposta
+   apresentada em 2018, sem desfecho documentado.
 
-### O que a custódia de 18/12/2026 cobre
+### O que a custódia cobre
 
-O material binário deste core (relatório da CPI 2023, relatório de 2010, PL 6047 original, as demais
-proposições, a evidência do FDD, atas, portarias e snapshots de consulta) está custodiado no destino canônico
-em **81 arquivos**, conferidos por sha256 do provedor (81/81), com reabertura de objetos grandes. Nada aqui é
-homologado por hash: hash prova identidade do arquivo, não homologa conteúdo.
+O material binário original deste corpo (relatório da CPI 2023, relatório de 2010, PL 6047 original, as demais
+proposições, a evidência do FDD, atas e snapshots de consulta) está custodiado no destino canônico em **81
+arquivos** (18/12/2026), somados a **7 artefatos primários** do incremento documental (29/12/2026: EC 136/2025,
+Acórdão 4113/2023-TCU em PDF e JSON, Voto em Separado SF/23974.77742-90, página "Seleções Anteriores" do FDD e
+movimentações do PL 6.047/2023), totalizando **88 arquivos** conferidos por sha256 com readback positivo. Nada
+aqui é homologado por hash: hash prova identidade do arquivo, não homologa conteúdo.
 
-F. T. — 18 de dezembro de 2026.
+Fabio Takwara.
