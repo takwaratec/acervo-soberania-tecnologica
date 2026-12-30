@@ -1,50 +1,55 @@
 ---
 tipo_documental: estado-da-arte
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
+estado_anterior: em-revisao-documental
 homologacao_automatica: false
+data_homologacao: 2026-12-30
+homologado_por: "Fabio Takwara (ato soberano expresso em 2026-12-30: dispensa de novo parecer externo e delegação da conferência final)"
+autoria_publica: Fabio Takwara
 idioma: en
 traducao_de: "docs/analyses/bambu-plastico/estado-da-arte-bambu-plastico-unificado-r1.md"
-versao_origem_commit: "2d5d38ec8bf526cbedaaad614b0d97cdd034028b"
-versao_origem_blob_sha: "846aa0682dd25340b684e952dac3fad5c3c61950"
-versao_origem_sha256: "d089f7765b525fbf8ef71509e22874819e117def63bcc92260ef178a36de5306"
-autoria_publica: Fabio Takwara
+versao_origem_sha256: "0252ac2299e994c940adffc3c57670ec0bb1b3a9d5b81698360cca4cb422c15a"
+editoria: "Bamboo-Plastic"
+vinheta: "Bamboo, Plastics, and Biomaterials"
 titulo: "Bamboo, Plastics, and Biomaterials"
-versao: 1
-data_revisao: 2026-12-29
+subtitulo: "What so-called bamboo plastic is, what the tests show, and what the plant's cellulose can offer"
+versao: 4
+data_revisao: 2026-12-30
 responsavel_curadoria: Fabio Takwara
-assistencia_documental: "agente de IA; revisão humana e homologação documental soberana pendentes"
 gaveta: bambu-plastico
 frente: BAMBU-PLASTICO
-declaracao_ia: "Full English translation assisted by AI from the homologated Portuguese state-of-the-art review (PR #546, commit 2d5d38ec, SHA-256 d089f7765b525fbf8ef71509e22874819e117def63bcc92260ef178a36de5306) under human editorial direction; awaits human review and sovereign documentary homologation by Fabio Takwara"
+declaracao_ia: "AI-assisted full translation; human authorial review, critical position, and responsibility for approval"
 ---
 
 # Bamboo, Plastics, and Biomaterials
 
-## Status, Method, and Boundaries
+*Bamboo-Plastic* — by **Fabio Takwara**.
+
+## What This Text Examines
 
 This state-of-the-art review examines three related scientific problems: the composition and safety of products sold as *bamboo ware* or "bamboo plastic"; the routes for obtaining pulp, cellulose, nanofibrils, and nanocrystals from bamboo; and the relationship between biomaterials, chemically preserved residues, and bio-based polyurethane adhesives. The analysis separates experimental results, regulatory evidence, and application hypotheses, without converting laboratory potential into demonstrated industrial performance.
 
-The studies span Bamboo Ware, regulation, markets, paper, cellulose, nanocellulose, and films. Candidate sources remain separated from full-text evidence; no abstract replaces reading the primary source.
+The studies span Bamboo Ware, regulation, markets, paper, cellulose, nanocellulose, and films. The conclusions rest on sources read in full; anything read only as an abstract is not used as evidence.
 
 In each section, evidence is presented with the required precision; interpretation links results across different studies; and hypotheses are stated as an experimental agenda, without being confused with results. Limitations of sample, method, scale, exposure, and end-of-life remain attached to the conclusions they constrain.
 
 ## 1. Genealogy of So-Called Bamboo Plastic
 
-The name "bamboo plastic" emerged from a linguistic operation that pairs a plant filler with a material whose matrix remains a synthetic resin. The Bundesinstitut für Risikobewertung (BfR, German Federal Institute for Risk Assessment), the European Commission, the UK Food Standards Agency (FSA UK), the Bayerisches Landesamt für Gesundheit und Lebensmittelsicherheit (LGL Bayern), the Agencia Española de Seguridad Alimentaria y Nutrición (AESAN), and the Food Contact Materials (FCM) working group record this tableware as a mixture of melamine-formaldehyde resin (MFR) and bamboo powder or fiber. Bamboo lends appearance, bulk, and a narrative of naturalness; it does not turn the matrix into a bamboo polymer, nor does it eliminate the chemistry of the resin ([BfR, 2026, pp. 2–5](../ficha-bfr-2026-faq-melamina-bambu.md), p. 2; [FSA UK, 2024](../ficha-fsa-uk-2024-bambu-plastico.md)).
+The name "bamboo plastic" emerged from a linguistic operation that pairs a plant filler with a material whose matrix remains a synthetic resin. The Bundesinstitut für Risikobewertung (BfR, German Federal Institute for Risk Assessment), the European Commission, the UK Food Standards Agency (FSA UK), the Bayerisches Landesamt für Gesundheit und Lebensmittelsicherheit (LGL Bayern), the Agencia Española de Seguridad Alimentaria y Nutrición (AESAN), and the Food Contact Materials (FCM) working group record this tableware as a mixture of melamine-formaldehyde resin (MFR) and bamboo powder or fiber. Bamboo lends appearance, bulk, and a narrative of naturalness; it does not turn the matrix into a bamboo polymer, nor does it eliminate the chemistry of the resin ([BfR, 2026, pp. 2–5](../ficha-bfr-2026-faq-melamina-bambu.md); [FSA UK, 2024](../ficha-fsa-uk-2024-bambu-plastico.md)).
 
-The European coordinated action "Bamboozling" recorded **748 notified cases** across 21 countries over one year. The report breaks these cases down into **644 products found on the EU market** and **104 consignments rejected at the border**; within the 644 market products, **580 were sold—sometimes exclusively—online**. Thus, 644/104 are enforcement destinations and 580 is a subset of the 644, not three additive categories nor independent "market measures" ([European Commission, 2022, p. 2](../ficha-ce-bamboozling-2022.md), p. 2). This numerical precision matters because the commercial genealogy combines a hybrid materiality with claims that shift attention onto the plant. The critique does not fall on the presence of bamboo in any material; it falls on treating plant filler, resin, use, migration, and end-of-life as if they were a single property.
+The European coordinated action "Bamboozling" recorded **748 notified cases** across 21 countries over one year. The report breaks these cases down into **644 products found on the EU market** and **104 consignments rejected at the border**; within the 644 market products, **580 were sold—sometimes exclusively—online**. Thus, 644/104 are enforcement destinations and 580 is a subset of the 644, not three additive categories nor independent "market measures" ([European Commission, 2022, p. 2](../ficha-ce-bamboozling-2022.md)). This numerical precision matters because the commercial genealogy combines a hybrid materiality with claims that shift attention onto the plant. The critique does not fall on the presence of bamboo in any material; it falls on treating plant filler, resin, use, migration, and end-of-life as if they were a single property.
 
 ## 2. Bamboo Ware: Composition, Resins, and Additives
 
 The Bamboo Ware axis must be separated from cellulosic biomaterials. In market and safety studies, the relevant structure is thermoset MFR with a plant filler. Residual formaldehyde and melamine are the most recurrent analytes; bamboo powder is part of the formulation and may introduce low-molecular-weight constituents, source contaminants, or matrix–filler incompatibility.
 
-The assembled tests do not describe a single global formulation. The BfR reports that in about one-third of tested Bamboo Ware articles, melamine or formaldehyde release exceeded legal limits; among conventional MFR articles, the fraction was about 15%. The highest formaldehyde level in Bamboo Ware reached 60 times the permitted limit. The source does not convert these fractions into population risk and recommends not using MFR tableware with hot liquid foods or in microwave ovens ([BfR, 2026, pp. 2–5](../ficha-bfr-2026-faq-melamina-bambu.md), pp. 2–5).
+The assembled tests do not describe a single global formulation. The BfR reports that in about one-third of tested Bamboo Ware articles, melamine or formaldehyde release exceeded legal limits; among conventional MFR articles, the fraction was about 15%. The highest formaldehyde level in Bamboo Ware reached 60 times the permitted limit. The source does not convert these fractions into population risk and recommends not using MFR tableware with hot liquid foods or in microwave ovens ([BfR, 2026, pp. 2–5](../ficha-bfr-2026-faq-melamina-bambu.md)).
 
-LGL Bayern examined 20 samples in an official market investigation. Three samples, equivalent to 15%, exceeded the 15 mg/kg formaldehyde limit: samples 4, 7, and 11 showed 333, 266, and 191 mg/kg, respectively. All three were deemed capable of posing a risk to human health and underwent recall ([LGL Bayern, 2018](../ficha-lgl-bayern-2018-bambu.md), captured HTML page). The denominator is the set of 20 samples in that investigation, not an estimate of all marketed items.
+LGL Bayern examined 20 samples in an official market investigation. Three samples, equivalent to 15%, exceeded the 15 mg/kg formaldehyde limit: samples 4, 7, and 11 showed 333, 266, and 191 mg/kg, respectively. All three were deemed capable of posing a risk to human health and underwent recall ([LGL Bayern, 2018](../ficha-lgl-bayern-2018-bambu.md)). The denominator is the set of 20 samples in that investigation, not an estimate of all marketed items.
 
 Liu et al. collected, between January and April 2022, 24 bowls and 22 cups from 11 brands of melamine, bamboo, and wheat-straw tableware from online markets and retail shops in Shanghai. After area correction, the mean migrated melamine concentration was 0.17 mg/dm² for bamboo tableware, 0.07 mg/dm² for melamine tableware, and less than 0.01 mg/dm² for wheat-straw tableware. In Table 3, the percentages describe migration tests exceeding the Chinese limit of 0.2 mg/dm²: 14 of 39 for bamboo (35.90%), 1 of 43 for melamine (2.33%), and 0 of 54 for wheat straw (0.00%). These denominators are migration tests, not pieces; area-corrected means remain 0.17, 0.07, and <0.01 mg/dm², respectively ([Liu et al., 2024, p. 6, Table 3](../ficha-liu-2024-toxics-melamina.md)). The result describes the Shanghai sample, the measured analyte, and the Chinese criterion; it does not allow inferring Brazilian risk nor does it contradict, by itself, the authors' observation that concentrations aligned with the European limit.
 
-These results gain weight when read together, but they do not form a universal non-compliance rate. They are tableware assays, specific samples, and specific conditions, with distinct denominators. They do not authorize extrapolating concentrations to any product containing bamboo, nor to paper, cellulose nanofibrils (CNF), cellulose nanocrystals (CNC), lignocellulosic cellulose nanofibrils (LCNF), or regenerated cellulose.
+These results gain weight when read together, but they do not form a universal non-compliance rate. They are tableware assays, specific samples, and specific conditions, with distinct denominators. They do not authorize extrapolating concentrations to any product containing bamboo, nor to paper, cellulose nanofibrils (CNF), cellulose nanocrystals (CNC), lignocellulose nanofibrils (LCNF), or regenerated cellulose.
 
 ## 3. Market, Environmental Claims, and Greenwashing
 
@@ -56,13 +61,13 @@ For cellulose and nanocellulose, claims are of a different nature. A sheet of kr
 
 ## 4. Chemical Migration, Evidence, and Regulation
 
-In Brazil, Collegiate Board Resolution (RDC) 56/2012 records a total specific migration limit (SML(T)) of 15 mg/kg for formaldehyde on p. 13 and a specific migration limit (SML) of 2.5 mg/kg for melamine on p. 18 ([ANVISA, 2012, pp. 13, 18](../ficha-anvisa-rdc-56-2012.md)). Paginated PDF inspection confirms these values on the indicated pages. ANVISA's Q&A reproduces answer Q76 on p. 41, whereas the passage on p. 40 addresses a different context ([ANVISA, 2020, p. 41](../ficha-anvisa-qa-materiais-contato-2020.md), p. 41). RDC 589/2021 amends prior acts but does not name bamboo. This does not amount to an authorization of plant fillers.
+In Brazil, Collegiate Board Resolution (RDC) 56/2012 records a total specific migration limit (SML(T)) of 15 mg/kg for formaldehyde on p. 13 and a specific migration limit (SML) of 2.5 mg/kg for melamine on p. 18 ([ANVISA, 2012, pp. 13, 18](../ficha-anvisa-rdc-56-2012.md)). ANVISA's questions-and-answers document addresses the topic in question 76 ([ANVISA, 2020, p. 41](../ficha-anvisa-qa-materiais-contato-2020.md)). RDC 589/2021 amends prior acts but does not name bamboo. This does not amount to an authorization of plant fillers.
 
-In the European Union, the 2020 note of the Expert Working Group on Food Contact Materials (FCM) recorded that there was no legal basis for bamboo flour as an additive, and the Agencia Española de Seguridad Alimentaria y Nutrición (AESAN) treated plastics containing unauthorized plant fillers as non-compliant ([EU FCM Working Group, 2020, p. 3](../ficha-fcm-wg-note-2020-bambu.md), p. 3; [AESAN, 2021](../ficha-aesan-2021-plasticos-bambu.md)). Subsequent updates must be incorporated: EFSA 2019 concluded that available information did not support the authorization of "wood flour and fibres, untreated" (FCM No 96), rejected the presumption of wood inertness, and required case-by-case evaluation by species, origin, processing, and compatibilization, with comparative migration testing with and without the additive ([EFSA, 2019, sections 1.1 and 3.1](../ficha-efsa-2019-fcm96.md), Abstract, Introduction 1.1, and Assessment 3.1). Regulation (EU) 2023/1442 revoked FCM 96 and FCM 121; Regulation (EU) 2025/2240 maintained specific transitional measures for applications concerning untreated wood, without creating an authorization for bamboo ([European Commission, 2023](../ficha-ue-2023-1442-revogacao-fcm96.md), Recital 3 and Annex; [European Commission, 2025, pp. 1–2](../ficha-ue-2025-2240-transicao-fcm96.md), pp. 1–2).
+In the European Union, the 2020 note of the Expert Working Group on Food Contact Materials (FCM) recorded that there was no legal basis for bamboo flour as an additive, and the Agencia Española de Seguridad Alimentaria y Nutrición (AESAN) treated plastics containing unauthorized plant fillers as non-compliant ([EU FCM Working Group, 2020, p. 3](../ficha-fcm-wg-note-2020-bambu.md); [AESAN, 2021](../ficha-aesan-2021-plasticos-bambu.md)). The European assessment has since advanced. In 2019, EFSA concluded that available information did not support the authorization of "wood flour and fibres, untreated" (FCM No 96), rejected the presumption of wood inertness, and required case-by-case evaluation by species, origin, processing, and compatibilization, with comparative migration testing with and without the additive ([EFSA, 2019, sections 1.1 and 3.1](../ficha-efsa-2019-fcm96.md), Abstract, Introduction 1.1, and Assessment 3.1). Regulation (EU) 2023/1442 revoked FCM 96 and FCM 121; Regulation (EU) 2025/2240 maintained specific transitional measures for applications concerning untreated wood, without creating an authorization for bamboo ([European Commission, 2023](../ficha-ue-2023-1442-revogacao-fcm96.md), Recital 3 and Annex; [European Commission, 2025, pp. 1–2](../ficha-ue-2025-2240-transicao-fcm96.md)).
 
 Regulatory convergence lies in rejecting the inference "plant-based = inert." FCM is a food-contact regime; comparison with construction panels or bio-based polyurethane can inform declarations of origin, treatment, emissions, and disposal, but does not transfer a legal regime from one application to another.
 
-## 5. Cellulose, Paper, Cellulose Nanofibrils (CNF), Cellulose Nanocrystals (CNC), Lignocellulosic Cellulose Nanofibrils (LCNF), and Regenerated Cellulose
+## 5. Cellulose, Paper, Cellulose Nanofibrils (CNF), Cellulose Nanocrystals (CNC), Lignocellulose Nanofibrils (LCNF), and Regenerated Cellulose
 
 There is a distinct technological genealogy centered on the cellulosic fraction and its transformation pathway.
 
@@ -80,9 +85,9 @@ Water holding capacity was 9.70 g/g for NFC and 13.07 g/g for CNC, versus 6.55 g
 
 ### 5.3 CNF and LCNF from Culm Tissues
 
-Zhang et al. (2020) separated fiber and parenchyma cells of Moso bamboo by sedimentation/flotation, produced CNF through stronger delignification and LCNF via maleic acid treatment, and formed films by filtration, pressing, and drying. Diameters were approximately 10–20 nm for CNF and 20–40 nm for LCNF; contact angles were 72.4°/66.5° for F/P-LCNF and 26.2°/23.8° for F/P-CNF. Approximate tensile strength was 184 MPa for CNF and 160 MPa for LCNF ([Zhang et al., 2020, sections 3–4](../ficha-zhang-2020-nanofibrilas-bambu.md), sections 3–4).
+Zhang et al. (2020) separated fiber and parenchyma cells of Moso bamboo by sedimentation/flotation, produced CNF through stronger delignification and LCNF via maleic acid treatment, and formed films by filtration, pressing, and drying. Diameters were approximately 10–20 nm for CNF and 20–40 nm for LCNF; contact angles were 72.4°/66.5° for F/P-LCNF and 26.2°/23.8° for F/P-CNF. Approximate tensile strength was 184 MPa for CNF and 160 MPa for LCNF ([Zhang et al., 2020, sections 3–4](../ficha-zhang-2020-nanofibrilas-bambu.md)).
 
-Zhang et al. (2024) used maleic acid, separated the tissues, and tracked milling cycles M1, M2, M4, M6, M9, M12, and M15. The sample designated LCSR in the fibrous fraction yielded 65.75 ± 2.16% and the parenchymal fraction 61.61 ± 3.33%; at M9, diameters were 45.1 and 36.2 nm. Strength at M9 was 122.82 MPa for F-LCNF and 142.46 MPa for P-LCNF; at M12, 135.49 and 136.76 MPa. Parenchyma reached fibrillation in fewer cycles, but cycles are not kWh/kg: water vapor transmission rate (WVTR), oxygen transmission rate (OTR), sealing, migration, and continuous scale remain unmeasured ([Zhang et al., 2024, sections 2–5](../ficha-zhang-2024-lcnf-filmes.md), sections 2–5).
+Zhang et al. (2024) used maleic acid, separated the tissues, and tracked milling cycles M1, M2, M4, M6, M9, M12, and M15. The sample designated LCSR in the fibrous fraction yielded 65.75 ± 2.16% and the parenchymal fraction 61.61 ± 3.33%; at M9, diameters were 45.1 and 36.2 nm. Strength at M9 was 122.82 MPa for F-LCNF and 142.46 MPa for P-LCNF; at M12, 135.49 and 136.76 MPa. Parenchyma reached fibrillation in fewer cycles, but cycles are not kWh/kg: water vapor transmission rate (WVTR), oxygen transmission rate (OTR), sealing, migration, and continuous scale remain unmeasured ([Zhang et al., 2024, sections 2–5](../ficha-zhang-2024-lcnf-filmes.md)).
 
 ### 5.4 Regenerated Cellulose
 
@@ -90,7 +95,7 @@ The assembled studies do not contain a validated route for dissolving and regene
 
 ## 6. Active and Antimicrobial Films
 
-Casalini et al. produced eucalyptus cellulose nanofibril (NFC) films incorporating thyme, cinnamon, and oregano essential oils and tested them against *E. coli*, *S. aureus*, and on raspberries. Thyme at 0.37 mg oil/mg film and oregano at 0.62 mg/mg achieved approximately 100% activity under in vitro conditions; on raspberries, molds/yeasts at day 12 reached 2.6 log CFU/g with oregano in the first trial and 0 log CFU/g with thyme and the thyme–oregano combination in the second trial. Weight loss did not differ significantly between treatments at several time points ([Casalini et al., 2023, sections 3–4](../ficha-casalini-2023-embalagem-ativa-framboesa.md), sections 3–4).
+Casalini et al. produced eucalyptus cellulose nanofibril (NFC) films incorporating thyme, cinnamon, and oregano essential oils and tested them against *E. coli*, *S. aureus*, and on raspberries. Thyme at 0.37 mg oil/mg film and oregano at 0.62 mg/mg achieved approximately 100% activity under in vitro conditions; on raspberries, molds/yeasts at day 12 reached 2.6 log CFU/g with oregano in the first trial and 0 log CFU/g with thyme and the thyme–oregano combination in the second trial. Weight loss did not differ significantly between treatments at several time points ([Casalini et al., 2023, sections 3–4](../ficha-casalini-2023-embalagem-ativa-framboesa.md)).
 
 The matrix was eucalyptus NFC, not bamboo. The study included controls, duplicates, four boxes per treatment, and a 21-person sensory panel, but did not measure migration or toxicology; there is an internal discrepancy between 1 °C in the methods and 0.5 °C in figure captions. Casalini provides an experimental design for active packaging, not evidence that bamboo NFC will preserve raspberries or that an essential oil is safe in any matrix.
 
@@ -100,11 +105,11 @@ Zhang et al. (2024) added ZIF-8 to LCNF and observed a reduction in viable *E. c
 
 Supermarkets involve distinct functions that cannot be collapsed into a single claim of "replaces plastic." Kraft paper can serve dry bags or transport packaging if strength, tear resistance, grammage, and moisture behavior are measured. CNF/LCNF can form films or coatings, but water vapor and oxygen barriers, heat-sealing, puncture resistance, wet strength, and migration remain missing. CNC can act as a functional phase, but dispersion, retention, and safety parameters must be established. Active packaging introduces a second function—controlled release of an active agent—requiring dose control, retention, sensory testing, and migration assessment.
 
-The full-text evidence set contains no comparative test against a complete PE, PP, or PVC product performing the same function under the same functional unit. The proper question is therefore "which route serves which use under which conditions," rather than "which material is more sustainable." Answering it will require comparing packaging mass, food shelf life, waste, energy, water, cost, barrier performance, transport, and end-of-life.
+The studies read contain no comparative test against a complete PE, PP, or PVC product performing the same function under the same functional unit. The proper question is therefore "which route serves which use under which conditions," rather than "which material is more sustainable." Answering it will require comparing packaging mass, food shelf life, waste, energy, water, cost, barrier performance, transport, and end-of-life.
 
 ## 8. Functional Comparison with Conventional Materials
 
-Polyethylene (PE) and polypropylene (PP) remain benchmarks for flexible films and packaging owing to their sealability, barrier performance, and industrial availability; polyvinyl chloride (PVC) appears in specific uses, bringing its own family of additives and compositional issues that also require disclosure. The studies assembled on this front do not provide sufficient paired assays to rank PE, PP, PVC, paper, CNF, CNC, or LCNF.
+Polyethylene (PE) and polypropylene (PP) remain benchmarks for flexible films and packaging owing to their sealability, barrier performance, and industrial availability; polyvinyl chloride (PVC) appears in specific uses, bringing its own family of additives and compositional issues that also require disclosure. The studies assembled here do not provide sufficient paired assays to rank PE, PP, PVC, paper, CNF, CNC, or LCNF.
 
 The functional comparison separates MFR with bamboo powder; kraft paper; CNF/CNC; LCNF; regenerated cellulose as a gap; PE/PP/PVC as functional benchmarks; and residue composites with bio-based PU. No material is assigned environmental superiority without measured functional unit, scale, and end-of-life.
 
@@ -120,15 +125,15 @@ The functional comparison separates MFR with bamboo powder; kraft paper; CNF/CNC
 
 Clean residue from culm, fiber, parenchyma, or shoots must be identified by species, anatomical part, age, batch, moisture, and origin before entering any route. Any stream that has undergone preservatives, glue, paint, lamination, resin, effluent contact, or unknown provenance cannot be reclassified as clean feedstock merely because it contains cellulose.
 
-The chapter [`capitulo-segregacao-residuos-r2.md`](../capitulo-segregacao-residuos-r2.md) distinguishes pre-treatment residue, shoot residue, and potentially contaminated streams. After NaOH, H₂O₂, HCl, H₂SO₄, maleic acid, bleaching, or compatibilization, post-treatment streams require their own mass balance, neutralization, effluent handling, residual reagent control, and disposal. "Biomass" is not a sufficient category to close risk.
+Pre-treatment residue, shoot residue, and potentially contaminated streams must be told apart. After NaOH, H₂O₂, HCl, H₂SO₄, maleic acid, bleaching, or compatibilization, post-treatment streams require their own mass balance, neutralization, effluent handling, residual reagent control, and disposal. "Biomass" is not a sufficient category to close risk.
 
 ## 10. Environmental Liability and Encapsulation in Bio-Based PU
 
-Studies by Bertolini (2011/2014), Zaia (2015), and Lopes (2021) show composites and panels made with residues and castor-oil polyurethane, but they do not constitute a single system. Bertolini works with *Pinus* treated with CCB or CCA; Zaia and Lopes address bamboo residues without declared preservative. In Bertolini (2011), declared CCB retention is 7.5 kg/m³ and total measured retention after processing is 6.1 kg/m³, with CrO₃, CuO, and B losses recorded in the study ([Bertolini, 2011, pp. 60, 91–95](../../bambu-passivo-ambiental/ficha-bertolini-2011-ccb-pinus-particulas.md), pp. 60, 91–95). Bertolini (2014) uses CCA at 6.5 kg/m³ retention and explicitly notes concerns regarding copper, arsenic, and waste disposal ([Bertolini et al., 2014, pp. 339, 341](../../bambu-passivo-ambiental/ficha-bertolini-2014-cca-pinus-paineis.md), pp. 339, 341). Zaia records internal bond strength of 2.21, 2.25, and 3.01 MPa ([Zaia et al., 2015, p. 1430](../../bambu-passivo-ambiental/ficha-zaia-2015-bambu-particulas-laminas.md), p. 1430), and Lopes tests 20% and 40% by volume of continuous aligned fiber, observing higher water absorption at the higher fiber content ([Lopes et al., 2021, pp. 2317–2319](../../bambu-passivo-ambiental/ficha-lopes-2021-fibra-residuo-osb.md), pp. 2317–2319). These studies measure physical and mechanical properties, but do not demonstrate complete preservative immobilization or leaching control.
+Studies by Bertolini (2011/2014), Zaia (2015), and Lopes (2021) show composites and panels made with residues and castor-oil polyurethane, but they do not constitute a single system. Bertolini works with *Pinus* treated with CCB or CCA; Zaia and Lopes address bamboo residues without declared preservative. In Bertolini (2011), declared CCB retention is 7.5 kg/m³ and total measured retention after processing is 6.1 kg/m³, with CrO₃, CuO, and B losses recorded in the study ([Bertolini, 2011, pp. 60, 91–95](../../bambu-passivo-ambiental/ficha-bertolini-2011-ccb-pinus-particulas.md)). Bertolini (2014) uses CCA at 6.5 kg/m³ retention and explicitly notes concerns regarding copper, arsenic, and waste disposal ([Bertolini et al., 2014, pp. 339, 341](../../bambu-passivo-ambiental/ficha-bertolini-2014-cca-pinus-paineis.md)). Zaia records internal bond strength of 2.21, 2.25, and 3.01 MPa ([Zaia et al., 2015, p. 1430](../../bambu-passivo-ambiental/ficha-zaia-2015-bambu-particulas-laminas.md)), and Lopes tests 20% and 40% by volume of continuous aligned fiber, observing higher water absorption at the higher fiber content ([Lopes et al., 2021, pp. 2317–2319](../../bambu-passivo-ambiental/ficha-lopes-2021-fibra-residuo-osb.md)). These studies measure physical and mechanical properties, but do not demonstrate complete preservative immobilization or leaching control.
 
-Bio-based PU is a family of formulations, not a single substance. Napolitano (2024) records, for castor-oil PU, **+261% in compressive modulus and +373% in strength after 30 days at 100% relative humidity**, while bamboo rings lose up to **78%** in modulus and strength; the sandwich panel also loses peak load ([Napolitano et al., 2024, pp. 4, 6–7](../../pu-vegetal/napolitano-2024-paineis-sanduiche-bambu-pu-mamona-umidade.md), pp. 4, 6–7). This does not resolve weathering, moisture cycling, UV exposure, fire behavior, fragmentation, or end-of-life.
+Bio-based PU is a family of formulations, not a single substance. Napolitano (2024) records, for castor-oil PU, **+261% in compressive modulus and +373% in strength after 30 days at 100% relative humidity**, while bamboo rings lose up to **78%** in modulus and strength; the sandwich panel also loses peak load ([Napolitano et al., 2024, pp. 4, 6–7](../../pu-vegetal/napolitano-2024-paineis-sanduiche-bambu-pu-mamona-umidade.md)). This does not resolve weathering, moisture cycling, UV exposure, fire behavior, fragmentation, or end-of-life.
 
-Fabio Takwara's propositive hypothesis is to investigate whether chemically preserved bamboo shavings or particles can be stabilized inside a non-food construction component bonded with bio-based PU. No study in the evidence set has tested this combination or measured leaching of the encapsulated preservative. Encapsulation may reduce release under a specific experimental condition; it does not mean destruction, neutralization, or elimination of the contaminant.
+Fabio Takwara's proposed hypothesis is to investigate whether chemically preserved bamboo shavings or particles can be stabilized inside a non-food construction component bonded with bio-based PU. None of the studies assembled has tested this combination or measured leaching of the encapsulated preservative. Encapsulation may reduce release under a specific experimental condition; it does not mean destruction, neutralization, or elimination of the contaminant.
 
 ## 11. Technological, Economic, and Socio-Environmental Viability
 
@@ -138,9 +143,9 @@ Economically, import data exist for the four customs codes analyzed, but no pair
 
 The state of the art does not currently support claims such as "replaces PE/PP," "is biodegradable plastic," "is food-safe," "neutralizes preservatives," or "has lower impact" without specifying material, function, system boundary, and evidence.
 
-## 12. Propositive Research Agenda
+## 12. Proposed Research Agenda
 
-Huang et al. (2024) remains the top priority: the full paper and supplements must be obtained through authorized access, read in full, and kept separate from any abstract. Feedstock must be harmonized across shoots, culm, fiber, parenchyma, chips, and shavings on a dry-weight basis, documenting identity, age, composition, ash, lignin, hemicellulose, and yield. That baseline will allow comparing paper, passive film, active film, trays, and bags under defined functional units, using PE, PP, and commercial paper as controls.
+Feedstock must be harmonized across shoots, culm, fiber, parenchyma, chips, and shavings on a dry-weight basis, documenting identity, age, composition, ash, lignin, hemicellulose, and yield. That baseline will allow comparing paper, passive film, active film, trays, and bags under defined functional units, using PE, PP, and commercial paper as controls.
 
 Each function must be measured for grammage, thickness, tensile strength, tear, puncture, wet strength, water vapor transmission rate (WVTR), oxygen transmission rate (OTR), sealing, adhesion, and stability. Safety requires migration testing by area or mass, simulant, time, temperature, and analyte, including actives, metals, formaldehyde, melamine, maleic acid, and process residues according to formulation. Active films must separate matrix and agent: oil-free NFC, NFC-free oil, bamboo matrix, and commercial matrix must serve as controls for release, sensory performance, microbiology, and shelf life.
 
@@ -158,7 +163,7 @@ The next advance is therefore simultaneously scientific and territorial: compari
 
 ## Bibliographic References
 
-References are presented with the original titles recorded in the reading notes. Where a source does not register a DOI, the official URL is retained; where the full text was not accessed, that limitation remains stated in the corresponding entry.
+Titles are given in the original language. Where a work has no DOI, the official address is given.
 
 1. AESAN; AGENCIA ESPAÑOLA DE SEGURIDAD ALIMENTARIA Y NUTRICIÓN. Nota relativa a las medidas adoptadas en relación a la comercialización de objetos plásticos destinados a entrar en contacto con alimentos en cuya composición se incluye bambú o fibras de otro material vegetal no autorizado. Nota da AESAN, 29/01/2021 (4 p.), 2021. Available at: <https://aesan.gob.es/dam/jcr:83ed2a0d-0637-4f10-90fa-b67b1c4b5851/NOTA_SOBRE_LA_COMERCIALIZACION_DE_PLASTICOS_CON_BAMBU_29.01.2021.pdf.pdf>. [Reading note](../ficha-aesan-2021-plasticos-bambu.md).
 2. AGÊNCIA NACIONAL DE VIGILÂNCIA SANITÁRIA (ANVISA); GERÊNCIA-GERAL DE ALIMENTOS. Materiais em contato com alimentos — Perguntas e Respostas, 5ª edição, Brasília, 06 de março de 2020. ANVISA/GGALI — Perguntas e Respostas, 5ª edição (60 p.), 2020. Available at: <https://bibliotecadigital.anvisa.gov.br/jspui/bitstream/anvisa/204/1/ANVISA_Materiais%20em%20contato%20com%20alimentos_perguntas%20e%20respostas_2020.pdf>. [Reading note](../ficha-anvisa-qa-materiais-contato-2020.md).
@@ -186,4 +191,6 @@ References are presented with the original titles recorded in the reading notes.
 24. ZHANG, Xiaofeng; LI, Jingpeng; BAO, Gege; QIN, Daochun; JIN, Xiaobei. Comparison of Lignocellulose Nanofibrils Extracted from Bamboo Fibrous and Parenchymal Tissues and the Properties of Resulting Films. Polymers, 16(13), article 1829, 2024. DOI: <https://doi.org/10.3390/polym16131829>. Available at: <https://pmc.ncbi.nlm.nih.gov/articles/PMC11243877/>. [Reading note](../ficha-zhang-2024-lcnf-filmes.md).
 25. 国家市场监督管理总局 / 国家标准化管理委员会 (SAMR/SAC), China. 室内装饰装修材料 人造板及其制品中甲醛释放限量 (GB 18580-2025). 全国标准信息公共服务平台 (openstd.samr.gov.cn) — official standard metadata sheet, 2025. Available at: <https://openstd.samr.gov.cn/bzgk/std/showGb?hcno=BB55AC7172734FF926715718629F77A0&type=online>. [Reading note](../ficha-gb-18580-2025.md).
 
-The GB 18580-2025 reference remains pending full-text access and is excluded from the denominator of full-text evidence.
+The Chinese standard GB 18580-2025 was consulted only through its official record, without access to the full text.
+
+Fabio Takwara.
