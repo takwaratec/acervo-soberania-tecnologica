@@ -1,0 +1,105 @@
+{
+  "schema": "SOBERANIA-SOCIAL/RECIBO_CUSTODIA_CPI_FDD_INCREMENTO/1",
+  "frente": "SOBERANIA-SOCIAL",
+  "gaveta": "soberania-social",
+  "data": "2026-12-29",
+  "motivo": "custodia obrigatoria R4 (Rota B autorizada pelo soberano em 2026-12-29) para fechamento de lacunas declaradas e incorporacao do contraditorio documental em RELATORIO_CPI_ONGs_FDD_20261218.md (v5): EC 136/2025 (art. 5o), Acordao 4113/2023-TCU-1a Camara (TC 007.400/2022-5), Voto em Separado da CPI das ONGs (Sen. Beto Faro, SF/23974.77742-90), pagina oficial Selecoes Anteriores do FDD/MJSP e tramitacao atualizada do PL 6.047/2023 na CCJ",
+  "destino_canonico": "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/soberania-social-cpi-incremento-20261229/",
+  "metodo": "download de fontes oficiais primarias em /tmp, verificacao textual/visual de paginas e dispositivos, upload via rclone copy --checksum, readback de hash SHA-256 e Drive ID via rclone hashsum SHA256 e rclone lsjson --hash, e remocao do temporario local apos readback positivo",
+  "arquivos": [
+    {
+      "obra": "Brasil (2025) — Emenda Constitucional n. 136, de 9 de setembro de 2025",
+      "arquivo": "ec-136-2025-planalto.html",
+      "url_origem": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc136.htm",
+      "drive_id": "1MtnkmrvFwOVkKN0SKdeEx2md8OpRRSOS",
+      "bytes": 58815,
+      "sha256_local": "1dbf64facec82aeaaa490262b7f857e898d2897f2f00519252bd8598c3146e8a",
+      "sha256_drive": "1dbf64facec82aeaaa490262b7f857e898d2897f2f00519252bd8598c3146e8a",
+      "sha256_confere": true,
+      "verificacao_textual": "Art. 5o, caput: durante 2025-2030, ate 25% do superavit financeiro das fontes de recursos vinculados dos fundos publicos do Poder Executivo da Uniao, apurado ao final de cada exercicio, podem ser destinados a projetos estrategicos relacionados a destinacao do fundo ou ao financiamento reembolsavel de projetos de enfrentamento/mitigacao/adaptacao a mudanca do clima e transformacao ecologica; § 1o: devolucao gradativa a partir de 2031; § 2o: regulamentacao pelo Ministerio da Fazenda"
+    },
+    {
+      "obra": "Tribunal de Contas da Uniao (2023) — Acordao 4113/2023-TCU-1a Camara (TC 007.400/2022-5, Sessao 30/05/2023, Ata 16/2023, Rel. Min.-Subst. Augusto Sherman)",
+      "arquivo": "tcu-acordao-4113-2023-1c-completo.pdf",
+      "url_origem": "https://contas.tcu.gov.br/sagas/SvlVisualizarRelVotoAc?codFiltro=SAGAS-SESSAO-ENCERRADA&seOcultaPagina=S&item0=805836",
+      "drive_id": "1BTgZxUr5qH4JxMOHf2Fr2vFldzQPy7QB",
+      "bytes": 329309,
+      "paginas_pdf": 8,
+      "sha256_local": "cdf7f4da59ac7485afc0aa525a7ee8633609b0529664f980f3824131eb4eb398",
+      "sha256_drive": "cdf7f4da59ac7485afc0aa525a7ee8633609b0529664f980f3824131eb4eb398",
+      "sha256_confere": true,
+      "paginas_conferidas": {
+        "p_1_e_6": "Inquerito Civil 1.34.001.007283/2021-18 (PR-SP) e Nota Tecnica 23/2021 CGPFF/DPPDD/SENACON/MJ: arrecadacao de R$ 4.650.836.611,97 para o FDD entre 2008 e 2021, dos quais R$ 3.198.177.688,74 foram subtraidos/utilizados apos a EC 109/2021",
+        "p_7_e_8": "Item 9.1: conhece da representacao do MPTCU e julga-a improcedente (FDD como fundo publico do Poder Executivo nos termos do art. 1o da Lei 9.008/1995, sujeito ao art. 5o da EC 109/2021); item 9.3: arquivamento. Zero ocorrencias de TRF no acordao."
+      }
+    },
+    {
+      "obra": "Tribunal de Contas da Uniao (2023) — Registro API oficial do Acordao 4113/2023-TCU-1a Camara (ACORDAO-COMPLETO-2556734)",
+      "arquivo": "tcu-acordao-4113-2023-api.json",
+      "url_origem": "https://pesquisa.apps.tcu.gov.br/rest/publico/base/acordao-completo/documento?termo=4113%2F2023+%22Fundo+de+Defesa+de+Direitos+Difusos%22&quantidade=5",
+      "drive_id": "1YszsSjm-1T_l0PpEDtf2M2S2fP1lWTBU",
+      "bytes": 26489,
+      "sha256_local": "1a103491b62005541e031df98be85ae9e86675875fc2b139605404b510a34cf2",
+      "sha256_drive": "1a103491b62005541e031df98be85ae9e86675875fc2b139605404b510a34cf2",
+      "sha256_confere": true,
+      "verificacao_textual": "Metadados oficiais confirmados: KEY ACORDAO-COMPLETO-2556734, TC 007.400/2022-5, Sessao 30/05/2023, Primeira Camara, Relator Augusto Sherman, situacao OFICIALIZADO"
+    },
+    {
+      "obra": "Senado Federal (2023) — CPI das ONGs: Voto em Separado (Sen. Beto Faro, PT-PA, Registro SF/23974.77742-90)",
+      "arquivo": "cpi-ongs-voto-em-separado-beto-faro-2023.pdf",
+      "url_origem": "https://legis.senado.leg.br/sdleg-getter/documento/download/2f7a1857-f41d-4dc7-a9a2-e81068b3b60f",
+      "drive_id": "1I9kGESPhU5QaWNKatrf5dUm6sT10-hNb",
+      "bytes": 4984952,
+      "paginas_pdf": 77,
+      "sha256_local": "0fe1bb6769c78d64dbbe2697e503a7b1118c1b7f5359eb04683bf72b4df376cc",
+      "sha256_drive": "0fe1bb6769c78d64dbbe2697e503a7b1118c1b7f5359eb04683bf72b4df376cc",
+      "sha256_confere": true,
+      "paginas_conferidas": {
+        "p_1_a_4": "Registro SF/23974.77742-90; critica a ausencia de fato determinado no RQS 292/2023 e ao uso tecnico impreciso de 'ONGs e OSCIPs'",
+        "p_67_a_70": "Ate a 13a audiencia nenhuma ONG foi ouvida; representantes de ONGs ouvidos em 5 de 30 reunioes; nenhum representante de controle interno ou do TCU foi ouvido; BNDES disponibilizou cerca de 32 mil registros sem auditoria de convenios especificos ou debate pratico da Lei 13.019/2014 (MROSC)",
+        "p_74_a_77": "Contestacao ao indiciamento de Mauro Oliveira Pires (ICMBio) por falta de materialidade (art. 317 CP), critica a temas estranhos ao requerimento (mineracao em TIs, licenciamento) e manifestacao pela rejeicao do Relatorio Final (p. 77)"
+      }
+    },
+    {
+      "obra": "Ministerio da Justica e Seguranca Publica (2026) — Pagina oficial 'Selecoes Anteriores' do FDD",
+      "arquivo": "mjsp-fdd-selecoes-anteriores.html",
+      "url_origem": "https://www.gov.br/mj/pt-br/assuntos/seus-direitos/consumidor/direitos-difusos/selecoes-anteriores",
+      "drive_id": "1Y9Cen-7QzCOhFkaZUmrcVgXFIS3dN3IX",
+      "bytes": 195918,
+      "sha256_local": "b17203defc8cfdbd3f444bdebacd6362a0e2a879560f5e01b4e0415b4fdcc704",
+      "sha256_drive": "b17203defc8cfdbd3f444bdebacd6362a0e2a879560f5e01b4e0415b4fdcc704",
+      "sha256_confere": true,
+      "verificacao_textual": "Captura em 29/12/2026: registra editais de 2023 (NAS - Superendividados; PRONASCI 2), 2022 (selecao de OSC para o CFDD), 2020 (Projetos Estaduais; Projetos Federais), 2019 (Estaduais/Municipais; Federais 1 e 2) e 2018 (Federais, Estaduais e Municipais). Nenhuma selecao listada para 2024, 2025 ou 2026."
+    },
+    {
+      "obra": "Senado Federal (2026) — API Dados Abertos: Materia PL 6.047/2023 (codigo 161630)",
+      "arquivo": "senado-pl-6047-2023-api.xml",
+      "url_origem": "https://legis.senado.leg.br/dadosabertos/materia/161630",
+      "drive_id": "1xHkslhXcvSBu2ldDExqH8U-B6pzq88G0",
+      "bytes": 6483,
+      "sha256_local": "c070fda548903253ba350c584aa682ec3030526df2ebc9a4a27e5fcc9ecfe838",
+      "sha256_drive": "c070fda548903253ba350c584aa682ec3030526df2ebc9a4a27e5fcc9ecfe838",
+      "sha256_confere": true,
+      "verificacao_textual": "Captura em 29/12/2026: IndicadorTramitando = Sim"
+    },
+    {
+      "obra": "Senado Federal (2026) — API Dados Abertos: Movimentacoes do PL 6.047/2023 (codigo 161630)",
+      "arquivo": "senado-pl-6047-2023-movimentacoes.xml",
+      "url_origem": "https://legis.senado.leg.br/dadosabertos/materia/movimentacoes/161630",
+      "drive_id": "1o2NYjVAvls5dZ7A7tJVqFGjRncJ-PrDd",
+      "bytes": 41536,
+      "sha256_local": "6883033cf9abf895a8909ffacce6574850e547bb82908eb40e6371991e28b2dc",
+      "sha256_drive": "6883033cf9abf895a8909ffacce6574850e547bb82908eb40e6371991e28b2dc",
+      "sha256_confere": true,
+      "verificacao_textual": "29 informes legislativos; 2025-04-23 [SACCJ]: Recebida a Emenda n. 6 (Sen. Ciro Nogueira); 2026-12-22 [SACCJ]: A proposicao continua a tramitar, nos termos do art. 332 do Regimento Interno (segue aguardando distribuicao de relatoria na CCJ desde 28/03/2025)."
+    }
+  ],
+  "lacunas_remanescentes_apos_incremento": [
+    "Portarias STN/MF 1.260/2026 e 1.464/2026 (integro teor do DOU; a base constitucional de 25% do superavit apurado ao final de cada exercicio esta provada pela EC 136/2025 art. 5o, mas o detalhamento por fundo segue apoiado no RIC 1772/2026)",
+    "Decisao especifica do TRF-3 sobre o FDD (numero do processo e inteiro teor nao localizados em custodia; nao atribuida como fato demonstrado)",
+    "Dissertacao de Eliaquim Possidonio de Lacerda Junior (UFPA/NAEA, 2023) — repositorio institucional retornou HTTP 403/410 na coleta automatizada; autoria e titulo corrigidos, PDF mantido como LACUNA",
+    "Relatorios de Gestao integrados do MJSP/FDD 2021-2025 por acao 00YA",
+    "Atas restantes do CFDD 2024-2026 (4 de ~30 em custodia)",
+    "Comprovante oficial do desfecho do PEAC 60224 (ata CFDD / processo SEI / LAI ao MJSP)"
+  ]
+}
