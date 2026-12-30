@@ -449,6 +449,8 @@ solução.
 
 ## O contraste de emprego, que é o dado mais útil da comparação
 
+> **Não usar esta seção.** Os volumes por fábrica citados abaixo são incompatíveis com a produção nacional que a própria fonte informa (150 a 200 mil m³ por ano em 200 fábricas; INBAR, 1996, v. 3, p. 159). As contas derivadas deles, inclusive a proporção entre campo e fábrica, não se sustentam e precisam ser refeitas.
+
 Uma fábrica chinesa de particulado com 150 mil metros cúbicos por ano empregava até 120 pessoas. Uma de compensado com 200
 mil metros cúbicos, 150 pessoas.
 
