@@ -9,8 +9,8 @@ data_revisao: 2026-12-29
 responsavel_curadoria: "Fabio Takwara"
 assistencia_documental: "agente de IA, sujeito a revisao humana"
 declaracao_ia: "reconciliacao nominal terminal v6 apos ato soberano de homologacao PR #571 (issuecomment-8201315873; B01-B03 PASS); registra os 45 objetos citados (40 cientificos/academicos + 5 classes proprias) e os 2 Markdown da sintese v6 homologados, preservando byte a byte as 2 homologacoes previas e os HTMLs historicos"
-titulo: "Reconciliação nominal de homologação documental — PU-VEGETAL — Fechamento Terminal v8 (EN + Agenda Autoral, 29/12/2026)"
-versao: 8
+titulo: "Reconciliação nominal de homologação documental — PU-VEGETAL — Fechamento Terminal v9 (EN + Agenda Autoral homologados, 29/12/2026)"
+versao: 9
 ---
 
 # Reconciliação nominal de homologação documental — PU-VEGETAL (Fechamento Terminal v6, 29/12/2026)
@@ -34,11 +34,11 @@ Este instrumento registra o fechamento documental terminal da gaveta `docs/analy
 | **Subtotal — Universo dos 45 objetos-fonte citados (A + B)** | **45** | **0** | **45** | 100% custodiados no Drive (SHA-256 conferido), 100% ancorados e regularizados no PR #571 (intactos byte a byte) |
 | **C. Agenda de pesquisa autoral** *(fora dos 45 objetos-fonte)* | **1** | **0** | **1** | `TESE_AUTORAL_ESPUMA_NO_COLMO_20261216.md` — homologada especificamente como agenda de pesquisa autoral (`GOAL=PU_VEGETAL_HOMOLOGACAO_EN_AGENDA_AUTORAL_R4`), `responsavel_curadoria: Fabio Takwara`, sem validação experimental direta e sem força probatória |
 | **D. Síntese canônica PT v6 + espelho determinístico** *(fora dos 45)* | **2** | **0** | **2** | `LEITURA_estado-da-arte-pu-vegetal.md` (`fe4e40a4635a`) e `estado-da-arte.md` (`abb109db3e12`), corpo idêntico byte a byte (`e12be07c14f2`), homologados no PR #571 (intactos) |
-| **E. Tradução inglesa integral da síntese v6** *(fora dos 45)* | **0** | **1** | **1** | `LEITURA_estado-da-arte-pu-vegetal_EN.md` — vinculada ao SHA-256 `fe4e40a4635a` do PT homologado, paridade 11/11 seções, 8/8 linhas de tabela, 42/42 bibliografia e 47/47 links; submetida em `em-revisao-documental` para conferência independente do Sol antes da promoção a `homologado-documentalmente` |
+| **E. Tradução inglesa integral da síntese v6** *(fora dos 45)* | **1** | **0** | **1** | `LEITURA_estado-da-arte-pu-vegetal_EN.md` — vinculada ao SHA-256 `fe4e40a4635a` do PT homologado, paridade 11/11 seções, 8/8 linhas de tabela, 42/42 bibliografia e 47/47 links; parecer Sol `APROVADO_COM_3_AJUSTES_TRADUTORIOS` (R01–R03 aplicados) e homologada sob `GOAL=PU_VEGETAL_HOMOLOGACAO_EN_AGENDA_AUTORAL_R4` |
 | **F. Fichas comerciais/rótulos não citadas (lote Boomes)** *(fora dos 45)* | 0 | 3 | 3 | Não são condição para a síntese; mantidas em `em-revisao-documental` |
 | **G. Instrumentos, índice, mapas, agenda, Art. 11.9 e pacote Sol** *(fora dos 45)* | 0 | 17 | 17 | Instrumentos operacionais/de pesquisa (fora da contagem de fontes) |
 | **H. Pareceres da auditoria interna Teco** *(fora dos 45)* | 0 | 3 | 3 | `auditoria_interna_teco/{BRIEF,PARECER,PARECER_PU-VEGETAL_R1}.md` (sem frontmatter) |
-| **Total geral de arquivos `.md` na gaveta** | **48** | **24** | **72** | 69 `.md` com frontmatter validado (`--strict`: 0 erros) + 3 em `auditoria_interna_teco/` |
+| **Total geral de arquivos `.md` na gaveta** | **49** | **23** | **72** | 69 `.md` com frontmatter validado (`--strict`: 0 erros) + 3 em `auditoria_interna_teco/` |
 
 ---
 
