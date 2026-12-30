@@ -1,6 +1,7 @@
 {
   "schema": "ACERVO_MANIFESTO_AUDITORIA_SOL_R1",
   "manifest_id": "VISAO-DO-AUTOR-PERFIL-AUTORAL-SOL-20261229-R1",
+  "revisao_rodada": "R1.1 (saneamento residual R01-R05 do parecer Sol sobre commit a9e58b9b)",
   "frente": "MTCC-MEMORIA-AUTORAL",
   "gaveta": "visao-do-autor",
   "base_commit": "70649d64",
@@ -9,8 +10,8 @@
   "artefatos_publicos": [
     {
       "path": "docs/analyses/visao-do-autor/perfil-autoral-orcid-zenodo-almanake.md",
-      "bytes": 10433,
-      "sha256": "b8110722d3e99140dc32eee85a1ae63b3bc82275d343fb5d05b5a240240c477b"
+      "bytes": 11046,
+      "sha256": "2415c9fee2f771a1a24156d6bb835dfb363fa412eb06be07ccb08568cfd03d84"
     },
     {
       "path": "docs/analyses/visao-do-autor/auditoria_sol_perfil_r1/INSTRUMENTO_AUDITORIA_SOL_PERFIL_AUTORAL_R1.md",
