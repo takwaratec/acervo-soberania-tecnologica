@@ -137,14 +137,15 @@ existe.
 ## Construção, o único ramo com cadeia completa
 
 É o único ramo do bambu brasileiro em que o país tem, ao mesmo tempo, norma publicada, ensaio de propriedade mecânica e
-obra construída com desempenho medido. São 435 estudos reunidos, a maior base temática do levantamento.
+obra construída estudada, com ensaio de propriedades e patologia documentada. São 435 estudos reunidos, a maior base temática
+do levantamento.
 
 Serve de modelo ao decreto por uma razão simples. O que funcionou ali foi a sequência, com comissão de estudo, norma de
 projeto, norma de ensaio e depois norma de execução. Nada disso existiu para a celulose, e é por isso que a celulose fechou.
 
 ## Comércio exterior, medido em série própria
 
-A base bruta do Ministério do Desenvolvimento, com doze arquivos anuais de 2020 a 2025 e vinte códigos de classificação
+A base bruta do Ministério do Desenvolvimento, com doze arquivos anuais de 2020 a 2025 e dezoito códigos de classificação
 que descrevem bambu, permite uma conta que ninguém no setor faz.
 
 | ano | importação (milhões de dólares) | exportação (milhões de dólares) |
@@ -434,11 +435,8 @@ da cadeia e o que menos dado tem.
 
 ## O que o Brasil precisa saber da China, e não sabe
 
-A articulação relata que a China sinalizou compartilhamento de pesquisas e abertura de patentes. Se isso é verdade, a
-urgência do decreto muda de natureza, porque deixa de ser pedido de proteção e passa a ser condição para receber o que já
-está sendo oferecido.
-
-Mas três coisas precisam ser sabidas antes de assinar qualquer cooperação.
+Se a cooperação com a China avançar, a urgência do decreto muda de natureza, porque deixa de ser pedido de proteção e passa
+a ser condição para receber tecnologia. E três coisas precisam ser sabidas antes de assinar qualquer cooperação.
 
 A primeira é o que está patenteado e o que está livre: o INPI responde a primeira metade, com 91 processos de bambu no título, 76 brasileiros e 3 chineses, e a segunda metade, o que está livre, pede a leitura das reivindicações e a busca no escritório chinês. A segunda é qual tratamento é usado na ponta
 chinesa, se o colmo é transformado em natura ou com tratamento inerte, o que decide o impacto ambiental da transferência. A
@@ -588,7 +586,18 @@ BRASIL. Lei nº 12.484, de 15 de setembro de 2011. Política Nacional de Incenti
 Bambu.
 
 BRASIL. Ministério do Desenvolvimento, Indústria, Comércio e Serviços. Base bruta do Comex Stat, arquivos anuais de 2020 a
-2025, detalhados por NCM.
+2025, detalhados por NCM. Recorte de 18 códigos descritos como bambu: 14011000, 20059100, 44021000, 44092100, 44121000,
+44187300, 44189100, 44191100, 44191200, 44191900, 44219100, 46012100, 46019200, 46021100, 47063000, 48236100, 94015200 e
+94038200.
+
+BUSSINGER, Brianna Catharina. Bambu: sistemas estruturais contemporâneos na prática arquitetônica. Dissertação (Mestrado em
+Arquitetura e Urbanismo), FAU-USP, São Paulo, 2024.
+
+CONFERÊNCIA NACIONAL DE ENGENHARIA E TECNOLOGIA DA CONSTRUÇÃO (CONTECC). Patologias em estruturas de bambu: estudo de caso do
+Quiosque do Coco, Rio Branco, Acre. 2025.
+
+GUTIÉRREZ-GONZÁLEZ, Mateo; TAKEUCHI-TAM, Caori Patricia. Efecto del contenido de humedad en la resistencia a tensión paralela a
+la fibra del bambú Guadua angustifolia Kunth. 2014.
 
 REMADE. Celulose a partir de bambu é produzida no nordeste. 22 de novembro de 2005, reproduzindo O Papel e SBS.
 
