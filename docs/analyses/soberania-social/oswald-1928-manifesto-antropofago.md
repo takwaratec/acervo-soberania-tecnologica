@@ -113,3 +113,7 @@ o manifesto é a formulação mais influente dessa posição no Brasil.
 - a recusa de todas as catequeses (p. 1);
 - a devoração da civilização do colonizador (p. 3);
 - a política como ciência da distribuição (p. 3).
+
+## Acréscimo de 30/12/2026: a tese da filiação
+
+Trechos conferidos na transcrição custodiada, p. 1, que sustentam a leitura do manifesto como formulação da origem ameríndia da crítica europeia: «Sem nós a Europa não teria sequer a sua pobre declaração dos direitos do homem»; «Filiação. O contato com o Brasil Caraíba. Ori Villegaignon print terre. Montaig-ne. O homem natural. Rousseau. Da Revolução Francesa ao Romantismo».

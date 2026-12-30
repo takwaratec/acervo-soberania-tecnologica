@@ -32,7 +32,7 @@ declaracao_ia: "ficha produzida por agente de IA com extração automática do t
 
 ## 1. Identidade e objeto
 
-**Fato da fonte.** Plano publicado por MMA, MDIC e Ministério da Fazenda no âmbito da Estratégia Nacional de Bioeconomia (Decreto nº 12.044/2024). Organiza-se em três eixos, oito missões, 21 metas e 185 ações estratégicas. A folha de créditos traz João Paulo Ribeiro Capobianco como ministro do Meio Ambiente (PDF, p. 2); Marina Silva assina uma das cartas de apresentação como ex-ministra. A presidência da Comissão Nacional de Bioeconomia (CNBio) é rotativa entre MDIC, MMA e Fazenda (PDF, p. 5).
+**Fato da fonte.** Plano publicado por MMA, MDIC e Ministério da Fazenda no âmbito da Estratégia Nacional de Bioeconomia (Decreto nº 12.044/2024). Organiza-se em três eixos, oito missões, 21 metas e 185 ações estratégicas. A folha de créditos traz João Paulo Ribeiro Capobianco como ministro do Meio Ambiente (PDF, p. 2); Marina Silva assina uma das cartas de apresentação como ex-ministra. Ela participou do lançamento público, em 1º de abril de 2026, ainda apresentada como ministra ([Agência Brasil](https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-04/governo-apresenta-plano-para-desenvolver-bioeconomia-no-pais)), e deixou a pasta no mesmo dia. A presidência da Comissão Nacional de Bioeconomia (CNBio) é rotativa entre MDIC, MMA e Fazenda (PDF, p. 5).
 
 **Atos anteriores ao plano.** A Resolução CNBio nº 7, de 7 de novembro de 2025, propõe missões, ações estratégicas e indicadores. A Resolução CNBio nº 8, de 5 de março de 2026, aprova as metas e altera os anexos.
 
