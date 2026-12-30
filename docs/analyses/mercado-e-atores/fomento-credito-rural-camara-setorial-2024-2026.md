@@ -1,13 +1,14 @@
 ---
 tipo_documental: instrumento-de-pesquisa
 estado_documental: em-revisao-documental
-versao: 1
+versao: 2
 titulo: "Fomento público, crédito rural e instância setorial do bambu (2024–2026) — complementação da Chamada CNPq 66/2013"
 data_revisao: 2026-12-29
 responsavel_curadoria: Fabio Takwara
 gaveta: mercado-e-atores
 frente: MERCADO-E-ATORES
-fonte_primaria: "Lei nº 12.484/2011 (PNMCB), registros públicos da Comissão de Agricultura da Câmara dos Deputados (2025), MAPA (Câmara Setorial de Fibras Naturais), MDA/SAF (Pronaf Floresta), BNDES e registros públicos da Chamada CNPq/MCTI nº 66/2013"
+fonte_primaria: "Lei nº 12.484/2011 (Planalto, custodiada), REQ 243/2025 e Evento 80452 da CAPADR/Câmara dos Deputados (custodiados), MAPA (Câmara Setorial de Fibras Naturais), MDA/SAF (Pronaf Floresta), BNDES e registros públicos da Chamada CNPq/MCTI nº 66/2013"
+hash_sha256: "c454c1dd38c1ab1042ffb96da1b6b1b7b153aadb471ba89a6b93b08dbb23ed9a"
 declaracao_ia: "produção assistida por inteligência artificial, baseada em busca pública aberta; atas integrais da Câmara, extratos bancários agregados (BNDES/BB) e lista nominal integral da Chamada 66/2013 permanecem pendentes de custódia ou pedido LAI"
 ---
 
@@ -17,7 +18,7 @@ Esta nota complementa as peças [editais-federais-do-bambu.md](editais-federais-
 
 ## 1. Regulamentação da Lei nº 12.484/2011 e agenda legislativa recente (2025–2026)
 
-O Art. 4º da Lei nº 12.484/2011 prevê crédito rural sob condições favorecidas, assistência técnica e certificação de origem e qualidade. Até o final de 2026, o Poder Executivo federal ainda não havia editado o decreto regulamentador da PNMCB. Em audiência pública realizada na **Comissão de Agricultura da Câmara dos Deputados no final de 2025**, entidades do setor — entre elas a **ABRAFIBRAS/AproBambu** e a **Rede Brasileira do Bambu (RBB)** — voltaram a cobrar a edição do decreto, apontando a insegurança jurídica (inclusive quanto ao enquadramento ambiental de espécies exóticas) como barreira para linhas de crédito dedicadas.
+O Art. 4º da Lei nº 12.484/2011 (texto oficial custodiado em `planalto_lei_12484_2011_pnmcb.html`, `sha256: 11aebb86...`) prevê crédito rural sob condições favorecidas, assistência técnica e certificação de origem e qualidade. Até o final de 2026, o Poder Executivo federal ainda não havia editado o decreto regulamentador da PNMCB. Em **16 de dezembro de 2025**, por força do **Requerimento nº 243/2025** (Dep. Giovani Cherini, PL/RS), a **Comissão de Agricultura da Câmara dos Deputados (CAPADR)** realizou audiência pública oficial (Evento nº `80452`, 29 deputados presentes) reunindo MAPA, MDA/SAF, MCTI, Embrapa, UnB, ABRAFIBRAS, RBB, BambuSC, BambuBR e associações estaduais — detalhada com selos primários custodiados em [ficha-camara-capadr-req-243-2025-audiencia-pnmcb.md](ficha-camara-capadr-req-243-2025-audiencia-pnmcb.md).
 
 ## 2. Crédito rural e instâncias federais existentes fora de decreto específico
 

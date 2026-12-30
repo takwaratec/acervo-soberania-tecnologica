@@ -1,13 +1,14 @@
 ---
 tipo_documental: instrumento-de-pesquisa
 estado_documental: em-revisao-documental
-versao: 1
+versao: 2
 titulo: "Destino fundiário das terras do Grupo João Santos (2024–2026): acordo PGFN–INCRA–MDA e impacto sobre a lacuna da antiga Itapagé"
 data_revisao: 2026-12-29
 responsavel_curadoria: Fabio Takwara
 gaveta: mercado-e-atores
 frente: MERCADO-E-ATORES
-fonte_primaria: "Decreto nº 11.995/2024 (Programa Terra da Gente), processo de Recuperação Judicial do Grupo João Santos (15ª Vara Cível do Recife) e cobertura jornalística especializada sobre o acordo PGFN/INCRA/MDA (2025–2026)"
+fonte_primaria: "Decreto nº 11.995/2024 (Planalto, custodiado em 00_CUSTODIA_R4), processo de Recuperação Judicial do Grupo João Santos (15ª Vara Cível do Recife) e cobertura sobre o acordo PGFN/INCRA/MDA (2025–2026)"
+hash_sha256: "40e504bdea9589b02e92bac0470ce001408ce826b2dbd512a0b2cfcef1145360"
 declaracao_ia: "produção assistida por inteligência artificial, baseada em busca pública aberta; atos integrais da PGFN/INCRA e matrículas fundiárias pendentes de custódia em PDF"
 ---
 
@@ -49,7 +50,7 @@ Se parcela relevante dos antigos maciços industriais de *Bambusa vulgaris* em C
 
 ## Referências
 
-- BRASIL. *Decreto nº 11.995, de 15 de abril de 2024* (institui o Programa Nacional de Reforma Agrária — Terra da Gente).
+- BRASIL. *Decreto nº 11.995, de 15 de abril de 2024* (institui o Programa Nacional de Reforma Agrária — Terra da Gente). Texto oficial custodiado em `gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/mercado-e-atores-fontes-primarias-20261229/planalto_decreto_11995_2024_terra_da_gente.html` (`sha256: 40e504bdea9589b02e92bac0470ce001408ce826b2dbd512a0b2cfcef1145360`).
 - BRASIL. Tribunal de Justiça de Pernambuco (15ª Vara Cível da Comarca do Recife). *Processo de Recuperação Judicial do Grupo João Santos* (referência processual citada em fontes públicas, 2024–2026).
 - BRASIL DE FATO; MOVIMENTO ECONÔMICO; PARAÍBA JÁ; LIPPERT ADVOGADOS. Cobertura sobre o acordo de transação tributária PGFN–Grupo João Santos e adjudicação de 28 imóveis rurais (72.505,69 ha, 33 assentamentos no Maranhão e Paraíba) ao INCRA/MDA, 2025–2026. Consulta aberta em 29/12/2026 (documentos oficiais primários do DOU/PGFN pendentes de custódia).
 - ACERVO SOBERANIA TECNOLÓGICA. [As duas fábricas de celulose e papel de bambu do Nordeste](celulose-e-papel-de-bambu-nordeste.md). Gaveta `mercado-e-atores`, 2026.
