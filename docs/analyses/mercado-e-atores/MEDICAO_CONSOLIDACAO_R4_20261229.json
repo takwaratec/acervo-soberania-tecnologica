@@ -1,0 +1,100 @@
+{
+  "schema": "ACERVO_MEDICAO_CONSOLIDACAO_R4",
+  "frente": "MERCADO-E-ATORES",
+  "data": "2026-12-29",
+  "base_homologada_preservada": "eae8dbbbc1c02d6842cfb83d198c1f8d264c777a",
+  "genealogia_deltas": {
+    "pr_574_homologado": "eae8dbbbc1c02d6842cfb83d198c1f8d264c777a",
+    "pr_578_incremento_fichas": "84ce42e72bfa6d51e12d1b64625726ea01d55edc",
+    "pr_579_fontes_primarias": "6ea08db46086ceed8a4baea1baa16495971e97ac"
+  },
+  "parecer_referencia": "https://github.com/takwaratec/acervo-soberania-tecnologica/pull/578#issuecomment-8201036892",
+  "total_arquivos_no_delta": 17,
+  "arquivos": [
+    {
+      "arquivo": "docs/analyses/mercado-e-atores/GOAL_INCREMENTO_FICHAS_R4_20261229.md",
+      "bytes": 9736,
+      "sha256": "941a62afa8d7672c7f89d25373e5dd8637d8542ba33ea59091f8a9430665a868"
+    },
+    {
+      "arquivo": "docs/analyses/mercado-e-atores/LEITURA_ESTADO_DA_ARTE_MERCADO_E_ATORES_V3_CANDIDATA.html",
+      "bytes": 39991,
+      "sha256": "cc6a899713553cf3d4d3b268d51214ef012937f31bf5db7f5b050b83273fcdd7"
+    },
+    {
+      "arquivo": "docs/analyses/mercado-e-atores/MEDICAO_INCREMENTO_PR578_20261229.json",
+      "bytes": 2156,
+      "sha256": "2e906c4083572f3e9f43909dc57508d6f4cdf5961b234a8cd73a9d4a54efe98d"
+    },
+    {
+      "arquivo": "docs/analyses/mercado-e-atores/PARECER_DIFERENCAS_CONSOLIDACAO_R4_20261229.md",
+      "bytes": 9404,
+      "sha256": "ecd68fc26105089ee23266e117c801fc839c38ac81b176d993b63863153552dc"
+    },
+    {
+      "arquivo": "docs/analyses/mercado-e-atores/REGISTRO_CUSTODIA_FONTES_PRIMARIAS_20261229.md",
+      "bytes": 4636,
+      "sha256": "dfc3c05cd4532f6634fb6deb7fc857c0242acd4e4180a2edff671d69e70634c5"
+    },
+    {
+      "arquivo": "docs/analyses/mercado-e-atores/SUBSIDIOS_CRUZADOS_BAMBU_POLITICA_20261229.md",
+      "bytes": 10821,
+      "sha256": "110044b5ec9f0a85b6367b27b8c5ca7f199c594bde4fd0d3e44e31770fd4296e"
+    },
+    {
+      "arquivo": "docs/analyses/mercado-e-atores/celulose-e-papel-de-bambu-nordeste.md",
+      "bytes": 12740,
+      "sha256": "55a5a8ddb97bfc3c87c4e200b03e8020293ae6a25f159906ed04f41aabc70e3e"
+    },
+    {
+      "arquivo": "docs/analyses/mercado-e-atores/comex-2020-2025-bambu-por-ncm.md",
+      "bytes": 12595,
+      "sha256": "efffd1e44f79bf40da4e50bb10b2db38f5bc11890d54667dfd40b80e9cdd06b4"
+    },
+    {
+      "arquivo": "docs/analyses/mercado-e-atores/editais-federais-do-bambu.md",
+      "bytes": 13963,
+      "sha256": "03930d71d74a7e0493ab8afac47519f167ec7d9c45b21289b2ca17f008f00fee"
+    },
+    {
+      "arquivo": "docs/analyses/mercado-e-atores/estado-da-arte-mercado-e-atores.md",
+      "bytes": 32969,
+      "sha256": "70a3f2198ea69dc1a0999d6a46b0990aca82c7209e09ba42b0a650ba84177ee4"
+    },
+    {
+      "arquivo": "docs/analyses/mercado-e-atores/ficha-camara-capadr-req-243-2025-audiencia-pnmcb.md",
+      "bytes": 14757,
+      "sha256": "d7c4813908ac919d0c41c844df7b116c0240059ef37f6e93892a9db18e567b20"
+    },
+    {
+      "arquivo": "docs/analyses/mercado-e-atores/fomento-credito-rural-camara-setorial-2024-2026.md",
+      "bytes": 9313,
+      "sha256": "af0ecf43776f1359f28574aaa20e373a695f6c8650fda4689dae2468d5e67c77"
+    },
+    {
+      "arquivo": "docs/analyses/mercado-e-atores/grupo-joao-santos-pgfn-incra-terras-2026.md",
+      "bytes": 9367,
+      "sha256": "c0b68f5a86977a12aa3f6953f889c1e24dbda6817a1540511bd29318d9668270"
+    },
+    {
+      "arquivo": "docs/analyses/mercado-e-atores/index.md",
+      "bytes": 10663,
+      "sha256": "db09f94517682f35a70aa171f176149e32924286948fc4ebe2537f9c84c25c2a"
+    },
+    {
+      "arquivo": "docs/analyses/mercado-e-atores/lima-2019-panorama-iniciativas-bambu.md",
+      "bytes": 21012,
+      "sha256": "d932477e951f329ff0fa091eb3f62850d9f1e8bcb13f9c1b9668b29c60a3ee1f"
+    },
+    {
+      "arquivo": "docs/analyses/mercado-e-atores/raio-x-entidades-bambusc-bambubr-rbb.md",
+      "bytes": 14007,
+      "sha256": "2d79518448c9e9088d14c27ed5cd28711c1359e651e858127c15c3adb4ea529c"
+    },
+    {
+      "arquivo": "docs/analyses/mercado-e-atores/registro-publico-entidades-cnpj-cnae.md",
+      "bytes": 13217,
+      "sha256": "ceefe8f2a878b09e1c96ee4b2fca357dcc3f74ff6eb8022031ef44ff402f8445"
+    }
+  ]
+}
