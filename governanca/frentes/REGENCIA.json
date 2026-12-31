@@ -26,7 +26,9 @@
   "docs/metodologia.md",
   "ops/command-center/task-results/REGENCIA-SANEAMENTO-METODOLOGICO-FICHAMENTO-20261227/**",
   "scripts/inventariar_ttr.py",
-  "tests/test_check_escopo_do_diff.py"
+  "tests/test_check_escopo_do_diff.py",
+  "AGENTS_BASE.md",
+  "GOVERNANCA_VERSION.yaml"
  ],
  "nome_humano": "Regência — regras, gates e instrumentos do acervo",
  "aberta_por": "FABIO_SOBERANO",
@@ -37,7 +39,7 @@
  "origem": "TOPICO_ABERTO_PELO_SOBERANO",
  "nao_e_map": true,
  "aviso": "escopo declarado nos caminhos de regra, instrumento e nos arquivos metodológicos/operacionais nomeados; conteúdo científico, gavetas e worktrees de outras frentes permanecem fora",
- "nota_emenda": "2026-11-28: A11 escrita; escopo ganha _privado/custodia-backup-001/** (recibo), scripts/tests/.github (instrumento) e AGENTS_LOCAL.md. 2026-12-04: scripts/pacote_auditoria entra no escopo (ferramenta de selagem orfa; sem dono desde 2026-11-29). 2026-12-27: emenda autorizada por FABIO_TAKWARA para o saneamento do Método R4 de Fichamento: caminhos operacionais sem dono são nomeados individualmente, junto do relatório e inventário desta tarefa e do teste do A9. docs/analyses/bambu-plastico/** permanece com BAMBU-PLASTICO e não entra nesta emenda.",
+ "nota_emenda": "2026-11-28: A11 escrita; escopo ganha _privado/custodia-backup-001/** (recibo), scripts/tests/.github (instrumento) e AGENTS_LOCAL.md. 2026-12-04: scripts/pacote_auditoria entra no escopo (ferramenta de selagem orfa; sem dono desde 2026-11-29). 2026-12-27: emenda autorizada por FABIO_TAKWARA para o saneamento do Método R4 de Fichamento: caminhos operacionais sem dono são nomeados individualmente, junto do relatório e inventário desta tarefa e do teste do A9. docs/analyses/bambu-plastico/** permanece com BAMBU-PLASTICO e não entra nesta emenda. 2026-12-31: emenda autorizada por FABIO_TAKWARA: AGENTS_BASE.md e GOVERNANCA_VERSION.yaml, sem dono, entram para retirar o vínculo com o repositório mentoria-takwara.",
  "historico_write_scope": [
   {
    "em": "2026-11-28T17:40:00Z",
@@ -214,6 +216,68 @@
     "tests/test_check_escopo_do_diff.py"
    ],
    "motivo": "Ato de FABIO_TAKWARA, 2026-12-27: a regência assume a publicação do Método R4 de Fichamento e do inventário do passivo, incluindo as instruções operacionais sem dono. Os caminhos foram medidos nominalmente contra o registro; o roteiro em docs/analyses/bambu-plastico/** continua na frente BAMBU-PLASTICO. O A9 deve comparar colisões somente dentro do mesmo repo; o teste do comparador acompanha a emenda."
+  },
+  {
+   "em": "2026-12-31T21:35:03Z",
+   "por": "REGENCIA",
+   "autorizado_por": "FABIO_TAKWARA",
+   "escopo_anterior": [
+    ".github",
+    "AGENTS.md",
+    "AGENTS_LOCAL.md",
+    "_privado/custodia-backup-001",
+    "configs",
+    "governanca",
+    "scripts/check_destino_de_custodia.py",
+    "scripts/check_escopo_do_diff.py",
+    "scripts/check_remocao_bloqueada.py",
+    "scripts/gate_governanca_unico.py",
+    "scripts/inventariar_acervo.py",
+    "scripts/pacote_auditoria",
+    "scripts/validate_frontmatter.py",
+    "scripts/verifica_ponteiro_runtime.py",
+    "FLUXO_COMPLEMENTAR_AUDITORIA_AGROECOLOGIA.md",
+    "GOVERNANCA_DOCUMENTAL.md",
+    "INVENTARIO_ACERVO.md",
+    "PLANO_DECOUPAGEM_FICHAMENTO_AGROECOLOGIA.md",
+    "PLANO_EXECUCAO_AUDITORIA_AGROECOLOGIA.md",
+    "README.md",
+    "docs/index.md",
+    "docs/metodologia.md",
+    "ops/command-center/task-results/REGENCIA-SANEAMENTO-METODOLOGICO-FICHAMENTO-20261227/**",
+    "scripts/inventariar_ttr.py",
+    "tests/test_check_escopo_do_diff.py"
+   ],
+   "escopo_novo": [
+    ".github",
+    "AGENTS.md",
+    "AGENTS_LOCAL.md",
+    "_privado/custodia-backup-001",
+    "configs",
+    "governanca",
+    "scripts/check_destino_de_custodia.py",
+    "scripts/check_escopo_do_diff.py",
+    "scripts/check_remocao_bloqueada.py",
+    "scripts/gate_governanca_unico.py",
+    "scripts/inventariar_acervo.py",
+    "scripts/pacote_auditoria",
+    "scripts/validate_frontmatter.py",
+    "scripts/verifica_ponteiro_runtime.py",
+    "FLUXO_COMPLEMENTAR_AUDITORIA_AGROECOLOGIA.md",
+    "GOVERNANCA_DOCUMENTAL.md",
+    "INVENTARIO_ACERVO.md",
+    "PLANO_DECOUPAGEM_FICHAMENTO_AGROECOLOGIA.md",
+    "PLANO_EXECUCAO_AUDITORIA_AGROECOLOGIA.md",
+    "README.md",
+    "docs/index.md",
+    "docs/metodologia.md",
+    "ops/command-center/task-results/REGENCIA-SANEAMENTO-METODOLOGICO-FICHAMENTO-20261227/**",
+    "scripts/inventariar_ttr.py",
+    "tests/test_check_escopo_do_diff.py",
+    "AGENTS_BASE.md",
+    "GOVERNANCA_VERSION.yaml"
+   ],
+   "motivo": "Ato de FABIO_TAKWARA, 2026-12-31: o repositório mentoria-takwara não deve interferir no acervo. Os dois arquivos que o declaram como origem não tinham frente; a regência os recebe para retirar o vínculo."
   }
  ],
  "sincronizacoes": [
