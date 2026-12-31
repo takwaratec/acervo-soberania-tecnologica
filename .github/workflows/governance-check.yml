@@ -64,7 +64,28 @@ jobs:
         if: github.event_name == 'pull_request'
         env:
           CORPO: ${{ github.event.pull_request.body }}
+          BASE_REF: ${{ github.base_ref }}
+          DE_FORA: ${{ github.event.pull_request.head.repo.full_name != github.repository }}
         run: |
+          # Contribuicao de fora (PR aberta a partir de um fork): quem chega nao conhece as frentes.
+          # Em vez de FRENTE, vale uma regra fixa e mais estreita: so criar ou alterar .md em
+          # docs/analyses/. Delecao, renomeacao, link simbolico e qualquer outro caminho reprovam.
+          # PR de dentro do repositorio segue na regua do write_scope, sem mudanca.
+          if [ "$DE_FORA" = "true" ]; then
+            git -c core.quotePath=false diff --raw --no-renames "origin/$BASE_REF...HEAD" -- > /tmp/diff_de_fora.txt \
+              || { echo "::error::Nao foi possivel medir o diff (NAO_MEDIDO)."; exit 2; }
+            if [ ! -s /tmp/diff_de_fora.txt ]; then
+              echo "::error::Nenhuma alteracao a medir (NAO_MEDIDO)."; exit 2
+            fi
+            FORA=$(grep -vE $'^:[0-7]{6} 100644 [0-9a-f]+ [0-9a-f]+ [AM]\tdocs/analyses/[^\t]+\\.md$' /tmp/diff_de_fora.txt || true)
+            if [ -n "$FORA" ]; then
+              echo "$FORA"
+              echo "::error::Pedidos de fora so podem criar ou alterar arquivos .md em docs/analyses/. Veja .github/CONTRIBUTING.md."
+              exit 1
+            fi
+            echo "CONTRIBUICAO_DE_FORA: caminhos permitidos. O conteudo depende de leitura humana."
+            exit 0
+          fi
           FRENTE=$(printf '%s' "$CORPO" | grep -oiE 'FRENTE=[A-Z0-9_-]+' | head -1 | cut -d= -f2)
           if [ -z "$FRENTE" ]; then
             echo "::error::A PR nao declara FRENTE=<nome> no corpo. Sem frente declarada nao ha escopo a medir."
