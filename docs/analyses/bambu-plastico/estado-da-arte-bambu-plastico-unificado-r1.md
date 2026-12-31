@@ -1,8 +1,10 @@
 ---
 tipo_documental: estado-da-arte
-estado_documental: em-revisao-documental
-estado_anterior: homologado-documentalmente
+estado_documental: homologado-documentalmente
+estado_anterior: em-revisao-documental
 homologacao_automatica: false
+data_homologacao: 2026-12-30
+homologado_por: "Fabio Takwara (ato soberano expresso em 2026-12-30, após leitura do texto em português)"
 autoria_publica: Fabio Takwara
 editoria: "Bambu-Plástico"
 vinheta: "Bambu, plástico e biomateriais"
