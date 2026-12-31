@@ -76,7 +76,6 @@ Os Anais são **memória histórica autoral** (tipo `memoria-historica`): docume
 | E-BAM-001 (Oficina FUP, 2018) | FUP/UnB (apoio docente) | Instrutor | ✅ OK — papel de instrutor registrado; sem autoria institucional indevida |
 | E-BAM-003 (LaPeCFaS — PEAC 60224, 2018–2022) | Profª. Dra. Tânia Cristina da Silva Cruz (FUP/UnB); financiamento Acordo UnB/MPT (PAJ 000608.2009.10.000/8-01) | Instrutor técnico | ✅ OK — coordenação formal atribuída à docente; instrução técnica atribuída a Fabio Takwara |
 | E-BAM-004 (Usina IFB — PROGRUPOS, 2018–2020) | Docente do IFB Campus Planaltina: "Prof. Dr. Vicente Virgolino de Souza Neto" (conforme os Anais) | Responsável técnico / instrutor | ⚠️ **PENDÊNCIA DE VERIFICAÇÃO (P-01)** — os Anais registram "Vicente Virgolino de Souza Neto"; o perfil do Acervo em `respaldo-academico/perfil-vicente-borges.md` registra "Vicente de Paulo Borges Virgolino da Silva" como docente do IFB Campus Planaltina. Os nomes não coincidem integralmente. Não afirmar identidade nem divergência de pessoa sem conferir o processo `23098.014691.2018-20` e a documentação do PROGRUPOS. O papel de Fabio Takwara (responsável técnico/instrutor) não é afetado por esta pendência. |
-| E-BAM-006 (Mutirão do Bem Viver, 2018–2019) | No âmbito do LaPeCFaS/PEAC (FUP/UnB) | Instrutor / execução técnica | ✅ OK — contexto do PEAC declarado |
 | E-BAM-011 (PIBITI/UniCEUB, 2020–2021) | Profª. Dra. Ludmila de Araújo Correia (orientação formal); bolsista e autor acadêmico: Lucas Aciole Vanderlei Pereira | Prototipagem e apoio técnico (Takwara/Ecolaborativa) | ✅ OK — papéis separados conforme o complemento (seção 7.5); os resultados do relatório acadêmico não são atribuídos a Fabio Takwara, e a contribuição técnica documentada não é apagada |
 | E-BAM-003 (manejo ESECAE/IBRAM, 2018) | IBRAM — autorização de poda e colheita de espécies exóticas invasoras na ESECAE | Instrutor técnico (uso da biomassa em atividades do LaPeCFaS) | ✅ OK — autorização e parceria declaradas; a origem da biomassa é registrada como manejo de exóticas invasoras, não como extração de nativas |
 
@@ -97,7 +96,6 @@ Os Anais são **memória histórica autoral** (tipo `memoria-historica`): docume
 | E-BAM-003 (LaPeCFaS/PEAC) | não | canteiro, oficinas, certificações, processos empíricos de imunização (sem medição) | ✅ OK — ver R-ANAIS-01 (pendência de registro de parâmetros dos processos empíricos) |
 | E-BAM-004 (Usina IFB) | não | projeto, montagem, oficinas, formação; funcionamento observado | ✅ OK — ver R-ANAIS-02 (autotermia não medida) |
 | E-BAM-005 (CFDD) | não | mérito técnico sem execução | ✅ OK |
-| E-BAM-006 (Mutirão Xukuru) | não | capacidade de construir, técnicas aplicadas, existência material da obra | ✅ OK |
 | E-BAM-007 (Emenda CLDF) | não | pleito formalizado | ✅ OK |
 | E-BAM-008 (Dia Mundial do Bambu) | não | mutirão realizado; funcionamento do forno observado sem protocolo | ✅ OK — observação empírica, não medição |
 | E-BAM-009 (Certificado IFB) | não | competência técnica profissional atestada pela PRAD/IFB | ✅ OK — não é laudo de produto |
