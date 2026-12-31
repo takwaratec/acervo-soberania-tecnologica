@@ -1,0 +1,52 @@
+{
+  "schema": "ACERVO_MANIFESTO_AUDITORIA_SOL_R1",
+  "manifest_id": "VISAO-DO-AUTOR-PERFIL-AUTORAL-SOL-20261229-R1",
+  "revisao_rodada": "R1.1 (saneamento residual R01-R05 do parecer Sol sobre commit a9e58b9b)",
+  "frente": "MTCC-MEMORIA-AUTORAL",
+  "gaveta": "visao-do-autor",
+  "base_commit": "70649d64",
+  "data": "2026-12-29",
+  "orcid_canonico": "0000-0001-8815-3885",
+  "artefatos_publicos": [
+    {
+      "path": "docs/analyses/visao-do-autor/perfil-autoral-orcid-zenodo-almanake.md",
+      "bytes": 11046,
+      "sha256": "2415c9fee2f771a1a24156d6bb835dfb363fa412eb06be07ccb08568cfd03d84"
+    },
+    {
+      "path": "docs/analyses/visao-do-autor/auditoria_sol_perfil_r1/INSTRUMENTO_AUDITORIA_SOL_PERFIL_AUTORAL_R1.md",
+      "bytes": 4773,
+      "sha256": "63d84c5db5fccdf3d32a79fdb6633e3a80ae38a40f5a9e0f1d87cbebf20a240c"
+    }
+  ],
+  "fontes_privadas_referenciadas_fora_do_git": [
+    {
+      "id": "P01",
+      "arquivo": "Curriculum_Fabio Resck.pdf",
+      "bytes": 88167,
+      "sha256": "07e95624367e7af04946f74671a2734bec2002d2011d053adc925d60ba709177",
+      "custodia": "privada_local"
+    },
+    {
+      "id": "P02",
+      "arquivo": "Portifólio_Fabio-2009.pdf",
+      "bytes": 543963,
+      "sha256": "112bcb9f4c76ec6eec49cfda22ab408883995e2e3322d78a1f87213c56d55371",
+      "custodia": "privada_local"
+    },
+    {
+      "id": "P03",
+      "arquivo": "Fabio Resck -Perfil completo.pdf",
+      "bytes": 11245957,
+      "sha256": "f79e91439a0bcaa405c7c8320481e67493d8a05be17d79732825d4649c9d7873",
+      "custodia": "privada_local"
+    },
+    {
+      "id": "P04",
+      "arquivo": "CURRICULUM 2020 - Fabio Takwara.pdf",
+      "bytes": 66622,
+      "sha256": "2c3ee28bb3d14ea954801d3add2fe36f6f75492847dc53b5b993b67398507f01",
+      "custodia": "privada_local"
+    }
+  ]
+}
