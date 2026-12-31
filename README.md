@@ -94,6 +94,8 @@ Pesquisadores, estudantes, profissionais, autores e organizações podem contrib
 
 Nenhuma contribuição é publicada automaticamente: todas passam por identificação, rastreabilidade e revisão humana.
 
+O passo a passo, por formulário ou por Pull Request, está no [guia de contribuição](.github/CONTRIBUTING.md).
+
 ## Reproduzir e validar
 
 ```bash
