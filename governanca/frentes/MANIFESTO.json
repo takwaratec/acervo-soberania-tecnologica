@@ -3,8 +3,8 @@
  "origem_repo": "takwaratec/TakwaraTec-Laboratorio-Editorial",
  "por_que_uma_copia": "o repositorio de governanca e privado e o acervo e publico",
  "mantido_por": "REGENCIA",
- "origem_commit": "b172bd3933a8f9b8094f5e7102e3ed1bd73a54ff",
- "sincronizado_em": "2026-12-29",
+ "origem_commit": "90e47f6b88b01fcfb78ae2f033ff68164ffe642c",
+ "sincronizado_em": "2026-12-31",
  "arquivos": {
   "ALMANAKE.json": {
    "sha256": "b516c72456d18b2ce05602041f4d0c5c049a1bc620bd2a2f58dab1d2331c10df",
@@ -155,8 +155,8 @@
    "bytes": 3263
   },
   "REGENCIA.json": {
-   "sha256": "b8b6143a435fd1966cd19825311d1f23189f00ab24b2aefc028c271e0e5bf778",
-   "bytes": 8921
+   "sha256": "b4adeba6caefd7edd374f8eb9ff048832e98bc536900a96cd7fe40197c3e2005",
+   "bytes": 11348
   },
   "SANEAMENTO.json": {
    "sha256": "b5c3621f840c3a6a66ddaf01d99e091cd4bbb485b087cf59b0d9787f8c2f49b3",
