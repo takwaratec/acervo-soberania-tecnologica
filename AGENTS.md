@@ -4,7 +4,7 @@
 
 Antes de executar qualquer tarefa, leia nesta ordem:
 
-1. `AGENTS_BASE.md` (governança comum — gerenciado centralmente);
+1. `AGENTS_BASE.md` (governança comum);
 2. `AGENTS_LOCAL.md` (regras específicas deste repositório);
 3. `GOVERNANCA_VERSION.yaml` (versão instalada da governança);
 4. `REPOSITORY_PROFILE.yaml` (perfil e módulos aplicáveis);
@@ -53,9 +53,9 @@ Agentes podem: analisar, sugerir, criar arquivos candidatos, executar testes aut
 
 Agentes não podem, salvo autorização explícita: fazer merge em `main`, publicar, excluir fontes raras, alterar segredos, modificar proteção de branches, homologar conteúdo, assumir autoria ou licença, ou contornar checks.
 
-## Arquivos gerenciados centralmente
+## Arquivos de governança
 
-Arquivos marcados com o cabeçalho "ARQUIVO GERENCIADO CENTRALMENTE" não devem ser alterados diretamente. Mudanças devem ser propostas no repositório mestre e propagadas por pull request:
+A governança deste acervo é própria e não depende de outro repositório de origem. Os arquivos abaixo só mudam por pull request neste repositório, na frente REGENCIA, com decisão de Fabio Takwara:
 
 - `AGENTS_BASE.md`
 - `.github/workflows/governance-check.yml`

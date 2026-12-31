@@ -1,16 +1,3 @@
-<!--
-ARQUIVO GERENCIADO CENTRALMENTE
-
-Origem: takwaratec/mentoria-takwara
-Caminho de origem: governanca/base/AGENTS_BASE.md
-Versão: 1.0.0
-Commit de origem: <sha-do-commit-mestre>
-Última sincronização: 2026-07-31
-
-Não editar diretamente neste repositório.
-Proponha alterações no repositório mestre.
--->
-
 # AGENTS_BASE.md — Governança comum do ecossistema Takwara
 
 ## Leitura obrigatória
